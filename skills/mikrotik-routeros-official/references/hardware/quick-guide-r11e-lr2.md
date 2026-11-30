@@ -1,8 +1,6 @@
 # Quick Guide - R11e-LR2
 
-> Models: R11e-LR2
-
-**Models: R11e-LR2**
+> It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements....
 
 ![](./img/mt_logo_arrow_v2-02-92.png)
 
@@ -49,6 +47,8 @@ Manufacturer: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvia, LV1039.
 Крайните потребители са отговорни да спазват местните разпоредби, включително работа в рамките на законни честотни канали, изходна мощност, изисквания за окабеляване и изисквания за динамичен избор на честота (DFS). Всички устройства на MikroTik трябва да бъдат инсталирани професионално.
 :::
 
+Тази серия „LR2 mini PCIe card“ Quick Guide обхваща модел: R11e-LR2.
+
 *Това е мини PCIe карта. Можете да намерите името на модела на продукта на етикета на регистъра (ID).*
 *Моля, посетете страницата с ръководството за потребителя на [https://mt.lv/um-bg](https://mt.lv/um-bg) за пълното актуализирано ръководство за употреба. Или сканирайте QR кода с мобилния си телефон.*
 *Технически спецификации, брошури и повече информация за продуктите на [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -80,8 +80,9 @@ Manufacturer: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvia, LV1039.
 :::warning
 Vybrané hostitelské zařízení MikroTik pro tuto kartu mini PCIe musí být upgradováno na RouterOS v7.3.1 nebo na nejnovější verzi, aby se zajistilo dodržování předpisů místních úřadů!
 Je na koncových uživatelích, aby dodržovali místní předpisy, včetně provozu v rámci legálních frekvenčních kanálů, výstupního výkonu, požadavků na kabeláž a požadavků na dynamický výběr frekvence (DFS). Všechna zařízení MikroTik musí být profesionálně nainstalována.
-Tato rychlá příručka „LR mini PCIe card“ zahrnuje modely: R11e-LR2.
 :::
+
+Tato rychlá příručka „LR mini PCIe card“ zahrnuje modely: R11e-LR2.
 
 *Toto je mini karta PCIe. Název modelu produktu najdete na štítku případu (ID).*
 *Úplnou aktuální uživatelskou příručku naleznete na stránce uživatelské příručky na adrese [https://mt.lv/um-cs](https://mt.lv/um-cs). Nebo naskenujte QR kód pomocí mobilního telefonu.*
@@ -116,6 +117,8 @@ Den valgte MikroTik-værtenhed til dette mini PCIe-kort skal opgraderes til Rout
 Det er slutbrugerens ansvar at følge lokale landets regler, herunder drift inden for lovlige frekvenskanaler, udgangseffekt, kablingskrav og DFS-krav (Dynamic Frequency Selection). Alle MikroTik-enheder skal være professionelt installeret.
 :::
 
+Denne "LR2 mini PCIe card" serie hurtigvejledning dækker modellen: R11e-LR2.
+
 *Dette er netværksenhed. Du kan finde produktmodelnavnet på sagetiketten (ID).*
 *Besøg siden med brugermanualen på [https://mt.lv/um-da](https://mt.lv/um-da) for den fulde ajourførte brugermanual. Eller skan QR-koden med din mobiltelefon.*
 *Tekniske specifikationer, brochurer og mere info om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -148,6 +151,8 @@ Das ausgewählte MikroTik-Hostgerät für diese Mini-PCIe-Karte muss auf RouterO
 Es liegt in der Verantwortung des Endbenutzers, die örtlichen Vorschriften einzuhalten, einschließlich des Betriebs innerhalb der gesetzlichen Frequenzkanäle, der Ausgangsleistung, der Verkabelungsanforderungen und der Anforderungen für die dynamische Frequenzauswahl (DFS). Alle MikroTik-Geräte müssen professionell installiert werden.
 :::
 
+Diese "LR2 mini PCIe card"-Serie Kurzanleitung behandelt das Modell: R11e-LR2.
+
 *Dette er et mini PCIe-kort. Den Produktmodellnamen finden Sie auf dem Gehäuseaufkleber (ID).*
 *Bitte besuchen Sie die Seite mit dem Benutzerhandbuch unter [https://mt.lv/um-de](https://mt.lv/um-de), um das vollständige und aktuelle Benutzerhandbuch zu erhalten. Oder scannen Sie den QR-Code mit Ihrem Handy.*
 *Technische Spezifikationen, Broschüren und weitere Informationen zu Produkten finden Sie unter [https://mikrotik.com/products](https://mikrotik.com/products).*
@@ -178,8 +183,9 @@ Hersteller: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 :::warning
 Η επιλεγμένη κεντρική συσκευή MikroTik για αυτήν την κάρτα mini PCIe πρέπει να αναβαθμιστεί σε RouterOS v7.3.1 ή στην τελευταία έκδοση για να εξασφαλιστεί η συμμόρφωση με τους κανονισμούς των τοπικών αρχών!
 Αποτελεί ευθύνη των τελικών χρηστών να ακολουθούν τους κανονισμούς της τοπικής χώρας, συμπεριλαμβανομένης της λειτουργίας εντός νόμιμων καναλιών συχνότητας, ισχύος εξόδου, απαιτήσεων καλωδίωσης και απαιτήσεων δυναμικής επιλογής συχνότητας (DFS). Όλες οι συσκευές MikroTik πρέπει να εγκατασταθούν επαγγελματικά.
-Αυτός ο γρήγορος οδηγός σειράς "LR mini PCIe card" καλύπτει μοντέλα: R11e-LR2.
 :::
+
+Αυτός ο γρήγορος οδηγός σειράς "LR mini PCIe card" καλύπτει μοντέλα: R11e-LR2.
 
 *Αυτή είναι μια κάρτα mini PCIe. Μπορείτε να βρείτε το όνομα του μοντέλου προϊόντος στην ετικέτα της θήκης (ID).*
 *Επισκεφτείτε τη σελίδα του εγχειριδίου χρήστη στο [https://mt.lv/um-el](https://mt.lv/um-el) για το πλήρες ενημερωμένο εγχειρίδιο χρήσης. Ή να σαρώσετε τον κωδικό QR με το κινητό σας τηλέφωνο.*
@@ -212,6 +218,8 @@ Hersteller: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 ¡El dispositivo host MikroTik elegido para esta mini tarjeta PCIe debe actualizarse a RouterOS v7.3.1 o la última versión para garantizar el cumplimiento de las regulaciones de las autoridades locales!
 Es responsabilidad del usuario final seguir las regulaciones locales del país, incluida la operación dentro de los canales de frecuencia legales, la potencia de salida, los requisitos de cableado y los requisitos de Selección de frecuencia dinámica (DFS). Todos los dispositivos MikroTik deben instalarse profesionalmente.
 :::
+
+Esta serie de guías rápidas "LR2 mini PCIe card" cubre el modelo: R11e-LR2.
 
 *Esta es una mini tarjeta PCIe. Puede encontrar el nombre del modelo del producto en la etiqueta del caso (ID).*
 *Visite la página del manual del usuario en [https://mt.lv/um-es](https://mt.lv/um-es) para obtener el manual del usuario actualizado. O escanee el código QR con su teléfono móvil.*
@@ -259,8 +267,9 @@ Por favor contacte a su distribuidor local para preguntas regionales específica
 :::warning
 Selle mini PCIe-kaardi jaoks valitud MikroTiku hostiseade tuleb uuendada versioonile RouterOS v7.3.1 või uusimale versioonile, et tagada vastavus kohaliku omavalitsuse eeskirjadele!
 Lõppkasutajate kohustus on järgida kohaliku riigi seadusi, sealhulgas seaduslikes sageduskanalites toimimist, väljundvõimsust, kaabeldusnõudeid ja dünaamilise sageduse valiku (DFS) nõudeid. Kõik MikroTik seadmed peavad olema professionaalselt installitud.
-Selle "LR mini PCIe card" seeria lühijuhend hõlmab mudeleid: R11e-LR2.
 :::
+
+Selle "LR mini PCIe card" seeria lühijuhend hõlmab mudeleid: R11e-LR2.
 
 *See on mini-PCIe-kaart. Toote mudeli nime leiate kohvri sildilt (ID).*
 *Täieliku ja värske kasutusjuhendi saamiseks külastage kasutusjuhendit lehel [https://mt.lv/um-et](https://mt.lv/um-et). Või skannige oma mobiiltelefoniga QR-koodi.*
@@ -292,8 +301,9 @@ Tootja: Mikrotikls SIA, Brivibas gatve 214i Riia, Läti, LV1039.
 :::warning
 Tätä mini PCIe -korttia varten valittu MikroTik-isäntälaite on päivitettävä RouterOS v7.3.1 -versioon tai uusimpaan versioon, jotta varmistetaan paikallisviranomaisten asetusten noudattaminen!
 Loppukäyttäjien vastuulla on noudattaa paikallisia maakohtaisia ​​määräyksiä, mukaan lukien toiminta laillisilla taajuuskanavilla, lähtöteho, kaapelointivaatimukset ja DFS (Dynamic Frequency Selection) vaatimukset. Kaikki MikroTik-laitteet on asennettava ammattimaisesti.
-Tämä "LR mini PCIe card" -sarjan pikaopas kattaa mallit: R11e-LR2.
 :::
+
+Tämä "LR mini PCIe card" -sarjan pikaopas kattaa mallit: R11e-LR2.
 
 *Tämä on mini PCIe -kortti. Tuotemallin nimi löytyy kotelon etiketistä (ID).*
 *Katso täydelliset ja ajantasaiset käyttöohjeet sivulta [https://mt.lv/um-fi](https://mt.lv/um-fi). Tai skannaa QR-koodi matkapuhelimellasi.*
@@ -327,6 +337,8 @@ Le périphérique hôte MikroTik choisi pour cette mini carte PCIe doit être mi
 Il est de la responsabilité des utilisateurs finaux de suivre les réglementations locales du pays, y compris le fonctionnement dans les canaux de fréquence légaux, la puissance de sortie, les exigences de câblage et les exigences de sélection dynamique de fréquence (DFS). Tous les appareils MikroTik doivent être installés par des professionnels.
 :::
 
+Cette série de guides rapides "LR2 mini PCIe card" couvre le modèle : R11e-LR2.
+
 *Ceci est une mini carte PCIe. Vous pouvez trouver le nom du modèle du produit sur l'étiquette du boîtier (ID).*
 *Veuillez visiter la page du manuel d'utilisation sur [https://mt.lv/um-fr](https://mt.lv/um-fr) pour le manuel d'utilisation complet et à jour. Ou scannez le code QR avec votre téléphone portable.*
 *Spécifications techniques, brochures et plus d'informations sur les produits sur [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -357,8 +369,9 @@ Fabricant: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettonie, LV1039.
 :::warning
 Izabrani MikroTik uređaj domaćina za ovu mini PCIe karticu treba nadograditi na RouterOS v7.3.1 ili najnoviju verziju kako bi se osigurala sukladnost s lokalnim propisima!
 Krajnji su korisnici dužni slijediti lokalne propise, uključujući rad unutar legalnih frekvencijskih kanala, izlaznu snagu, zahtjeve za kabliranje i zahtjeve za dinamičkim odabirom frekvencije (DFS). Svi MikroTik uređaji moraju biti profesionalno instalirani.
-Ovaj „LR mini PCIe card“ serije Kratki vodič obuhvaća modele: R11e-LR2.
 :::
+
+Ovaj „LR mini PCIe card“ serije Kratki vodič obuhvaća modele: R11e-LR2.
 
 *Ovo je mini PCIe kartica. Naziv modela proizvoda možete pronaći na naljepnici kućišta (ID).*
 *Molimo posjetite stranicu s priručnikom na [https://mt.lv/um-hr](https://mt.lv/um-hr) za cjeloviti ažurirani korisnički priručnik. Ili skenirajte QR kod sa svojim mobilnim telefonom.*
@@ -390,8 +403,9 @@ Proizvođač: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvija, LV1039.
 :::warning
 A kiválasztott MikroTik host eszközt ehhez a mini PCIe-kártyahez frissíteni kell a RouterOS v7.3.1-ra vagy a legújabb verzióra, hogy biztosítsák a helyi hatóságok előírásainak való megfelelést!
 A végfelhasználók felelőssége a helyi országos előírások betartása, ideértve a törvényes frekvenciacsatornákon történő működést, a kimeneti teljesítményt, a kábelezési követelményeket és a dinamikus frekvenciaválasztási (DFS) követelményeket. Az összes MikroTik eszközt szakszerűen telepíteni kell.
-Ez az "LR mini PCIe card" sorozat Gyors útmutató a következő modellekre terjed ki: R11e-LR2.
 :::
+
+Ez az "LR mini PCIe card" sorozat Gyors útmutató a következő modellekre terjed ki: R11e-LR2.
 
 *Ez egy mini PCIe kártya. A terméktípus nevét a tok címkéjén (ID) találhatja meg.*
 *Kérjük, keresse fel a használati útmutatót a [https://mt.lv/um-hu](https://mt.lv/um-hu) oldalon a teljes, legfrissebb használati útmutatóért. Vagy beolvashatja a QR-kódot mobiltelefonjával.*
@@ -425,6 +439,8 @@ Il dispositivo host MikroTik scelto per questa mini scheda PCIe deve essere aggi
 È responsabilità degli utenti finali attenersi alle normative locali, comprese le operazioni all'interno dei canali di frequenza legali, la potenza di uscita, i requisiti di cablaggio e i requisiti di selezione della frequenza dinamica (DFS). Tutti i dispositivi MikroTik devono essere installati in modo professionale.
 :::
 
+Questa serie di guide rapide "LR2 mini PCIe card" copre il modello: R11e-LR2.
+
 *Questa è una mini scheda PCIe. È possibile trovare il nome del modello del prodotto sull'etichetta della custodia (ID).*
 *Visitare la pagina del manuale dell'utente su [https://mt.lv/um-it](https://mt.lv/um-it) per il manuale utente completamente aggiornato. Oppure scansiona il codice QR con il tuo cellulare.*
 *Specifiche tecniche, brochure e maggiori informazioni sui prodotti su [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -455,8 +471,9 @@ Produttore: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettonia, LV1039.
 :::warning
 Uppfæra þarf MikroTik hýsitæki fyrir þetta litla PCIe kort í RouterOS v7.3.1 eða nýjustu útgáfuna til að tryggja að farið sé að reglugerðum sveitarfélaga!
 Það er endanleg notandi að fylgja reglugerðum á hverjum stað, þar með talin notkun innan löglegra tíðnisviða, afköst, kaðallkröfur og DFS (Dynamic Frequency Selection) kröfur. Öll MikroTik tæki verða að vera sett upp á fagmennsku.
-Þessi „LR mini PCIe card“ röð fljótleg leiðarvísi nær til gerða: R11e-LR2.
 :::
+
+Þessi „LR mini PCIe card“ röð fljótleg leiðarvísi nær til gerða: R11e-LR2.
 
 *Þetta er lítill PCIe kort. Þú getur fundið heiti vörulíkansins á merkimiðanum (ID).*
 *Vinsamlegast farðu á notendahandbókarsíðuna á [https://mt.lv/um-is](https://mt.lv/um-is) fyrir allar uppfærðar notendahandbækur. Eða skannaðu QR kóða með farsímanum þínum.*
@@ -490,6 +507,8 @@ Den valgte MikroTik-vertsenheten for dette mini PCIe-kortet må oppgraderes til 
 Det er sluttbrukerens ansvar å følge lokale landsbestemmelser, inkludert drift innen lovlige frekvenskanaler, utgangseffekt, kablingskrav og DFS-krav (Dynamic Frequency Selection). Alle MikroTik-enheter må være profesjonelt installert.
 :::
 
+Denne "LR2 mini PCIe card" hurtigveiledningsserien dekker modellen: R11e-LR2.
+
 *Dette er et mini PCIe-kort. Du kan finne produktmodellnavnet på etiketten (ID).*
 *Vennligst besøk bruksanvisningen på [https://mt.lv/um-no](https://mt.lv/um-no) for den fulle oppdaterte bruksanvisningen. Eller skann QR-koden med mobiltelefonen din.*
 *Tekniske spesifikasjoner, brosjyrer og mer info om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -520,8 +539,9 @@ Produsent: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvia, LV1039.
 :::warning
 Pasirinktą „MikroTik“ pagrindinio įrenginio, skirto šiai „mini PCIe“ kortelei, reikia atnaujinti į „RouterOS v7.3.1“ arba naujausią versiją, kad būtų užtikrintas vietinės valdžios normų laikymasis!
 Galutiniai vartotojai privalo laikytis vietos įstatymų, įskaitant veikimą teisėtais dažnio kanalais, išėjimo galią, kabelių reikalavimus ir dinaminio dažnio pasirinkimo (DFS) reikalavimus. Visi „MikroTik“ įrenginiai turi būti profesionaliai įdiegti.
-Ši „LR mini PCIe card“ kortelės serija apima modelius: R11e-LR2.
 :::
+
+Ši „LR mini PCIe card“ kortelės serija apima modelius: R11e-LR2.
 
 *Tai yra mini PCIe kortelė. Produkto modelio pavadinimą galite rasti dėklo etiketėje (ID).*
 *Norėdami gauti išsamesnį vartotojo vadovą, apsilankykite vartotojo vadovo puslapyje [https://mt.lv/um-lt](https://mt.lv/um-lt). Arba nuskaitykite QR kodą savo mobiliuoju telefonu.*
@@ -553,8 +573,9 @@ Gamintojas: Mikrotikls SIA, Brivibas gatve 214i Ryga, Latvija, LV1039.
 :::warning
 MikroTik ierīces programmatūru, kurā uzstādīsiet šo mini PCIe karti, ir jāatjaunina uz RouterOS v7.3.1 vai jaunāko versiju, lai nodrošinātu atbilstību vietējās likumdošanas normatīviem!
 Galalietotāju pienākums ir ievērot vietējos valsts noteikumus, ieskaitot darbību likumīgos frekvences kanālos, izejas jaudu, kabeļu prasības un dinamiskās frekvences izvēles (DFS) prasības. Visām MikroTik ierīcēm jābūt profesionāli uzstādītām.
-Šī "LR mini PCIe card" sērijas īsā rokasgrāmata aptver modeļus: R11e-LR2.
 :::
+
+Šī "LR mini PCIe card" sērijas īsā rokasgrāmata aptver modeļus: R11e-LR2.
 
 *Šī ir mini PCIe karte. Produkta modeļa nosaukumu varat atrast uz produkta iepakojuma (ID).*
 *Lūdzu, apmeklējiet lietotāja rokasgrāmatas lapu [https://mt.lv/um-lv](https://mt.lv/um-lv), lai iegūtu pilnīgu un atjauninātu lietotāja rokasgrāmatu. Vai arī skenējiet QR kodu ar savu mobilo tālruni.*
@@ -586,8 +607,9 @@ Ražotājs: Mikrotikls SIA, Brīvības gatve 214i Rīga, Latvija, LV1039.
 :::warning
 L-apparat magħżul MikroTik magħżul għal din il-mini card PCIe jeħtieġ li jiġi aġġornat għal RouterOS v7.3.1 jew l-aħħar verżjoni biex tkun assigurata l-konformità mar-regolamenti tal-awtorità lokali!
 Hija r-responsabbiltà tal-utenti finali li jsegwu r-regolamenti lokali tal-pajjiż, inkluż operazzjoni fi ħdan kanali tal-frekwenza legali, qawwa tal-ħruġ, rekwiżiti tal-kejbils u rekwiżiti tal-Għażla tal-Frekwenza Dinamika (DFS). L-apparati kollha MikroTik għandhom ikunu installati professjonalment.
-Din is-serje "LR mini PCIe card" Gwida ta 'Quick tkopri mudelli: R11e-LR2.
 :::
+
+Din is-serje "LR mini PCIe card" Gwida ta 'Quick tkopri mudelli: R11e-LR2.
 
 *Din hija mini card PCIe. Tista 'ssib l-isem tal-mudell tal-prodott fuq it-tikketta tal-każ (ID).*
 *Jekk jogħġbok żur il-paġna manwal tal-utent fuq [https://mt.lv/um-mt](https://mt.lv/um-mt) għall-manwal aġġornat tal-utent. Jew skennja l-kodiċi QR bit-telefon ċellulari tiegħek.*
@@ -619,8 +641,9 @@ Manifattur: Mikrotikls SIA, Brivibas Gve 214i Riga, il-Latvja, LV1039.
 :::warning
 Het gekozen MikroTik-hostapparaat voor deze mini PCIe-kaart moet worden geüpgraded naar RouterOS v7.3.1 of de nieuwste versie om ervoor te zorgen dat de lokale overheidsvoorschriften worden nageleefd!
 Het is de verantwoordelijkheid van de eindgebruiker om de lokale landelijke voorschriften te volgen, waaronder de werking binnen de wettelijke frequentiekanalen, uitgangsvermogen, bekabelingsvereisten en vereisten voor dynamische frequentiekeuze (DFS). Alle MikroTik-apparaten moeten professioneel worden geïnstalleerd.
-Deze "LR mini PCIe card" -reeks Beknopte handleiding omvat modellen: R11e-LR2.
 :::
+
+Deze "LR mini PCIe card" -reeks Beknopte handleiding omvat modellen: R11e-LR2.
 
 *Dit is een mini PCIe-kaart. U kunt de naam van het productmodel vinden op het etiket van de behuizing (ID).*
 *Ga naar de gebruikerspagina op [https://mt.lv/um-nl](https://mt.lv/um-nl) voor de volledige bijgewerkte gebruikershandleiding. Of scan de QR-code met uw mobiele telefoon.*
@@ -652,8 +675,9 @@ Fabrikant: Mikrotikls SIA, Brivibas gatve 214i Riga, Letland, LV1039.
 :::warning
 Wybrane urządzenie hosta MikroTik dla tej karty mini PCIe należy zaktualizować do wersji RouterOS v7.3.1 lub najnowszej wersji, aby zapewnić zgodność z lokalnymi przepisami!
 Użytkownicy końcowi są zobowiązani do przestrzegania lokalnych przepisów krajowych, w tym działania w ramach legalnych kanałów częstotliwości, mocy wyjściowej, wymagań dotyczących okablowania i wymagań dynamicznego wyboru częstotliwości (DFS). Wszystkie urządzenia MikroTik muszą być profesjonalnie zainstalowane.
-Niniejsza krótka instrukcja „LR mini PCIe card” obejmuje modele: R11e-LR2.
 :::
+
+Niniejsza krótka instrukcja „LR mini PCIe card” obejmuje modele: R11e-LR2.
 
 *To jest karta mini PCIe. Nazwę modelu produktu można znaleźć na etykiecie skrzynki (ID).*
 *Odwiedź stronę instrukcji użytkownika na [https://mt.lv/um-pl](https://mt.lv/um-pl), aby uzyskać pełną aktualną instrukcję obsługi. Lub zeskanuj kod QR za pomocą telefonu komórkowego.*
@@ -685,8 +709,9 @@ Producent: Mikrotikls SIA, Brivibas gatve 214i Riga, Łotwa, LV1039.
 :::warning
 O dispositivo host MikroTik escolhido para esta mini placa PCIe precisa ser atualizado para o RouterOS v7.3.1 ou a versão mais recente para garantir a conformidade com os regulamentos das autoridades locais!
 É responsabilidade do usuário final seguir as regulamentações locais do país, incluindo operação dentro dos canais legais de frequência, potência de saída, requisitos de cabeamento e requisitos de Seleção Dinâmica de Frequência (DFS). Todos os dispositivos MikroTik devem ser instalados profissionalmente.
-Este guia rápido da série "LR mini PCIe card" abrange os modelos: R11e-LR2.
 :::
+
+Este guia rápido da série "LR mini PCIe card" abrange os modelos: R11e-LR2.
 
 *Esta é uma mini placa PCIe. Você pode encontrar o nome do modelo do produto no rótulo da caixa (ID).*
 *Visite a página do manual do usuário em [https://mt.lv/um-pt](https://mt.lv/um-pt) para obter o manual do usuário completo e atualizado. Ou digitalize o código QR com seu telefone celular.*
@@ -720,6 +745,8 @@ Dispozitivul gazdă MikroTik ales pentru acest mini card PCIe trebuie să fie ac
 Este responsabilitatea utilizatorilor finali să urmeze reglementările locale ale țării, inclusiv operarea în cadrul canalelor de frecvență legale, puterea de ieșire, cerințele de cablare și cerințele de selecție a frecvenței dinamice (DFS). Toate dispozitivele MikroTik trebuie instalate profesional.
 :::
 
+Această serie de ghiduri rapide "LR2 mini PCIe card" acoperă modelul: R11e-LR2.
+
 *Acesta este un mini card PCIe. Puteți găsi numele modelului produsului pe eticheta carcasei (ID).*
 *Vă rugăm să vizitați pagina manualului utilizatorului de pe [https://mt.lv/um-ro](https://mt.lv/um-ro) pentru manualul complet actualizat. Sau scanează codul QR cu telefonul tău mobil.*
 *Specificații tehnice, broșuri și mai multe informații despre produse la [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -750,8 +777,9 @@ Producător: Mikrotikls SIA, Brivibas gatve 214i Riga, Letonia, LV1039.
 :::warning
 Vybrané hostiteľské zariadenie MikroTik pre túto kartu mini PCIe musí byť aktualizované na RouterOS v7.3.1 alebo najnovšiu verziu, aby sa zabezpečilo dodržiavanie predpisov miestnych úradov!
 Je na konečných používateľoch, aby dodržiavali miestne predpisy, vrátane prevádzky v rámci legálnych frekvenčných kanálov, výstupného výkonu, požiadaviek na kabeláž a požiadaviek na dynamický výber frekvencie (DFS). Všetky zariadenia MikroTik musia byť profesionálne nainštalované.
-Táto rýchla príručka série "LR mini PCIe card" obsahuje modely: R11e-LR2.
 :::
+
+Táto rýchla príručka série "LR mini PCIe card" obsahuje modely: R11e-LR2.
 
 *Toto je mini karta PCIe. Názov modelu produktu nájdete na štítku prípadu (ID).*
 *Úplnú aktualizovanú používateľskú príručku nájdete na stránke používateľskej príručky na adrese [https://mt.lv/um-sk](https://mt.lv/um-sk). Alebo naskenujte QR kód pomocou mobilného telefónu.*
@@ -783,8 +811,9 @@ Výrobca: Mikrotikls SIA, Brivibas gatve 214i Riga, Lotyšsko, LV1039.
 :::warning
 Izbrano gostiteljsko napravo MikroTik za to kartico mini PCIe je treba nadgraditi na RouterOS v7.3.1 ali najnovejšo različico, da se zagotovi skladnost z lokalnimi predpisi!
 Končni uporabniki so odgovorni za upoštevanje lokalnih predpisov, vključno z delovanjem v zakonitih frekvenčnih kanalih, izhodno močjo, zahtevami za kabliranje in zahtevami dinamičnega izbiranja frekvenc (DFS). Vse naprave MikroTik morajo biti profesionalno nameščene.
-Ta hitri vodnik serije "LR mini PCIe card" zajema modele: R11e-LR2.
 :::
+
+Ta hitri vodnik serije "LR mini PCIe card" zajema modele: R11e-LR2.
 
 *To je omrežna naprava. Ime modela izdelka najdete na nalepki (ID).*
 *Za popoln posodobitev uporabniškega priročnika obiščite stran z navodili na strani [https://mt.lv/um-sl](https://mt.lv/um-sl). Ali pa skenirajte QR kodo s svojim mobilnim telefonom.*
@@ -818,6 +847,8 @@ Den valda MikroTik-värdenheten för detta mini PCIe-kort måste uppgraderas til
 Det är slutanvändarnas ansvar att följa lokala landsregler, inklusive drift inom lagliga frekvenskanaler, utgångseffekt, kablingskrav och DFS-krav (Dynamic Frequency Selection). Alla MikroTik-enheter måste vara professionellt installerade.
 :::
 
+Den här "LR2 mini PCIe card" snabbguideserien täcker modellen: R11e-LR2.
+
 *To je mini PCIe kartica. Du hittar produktmodellnamnet på etiketten (ID).*
 *Besök användarmanualsidan på [https://mt.lv/um-sv](https://mt.lv/um-sv) för en fullständig uppdaterad användarmanual. Eller skanna QR-koden med din mobiltelefon.*
 *Tekniska specifikationer, broschyrer och mer information om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -848,8 +879,9 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 :::warning
 为了确保符合地方当局法规，为此Mini PCIe卡选择的MikroTik主机设备需要升级到RouterOS v7.3.1或最新版本！
 最终用户有责任遵守当地国家/地区的法规，包括在合法频道内运行，输出功率，电缆要求和动态频率选择（DFS）要求。所有MikroTik设备都必须经过专业安装。
-此“ LR mini PCIe card卡”系列快速指南涵盖以下型号：R11e-LR2。
 :::
+
+此“ LR mini PCIe card卡”系列快速指南涵盖以下型号：R11e-LR2。
 
 这是迷你PCIe卡。 您可以在标签（ID）上找到产品型号名称。
 
@@ -883,6 +915,8 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 Выбранное хост-устройство MikroTik для этой карты mini PCIe необходимо обновить до RouterOS v7.3.1 или до последней версии, чтобы обеспечить соответствие местным нормативным требованиям!
 Конечные пользователи несут ответственность за соблюдение местных нормативных требований, включая работу в рамках допустимых частотных каналов, выходную мощность, требования к кабельным системам и требования к динамическому выбору частоты (DFS). Все устройства MikroTik должны быть профессионально установлены.
 :::
+
+This "LR2 mini PCIe card" series Quick Guide covers models: R11e-LR2.
 
 *Это мини PCIe карта. Вы можете найти название модели продукта на этикетке (ID).*
 
@@ -976,8 +1010,9 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 :::warning
 Вибраний хост-пристрій MikroTik для цієї міні-картки PCIe необхідно оновити до RouterOS v7.3.1 або останньої версії, щоб забезпечити відповідність місцевим нормам влади!
 Кінцеві користувачі несуть відповідальність за дотримання місцевих правил, включаючи функціонування в межах законних частотних каналів, вихідну потужність, вимоги до кабелів та вимоги щодо вибору динамічної частоти. Усі пристрої MikroTik повинні бути встановлені професійно.
-Цей короткий посібник серії "LR mini PCIe card" охоплює моделі: R11e-LR2.
 :::
+
+Цей короткий посібник серії "LR mini PCIe card" охоплює моделі: R11e-LR2.
 
 *Це пристрій бездротової мережі. Ви можете знайти назву моделі продукту на етикетці корпусу (ID).*
 
@@ -1057,8 +1092,9 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## CE Declaration of Conformity
 
-| *BG* | С настоящото Mikrotīkls SIA декларира, че този тип радиосъоръжение R11e-LR2 е в съответствие с Директива 2014/53/ЕС. Цялостният текст на ЕС декларацията за съответствие може да се намери на следния интернет адрес: [https://mikrotik.com/products](https://mikrotik.com/products) |
+|  |  |
 | --- | --- |
+| BG | С настоящото Mikrotīkls SIA декларира, че този тип радиосъоръжение R11e-LR2 е в съответствие с Директива 2014/53/ЕС. Цялостният текст на ЕС декларацията за съответствие може да се намери на следния интернет адрес: [https://mikrotik.com/products](https://mikrotik.com/products) |
 | CS | Tímto Mikrotīkls SIA prohlašuje, že typ rádiového zařízení R11e-LR2 je v souladu se směrnicí 2014/53/EU. Úplné znění EU prohlášení o shodě je k dispozici na této internetové adrese: [https://mikrotik.com/products](https://mikrotik.com/products) |
 | DA | Hermed erklærer Mikrotīkls SIA, at radioudstyrstypen R11e-LR2 er i overensstemmelse med direktiv 2014/53/EU. EU-overensstemmelseserklæringens fulde tekst kan findes på følgende internetadresse: [https://mikrotik.com/products](https://mikrotik.com/products) |
 | DE | Hiermit erklärt Mikrotīkls SIA, dass der Funkanlagentyp R11e-LR2 der Richtlinie 2014/53/EU entspricht. Der vollständige Text der EU-Konformitätserklärung ist unter der folgenden Internetadresse verfügbar: [https://mikrotik.com/products](https://mikrotik.com/products) |
@@ -1106,6 +1142,8 @@ CAN ICES-003 (B) / NMB-003 (B)
 - The plug considered as disconnect device of adapter.
 Warning: Operation of this equipment in residential environment could cause radio interference.
 
+:::warning
 This MikroTik device meets Maximum transmit power limits per ETSI regulations. For more detailed information see Declaration of Conformity above / Dieses MikroTik-Gerät erfüllt die maximalen Sendeleistung Grenzwerte gemäß ETSI-Vorschriften. Weitere Informationen finden Sie oben in der Konformitätserklärung / Cet appareil MikroTik respecte les limites de puissance de transmission maximale conformément aux réglementations ETSI. Pour plus d'informations, voir la déclaration de conformité ci-dessus / Questo dispositivo MikroTik è conforme ai limiti di potenza massima di trasmissione in conformità con le normative ETSI. Per ulteriori informazioni, consultare la dichiarazione di conformità sopra / Este dispositivo MikroTik cumple con los valores límite de potencia máxima de transmisión de acuerdo con la normativa ETSI. Para obtener información más detallada, consulte la Declaración de conformidad anterior / Это устройство MikroTik соответствует предельным значениям максимальной мощности передачи в соответствии с правилами ETSI. Для получения более подробной информации см. Декларацию соответствия выше.
+:::
 
 \#63784

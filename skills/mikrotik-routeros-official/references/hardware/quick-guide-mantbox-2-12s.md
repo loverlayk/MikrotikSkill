@@ -1,8 +1,6 @@
 # Quick Guide - mANTBox 2 12s
 
-> Models: RB911G-2HPnD-12S (mANTBox 2 12s )
-
-**Models: RB911G-2HPnD-12S (mANTBox 2 12s )**
+> It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements....
 
 ![](./img/mt_logo_arrow_v2-02-85.png)
 
@@ -114,8 +112,9 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 :::warning
 Toto zařízení musí být upgradováno na RouterOS v7.10 nebo na nejnovější verzi, aby bylo zajištěno dodržování předpisů místních úřadů.
 Je odpovědností koncových uživatelů dodržovat místní předpisy, včetně provozu v rámci legálních frekvenčních kanálů, výstupů požadavky na napájení, kabeláž a dynamický výběr frekvence (DFS). Všechna rádiová zařízení MikroTik musí být profesionálně nainstalován.
-Tento Stručný průvodce "mANTBox 2 12S" zahrnuje modely:RB911G-2HPnD-12S.
 :::
+
+Tento "mANTBox 2 12S" Stručný průvodce zahrnuje modely: RB911G-2HPnD-12S.
 
 *Toto je bezdrátové síťové zařízení. Název modelu produktu najdete na štítku případu (ID).*
 *Úplnou aktuální uživatelskou příručku naleznete na stránce uživatelské příručky na adrese [https://mt.lv/um-cs](https://mt.lv/um-cs). Nebo naskenujte QR kód pomocí mobilního telefonu.*
@@ -165,6 +164,8 @@ Výrobce: Mikrotikls SIA, Unijas 2, Riga, Lotyšsko, LV1039.
 Denne enhed skal opgraderes til RouterOS v7.10 eller den nyeste version for at sikre overholdelse af lokale myndigheders regler.
 Det er slutbrugerens ansvar at følge lokale landes regler, herunder drift inden for lovlige frekvenskanaler, output strøm, kablingskrav og DFS-krav (Dynamic Frequency Selection). Alle MikroTik-radioenheder skal være professionelt installeret.
 :::
+
+Denne "mANTBox 2 12S" serie hurtigvejledning dækker modeller: RB911G-2HPnD-12S.
 
 *Dette er trådløs netværksenhed. Du kan finde produktmodelnavnet på sagetiketten (ID).*
 *Besøg siden med brugermanualen på [https://mt.lv/um-da](https://mt.lv/um-da) for den fulde ajourførte brugermanual. Eller skan QR-koden med din mobiltelefon.*
@@ -264,11 +265,9 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 :::warning
 Αυτή η συσκευή πρέπει να αναβαθμιστεί στο RouterOS v7.10 ή την τελευταία έκδοση για να διασφαλιστεί η συμμόρφωση με τους κανονισμούς της τοπικής αυτοδιοίκησης.
 Είναι ευθύνη των τελικών χρηστών να ακολουθούν τους τοπικούς κανονισμούς των χωρών, συμπεριλαμβανομένης της λειτουργίας εντός των νόμιμων καναλιών συχνότητας, της παραγωγής ισχύ, απαιτήσεις καλωδίωσης και απαιτήσεις δυναμικής επιλογής συχνότητας (DFS). Όλες οι ασύρματες συσκευές MikroTik πρέπει να είναι επαγγελματικά εγκατεστημένο.
-Αυτός ο γρήγορος οδηγός σειράς "mANTBox 2 12S" καλύπτει τα μοντέλα: RB911G-2HPnD-12S.
-
 :::
 
--
+Αυτός ο γρήγορος οδηγός σειράς "mANTBox 2 12S" καλύπτει τα μοντέλα: RB911G-2HPnD-12S.
 
 *Αυτή είναι η ασύρματη συσκευή δικτύου. Μπορείτε να βρείτε το όνομα του μοντέλου προϊόντος στην ετικέτα της θήκης (ID).*
 *Επισκεφτείτε τη σελίδα του εγχειριδίου χρήστη στο [https://mt.lv/um-el](https://mt.lv/um-el) για το πλήρες ενημερωμένο εγχειρίδιο χρήσης. Ή να σαρώσετε τον κωδικό QR με το κινητό σας τηλέφωνο.*
@@ -384,11 +383,10 @@ Por favor contacte a su distribuidor local para preguntas regionales específica
 :::warning
 Kohaliku omavalitsuse eeskirjade järgimise tagamiseks tuleb see seade uuendada versioonile RouterOS v7.10 või uusimale versioonile.
 Lõppkasutajate kohustus on järgida kohaliku riigi seadusi, sealhulgas toimimist seaduslikes sageduskanalites, väljund võimsus, kaabeldusnõuded ja dünaamilise sageduse valiku (DFS) nõuded. Kõik MikroTiku raadioseadmed peavad olema professionaalselt paigaldatud.
-See "mANTBox 2 12S" seeria lühijuhend hõlmab mudeleid: RB911G-2HPnD-12S.
 
 :::
 
--
+See "mANTBox 2 12S" kiirjuhend hõlmab mudeleid: RB911G-2HPnD-12S.
 
 *See on traadita võrguseade. Toote mudeli nime leiate kohvri sildilt (ID).*
 *Täieliku ja värske kasutusjuhendi saamiseks külastage kasutusjuhendit lehel [https://mt.lv/um-et](https://mt.lv/um-et). Või skannige oma mobiiltelefoniga QR-koodi.*
@@ -437,11 +435,10 @@ Tootja: Mikrotikls SIA, Unijas 2, Riia, Läti, LV1039.
 :::warning
 Tämä laite on päivitettävä RouterOS v7.10 -versioon tai uusimpaan versioon, jotta varmistetaan paikallisviranomaisten määräysten noudattaminen.
 Loppukäyttäjien vastuulla on noudattaa paikallisia maalakeja, mukaan lukien toiminta laillisilla taajuuskanavilla, lähtö teho, kaapelointivaatimukset ja dynaamisen taajuuden valinnan (DFS) vaatimukset. Kaikkien MikroTik-radiolaitteiden on oltava ammattimaisesti asennettu.
-Tämä "mANTBox 2 12S" -sarjan pikaopas kattaa mallit: RB911G-2HPnD-12S.
 
 :::
 
--
+Tämä "mANTBox 2 12S" pikaopas kattaa mallit: RB911G-2HPnD-12S.
 
 *Tämä on langaton verkkolaite. Tuotemallin nimi löytyy kotelon etiketistä (ID).*
 *Katso täydelliset ja ajantasaiset käyttöohjeet sivulta [https://mt.lv/um-fi](https://mt.lv/um-fi) Tai skannaa QR-koodi matkapuhelimellasi.*
@@ -541,11 +538,10 @@ Fabricant: Mikrotikls SIA, Unijas 2, Riga, Lettonie, LV1039.
 :::warning
 Ovaj je uređaj potrebno nadograditi na RouterOS v7.10 ili najnoviju verziju kako bi se osigurala sukladnost s lokalnim propisima.
 Odgovornost krajnjih korisnika je da slijede lokalne propise, uključujući rad unutar legalnih frekvencijskih kanala zahtjevi za napajanje, kabliranje i zahtjevi za dinamički odabir frekvencije (DFS). Svi MikroTik radijski uređaji moraju biti profesionalno instaliran.
-Ovaj "mANTBox 2 12S"serija brzi vodič obuhvaća modele: RB911G-2HPnD-12S.
 
 :::
 
--
+Ovaj "mANTBox 2 12S" kratki vodič pokriva modele: RB911G-2HPnD-12S.
 
 *Ovo je bežični mrežni uređaj. Naziv modela proizvoda možete pronaći na naljepnici kućišta (ID).*
 *Molimo posjetite stranicu s priručnikom na [https://mt.lv/um-hr](https://mt.lv/um-hr) za cjeloviti ažurirani korisnički priručnik. Ili skenirajte QR kod sa svojim mobilnim telefonom.*
@@ -594,11 +590,10 @@ Proizvođač: Mikrotikls SIA, Unijas 2, Riga, Latvija, LV1039.
 :::warning
 Ezt az eszközt frissíteni kell a RouterOS v7.10-ra vagy a legújabb verzióra, hogy biztosítsák a helyi hatóságok előírásainak való megfelelést.
 A végfelhasználók felelőssége a helyi országos előírások betartása, ideértve a törvényes frekvenciacsatornákon keresztüli működést is teljesítményre, kábelezésre és dinamikus frekvenciaválasztásra (DFS) vonatkozó követelmények. Az összes MikroTik rádiókészüléknek lennie kell szakszerűen telepítve.
-Ez a "mANTBox 2 12S" sorozat Gyors útmutató a következő modellekre terjed ki: RB911G-2HPnD-12S.
 
 :::
 
--
+Ez a "mANTBox 2 12S" Gyors útmutató a következő modellekre vonatkozik: RB911G-2HPnD-12S.
 
 *Ez a vezeték nélküli hálózati eszköz. A terméktípus nevét a tok címkéjén (ID) találhatja meg.*
 *Kérjük, keresse fel a használati útmutatót a [https://mt.lv/um-hu](https://mt.lv/um-hu) oldalon a teljes, legfrissebb használati útmutatóért. Vagy beolvashatja a QR-kódot mobiltelefonjával.*
@@ -647,8 +642,9 @@ Gyártó: Mikrotikls SIA, Unijas 2, Riga, Lettország, LV1039.
 :::warning
 Perangkat ini perlu ditingkatkan ke RouterOS v7.10 atau versi terbaru untuk memastikan kepatuhan terhadap peraturan otoritas setempat!
 Pengguna akhir bertanggung jawab untuk mematuhi peraturan negara setempat, termasuk pengoperasian dalam kanal frekuensi legal, daya keluaran, persyaratan kabel, dan persyaratan Pemilihan Frekuensi Dinamis (DFS). Semua perangkat radio MikroTik harus dipasang secara profesional.
-Panduan Cepat seri "mANTBox 2 12S" ini mencakup model: RB911G-2HPnD-12S.
 :::
+
+Panduan Cepat "mANTBox 2 12S" ini mencakup model: RB911G-2HPnD-12S.
 
 *Ini adalah Perangkat Jaringan Nirkabel. Anda dapat menemukan nama model produk pada label (ID) casing.*
 *Silakan kunjungi halaman panduan pengguna di [https://mt.lv/um-id](https://mt.lv/um-id) untuk panduan pengguna terbaru yang lengkap. Atau pindai kode QR dengan ponsel Anda.*
@@ -748,11 +744,10 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 :::warning
 Það þarf að uppfæra þetta tæki í RouterOS v7.10 eða nýjustu útgáfuna til að tryggja samræmi við reglugerðir sveitarfélaga.
 Það er ábyrgð notendanna að fylgja reglugerðum á staðnum, þar með talið rekstri innan löglegra tíðnisviða, framleiðsla afl, kaðall kröfur og Dynamic Frequency Val (DFS) kröfur. Öll MikroTik útvarpstæki verða að vera faglega sett upp.
-Þessi "mANTBox 2 12S" röð flýtileiðbeiningar ná yfir gerðir: RB911G-2HPnD-12S.
 
 :::
 
--
+Þessi "mANTBox 2 12S" snögga leiðarvísi nær yfir líkanið: RB911G-2HPnD-12S.
 
 *Þetta er þráðlaust net tæki. Þú getur fundið heiti vörulíkansins á merkimiðanum (ID).*
 *Vinsamlegast farðu á notendahandbókarsíðuna á [https://mt.lv/um-is](https://mt.lv/um-is) fyrir allar uppfærðar notendahandbækur. Eða skannaðu QR kóða með farsímanum þínum.*
@@ -852,11 +847,10 @@ Produsent: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 :::warning
 Šį įrenginį reikia atnaujinti į „RouterOS v7.10“ arba naujausią versiją, kad būtų užtikrinta atitiktis vietinės valdžios nuostatoms.
 Galutiniai vartotojai yra atsakingi už vietinių šalies įstatymų laikymąsi, įskaitant veikimą legaliais dažnių kanalais galios, kabelių ir dinaminio dažnio pasirinkimo (DFS) reikalavimai. Visi „MikroTik“ radijo prietaisai turi būti profesionaliai sumontuota.
-Šis "mANTBox 2 12S" serijos trumpasis vadovas apima modelius: RB911G-2HPnD-12S.
 
 :::
 
--
+Šis "mANTBox 2 12S" trumpasis vadovas apima modelį: RB911G-2HPnD-12S.
 
 *Tai yra belaidžio tinklo įrenginys. Produkto modelio pavadinimą galite rasti dėklo etiketėje (ID).*
 *Norėdami gauti išsamesnį vartotojo vadovą, apsilankykite vartotojo vadovo puslapyje [https://mt.lv/um-lt](https://mt.lv/um-lt). Arba nuskaitykite QR kodą savo mobiliuoju telefonu.*
@@ -904,11 +898,10 @@ Gamintojas: Mikrotikls SIA, Unijas 2, Ryga, Latvija, LV1039.
 :::warning
 Šīs ierīces programmatūra ir jāatjaunina uz RouterOS v7.10 vai jaunāku versiju, lai nodrošinātu atbilstību vietējai likumdošanai.
 Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot darbību likumīgos frekvences kanālos, jaudas izvadi, kabeļu prasības un dinamiskās frekvences izvēles (DFS) prasības. Visām MikroTik radio ierīcēm jābūt profesionāli uzstādītām.
-Šī ir RB911G-2HPnD-12S (mANTBox 2 12s ) produkta īsā rokasgrāmata.
 
 :::
 
--
+Šī "mANTBox 2 12S" īsā rokasgrāmata attiecas uz modeli: RB911G-2HPnD-12S.
 
 *Šī ir bezvadu tīkla ierīce. Produkta modeļa nosaukumu varat atrast uz produkta iepakojuma (ID).*
 *Lūdzu, apmeklējiet lietotāja rokasgrāmatas lapu [https://mt.lv/um-lv](https://mt.lv/um-lv), lai iegūtu pilnīgu un atjauninātu lietotāja rokasgrāmatu. Vai arī skenējiet QR kodu ar savu mobilo tālruni.*
@@ -957,11 +950,10 @@ Ražotājs: Mikrotikls SIA, Ūnijas 2, Rīga, Latvija, LV1039.
 :::warning
 Dan l-apparat jeħtieġ li jiġi aġġornat għal RouterOS v7.10 jew l-aħħar verżjoni biex tkun assigurata l-konformità mar-regolamenti tal-awtorità lokali.
 Hija r-responsabbiltà tal-utenti finali li jsegwu r-regolamenti lokali tal-pajjiż, inkluż l-operazzjoni fil-kanali tal-frekwenza legali, tal-ħruġ qawwa, ħtiġiet ta 'kejbils, u Reklamar ta' Frekwenza Dinamika (DFS). L-apparati kollha tar-radju MikroTik għandhom ikunu installat professjonalment.
-Din is-serje "mANTBox 2 12S" Gwida ta 'malajr tkopri mudelli: RB911G-2HPnD-12S.
 
 :::
 
--
+Din il-Gwida Quick "mANTBox 2 12S" tkopri l-mudell: RB911G-2HPnD-12S.
 
 *Dan huwa Apparat tan-Netwerk Wireless. Tista 'ssib l-isem tal-mudell tal-prodott fuq it-tikketta tal-każ (ID).*
 *Jekk jogħġbok żur il-paġna manwal tal-utent fuq [https://mt.lv/um-mt](https://mt.lv/um-mt) għall-manwal aġġornat tal-utent. Jew skennja l-kodiċi QR bit-telefon ċellulari tiegħek.*
@@ -1061,11 +1053,10 @@ Fabrikant: Mikrotikls SIA, Unijas 2, Riga, Letland, LV1039.
 :::warning
 To urządzenie musi zostać zaktualizowane do wersji RouterOS v7.10 lub najnowszej wersji, aby zapewnić zgodność z przepisami władz lokalnych.
 Użytkownicy końcowi są zobowiązani do przestrzegania lokalnych przepisów krajowych, w tym działania w ramach legalnych kanałów częstotliwości wymagania dotyczące zasilania, okablowania i dynamicznego wyboru częstotliwości (DFS). Wszystkie urządzenia radiowe MikroTik muszą być profesjonalnie zainstalowany.
-Niniejsza skrócona instrukcja "mANTBox 2 12S" obejmuje modele: RB911G-2HPnD-12S.
 
 :::
 
--
+Niniejszy "mANTBox 2 12S" Krótki przewodnik obejmuje model: RB911G-2HPnD-12S.
 
 *To jest urządzenie sieci bezprzewodowej. Nazwę modelu produktu można znaleźć na etykiecie skrzynki (ID).*
 *Odwiedź stronę instrukcji użytkownika na [https://mt.lv/um-pl](https://mt.lv/um-pl), aby uzyskać pełną aktualną instrukcję obsługi. Lub zeskanuj kod QR za pomocą telefonu komórkowego.*
@@ -1114,11 +1105,10 @@ Producent: Mikrotikls SIA, Unijas 2, Riga, Łotwa, LV1039.
 :::warning
 Este dispositivo precisa ser atualizado para o RouterOS v7.10 ou a versão mais recente para garantir a conformidade com os regulamentos das autoridades locais.
 É responsabilidade do usuário final seguir as regulamentações locais do país, incluindo a operação dentro dos canais de frequência legal, saída requisitos de alimentação, cabeamento e Seleção Dinâmica de Frequência (DFS). Todos os dispositivos de rádio MikroTik devem ser instalado profissionalmente.
-Este Guia Rápido da série "mANTBox 2 12S" abrange modelos: RB911G-2HPnD-12S.
 
 :::
 
--
+Este Guia Rápido "mANTBox 2 12S" abrange o modelo: RB911G-2HPnD-12S.
 
 *Este é o dispositivo de rede sem fio. Você pode encontrar o nome do modelo do produto no rótulo da caixa (ID).*
 *Visite a página do manual do usuário em [https://mt.lv/um-pt](https://mt.lv/um-pt) para obter o manual do usuário completo e atualizado. Ou digitalize o código QR com seu telefone celular.*
@@ -1167,11 +1157,10 @@ Fabricante: Mikrotikls SIA, Unijas 2, Riga, Letônia, LV1039.
 :::warning
 Acest dispozitiv trebuie actualizat la RouterOS v7.10 sau cea mai recentă versiune pentru a asigura respectarea reglementărilor autorității locale.
 Este responsabilitatea utilizatorilor finali să urmeze reglementările locale ale țării, inclusiv operarea în cadrul canalelor de frecvență legale cerințe de alimentare, cabluri și cerințe de selecție a frecvenței dinamice (DFS). Toate dispozitivele radio MikroTik trebuie să fie instalat profesional.
-Acest Ghid rapid seria "mANTBox 2 12S" acoperă modele: RB911G-2HPnD-12S.
 
 :::
 
--
+Acest Ghid rapid "mANTBox 2 12S" acoperă modelul: RB911G-2HPnD-12S.
 
 *Acesta este dispozitivul de rețea wireless. Puteți găsi numele modelului produsului pe eticheta carcasei (ID).*
 *Vă rugăm să vizitați pagina manualului utilizatorului de pe [https://mt.lv/um-ro](https://mt.lv/um-ro) pentru manualul complet actualizat. Sau scanează codul QR cu telefonul tău mobil.*
@@ -1220,11 +1209,10 @@ Producător: Mikrotikls SIA, Unijas 2, Riga, Letonia, LV1039.
 :::warning
 Toto zariadenie musí byť aktualizované na RouterOS v7.10 alebo na najnovšiu verziu, aby sa zabezpečilo dodržiavanie predpisov miestnych úradov.
 Je na koncových užívateľoch, aby dodržiavali miestne predpisy krajiny, vrátane prevádzky v rámci legálnych frekvenčných kanálov a výstupov požiadavky na energiu, kabeláž a dynamický výber frekvencie (DFS). Všetky rádiové zariadenia MikroTik musia byť profesionálne nainštalovaný.
-Táto stručná príručka "mANTBox 2 12S" zahŕňa modely: RB911G-2HPnD-12S.
 
 :::
 
--
+Táto "mANTBox 2 12S" Stručná príručka sa týka modelu: RB911G-2HPnD-12S.
 
 *Toto je bezdrôtové sieťové zariadenie. Názov modelu produktu nájdete na štítku prípadu (ID).*
 *Úplnú aktualizovanú používateľskú príručku nájdete na stránke používateľskej príručky na adrese [https://mt.lv/um-sk](https://mt.lv/um-sk). Alebo naskenujte QR kód pomocou mobilného telefónu.*
@@ -1273,11 +1261,10 @@ Výrobca: Mikrotikls SIA, Unijas 2, Riga, Lotyšsko, LV1039.
 :::warning
 To napravo je treba nadgraditi na RouterOS v7.10 ali najnovejšo različico, da se zagotovi skladnost z lokalnimi predpisi.
 Končni uporabniki so odgovorni za sledenje lokalnim predpisom, vključno z delovanjem v legalnih frekvenčnih kanalih, za doseganje rezultatov napajanje, zahteve za kabliranje in zahteve za dinamično izbiro frekvence (DFS). Vse radijske naprave MikroTik morajo biti strokovno nameščen.
-Ta hitri vodnik serije "mANTBox 2 12S" zajema modele: RB911G-2HPnD-12S.
 
 :::
 
--
+Ta "mANTBox 2 12S" hitri vodnik zajema model: RB911G-2HPnD-12S.
 
 *To je brezžična omrežna naprava. Ime modela izdelka najdete na nalepki (ID).*
 *Za popoln posodobitev uporabniškega priročnika obiščite stran z navodili na strani [https://mt.lv/um-sl](https://mt.lv/um-sl). Ali pa skenirajte QR kodo s svojim mobilnim telefonom.*
@@ -1377,8 +1364,9 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 :::warning
 该设备需要升级到RouterOS v7.10或最新版本，以确保符合地方当局法规。
 最终用户有责任遵守当地的法规，包括在合法频道内操作，输出 电源，布线要求和动态频率选择（DFS）要求。 所有MikroTik无线电设备必须 专业安装。
-该“"mANTBox 2 12S"系列快速指南涵盖以下型号：RB911G-2HPnD-12S.
 :::
+
+本“mANTBox 2 12S”系列快速指南涵盖以下型号：RB911G-2HPnD-12S.
 
 *这是无线网络设备。* *您可以在包装箱标签（ID）上找到产品型号名称。*
 *请访问[https://mt.lv/um-zh](https://mt.lv/um-zh) 上的用户手册页面，以获取最新的用户手册。 或使用手机扫描QR码。*
@@ -1400,7 +1388,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 - 使用网络浏览器通过 *WebFig* 或 *WinBox* 工具（[https://mt.lv/winbox](https://mt.lv/winbox) ）配置您的设备；**提供多种配置方法以确保可访问性；**
 - 通过打开http://192.168.88.1 访问 *WebFig*，对于 *WinBox*，下载该工具，导航到 *Neighbors* 选项卡，然后单击 MAC 地址。用户名是 *"admin"* ，没有密码（或者，对于某些型号，请检查贴纸上的用户和无线密码）；
 - 要手动更新设备，请访问 mikrotik.com，选择您的型号，并在"Downloads"部分找到所需的软件包；
-- 将下载的包上传到*WebFig** *或* WinBox**"Files"* 菜单并重启设备；
+- 将下载的包上传到 WebFig 或 WinBox 的“Files”菜单并重启设备；
 - 将您的 RouterOS 软件更新到最新版本将确保最佳性能、稳定性和安全更新；
 - 在 *"Quick Set"* 菜单中进行以下设置： 选择您所在的国家/地区，以应用国家/地区法规设置；
 - 在左侧字段中设置您的无线网络密码；
@@ -1631,8 +1619,9 @@ Antenna Installation WARNING: It is the installer's responsibility to ensure tha
 
 ## CE Declaration of Conformity
 
-| *BG* | С настоящото Mikrotīkls SIA декларира, че този тип радиосъоръжение RB911G-2HPnD-12S е в съответствие с Директива 2014/53/ЕС. Цялостният текст на ЕС декларацията за съответствие може да се намери на следния интернет адрес: [https://mikrotik.com/products](https://mikrotik.com/products) |
+|  |  |
 | --- | --- |
+| BG | С настоящото Mikrotīkls SIA декларира, че този тип радиосъоръжение RB911G-2HPnD-12S е в съответствие с Директива 2014/53/ЕС. Цялостният текст на ЕС декларацията за съответствие може да се намери на следния интернет адрес: [https://mikrotik.com/products](https://mikrotik.com/products) |
 | CS | Tímto Mikrotīkls SIA prohlašuje, že typ rádiového zařízení RB911G-2HPnD-12S je v souladu se směrnicí 2014/53/EU. Úplné znění EU prohlášení o shodě je k dispozici na této internetové adrese: [https://mikrotik.com/products](https://mikrotik.com/products) |
 | DA | Hermed erklærer Mikrotīkls SIA, at radioudstyrstypen RB911G-2HPnD-12S er i overensstemmelse med direktiv 2014/53/EU. EU-overensstemmelseserklæringens fulde tekst kan findes på følgende internetadresse: [https://mikrotik.com/products](https://mikrotik.com/products) |
 | DE | Hiermit erklärt Mikrotīkls SIA, dass der Funkanlagentyp RB911G-2HPnD-12S der Richtlinie 2014/53/EU entspricht. Der vollständige Text der EU-Konformitätserklärung ist unter der folgenden Internetadresse verfügbar: [https://mikrotik.com/products](https://mikrotik.com/products) |
@@ -1674,7 +1663,9 @@ Antenna Installation WARNING: It is the installer's responsibility to ensure tha
     
   
 
+:::warning
 This MikroTik device meets Maximum TX power limits per ETSI regulations. For more detailed information see Declaration of Conformity above / Dieses MikroTik-Gerät erfüllt die maximalen Sendeleistungsgrenzwerte gemäß ETSI-Bestimmungen. Weitere Informationen finden Sie oben in der Konformitätserklärung. Nähere Informationen finden Sie oben in der Konformitätserklärung / Cet appareil MikroTik respecte les limites de puissance TX maximale via les réglementations ETSI. Pour plus d'informations, voir la déclaration de conformité ci-dessus / Questo dispositivo MikroTik soddisfa i limiti di potenza massima TX tramite le normative ETSI. Per informazioni più dettagliate consultare la Dichiarazione di conformità sopra / Este dispositivo MikroTik cumple con los límites máximos de potencia TX a través de las normas ETSI. Para obtener información más detallada, consulte la Declaración de conformidad anterior / Это устройство MikroTik соответствует ограничениям максимальной мощности передачи согласно правилам ETSI. Для получения более подробной информации см. Декларацию соответствия выше.
+:::
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:
 

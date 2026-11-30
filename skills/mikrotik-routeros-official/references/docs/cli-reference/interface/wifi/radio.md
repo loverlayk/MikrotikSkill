@@ -41,7 +41,7 @@
 <ArgTableRow arg="hw-type" typ="string" unset="1"></ArgTableRow>
 <ArgTableRow arg="hw-caps" typ="multi { array-id, hw-cap: enum (sniffer | qos-classifier-dscp | spectral | channel-switch | mlo | hw-protection-mode | beacon-protection | mld-station)
  }" unset="1"></ArgTableRow>
-<ArgTableRow arg="ml-group" typ="string" unset="1"></ArgTableRow>
+<ArgTableRow arg="ml-group" typ="string" unset="1">Multi-link group of the radio: radios with the same group can be links of one MLD interface.</ArgTableRow>
 <ArgTableRow arg="interface" typ="iface_enum" unset="1"></ArgTableRow>
 <ArgTableRow arg="current-country" typ="enum" unset="1"></ArgTableRow>
 <ArgTableRow arg="current-halow-regdom" typ="string" unset="1"></ArgTableRow>

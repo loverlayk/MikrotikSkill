@@ -234,12 +234,13 @@ Access list rules are processed one by one until a matching rule is found. Then 
 There are the following parameters for access list rules:
 
 - Client matching parameters:
-  - address - MAC address of the client.
+  - mac-address - MAC address of the client.
   - interface - Optional interface to compare with the interface to which client actually connects.
   - time - Time of day and days when rule matches.
   - signal-range - Range in which client signal must fit for the rule to match.
   - allow-signal-out-of-range - Option which permits client's signal to be out of the range always or for some time interval.
 - Connection parameters:
+  - authentication - `no` rejects the client.
   - ap-tx-limit - TX speed limit in direction to client.
   - client-tx-limit - TX speed limit in direction to AP (applies to RouterOS clients only).
   - private-passphrase - PSK passphrase to use for this client if some PSK authentication algorithm is used.
@@ -255,7 +256,7 @@ Operation:
 - If a remote device is matched by rule that has **authentication**=*no* value, the connection from that remote device is rejected.
 
 :::warning
-If there is no entry in the ACL about a client which connects to the AP (wireless,debug wlan2: A0:0B:BA:D7:4D:B2 not in local ACL, by default accept), then the ACL for this client is ignored during the entire connection.
+If there is no entry in the ACL about a client which connects to the AP (wireless,debug wlan2: A0:0B:BA:D7:4D:B2 not in local ACL, by default accept), then the ACL for this client is ignored during the entire connection, until the access list changes. A change of the access list checks the connected clients again.
 :::
 
 For example, if the client's signal during connection is -41 and we have an ACL rule
@@ -279,6 +280,43 @@ add authentication=no forwarding=no interface=wlan2 signal-range=-120..-56
 ```
 
 Then if the signal drops to -56, the client will be disconnected.
+
+### Allow only listed devices
+
+A client that matches no access list rule connects with the `default-authentication` setting of the interface, which is `yes` by default. To let only listed devices connect, add a rule for each device and a rule with `authentication=no` at the end of the list. A rule accepts the client unless it sets `authentication=no`.
+
+Take the MAC address of each device from the registration table while the device is connected, before you add the reject rule. Make the change from a wired connection, or list the device you work from first.
+
+```ros
+/interface/wireless/access-list
+add mac-address=02:00:00:00:30:01 comment=laptop
+add authentication=no forwarding=no comment="reject other clients"
+```
+
+When the list changes, the connected clients are checked against the new rules, and a client the rules reject is disconnected.
+
+`add` puts a new rule at the end of the list, after the reject rule. To let another device connect later, place its rule before the reject rule:
+
+```ros
+/interface/wireless/access-list
+add mac-address=02:00:00:00:20:01 comment=phone \
+    place-before=[find comment="reject other clients"]
+```
+
+Check that only the listed devices are connected. The registration table shows the comment of the accepting rule for each client:
+
+```ros
+/interface/wireless/registration-table/print
+```
+
+```text
+Columns: INTERFACE, MAC-ADDRESS, AP, SIGNAL-STRENGTH, TX-RATE, UPTIME
+#  INTERFACE  MAC-ADDRESS        AP  SIGNAL-STRENGTH  TX-RATE  UPTIME
+;;; laptop
+0  wlan2      02:00:00:00:30:01  no  -55dBm@6Mbps     6Mbps    1m19s
+;;; phone
+1  wlan1      02:00:00:00:20:01  no  -46dBm@5.5Mbps   6Mbps    22s
+```
 
 ### Properties
 

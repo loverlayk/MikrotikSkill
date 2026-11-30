@@ -37,7 +37,9 @@ New to one of these devices? Start with a task-oriented guide, then use the prop
 - [Configuring a repeater](./configuring-repeater.md)
 - [Configuring outdoor CPE-to-AP links](./configuring-outdoor-cpe-to-ap-links.md)
 - [Interworking (802.11u / Hotspot 2.0) for WiFi6](./interworking-for-wifi6.md)
-- [Centralized management with WiFi CAPsMAN](./capsman.md)
+- [Centralized management with WiFi CAPsMAN](./capsman/)
+- [First steps with the hAP be³ Media](./first-steps-hap-be3-media)
+- [Multi-Link Operation (MLO)](./multi-link-operation)
 - [Configuring EasyMesh](./configuring-easymesh)
 - [Configuring MeshPoint](./configuring-meshpoint)
 
@@ -92,6 +94,7 @@ Radio parameters (country, band, frequency, width, chains, power, etc.) use the 
 ### Converting to/from network-managed Wi-Fi
 
 To determine, what to do with a given radio, RouterOS takes the following steps:
+
 1) The `/interface/wifi` menu is checked for an existing interface configuration entry for the radio's MAC address. If found, it is applied.
 2) If no such entry is found, the `/interface/wifi/provisioning` menu is consulted for explicit provisioning instructions. If one is found, it is followed.
 3) If neither an existing static configuration, nor an explicit provisioning instruction is found, the `/interface/wifi/network` menu is consulted to see if it specifies any networks for the radio.
@@ -272,11 +275,63 @@ Flags: X - disabled
 
 Assigning a different passphrase for a specific client can be useful, if you need to provide wireless access to a client, but don't want to share your wireless password, or don't want to create a separate SSID. When the matching client connects to this network, the access list will make that client use a different password instead of using the password defined in the interface configuration. Just make sure that the specific client doesn't get matched by a more generic access list rule first.
 
-Or reject all unknown MAC addresses, can be added as an ultimate rule, at the end of the access list. - If you want to allow only specific clients on the network, make sure to also add a reject rule at the end of the access-list, as there is no implicit reject rule by default.
-
 ```ros
 /interface/wifi/access-list
 add action=accept disabled=no mac-address=22:F9:70:E5:D2:8E interface=wifi1 passphrase=StrongPassword
+```
+
+### Allow only listed devices
+
+A client that matches no access list rule connects with the settings of the interface. To let only listed devices connect, add an accept rule for each device and a reject rule at the end of the list. If the list already has rules, check them with `print` first: the first matching rule decides.
+
+Take the MAC address of each device from the registration table while the device is connected, before you add the reject rule. Make the change from a wired connection, or list the device you work from first.
+
+```ros
+/interface/wifi/access-list
+add mac-address=02:00:00:00:30:01 action=accept comment=laptop
+add action=reject comment="reject other clients"
+```
+
+When the list changes, the connected clients are checked against the new rules, and a client the rules reject is disconnected.
+
+`add` puts a new rule at the end of the list, after the reject rule. To let another device connect later, place its rule before the reject rule:
+
+```ros
+/interface/wifi/access-list
+add mac-address=02:00:00:00:20:01 action=accept comment=phone \
+    place-before=[find comment="reject other clients"]
+```
+
+Check that only the listed devices are connected. The registration table shows the comment of the accepting rule for each client, and `MATCH-COUNT` of the reject rule counts the rejected connection attempts:
+
+```ros
+/interface/wifi/registration-table/print
+```
+
+```text
+Flags: A - AUTHORIZED
+Columns: INTERFACE, SSID, MAC-ADDRESS, UPTIME, LAST-ACTIVITY, SIGNAL,
+         AUTH-TYPE
+#   INTER  SSID      MAC-ADDRESS        UPTIME  LAST-AC  SIGNAL  AUTH-TYPE
+;;; laptop
+0 A wifi1  ACL-Test  02:00:00:00:30:01  1m18s   12s10ms  -35     wpa2-psk
+;;; phone
+1 A wifi2  ACL-Test  02:00:00:00:20:01  19s     0ms      -23     wpa2-psk
+```
+
+```ros
+/interface/wifi/access-list/print
+```
+
+```text
+Columns: MAC-ADDRESS, ACTION, MATCH-COUNT
+#  MAC-ADDRESS        ACTION  MATCH-COUNT
+;;; laptop
+0  02:00:00:00:30:01  accept            1
+;;; phone
+1  02:00:00:00:20:01  accept            1
+;;; reject other clients
+2                     reject            3
 ```
 
 ## Frequency scan
@@ -429,7 +484,7 @@ Wireless peers can be manually de-authenticated (forcing re-association) by remo
 
 ## WiFi CAPsMAN
 
-CAPsMAN (Controlled Access Point system Manager) for the new WiFi menu lets you apply wireless settings to many MikroTik WiFi APs from a central controller. See the dedicated page: [WiFi CAPsMAN](./capsman.md).
+CAPsMAN (Controlled Access Point system Manager) for the new WiFi menu lets you apply wireless settings to many MikroTik WiFi APs from a central controller. See the dedicated page: [WiFi CAPsMAN](./capsman/).
 
 ## WiFi EasyMesh
 
@@ -455,7 +510,7 @@ Please note that "wifi-qcom-ac" drivers are much more resource-heavy. You will h
 
 ### Compatibility
 
-The wifi-qcom-**ac** package includes alternative drivers for IPQ4018/4019 and QCA9984 radios that make them compatible with the WiFi configuration menu. For possible wifi-qcom-ac/wifi-qcom/wireless package combinations, please see the package types section [here](../index.md).
+The wifi-qcom-**ac** package includes alternative drivers for IPQ4018/4019 and QCA9984 radios that make them compatible with the WiFi configuration menu. For possible wifi-qcom-ac/wifi-qcom/wireless package combinations, see [the package types section](../index.md).
 
 As a rule of thumb, the package is compatible with 802.11ac products, which have an ARM CPU. It is NOT compatible with any of our 802.11ac products which have a MIPS CPU.
 
@@ -589,7 +644,7 @@ Parameters relating to authentication.
 | **eap-tls-certificate** (*certificate*; default: **none**) | Name or id of a certificate in the device's certificate store to use, when the chosen EAP authentication method requires one. |
 | **eap-username** (*string*; default: **none**) | Username to use when the chosen EAP method requires one. |
 | **encryption** (*list of  ccmp, ccmp-256, gcmp, gcmp-256, tkip*; default: **ccmp**) | A list of ciphers to support for encrypting unicast traffic.  Defaults to *ccmp*.⚠️ **Caution:** Take care when configuring encryption ciphers.  All client devices MUST support the group encryption cipher used by the AP to connect, and some client devices (notably, Intel® 8260) will also fail to connect if the list of unicast ciphers includes any they don't support.  |
-| **ft** (*no \| yes*; default: **no**) | Whether to enable 802.11r fast BSS transitions (roaming).  ⚠️ **Warning:** For a client device to successfully roam between 2 APs, the APs need to be managed by the same instance of RouterOS. For information on how to centrally manage multiple APs, see [CAPsMAN](./capsman.md)  |
+| **ft** (*no \| yes*; default: **no**) | Whether to enable 802.11r fast BSS transitions (roaming).  ⚠️ **Warning:** For a client device to successfully roam between 2 APs, the APs need to be managed by the same instance of RouterOS. For information on how to centrally manage multiple APs, see [CAPsMAN](./capsman/)  |
 | **ft-mobility-domain** (*integer 0..65535*; default: **44484 (0xADC4)**) | The fast BSS transition mobility domain ID. |
 | **ft-nas-identifier** (string of *2..96 hex characters*) | Fast BSS transition PMK-R0 key holder identifier. Default: MAC address of the interface. |
 | **ft-over-ds** (*no* \| *yes*; *default: **no**) | Whether to enable fast BSS transitions over DS (distributed system). |

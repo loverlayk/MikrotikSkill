@@ -26,8 +26,8 @@
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
 <ArgTableRow arg="address" typ="macAddr"></ArgTableRow>
-<ArgTableRow arg="ssid" typ="string"></ArgTableRow>
-<ArgTableRow arg="channel" typ="string"></ArgTableRow>
+<ArgTableRow arg="ssid" typ="string">SSID (service set identifier) is a name broadcast in the beacons that identifies wireless network.</ArgTableRow>
+<ArgTableRow arg="channel" typ="string">User defined list taken from Channel names (`/caps-man/channels`)</ArgTableRow>
 <ArgTableRow arg="sig" typ="num"></ArgTableRow>
 <ArgTableRow arg="nf" typ="num"></ArgTableRow>
 <ArgTableRow arg="snr" typ="num"></ArgTableRow>

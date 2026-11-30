@@ -13,9 +13,9 @@
 </ArgTable>
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
-<ArgTableRow arg="labels" typ="object" unset="1"></ArgTableRow>
+<ArgTableRow arg="labels" typ="object" unset="1">Radios that get these settings: a radio matches when it has one of the labels. Without labels, the settings apply to all radios.</ArgTableRow>
 <ArgTableRow arg="extra-labels" typ="multi { array-id, label: string
- }" unset="1"></ArgTableRow>
+ }" unset="1">More labels for the matching radios, to use in the `labels` of networks.</ArgTableRow>
 <ArgTableRow arg="configuration.country" typ="enum" unset="1"></ArgTableRow>
 <ArgTableRow arg="configuration.chains" typ="ubit (0, 1, 2, 3, 4, 5, 6, 7)" unset="1"></ArgTableRow>
 <ArgTableRow arg="configuration.tx-chains" typ="ubit ()" unset="1"></ArgTableRow>

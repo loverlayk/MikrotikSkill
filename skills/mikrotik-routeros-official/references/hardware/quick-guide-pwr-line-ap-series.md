@@ -1,10 +1,8 @@
 # Quick Guide - PWR-LINE AP series
 
-> Models: PL7411-2nD (EU Plug), PL6411-2nD (US Plug)
+> It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements....
 
-**Models: PL7411-2nD (EU Plug), PL6411-2nD (US Plug)**
-
-![](./img/image2020-2-5_9-24-15-14.png)
+![](./img/mt_logo_arrow_v2-02-16.png)
 
 ## EN - English - Quick Guide
 
@@ -32,6 +30,7 @@ The device accepts powering directly from the 100-240 V ~50/60Hz wall socket it 
 - Plug both devices into power sockets.
 - The main device should be plugged into one of the LAN ports of a router.
 - Other devices can be placed anywhere in any sockets in the same power circuit.
+- Establish a connection using a mobile application. Alternatively, use WebFig in a web browser or the "WinBox" configuration tool at [https://mt.lv/winbox](https://mt.lv/winbox); **multiple configuration methods are available to ensure accessibility;**
 - Download the WinBox configuration tool and use the "Neighbors" tab to discover the addresses of the PWR LINE units.
 - User name: admin and there is no password by default (or, for some models, check user and wireless passwords on the sticker).
 - Make sure the device has an active Internet connection and upgrade to the latest RouterOS version.
@@ -57,59 +56,32 @@ Manufacturer: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvia, LV1039.
 ## Note
 
 English, For some models, check the user and wireless passwords on the sticker.
-
 Bulgarian, За някои модели проверете потребителската и безжичната парола на стикера.
-
 Czech, U některých modelů zkontrolujte uživatelské a bezdrátové heslo na štítku.
-
 Danish, For nogle modeller skal du kontrollere bruger- og trådløs adgangskoder på mærkaten.
-
 German, Überprüfen Sie bei einigen Modellen die Benutzer- und Wireless-Passwörter auf dem Aufkleber.
-
 Greek, Για ορισμένα μοντέλα, ελέγξτε τους κωδικούς πρόσβασης χρήστη και ασύρματης σύνδεσης στο αυτοκόλλητο.
-
 Spanish, Para algunos modelos, verifique las contraseñas de usuario e inalámbricas en la etiqueta.
-
 Estonian, Mõne mudeli puhul kontrollige kleebis olevaid kasutaja- ja traadita ühenduse paroole.
-
 Finnish, Joissakin malleissa tarkista käyttäjän ja langattoman verkon salasanat tarrasta.
-
 French, Pour certains modèles, vérifiez les mots de passe utilisateur et sans fil sur l'autocollant.
-
 Croatian, Za neke modele provjerite korisničku i bežičnu lozinku na naljepnici.
-
 Hungarian, Egyes modelleknél ellenőrizze a felhasználói és vezeték nélküli jelszavakat a matricán.
-
 Italian, Per alcuni modelli, controlla le password utente e wireless sull'adesivo.
-
 Icelandic, Athugaðu notanda- og þráðlausa lykilorðin á límmiðanum fyrir sumar gerðir.
-
 Norwegian, For noen modeller, sjekk bruker- og trådløse passord på klistremerket.
-
 Lithuanian, Kai kuriuose modeliuose patikrinkite vartotojo ir belaidžio ryšio slaptažodžius ant lipduko.
-
 Latvian, Dažiem modeļiem pārbaudiet lietotāja un bezvadu tīkla paroles uz uzlīmes.
-
 Maltese, Għal xi mudelli, iċċekkja l-utent u l-passwords mingħajr fili fuq l-istiker.
-
 Dutch, Controleer bij sommige modellen de gebruikers- en draadloze wachtwoorden op de sticker.
-
 Polish, W przypadku niektórych modeli sprawdź hasło użytkownika i hasło do sieci bezprzewodowej na naklejce.
-
 Portuguese, Para alguns modelos, verifique as senhas de usuário e sem fio no adesivo.
-
 Romanian, Pentru unele modele, verificați parolele de utilizator și wireless pe autocolant.
-
 Slovak, Pri niektorých modeloch skontrolujte používateľské a bezdrôtové heslá na nálepke.
-
 Slovenian, Pri nekaterih modelih preverite uporabniška in brezžična gesla na nalepki.
-
 Swedish, För vissa modeller, kontrollera användar- och trådlösa lösenord på klistermärket.
-
 Chinese, 对于某些型号，请检查标签上的用户密码和无线密码。
-
 Russian, Для некоторых моделей проверьте пользовательские и беспроводные пароли на наклейке.
-
 Ukrainian, Для деяких моделей перевірте пароль користувача та пароль бездротової мережі на наклейці.
 
 ## BG - Български. Бързо ръководство
@@ -118,6 +90,8 @@ Ukrainian, Для деяких моделей перевірте пароль к
 Това устройство трябва да бъде надстроено до RouterOS v7.3.1 или най-новата версия, за да се гарантира спазването на местните регулаторни разпоредби.
 Крайните потребители са отговорни за спазването на местните разпоредби, включително работата в рамките на законни честотни канали, извеждане на продукция изисквания за захранване, окабеляване и изисквания за динамичен избор на честота (DFS). Всички радиоустройства на MikroTik трябва да бъдат професионално инсталиран.
 :::
+
+Тази серия „PWR-LINE AP“ Quick Guide обхваща модели: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 
 *Това е устройство за безжична мрежа. Можете да намерите името на модела на продукта на етикета на регистъра (ID).*
 *Моля, посетете страницата с ръководството за потребителя на [https://mt.lv/um-bg](https://mt.lv/um-bg) за пълното актуализирано ръководство за употреба. Или сканирайте QR кода с мобилния си телефон.*
@@ -162,8 +136,9 @@ Ukrainian, Для деяких моделей перевірте пароль к
 :::warning
 Toto zařízení musí být upgradováno na RouterOS v7.3.1 nebo na nejnovější verzi, aby bylo zajištěno dodržování předpisů místních úřadů.
 Je odpovědností koncových uživatelů dodržovat místní předpisy, včetně provozu v rámci legálních frekvenčních kanálů, výstupů požadavky na napájení, kabeláž a dynamický výběr frekvence (DFS). Všechna rádiová zařízení MikroTik musí být profesionálně nainstalován.
-Tato stručná příručka k sérii „PWR-LINE AP“ zahrnuje modely: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 :::
+
+Tato stručná příručka k sérii „PWR-LINE AP“ zahrnuje modely: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 
 *Toto je bezdrátové síťové zařízení. Název modelu produktu najdete na štítku případu (ID).*
 *Úplnou aktuální uživatelskou příručku naleznete na stránce uživatelské příručky na adrese [https://mt.lv/um-cs](https://mt.lv/um-cs). Nebo naskenujte QR kód pomocí mobilního telefonu.*
@@ -210,6 +185,8 @@ Denne enhed skal opgraderes til RouterOS v7.3.1 eller den nyeste version for at 
 Det er slutbrugerens ansvar at følge lokale landes regler, herunder drift inden for lovlige frekvenskanaler, output strøm, kablingskrav og DFS-krav (Dynamic Frequency Selection). Alle MikroTik-radioenheder skal være professionelt installeret.
 :::
 
+Denne "PWR-LINE AP" serie hurtigvejledning dækker modeller: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
+
 *Dette er trådløs netværksenhed. Du kan finde produktmodelnavnet på sagetiketten (ID).*
 *Besøg siden med brugermanualen på [https://mt.lv/um-da](https://mt.lv/um-da) for den fulde ajourførte brugermanual. Eller skan QR-koden med din mobiltelefon.*
 *Tekniske specifikationer, brochurer og mere info om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -255,6 +232,8 @@ Dieses Gerät muss auf RouterOS v7.3.1 oder die neueste Version aktualisiert wer
 Es liegt in der Verantwortung des Endbenutzers, die örtlichen Vorschriften zu befolgen, einschließlich des Betriebs innerhalb der gesetzlichen Frequenzkanäle und der Ausgabe Anforderungen an Stromversorgung, Verkabelung und dynamische Frequenzauswahl (Dynamic Frequency Selection, DFS). Alle MikroTik Funkgeräte müssen professionell installiert.
 :::
 
+Diese "PWR-LINE AP"-Serie Kurzanleitung behandelt Modelle: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
+
 *Dies ist ein drahtloses Netzwerkgerät. Den Produktmodellnamen finden Sie auf dem Gehäuseaufkleber (ID).*
 *Bitte besuchen Sie die Seite mit dem Benutzerhandbuch unter [https://mt.lv/um-de](https://mt.lv/um-de), um das vollständige und aktuelle Benutzerhandbuch zu erhalten. Oder scannen Sie den QR-Code mit Ihrem Handy.*
 *Technische Spezifikationen, Broschüren und weitere Informationen zu Produkten finden Sie unter [https://mikrotik.com/products](https://mikrotik.com/products).*
@@ -298,8 +277,9 @@ Hersteller: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 :::warning
 Αυτή η συσκευή πρέπει να αναβαθμιστεί στο RouterOS v7.3.1 ή την τελευταία έκδοση για να διασφαλιστεί η συμμόρφωση με τους κανονισμούς της τοπικής αυτοδιοίκησης.
 Είναι ευθύνη των τελικών χρηστών να ακολουθούν τους τοπικούς κανονισμούς των χωρών, συμπεριλαμβανομένης της λειτουργίας εντός των νόμιμων καναλιών συχνότητας, της παραγωγής ισχύ, απαιτήσεις καλωδίωσης και απαιτήσεις δυναμικής επιλογής συχνότητας (DFS). Όλες οι ασύρματες συσκευές MikroTik πρέπει να είναι επαγγελματικά εγκατεστημένο.
-Αυτός ο γρήγορος οδηγός σειράς "PWR-LINE AP" καλύπτει μοντέλα: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 :::
+
+Αυτός ο γρήγορος οδηγός σειράς "PWR-LINE AP" καλύπτει μοντέλα: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 
 *Αυτή είναι η ασύρματη συσκευή δικτύου. Μπορείτε να βρείτε το όνομα του μοντέλου προϊόντος στην ετικέτα της θήκης (ID).*
 *Επισκεφτείτε τη σελίδα του εγχειριδίου χρήστη στο [https://mt.lv/um-el](https://mt.lv/um-el) για το πλήρες ενημερωμένο εγχειρίδιο χρήσης. Ή να σαρώσετε τον κωδικό QR με το κινητό σας τηλέφωνο.*
@@ -345,6 +325,8 @@ Hersteller: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 Este dispositivo debe actualizarse a RouterOS v7.3.1 o la última versión para garantizar el cumplimiento de las regulaciones de las autoridades locales.
 Es responsabilidad del usuario final seguir las regulaciones locales del país, incluida la operación dentro de los canales legales de frecuencia, salida alimentación, requisitos de cableado y requisitos de selección de frecuencia dinámica (DFS). Todos los dispositivos de radio MikroTik deben ser instalado profesionalmente
 :::
+
+Esta serie de guías rápidas "PWR-LINE AP" cubre los modelos: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 
 *Este es un dispositivo de red inalámbrica. Puede encontrar el nombre del modelo del producto en la etiqueta del caso (ID).*
 *Visite la página del manual del usuario en [https://mt.lv/um-es](https://mt.lv/um-es) para obtener el manual del usuario actualizado. O escanee el código QR con su teléfono móvil.*
@@ -407,8 +389,9 @@ Por favor contacte a su distribuidor local para preguntas regionales específica
 :::warning
 Kohaliku omavalitsuse eeskirjade järgimise tagamiseks tuleb see seade uuendada versioonile RouterOS v7.3.1 või uusimale versioonile.
 Lõppkasutajate kohustus on järgida kohaliku riigi seadusi, sealhulgas toimimist seaduslikes sageduskanalites, väljund võimsus, kaabeldusnõuded ja dünaamilise sageduse valiku (DFS) nõuded. Kõik MikroTiku raadioseadmed peavad olema professionaalselt paigaldatud.
-See "PWR-LINE AP" seeria kiirjuhend hõlmab mudeleid: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 :::
+
+See "PWR-LINE AP" seeria kiirjuhend hõlmab mudeleid: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 
 *See on traadita võrguseade. Toote mudeli nime leiate kohvri sildilt (ID).*
 *Täieliku ja värske kasutusjuhendi saamiseks külastage kasutusjuhendit lehel [https://mt.lv/um-et](https://mt.lv/um-et). Või skannige oma mobiiltelefoniga QR-koodi.*
@@ -453,8 +436,9 @@ Tootja: Mikrotikls SIA, Brivibas gatve 214i Riia, Läti, LV1039.
 :::warning
 Tämä laite on päivitettävä RouterOS v7.3.1 -versioon tai uusimpaan versioon, jotta varmistetaan paikallisviranomaisten määräysten noudattaminen.
 Loppukäyttäjien vastuulla on noudattaa paikallisia maalakeja, mukaan lukien toiminta laillisilla taajuuskanavilla, lähtö teho, kaapelointivaatimukset ja dynaamisen taajuuden valinnan (DFS) vaatimukset. Kaikkien MikroTik-radiolaitteiden on oltava ammattimaisesti asennettu.
-Tämä "PWR-LINE AP" -sarjan pikaopas kattaa mallit: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 :::
+
+Tämä "PWR-LINE AP" -sarjan pikaopas kattaa mallit: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 
 *Tämä on langaton verkkolaite. Tuotemallin nimi löytyy kotelon etiketistä (ID).*
 *Katso täydelliset ja ajantasaiset käyttöohjeet sivulta [https://mt.lv/um-fi](https://mt.lv/um-fi). Tai skannaa QR-koodi matkapuhelimellasi.*
@@ -501,6 +485,8 @@ Cet appareil doit être mis à niveau vers RouterOS v7.3.1 ou la dernière versi
 Il est de la responsabilité des utilisateurs finaux de suivre les réglementations locales du pays, y compris le fonctionnement dans les canaux de fréquence légaux, la sortie les exigences d'alimentation, de câblage et de sélection dynamique de fréquence (DFS). Tous les appareils radio MikroTik doivent être installé professionnellement.
 :::
 
+Cette série de guides rapides "PWR-LINE AP" couvre les modèles : PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
+
 *Il s'agit d'un périphérique réseau sans fil. Vous pouvez trouver le nom du modèle du produit sur l'étiquette du boîtier (ID).*
 *Veuillez visiter la page du manuel d'utilisation sur [https://mt.lv/um-fr](https://mt.lv/um-fr) pour le manuel d'utilisation complet et à jour. Ou scannez le code QR avec votre téléphone portable.*
 *Spécifications techniques, brochures et plus d'informations sur les produits sur [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -544,8 +530,9 @@ Fabricant: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettonie, LV1039.
 :::warning
 Ovaj je uređaj potrebno nadograditi na RouterOS v7.3.1 ili najnoviju verziju kako bi se osigurala sukladnost s lokalnim propisima.
 Odgovornost krajnjih korisnika je da slijede lokalne propise, uključujući rad unutar legalnih frekvencijskih kanala zahtjevi za napajanje, kabliranje i zahtjevi za dinamički odabir frekvencije (DFS). Svi MikroTik radijski uređaji moraju biti profesionalno instaliran.
-Ovaj kratki vodič iz serije "PWR-LINE AP" obuhvaća modele: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 :::
+
+Ovaj kratki vodič iz serije "PWR-LINE AP" obuhvaća modele: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 
 *Ovo je bežični mrežni uređaj. Naziv modela proizvoda možete pronaći na naljepnici kućišta (ID).*
 *Molimo posjetite stranicu s priručnikom na [https://mt.lv/um-hr](https://mt.lv/um-hr) za cjeloviti ažurirani korisnički priručnik. Ili skenirajte QR kod sa svojim mobilnim telefonom.*
@@ -590,8 +577,9 @@ Proizvođač: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvija, LV1039.
 :::warning
 Ezt az eszközt frissíteni kell a RouterOS v7.3.1-ra vagy a legújabb verzióra, hogy biztosítsák a helyi hatóságok előírásainak való megfelelést.
 A végfelhasználók felelőssége a helyi országos előírások betartása, ideértve a törvényes frekvenciacsatornákon keresztüli működést is teljesítményre, kábelezésre és dinamikus frekvenciaválasztásra (DFS) vonatkozó követelmények. Az összes MikroTik rádiókészüléknek lennie kell szakszerűen telepítve.
-Ez a "PWR-LINE AP" sorozat Gyors útmutatója a következő modellekre terjed ki: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 :::
+
+Ez a "PWR-LINE AP" sorozat Gyors útmutatója a következő modellekre terjed ki: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 
 *Ez a vezeték nélküli hálózati eszköz. A terméktípus nevét a tok címkéjén (ID) találhatja meg.*
 *Kérjük, keresse fel a használati útmutatót a [https://mt.lv/um-hu](https://mt.lv/um-hu) oldalon a teljes, legfrissebb használati útmutatóért. Vagy beolvashatja a QR-kódot mobiltelefonjával.*
@@ -638,6 +626,8 @@ Questo dispositivo deve essere aggiornato a RouterOS v7.3.1 o alla versione più
 È responsabilità dell'utente finale seguire le normative locali locali, incluso il funzionamento nei canali di frequenza legali, in uscita requisiti di alimentazione, cablaggio e selezione della frequenza dinamica (DFS). Tutti i dispositivi radio MikroTik devono essere installato professionalmente.
 :::
 
+Questa serie di guide rapide "PWR-LINE AP" copre i modelli: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
+
 *Questo è un dispositivo di rete wireless. È possibile trovare il nome del modello del prodotto sull'etichetta della custodia (ID).*
 *Visitare la pagina del manuale dell'utente su [https://mt.lv/um-it](https://mt.lv/um-it) per il manuale utente completamente aggiornato. Oppure scansiona il codice QR con il tuo cellulare.*
 *Specifiche tecniche, brochure e maggiori informazioni sui prodotti su [https://mikrotik.com/products](https://mikrotik.com/products).*
@@ -681,8 +671,9 @@ Produttore: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettonia, LV1039.
 :::warning
 Það þarf að uppfæra þetta tæki í RouterOS v7.3.1 eða nýjustu útgáfuna til að tryggja samræmi við reglugerðir sveitarfélaga.
 Það er ábyrgð notendanna að fylgja reglugerðum á staðnum, þar með talið rekstri innan löglegra tíðnisviða, framleiðsla afl, kaðall kröfur og Dynamic Frequency Val (DFS) kröfur. Öll MikroTik útvarpstæki verða að vera faglega sett upp.
-Þessi „PWR-LINE AP“ röð leiðarvísir nær yfir gerðir: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 :::
+
+Þessi „PWR-LINE AP“ röð leiðarvísir nær yfir gerðir: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 
 *Þetta er þráðlaust net tæki. Þú getur fundið heiti vörulíkansins á merkimiðanum (ID).*
 *Vinsamlegast farðu á notendahandbókarsíðuna á [https://mt.lv/um-is](https://mt.lv/um-is) fyrir allar uppfærðar notendahandbækur. Eða skannaðu QR kóða með farsímanum þínum.*
@@ -729,6 +720,8 @@ Denne enheten må oppgraderes til RouterOS v7.3.1 eller den nyeste versjonen for
 Det er sluttbrukernes ansvar å følge lokale lands forskrifter, inkludert drift innen lovlige frekvenskanaler, output strøm, kabling og krav til dynamisk frekvensvalg (DFS). Alle MikroTik-radioenheter må være profesjonelt installert.
 :::
 
+Denne "PWR-LINE AP" hurtigveiledningsserien dekker modellene: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
+
 *Dette er trådløs nettverksenhet. Du kan finne produktmodellnavnet på etiketten (ID).*
 *Vennligst besøk bruksanvisningen på [https://mt.lv/um-no](https://mt.lv/um-no) for den fulle oppdaterte bruksanvisningen. Eller skann QR-koden med mobiltelefonen din.*
 *Tekniske spesifikasjoner, brosjyrer og mer info om produkter på [https://mikrotik.com/products](https://mikrotik.com/products).*
@@ -772,8 +765,9 @@ Produsent: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvia, LV1039.
 :::warning
 Šį įrenginį reikia atnaujinti į „RouterOS v7.3.1“ arba naujausią versiją, kad būtų užtikrinta atitiktis vietinės valdžios nuostatoms.
 Galutiniai vartotojai yra atsakingi už vietinių šalies įstatymų laikymąsi, įskaitant veikimą legaliais dažnių kanalais galios, kabelių ir dinaminio dažnio pasirinkimo (DFS) reikalavimai. Visi „MikroTik“ radijo prietaisai turi būti profesionaliai sumontuota.
-Šis „PWR-LINE AP“ serijos trumpasis vadovas apima modelius: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 :::
+
+Šis „PWR-LINE AP“ serijos trumpasis vadovas apima modelius: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 
 *Tai yra belaidžio tinklo įrenginys. Produkto modelio pavadinimą galite rasti dėklo etiketėje (ID).*
 *Norėdami gauti išsamesnį vartotojo vadovą, apsilankykite vartotojo vadovo puslapyje [https://mt.lv/um-lt](https://mt.lv/um-lt). Arba nuskaitykite QR kodą savo mobiliuoju telefonu.*
@@ -818,8 +812,9 @@ Gamintojas: Mikrotikls SIA, Brivibas gatve 214i Ryga, Latvija, LV1039.
 :::warning
 Šīs ierīces programmatūra ir jāatjaunina uz RouterOS v7.3.1 vai jaunāku versiju, lai nodrošinātu atbilstību vietējās varas noteikumiem.
 Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot darbību likumīgos frekvences kanālos, jaudas izvadi, kabeļu prasības un dinamiskās frekvences izvēles (DFS) prasības. Visām MikroTik radio ierīcēm jābūt profesionāli uzstādītām.
-Šī "PWR-LINE AP" sērijas ātrā rokasgrāmata attiecas uz modeļiem: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 :::
+
+Šī "PWR-LINE AP" sērijas ātrā rokasgrāmata attiecas uz modeļiem: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 
 *Šī ir bezvadu tīkla ierīce. Produkta modeļa nosaukumu varat atrast uz produkta iepakojuma (ID).*
 *Lūdzu, apmeklējiet lietotāja rokasgrāmatas lapu [https://mt.lv/um-lv](https://mt.lv/um-lv), lai iegūtu pilnīgu un atjauninātu lietotāja rokasgrāmatu. Vai arī skenējiet QR kodu ar savu mobilo tālruni.*
@@ -866,6 +861,8 @@ Dan l-apparat jeħtieġ li jiġi aġġornat għal RouterOS v7.3.1 jew l-aħħar 
 Hija r-responsabbiltà tal-utenti finali li jsegwu r-regolamenti lokali tal-pajjiż, inkluż l-operazzjoni fil-kanali tal-frekwenza legali, tal-ħruġ qawwa, ħtiġiet ta 'kejbils, u Reklamar ta' Frekwenza Dinamika (DFS). L-apparati kollha tar-radju MikroTik għandhom ikunu installat professjonalment.
 :::
 
+Din is-serje "PWR-LINE AP" Gwida Quick tkopri mudelli: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
+
 *Dan huwa Apparat tan-Netwerk Wireless. Tista 'ssib l-isem tal-mudell tal-prodott fuq it-tikketta tal-każ (ID).*
 *Jekk jogħġbok żur il-paġna manwal tal-utent fuq [https://mt.lv/um-mt](https://mt.lv/um-mt) għall-manwal aġġornat tal-utent. Jew skennja l-kodiċi QR bit-telefon ċellulari tiegħek.*
 *Speċifikazzjonijiet tekniċi, fuljetti u aktar tagħrif dwar il-prodotti fuq [https://mikrotik.com/products](https://mikrotik.com/products).*
@@ -911,6 +908,8 @@ Dit apparaat moet worden geüpgraded naar RouterOS v7.3.1 of de nieuwste versie 
 Het is de verantwoordelijkheid van de eindgebruiker om de lokale landelijke voorschriften, inclusief werking binnen wettelijke frequentiekanalen, te volgen vermogen, bekabelingseisen en Dynamic Frequency Selection (DFS) -vereisten. Alle MikroTik-radioapparatuur moet zijn professioneel geïnstalleerd.
 :::
 
+Deze "PWR-LINE AP" serie snelgidsen behandelt modellen: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
+
 *Dit is een draadloos netwerkapparaat. U kunt de naam van het productmodel vinden op het etiket van de behuizing (ID).*
 *Ga naar de gebruikerspagina op [https://mt.lv/um-nl](https://mt.lv/um-nl) voor de volledige bijgewerkte gebruikershandleiding. Of scan de QR-code met uw mobiele telefoon.*
 *Technische specificaties, brochures en meer informatie over producten op [https://mikrotik.com/products](https://mikrotik.com/products).*
@@ -954,8 +953,9 @@ Fabrikant: Mikrotikls SIA, Brivibas gatve 214i Riga, Letland, LV1039.
 :::warning
 To urządzenie musi zostać zaktualizowane do wersji RouterOS v7.3.1 lub najnowszej wersji, aby zapewnić zgodność z przepisami władz lokalnych.
 Użytkownicy końcowi są zobowiązani do przestrzegania lokalnych przepisów krajowych, w tym działania w ramach legalnych kanałów częstotliwości wymagania dotyczące zasilania, okablowania i dynamicznego wyboru częstotliwości (DFS). Wszystkie urządzenia radiowe MikroTik muszą być profesjonalnie zainstalowany.
-Niniejsza skrócona instrukcja serii „PWR-LINE AP” obejmuje modele: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 :::
+
+Niniejsza skrócona instrukcja serii „PWR-LINE AP” obejmuje modele: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 
 *To jest urządzenie sieci bezprzewodowej. Nazwę modelu produktu można znaleźć na etykiecie skrzynki (ID).*
 *Odwiedź stronę instrukcji użytkownika na [https://mt.lv/um-pl](https://mt.lv/um-pl), aby uzyskać pełną aktualną instrukcję obsługi. Lub zeskanuj kod QR za pomocą telefonu komórkowego.*
@@ -1000,8 +1000,9 @@ Producent: Mikrotikls SIA, Brivibas gatve 214i Riga, Łotwa, LV1039.
 :::warning
 Este dispositivo precisa ser atualizado para o RouterOS v7.3.1 ou a versão mais recente para garantir a conformidade com os regulamentos das autoridades locais.
 É responsabilidade do usuário final seguir as regulamentações locais do país, incluindo a operação dentro dos canais de frequência legal, saída requisitos de alimentação, cabeamento e Seleção Dinâmica de Frequência (DFS). Todos os dispositivos de rádio MikroTik devem ser instalado profissionalmente.
-Este Guia Rápido da série "PWR-LINE AP" cobre os modelos: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 :::
+
+Este Guia Rápido da série "PWR-LINE AP" cobre os modelos: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 
 *Este é o dispositivo de rede sem fio. Você pode encontrar o nome do modelo do produto no rótulo da caixa (ID).*
 *Visite a página do manual do usuário em [https://mt.lv/um-pt](https://mt.lv/um-pt) para obter o manual do usuário completo e atualizado. Ou digitalize o código QR com seu telefone celular.*
@@ -1046,8 +1047,9 @@ Fabricante: Mikrotikls SIA, Brivibas gatve 214i Riga, Letônia, LV1039.
 :::warning
 Acest dispozitiv trebuie actualizat la RouterOS v7.3.1 sau cea mai recentă versiune pentru a asigura respectarea reglementărilor autorității locale.
 Este responsabilitatea utilizatorilor finali să urmeze reglementările locale ale țării, inclusiv operarea în cadrul canalelor de frecvență legale cerințe de alimentare, cabluri și cerințe de selecție a frecvenței dinamice (DFS). Toate dispozitivele radio MikroTik trebuie să fie instalat profesional.
-Acest ghid rapid din seria "PWR-LINE AP" acoperă modelele: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 :::
+
+Acest ghid rapid din seria "PWR-LINE AP" acoperă modelele: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 
 *Acesta este dispozitivul de rețea wireless. Puteți găsi numele modelului produsului pe eticheta carcasei (ID).*
 *Vă rugăm să vizitați pagina manualului utilizatorului de pe [https://mt.lv/um-ro](https://mt.lv/um-ro) pentru manualul complet actualizat. Sau scanează codul QR cu telefonul tău mobil.*
@@ -1092,8 +1094,9 @@ Producător: Mikrotikls SIA, Brivibas gatve 214i Riga, Letonia, LV1039.
 :::warning
 Toto zariadenie musí byť aktualizované na RouterOS v7.3.1 alebo na najnovšiu verziu, aby sa zabezpečilo dodržiavanie predpisov miestnych úradov.
 Je na koncových užívateľoch, aby dodržiavali miestne predpisy krajiny, vrátane prevádzky v rámci legálnych frekvenčných kanálov a výstupov požiadavky na energiu, kabeláž a dynamický výber frekvencie (DFS). Všetky rádiové zariadenia MikroTik musia byť profesionálne nainštalovaný.
-Táto rýchla príručka série „PWR-LINE AP“ sa týka modelov: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 :::
+
+Táto rýchla príručka série „PWR-LINE AP“ sa týka modelov: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 
 *Toto je bezdrôtové sieťové zariadenie. Názov modelu produktu nájdete na štítku prípadu (ID).*
 *Úplnú aktualizovanú používateľskú príručku nájdete na stránke používateľskej príručky na adrese [https://mt.lv/um-sk](https://mt.lv/um-sk). Alebo naskenujte QR kód pomocou mobilného telefónu.*
@@ -1138,8 +1141,9 @@ Výrobca: Mikrotikls SIA, Brivibas gatve 214i Riga, Lotyšsko, LV1039.
 :::warning
 To napravo je treba nadgraditi na RouterOS v7.3.1 ali najnovejšo različico, da se zagotovi skladnost z lokalnimi predpisi.
 Končni uporabniki so odgovorni za sledenje lokalnim predpisom, vključno z delovanjem v legalnih frekvenčnih kanalih, za doseganje rezultatov napajanje, zahteve za kabliranje in zahteve za dinamično izbiro frekvence (DFS). Vse radijske naprave MikroTik morajo biti strokovno nameščen.
-Ta hitri vodnik iz serije "PWR-LINE AP" zajema modele: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 :::
+
+Ta hitri vodnik iz serije "PWR-LINE AP" zajema modele: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 
 *To je brezžična omrežna naprava. Ime modela izdelka najdete na nalepki (ID).*
 *Za popoln posodobitev uporabniškega priročnika obiščite stran z navodili na strani [https://mt.lv/um-sl](https://mt.lv/um-sl). Ali pa skenirajte QR kodo s svojim mobilnim telefonom.*
@@ -1186,6 +1190,8 @@ Den här enheten måste uppgraderas till RouterOS v7.3.1 eller den senaste versi
 Det är slutanvändarnas ansvar att följa lokala landsregler, inklusive drift inom lagliga frekvenskanaler, output kraft, kablingskrav och DFS-krav (Dynamic Frequency Selection). Alla MikroTik-radioenheter måste vara professionellt installerat.
 :::
 
+Den här "PWR-LINE AP" snabbguideserien täcker modellerna: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
+
 *Det här är trådlöst nätverksenhet. Du hittar produktmodellnamnet på etiketten (ID).*
 *Besök användarmanualsidan på [https://mt.lv/um-sv](https://mt.lv/um-sv) för en fullständig uppdaterad användarmanual. Eller skanna QR-koden med din mobiltelefon.*
 *Tekniska specifikationer, broschyrer och mer information om produkter på [https://mikrotik.com/products](https://mikrotik.com/products).*
@@ -1229,8 +1235,9 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 :::warning
 该设备需要升级到RouterOS v7.3.1或最新版本，以确保符合地方当局法规。
 最终用户有责任遵守当地的法规，包括在合法频道内操作，输出 电源，布线要求和动态频率选择（DFS）要求。 所有MikroTik无线电设备必须 专业安装。
-此“ PWR-LINE AP”系列快速指南涵盖了以下型号： PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 :::
+
+此“ PWR-LINE AP”系列快速指南涵盖了以下型号： PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 
 *这是无线网络设备。* *您可以在包装箱标签（ID）上找到产品型号名称。*
 *请访问[https://mt.lv/um-zh](https://mt.lv/um-zh) 上的用户手册页面，以获取最新的用户手册。 或使用手机扫描QR码。*
@@ -1276,6 +1283,8 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 Это устройство должно быть обновлено до RouterOS v7.3.1 или до последней версии, чтобы обеспечить соответствие требованиям местных органов власти.
 Конечные пользователи несут ответственность за соблюдение местных нормативов, в том числе за работу в пределах допустимых частотных каналов, вывод требования к питанию, кабелям и динамическому выбору частоты (DFS). Все радиоустройства MikroTik должны быть профессионально установлены.
 :::
+
+Эта серия кратких руководств "PWR-LINE AP" охватывает модели: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 
 *Это беспроводное сетевое устройство. Вы можете найти название модели продукта на ярлыке кейса (ID).*
 *Пожалуйста, посетите страницу руководства пользователя на [https://mt.lv/um-ru](https://mt.lv/um-ru), чтобы ознакомиться с полным актуальным руководством пользователя. Или отсканируйте QR-код с помощью мобильного телефона.*
@@ -1382,8 +1391,9 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 :::warning
 Цей пристрій потрібно оновити до RouterOS v7.3.1 або останньої версії, щоб забезпечити відповідність місцевим нормам влади!
 Кінцеві користувачі несуть відповідальність за дотримання місцевих правил, включаючи функціонування в межах законних частотних каналів, вихідну потужність, вимоги до кабелів та вимоги щодо вибору динамічної частоти (DFS). Усі радіопристрої MikroTik повинні бути професійно встановлені.
-Цей короткий посібник серії "PWR-LINE AP" охоплює моделі: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 :::
+
+Цей короткий посібник серії "PWR-LINE AP" охоплює моделі: PL7411-2nD (EU Plug), PL6411-2nD (US Plug).
 
 *Це пристрій бездротової мережі. Ви можете знайти назву моделі продукту на етикетці корпусу (ID).*
 *Будь ласка, відвідайте сторінку посібника користувача на [https://mt.lv/um-ua](https://mt.lv/um-ua) для повної оновленої посібника користувача. Або скануйте QR-код за допомогою мобільного телефону.*
@@ -1498,7 +1508,9 @@ CAN ICES-003 (B) / NMB-003 (B)
     
   
 
+:::warning
 This MikroTik device meets Maximum transmit power limits per ETSI regulations. For more detailed information see Declaration of Conformity above / Dieses MikroTik-Gerät erfüllt die maximalen Sendeleistung Grenzwerte gemäß ETSI-Vorschriften. Weitere Informationen finden Sie oben in der Konformitätserklärung / Cet appareil MikroTik respecte les limites de puissance de transmission maximale conformément aux réglementations ETSI. Pour plus d'informations, voir la déclaration de conformité ci-dessus / Questo dispositivo MikroTik è conforme ai limiti di potenza massima di trasmissione in conformità con le normative ETSI. Per ulteriori informazioni, consultare la dichiarazione di conformità sopra / Este dispositivo MikroTik cumple con los valores límite de potencia máxima de transmisión de acuerdo con la normativa ETSI. Para obtener información más detallada, consulte la Declaración de conformidad anterior / Это устройство MikroTik соответствует предельным значениям максимальной мощности передачи в соответствии с правилами ETSI. Для получения более подробной информации см. Декларацию соответствия выше.
+:::
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:
 

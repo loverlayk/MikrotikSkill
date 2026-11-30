@@ -1,12 +1,12 @@
 # NetFlow analysis with Elasticsearch
 
-> This guide explains how to set up NetFlow analysis with Elasticsearch on MikroTik RouterOS by configuring data collection from RouterOS devices to an Elasticsearch server, including Kibana integration and Fleet...
+> How to set up NetFlow analysis with Elasticsearch on MikroTik RouterOS by configuring data collection from RouterOS devices to an Elasticsearch server, including Kibana integration and Fleet Server deployment for...
 
 # NetFlow analysis with Elasticsearch
 
-Elasticsearch is a popular NoSQL database that can be used to store a wide range of data, including NetFlow logs. Alongside Kibana you can create a powerful tool to analyze NetFlow data from your RouterOS devices. This guide will rely on Elasticsearch integrations and for it to work you need to have a working Elasticsearch setup. This guide will not cover setup instructions for Elasticsearch and Kibana, but will cover the relevant steps to set up NetFlow log collection and analysis.
+Elasticsearch is a popular NoSQL database that can be used to store a wide range of data, including NetFlow logs. Alongside Kibana you can create a powerful tool to analyze NetFlow data from your RouterOS devices. The steps rely on Elasticsearch integrations and for it to work you need to have a working Elasticsearch setup. The steps below do not cover setup instructions for Elasticsearch and Kibana, but will cover the relevant steps to set up NetFlow log collection and analysis.
 
-There are many possible configurations that can be made with Elasticsearch, but for the sake of this guide we will use the following principle:
+Elasticsearch allows many configurations. The steps below use this one:
 
 - A RouterOS (10.0.0.1) device sends out NetFlow data to a server (10.0.0.2) running [NetFlow integration](https://www.elastic.co/docs/current/integrations/netflow).
 - The server (10.0.0.2) running NetFlow integration ingests NetFlow data, processes the data and sends it to a [Fleet Server](https://www.elastic.co/guide/en/fleet/current/fleet-server.html) (10.0.0.3).
@@ -22,7 +22,7 @@ graph LR
 ```
 
 :::info
-This guide will not use [Logstash](https://www.elastic.co/logstash) as a part of analyzing NetFlow data; it has been replaced by a Fleet Server.
+The steps below do not use [Logstash](https://www.elastic.co/logstash) as a part of analyzing NetFlow data; it has been replaced by a Fleet Server.
 
 **Important:** It is possible to install Elasticsearch, Kibana, Fleet Server and NetFlow Records integration on the same device.
 :::
@@ -82,7 +82,7 @@ Some steps might change over time, refer to Elastic's manual to find the most up
    add interface=VLAN3000 list=NetFlow_interfaces
    ```
 
-2. Configure [Traffic-flow](./index.md) to send NetFlow data to your Elastic Agent (10.0.0.2).  
+2. Configure [Traffic-flow](./) to send NetFlow data to your Elastic Agent (10.0.0.2).
 
    ```routeros
    /ip/traffic-flow

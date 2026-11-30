@@ -1,8 +1,6 @@
 # Quick Guide - SXT LTE6 kit-US
 
-> Models: SXTR&EP06-A (SXT LTE6 kit-US)
-
-**Models: SXTR&EP06-A (SXT LTE6 kit-US)**
+> It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements....
 
 ![](./img/mt_logo_arrow_v2-02-101.png)
 
@@ -29,15 +27,15 @@ This device accepts input of 24 V DC, 1.2 A power adapter connected to PoE, whic
 **First steps:**
 
 - Open the Ethernet port door;
-- Insert the Micro SIM card into the slot, with the chip facing Down;
+- Insert a SIM card into the slot as indicated on the device;
 - Connect the device to the included PoE injector with an Ethernet cable to the data+power end;
 - Connect the data end of the PoE injector to the computer;
 - Connect the power adapter to the PoE injector;
-- Configure your device using a web browser through *WebFig* or the *Winbox* tool at [https://mt.lv/winbox](https://mt.lv/winbox);
-- Access *WebFig* by opening http://192.168.188.1, and for *Winbox*, download the tool, navigate to the *Neighbors* tab, and click on the MAC address. The username is *"admin"* with no password (or, for some models, check user and wireless passwords on the sticker);
+- Configure your device using a web browser through *WebFig* or the *WinBox* tool at [https://mt.lv/winbox](https://mt.lv/winbox); **multiple configuration methods are available to ensure accessibility.**
+- Access *WebFig* by opening http://192.168.188.1, and for *WinBox*, download the tool, navigate to the *Neighbors* tab, and click on the MAC address. The username is *"admin"* with no password (or, for some models, check user and wireless passwords on the sticker);
 - Click the "Check for updates" button and update RouterOS to the latest version. Must have a valid SIM card inserted and active Internet connection;
-- For a manual update of the device, visit the products page at [https://mikrotik.com/products](https://mikrotik.com/products) to find your product. The required packages are accessible under the "Support&Downloads" menu;
-- Upload downloaded packages to the WebFig or Winbox "Files" menu and reboot the device;
+- For a manual update of the device, visit mikrotik.com, select your model, and locate the required packages in the "Downloads" section;
+- Upload downloaded packages to the WebFig or WinBox "Files" menu and reboot the device;
 - By upgrading your RouterOS software to the latest version, you can ensure optimal performance, stability, and security updates;
 - Set up your router password.
 
@@ -61,6 +59,8 @@ Manufacturer: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
 Крайните потребители са отговорни да спазват местните разпоредби, включително работа в рамките на законни честотни канали, изходна мощност, изисквания за окабеляване и изисквания за динамичен избор на честота (DFS). Всички радиоустройства MikroTik трябва да бъдат инсталирани съгласно инструкциите.
 :::
 
+Тази серия „SXTR kit“ Quick Guide обхваща модели: SXTR&EP06-A (SXT LTE6 kit-US).
+
 *Това е устройство за безжична мрежа. Можете да намерите името на модела на продукта на етикета на регистъра (ID).*
 *Моля, посетете страницата с ръководството за потребителя на [https://mt.lv/um-bg](https://mt.lv/um-bg) за пълното актуализирано ръководство за употреба. Или сканирайте QR кода с мобилния си телефон.*
 *Технически спецификации, брошури и повече информация за продуктите на [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -74,15 +74,15 @@ Manufacturer: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
 **Първи стъпки:**
 
 - Отворете вратата на Ethernet порта;
-- Поставете Micro SIM картата в слота, с чипа надолу;
+- Поставете SIM картата в слота, както е указано на устройството;
 - Свържете устройството към включения PoE инжектор с Ethernet кабел към края data+power;
 - Свържете края за данни на PoE инжектора към компютъра;
 - Свържете захранващия адаптер към PoE инжектора;
-- Конфигурирайте вашето устройство с помощта на уеб браузър чрез *WebFig* или инструмента *Winbox* на [https://mt.lv/winbox](https://mt.lv/winbox);
-- Достъп до *WebFig,* като отворите http://192.168.188.1, а за *Winbox* изтеглете инструмента, отидете до раздела *Neighbors* и щракнете върху MAC адреса. Потребителското име е *"admin"* без парола (или, за някои модели, проверете потребителските и безжичните пароли на стикера);
+- Конфигурирайте вашето устройство с помощта на уеб браузър чрез *WebFig* или инструмента *WinBox* на [https://mt.lv/winbox](https://mt.lv/winbox); **налични са множество методи за конфигуриране, за да се осигури достъпност;**
+- Достъп до *WebFig,* като отворите http://192.168.188.1, а за *WinBox* изтеглете инструмента, отидете до раздела *Neighbors* и щракнете върху MAC адреса. Потребителското име е *"admin"* без парола (или, за някои модели, проверете потребителските и безжичните пароли на стикера);
 - Натиснете бутона "Check for updates" и актуализирайте RouterOS до последната версия. Трябва да имате вкарана валидна SIM карта и активна интернет връзка;
-- За ръчно актуализиране, посетете страницата с продукти на [https://mikrotik.com/products](https://mikrotik.com/products), за да намерите вашия продукт. Необходимите пакети са достъпни в менюто "Support&Downloads";
-- Качете изтеглените пакети в менюто "Files" на WebFig или Winbox и рестартирайте устройството;
+- За ръчно обновяване на устройството посетете mikrotik.com, изберете модела си и намерете необходимите пакети в секцията "Downloads";
+- Качете изтеглените пакети в менюто "Files" на WebFig или WinBox и рестартирайте устройството;
 - Чрез актуализиране на софтуера на вашия RouterOS до последната версия, можете да гарантирате оптимална производителност, стабилност и актуализации за сигурност;
 - Задайте паролата на вашия рутер.
 
@@ -104,8 +104,9 @@ Manufacturer: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
 :::warning
 Aby bylo zajištěno dodržování předpisů místních úřadů, musí být toto zařízení upgradováno na RouterOS v7.11.2 nebo na nejnovější stabilní verzi!
 Je na koncových uživatelích, aby dodržovali místní předpisy, včetně provozu v rámci legálních frekvenčních kanálů, výstupního výkonu, požadavků na kabeláž a požadavků na dynamický výběr frekvence (DFS). Všechna rádiová zařízení MikroTik musí být nainstalována podle pokynů.
-Tento Stručný průvodce se týká modelu: SXTR&EP06-A (SXT LTE6 kit-US)
 :::
+
+Tento Stručný průvodce se týká modelu: SXTR&EP06-A (SXT LTE6 kit-US)
 
 *Toto je bezdrátové síťové zařízení. Název modelu produktu najdete na štítku případu (ID).*
 *Úplnou aktuální uživatelskou příručku naleznete na stránce uživatelské příručky na adrese [https://mt.lv/um-cs](https://mt.lv/um-cs). Nebo naskenujte QR kód pomocí mobilního telefonu.*
@@ -120,15 +121,15 @@ Toto zařízení přijímá vstup 24 V DC, 1.2 A napájecí adaptér připojený
 **První kroky:**
 
 - Otevřete dvířka portu Ethernet;
-- Vložte Micro SIM kartu do slotu, čipem dolů;
+- Vložte SIM kartu do slotu podle označení na zařízení;
 - Připojte zařízení k přiloženému PoE injektoru pomocí ethernetového kabelu do konce data+power;
 - Připojte datový konec PoE injektoru k počítači;
 - Připojte napájecí adaptér k PoE injektoru;
-- Nakonfigurujte své zařízení pomocí webového prohlížeče prostřednictvím *WebFig* nebo nástroje *Winbox* na [https://mt.lv/winbox](https://mt.lv/winbox);
-- Otevřete *WebFig* otevřením http://192.168.188.1 a pro *Winbox* si stáhněte nástroj, přejděte na kartu *Neighbors* a klikněte na MAC adresu. Uživatelské jméno je *"admin"* bez hesla (nebo u některých modelů zkontrolujte uživatelské a bezdrátové heslo na štítku);
+- Nakonfigurujte své zařízení pomocí webového prohlížeče prostřednictvím *WebFig* nebo nástroje *WinBox* na [https://mt.lv/winbox](https://mt.lv/winbox); **je k dispozici více konfiguračních metod k zajištění přístupnosti;**
+- Otevřete *WebFig* otevřením http://192.168.188.1 a pro *WinBox* si stáhněte nástroj, přejděte na kartu *Neighbors* a klikněte na MAC adresu. Uživatelské jméno je *"admin"* bez hesla (nebo u některých modelů zkontrolujte uživatelské a bezdrátové heslo na štítku);
 - Klikněte na tlačítko "Check for updates" a aktualizujte RouterOS na nejnovější verzi. Musíte mít vloženou platnou SIM kartu a aktivní internetové připojení;
-- Pro ruční aktualizaci zařízení navštivte stránku s produkty na [https://mikrotik.com/products](https://mikrotik.com/products), abyste našli svůj produkt. Požadované balíčky jsou dostupné v nabídce "Support&Downloads";
-- Nahrajte stažené balíčky do nabídky "Files" na WebFig nebo Winbox a restartujte zařízení;
+- Pro manuální aktualizaci zařízení navštivte mikrotik.com, vyberte svůj model a najděte požadované balíčky v sekci "Downloads";
+- Nahrajte stažené balíčky do nabídky "Files" na WebFig nebo WinBox a restartujte zařízení;
 - Aktualizací softwaru RouterOS na nejnovější verzi zajistíte optimální výkon, stabilitu a aktualizace zabezpečení;
 - Nastavte heslo pro váš router.
 
@@ -152,6 +153,8 @@ Denne enhed skal opgraderes til RouterOS v7.11.2 eller den seneste stabile versi
 Det er slutbrugerens ansvar at følge lokale landets regler, herunder drift inden for lovlige frekvenskanaler, udgangseffekt, kablingskrav og DFS-krav (Dynamic Frequency Selection). Alle MikroTik-radioenheder skal installeres i henhold til instruktionerne.
 :::
 
+Denne "SXTR kit" serie hurtigvejledning dækker modeller: SXTR&EP06-A (SXT LTE6 kit-US).
+
 *Dette er trådløs netværksenhed. Du kan finde produktmodelnavnet på sagetiketten (ID).*
 *Besøg siden med brugermanualen på [https://mt.lv/um-da](https://mt.lv/um-da) for den fulde ajourførte brugermanual. Eller skan QR-koden med din mobiltelefon.*
 *Tekniske specifikationer, brochurer og mere info om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -165,15 +168,15 @@ Denne enhed accepterer indgang på 24 V DC, 1,2 En strømadapter, der er tilslut
 **Første trin:**
 
 - Åbn Ethernet-portdøren;
-- Indsæt Micro SIM-kortet i slotten med chippen nedad;
+- Indsæt SIM-kortet i åbningen som angivet på enheden;
 - Tilslut enheden til den medfølgende PoE-injektor med et Ethernet-kabel til data+power -enden;
 - Tilslut dataenden af ​​PoE-injektoren til computeren;
 - Tilslut strømadapteren til PoE-injektoren;
-- Konfigurer din enhed ved hjælp af en webbrowser gennem *WebFig* eller *Winbox* -værktøjet på [https://mt.lv/winbox](https://mt.lv/winbox);
-- Få adgang til *WebFig* ved at åbne http://192.168.188.1, og for *Winbox*, download værktøjet, naviger til fanen *Neighbors*, og klik på MAC-adressen. Brugernavnet er *"admin"* uden adgangskode (eller, for nogle modeller, tjek brugeradgangskoder og trådløse adgangskoder på mærkaten);
+- Konfigurer din enhed ved hjælp af en webbrowser gennem *WebFig* eller *WinBox* -værktøjet på [https://mt.lv/winbox](https://mt.lv/winbox); **flere konfigurationsmetoder er tilgængelige for at sikre tilgængelighed;**
+- Få adgang til *WebFig* ved at åbne http://192.168.188.1, og for *WinBox*, download værktøjet, naviger til fanen *Neighbors*, og klik på MAC-adressen. Brugernavnet er *"admin"* uden adgangskode (eller, for nogle modeller, tjek brugeradgangskoder og trådløse adgangskoder på mærkaten);
 - Klik på knappen "Check for updates" og opdater RouterOS til den nyeste version. Du skal have et gyldigt SIM-kort indsat og aktiv internetforbindelse;
-- For manuel opdatering af enheden, besøg produktsiden på [https://mikrotik.com/products](https://mikrotik.com/products) for at finde dit produkt. De påkrævede pakker er tilgængelige under menuen "Support&Downloads";
-- Upload de downloadede pakker til WebFig eller Winbox "Files" menuen og genstart enheden;
+- For manuel opdatering af enheden, besøg mikrotik.com, vælg din model og find de nødvendige pakker i sektionen "Downloads";
+- Upload de downloadede pakker til WebFig eller WinBox "Files" menuen og genstart enheden;
 - Ved at opgradere din RouterOS-software til den nyeste version sikrer du optimal ydeevne, stabilitet og sikkerhedsopdateringer;
 - Indstil din routeradgangskode.
 
@@ -195,8 +198,9 @@ Producent: Mikrotikls SIA, Unijas iela 2, Riga, Letland, LV1039.
 :::warning
 Dieses Gerät muss auf RouterOS v7.11.2 oder die neueste stabile Version aktualisiert werden, um die Einhaltung der örtlichen Vorschriften zu gewährleisten!
 Es liegt in der Verantwortung des Endbenutzers, die örtlichen Vorschriften einzuhalten, einschließlich des Betriebs innerhalb der gesetzlichen Frequenzkanäle, der Ausgangsleistung, der Verkabelungsanforderungen und der Anforderungen für die dynamische Frequenzauswahl (DFS). Alle MikroTik-Funkgeräte müssen gemäß den Anweisungen installiert werden.
-Diese Kurzanleitung behandelt das Modell: SXTR&EP06-A (SXT LTE6 kit-US)
 :::
+
+Diese Kurzanleitung behandelt das Modell: SXTR&EP06-A (SXT LTE6 kit-US)
 
 *Dies ist ein drahtloses Netzwerkgerät. Den Produktmodellnamen finden Sie auf dem Gehäuseaufkleber (ID).*
 *Bitte besuchen Sie die Seite mit dem Benutzerhandbuch unter [https://mt.lv/um-de](https://mt.lv/um-de), um das vollständige und aktuelle Benutzerhandbuch zu erhalten. Oder scannen Sie den QR-Code mit Ihrem Handy.*
@@ -211,15 +215,15 @@ Dieses Gerät akzeptiert Eingänge von 24 V DC, 1,2 A Netzteil, das an PoE anges
 **Erste Schritte:**
 
 - Öffnen Sie die Ethernet-Port-Tür;
-- Setzen Sie die Micro-SIM-Karte in den Steckplatz ein, wobei der Chip nach unten zeigt;
+- Setzen Sie die SIM-Karte in den Steckplatz ein, wie auf dem Gerät angegeben;
 - Verbinden Sie das Gerät über ein Ethernet-Kabel mit dem data+power -Ende mit dem mitgelieferten PoE-Injektor;
 - Verbinden Sie das Datenende des PoE-Injektors mit dem Computer;
 - Schließen Sie das Netzteil an den PoE-Injektor an;
-- Konfigurieren Sie Ihr Gerät mit einem Webbrowser über *WebFig* oder das *Winbox*-Tool unter [https://mt.lv/winbox](https://mt.lv/winbox);
-- Greifen Sie auf *WebFig zu, indem Sie* http://192.168.188.1 öffnen. Laden Sie für *Winbox* das Tool herunter, navigieren Sie zur Registerkarte *Neighbors* und klicken Sie auf die MAC-Adresse. Der Benutzername lautet *"admin"* ohne Passwort (oder überprüfen Sie bei einigen Modellen die Benutzer- und WLAN-Passwörter auf dem Aufkleber);
+- Konfigurieren Sie Ihr Gerät mit einem Webbrowser über *WebFig* oder das *WinBox*-Tool unter [https://mt.lv/winbox](https://mt.lv/winbox); **mehrere Konfigurationsmethoden stehen zur Verfügung, um die Barrierefreiheit sicherzustellen;**
+- Greifen Sie auf *WebFig* zu, indem Sie http://192.168.188.1 öffnen. Laden Sie für *WinBox* das Tool herunter, navigieren Sie zur Registerkarte *Neighbors* und klicken Sie auf die MAC-Adresse. Der Benutzername lautet *"admin"* ohne Passwort (oder überprüfen Sie bei einigen Modellen die Benutzer- und WLAN-Passwörter auf dem Aufkleber);
 - Klicken Sie auf die Schaltfläche "Check for updates" und aktualisieren Sie RouterOS auf die neueste Version. Es muss eine gültige SIM-Karte eingelegt und eine aktive Internetverbindung vorhanden sein;
-- Für ein manuelles Update des Geräts besuchen Sie die Produktseite unter [https://mikrotik.com/products](https://mikrotik.com/products), um Ihr Produkt zu finden. Die erforderlichen Pakete finden Sie im Menü "Support&Downloads";
-- Laden Sie die heruntergeladenen Pakete in das WebFig- oder Winbox-Menü "Files" hoch und starten Sie das Gerät neu;
+- Für ein manuelles Update des Geräts besuchen Sie mikrotik.com, wählen Ihr Modell aus und finden die erforderlichen Pakete im Abschnitt "Downloads";
+- Laden Sie die heruntergeladenen Pakete in das WebFig- oder WinBox-Menü "Files" hoch und starten Sie das Gerät neu;
 - Durch das Aktualisieren Ihrer RouterOS-Software auf die neueste Version können Sie eine optimale Leistung, Stabilität und Sicherheitsupdates gewährleisten;
 - Legen Sie Ihr Routerpasswort fest.
 
@@ -241,8 +245,9 @@ Hersteller: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 :::warning
 Αυτή η συσκευή πρέπει να αναβαθμιστεί σε RouterOS v7.11.2 ή την τελευταία σταθερή έκδοση, για να διασφαλιστεί η συμμόρφωση με τους κανονισμούς των τοπικών αρχών!
 Αποτελεί ευθύνη των τελικών χρηστών να ακολουθούν τους κανονισμούς της τοπικής χώρας, συμπεριλαμβανομένης της λειτουργίας εντός νόμιμων καναλιών συχνότητας, ισχύος εξόδου, απαιτήσεων καλωδίωσης και απαιτήσεων δυναμικής επιλογής συχνότητας (DFS). Όλες οι ραδιοφωνικές συσκευές MikroTik πρέπει να εγκατασταθούν σύμφωνα με τις οδηγίες.
-Αυτός ο γρήγορος οδηγός καλύπτει το μοντέλο: SXTR&EP06-A (SXT LTE6 kit-US)
 :::
+
+Αυτός ο γρήγορος οδηγός καλύπτει το μοντέλο: SXTR&EP06-A (SXT LTE6 kit-US)
 
 *Αυτή είναι η ασύρματη συσκευή δικτύου. Μπορείτε να βρείτε το όνομα του μοντέλου προϊόντος στην ετικέτα της θήκης (ID).*
 *Επισκεφτείτε τη σελίδα του εγχειριδίου χρήστη στο [https://mt.lv/um-el](https://mt.lv/um-el) για το πλήρες ενημερωμένο εγχειρίδιο χρήσης. Ή να σαρώσετε τον κωδικό QR με το κινητό σας τηλέφωνο.*
@@ -257,15 +262,15 @@ Hersteller: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 **Πρώτα βήματα:**
 
 - Ανοίξτε την πόρτα της θύρας Ethernet;
-- Εισάγετε την κάρτα Micro SIM στην υποδοχή, με το τσιπ προς τα κάτω;
+- Τοποθετήστε την κάρτα SIM στην υποδοχή, όπως υποδεικνύεται στη συσκευή;
 - Συνδέστε τη συσκευή στον παρεχόμενο εγχυτήρα PoE με ένα καλώδιο Ethernet στο άκρο data+power;
 - Συνδέστε το άκρο δεδομένων του εγχυτήρα PoE στον υπολογιστή;
 - Συνδέστε το τροφοδοτικό στον εγχυτήρα PoE;
-- Διαμορφώστε τη συσκευή σας χρησιμοποιώντας ένα πρόγραμμα περιήγησης ιστού μέσω *του WebFig* ή του εργαλείου *Winbox* στη διεύθυνση [https://mt.lv/winbox](https://mt.lv/winbox);
-- Αποκτήστε πρόσβαση *στο WebFig* ανοίγοντας το http://192.168.188.1 και για το *Winbox*, κατεβάστε το εργαλείο, μεταβείτε στην καρτέλα *Neighbors* και κάντε κλικ στη διεύθυνση MAC. Το όνομα χρήστη είναι *"admin"* χωρίς κωδικό πρόσβασης (ή, για ορισμένα μοντέλα, ελέγξτε τους κωδικούς πρόσβασης χρήστη και ασύρματου δικτύου στο αυτοκόλλητο);
+- Διαμορφώστε τη συσκευή σας χρησιμοποιώντας ένα πρόγραμμα περιήγησης ιστού μέσω *του WebFig* ή του εργαλείου *WinBox* στη διεύθυνση [https://mt.lv/winbox](https://mt.lv/winbox); **διατίθενται πολλαπλές μέθοδοι ρύθμισης για να διασφαλιστεί η προσβασιμότητα;**
+- Αποκτήστε πρόσβαση *στο WebFig* ανοίγοντας το http://192.168.188.1 και για το *WinBox*, κατεβάστε το εργαλείο, μεταβείτε στην καρτέλα *Neighbors* και κάντε κλικ στη διεύθυνση MAC. Το όνομα χρήστη είναι *"admin"* χωρίς κωδικό πρόσβασης (ή, για ορισμένα μοντέλα, ελέγξτε τους κωδικούς πρόσβασης χρήστη και ασύρματου δικτύου στο αυτοκόλλητο);
 - Κάντε κλικ στο κουμπί "Check for updates" και ενημερώστε το RouterOS στην πιο πρόσφατη έκδοση. Πρέπει να υπάρχει εισαγμένη έγκυρη κάρτα SIM και ενεργή σύνδεση στο internet;
-- Για χειροκίνητη ενημέρωση της συσκευής, επισκεφθείτε τη σελίδα προϊόντων στη διεύθυνση [https://mikrotik.com/products](https://mikrotik.com/products) για να βρείτε το προϊόν σας. Τα απαιτούμενα πακέτα είναι προσβάσιμα υπό το μενού "Support&Downloads";
-- Μεταφορτώστε τα ληφθέντα πακέτα στο μενού "Files" του WebFig ή Winbox και επανεκκινήστε τη συσκευή;
+- Για χειροκίνητη ενημέρωση της συσκευής, επισκεφθείτε το mikrotik.com, επιλέξτε το μοντέλο σας και εντοπίστε τα απαιτούμενα πακέτα στην ενότητα "Downloads";
+- Μεταφορτώστε τα ληφθέντα πακέτα στο μενού "Files" του WebFig ή WinBox και επανεκκινήστε τη συσκευή;
 - Αναβαθμίζοντας το λογισμικό του RouterOS στην πιο πρόσφατη έκδοση, μπορείτε να εξασφαλίσετε βέλτιστη απόδοση, σταθερότητα και ενημερώσεις ασφαλείας;
 - Ορίστε τον κωδικό πρόσβασης του δρομολογητή σας.
 
@@ -287,8 +292,9 @@ Hersteller: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 :::warning
 ¡Este dispositivo debe actualizarse a RouterOS v7.11.2 o la última versión estable, para garantizar el cumplimiento de las regulaciones de las autoridades locales!
 Es responsabilidad del usuario final seguir las regulaciones locales del país, incluida la operación dentro de los canales de frecuencia legales, la potencia de salida, los requisitos de cableado y los requisitos de Selección de frecuencia dinámica (DFS). Todos los dispositivos de radio MikroTik deben instalarse de acuerdo con las instrucciones.
-Esta guía rápida cubre el modelo: SXTR&EP06-A (SXT LTE6 kit-US)
 :::
+
+Esta guía rápida cubre el modelo: SXTR&EP06-A (SXT LTE6 kit-US)
 
 *Este es un dispositivo de red inalámbrica. Puede encontrar el nombre del modelo del producto en la etiqueta del caso (ID).*
 *Visite la página del manual del usuario en [https://mt.lv/um-es](https://mt.lv/um-es) para obtener el manual del usuario actualizado. O escanee el código QR con su teléfono móvil.*
@@ -303,15 +309,15 @@ Este dispositivo acepta entradas de 24 V CC, un adaptador de corriente de 1.2 A 
 **Primeros pasos:**
 
 - Abra la puerta del puerto Ethernet;
-- Inserte la tarjeta Micro SIM en la ranura, con el chip hacia abajo;
+- Inserte la tarjeta SIM en la ranura según se indica en el dispositivo;
 - Conecte el dispositivo al inyector PoE incluido con un cable Ethernet hasta el extremo data+power;
 - Conecte el extremo de datos del inyector PoE a la computadora;
 - Conecte el adaptador de corriente al inyector PoE;
-- Configure su dispositivo usando un navegador web a través de *WebFig* o la herramienta *Winbox* en [https://mt.lv/winbox](https://mt.lv/winbox);
-- Acceda *a WebFig* abriendo http://192.168.188.1 y, para *Winbox*, descargue la herramienta, navegue hasta la pestaña *Neighbors* y haga clic en la dirección MAC. El nombre de usuario es *"admin"* sin contraseña (o, para algunos modelos, verifique las contraseñas de usuario y de conexión inalámbrica en la etiqueta);
+- Configure su dispositivo usando un navegador web a través de *WebFig* o la herramienta *WinBox* en [https://mt.lv/winbox](https://mt.lv/winbox); **hay varios métodos de configuración disponibles para garantizar la accesibilidad;**
+- Acceda *a WebFig* abriendo http://192.168.188.1 y, para *WinBox*, descargue la herramienta, navegue hasta la pestaña *Neighbors* y haga clic en la dirección MAC. El nombre de usuario es *"admin"* sin contraseña (o, para algunos modelos, verifique las contraseñas de usuario y de conexión inalámbrica en la etiqueta);
 - Haga clic en el botón "Check for updates" y actualice RouterOS a la última versión. Debe tener una tarjeta SIM válida insertada y una conexión a Internet activa;
-- Para una actualización manual del dispositivo, visite la página de productos en [https://mikrotik.com/products](https://mikrotik.com/products) para encontrar su producto. Los paquetes necesarios están disponibles en el menú "Support&Downloads";
-- Cargue los paquetes descargados en el menú "Files" de WebFig o Winbox y reinicie el dispositivo;
+- Para actualizar manualmente el dispositivo, visite mikrotik.com, seleccione su modelo y localice los paquetes requeridos en la sección "Downloads";
+- Cargue los paquetes descargados en el menú "Files" de WebFig o WinBox y reinicie el dispositivo;
 - Al actualizar el software RouterOS a la última versión, puede garantizar un rendimiento, estabilidad y actualizaciones de seguridad óptimos;
 - Configura la contraseña de tu enrutador.
 
@@ -347,8 +353,9 @@ Por favor contacte a su distribuidor local para preguntas regionales específica
 :::warning
 Kohaliku omavalitsuse eeskirjade järgimise tagamiseks tuleb see seade uuendada versioonile RouterOS v7.11.2 või uusimale stabiilsele versioonile!
 Lõppkasutajate kohustus on järgida kohaliku riigi seadusi, sealhulgas seaduslikes sageduskanalites toimimist, väljundvõimsust, kaabeldusnõudeid ja dünaamilise sageduse valiku (DFS) nõudeid. Kõik MikroTiku raadioseadmed tuleb installida vastavalt juhistele.
-See lühijuhend hõlmab mudelit: SXTR&EP06-A (SXT LTE6 kit-US)
 :::
+
+See lühijuhend hõlmab mudelit: SXTR&EP06-A (SXT LTE6 kit-US)
 
 *See on traadita võrguseade. Toote mudeli nime leiate kohvri sildilt (ID).*
 *Täieliku ja värske kasutusjuhendi saamiseks külastage kasutusjuhendit lehel [https://mt.lv/um-et](https://mt.lv/um-et). Või skannige oma mobiiltelefoniga QR-koodi.*
@@ -363,15 +370,15 @@ See seade võtab vastu 24 V alalisvoolu, 1.2 PoE-ga ühendatud toiteadapterit, m
 **Esimesed sammud:**
 
 - Avage Etherneti pordi uks;
-- Sisestage Micro SIM-kaart pesasse, kiip allapoole;
+- Sisestage SIM-kaart pesasse vastavalt seadmel märgitule;
 - Ühendage seade kaasasoleva PoE-pihustiga Etherneti kaabli abil data+power otsaga;
 - Ühendage PoE-pihusti andmeots arvutiga;
 - Ühendage toiteadapter PoE-pihustiga;
-- Seadistage oma seade veebibrauseri abil *WebFig* või *Winbox* tööriista kaudu aadressil [https://mt.lv/winbox](https://mt.lv/winbox);
-- Juurdepääs *numbrile WebFig*, avades numbri http://192.168.188.1, ja *Winbox* jaoks laadige tööriist alla, navigeerige vahekaardile *Neighbors* ja klõpsake MAC-aadressil. Kasutajanimi on *"admin"* ilma paroolita (või mõne mudeli puhul kontrollige kasutaja ja traadita ühenduse paroole kleebiselt);
+- Seadistage oma seade veebibrauseri abil *WebFig* või *WinBox* tööriista kaudu aadressil [https://mt.lv/winbox](https://mt.lv/winbox); **ligipääsetavuse tagamiseks on saadaval mitu seadistamismeetodit;**
+- Juurdepääs *numbrile WebFig*, avades numbri http://192.168.188.1, ja *WinBox* jaoks laadige tööriist alla, navigeerige vahekaardile *Neighbors* ja klõpsake MAC-aadressil. Kasutajanimi on *"admin"* ilma paroolita (või mõne mudeli puhul kontrollige kasutaja ja traadita ühenduse paroole kleebiselt);
 - Klõpsake nupul "Check for updates" ja värskendage RouterOS-i viimasele versioonile. Peab olema sisestatud kehtiv SIM-kaart ja aktiivne Interneti-ühendus;
-- Seadme käsitsi värskendamiseks külastage toodete lehte aadressil [https://mikrotik.com/products](https://mikrotik.com/products), et leida oma toode. Nõutavad paketid on kättesaadavad menüüs "Support&Downloads";
-- Laadige allalaaditud paketid üles WebFig või Winbox "Files" menüüsse ja taaskäivitage seade;
+- Seadme käsitsi uuendamiseks külastage mikrotik.com, valige oma mudel ja leidke vajalikud paketid jaotises "Downloads";
+- Laadige allalaaditud paketid üles WebFig või WinBox "Files" menüüsse ja taaskäivitage seade;
 - Uuendades RouterOS tarkvara viimasele versioonile, saate tagada optimaalse jõudluse, stabiilsuse ja turvavärskendused;
 - Seadista ruuteri parool.
 
@@ -393,8 +400,9 @@ Tootja: Mikrotikls SIA, Unijas iela 2, Riia, Läti, LV1039.
 :::warning
 Tämä laite on päivitettävä RouterOS v7.11.2 tai uusin vakaa versio, jotta varmistetaan paikallisviranomaisten asetusten noudattaminen!
 Loppukäyttäjien vastuulla on noudattaa paikallisia maakohtaisia ​​määräyksiä, mukaan lukien toiminta laillisilla taajuuskanavilla, lähtöteho, kaapelointivaatimukset ja DFS (Dynamic Frequency Selection) vaatimukset. Kaikki MikroTik-radiolaitteet on asennettava ohjeiden mukaan.
-Tämä pikaopas kattaa mallin: SXTR&EP06-A (SXT LTE6 kit-US)
 :::
+
+Tämä pikaopas kattaa mallin: SXTR&EP06-A (SXT LTE6 kit-US)
 
 *Tämä on langaton verkkolaite. Tuotemallin nimi löytyy kotelon etiketistä (ID).*
 *Katso täydelliset ja ajantasaiset käyttöohjeet sivulta [https://mt.lv/um-fi](https://mt.lv/um-fi). Tai skannaa QR-koodi matkapuhelimellasi.*
@@ -409,15 +417,15 @@ Tämä laite hyväksyy PoE: hen kytketyn 24 V DC: n, 1.2 virtalähteen, joka on 
 **Ensiaskeleet:**
 
 - Avaa Ethernet-portin ovi;
-- Aseta Micro SIM -kortti korttipaikkaan siten, että siru on alaspäin;
+- Aseta SIM-kortti paikkaan laitteen merkintöjen mukaisesti;
 - Liitä laite mukana toimitettuun PoE-injektoriin Ethernet-kaapelilla data+power - päähän;
 - Liitä PoE-injektorin datapää tietokoneeseen;
 - Liitä virtalähde PoE-suuttimeen;
-- Määritä laitteesi verkkoselaimella *WebFig-* tai *Winbox-* työkalulla osoitteessa [https://mt.lv/winbox](https://mt.lv/winbox);
-- Käytä *numeroa WebFig* avaamalla http://192.168.188.1 ja lataa työkalu *Winbox:a varten, siirry Neighbors-* välilehdelle ja napsauta MAC-osoitetta. Käyttäjätunnus on *"admin"* ilman salasanaa (tai joissakin malleissa tarkista käyttäjän ja langattoman verkon salasanat tarrasta);
+- Määritä laitteesi verkkoselaimella *WebFig*- tai *WinBox*-työkalulla osoitteessa [https://mt.lv/winbox](https://mt.lv/winbox); **useita määritysmenetelmiä on saatavilla saavutettavuuden varmistamiseksi;**
+- Käytä *WebFigiä* avaamalla http://192.168.188.1 ja lataa *WinBox*-työkalu, siirry *Neighbors*-välilehdelle ja napsauta MAC-osoitetta. Käyttäjätunnus on *"admin"* ilman salasanaa (tai joissakin malleissa tarkista käyttäjän ja langattoman verkon salasanat tarrasta);
 - Klikkaa "Check for updates" -painiketta ja päivitä RouterOS uusimpaan versioon. Sinun on oltava kelvollinen SIM-kortti asennettuna ja aktiivinen Internet-yhteys;
-- Manuaalista päivitystä varten vieraile laitteen tuotesivulla osoitteessa [https://mikrotik.com/products](https://mikrotik.com/products) löytääksesi laitteesi. Tarvittavat paketit ovat saatavilla "Support&Downloads" -valikossa;
-- Lataa ladatut paketit WebFig- tai Winbox-"Files"-valikkoon ja käynnistä laite uudelleen;
+- Laitteen manuaalista päivitystä varten siirry osoitteeseen mikrotik.com, valitse mallisi ja etsi tarvittavat paketit osiossa "Downloads";
+- Lataa ladatut paketit WebFig- tai WinBox-"Files"-valikkoon ja käynnistä laite uudelleen;
 - Päivittämällä RouterOS-ohjelmiston uusimpaan versioon voit varmistaa optimaalisen suorituskyvyn, vakauden ja turvapäivitykset;
 - Aseta reitittimesi salasana.
 
@@ -441,6 +449,8 @@ Cet appareil doit être mis à niveau vers RouterOS v7.11.2 ou la dernière vers
 Il est de la responsabilité des utilisateurs finaux de suivre les réglementations locales du pays, y compris le fonctionnement dans les canaux de fréquence légaux, la puissance de sortie, les exigences de câblage et les exigences de sélection dynamique de fréquence (DFS). Tous les appareils radio MikroTik doivent être installés conformément aux instructions.
 :::
 
+Cette série de guides rapides "SXTR kit" couvre les modèles : SXTR&EP06-A (SXT LTE6 kit-US).
+
 *Il s'agit d'un périphérique réseau sans fil. Vous pouvez trouver le nom du modèle du produit sur l'étiquette du boîtier (ID).*
 *Veuillez visiter la page du manuel d'utilisation sur [https://mt.lv/um-fr](https://mt.lv/um-fr) pour le manuel d'utilisation complet et à jour. Ou scannez le code QR avec votre téléphone portable.*
 *Spécifications techniques, brochures et plus d'informations sur les produits sur [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -454,15 +464,15 @@ Cet appareil accepte une entrée d'alimentation 24 V CC, 1.2 A connectée à PoE
 **Premiers pas:**
 
 - Ouvrez la porte du port Ethernet;
-- Insérez la carte Micro SIM dans la fente, avec la puce vers le bas;
+- Insérez la carte SIM dans le logement comme indiqué sur l’appareil;
 - Connectez l'appareil à l'injecteur PoE inclus avec un câble Ethernet à l' extrémité data+power;
 - Connectez l'extrémité des données de l'injecteur PoE à l'ordinateur;
 - Connectez l'adaptateur secteur à l'injecteur PoE;
-- Configurez votre appareil à l'aide d'un navigateur Web via *WebFig* ou l' outil *Winbox* sur [https://mt.lv/winbox](https://mt.lv/winbox);
-- Accédez *à WebFig* en ouvrant http://192.168.188.1 et pour *Winbox*, téléchargez l'outil, accédez à l' onglet *Neighbors* et cliquez sur l'adresse MAC. Le nom d'utilisateur est *"admin"* sans mot de passe (ou, pour certains modèles, vérifiez les mots de passe utilisateur et sans fil sur l'autocollant);
+- Configurez votre appareil à l'aide d'un navigateur Web via *WebFig* ou l' outil *WinBox* sur [https://mt.lv/winbox](https://mt.lv/winbox); **plusieurs méthodes de configuration sont disponibles pour garantir l’accessibilité;**
+- Accédez *à WebFig* en ouvrant http://192.168.188.1 et pour *WinBox*, téléchargez l'outil, accédez à l' onglet *Neighbors* et cliquez sur l'adresse MAC. Le nom d'utilisateur est *"admin"* sans mot de passe (ou, pour certains modèles, vérifiez les mots de passe utilisateur et sans fil sur l'autocollant);
 - Cliquez sur le bouton "Check for updates" et mettez à jour RouterOS vers la dernière version. Vous devez avoir une carte SIM valide insérée et une connexion Internet active;
-- Pour une mise à jour manuelle de l'appareil, visitez la page des produits sur [https://mikrotik.com/products](https://mikrotik.com/products) pour trouver votre produit. Les paquets nécessaires sont accessibles dans le menu "Support&Downloads";
-- Téléchargez les paquets téléchargés dans le menu "Files" de WebFig ou Winbox et redémarrez l'appareil;
+- Pour une mise à jour manuelle de l'appareil, rendez-vous sur mikrotik.com, sélectionnez votre modèle et localisez les paquets requis dans la section "Downloads";
+- Téléchargez les paquets téléchargés dans le menu "Files" de WebFig ou WinBox et redémarrez l'appareil;
 - En mettant à jour votre logiciel RouterOS vers la dernière version, vous pouvez garantir des performances optimales, une stabilité et des mises à jour de sécurité;
 - Configurez le mot de passe de votre routeur.
 
@@ -484,8 +494,9 @@ Fabricant: Mikrotikls SIA, Unijas iela 2, Riga, Lettonie, LV1039.
 :::warning
 Ovaj uređaj treba nadograditi na RouterOS v7.11.2 ili najnoviju stabilnu verziju, kako bi se osigurala sukladnost s lokalnim propisima!
 Krajnji su korisnici dužni slijediti lokalne propise, uključujući rad unutar legalnih frekvencijskih kanala, izlaznu snagu, zahtjeve za kabliranje i zahtjeve za dinamičkim odabirom frekvencije (DFS). Svi MikroTik radio uređaji moraju biti instalirani prema uputama.
-Ovaj kratki vodič pokriva model: SXTR&EP06-A (SXT LTE6 kit-US)
 :::
+
+Ovaj kratki vodič pokriva model: SXTR&EP06-A (SXT LTE6 kit-US)
 
 *Ovo je bežični mrežni uređaj. Naziv modela proizvoda možete pronaći na naljepnici kućišta (ID).*
 *Molimo posjetite stranicu s priručnikom na [https://mt.lv/um-hr](https://mt.lv/um-hr) za cjeloviti ažurirani korisnički priručnik. Ili skenirajte QR kod sa svojim mobilnim telefonom.*
@@ -500,15 +511,15 @@ Ovaj uređaj prihvaća ulaz od 24 V DC, 1.2 A adapter za napajanje spojen na PoE
 **Prvi koraci:**
 
 - Otvorite vrata za Ethernet vrata;
-- Umetnite Micro SIM karticu u utor, s čipom prema dolje;
+- Umetnite SIM karticu u utor kako je označeno na uređaju;
 - Spojite uređaj na priloženi PoE injektor pomoću Ethernet kabela na kraju data+power;
 - Spojite podatkovni kraj PoE injektora na računalo;
 - Spojite strujni adapter na PoE injektor;
-- Konfigurirajte svoj uređaj pomoću web preglednika putem *WebFig* ili alata *Winbox* na [https://mt.lv/winbox](https://mt.lv/winbox);
-- Pristupite *WebFig* otvaranjem http://192.168.188.1, a za *Winbox* preuzmite alat, idite na karticu *Neighbors* i kliknite na MAC adresu. Korisničko ime je *"admin"* bez lozinke (ili, za neke modele, provjerite korisničku i bežičnu lozinku na naljepnici);
+- Konfigurirajte svoj uređaj pomoću web preglednika putem *WebFig* ili alata *WinBox* na [https://mt.lv/winbox](https://mt.lv/winbox); **dostupne su različite metode konfiguracije kako bi se osigurala pristupačnost;**
+- Pristupite *WebFig* otvaranjem http://192.168.188.1, a za *WinBox* preuzmite alat, idite na karticu *Neighbors* i kliknite na MAC adresu. Korisničko ime je *"admin"* bez lozinke (ili, za neke modele, provjerite korisničku i bežičnu lozinku na naljepnici);
 - Kliknite gumb "Check for updates" i ažurirajte RouterOS na najnoviju verziju. Morate imati umetnutu važeću SIM karticu i aktivnu internetsku vezu;
-- Za ručno ažuriranje uređaja posjetite stranicu proizvoda na [https://mikrotik.com/products](https://mikrotik.com/products) kako biste pronašli svoj proizvod. Potrebni paketi dostupni su u izborniku "Support&Downloads";
-- Učitajte preuzete pakete u WebFig ili Winbox "Files" izbornik i ponovno pokrenite uređaj;
+- Za ručnu nadogradnju uređaja posjetite mikrotik.com, odaberite svoj model i pronađite potrebne pakete u odjeljku "Downloads";
+- Učitajte preuzete pakete u WebFig ili WinBox "Files" izbornik i ponovno pokrenite uređaj;
 - Ažuriranjem RouterOS softvera na najnoviju verziju možete osigurati optimalne performanse, stabilnost i sigurnosna ažuriranja;
 - Postavite lozinku za svoj usmjerivač.
 
@@ -530,8 +541,9 @@ Proizvođač: Mikrotikls SIA, Unijas iela 2, Riga, Latvija, LV1039.
 :::warning
 Ezt az eszközt frissíteni kell a RouterOS v7.11.2-ra vagy a legújabb stabil verzióra, hogy biztosítsák a helyi hatóságok előírásainak való megfelelést!
 A végfelhasználók felelőssége a helyi országos előírások betartása, ideértve a törvényes frekvenciacsatornákon történő működést, a kimeneti teljesítményt, a kábelezési követelményeket és a dinamikus frekvenciaválasztási (DFS) követelményeket. Az összes MikroTik rádiókészüléket az utasításoknak megfelelően kell telepíteni.
-Ez a Gyors útmutató a következőre vonatkozik: SXTR&EP06-A (SXT LTE6 kit-US)
 :::
+
+Ez a Gyors útmutató a következőre vonatkozik: SXTR&EP06-A (SXT LTE6 kit-US)
 
 *Ez a vezeték nélküli hálózati eszköz. A terméktípus nevét a tok címkéjén (ID) találhatja meg.*
 *Kérjük, keresse fel a használati útmutatót a [https://mt.lv/um-hu](https://mt.lv/um-hu) oldalon a teljes, legfrissebb használati útmutatóért. Vagy beolvashatja a QR-kódot mobiltelefonjával.*
@@ -546,15 +558,15 @@ Ez az eszköz elfogadja a 24 V DC, 1.2 A PoE-hez csatlakoztatott hálózati adap
 **Első lépések:**
 
 - Nyissa ki az Ethernet port ajtaját;
-- Helyezze be a Micro SIM kártyát a nyílásba, a chip lefelé nézzen;
+- Helyezze be a SIM-kártyát a foglalatba az eszközön jelzett módon;
 - Csatlakoztassa az eszközt a mellékelt PoE befecskendezőhöz egy Ethernet-kábellel az data+power-es végéhez;
 - Csatlakoztassa a PoE injektor adatvégét a számítógéphez;
 - Csatlakoztassa a hálózati adaptert a PoE befecskendezőhöz;
-- Konfigurálja készülékét webböngészővel a *WebFig* vagy a *Winbox* eszköz segítségével a [https://mt.lv/winbox](https://mt.lv/winbox) oldalon;
-- *A WebFig* eléréséhez nyissa meg a http://192.168.188.1 számot, és *Winbox* esetén töltse le az eszközt, lépjen a *Neighbors* lapra, és kattintson a MAC-címre. A felhasználónév *"admin"*, jelszó nélkül (vagy egyes modelleknél ellenőrizze a felhasználói és vezeték nélküli jelszavakat a matricán);
+- Konfigurálja készülékét webböngészővel a *WebFig* vagy a *WinBox* eszköz segítségével a [https://mt.lv/winbox](https://mt.lv/winbox) oldalon; **számos konfigurációs módszer áll rendelkezésre az akadálymentesség biztosításához;**
+- *A WebFig* eléréséhez nyissa meg a http://192.168.188.1 számot, és *WinBox* esetén töltse le az eszközt, lépjen a *Neighbors* lapra, és kattintson a MAC-címre. A felhasználónév *"admin"*, jelszó nélkül (vagy egyes modelleknél ellenőrizze a felhasználói és vezeték nélküli jelszavakat a matricán);
 - Kattintson a "Check for updates" gombra, és frissítse a RouterOS-t a legújabb verzióra. Érvényes SIM kártyának kell lennie a helyén, és aktív internetkapcsolatnak kell lennie;
-- Az eszköz kézi frissítéséhez látogasson el a [https://mikrotik.com/products](https://mikrotik.com/products) termékek oldalára, hogy megtalálja a termékét. A szükséges csomagok a "Support&Downloads" menüpontban érhetők el;
-- Töltse fel a letöltött csomagokat a WebFig vagy Winbox "Files" menübe, majd indítsa újra az eszközt;
+- Az eszköz kézi frissítéséhez látogasson el a mikrotik.com oldalra, válassza ki a modelljét, és találja meg a szükséges csomagokat a "Downloads" részben;
+- Töltse fel a letöltött csomagokat a WebFig vagy WinBox "Files" menübe, majd indítsa újra az eszközt;
 - A RouterOS szoftver frissítésével a legújabb verzióra optimális teljesítményt, stabilitást és biztonsági frissítéseket biztosíthat;
 - Állítsa be a router jelszavát.
 
@@ -576,8 +588,9 @@ Gyártó: Mikrotikls SIA, Unijas iela 2, Riga, Lettország, LV1039.
 :::warning
 Questo dispositivo deve essere aggiornato a RouterOS v7.11.2 o all'ultima versione stabile, per garantire la conformità alle normative delle autorità locali!
 È responsabilità dell'utente finale seguire le normative nazionali locali, incluso il funzionamento nei canali di frequenza legali, la potenza di uscita, i requisiti di cablaggio e i requisiti di selezione della frequenza dinamica (DFS). Tutti i dispositivi radio MikroTik devono essere installati secondo le istruzioni.
-Questa guida rapida copre il modello: SXTR&EP06-A (SXT LTE6 kit-US)
 :::
+
+Questa guida rapida copre il modello: SXTR&EP06-A (SXT LTE6 kit-US)
 
 *Questo è un dispositivo di rete wireless. È possibile trovare il nome del modello del prodotto sull'etichetta della custodia (ID).*
 *Visitare la pagina del manuale dell'utente su [https://mt.lv/um-it](https://mt.lv/um-it) per il manuale utente completamente aggiornato. Oppure scansiona il codice QR con il tuo cellulare.*
@@ -592,15 +605,15 @@ Questo dispositivo accetta input di 24 V DC, 1.2 A adattatore di alimentazione c
 **Primi passi:**
 
 - Aprire la porta della porta Ethernet;
-- Inserire la scheda Micro SIM nello slot, con il chip rivolto verso il basso;
+- Inserire la scheda SIM nello slot come indicato sul dispositivo;
 - Collega il dispositivo all'iniettore PoE incluso con un cavo Ethernet all'estremità data+power;
 - Collegare l'estremità dati dell'iniettore PoE al computer;
 - Collegare l'adattatore di alimentazione all'iniettore PoE;
-- Configura il tuo dispositivo utilizzando un browser web tramite *WebFig* o lo strumento *Winbox* su [https://mt.lv/winbox](https://mt.lv/winbox);
-- Accedi *a WebFig* aprendo http://192.168.188.1 e, per *Winbox*, scarica lo strumento, vai alla scheda *Neighbors* e fai clic sull'indirizzo MAC. Il nome utente è *"admin"* senza password (o, per alcuni modelli, verificare utente e password wireless sull'adesivo);
+- Configura il tuo dispositivo utilizzando un browser web tramite *WebFig* o lo strumento *WinBox* su [https://mt.lv/winbox](https://mt.lv/winbox); **sono disponibili diversi metodi di configurazione per garantire l’accessibilità;**
+- Accedi *a WebFig* aprendo http://192.168.188.1 e, per *WinBox*, scarica lo strumento, vai alla scheda *Neighbors* e fai clic sull'indirizzo MAC. Il nome utente è *"admin"* senza password (o, per alcuni modelli, verificare utente e password wireless sull'adesivo);
 - Fai clic sul pulsante "Check for updates" e aggiorna RouterOS all'ultima versione. Deve essere inserita una scheda SIM valida e una connessione Internet attiva;
-- Per un aggiornamento manuale del dispositivo, visita la pagina dei prodotti su [https://mikrotik.com/products](https://mikrotik.com/products) per trovare il tuo prodotto. I pacchetti richiesti sono accessibili nel menu "Support&Downloads";
-- Carica i pacchetti scaricati nel menu "Files" di WebFig o Winbox e riavvia il dispositivo;
+- Per aggiornare manualmente il dispositivo, visitare mikrotik.com, selezionare il modello e individuare i pacchetti necessari nella sezione "Downloads";
+- Carica i pacchetti scaricati nel menu "Files" di WebFig o WinBox e riavvia il dispositivo;
 - Aggiornando il software RouterOS alla versione più recente, puoi garantire prestazioni ottimali, stabilità e aggiornamenti di sicurezza;
 - Imposta la password del tuo router.
 
@@ -622,8 +635,9 @@ Produttore: Mikrotikls SIA, Unijas iela 2, Riga, Lettonia, LV1039.
 :::warning
 Það þarf að uppfæra þetta tæki í RouterOS v7.11.2 eða nýjustu stöðugu útgáfuna, til að tryggja að farið sé að reglugerðum sveitarfélaga!
 Það er endanleg notandi að fylgja reglugerðum á hverjum stað, þar með talin notkun innan löglegra tíðnisviða, afköst, kaðallkröfur og DFS (Dynamic Frequency Selection) kröfur. Öll MikroTik útvarpstæki verða að vera sett upp samkvæmt leiðbeiningum.
-Þessi snögga leiðarvísi nær yfir líkanið: SXTR&EP06-A (SXT LTE6 kit-US)
 :::
+
+Þessi snögga leiðarvísi nær yfir líkanið: SXTR&EP06-A (SXT LTE6 kit-US)
 
 *Þetta er þráðlaust net tæki. Þú getur fundið heiti vörulíkansins á merkimiðanum (ID).*
 *Vinsamlegast farðu á notendahandbókarsíðuna á [https://mt.lv/um-is](https://mt.lv/um-is) fyrir allar uppfærðar notendahandbækur. Eða skannaðu QR kóða með farsímanum þínum.*
@@ -638,15 +652,15 @@ Produttore: Mikrotikls SIA, Unijas iela 2, Riga, Lettonia, LV1039.
 **Fyrstu skrefin:**
 
 - Opnaðu Ethernet tengihurðina;
-- Settu Micro SIM kortið í raufina, með flöguna niður;
+- Settu SIM-kortið í raufina eins og sýnt er á tækinu;
 - Tengdu tækið við meðfylgjandi PoE inndælingartæki með Ethernet snúru við enda data+power;
 - Tengdu gagnaenda PoE inndælingartækisins við tölvuna;
 - Tengdu straumbreytinn við PoE inndælingartækið;
-- Stilltu tækið þitt með því að nota vafra í gegnum *WebFig* eða *Winbox* tólið á [https://mt.lv/winbox](https://mt.lv/winbox);
-- Fáðu aðgang að *WebFig* með því að opna http://192.168.188.1 og fyrir *Winbox* skaltu hlaða niður tólinu, fara á *Neighbors* flipann og smella á MAC vistfangið. Notandanafnið er *"admin"* án lykilorðs (eða, fyrir sumar gerðir, athugaðu notanda og þráðlausa lykilorð á límmiðanum);
+- Stilltu tækið þitt með því að nota vafra í gegnum *WebFig* eða *WinBox* tólið á [https://mt.lv/winbox](https://mt.lv/winbox); **margar stillingaraðferðir eru í boði til að tryggja aðgengi;**
+- Fáðu aðgang að *WebFig* með því að opna http://192.168.188.1 og fyrir *WinBox* skaltu hlaða niður tólinu, fara á *Neighbors* flipann og smella á MAC vistfangið. Notandanafnið er *"admin"* án lykilorðs (eða, fyrir sumar gerðir, athugaðu notanda og þráðlausa lykilorð á límmiðanum);
 - Smelltu á "Check for updates" hnappinn og uppfærðu RouterOS í nýjustu útgáfu. Þú verður að hafa gilt SIM-kort stungið inn og virkt netengingu;
-- Ef þú vilt uppfæra tækið handvirkt, heimsaðu á vefsíðu vöru á [https://mikrotik.com/products](https://mikrotik.com/products) til að finna vöruna þína. Þau pakkar sem þú þarfnast eru að finna í "Support&Downloads" valmyndinni;
-- Hlaða niður pökkum í WebFig eða Winbox "Files" valmynd og endurræsa tækið;
+- Til að uppfæra tækið handvirkt, farðu á mikrotik.com, veldu módelið þitt og finndu nauðsynlegu pakkana í kaflanum "Downloads";
+- Hlaða niður pökkum í WebFig eða WinBox "Files" valmynd og endurræsa tækið;
 - Með því að uppfæra RouterOS hugbúnaðinn á nýjustu útgáfu getur þú tryggt besta árangur, stöðugleika og öryggisuppfærslur;
 - Stilla lykilorðið á routerinum þínu.
 
@@ -670,6 +684,8 @@ Denne enheten må oppgraderes til RouterOS v7.11.2 eller den siste stabile versj
 Det er sluttbrukerens ansvar å følge lokale landsbestemmelser, inkludert drift innen lovlige frekvenskanaler, utgangseffekt, kablingskrav og DFS-krav (Dynamic Frequency Selection). Alle MikroTik radioenheter må installeres i henhold til instruksjonene.
 :::
 
+Denne "SXTR kit" hurtigveiledningsserien dekker modellene: SXTR&EP06-A (SXT LTE6 kit-US).
+
 *Dette er trådløs nettverksenhet. Du kan finne produktmodellnavnet på etiketten (ID).*
 *Vennligst besøk bruksanvisningen på [https://mt.lv/um-no](https://mt.lv/um-no) for den fulle oppdaterte bruksanvisningen. Eller skann QR-koden med mobiltelefonen din.*
 *Tekniske spesifikasjoner, brosjyrer og mer info om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -683,15 +699,15 @@ Denne enheten aksepterer inngang på 24 V DC, 1.2 En strømadapter koblet til Po
 **Første steg:**
 
 - Åpne Ethernet-portdøren;
-- Sett inn Micro SIM-kortet i sporet, med brikken ned;
+- Sett SIM-kortet inn i sporet slik det er angitt på enheten;
 - Koble enheten til den medfølgende PoE-injektoren med en Ethernet-kabel til data+power -enden;
 - Koble dataenden av PoE-injektoren til datamaskinen;
 - Koble strømadapteren til PoE-injektoren;
-- Konfigurer enheten din ved å bruke en nettleser via *WebFig* eller *Winbox-* verktøyet på [https://mt.lv/winbox](https://mt.lv/winbox);
-- Få tilgang til *WebFig* ved å åpne http://192.168.188.1, og for *Winbox*, last ned verktøyet, naviger til *Neighbors-* fanen og klikk på MAC-adressen. Brukernavnet er *"admin"* uten passord (eller, for noen modeller, sjekk bruker- og trådløst passord på klistremerket);
+- Konfigurer enheten din ved å bruke en nettleser via *WebFig* eller *WinBox-* verktøyet på [https://mt.lv/winbox](https://mt.lv/winbox); **flere konfigurasjonsmetoder er tilgjengelige for å sikre tilgjengelighet;**
+- Få tilgang til *WebFig* ved å åpne http://192.168.188.1, og for *WinBox*, last ned verktøyet, naviger til *Neighbors-* fanen og klikk på MAC-adressen. Brukernavnet er *"admin"* uten passord (eller, for noen modeller, sjekk bruker- og trådløst passord på klistremerket);
 - Klikk på "Check for updates" -knappen og oppdater RouterOS til den nyeste versjonen. Det må være satt inn et gyldig SIM-kort og aktiv internettilkobling;
-- For manuell oppdatering av enheten, besøk produktsiden på [https://mikrotik.com/products](https://mikrotik.com/products) for å finne produktet ditt. De nødvendige pakkene er tilgjengelige under menyen "Support&Downloads";
-- Last opp nedlastede pakker til WebFig- eller Winbox-"Files" -menyen og start enheten på nytt;
+- For manuell oppdatering av enheten, gå til mikrotik.com, velg modellen din og finn de nødvendige pakkene i seksjonen "Downloads";
+- Last opp nedlastede pakker til WebFig- eller WinBox-"Files" -menyen og start enheten på nytt;
 - Ved å oppgradere RouterOS-programvaren til den nyeste versjonen, kan du sikre optimal ytelse, stabilitet og sikkerhetsoppdateringer;
 - Sett opp passordet for ruteren din.
 
@@ -713,8 +729,9 @@ Produsent: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
 :::warning
 Šį įrenginį reikia atnaujinti į „RouterOS v7.11.2“ arba naujausią stabilią versiją, kad būtų užtikrinta, jog laikomasi vietos valdžios institucijų taisyklių!
 Galutiniai vartotojai privalo laikytis vietos įstatymų, įskaitant veikimą teisėtais dažnio kanalais, išėjimo galią, kabelių reikalavimus ir dinaminio dažnio pasirinkimo (DFS) reikalavimus. Visi „MikroTik“ radijo įrenginiai turi būti įdiegti pagal instrukcijas.
-Šis trumpasis vadovas apima modelį: SXTR&EP06-A (SXT LTE6 kit-US)
 :::
+
+Šis trumpasis vadovas apima modelį: SXTR&EP06-A (SXT LTE6 kit-US)
 
 *Tai yra belaidžio tinklo įrenginys. Produkto modelio pavadinimą galite rasti dėklo etiketėje (ID).*
 *Norėdami gauti išsamesnį vartotojo vadovą, apsilankykite vartotojo vadovo puslapyje [https://mt.lv/um-lt](https://mt.lv/um-lt). Arba nuskaitykite QR kodą savo mobiliuoju telefonu.*
@@ -729,15 +746,15 @@ Galutiniai vartotojai privalo laikytis vietos įstatymų, įskaitant veikimą te
 **Pirmieji žingsniai:**
 
 - Atidarykite Ethernet prievado duris;
-- Įdėkite Micro SIM kortelę į lizdą, lustu žemyn;
+- Įdėkite SIM kortelę į lizdą taip, kaip nurodyta įrenginyje;
 - Prijunkite įrenginį prie pridedamo PoE purkštuko Ethernet kabeliu iki data+power galo;
 - Prijunkite PoE purkštuko duomenų galą prie kompiuterio;
 - Prijunkite maitinimo adapterį prie PoE purkštuko;
-- Sukonfigūruokite įrenginį naudodami žiniatinklio naršyklę naudodami *WebFig* arba *Winbox* įrankį adresu [https://mt.lv/winbox](https://mt.lv/winbox);
-- Pasiekite *WebFig* atidarę http://192.168.188.1 ir *Winbox* atsisiųskite įrankį, eikite į skirtuką *Neighbors* ir spustelėkite MAC adresą. Vartotojo vardas yra *"admin"* be slaptažodžio (arba, kai kuriuose modeliuose, patikrinkite vartotojo ir belaidžio ryšio slaptažodžius ant lipduko);
+- Sukonfigūruokite įrenginį naudodami žiniatinklio naršyklę naudodami *WebFig* arba *WinBox* įrankį adresu [https://mt.lv/winbox](https://mt.lv/winbox); **galimi keli konfigūravimo metodai prieinamumui užtikrinti;**
+- Pasiekite *WebFig* atidarę http://192.168.188.1 ir *WinBox* atsisiųskite įrankį, eikite į skirtuką *Neighbors* ir spustelėkite MAC adresą. Vartotojo vardas yra *"admin"* be slaptažodžio (arba, kai kuriuose modeliuose, patikrinkite vartotojo ir belaidžio ryšio slaptažodžius ant lipduko);
 - Paspauskite mygtuką "Check for updates" ir atnaujinkite RouterOS iki naujausios versijos. Turi būti įdėta galiojanti SIM kortelė ir aktyvus interneto ryšys;
-- Rankiniam prietaiso atnaujinimui apsilankykite produktų puslapyje adresu [https://mikrotik.com/products](https://mikrotik.com/products) ir suraskite savo produktą. Reikalingi paketai prieinami "Support&Downloads" meniu;
-- Įkraukite atsisiųstus paketus į WebFig arba Winbox "Files" meniu ir paleiskite prietaisą iš naujo;
+- Norėdami rankiniu būdu atnaujinti įrenginį, eikite į mikrotik.com, pasirinkite savo modelį ir raskite reikalingus paketus skiltyje "Downloads";
+- Įkraukite atsisiųstus paketus į WebFig arba WinBox "Files" meniu ir paleiskite prietaisą iš naujo;
 - Atnaujindami RouterOS programinę įrangą iki naujausios versijos, galite užtikrinti optimalų našumą, stabilumą ir saugumo atnaujinimus;
 - Nustatykite savo maršrutizatoriaus slaptažodį.
 
@@ -759,8 +776,9 @@ Gamintojas: Mikrotikls SIA, Unijas iela 2, Ryga, Latvija, LV1039.
 :::warning
 Šīs ierīces programmatūra ir jāatjaunina uz RouterOS v7.11.2 stabilo vai jaunāku versiju, lai nodrošinātu atbilstību vietējās varas noteikumiem.
 Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot darbību likumīgos frekvences kanālos, jaudas izvadi, kabeļu prasības un dinamiskās frekvences izvēles (DFS) prasības. Visām MikroTik radio ierīcēm jābūt uzstādītām atbilstoši instrukcijai.
-Šī īsā rokasgrāmata attiecas uz modeļiem: SXTR&EP06-A (SXT LTE6 kit-US)
 :::
+
+Šī īsā rokasgrāmata attiecas uz modeļiem: SXTR&EP06-A (SXT LTE6 kit-US)
 
 *Šī ir bezvadu tīkla ierīce. Produkta modeļa nosaukumu varat atrast uz produkta iepakojuma (ID).*
 *Lūdzu, apmeklējiet lietotāja rokasgrāmatas lapu [https://mt.lv/um-lv](https://mt.lv/um-lv), lai iegūtu pilnīgu un atjauninātu lietotāja rokasgrāmatu. Vai arī skenējiet QR kodu ar savu mobilo tālruni.*
@@ -775,15 +793,15 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 **Pirmie soļi:**
 
 - Atveriet Ethernet porta vāku;
-- Ievietojiet Micro SIM karti slotā ar mikroshēmu uz leju;
+- Ievietojiet SIM karti slotā, kā norādīts uz ierīces;
 - Pievienojiet ierīci komplektā iekļautajam PoE inžektoram, izmantojot Ethernet kabeli un pieslēdzot to pie data+power izvades;
 - Pievienojiet PoE inžektora datu galu datoram;
 - Pievienojiet strāvas adapteri PoE inžektoram;
-- Konfigurējiet savu ierīci, izmantojot tīmekļa pārlūkprogrammu, izmantojot *WebFig* vai *Winbox* rīku vietnē [https://mt.lv/winbox](https://mt.lv/winbox);
-- Pieslēdzieties ierīcei izmantojot *WebFig*, atverot savā pārlūkā http://192.168.188.1, vai lejupielādējiet rīku *Winbox* un dodieties uz cilni *Neighbors* un noklikšķiniet uz MAC adreses. Lietotājvārds ir *"admin"* bez paroles (vai dažiem modeļiem atrodiet lietotāja un bezvadu paroles uz uzlīmes);
+- Konfigurējiet savu ierīci, izmantojot tīmekļa pārlūkprogrammu, izmantojot *WebFig* vai *WinBox* rīku vietnē [https://mt.lv/winbox](https://mt.lv/winbox); **vairāki konfigurēšanas veidi ir pieejami piekļūstamības nodrošināšanai;**
+- Pieslēdzieties ierīcei izmantojot *WebFig*, atverot savā pārlūkā http://192.168.188.1, vai lejupielādējiet rīku *WinBox* un dodieties uz cilni *Neighbors* un noklikšķiniet uz MAC adreses. Lietotājvārds ir *"admin"* bez paroles (vai dažiem modeļiem atrodiet lietotāja un bezvadu paroles uz uzlīmes);
 - Noklikšķiniet uz pogas "Check for updates" un atjauniniet RouterOS līdz jaunākajai versijai. Jābūt ievietotai derīgai SIM karti un aktīvai interneta savienojumam;
-- Ierīces manuālai atjaunināšanai apmeklējiet produktu lapu vietnē [https://mikrotik.com/products](https://mikrotik.com/products), lai atrastu savu produktu. Nepieciešamie pakotnes ir pieejamas izvēlnē "Support&Downloads";
-- Augšupielādējiet lejupielādētās pakotnes uz WebFig vai Winbox sadaļu "Files" un pārstartējiet ierīci;
+- Lai manuāli atjauninātu ierīci, apmeklējiet mikrotik.com, izvēlieties savu modeli un atrodiet nepieciešamos pakotnes sadaļā "Downloads";
+- Augšupielādējiet lejupielādētās pakotnes uz WebFig vai WinBox sadaļu "Files" un pārstartējiet ierīci;
 - Atjauninot savu RouterOS programmatūru līdz jaunākajai versijai, varat nodrošināt optimālu veiktspēju, stabilitāti un drošības atjauninājumus;
 - Iestatiet sava maršrutētāja paroli.
 
@@ -805,8 +823,9 @@ Ražotājs: Mikrotikls SIA, Ūnijas iela 2, Rīga, Latvija, LV1039.
 :::warning
 Dan l-apparat jeħtieġ li jiġi aġġornat għal RouterOS v7.11.2 jew l-aħħar verżjoni stabbli, sabiex tkun assigurata l-konformità mar-regolamenti tal-awtorità lokali!
 Hija r-responsabbiltà tal-utenti finali li jsegwu r-regolamenti lokali tal-pajjiż, inkluż operazzjoni fi ħdan kanali tal-frekwenza legali, qawwa tal-ħruġ, rekwiżiti tal-kejbils u rekwiżiti tal-Għażla tal-Frekwenza Dynamic (DFS). L-apparati kollha tar-radju MikroTik għandhom jiġu installati skond l-istruzzjonijiet.
-Din il-Gwida Quick tkopri l-mudell: SXTR&EP06-A (SXT LTE6 kit-US)
 :::
+
+Din il-Gwida Quick tkopri l-mudell: SXTR&EP06-A (SXT LTE6 kit-US)
 
 *Dan huwa Apparat tan-Netwerk Wireless. Tista 'ssib l-isem tal-mudell tal-prodott fuq it-tikketta tal-każ (ID).*
 *Jekk jogħġbok żur il-paġna manwal tal-utent fuq [https://mt.lv/um-mt](https://mt.lv/um-mt) għall-manwal aġġornat tal-utent. Jew skennja l-kodiċi QR bit-telefon ċellulari tiegħek.*
@@ -821,15 +840,15 @@ Dan l-apparat jaċċetta input ta ’24 V DC, 1.2 A adapter tal-enerġija konnes
 **L-ewwel passi:**
 
 - Iftaħ il-bieb tal-port Ethernet;
-- Daħħal il-karta Micro SIM fis-slot, bil-chip jħares 'l isfel;
+- Daħħal is-SIM card fl-islott kif indikat fuq l-apparat;
 - Qabbad l-apparat mal-injettur PoE inkluż b'kejbil Ethernet mat-tarf data+power;
 - Qabbad it-tarf tad-dejta tal-injettur PoE mal-kompjuter;
 - Qabbad l-adapter tal-enerġija mal-injettur PoE;
-- Ikkonfigura t-tagħmir tiegħek billi tuża web browser permezz ta' *WebFig* jew l -għodda *Winbox* fuq [https://mt.lv/winbox](https://mt.lv/winbox);
-- Aċċessa *WebFig* billi tiftaħ http://192.168.188.1, u għal *Winbox*, niżżel l-għodda, innaviga fit- tab *Neighbors*, u kklikkja fuq l-indirizz MAC. L-isem tal-utent huwa *"admin"* mingħajr password (jew, għal xi mudelli, iċċekkja l-passwords tal-utent u mingħajr fili fuq l-istiker);
+- Ikkonfigura t-tagħmir tiegħek billi tuża web browser permezz ta' *WebFig* jew l -għodda *WinBox* fuq [https://mt.lv/winbox](https://mt.lv/winbox); **metodi multipli ta’ konfigurazzjoni huma disponibbli biex tiġi żgurata l-aċċessibbiltà;**
+- Aċċessa *WebFig* billi tiftaħ http://192.168.188.1, u għal *WinBox*, niżżel l-għodda, innaviga fit- tab *Neighbors*, u kklikkja fuq l-indirizz MAC. L-isem tal-utent huwa *"admin"* mingħajr password (jew, għal xi mudelli, iċċekkja l-passwords tal-utent u mingħajr fili fuq l-istiker);
 - Ikklikkja fuq il-buttuna "Check for updates" u agħġorna l-RouterOS għall-aħħar verżjoni. Għandek tkun hemm karta SIM valida imfassla u konnessjoni attiva tal-Internet;
-- Għal aġġornament manwali tal-apparat, żur il-paġna tal-prodotti fuq [https://mikrotik.com/products](https://mikrotik.com/products) biex tiskopri l-prodott tiegħek. Il-pakketti meħtieġa huma disponibbli taħt il-meni "Support&Downloads";
-- Żid id-pakketti li dawn tniżżel fil-meni "Files" ta 'WebFig jew Winbox u rirreboot l-apparat;
+- Għal aġġornament manwali tal-apparat, żur mikrotik.com, agħżel il-mudell tiegħek u sib il-pakketti meħtieġa fis-sezzjoni "Downloads";
+- Żid id-pakketti li dawn tniżżel fil-meni "Files" ta 'WebFig jew WinBox u rirreboot l-apparat;
 - Billi taġġorna l-software RouterOS għall-aħħar verżjoni, tista 'tiżgura prestazzjoni, stabbiltà u aġġornamenti ta' sikurezza ottimali;
 - Iffurmat il-password tar-router tiegħek.
 
@@ -853,6 +872,8 @@ Dit apparaat moet worden geüpgraded naar RouterOS v7.11.2 of de nieuwste stabie
 Het is de verantwoordelijkheid van de eindgebruiker om de lokale landelijke voorschriften te volgen, inclusief de werking binnen de wettelijke frequentiekanalen, uitgangsvermogen, bekabelingsvereisten en vereisten voor dynamische frequentiekeuze (DFS). Alle MikroTik-radioapparaten moeten volgens de instructies worden geïnstalleerd.
 :::
 
+Deze "SXTR kit" serie snelgidsen behandelt modellen: SXTR&EP06-A (SXT LTE6 kit-US).
+
 *Dit is een draadloos netwerkapparaat. U kunt de naam van het productmodel vinden op het etiket van de behuizing (ID).*
 *Ga naar de gebruikerspagina op [https://mt.lv/um-nl](https://mt.lv/um-nl) voor de volledige bijgewerkte gebruikershandleiding. Of scan de QR-code met uw mobiele telefoon.*
 *Technische specificaties, brochures en meer informatie over producten op [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -866,15 +887,15 @@ Dit apparaat accepteert invoer van 24 V DC, 1.2 A voedingsadapter aangesloten op
 **Eerste stappen:**
 
 - Open de ethernetpoortdeur;
-- Plaats de Micro SIM-kaart in de sleuf, met de chip naar beneden;
+- Plaats de SIM-kaart in de sleuf zoals aangegeven op het apparaat;
 - Sluit het apparaat aan op de meegeleverde PoE-injector met een Ethernet-kabel aan het data+power- uiteinde;
 - Sluit het data-uiteinde van de PoE-injector aan op de computer;
 - Sluit de voedingsadapter aan op de PoE-injector;
-- Configureer uw apparaat met behulp van een webbrowser via *WebFig* of de *Winbox* -tool op [https://mt.lv/winbox](https://mt.lv/winbox);
-- U krijgt toegang tot *WebFig* door http://192.168.188.1 te openen. Voor *Winbox* downloadt u de tool, navigeert u naar het tabblad *Neighbors* en klikt u op het MAC-adres. De gebruikersnaam is *"admin"* zonder wachtwoord (of, voor sommige modellen, controleer de gebruikers- en draadloze wachtwoorden op de sticker);
+- Configureer uw apparaat met behulp van een webbrowser via *WebFig* of de *WinBox*-tool op [https://mt.lv/winbox](https://mt.lv/winbox); **er zijn meerdere configuratiemethoden beschikbaar om toegankelijkheid te waarborgen;**
+- U krijgt toegang tot *WebFig* door http://192.168.188.1 te openen. Voor *WinBox* downloadt u de tool, navigeert u naar het tabblad *Neighbors* en klikt u op het MAC-adres. De gebruikersnaam is *"admin"* zonder wachtwoord (of, voor sommige modellen, controleer de gebruikers- en draadloze wachtwoorden op de sticker);
 - Klik op de knop "Check for updates" en update RouterOS naar de nieuwste versie. Er moet een geldige SIM-kaart zijn ingevoegd en een actieve internetverbinding zijn;
-- Voor een handmatige update van het apparaat, bezoek de productpagina op [https://mikrotik.com/products](https://mikrotik.com/products) om uw product te vinden. De benodigde pakketten zijn toegankelijk onder het menu "Support&Downloads";
-- Upload gedownloade pakketten naar het WebFig- of Winbox-"Files"-menu en herstart het apparaat;
+- Voor een handmatige update van het apparaat, ga naar mikrotik.com, selecteer uw model en vind de benodigde pakketten in de sectie "Downloads";
+- Upload gedownloade pakketten naar het WebFig- of WinBox-"Files"-menu en herstart het apparaat;
 - Door uw RouterOS-software bij te werken naar de nieuwste versie, kunt u optimale prestaties, stabiliteit en beveiligingsupdates garanderen;
 - Stel het wachtwoord van uw router in.
 
@@ -896,8 +917,9 @@ Fabrikant: Mikrotikls SIA, Unijas iela 2, Riga, Letland, LV1039.
 :::warning
 To urządzenie musi zostać zaktualizowane do wersji RouterOS v7.11.2 lub najnowszej stabilnej wersji, aby zapewnić zgodność z lokalnymi przepisami!
 Użytkownicy końcowi są zobowiązani do przestrzegania lokalnych przepisów krajowych, w tym działania w ramach legalnych kanałów częstotliwości, mocy wyjściowej, wymagań dotyczących okablowania i wymagań dynamicznego wyboru częstotliwości (DFS). Wszystkie urządzenia radiowe MikroTik należy zainstalować zgodnie z instrukcjami.
-Niniejszy Krótki przewodnik obejmuje model: SXTR&EP06-A (SXT LTE6 kit-US)
 :::
+
+Niniejszy Krótki przewodnik obejmuje model: SXTR&EP06-A (SXT LTE6 kit-US)
 
 *To jest urządzenie sieci bezprzewodowej. Nazwę modelu produktu można znaleźć na etykiecie skrzynki (ID).*
 *Odwiedź stronę instrukcji użytkownika na [https://mt.lv/um-pl](https://mt.lv/um-pl), aby uzyskać pełną aktualną instrukcję obsługi. Lub zeskanuj kod QR za pomocą telefonu komórkowego.*
@@ -912,15 +934,15 @@ To urządzenie akceptuje wejście zasilacza 24 V DC, 1.2 A podłączonego do PoE
 **Pierwsze kroki:**
 
 - Otwórz drzwiczki portu Ethernet;
-- Włóż kartę Micro SIM do gniazda, chipem do dołu;
+- Włóż kartę SIM do gniazda zgodnie z oznaczeniami na urządzeniu;
 - Podłącz urządzenie do dołączonego wtryskiwacza PoE za pomocą kabla Ethernet do końca data+power;
 - Podłącz końcówkę danych wtryskiwacza PoE do komputera;
 - Podłącz zasilacz do wtryskiwacza PoE;
-- Skonfiguruj swoje urządzenie za pomocą przeglądarki internetowej za pomocą narzędzia *WebFig* lub *Winbox* pod adresem [https://mt.lv/winbox](https://mt.lv/winbox);
-- Uzyskaj dostęp do *WebFig,* otwierając http://192.168.188.1, a w przypadku *Winbox* pobierz narzędzie, przejdź do karty *Neighbors* i kliknij adres MAC. Nazwa użytkownika to *"admin"* bez hasła (lub, w przypadku niektórych modeli, sprawdź hasło użytkownika i hasło sieci bezprzewodowej na naklejce);
+- Skonfiguruj swoje urządzenie za pomocą przeglądarki internetowej za pomocą narzędzia *WebFig* lub *WinBox* pod adresem [https://mt.lv/winbox](https://mt.lv/winbox); **dostępnych jest wiele metod konfiguracji w celu zapewnienia dostępności;**
+- Uzyskaj dostęp do *WebFig,* otwierając http://192.168.188.1, a w przypadku *WinBox* pobierz narzędzie, przejdź do karty *Neighbors* i kliknij adres MAC. Nazwa użytkownika to *"admin"* bez hasła (lub, w przypadku niektórych modeli, sprawdź hasło użytkownika i hasło sieci bezprzewodowej na naklejce);
 - Kliknij przycisk "Check for updates" i zaktualizuj RouterOS do najnowszej wersji. Musi być włożona ważna karta SIM i aktywne połączenie internetowe;
-- Dla ręcznej aktualizacji urządzenia odwiedź stronę produktów na [https://mikrotik.com/products](https://mikrotik.com/products), aby znaleźć swój produkt. Wymagane pakiety są dostępne w menu "Support&Downloads";
-- Wgraj pobrane pakiety do menu "Files" w WebFig lub Winbox i zrestartuj urządzenie;
+- Aby ręcznie zaktualizować urządzenie, odwiedź mikrotik.com, wybierz swój model i znajdź wymagane pakiety w sekcji "Downloads";
+- Wgraj pobrane pakiety do menu "Files" w WebFig lub WinBox i zrestartuj urządzenie;
 - Aktualizując oprogramowanie RouterOS do najnowszej wersji, zapewnisz optymalną wydajność, stabilność i aktualizacje zabezpieczeń;
 - Skonfiguruj hasło do routera.
 
@@ -942,8 +964,9 @@ Producent: Mikrotikls SIA, Unijas iela 2, Riga, Łotwa, LV1039.
 :::warning
 Este dispositivo precisa ser atualizado para o RouterOS v7.11.2 ou a versão estável mais recente, para garantir a conformidade com os regulamentos das autoridades locais!
 É responsabilidade do usuário final seguir as regulamentações locais do país, incluindo a operação dentro dos canais legais de frequência, potência de saída, requisitos de cabeamento e requisitos de Seleção Dinâmica de Frequência (DFS). Todos os dispositivos de rádio MikroTik devem ser instalados de acordo com as instruções.
-Este Guia Rápido abrange o modelo: SXTR&EP06-A (SXT LTE6 kit-US)
 :::
+
+Este Guia Rápido abrange o modelo: SXTR&EP06-A (SXT LTE6 kit-US)
 
 *Este é o dispositivo de rede sem fio. Você pode encontrar o nome do modelo do produto no rótulo da caixa (ID).*
 *Visite a página do manual do usuário em [https://mt.lv/um-pt](https://mt.lv/um-pt) para obter o manual do usuário completo e atualizado. Ou digitalize o código QR com seu telefone celular.*
@@ -958,15 +981,15 @@ Este dispositivo aceita entrada de 24 V DC,1.2 A adaptador de energia conectado 
 **Primeiros passos:**
 
 - Abra a porta da porta Ethernet;
-- Insira o cartão Micro SIM no slot, com o chip voltado para baixo;
+- Insira o cartão SIM no slot conforme indicado no dispositivo;
 - Conecte o dispositivo ao injetor PoE incluído com um cabo Ethernet na extremidade data+power;
 - Conecte a extremidade de dados do injetor PoE ao computador;
 - Conecte o adaptador de energia ao injetor PoE;
-- Configure seu dispositivo usando um navegador da web através do *WebFig* ou da ferramenta *Winbox* em [https://mt.lv/winbox](https://mt.lv/winbox);
-- Acesse *WebFig* abrindo http://192.168.188.1, e para *Winbox*, baixe a ferramenta, navegue até a aba *Neighbors* e clique no endereço MAC. O nome de usuário é *"admin"* sem senha (ou, para alguns modelos, verifique as senhas de usuário e wireless no adesivo);
+- Configure seu dispositivo usando um navegador da web através do *WebFig* ou da ferramenta *WinBox* em [https://mt.lv/winbox](https://mt.lv/winbox); **estão disponíveis vários métodos de configuração para garantir a acessibilidade;**
+- Acesse *WebFig* abrindo http://192.168.188.1, e para *WinBox*, baixe a ferramenta, navegue até a aba *Neighbors* e clique no endereço MAC. O nome de usuário é *"admin"* sem senha (ou, para alguns modelos, verifique as senhas de usuário e wireless no adesivo);
 - Clique no botão "Check for updates" e atualize o RouterOS para a versão mais recente. Deve ter um cartão SIM válido inserido e uma conexão de Internet ativa;
-- Para uma atualização manual do dispositivo, visite a página de produtos em [https://mikrotik.com/products](https://mikrotik.com/products) para encontrar seu produto. Os pacotes necessários estão acessíveis no menu "Support&Downloads";
-- Carregue os pacotes baixados no menu "Files" do WebFig ou Winbox e reinicie o dispositivo;
+- Para atualizar manualmente o dispositivo, visite mikrotik.com, selecione o seu modelo e localize os pacotes necessários na seção "Downloads";
+- Carregue os pacotes baixados no menu "Files" do WebFig ou WinBox e reinicie o dispositivo;
 - Ao atualizar seu software RouterOS para a versão mais recente, você pode garantir desempenho, estabilidade e atualizações de segurança ideais;
 - Configure a senha do seu roteador.
 
@@ -988,8 +1011,9 @@ Fabricante: Mikrotikls SIA, Unijas iela 2, Riga, Letônia, LV1039.
 :::warning
 Acest dispozitiv trebuie actualizat la RouterOS v7.11.2 sau la cea mai recentă versiune stabilă, pentru a asigura respectarea reglementărilor autorității locale!
 Este responsabilitatea utilizatorilor finali să urmeze reglementările locale ale țărilor, inclusiv operarea în cadrul canalelor de frecvență legale, puterea de ieșire, cerințele de cablare și cerințele de selecție a frecvenței dinamice (DFS). Toate dispozitivele radio MikroTik trebuie instalate conform instrucțiunilor.
-Acest Ghid rapid acoperă modelul: SXTR&EP06-A (SXT LTE6 kit-US)
 :::
+
+Acest Ghid rapid acoperă modelul: SXTR&EP06-A (SXT LTE6 kit-US)
 
 *Acesta este dispozitivul de rețea wireless. Puteți găsi numele modelului produsului pe eticheta carcasei (ID).*
 *Vă rugăm să vizitați pagina manualului utilizatorului de pe [https://mt.lv/um-ro](https://mt.lv/um-ro) pentru manualul complet actualizat. Sau scanează codul QR cu telefonul tău mobil.*
@@ -1004,15 +1028,15 @@ Acest dispozitiv acceptă introducerea de 24 V DC, 1.2 Un adaptor de alimentare 
 **Primii pasi:**
 
 - Deschideți portul Ethernet;
-- Introduceți cardul Micro SIM în slot, cu cipul orientat în jos;
+- Introduceți cartela SIM în slot conform indicațiilor de pe dispozitiv;
 - Conectați dispozitivul la injectorul PoE inclus cu un cablu Ethernet la capătul data+power;
 - Conectați capătul de date al injectorului PoE la computer;
 - Conectați adaptorul de alimentare la injectorul PoE;
-- Configurați dispozitivul folosind un browser web prin *WebFig* sau instrumentul *Winbox* la [https://mt.lv/winbox](https://mt.lv/winbox);
-- Accesați *WebFig* deschizând http://192.168.188.1, iar pentru *Winbox*, descărcați instrumentul, navigați la fila *Neighbors* și faceți clic pe adresa MAC. Numele de utilizator este *"admin"* fără parolă (sau, pentru unele modele, verificați parolele de utilizator și wireless pe autocolant);
+- Configurați dispozitivul folosind un browser web prin *WebFig* sau instrumentul *WinBox* la [https://mt.lv/winbox](https://mt.lv/winbox); **sunt disponibile mai multe metode de configurare pentru a asigura accesibilitatea;**
+- Accesați *WebFig* deschizând http://192.168.188.1, iar pentru *WinBox*, descărcați instrumentul, navigați la fila *Neighbors* și faceți clic pe adresa MAC. Numele de utilizator este *"admin"* fără parolă (sau, pentru unele modele, verificați parolele de utilizator și wireless pe autocolant);
 - Faceți clic pe butonul "Check for updates" și actualizați RouterOS la cea mai recentă versiune. Trebuie să aveți o cartelă SIM validă inserată și o conexiune la internet activă;
-- Pentru o actualizare manuală a dispozitivului, vizitați pagina de produse la [https://mikrotik.com/products](https://mikrotik.com/products) pentru a vă găsi produsul. Pachetele necesare sunt accesibile în meniul "Support&Downloads";
-- Încărcați pachetele descărcate în meniul "Files" al WebFig sau Winbox și reporniți dispozitivul;
+- Pentru actualizarea manuală a dispozitivului, accesați mikrotik.com, selectați modelul dvs. și găsiți pachetele necesare în secțiunea "Downloads";
+- Încărcați pachetele descărcate în meniul "Files" al WebFig sau WinBox și reporniți dispozitivul;
 - Prin actualizarea software-ului RouterOS la cea mai recentă versiune, puteți asigura performanțe, stabilitate și actualizări de securitate optime;
 - Setați parola routerului.
 
@@ -1034,8 +1058,9 @@ Producător: Mikrotikls SIA, Unijas iela 2, Riga, Letonia, LV1039.
 :::warning
 Toto zariadenie musí byť aktualizované na RouterOS v7.11.2 alebo na najnovšiu stabilnú verziu, aby sa zabezpečilo dodržiavanie predpisov miestnych úradov!
 Je na konečných užívateľoch, aby dodržiavali miestne predpisy, vrátane prevádzky v rámci legálnych frekvenčných kanálov, výstupného výkonu, požiadaviek na kabeláž a požiadaviek na dynamický výber frekvencie (DFS). Všetky rádiové zariadenia MikroTik musia byť nainštalované podľa pokynov.
-Táto Stručná príručka sa týka modelu: SXTR&EP06-A (SXT LTE6 kit-US)
 :::
+
+Táto Stručná príručka sa týka modelu: SXTR&EP06-A (SXT LTE6 kit-US)
 
 *Toto je bezdrôtové sieťové zariadenie. Názov modelu produktu nájdete na štítku prípadu (ID).*
 *Úplnú aktualizovanú používateľskú príručku nájdete na stránke používateľskej príručky na adrese [https://mt.lv/um-sk](https://mt.lv/um-sk). Alebo naskenujte QR kód pomocou mobilného telefónu.*
@@ -1050,15 +1075,15 @@ Toto zariadenie prijíma vstup 24 V DC, 1.2 A napájacieho adaptéra pripojenéh
 **Prvé kroky:**
 
 - Otvorte dvere portu Ethernet;
-- Vložte Micro SIM kartu do slotu, čipom nadol;
+- Vložte SIM kartu do slotu podľa označenia na zariadení;
 - Pripojte zariadenie k priloženému PoE injektoru pomocou ethernetového kábla ku koncu data+power;
 - Pripojte dátový koniec PoE injektora k počítaču;
 - Pripojte napájací adaptér k PoE injektoru;
-- Nakonfigurujte svoje zariadenie pomocou webového prehliadača cez *WebFig* alebo nástroj *Winbox* na [https://mt.lv/winbox](https://mt.lv/winbox);
-- Prejdite na *číslo WebFig* otvorením http://192.168.188.1 a pre *číslo Winbox* si stiahnite nástroj, prejdite na kartu *Neighbors* a kliknite na adresu MAC. Používateľské meno je *"admin"* bez hesla (alebo pri niektorých modeloch skontrolujte používateľské a bezdrôtové heslo na nálepke);
+- Nakonfigurujte svoje zariadenie pomocou webového prehliadača cez *WebFig* alebo nástroj *WinBox* na [https://mt.lv/winbox](https://mt.lv/winbox); **na zabezpečenie prístupnosti sú k dispozícii viaceré metódy konfigurácie;**
+- Prejdite na *číslo WebFig* otvorením http://192.168.188.1 a pre *číslo WinBox* si stiahnite nástroj, prejdite na kartu *Neighbors* a kliknite na adresu MAC. Používateľské meno je *"admin"* bez hesla (alebo pri niektorých modeloch skontrolujte používateľské a bezdrôtové heslo na nálepke);
 - Kliknite na tlačidlo "Check for updates" a aktualizujte RouterOS na najnovšiu verziu. Musí byť vložená platná SIM karta a aktívne internetové pripojenie;
-- Pre manuálne aktualizovanie zariadenia navštívte stránku produktov na [https://mikrotik.com/products](https://mikrotik.com/products), aby ste našli svoj produkt. Požadované balíky sú dostupné v ponuke "Support&Downloads";
-- Nahrajte stiahnuté balíky do menu "Files" v aplikácii WebFig alebo Winbox a reštartujte zariadenie;
+- Na manuálnu aktualizáciu zariadenia navštívte mikrotik.com, vyberte svoj model a nájdite požadované balíčky v sekcii "Downloads";
+- Nahrajte stiahnuté balíky do menu "Files" v aplikácii WebFig alebo WinBox a reštartujte zariadenie;
 - Aktualizáciou softvéru RouterOS na najnovšiu verziu môžete zabezpečiť optimálny výkon, stabilitu a bezpečnostné aktualizácie;
 - Nastavte heslo pre váš router.
 
@@ -1080,8 +1105,9 @@ Výrobca: Mikrotikls SIA, Unijas iela 2, Riga, Lotyšsko, LV1039.
 :::warning
 To napravo je treba nadgraditi na RouterOS v7.11.2 ali najnovejšo stabilno različico, da se zagotovi skladnost z lokalnimi predpisi!
 Končni uporabniki so odgovorni za upoštevanje lokalnih predpisov, vključno z delovanjem v zakonitih frekvenčnih kanalih, izhodno močjo, zahtevami za kabliranje in zahtevami dinamičnega izbiranja frekvenc (DFS). Vse radijske naprave MikroTik morajo biti nameščene v skladu z navodili.
-Ta hitri vodnik zajema model: SXTR&EP06-A (SXT LTE6 kit-US)
 :::
+
+Ta hitri vodnik zajema model: SXTR&EP06-A (SXT LTE6 kit-US)
 
 *To je brezžična omrežna naprava. Ime modela izdelka najdete na nalepki (ID).*
 *Za popoln posodobitev uporabniškega priročnika obiščite stran z navodili na strani [https://mt.lv/um-sl](https://mt.lv/um-sl). Ali pa skenirajte QR kodo s svojim mobilnim telefonom.*
@@ -1096,15 +1122,15 @@ Ta naprava sprejema vhod 24 V DC, 1.2 A napajalnika, priključen na PoE, ki je n
 **Prvi koraki:**
 
 - Odprite vrata vrat Ethernet;
-- Vstavite kartico Micro SIM v režo, s čipom navzdol;
+- Vstavite kartico SIM v režo, kot je označeno na napravi;
 - Povežite napravo s priloženim injektorjem PoE z ethernetnim kablom na koncu data+power;
 - Priključite podatkovni konec injektorja PoE na računalnik;
 - Priključite napajalnik na injektor PoE;
-- Konfigurirajte svojo napravo s spletnim brskalnikom prek *WebFig* ali orodja *Winbox* na [https://mt.lv/winbox](https://mt.lv/winbox);
-- Dostopite do *WebFig* tako, da odprete http://192.168.188.1, za *Winbox* pa prenesite orodje, pojdite na zavihek *Neighbors* in kliknite naslov MAC. Uporabniško ime je *"admin"* brez gesla (ali pri nekaterih modelih preverite uporabniško in brezžično geslo na nalepki);
+- Konfigurirajte svojo napravo s spletnim brskalnikom prek *WebFig* ali orodja *WinBox* na [https://mt.lv/winbox](https://mt.lv/winbox); **na voljo je več metod konfiguracije za zagotovitev dostopnosti;**
+- Dostopite do *WebFig* tako, da odprete http://192.168.188.1, za *WinBox* pa prenesite orodje, pojdite na zavihek *Neighbors* in kliknite naslov MAC. Uporabniško ime je *"admin"* brez gesla (ali pri nekaterih modelih preverite uporabniško in brezžično geslo na nalepki);
 - Kliknite gumb "Check for updates" in posodobite RouterOS na najnovejšo različico. Vstaviti morate veljavno SIM kartico in imeti aktiven internetni priključek;
-- Za ročno posodobitev naprave obiščite stran izdelkov na [https://mikrotik.com/products](https://mikrotik.com/products), da najdete svoj izdelek. Potrebni paketi so dostopni v meniju "Support&Downloads";
-- Naložite prenesene pakete v meni "Files" v aplikaciji WebFig ali Winbox in znova zaženite napravo;
+- Za ročno posodobitev naprave obiščite mikrotik.com, izberite svoj model in poiščite potrebne pakete v razdelku "Downloads";
+- Naložite prenesene pakete v meni "Files" v aplikaciji WebFig ali WinBox in znova zaženite napravo;
 - Z nadgradnjo programske opreme RouterOS na najnovejšo različico lahko zagotovite optimalno delovanje, stabilnost in posodobitve varnosti;
 - Nastavite geslo za svoj usmerjevalnik.
 
@@ -1128,6 +1154,8 @@ Den här enheten måste uppgraderas till RouterOS v7.11.2 eller den senaste stab
 Det är slutanvändarnas ansvar att följa lokala landsregler, inklusive drift inom lagliga frekvenskanaler, utgångseffekt, kablingskrav och DFS-krav (Dynamic Frequency Selection). Alla MikroTik-radioenheter måste installeras enligt instruktionerna.
 :::
 
+Den här "SXTR kit" snabbguideserien täcker modellerna: SXTR&EP06-A (SXT LTE6 kit-US).
+
 *Det här är trådlöst nätverksenhet. Du hittar produktmodellnamnet på etiketten (ID).*
 *Besök användarmanualsidan på [https://mt.lv/um-sv](https://mt.lv/um-sv) för en fullständig uppdaterad användarmanual. Eller skanna QR-koden med din mobiltelefon.*
 *Tekniska specifikationer, broschyrer och mer information om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -1141,15 +1169,15 @@ Denna enhet accepterar ingång på 24 V DC, 1.2 En strömadapter ansluten till P
 **Första stegen:**
 
 - Öppna Ethernet-portdörren;
-- Sätt in Micro SIM-kortet i facket, med chipet nedåt;
+- Sätt i SIM-kortet i facket enligt anvisningarna på enheten;
 - Anslut enheten till den medföljande PoE-injektorn med en Ethernet-kabel till data+power -änden;
 - Anslut dataänden på PoE-injektorn till datorn;
 - Anslut strömadaptern till PoE-injektorn;
-- Konfigurera din enhet med en webbläsare via *WebFig* eller verktyget *Winbox* på [https://mt.lv/winbox](https://mt.lv/winbox);
-- Gå till *WebFig* genom att öppna http://192.168.188.1 och för *Winbox* ladda ner verktyget, navigera till fliken *Neighbors* och klicka på MAC-adressen. Användarnamnet är *"admin"* utan lösenord (eller, för vissa modeller, kontrollera användar- och trådlösa lösenord på klistermärket);
+- Konfigurera din enhet med en webbläsare via *WebFig* eller verktyget *WinBox* på [https://mt.lv/winbox](https://mt.lv/winbox); **flera konfigurationsmetoder är tillgängliga för att säkerställa tillgänglighet;**
+- Gå till *WebFig* genom att öppna http://192.168.188.1 och för *WinBox* ladda ner verktyget, navigera till fliken *Neighbors* och klicka på MAC-adressen. Användarnamnet är *"admin"* utan lösenord (eller, för vissa modeller, kontrollera användar- och trådlösa lösenord på klistermärket);
 - Klicka på knappen "Check for updates" och uppdatera RouterOS till den senaste versionen. Det måste finnas ett giltigt SIM-kort isatt och en aktiv internetanslutning;
-- För en manuell uppdatering av enheten, besök produktsidan på [https://mikrotik.com/products](https://mikrotik.com/products) för att hitta din produkt. De nödvändiga paketen finns under menyn "Support&Downloads";
-- Ladda upp nedladdade paket till WebFig eller Winbox "Files" -menyn och starta om enheten;
+- För manuell uppdatering av enheten, gå till mikrotik.com, välj din modell och hitta de nödvändiga paketen i avsnittet "Downloads";
+- Ladda upp nedladdade paket till WebFig eller WinBox "Files" -menyn och starta om enheten;
 - Genom att uppgradera din RouterOS-programvara till den senaste versionen kan du säkerställa optimal prestanda, stabilitet och säkerhetsuppdateringar;
 - Ställ in lösenordet för din router.
 
@@ -1171,8 +1199,9 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 :::warning
 该设备需要升级到RouterOS v7.11.2或最新的稳定版本，以确保符合地方法规！
 最终用户有责任遵守当地国家/地区的法规，包括在合法频道内运行，输出功率，电缆要求以及动态频率选择（DFS）要求。必须按照说明安装所有MikroTik无线电设备。
-本快速指南介绍了以下型号： SXTR&EP06-A (SXT LTE6 kit-US)
 :::
+
+本快速指南介绍了以下型号： SXTR&EP06-A (SXT LTE6 kit-US)
 
 *这是无线网络设备。* *您可以在包装箱标签（ID）上找到产品型号名称。*
 *请访问[https://mt.lv/um-zh](https://mt.lv/um-zh) 上的用户手册页面，以获取最新的用户手册。 或使用手机扫描QR码。*
@@ -1187,15 +1216,15 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 **第一步：**
 
 - 打开以太网端口门；
-- 将Micro SIM卡插入插槽，芯片面朝下;
+- 按照设备上的指示将 SIM 卡插入卡槽中；
 - 用以太网线将设备连接到附带的 PoE 注入器的data+power端；
 - 将PoE供电器的数据端连接至电脑；
 - 将电源适配器连接至 PoE 供电器；
-- 使用网络浏览器通过 *WebFig* 或 *Winbox* 工具（[https://mt.lv/winbox](https://mt.lv/winbox) ）配置您的设备；
-- 通过打开http://192.168.188.1 访问 *WebFig*，对于 *Winbox*，下载该工具，导航到 *Neighbors* 选项卡，然后单击 MAC 地址。用户名是 *"admin"* ，没有密码（或者，对于某些型号，请检查贴纸上的用户和无线密码）；
+- 使用网络浏览器通过 *WebFig* 或 *WinBox* 工具（[https://mt.lv/winbox](https://mt.lv/winbox) ）配置您的设备； **提供多种配置方法以确保可访问性；**
+- 通过打开http://192.168.188.1 访问 *WebFig*，对于 *WinBox*，下载该工具，导航到 *Neighbors* 选项卡，然后单击 MAC 地址。用户名是 *"admin"*，没有密码（或者，对于某些型号，请检查贴纸上的用户和无线密码）；
 - 单击"Check for updates"按钮并将RouterOS更新到最新版本。必须插入有效的SIM卡并具有活动的互联网连接;
-- 对于设备的手动更新，请访问[https://mikrotik.com/products](https://mikrotik.com/products) 上的产品页面以找到您的产品。所需的软件包可在"Support&Downloads"菜单中找到;
-- 将下载的软件包上传到WebFig或Winbox的"Files"菜单，并重新启动设备;
+- 要手动更新设备，请访问 mikrotik.com，选择您的型号，并在"Downloads"部分找到所需的软件包；
+- 将下载的软件包上传到WebFig或WinBox的"Files"菜单，并重新启动设备;
 - 通过将RouterOS软件升级到最新版本，可以确保最佳性能、稳定性和安全更新;
 - 设置您的路由器密码。
 
@@ -1219,6 +1248,8 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 Конечные пользователи несут ответственность за соблюдение местных нормативных требований, включая работу в рамках допустимых частотных каналов, выходную мощность, требования к кабельным системам и требования к динамическому выбору частоты (DFS). Все радиоустройства MikroTik должны быть установлены в соответствии с инструкциями.
 :::
 
+Эта серия кратких руководств "SXTR kit" охватывает модели: SXTR&EP06-A (SXT LTE6 kit-US).
+
 *Это беспроводное сетевое устройство. Вы можете найти название модели продукта на ярлыке кейса (ID).*
 *Пожалуйста, посетите страницу руководства пользователя на [https://mt.lv/um-ru](https://mt.lv/um-ru), чтобы ознакомиться с полным актуальным руководством пользователя. Или отсканируйте QR-код с помощью мобильного телефона.*
 *Технические характеристики, брошюры и дополнительная информация о продуктах на [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -1232,15 +1263,15 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 **Первые шаги:**
 
 - Откройте дверь порта Ethernet;
-- Вставьте Micro SIM-карту в слот, чипом вниз;
+- Вставьте SIM-карту в слот в соответствии с обозначениями на устройстве;
 - Подключите устройство к входящему в комплект PoE-инжектору с помощью кабеля Ethernet к концу data+power;
 - Подключите конец данных PoE-инжектора к компьютеру;
 - Подключите адаптер питания к PoE-инжектору;
-- Настройте свое устройство при помощи веб-браузера и *WebFig* или утилиты *Winbox*[https://mt.lv/winbox](https://mt.lv/winbox);
-- Откройте адрес в веб-браузере http://192.168.188.1, или, используя *Winbox* перейдите на вкладку *Neighbors* и нажмите на MAC-адрес. Имя пользователя - *"admin"* без пароля (или, для некоторых моделей, проверьте пароль пользователя и пароль беспроводной сети на наклейке);
+- Настройте свое устройство при помощи веб-браузера и *WebFig* или утилиты *WinBox*[https://mt.lv/winbox](https://mt.lv/winbox); **существует несколько методов настройки для обеспечения доступности;**
+- Откройте адрес в веб-браузере http://192.168.188.1, или, используя *WinBox* перейдите на вкладку *Neighbors* и нажмите на MAC-адрес. Имя пользователя - *"admin"* без пароля (или, для некоторых моделей, проверьте пароль пользователя и пароль беспроводной сети на наклейке);
 - Нажмите кнопку "Check for updates" и обновите RouterOS до последней версии. Должна быть вставлена действующая SIM-карта и активное интернет-подключение;
-- Для ручного обновления устройства посетите страницу продуктов на [https://mikrotik.com/products](https://mikrotik.com/products), чтобы найти свой продукт. Необходимые пакеты доступны в меню "Support&Downloads";
-- Загрузите скачанные пакеты в меню "Files" в WebFig или Winbox и перезагрузите устройство;
+- Для ручного обновления устройства зайдите на mikrotik.com, выберите свою модель и найдите необходимые пакеты в разделе "Downloads";
+- Загрузите скачанные пакеты в меню "Files" в WebFig или WinBox и перезагрузите устройство;
 - Обновив программное обеспечение RouterOS до последней версии, вы можете обеспечить оптимальную производительность, стабильность и обновления безопасности;
 - Установите пароль для вашего маршрутизатора.
 
@@ -1291,15 +1322,15 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 **Перші кроки:**
 
 - Відкрийте кришку для доступу до портів Ethernet;
-- Вставте Micro SIM-карту в слот, чипом донизу;
+- Вставте SIM-картку в слот відповідно до позначень на пристрої;
 - Під’єднайте пристрій до PoE-інжектора, що входить до комплекту, за допомогою кабелю Ethernet до кінця передачі даних+живлення *"data+power"*;
 - Підключіть кінець даних PoE-інжектора до комп’ютера;
 - Підключіть адаптер живлення до PoE-інжектора;
-- Налаштуйте свій пристрій за допомогою веб-браузера через *WebFig,* або інструменту *Winbox* [https://mt.lv/winbox](https://mt.lv/winbox);
-- Відкритйе адресу http://192.168.188.1 у *WebFig,* або перейдіть на вкладку *Neighbors* у *Winbox*, і натисніть на MAC-адресу. Ім’я користувача *"admin"* без пароля (або, для деяких моделей, перевірте пароль користувача та пароль бездротового зв’язку на наклейці);
+- Налаштуйте свій пристрій за допомогою веб-браузера через *WebFig,* або інструменту *WinBox* [https://mt.lv/winbox](https://mt.lv/winbox); **існує декілька методів налаштування для забезпечення доступності;**
+- Відкритйе адресу http://192.168.188.1 у *WebFig*, або перейдіть на вкладку *Neighbors* у *WinBox*, і натисніть на MAC-адресу. Ім’я користувача *"admin"* без пароля (або, для деяких моделей, перевірте пароль користувача та пароль бездротового зв’язку на наклейці);
 - Клацніть кнопку "Check for updates" і оновіть RouterOS до останньої версії. Має бути вставлена дійсна SIM-карта і активне Інтернет-з'єднання;
-- Для ручного оновлення пристрою відвідайте сторінку продуктів на [https://mikrotik.com/products](https://mikrotik.com/products), щоб знайти свій продукт. Потрібні пакети доступні в меню "Support&Downloads";
-- Завантажте завантажені пакети в меню "Files" у WebFig або Winbox та перезавантажте пристрій;
+- Щоб оновити пристрій вручну, відвідайте сторінку продуктів за адресою mikrotik.com, виберіть свою модель і знайдіть потрібні пакети в розділі "Downloads";
+- Завантажте завантажені пакети в меню "Files" у WebFig або WinBox та перезавантажте пристрій;
 - Оновивши програмне забезпечення RouterOS до останньої версії, ви можете забезпечити оптимальну продуктивність, стабільність та оновлення безпеки;
 - Встановіть пароль для вашого маршрутизатора.
 
@@ -1316,7 +1347,9 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 
 Виробник: Mikrotikls SIA, Unijas iela 2, Рига, Латвія, LV1039.
 
+:::warning
 Справжнім Mikrotikls SIA заявляє, що маршрутизатор відповідає основним вимогам та іншим відповідним положенням директиви 2014/53/EC, а також суттєвим вимогам Технічного регламенту радіообладнання, затвердженого постановою Кабінету Міністрів України від 24 травня 2017 року № 355.
+:::
 
 ## Federal Communication Commission Interference Statement
 

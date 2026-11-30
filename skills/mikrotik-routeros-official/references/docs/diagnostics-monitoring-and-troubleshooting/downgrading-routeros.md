@@ -2,7 +2,7 @@
 
 > Learn how to downgrade RouterOS to a previous version, including pre-downgrade checks, architecture verification, and step-by-step instructions.
 
-You can downgrade RouterOS **only as far as the minimum version supported by your hardware**. Check it with the following command:
+Two limits decide how far you can downgrade. The first is the minimum RouterOS version supported by your hardware; the second is the device-mode `allowed-versions` list, which blocks a release that is not on it unless `install-any-version` is enabled. Check the minimum version with the following command:
 
 ```ros
 /system/resource/print
@@ -26,15 +26,17 @@ You can downgrade RouterOS **only as far as the minimum version supported by you
                  platform: MikroTik
 ```
 
-The `minimum-version` field is the oldest RouterOS release supported by your hardware's bootloader. The exact value depends on the device. In earlier RouterOS versions the same value was shown as `factory-software` — treat that field identically if your version still prints it.
+The `minimum-version` field is the oldest RouterOS release supported by your hardware's bootloader. The exact value depends on the device. The same value can appear as `factory-software` in older output; treat that field identically.
 
 :::warning
 Attempting to install a version older than `minimum-version` can cause severe system instability or brick the device.
 :::
 
+RouterOS also refuses a package whose version is outside the device-mode `allowed-versions` list. Check the list in `/system/device-mode/print`; a target outside it fails with `will not install package ... not allowed by device-mode`. Enabling `install-any-version` in [Device mode](../system-information-and-utilities/device-mode) permits such a target.
+
 ## Before you start
 
-- **Back up everything.** Configuration syntax changes between major versions. A direct downgrade can corrupt settings. Generate a [binary backup (`.backup`)](../getting-started/configuration-management/backup.md) and an [export file (`.rsc`)](../getting-started/configuration-management/#export-the-configuration) before proceeding.
+- **Back up everything.** Configuration syntax changes between major versions. A direct downgrade can corrupt settings. Generate a [binary backup (`.backup`)](../getting-started/configuration-management/backup) and an [export file (`.rsc`)](../getting-started/configuration-management/#export-the-configuration) before proceeding.
 - **Security and stability.** Keep in mind that reverting to legacy versions exposes your router to older software bugs and patched security vulnerabilities.
 
 ## Downgrade procedure

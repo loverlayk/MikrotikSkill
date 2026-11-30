@@ -443,7 +443,6 @@ A Bridge handler is used if the following conditions are met:
 - *use-ip-firewall* is disabled.
 - No mesh, MetaRouter interface configuration.
 - sniffer, torch, and traffic generator are not running.
-- bridge dhcp-snooping is disabled.
 
 :::warning
 FastPath on the vlan-filtering bridge does NOT support priority-tagged packets (packets with VLAN header but VLAN ID = 0). Those packets are redirected via a slow path.

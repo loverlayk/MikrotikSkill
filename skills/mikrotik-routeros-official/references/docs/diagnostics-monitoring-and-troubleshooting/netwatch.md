@@ -8,7 +8,7 @@ Netwatch monitors the state of hosts on the network and runs scripts when a host
 
 Six probe types are available:
 
-- **simple** - one ICMP echo request per test. This is how Netwatch worked in older RouterOS versions; its default `interval` is 60s, while all other probe types default to 10s.
+- **simple** - one ICMP echo request per test. This is how Netwatch worked in older RouterOS versions; all probe types, including this one, default to `interval=10s`.
 - **icmp** - a series of ICMP echo requests per test (10 by default), with round-trip, jitter and loss statistics and configurable fail thresholds.
 - **tcp-conn** - tests whether a TCP connection to a port can be established.
 - **http-get** - requests a page and checks the HTTP response code and response time.

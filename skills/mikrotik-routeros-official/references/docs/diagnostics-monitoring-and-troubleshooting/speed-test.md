@@ -11,7 +11,7 @@ Speed test measures the link between this router and another MikroTik router in 
 - The bandwidth test server runs on the remote router. It is enabled by default, with `authenticate=yes` (`/tool/bandwidth-server`).
 - The remote router has a user for the test, in a group with the `test` and `winbox` policies. The default `read` and `full` groups have both.
 - The firewalls let the test through: the remote router accepts ICMP (the default firewall does), TCP port 2000 and UDP ports 2000-65535 from the testing router, and the testing router accepts UDP from the remote router.
-- [Device mode](../system-information-and-utilities/device-mode) allows `bandwidth-test` on both routers. Check it with `/system/device-mode/print` (`bandwidth-test: yes`). Most routers delivered with RouterOS 7.17 or later come in the `home` or `basic` mode, which turn it off (CCR and 1100 series routers come in `advanced`). Turning it on needs physical access to the router.
+- [Device mode](../system-information-and-utilities/device-mode) allows `bandwidth-test` on both routers. Check it with `/system/device-mode/print` (`bandwidth-test: yes`). Most routers that come with a factory device mode use the `home` or `basic` mode, which turn it off (CCR and 1100 series routers come in `advanced`). Turning it on needs physical access to the router.
 
 To limit which routers can run tests against a router, set `allowed-addresses4` and `allowed-addresses6` of its bandwidth test server. The `address` setting of the test user does not limit bandwidth test logins. Do not set `authenticate=no` on a router that the internet can reach.
 

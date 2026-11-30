@@ -371,7 +371,7 @@ Each entry has one or more topics. Usually one names the feature that wrote the 
 | `wireless` | Wireless interfaces. |
 | `zerotier` | ZeroTier. |
 
-The router also lists the topics `amt`, `isdn`, `mme`, `read`, `simulator`, `state`, `store`, `telephony` and `write`, and `netinstall` with the `option` package.
+The router also lists the topics `amt`, `isdn`, `mme`, `netinstall`, `read`, `simulator`, `state`, `store`, `telephony` and `write`.
 
 ## Troubleshoot
 

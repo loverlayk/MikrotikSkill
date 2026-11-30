@@ -1,8 +1,6 @@
 # Quick Guide - RBFTC11
 
-> Models: RBFTC11
-
-**Models: RBFTC11**
+> This Quick Guide covers the model: RBFTC11.
 
 ![](./img/mt_logo_arrow_v2-02-99.png)
 
@@ -11,8 +9,9 @@
 :::warning
 It is the end users' responsibility to follow local country regulations. All MikroTik devices must be professionally installed.
 
-This Quick Guide covers the model: RBFTC11.
 :::
+
+This Quick Guide covers the model: RBFTC11.
 
 *This is a network device. You can find the product model name on the case label (ID).*
 *Please visit the user manual page on [https://mt.lv/um](https://mt.lv/um) for the full up-to-date user manual. Or scan the QR code with your mobile phone.*
@@ -47,6 +46,8 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 Отговорност на крайните потребители е да спазват местните разпоредби в страната. Всички устройства MikroTik трябва да бъдат професионално инсталирани.
 :::
 
+Това кратко ръководство обхваща модела: RBFTC11.
+
 *Това е мрежово устройство. Можете да намерите името на модела на продукта на етикета на регистъра (ID).*
 *Моля, посетете страницата с ръководството за потребителя на [https://mt.lv/um-bg](https://mt.lv/um-bg) за пълното актуализирано ръководство за употреба. Или сканирайте QR кода с мобилния си телефон.*
 *Най-важните технически спецификации за този продукт могат да бъдат намерени на последната страница на това Кратко ръководство.*
@@ -78,8 +79,9 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 
 :::warning
 Je odpovědností koncových uživatelů dodržovat místní předpisy dané země. Všechna zařízení MikroTik musí být odborně nainstalována.
-Tento Stručný průvodce se týká modelu: RBFTC11.
 :::
+
+Tento Stručný průvodce se týká modelu: RBFTC11.
 
 *Toto je síťové zařízení. Název modelu produktu najdete na štítku případu (ID).*
 *Úplnou aktuální uživatelskou příručku naleznete na stránce uživatelské příručky na adrese [https://mt.lv/um-cs](https://mt.lv/um-cs). Nebo naskenujte QR kód pomocí mobilního telefonu.*
@@ -114,6 +116,8 @@ Výrobce: Mikrotikls SIA, Unijas 2, Riga, Lotyšsko, LV1039.
 Det er slutbrugernes ansvar at følge lokale landebestemmelser. Alle MikroTik-enheder skal være professionelt installeret.
 :::
 
+Denne hurtigvejledning dækker modellen: RBFTC11.
+
 *Dette er netværksenhed. Du kan finde produktmodelnavnet på sagetiketten (ID).*
 *Besøg siden med brugermanualen på [https://mt.lv/um-da](https://mt.lv/um-da) for den fulde ajourførte brugermanual. Eller skan QR-koden med din mobiltelefon.*
 *De vigtigste tekniske specifikationer for dette produkt findes på den sidste side i denne hurtigvejledning.*
@@ -145,8 +149,9 @@ Producent: Mikrotikls SIA, Unijas 2, Riga, Letland, LV1039.
 
 :::warning
 Es liegt in der Verantwortung des Endbenutzers, die örtlichen Landesvorschriften einzuhalten. Alle MikroTik-Geräte müssen professionell installiert werden.
-Diese Kurzanleitung behandelt das Modell: RBFTC11.
 :::
+
+Diese Kurzanleitung behandelt das Modell: RBFTC11.
 
 *Dies ist das Netzwerkgerät. Den Produktmodellnamen finden Sie auf dem Gehäuseaufkleber (ID).*
 *Bitte besuchen Sie die Seite mit dem Benutzerhandbuch unter [https://mt.lv/um-de](https://mt.lv/um-de), um das vollständige und aktuelle Benutzerhandbuch zu erhalten. Oder scannen Sie den QR-Code mit Ihrem Handy.*
@@ -179,8 +184,9 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 :::warning
 Είναι ευθύνη των τελικών χρηστών να ακολουθούν τους τοπικούς κανονισμούς της χώρας. Όλες οι συσκευές MikroTik πρέπει να εγκατασταθούν επαγγελματικά.
-Αυτός ο γρήγορος οδηγός καλύπτει το μοντέλο: RBFTC11.
 :::
+
+Αυτός ο γρήγορος οδηγός καλύπτει το μοντέλο: RBFTC11.
 
 *Αυτή είναι η συσκευή δικτύου*. *Μπορείτε να βρείτε το όνομα του μοντέλου προϊόντος στην ετικέτα της θήκης (ID).*
 *Επισκεφτείτε τη σελίδα του εγχειριδίου χρήστη στο [https://mt.lv/um-el](https://mt.lv/um-el) για το πλήρες ενημερωμένο εγχειρίδιο χρήσης. Ή να σαρώσετε τον κωδικό QR με το κινητό σας τηλέφωνο.*
@@ -213,8 +219,9 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 :::warning
 Es responsabilidad de los usuarios finales seguir las regulaciones locales del país. Todos los dispositivos MikroTik deben ser instalados por un profesional.
-Esta guía rápida cubre el modelo: RBFTC11.
 :::
+
+Esta guía rápida cubre el modelo: RBFTC11.
 
 *Este es un dispositivo de red. Puede encontrar el nombre del modelo del producto en la etiqueta del caso (ID).*
 *Visite la página del manual del usuario en [https://mt.lv/um-es](https://mt.lv/um-es) para obtener el manual del usuario actualizado. O escanee el código QR con su teléfono móvil.*
@@ -259,8 +266,9 @@ Por favor contacte a su distribuidor local para preguntas regionales específica
 
 :::warning
 Lõppkasutajad vastutavad kohalike riigieeskirjade järgimise eest. Kõik MikroTik seadmed peavad olema professionaalselt paigaldatud.
-See kiirjuhend hõlmab mudelit: RBFTC11.
 :::
+
+See kiirjuhend hõlmab mudelit: RBFTC11.
 
 *See on võrguseade. Toote mudeli nime leiate kohvri sildilt (ID).*
 *Täieliku ja värske kasutusjuhendi saamiseks külastage kasutusjuhendit lehel [https://mt.lv/um-et](https://mt.lv/um-et). Või skannige oma mobiiltelefoniga QR-koodi.*
@@ -293,8 +301,9 @@ Tootja: Mikrotikls SIA, Unijas 2, Riia, Läti, LV1039.
 
 :::warning
 Loppukäyttäjien vastuulla on noudattaa paikallisia maakohtaisia ​​määräyksiä. Kaikki MikroTik-laitteet on asennettava ammattimaisesti.
-Tämä pikaopas kattaa mallin: RBFTC11.
 :::
+
+Tämä pikaopas kattaa mallin: RBFTC11.
 
 *Tämä on verkkolaite. Tuotemallin nimi löytyy kotelon etiketistä (ID).*
 *Katso täydelliset ja ajantasaiset käyttöohjeet sivulta [https://mt.lv/um-fi](https://mt.lv/um-fi). Tai skannaa QR-koodi matkapuhelimellasi.*
@@ -329,6 +338,8 @@ Valmistaja: Mikrotikls SIA, Unijas 2, Riika, Latvia, LV1039.
 Il est de la responsabilité des utilisateurs finaux de suivre les réglementations locales du pays. Tous les appareils MikroTik doivent être installés par des professionnels.
 :::
 
+Ce guide rapide couvre le modèle : RBFTC11.
+
 *Ceci est un périphérique réseau. Vous pouvez trouver le nom du modèle du produit sur l'étiquette du boîtier (ID).*
 *Veuillez visiter la page du manuel d'utilisation sur [https://mt.lv/um-fr](https://mt.lv/um-fr) pour le manuel d'utilisation complet et à jour. Ou scannez le code QR avec votre téléphone portable.*
 *Les spécifications techniques les plus importantes de ce produit se trouvent sur la dernière page de ce guide rapide.*
@@ -360,8 +371,9 @@ Fabricant: Mikrotikls SIA, Unijas 2, Riga, Lettonie, LV1039.
 
 :::warning
 Odgovornost je krajnjih korisnika da se pridržavaju lokalnih propisa zemlje. Svi MikroTik uređaji moraju biti profesionalno instalirani.
-Ovaj brzi vodič pokriva model: RBFTC11.
 :::
+
+Ovaj brzi vodič pokriva model: RBFTC11.
 
 *Ovo je mrežni uređaj. Naziv modela proizvoda možete pronaći na naljepnici kućišta (ID).*
 *Molimo posjetite stranicu s priručnikom na [https://mt.lv/um-hr](https://mt.lv/um-hr) za cjeloviti ažurirani korisnički priručnik. Ili skenirajte QR kod sa svojim mobilnim telefonom.*
@@ -394,8 +406,9 @@ Proizvođač: Mikrotikls SIA, Unijas 2, Riga, Latvija, LV1039.
 
 :::warning
 A végfelhasználók felelőssége, hogy betartsák az ország helyi előírásait. Minden MikroTik eszközt szakszerűen kell telepíteni.
-Ez a gyors útmutató a modellre vonatkozik: RBFTC11.
 :::
+
+Ez a gyors útmutató a modellre vonatkozik: RBFTC11.
 
 *Ez hálózati eszköz. A terméktípus nevét a tok címkéjén (ID) találhatja meg.*
 *Kérjük, keresse fel a használati útmutatót a [https://mt.lv/um-hu](https://mt.lv/um-hu) oldalon a teljes, legfrissebb használati útmutatóért. Vagy beolvashatja a QR-kódot mobiltelefonjával.*
@@ -428,8 +441,9 @@ Gyártó: Mikrotikls SIA, Unijas 2, Riga, Latvija, LV1039.
 
 :::warning
 È responsabilità dell'utente finale seguire le normative locali del paese. Tutti i dispositivi MikroTik devono essere installati professionalmente.
-Questa guida rapida copre il modello: RBFTC11.
 :::
+
+Questa guida rapida copre il modello: RBFTC11.
 
 *Questo è il dispositivo di rete. È possibile trovare il nome del modello del prodotto sull'etichetta della custodia (ID).*
 *Visitare la pagina del manuale dell'utente su [https://mt.lv/um-it](https://mt.lv/um-it) per il manuale utente completamente aggiornato. Oppure scansiona il codice QR con il tuo cellulare.*
@@ -462,8 +476,9 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 
 :::warning
 Það er á ábyrgð endanlegra notenda að fylgja landsbundnum reglum. Öll MikroTik tæki verða að vera fagmannlega sett upp.
-Þessi snögga leiðbeining nær yfir líkanið: RBFTC11.
 :::
+
+Þessi snögga leiðbeining nær yfir líkanið: RBFTC11.
 
 *Þetta er net tæki. Þú getur fundið heiti vörulíkansins á merkimiðanum (ID).*
 *Vinsamlegast farðu á notendahandbókarsíðuna á [https://mt.lv/um-is](https://mt.lv/um-is) fyrir allar uppfærðar notendahandbækur. Eða skannaðu QR kóða með farsímanum þínum.*
@@ -498,6 +513,8 @@ Framleiðandi: Mikrotikls SIA, Unijas 2, Riga, Lettlandi, LV1039.
 Det er sluttbrukernes ansvar å følge lokale lands forskrifter. Alle MikroTik-enheter må være profesjonelt installert.
 :::
 
+Denne hurtigveiledningen dekker modellen: RBFTC11.
+
 *Dette er nettverksenhet. Du kan finne produktmodellnavnet på etiketten (ID).*
 *Vennligst besøk bruksanvisningen på [https://mt.lv/um-no](https://mt.lv/um-no) for den fulle oppdaterte bruksanvisningen. Eller skann QR-koden med mobiltelefonen din.*
 *De viktigste tekniske spesifikasjonene for dette produktet finner du på siste side i denne hurtigveiledningen.*
@@ -529,8 +546,9 @@ Produsent: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 
 :::warning
 Galutiniai vartotojai yra atsakingi už vietinių šalies įstatymų laikymąsi. Visi „MikroTik“ įrenginiai turi būti profesionaliai įdiegti.
-Šis trumpasis vadovas apima modelį: RBFTC11.
 :::
+
+Šis trumpasis vadovas apima modelį: RBFTC11.
 
 *Tai yra tinklo įrenginys. Produkto modelio pavadinimą galite rasti dėklo etiketėje (ID).*
 *Norėdami gauti išsamesnį vartotojo vadovą, apsilankykite vartotojo vadovo puslapyje [https://mt.lv/um-lt](https://mt.lv/um-lt). Arba nuskaitykite QR kodą savo mobiliuoju telefonu.*
@@ -563,8 +581,9 @@ Gamintojas: Mikrotikls SIA, Unijas 2, Ryga, Latvija, LV1039.
 
 :::warning
 Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus. Visām MikroTik ierīcēm jābūt profesionāli uzstādītām.
-Šī īsā rokasgrāmata attiecas uz modeli: RBFTC11.
 :::
+
+Šī īsā rokasgrāmata attiecas uz modeli: RBFTC11.
 
 *Šī ir tīkla ierīce. Produkta modeļa nosaukumu varat atrast uz produkta iepakojuma (ID).*
 *Lūdzu, apmeklējiet lietotāja rokasgrāmatas lapu [https://mt.lv/um-lv](https://mt.lv/um-lv), lai iegūtu pilnīgu un atjauninātu lietotāja rokasgrāmatu. Vai arī skenējiet QR kodu ar savu mobilo tālruni.*
@@ -597,8 +616,9 @@ Ražotājs: Mikrotikls SIA, Ūnijas 2, Rīga, Latvija, LV1039.
 
 :::warning
 Hija r-responsabbiltà tal-utenti finali li jsegwu r-regolamenti lokali tal-pajjiż. L-apparati kollha MikroTik iridu jkunu installati professjonalment.
-Din il-Gwida Quick tkopri l-mudell: RBFTC11.
 :::
+
+Din il-Gwida Quick tkopri l-mudell: RBFTC11.
 
 *Dan huwa apparat tan-netwerk. Tista 'ssib l-isem tal-mudell tal-prodott fuq it-tikketta tal-każ (ID).*
 *Jekk jogħġbok żur il-paġna manwal tal-utent fuq [https://mt.lv/um-mt](https://mt.lv/um-mt) għall-manwal aġġornat tal-utent. Jew skennja l-kodiċi QR bit-telefon ċellulari tiegħek.*
@@ -633,6 +653,8 @@ Manifattur: Mikrotikls SIA, Unijas 2, Riga, il-Latvja, LV1039.
 Het is de verantwoordelijkheid van de eindgebruikers om de plaatselijke landelijke regelgeving te volgen. Alle MikroTik-apparaten moeten professioneel worden geïnstalleerd.
 :::
 
+Deze snelgids behandelt het model: RBFTC11.
+
 *Dit is een netwerkapparaat. U kunt de naam van het productmodel vinden op het etiket van de behuizing (ID).*
 *Ga naar de gebruikerspagina op [https://mt.lv/um-nl](https://mt.lv/um-nl) voor de volledige bijgewerkte gebruikershandleiding. Of scan de QR-code met uw mobiele telefoon.*
 *De belangrijkste technische specificaties van dit product vindt u op de laatste pagina van deze Quick Guide.*
@@ -664,8 +686,9 @@ Fabrikant: Mikrotikls SIA, Unijas 2, Riga, Letland, LV1039.
 
 :::warning
 Użytkownicy końcowi są zobowiązani do przestrzegania lokalnych przepisów krajowych. Wszystkie urządzenia MikroTik muszą być profesjonalnie zainstalowane.
-Niniejszy Krótki przewodnik obejmuje model: RBFTC11.
 :::
+
+Niniejszy Krótki przewodnik obejmuje model: RBFTC11.
 
 *To jest urządzenie sieciowe. Nazwę modelu produktu można znaleźć na etykiecie skrzynki (ID).*
 *Odwiedź stronę instrukcji użytkownika na [https://mt.lv/um-pl](https://mt.lv/um-pl), aby uzyskać pełną aktualną instrukcję obsługi. Lub zeskanuj kod QR za pomocą telefonu komórkowego.*
@@ -698,8 +721,9 @@ Producent: Mikrotikls SIA, Unijas 2, Riga, Łotwa, LV1039.
 
 :::warning
 É responsabilidade dos usuários finais seguir as regulamentações locais do país. Todos os dispositivos MikroTik devem ser instalados profissionalmente.
-Este Guia Rápido cobre o modelo: RBFTC11.
 :::
+
+Este Guia Rápido cobre o modelo: RBFTC11.
 
 *Este é o dispositivo de rede. Você pode encontrar o nome do modelo do produto no rótulo da caixa (ID).*
 *Visite a página do manual do usuário em [https://mt.lv/um-pt](https://mt.lv/um-pt) para obter o manual do usuário completo e atualizado. Ou digitalize o código QR com seu telefone celular.*
@@ -732,8 +756,9 @@ Fabricante: Mikrotikls SIA, Unijas 2, Riga, Letônia, LV1039.
 
 :::warning
 Este responsabilitatea utilizatorilor finali să urmeze reglementările locale ale țării. Toate dispozitivele MikroTik trebuie instalate profesional.
-Acest Ghid rapid acoperă modelul: RBFTC11.
 :::
+
+Acest Ghid rapid acoperă modelul: RBFTC11.
 
 *Acesta este dispozitivul de rețea. Puteți găsi numele modelului produsului pe eticheta carcasei (ID).*
 *Vă rugăm să vizitați pagina manualului utilizatorului de pe [https://mt.lv/um-ro](https://mt.lv/um-ro) pentru manualul complet actualizat. Sau scanează codul QR cu telefonul tău mobil.*
@@ -766,8 +791,9 @@ Producător: Mikrotikls SIA, Unijas 2, Riga, Letonia, LV1039.
 
 :::warning
 Je zodpovednosťou koncových používateľov dodržiavať miestne predpisy krajiny. Všetky zariadenia MikroTik musia byť profesionálne nainštalované.
-Táto Stručná príručka sa týka modelu: RBFTC11.
 :::
+
+Táto Stručná príručka sa týka modelu: RBFTC11.
 
 *Toto je sieťové zariadenie. Názov modelu produktu nájdete na štítku prípadu (ID).*
 *Úplnú aktualizovanú používateľskú príručku nájdete na stránke používateľskej príručky na adrese [https://mt.lv/um-sk](https://mt.lv/um-sk). Alebo naskenujte QR kód pomocou mobilného telefónu.*
@@ -800,8 +826,9 @@ Výrobca: Mikrotikls SIA, Unijas 2, Riga, Lotyšsko, LV1039.
 
 :::warning
 Končni uporabniki so odgovorni za upoštevanje lokalnih državnih predpisov. Vse naprave MikroTik morajo biti strokovno nameščene.
-Ta hitri vodnik zajema model: RBFTC11.
 :::
+
+Ta hitri vodnik zajema model: RBFTC11.
 
 *To je omrežna naprava. Ime modela izdelka najdete na nalepki (ID).*
 *Za popoln posodobitev uporabniškega priročnika obiščite stran z navodili na strani [https://mt.lv/um-sl](https://mt.lv/um-sl). Ali pa skenirajte QR kodo s svojim mobilnim telefonom.*
@@ -836,6 +863,8 @@ Proizvajalec: Mikrotikls SIA, Unijas 2, Riga, Latvija, LV1039.
 Det är slutanvändarnas ansvar att följa lokala landsregler. Alla MikroTik-enheter måste vara professionellt installerade.
 :::
 
+Den här snabbguiden täcker modellen: RBFTC11.
+
 *Det här är nätverksenhet. Du hittar produktmodellnamnet på etiketten (ID).*
 *Besök användarmanualsidan på [https://mt.lv/um-sv](https://mt.lv/um-sv) för en fullständig uppdaterad användarmanual. Eller skanna QR-koden med din mobiltelefon.*
 *Tekniska specifikationer, fullständig EU-försäkran om överensstämmelse, broschyrer och mer information om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -865,9 +894,11 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 ## PRC - 中文. 快速指南
 
+:::warning
 最终用户有责任遵守当地国家法规。所有 MikroTik 设备都必须经过专业安装。
+:::
 
-*本快速指南介绍了以下型号：RBFTC11.*
+本快速指南介绍了以下型号：RBFTC11.
 
 *这是网络设备。* *您可以在包装箱标签（ID）上找到产品型号名称。*
 *请访问[https://mt.lv/um-zh](https://mt.lv/um-zh) 上的用户手册页面，以获取最新的用户手册。 或使用手机扫描QR码。*
@@ -900,8 +931,9 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 :::warning
 Конечные пользователи несут ответственность за соблюдение местных нормативов. Все устройства MikroTik должны быть профессионально установлены.
-Это краткое руководство охватывает модель: RBFTC11.
 :::
+
+Это краткое руководство охватывает модель: RBFTC11.
 
 *Это сетевое устройство. Вы можете найти название модели продукта на ярлыке кейса (ID).*
 *Пожалуйста, посетите страницу руководства пользователя на [https://mt.lv/um-ru](https://mt.lv/um-ru), чтобы ознакомиться с полным актуальным руководством пользователя. Или отсканируйте QR-код с помощью мобильного телефона.*
@@ -987,8 +1019,9 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 :::warning
 Кінцеві користувачі несуть відповідальність за дотримання місцевих правил країни. Усі пристрої MikroTik повинні бути встановлені професійно.
-Цей короткий посібник стосується моделі: RBFTC11.
 :::
+
+Цей короткий посібник стосується моделі: RBFTC11.
 
 *Це пристрій бездротової мережі. Ви можете знайти назву моделі продукту на етикетці корпусу (ID).*
 *Будь ласка, відвідайте сторінку посібника користувача на [https://mt.lv/um-ua](https://mt.lv/um-ua) для повної оновленої версії посібника користувача. Або скануйте QR-код за допомогою мобільного телефону.*

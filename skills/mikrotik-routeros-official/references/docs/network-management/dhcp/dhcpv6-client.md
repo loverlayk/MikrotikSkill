@@ -141,6 +141,10 @@ my-ipv6  2001:db8:0:1::/64  Address  to-clients
 
 All properties, status values and commands of the DHCPv6 client, including the variables a script receives, are described in the [`/ipv6/dhcp-client`](../../cli-reference/ipv6/dhcp-client/) CLI reference. The following behavior needs more explanation.
 
+### Request more options
+
+The client asks the server only for DNS servers. To request other options, such as a domain search list or NTP servers, and to read them in the client script, see [Send DNS servers, a domain search list and NTP servers](dhcpv6-server#send-dns-servers-a-domain-search-list-and-ntp-servers) on the DHCPv6 server page.
+
 ### Server-initiated renewal
 
 With `allow-reconfigure=yes`, the client accepts Reconfigure messages from the DHCPv6 server and renews immediately when it receives one. A RouterOS DHCPv6 server with `use-reconfigure=yes` sends such messages by itself when its settings change, for example its lease time, so clients pick up the change without waiting for their renewal time.

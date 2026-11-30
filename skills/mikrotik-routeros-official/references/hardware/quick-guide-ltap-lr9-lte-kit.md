@@ -1,10 +1,8 @@
 # Quick Guide - LtAP LR9 LTE kit
 
-> Models: RBLtAP-2HnD&R11e-LTE&LR9 (LtAP LR9 LTE kit)
+> It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements....
 
-**Models: RBLtAP-2HnD&R11e-LTE&LR9 (LtAP LR9 LTE kit)**
-
-![](./img/image2020-2-5_9-24-15-10.png)
+![](./img/mt_logo_arrow_v2-02-16.png)
 
 ## EN - English - Quick Guide
 
@@ -28,20 +26,21 @@ This Device accepts input of a 24V DC power adapter, which is provided in the or
 
 **First steps:**
 
-- Unscrew two screws and remove cover;
-- Connect your Internet cable to the Ethernet port (this is optional if using LTE as the primary connection);
-- Insert the SIM card into the SIM 2 slot (middle);
+- Open the bottom lid;
+- Insert a SIM card into the slot as indicated on the device;
 - Connect GPS antenna (optional);
-- Connect to the power source;
-- Set your computer IP configuration to automatic (DHCP);
-- From your computer connect to the wireless network;
-- Open the https://192.168.88.1 in your web browser;
-- User name: *admin*, and there is no password (or, for some models, check user and wireless passwords on the sticker);
-- Use the check for update option to upgrade the device to the latest version. You must have an active SIM card with available data;
-- The device will reboot;
-- Connect again and in the *QuickSet* menu set your country, to apply country regulation settings;
-- Secure your device and set a strong password.
-- The following RouterOS "npk" packages are required for the core functionality of the product: gps, lora, system.
+- Connect the device to the power source;
+- Navigate to the network connections section on your computer and locate the wireless network named "MikroTik-...". Proceed to connect to it (check the wireless passwords on the sticker);
+- Establish a connection using a mobile application. Alternatively, use WebFig in a web browser or the "WinBox" configuration tool at [https://mt.lv/winbox](https://mt.lv/winbox); **multiple configuration methods are available to ensure accessibility;**
+- Download and open "Winbox", and choose the "Neighbors" tab to find the device;
+- Click on the MAC address. The username is "admin" and there is no password **(or, for some models, check user and wireless passwords on the sticker)**;
+- For a manual update of the device, visit mikrotik.com, select your model, and locate the required packages in the "Downloads" section;
+- Upload downloaded packages to the WebFig or WinBox "Files" menu and reboot the device;
+- By upgrading your RouterOS software to the latest version, you can ensure optimal performance, stability, and security updates;
+- In the "QuickSet" menu set up the following: Choose your country, to apply country regulation settings;
+- Set up your wireless network password in the left field;
+- Set up your router password in the bottom field;
+- Find your LR Gateway ID on the label within the product and register it in your Network Server.
 
 **Safety Information:**
 
@@ -63,36 +62,35 @@ Este dispositivo debe actualizarse a RouterOS v7.7 o la última versión para ga
 Es responsabilidad del usuario final seguir las regulaciones locales del país, incluida la operación dentro de los canales legales de frecuencia, salida alimentación, requisitos de cableado y requisitos de selección de frecuencia dinámica (DFS). Todos los dispositivos de radio MikroTik deben ser instalado profesionalmente
 :::
 
+Esta serie de guías rápidas "LtAP LR9 LTE kit" cubre los modelos: RBLtAP-2HnD&R11e-LTE&LR9 (LtAP LR9 LTE kit).
+
 *Este es un dispositivo de red inalámbrica. Puede encontrar el nombre del modelo del producto en la etiqueta del caso (ID).*
+*Visite la página del manual del usuario en [https://mt.lv/um-es](https://mt.lv/um-es) para obtener el manual del usuario actualizado. O escanee el código QR con su teléfono móvil.*
+*Especificaciones técnicas, folletos y más información sobre productos en [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)*
+*Los dispositivos MikroTik son para uso profesional. Si no tiene calificaciones, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-27-25.badge-91.png)
-
-Visite la página del manual del usuario en [https://mt.lv/um-es](https://mt.lv/um-es) para obtener el manual del usuario actualizado. O escanee el código QR con su teléfono móvil.
-
-Especificaciones técnicas, folletos y más información sobre productos en [https://mikrotik.com/products](https://mikrotik.com/products)
-
-Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)
-
-Los dispositivos MikroTik son para uso profesional. Si no tiene calificaciones, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
 Este dispositivo acepta la entrada del adaptador de alimentación de 24 V CC, que se proporciona en el embalaje original de este dispositivo.
 
 **Primeros pasos:**
 
-- Desatornille dos tornillos y retire la cubierta;
-- Conecte su cable de Internet al puerto Ethernet (esto es opcional si usa LTE como conexión principal);
-- Inserte la tarjeta SIM en la ranura SIM 2 (centro);
+- Abra la tapa inferior;
+- Inserte la tarjeta SIM en la ranura según se indica en el dispositivo;
 - Conecte la antena GPS (opcional);
-- Conéctese a la fuente de alimentación;
-- Establezca la configuración de IP de su computadora en automática (DHCP);
-- Desde su computadora, conéctese a la red inalámbrica;
-- Abra el https://192.168.88.1 en su navegador web;
-- Nombre de usuario: *admin*, y no hay contraseña;
-- Use la opción Buscar actualización para actualizar el dispositivo a la última versión. Debe tener una tarjeta SIM activa con datos disponibles;
-- El dispositivo se reiniciará;
-- Conéctese nuevamente y en el menú *QuickSet* configure su país, para aplicar la configuración de la regulación del país;
-- Asegure su dispositivo y establezca una contraseña segura.
-- Se requieren los siguientes paquetes "npk" de RouterOS para la funcionalidad principal del producto: gps, lora, system.
+- Conecte el dispositivo a la fuente de alimentación;
+- Navegue hasta la sección de conexiones de red en su computadora y ubique la red inalámbrica llamada "MikroTik-...". Proceda a conectarse (verifique las contraseñas inalámbricas en la etiqueta);
+- Establecer una conexión mediante una aplicación móvil. Alternativamente, puede utilizar WebFig en un navegador web o la herramienta de configuración "WinBox" en [https://mt.lv/winbox](https://mt.lv/winbox); **hay varios métodos de configuración disponibles para garantizar la accesibilidad;**
+- Descargue y abra "Winbox", y elija la pestaña "Neighbors" para encontrar el dispositivo;
+- Haga clic en la dirección MAC. El nombre de usuario es "admin" y no hay contraseña **(o, para algunos modelos, verifique las contraseñas de usuario y de conexión inalámbrica en la etiqueta)**;
+- Para actualizar manualmente el dispositivo, visite mikrotik.com, seleccione su modelo y localice los paquetes requeridos en la sección "Downloads";
+- Cargue los paquetes descargados en el menú "Files" de WebFig o WinBox y reinicie el dispositivo;
+- Al actualizar el software RouterOS a la última versión, puede garantizar un rendimiento óptimo, estabilidad y actualizaciones de seguridad;
+- En el menú "QuickSet", configure lo siguiente: Elija su país para aplicar la configuración de regulación del país;
+- Configure la contraseña de su red inalámbrica en el campo izquierdo;
+- Configure la contraseña de su enrutador en el campo inferior;
+- Busque su LR Gateway ID en la etiqueta dentro del producto y regístrelo en su servidor de red.
 
 **Información de seguridad:**
 
@@ -130,39 +128,37 @@ Por favor contacte a su distribuidor local para preguntas regionales específica
 :::warning
 该设备需要升级到RouterOS v7.7或最新版本，以确保符合地方当局法规。
 最终用户有责任遵守当地的法规，包括在合法频道内操作，输出 电源，布线要求和动态频率选择（DFS）要求。 所有MikroTik无线电设备必须 专业安装。
-此“ LtAP LR9 LTE kit”系列快速指南涵盖以下型号：RBLtAP-2HnD&R11e-LTE&LR9 (LtAP LR9 LTE kit).
 :::
 
-*这是无线网络设备。* *您可以在包装箱标签（ID）上找到产品型号名称。*
+此“ LtAP LR9 LTE kit”系列快速指南涵盖以下型号：RBLtAP-2HnD&R11e-LTE&LR9 (LtAP LR9 LTE kit).
+
+*这是无线网络设备。您可以在包装箱标签（ID）上找到产品型号名称。*
+*请访问[https://mt.lv/um-zh](https://mt.lv/um-zh) 上的用户手册页面，以获取最新的用户手册。 或使用手机扫描QR码。*
+*有关产品的技术规格，手册和更多信息， 请访问[https://mikrotik.com/products](https://mikrotik.com/products)*
+*可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)*
+*MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-49-44.badge-90.png)
-
-请访问[https://mt.lv/um-zh](https://mt.lv/um-zh) 上的用户手册页面，以获取最新的用户手册。 或使用手机扫描QR码。
-
-有关产品的技术规格，手册和更多信息， 请访问[https://mikrotik.com/products](https://mikrotik.com/products)
-
-可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)
-
-MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
 本设备接受本设备原始包装中提供的24V DC电源适配器的输入。
 
 **第一步：**
 
-- 松开两颗螺丝并拆下盖子；
-- 将您的Internet电缆连接到以太网端口（如果使用LTE作为主要连接，则这是可选的）；
-- 将SIM卡插入SIM 2插槽（中）；
+- 打开底盖；
+- 按照设备上的指示将 SIM 卡插入卡槽中；
 - 连接GPS天线（可选）；
-- 连接电源；
-- 将您的计算机IP配置设置为自动（DHCP）；
-- 从您的计算机连接到无线网络；
-- 在网络浏览器中打开 https://192.168.88.1
-- 用户名：*admin*，没有密码；
-- 使用检查更新选项将设备升级到最新版本。您必须拥有一个具有可用数据的活动SIM卡；
-- 设备将重新启动；
-- 再次连接，然后在 *QuickSet* 菜单中设置您的国家/地区，以应用国家/地区法规设置；
-- 保护您的设备并设置安全密码.
-- 产品的核心功能需要以下 RouterOS“npk”包：gps、lora、system。
+- 将设备连接至电源；
+- 导航到计算机上的网络连接部分，找到名为"MikroTik-..."的无线网络。继续连接（检查贴纸上的无线密码）；
+- 使用移动应用程序建立连接。或者，使用WebFig在Web浏览器中或在[https://mt.lv/winbox](https://mt.lv/winbox) 上的"WinBox"配置工具; **提供多种配置方法以确保可访问性；**
+- 下载并打开“ Winbox ”，选择 “ Neighbors ”选项卡 查找设备；
+- 单击 MAC 地址。 用户名是"admin" ，没有密码 **（或者，对于某些型号，请检查贴纸上的用户和无线密码）**；
+- 要手动更新设备，请访问 mikrotik.com，选择您的型号，并在"Downloads"部分找到所需的软件包；
+- 将下载的软件包上传到WebFig或WinBox的"Files"菜单，并重新启动设备;
+- 通过将 RouterOS 软件升级到最新版本，您可以确保最佳性能、稳定性和安全更新；
+- 在“ QuickSet ” 菜单中进行以下设置： 选择您所在的国家/地区，以应用国家/地区法规设置；
+- 在左侧字段中设置您的无线网络密码；
+- 在底部字段中设置您的路由器密码；
+- 在产品内部的标签上找到您的LR Gateway ID并将其注册到您的网络服务器中。
 
 **安全信息：**
 
@@ -183,36 +179,35 @@ MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https:/
 Конечные пользователи несут ответственность за соблюдение местных нормативов, в том числе за работу в пределах допустимых частотных каналов, вывод требования к питанию, кабелям и динамическому выбору частоты (DFS). Все радиоустройства MikroTik должны быть профессионально установлены.
 :::
 
+Эта серия кратких руководств "LtAP LR9 LTE kit" охватывает модели: RBLtAP-2HnD&R11e-LTE&LR9 (LtAP LR9 LTE kit).
+
 *Это беспроводное сетевое устройство. Вы можете найти название модели продукта на ярлыке кейса (ID).*
+*Пожалуйста, посетите страницу руководства пользователя на [https://mt.lv/um-ru](https://mt.lv/um-ru), чтобы ознакомиться с полным актуальным руководством пользователя. Или отсканируйте QR-код с помощью мобильного телефона.*
+*Технические характеристики, брошюры и дополнительная информация о продуктах на [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)*
+*Устройства MikroTik предназначены для профессионального использования. Если у вас нет квалификации, пожалуйста, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-51-14.badge-88.png)
-
-Пожалуйста, посетите страницу руководства пользователя на [https://mt.lv/um-ru](https://mt.lv/um-ru), чтобы ознакомиться с полным актуальным руководством пользователя. Или отсканируйте QR-код с помощью мобильного телефона.
-
-Технические характеристики, брошюры и дополнительная информация о продуктах на [https://mikrotik.com/products](https://mikrotik.com/products)
-
-Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)
-
-Устройства MikroTik предназначены для профессионального использования. Если у вас нет квалификации, пожалуйста, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
 Данное устройство допускает ввод адаптера питания 24 В постоянного тока, который входит в оригинальную упаковку данного устройства.
 
 **Первые шаги:**
 
-- Откручиваем два винта и снимаем крышку;
-- Подключите интернет-кабель к порту Ethernet (это необязательно, если в качестве основного соединения используется LTE);
-- Вставьте SIM-карту в слот SIM 2 (посередине);
+- Откройте нижнюю крышку;
+- Вставьте SIM-карту в слот в соответствии с обозначениями на устройстве;
 - Подключить GPS антенну (опционально);
-- Подключиться к источнику питания;
-- Настройте IP-конфигурацию вашего компьютера на автоматическую (DHCP);
-- Со своего компьютера подключитесь к беспроводной сети;
-- Откройте https://192.168.88.1 в вашем веб-браузере;
-- Имя пользователя: *admin*, и нет пароля;
-- Используйте опцию проверки наличия обновлений, чтобы обновить устройство до последней версии. У вас должна быть активная SIM-карта с доступными данными;
-- Устройство перезагрузится;
-- Подключитесь снова и в меню *QuickSet* установите свою страну, чтобы применить настройки регулирования страны;
-- Защитите свое устройство и установите надежный пароль.
-- Следующие пакеты «npk» RouterOS необходимы для основных функций продукта: gps, lora, system.
+- Подключите устройство к источнику питания;
+- Перейдите в раздел сетевых подключений на своем компьютере и найдите беспроводную сеть с именем "MikroTik-...". Подключитесь к сети (проверьте пароли беспроводной сети на наклейке);
+- Установите соединение с помощью мобильного приложения. В качестве альтернативы используйте WebFig в веб-браузере или инструмент конфигурации "WinBox" доступный по адресу [https://mt.lv/winbox](https://mt.lv/winbox); **существует несколько методов настройки для обеспечения доступности;**
+- Загрузите и откройте "Winbox" и выберите вкладку "Neighbors", чтобы найти устройство;
+- Нажмите на MAC-адрес. Имя пользователя - "admin", пароль отсутствует **(или, для некоторых моделей, проверьте пароль пользователя и пароль беспроводной сети на наклейке)**;
+- Для ручного обновления устройства зайдите на mikrotik.com, выберите свою модель и найдите необходимые пакеты в разделе "Downloads";
+- Загрузите скачанные пакеты в меню "Files" в WebFig или WinBox и перезагрузите устройство;
+- Обновив программное обеспечение RouterOS до последней версии, вы можете обеспечить оптимальную производительность, стабильность и обновления безопасности;
+- В меню "QuickSet" настройте следующее: Выберите свою страну, чтобы применить настройки регулирования страны;
+- Установите пароль беспроводной сети в левом поле;
+- Установите пароль маршрутизатора в нижнем поле;
+- Найдите свой LR Gateway ID на этикетке внутри продукта и зарегистрируйте его на своем сетевом сервере.
 
 **Информация по технике безопасности:**
 

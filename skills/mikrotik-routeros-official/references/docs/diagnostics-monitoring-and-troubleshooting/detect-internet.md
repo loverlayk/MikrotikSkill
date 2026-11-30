@@ -6,7 +6,7 @@
 
 Detect Internet watches the interfaces in `detect-interface-list` and gives each one a state: whether it has a link, whether the router's route to the internet goes through it, and whether MikroTik's cloud server answers through it. It adds each interface to the LAN, WAN or internet interface list you name, so settings and scripts that use those lists follow the current state of the interfaces.
 
-Detect Internet is off by default (`detect-interface-list=none`), and the hAP ax² default configuration does not turn it on. While it runs, the router contacts `cloud.mikrotik.com` on UDP port 30000 to check the internet state, see [Communication with MikroTik Cloud Services](../network-management/cloud/communication-mikrotik-cloud-servers).
+Detect Internet is off by default (`detect-interface-list=none`), and no board enables it in its default configuration. While it runs, the router contacts `cloud.mikrotik.com` on UDP port 30000 to check the internet state, see [Communication with MikroTik Cloud Services](../network-management/cloud/communication-mikrotik-cloud-servers).
 
 :::note
 Detect Internet changes the members of the interface lists by itself. Rules and settings that use these lists change their effect whenever an interface changes its state.

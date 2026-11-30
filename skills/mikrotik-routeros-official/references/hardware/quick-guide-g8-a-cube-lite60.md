@@ -1474,11 +1474,17 @@ Cet appareil ne doit pas être utilisé sur un avion, sauf dans les conditions �
 
 ## WiGig
 
-| Operational channels / Maximum output power Betriebskanäle / maximale Ausgangsleistung Canaux opérationnels / puissance de sortie maximale Canali operativi / massima potenza di uscita Canales operacionales / potencia de salida máxima Операционные каналы / максимальная выходная мощность | 58.32 GHz / &lt;40 dBm |
-| --- | --- |
-| 60.48 GHz / &lt;40 dBm | |
-| 62.64 GHz / &lt;40 dBm | |
-| 64.80 GHz / &lt;40 dBm | |
+Operational channels / Maximum output power
+Betriebskanäle / maximale Ausgangsleistung
+Canaux opérationnels / puissance de sortie maximale
+Canali operativi / massima potenza di uscita
+Canales operacionales / potencia de salida máxima
+Операционные каналы / максимальная выходная мощность
+
+58.32 GHz / &lt;40 dBm
+60.48 GHz / &lt;40 dBm
+62.64 GHz / &lt;40 dBm
+64.80 GHz / &lt;40 dBm
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:
 

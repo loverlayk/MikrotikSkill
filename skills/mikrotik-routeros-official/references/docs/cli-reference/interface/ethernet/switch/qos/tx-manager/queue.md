@@ -39,7 +39,7 @@ Schedule tx either by strict priority of the traffic class or round-robin within
  }" syscap="!prestera-cpss">The number of hardware Tx buffers allocated to this queue. Any value but **auto** is NOT scaled by the number of ports, i.e., the value gets split on ports linked to the Tx Manager. When given in percent, it means percentage of the tx-manager's queue-buffers value.</ArgTableRow>
 <ArgTableRow arg="use-shared-buffers" typ="bool" syscap="!prestera-cpss">Allow the queue to use the shared buffer pool when **queue-buffers**are full. If the queue is full and the shared buffers are disabled, the packet gets dropped. If the shared buffers are enabled, the queue may use up to **shared-packet-cap** or **shared-poolX-packet-cap** (see [QoS Settings](../settings.md) for details) packets from the shared pool.</ArgTableRow>
 <ArgTableRow arg="wred" typ="bool" syscap="!prestera-ac3">Enables/disables [Weighted Random Early Detection](./../../../../../../bridging-and-switching/quality-of-service.md#weighted-random-early-detection-wred) for the given queue.</ArgTableRow>
-<ArgTableRow arg="ecn" typ="bool" syscap="!prestera-ac3">Enables/disables ECN marking of the transmitted packets.</ArgTableRow>
+<ArgTableRow arg="ecn" typ="bool" syscap="!prestera-ac3">Enables/disables ECN marking of the transmitted packets. The switch treats non-ECT packets of this queue as lossy, also in a lossless traffic class, and drops them under congestion before PFC pauses the senders.</ArgTableRow>
 </ArgTable>
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">

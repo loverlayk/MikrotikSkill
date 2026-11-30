@@ -13,7 +13,7 @@ The firewall rules on this page count the new SSH connections from each source a
 Rate limiting only slows an attacker down. The following measures remove the risk instead; consider them before you open SSH to the internet:
 
 - Reach the router through a VPN, for example [WireGuard](../../virtual-private-networks/wireguard), and keep SSH closed on the WAN side.
-- Allow SSH only from the addresses you manage the router from, as described in [Securing your router](../../getting-started/securing-your-router#opening-management-access-from-wan-advanced).
+- Allow SSH only from the addresses you manage the router from, as described in [Securing your router](../../getting-started/securing-your-router#management-service-ports).
 - Log in with [SSH keys](../../management-tools/ssh#log-in-with-a-public-key) and turn off password logins with `/ip/ssh/set password-authentication=no`. Password guessing then has nothing to find. With the default setting, `yes-if-no-key`, only users without a key can log in with a password.
 - Hide the port behind [port knocking](port-knocking), so that SSH opens only for a client that knows the knock sequence.
 

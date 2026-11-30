@@ -1,265 +1,278 @@
-# CAPsMAN with VLANs
+# Wi-Fi for an office with CAPsMAN (wireless package)
 
-> This page explains configuring CAPsMAN with VLANs in MikroTik RouterOS, enabling centralized wireless management and VLAN tagging for different client groups. It covers Local Forwarding Mode setup, provisioning...
+> Build the Wi-Fi of an office with the CAPsMAN of the wireless package: a staff SSID and a guest SSID on every access point, each in its own VLAN with DHCP, guests kept out of the office LAN by the default firewall,...
 
-# CAPsMAN with VLANs
+# Wi-Fi for an office with CAPsMAN (wireless package)
 
-## Summary
+**Package:** `wireless`
 
-It is possible to create a centralized Access Point management setup for a home or office environment that is scalable to many Access Points. Such a setup is quite easy to configure and has been explained in the [Simple CAPsMAN setup](./ap-controller-capsman.md#simple-setup-of-a-capsman-system) guide, but for more complex setups VLANs might be required. CAPsMAN has the functionality to assign a certain VLAN ID under certain conditions. This guide will provide an example on how to assign a VLAN ID to Wireless packets based on the AP, to which a wireless client connects. CAPsMAN with VLANs can be achieved either by using [Local Forwarding Mode](./ap-controller-capsman.md#local-forwarding-mode) or [CAPsMAN Forwarding Mode](./ap-controller-capsman.md#manager-forwarding-mode), the Local Forwarding Mode will provide the possibility to use a switch between your APs and CAPsMAN router to switch packets (to achieve larger throughput), while CAPsMAN Forwarding Mode should be used when all traffic should always be forwarded to the CAPsMAN router (in most cases to filter packets).
+This guide builds the Wi-Fi of an office with access points that run the `wireless` package, managed by one router with its CAPsMAN (`/caps-man`):
 
-In this example, we are going to assign all our Wireless clients to **VLAN10**, if they connect to **WiFi\_WORK**, and we are going to assign Wireless clients to **VLAN20**, if they connect to **WiFi\_GUEST**. We are going to use Virtual APs along with CAPsMAN to create multiple SSIDs for our Wireless clients to connect to while using a single physical device. An example of how to use a single SSID for a single physical device will also be shown by using CAPsMAN provisioning rules.
+- `Office` is the staff SSID, in VLAN 10, `192.168.10.0/24`.
+- `Office-Guest` is the guest SSID, in VLAN 20, `192.168.20.0/24`. Guests cannot reach the office LAN or the staff VLAN.
+- Every access point sends both SSIDs on 5 GHz and 2.4 GHz and connects only to the office router.
 
-## Using Local Forwarding Mode
+For how CAPsMAN works, see [How CAPsMAN works](./ap-controller-capsman). For access points with the `wifi-qcom` or `wifi-qcom-ac` package, see [Wi-Fi for an office with CAPsMAN](../../wifi/capsman/office-network) instead.
 
-![CAPsMAN router ether1 connected to a switch with PC10 on ether4, PC20 on ether5 and CAP_1 and CAP_2 on ether2 and ether3, each CAP with SSIDs WiFi_WORK and WiFi_GUEST](./img/capsman-with-vlans-01.webp)
+## Before you begin
 
-In Local Forwarding Mode, the CAPsMAN router is distributing the configuration across all CAPs that are being provisioned by the CAPsMAN router. In Local Forwarding Mode, traffic is not required to be sent to the CAPsMAN router, but rather it can be sent to a different router without involving the CAPsMAN router when forwarding traffic. This mode allows you to tag traffic with a certain VLAN ID before it is sent to your network from your wireless client, which adds the possibility to use a switch to limit certain VLAN IDs to certain ports. In Local Forwarding Mode, traffic is not encapsulated with a special CAPsMAN header, which can only be removed by a CAPsMAN router.
+- The office router has the default configuration: the LAN bridge `bridge`, the `LAN` interface list and the default firewall. In this guide, the office LAN is `192.168.99.0/24` and the router is `192.168.99.1`. The router needs the `wireless` package for `/caps-man`, also without a Wi-Fi radio; see [Packages](../../../getting-started/installation-and-upgrade/packages) to install it.
+- The access points run the `wireless` package (`/system/package/print` shows it; access points with the `wifi-qcom` or `wifi-qcom-ac` package use [WiFi CAPsMAN](../../wifi/capsman/office-network)). They are in CAP mode (`/system/reset-configuration caps-mode=yes`): the access point bridges all its ports in `bridgeLocal`, runs a DHCP client on it, manages all its wireless interfaces with CAPsMAN and uses `bridgeLocal` for local forwarding. Find its address in the router's DHCP leases or in `/ip/neighbor`.
+- The switches between the router and the access points pass VLAN 10 and VLAN 20 tagged on the ports to the router and to the access points; the management traffic of the access points and the office PCs stay untagged. See [VLAN example: trunk and access ports](../../../bridging-and-switching/#vlan-example-trunk-and-access-ports). If the switches cannot carry VLANs, or you are not sure, use manager forwarding, as described later in this guide.
 
-### CAPsMAN Router
+## Create the VLANs on the router
 
-- Create appropriate CAP configurations for each VLAN:
+Create the staff and guest VLANs with addresses and DHCP servers. The router is the DNS server of both VLANs:
 
+```ros
+/interface/vlan
+add name=vlan10-staff vlan-id=10 interface=bridge
+add name=vlan20-guest vlan-id=20 interface=bridge
+/ip/address
+add address=192.168.10.1/24 interface=vlan10-staff
+add address=192.168.20.1/24 interface=vlan20-guest
+/ip/pool
+add name=pool-staff ranges=192.168.10.100-192.168.10.250
+add name=pool-guest ranges=192.168.20.100-192.168.20.250
+/ip/dhcp-server
+add name=dhcp-staff interface=vlan10-staff address-pool=pool-staff
+add name=dhcp-guest interface=vlan20-guest address-pool=pool-guest
+/ip/dhcp-server/network
+add address=192.168.10.0/24 gateway=192.168.10.1 dns-server=192.168.10.1
+add address=192.168.20.0/24 gateway=192.168.20.1 dns-server=192.168.20.1
+/ip/dns
+set allow-remote-requests=yes
 ```
+
+Turn on VLAN filtering, and let the two VLANs through only on the bridge itself and on every port that leads to an access point or to a switch with access points, here `ether2`. Without VLAN filtering, a device on any LAN port that tags its traffic with VLAN 10 gets a staff address. Untagged LAN traffic, including the management of the access points, is not affected. Turn on [Safe Mode](../../../getting-started/configuration-management/#work-safely-with-safe-mode) first:
+
+```ros
+/interface/bridge/vlan
+add bridge=bridge tagged=bridge,ether2 vlan-ids=10,20
+/interface/bridge
+set bridge vlan-filtering=yes
+```
+
+## Let the VLANs through the default firewall
+
+Add the staff VLAN to the `LAN` list, let guests use the router's DNS server, and drop traffic from guests to the `LAN` list (the office LAN and the staff VLAN):
+
+```ros
+/interface/list/member
+add list=LAN interface=vlan10-staff
+/ip/firewall/filter
+add chain=input action=accept in-interface=vlan20-guest \
+    protocol=udp dst-port=53 comment="guests: DNS" \
+    place-before=[find comment="defconf: drop all not coming from LAN"]
+add chain=input action=accept in-interface=vlan20-guest \
+    protocol=tcp dst-port=53 comment="guests: DNS over TCP" \
+    place-before=[find comment="defconf: drop all not coming from LAN"]
+add chain=forward action=drop in-interface=vlan20-guest \
+    out-interface-list=LAN comment="guests: no access to the LAN"
+```
+
+## Create the CAPsMAN profiles
+
+On the router, create a channel profile for each band, a security profile for each SSID, a datapath for each VLAN and the configuration profiles:
+
+```ros
+/caps-man/channel
+add name=ch-5ghz band=5ghz-a/n/ac control-channel-width=20mhz \
+    extension-channel=XX skip-dfs-channels=yes
+add name=ch-2ghz band=2ghz-b/g/n control-channel-width=20mhz \
+    extension-channel=disabled
+/caps-man/security
+add name=sec-staff authentication-types=wpa2-psk encryption=aes-ccm \
+    passphrase="change-this-staff-passphrase"
+add name=sec-guest authentication-types=wpa2-psk encryption=aes-ccm \
+    passphrase="change-this-guest-passphrase"
+/caps-man/datapath
+add name=dp-staff local-forwarding=yes vlan-mode=use-tag vlan-id=10 \
+    client-to-client-forwarding=yes
+add name=dp-guest local-forwarding=yes vlan-mode=use-tag vlan-id=20
 /caps-man/configuration
-add country=latvia datapath.local-forwarding=yes datapath.vlan-id=10 datapath.vlan-mode=use-tag name=Config_WORK security.authentication-types=wpa-psk,wpa2-psk \
-    security.passphrase=secret_work_password ssid=WiFi_WORK
-add country=latvia datapath.local-forwarding=yes datapath.vlan-id=20 datapath.vlan-mode=use-tag name=Config_GUEST security.authentication-types=\
-    wpa-psk,wpa2-psk security.passphrase=secret_guest_password ssid=WiFi_GUEST
+add name=cfg-staff-5g ssid=Office country=latvia channel=ch-5ghz \
+    security=sec-staff datapath=dp-staff
+add name=cfg-staff-2g ssid=Office country=latvia channel=ch-2ghz \
+    security=sec-staff datapath=dp-staff
+add name=cfg-guest ssid=Office-Guest security=sec-guest \
+    datapath=dp-guest
 ```
 
-- We are going to create a single CAPsMAN provisioning rule to create the **WiFi\_WORK** and the **WiFi\_GUEST** SSIDs on a single device, and each connected CAP is going to create these SSIDs automatically.
+- Set `country` to the country of the access points.
+- `extension-channel=XX` lets the 5 GHz radios use 40 MHz and choose the position of the extension channel. `skip-dfs-channels=yes` keeps them off channels that need a radar check; that leaves few 80 MHz channels, so 40 MHz gives the access points more channels to choose from.
+- The datapaths use local forwarding: the access points tag the client traffic with VLAN 10 or VLAN 20 and send it to the switch. `client-to-client-forwarding=yes` lets staff devices on the same interface reach each other. It is off by default, so guests on the same interface cannot reach each other; guests on another band or another access point can, through VLAN 20.
+- `cfg-guest` has no channel or country: it runs as a second SSID on the radio of the master configuration.
 
-```
+## Provision the access points and turn on CAPsMAN
+
+Add provisioning rules for the 5 GHz radios (802.11ac, then 802.11n) and the 2.4 GHz radios. Each rule creates a master interface (the radio, with the staff SSID) and a slave interface (a second SSID on the same radio, the guests). An 802.11ac radio also supports `an`, so the `ac` rule has to come first. Let CAPsMAN answer only on the LAN bridge, and turn it on:
+
+```ros
 /caps-man/provisioning
-add action=create-dynamic-enabled master-configuration=Config_WORK slave-configurations=Config_GUEST
-```
-
-:::info
-You can create even more Virtual APs by adding multiple slave-configurations. That requires multiple CAPsMAN configurations that were created earlier.
-:::
-
-- For security reasons, limit the CAPsMAN to a single interface:
-
-```
+add action=create-dynamic-enabled hw-supported-modes=ac \
+    master-configuration=cfg-staff-5g slave-configurations=cfg-guest \
+    name-format=prefix-identity name-prefix=5g
+add action=create-dynamic-enabled hw-supported-modes=an \
+    master-configuration=cfg-staff-5g slave-configurations=cfg-guest \
+    name-format=prefix-identity name-prefix=5g
+add action=create-dynamic-enabled hw-supported-modes=gn \
+    master-configuration=cfg-staff-2g slave-configurations=cfg-guest \
+    name-format=prefix-identity name-prefix=2g
 /caps-man/manager/interface
-set [ find default=yes ] forbid=yes
-add disabled=no interface=ether1
-```
-
-- Enable the CAPsMAN manager:
-
-```
+set [find default=yes] forbid=yes
+add interface=bridge disabled=no
 /caps-man/manager
 set enabled=yes
 ```
 
-- Set up DHCP Server for each VLAN:
+An entry in `/caps-man/manager/interface` is created disabled, so the block sets `disabled=no`. Keep a provisioning rule that matches every radio of your access points: a radio that no rule matches gets interfaces without a configuration and can start as an access point without your settings.
 
-```
-/interface/vlan
-add interface=ether1 name=VLAN10 vlan-id=10
-add interface=ether1 name=VLAN20 vlan-id=20
-/ip/address
-add address=192.168.10.1/24 interface=VLAN10
-add address=192.168.20.1/24 interface=VLAN20
-/ip/pool
-add name=dhcp_pool10 ranges=192.168.10.2-192.168.10.254
-add name=dhcp_pool20 ranges=192.168.20.2-192.168.20.254
-/ip/dhcp-server
-add address-pool=dhcp_pool10 disabled=no interface=VLAN10 name=dhcp10
-add address-pool=dhcp_pool20 disabled=no interface=VLAN20 name=dhcp20
-/ip/dhcp-server/network
-add address=192.168.10.0/24 dns-server=8.8.8.8 gateway=192.168.10.1
-add address=192.168.20.0/24 dns-server=8.8.8.8 gateway=192.168.20.1
-```
+## Connect the access points
 
-### Switch
+On each access point, set its identity and connect it to the router's address only:
 
-In this example, we are going to be using [Bridge VLAN Filtering](../../../bridging-and-switching/index.md#vlan-example-trunk-and-access-ports) to filter unknown VLANs and to assign other devices to the same networks. Some devices are capable of offloading this to the built-in switch chip, check the [Basic VLAN switching](../../../bridging-and-switching/user-guides/basic-vlan-switching.md) guide to see how to configure it on different types of devices.
-
-- Setup Bridge VLAN Filtering:
-
-```
-/interface/bridge
-add name=bridge1 vlan-filtering=yes
-/interface/bridge/port
-add bridge=bridge1 interface=ether1
-add bridge=bridge1 interface=ether2
-add bridge=bridge1 interface=ether3
-add bridge=bridge1 interface=ether4 pvid=10
-add bridge=bridge1 interface=ether5 pvid=20
-/interface/bridge/vlan
-add bridge=bridge1 tagged=ether1,ether2,ether3 untagged=ether4 vlan-ids=10
-add bridge=bridge1 tagged=ether1,ether2,ether3 untagged=ether5 vlan-ids=20
-```
-
-:::info
-In this example, untagged traffic is going to be used to communicate between CAPs and CAPsMAN Router. By default, if PVID is not changed, untagged traffic is going to be forwarded between ports that have the same PVID value set (including the default PVID).
-:::
-
-### CAPs
-
-- Create a bridge and assign a port to it, which is connected to the CAPsMAN Router:
-
-```
-/interface/bridge
-add name=bridge1
-/interface/bridge/port
-add bridge=bridge1 interface=ether1
-```
-
-- Enable CAP mode on the AP, and make sure you specify to use the newly created bridge:
-
-```
+```ros
+/system/identity
+set name=ap-reception
 /interface/wireless/cap
-set bridge=bridge1 discovery-interfaces=bridge1 enabled=yes interfaces=wlan1
+set caps-man-addresses=192.168.99.1 discovery-interfaces=""
 ```
 
-- After CAPs are successfully connected to the CAPsMAN Router, the wlan1 (SSID **WiFi\_WORK**) and a newly created virtual wlan5 (SSID **WiFi\_GUEST**) interfaces get dynamically added as bridge ports. The VLAN is assigned for a wireless interface and as a result, all data coming from wireless gets tagged and only data with this tag will be sent out over wireless. Bridge vlan-filtering can be disabled if additional VLAN managing and controlling is not needed. The associated VLAN can be seen with the port VLAN ID (PVID) property:
+On the router, the access point is connected (`Run`), and each radio has a staff and a guest interface:
 
-```
-[admin@CAP_1] /interface/bridge/port/pr
-Flags: X - disabled, I - inactive, D - dynamic, H - hw-offload 
- #     INTERFACE                     BRIDGE                    HW  PVID PRIORITY  PATH-COST INTERNAL-PATH-COST    HORIZON
- 0   H ether1                        bridge1                   yes    1     0x80         10                 10       none
- 1  D  wlan1                         bridge1                         10     0x80         10                 10       none
- 2  D  wlan5                         bridge1                         20     0x80         10                 10       none
+```ros
+/caps-man/remote-cap/print
+/caps-man/interface/print
 ```
 
-That is it! Connect Wireless clients to your APs and check connectivity.
+```text
+Columns: ADDRESS, NAME, STATE, RADIOS
+#  ADDRESS             NAME                 STATE  RADIOS
+0  192.168.99.8/52356  [48:8F:5A:A4:65:EF]  Run         2
 
-## Using CAPsMAN Forwarding Mode
-
-![CAPsMAN router with PC10 on ether1, PC20 on ether2 and CAP_1 and CAP_2 on ether3 and ether4, each CAP with SSIDs WiFi_WORK and WiFi_GUEST](./img/capsman-with-vlans-02.webp)
-
-In CAPsMAN Forwarding Mode all traffic that is coming from a CAP is encapsulated with a special CAPsMAN header, which can only be removed by a CAPsMAN router. This means that a switch will not be able to distinguish the VLAN ID set by the CAP since the VLAN tag is also going to be encapsulated. This mode limits the possibility to divert traffic in Layer2 networks, but gives you the possibility to forward traffic from each CAP over Layer3 networks for a distant CAPsMAN router to process the traffic. This mode is useful when you want to control multiple CAPs in remote locations, but want to use a central gateway.
-
-### CAPsMAN router
-
-- Set up Bridge VLAN filtering to limit interfaces to appropriate VLANs:
-
-```
-/interface/bridge
-add name=bridge1 vlan-filtering=yes
-/interface/bridge/port
-add bridge=bridge1 interface=ether1 pvid=10
-add bridge=bridge1 interface=ether2 pvid=20
-/interface/bridge/vlan
-add bridge=bridge1 tagged=bridge1 untagged=ether1 vlan-ids=10
-add bridge=bridge1 tagged=bridge1 untagged=ether2 vlan-ids=20
+Flags: M - MASTER; D - DYNAMIC; B - BOUND; I - INACTIVE
+Columns: NAME, RADIO-MAC, MASTER-INTERFACE
+#      NAME                 RADIO-MAC          MASTER-INTERFACE 
+0 MDBI 2g-ap-reception-1    48:8F:5A:A4:65:F4  none             
+1  DBI 2g-ap-reception-1-1  00:00:00:00:00:00  2g-ap-reception-1
+2 MDB  5g-ap-reception-1    48:8F:5A:A4:65:F5  none             
+3  DB  5g-ap-reception-1-1  00:00:00:00:00:00  5g-ap-reception-1
 ```
 
-:::info
- CAPsMAN will attach CAP interfaces to the bridge and will automatically add appropriate entries to the bridge VLAN table.
-:::
+Without a certificate, CAPsMAN shows the access point by its base MAC address (the first MAC address of the device). `I` (inactive) marks interfaces that do not run yet, for example while the radio starts. In local forwarding, the access point adds its interfaces to `bridgeLocal` as dynamic ports with the VLAN as PVID (port VLAN ID); the wireless settings that the access point shows for them are not the ones CAPsMAN applied, so check the settings on the router.
 
-- Create appropriate CAP configurations for each VLAN:
+## Check the clients
 
-```
-/caps-man/configuration
-add country=latvia datapath.bridge=bridge1 datapath.vlan-id=10 datapath.vlan-mode=use-tag name=Config_WORK security.authentication-types=wpa-psk,wpa2-psk \
-    security.passphrase=secret_work_password ssid=WiFi_WORK
-add country=latvia datapath.bridge=bridge1 datapath.vlan-id=20 datapath.vlan-mode=use-tag name=Config_GUEST security.authentication-types=wpa-psk,wpa2-psk \
-    security.passphrase=secret_guest_password ssid=WiFi_GUEST
+```ros
+/caps-man/registration-table/print
+/ip/dhcp-server/lease/print
 ```
 
-- We are going to create a single CAPsMAN provisioning rule to create the **WiFi\_WORK** and the **WiFi\_GUEST** SSIDs on a single device, each connected CAP is going to create these SSIDs automatically
+```text
+Columns: INTERFACE, SSID, MAC-ADDRESS, UPTIME, RX-SIGNAL
+#  INTERFACE            SSID          MAC-ADDRESS        UPTIME    RX-SIGNAL
+0  2g-ap-reception-1-1  Office-Guest  02:00:00:00:20:01  17s540ms  -42      
+1  5g-ap-reception-1    Office        02:00:00:00:30:01  14s750ms  -54      
 
-```
-/caps-man/provisioning
-add action=create-dynamic-enabled master-configuration=Config_WORK slave-configurations=Config_GUEST
-```
-
-:::info
-You can create even more Virtual APs by adding multiple slave-configurations. That requires multiple CAPsMAN configurations that were created earlier.
-:::
-
-- For security reasons, limit the CAPsMAN to interfaces to which CAPs are going to be connected:
-
-```
-/caps-man/manager/interface
-set [ find default=yes ] forbid=yes
-add disabled=no interface=ether3
-add disabled=no interface=ether4
+Flags: D - DYNAMIC
+Columns: ADDRESS, MAC-ADDRESS, HOST-NAME, SERVER, STATUS, LAST-SEEN
+#   ADDRESS         MAC-ADDRESS        HOST-NAME     SERVER      STATUS  LAS
+0 D 192.168.10.250  02:00:00:00:30:01  mario-laptop  dhcp-staff  bound   11s
+1 D 192.168.20.248  02:00:00:00:20:01  guest-phone   dhcp-guest  bound   10s
 ```
 
-- Enable the CAPsMAN manager:
+## Forward the client traffic through the router
 
+If the switches cannot carry VLANs, let the access points send the client traffic to the router (manager forwarding):
+
+```ros
+/caps-man/datapath
+set dp-staff local-forwarding=no bridge=bridge
+set dp-guest local-forwarding=no bridge=bridge
 ```
+
+The VLAN settings stay as they are. Access points that connect over IP send the traffic to UDP port 5247 of the router, **unencrypted**: anyone with access to the switches between them can read it. The switches see only this traffic, not the VLANs inside it. The router adds the access point interfaces to its bridge with their VLAN, and the clients get the same addresses as before:
+
+```ros
+/interface/bridge/port/print where dynamic
+/ip/dhcp-server/lease/print
+```
+
+```text
+Flags: I - INACTIVE; D - DYNAMIC
+Columns: INTERFACE, BRIDGE, HORIZON, TRUSTED, TRUSTED-RA, TRUSTED-DHCPV6, 
+         TRUSTED-ARP, TRUSTED-IPSG, FAST-LEAVE, BPDU-GUARD, EDGE
+#    INTERFACE            BRIDGE  HORI  TR  TR  TR  TR  TR  FA  BP  EDGE
+4  D 5g-ap-reception-1    bridge  none  no  no  no  no  no  no  no  yes 
+5 ID 5g-ap-reception-1-1  bridge  none  no  no  no  no  no  no  no  yes 
+6 ID 2g-ap-reception-1    bridge  none  no  no  no  no  no  no  no  yes 
+7  D 2g-ap-reception-1-1  bridge  none  no  no  no  no  no  no  no  yes 
+
+Flags: D - DYNAMIC
+Columns: ADDRESS, MAC-ADDRESS, HOST-NAME, SERVER, STATUS, LAST-SEEN
+#   ADDRESS         MAC-ADDRESS        HOST-NAME     SERVER      STATUS  LAS
+0 D 192.168.10.250  02:00:00:00:30:01  mario-laptop  dhcp-staff  bound   11s
+1 D 192.168.20.248  02:00:00:00:20:01  guest-phone   dhcp-guest  bound   10s
+```
+
+On the access point, the wireless interfaces are now disabled, and their comment says `CAPsMAN forwarding`; this is expected, because the access point no longer forwards their traffic itself.
+
+## Secure the connections of the access points
+
+On the router, let CAPsMAN create its certificate authority and certificate:
+
+```ros
 /caps-man/manager
-set enabled=yes
+set ca-certificate=auto certificate=auto
 ```
 
-- Setup DHCP Server for each VLAN:
+On each access point, request a certificate and lock the access point to this CAPsMAN. If the router is reset or replaced, its certificate authority is lost and locked access points refuse the new CAPsMAN; on each of them, set `lock-to-caps-man=no`, remove its certificates and set `certificate=request` again:
 
-```
-/interface/vlan
-add interface=bridge1 name=VLAN10 vlan-id=10
-add interface=bridge1 name=VLAN20 vlan-id=20
-/ip/address
-add address=192.168.10.1/24 interface=VLAN10
-add address=192.168.20.1/24 interface=VLAN20
-/ip/pool
-add name=dhcp_pool10 ranges=192.168.10.2-192.168.10.254
-add name=dhcp_pool20 ranges=192.168.20.2-192.168.20.254
-/ip/dhcp-server
-add address-pool=dhcp_pool10 disabled=no interface=VLAN10 name=dhcp10
-add address-pool=dhcp_pool20 disabled=no interface=VLAN20 name=dhcp20
-/ip/dhcp-server/network
-add address=192.168.10.0/24 dns-server=8.8.8.8 gateway=192.168.10.1
-add address=192.168.20.0/24 dns-server=8.8.8.8 gateway=192.168.20.1
-```
-
-### CAPs
-
-- Enable CAP mode on each AP, specify which interface is connected to the CAPsMAN router:
-
-```
+```ros
 /interface/wireless/cap
-set discovery-interfaces=ether1 enabled=yes interfaces=wlan1
+set certificate=request lock-to-caps-man=yes
 ```
 
-- After CAPs are successfully connected to the CAPsMAN Router, two CAP interfaces will be dynamically created on the CAPsMAN Router. Both of these interfaces will get dynamically added as bridge ports on the same CAPsMAN Router due to explicitly selecting the bridge interface with datapath.bridge=bridge1 and using the default CAPsMAN Forwarding Mode datapath.local-forwarding=no. Because of using a bridge with vlan-filtering enabled, both CAP interfaces will also show up in a bridge VLAN table:
+CAPsMAN now lists the access point by the name of its certificate:
 
-```
-[admin@CAPsMAN_Router] /interface/bridge/port/print
-Flags: X - disabled, I - inactive, D - dynamic, H - hw-offload 
- #     INTERFACE                       BRIDGE                      HW  PVID PRIORITY  PATH-COST INTERNAL-PATH-COST    HORIZON
- 0     ether1                          bridge1                     yes   10     0x80         10                 10       none
- 1     ether2                          bridge1                     yes   20     0x80         10                 10       none
- 2  D  cap16                           bridge1                           10     0x80         10                 10       none
- 3  D  cap17                           bridge1                           20     0x80         10                 10       none
-[admin@CAPsMAN_Router] /interface/bridge/vlan/print
-Flags: X - disabled, D - dynamic 
- #   BRIDGE                         VLAN-IDS  CURRENT-TAGGED                         CURRENT-UNTAGGED                        
- 0 D bridge1                        1                                                bridge1                                 
- 1   bridge1                        10        cap16                                  ether1                                  
- 2   bridge1                        20        cap17                                  ether2  
+```ros
+/caps-man/remote-cap/print
 ```
 
-That is it! Connect Wireless clients to your APs and check connectivity.
-
-## Case studies
-
-### Without Virtual APs
-
-Not everyone wants to create Virtual APs since that does decrease the total throughput. If you want to use multiple devices to create multiple SSIDs, then it is possible to assign a certain configuration to a CAP based on its identity. To achieve this you should use CAPsMAN provisioning rules along with RegEx expressions. In this example we are going to assign the **Config\_WORK** configuration to CAPs that have an identity set to "'**AP\_WORK\_\***" and we are going to assign the **Config\_GUEST** configuration to CAPs that have an identity set to "**AP\_GUEST\_\***". To do this, you simply need to change the CAPsMAN provisioning rules.
-
-- Remove any existing provisioning rules:
-
-```
-/caps-man/provisioning/remove [f]
+```text
+Columns: ADDRESS, NAME, STATE, RADIOS
+#  ADDRESS             NAME              STATE  RADIOS
+0  192.168.99.8/46934  CAP-488F5AA465EF  Run         2
 ```
 
-- Create new provisioning rules that will assign appropriate configuration to a CAP based on its identity:
+When every access point has a certificate, check that `/caps-man/remote-cap/print` lists only your access points, then require certificates. All access points reconnect, so their clients reconnect too:
 
+```ros
+/caps-man/manager
+set require-peer-certificate=yes
 ```
+
+While certificates are required, a new access point cannot get its first certificate. To add one, set `require-peer-certificate=no`, wait until the new access point is in `/caps-man/remote-cap/print` with its `CAP-<MAC>` name, and set it to `yes` again.
+
+## Give one access point only the staff SSID
+
+A rule that matches the identity of one access point, placed before the other rules, gives its 5 GHz radio only the staff SSID. Provisioning that access point again applies it; its clients reconnect:
+
+```ros
 /caps-man/provisioning
-add action=create-dynamic-enabled identity-regexp=^AP_GUEST_ master-configuration=Config_GUEST
-add action=create-dynamic-enabled identity-regexp=^AP_WORK_ master-configuration=Config_WORK
+add action=create-dynamic-enabled identity-regexp="^ap-reception\$" \
+    hw-supported-modes=ac master-configuration=cfg-staff-5g \
+    name-format=prefix-identity name-prefix=5g place-before=0
+/caps-man/remote-cap
+provision [find identity=ap-reception]
 ```
 
-:::note
-Don't forget to set a proper identity on the CAPs since CAPsMAN is going to assign appropriate configuration on the APs based on its identity.
-:::
+Inside the quotes, `\$` is a literal `$` (the end of the identity). In the same way, a rule for its 2.4 GHz radio can create no guest interface, or `action=none` can leave a radio off.
+
+## Related pages
+
+- [How CAPsMAN works](./ap-controller-capsman)
+- [WiFi CAPsMAN](../../wifi/capsman/) and its [office guide](../../wifi/capsman/office-network), for `wifi-qcom` and `wifi-qcom-ac` access points.
+- [VLAN example: trunk and access ports](../../../bridging-and-switching/#vlan-example-trunk-and-access-ports)
+- CLI reference: [`/caps-man/manager`](../../../cli-reference/caps-man/manager/) and the other `/caps-man` menus.

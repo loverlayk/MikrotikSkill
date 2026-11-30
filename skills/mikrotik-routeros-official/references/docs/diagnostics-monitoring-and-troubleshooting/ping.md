@@ -259,7 +259,7 @@ The router sends one request per `interval`, 10 ms to 5 s, 1 s by default. A rep
 
 ### DSCP
 
-`dscp` sets the Differentiated Services Code Point in the IP header of the requests, 0 to 63. `dscp=46` (Expedited Forwarding) gives a ToS byte of `0xb8`. Use it to check how the path treats traffic of a QoS class.
+`dscp` sets the Differentiated Services Code Point in the IPv4 header of the requests, 0 to 63, and has no effect on IPv6 requests. `dscp=46` (Expedited Forwarding) gives a ToS byte of `0xb8`. Use it to check how the path treats traffic of a QoS class.
 
 ### Link-local addresses
 

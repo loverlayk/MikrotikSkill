@@ -10,7 +10,7 @@ Traffic Flow only processes traffic that passes through the router's CPU. HW-off
 
 Supported export formats:
 
-- **version 1** - The original NetFlow format. Basic information about IP packets flowing through a router, lacking support for different types of protocols and Type of Service (ToS).
+- **version 1** - The original NetFlow format. Basic flow information about the packets that pass through the router; it has no autonomous-system numbers, netmask lengths or flow sequence numbers, which version 5 adds.
 - **version 5** - An enhancement over version 1, supporting Type of Service (ToS), TCP flags and autonomous-system information. RouterOS does not fill BGP AS numbers.
 - **version 9** - Template-based export format with support for new record types; exports IPv4 and IPv6 flow information.
 - **IPFIX** - The IETF-standardized protocol based on NetFlow version 9, with more customizable flow records; supports newer fields like multicast.

@@ -1,8 +1,6 @@
 # Quick Guide - NetMetal 5 series
 
-> Models: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple)
-
-**Models: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple)**
+> It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements....
 
 ![](./img/mt_logo_arrow_v2-02-89.png)
 
@@ -69,6 +67,8 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 Крайните потребители са отговорни за спазването на местните разпоредби, включително работата в рамките на законни честотни канали, извеждане на продукция изисквания за захранване, окабеляване и изисквания за динамичен избор на честота (DFS). Всички радиоустройства на MikroTik трябва да бъдат професионално инсталиран.
 :::
 
+Тази серия „NetMetal 5“ Quick Guide обхваща модели: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
+
 *Това е устройство за безжична мрежа. Можете да намерите името на модела на продукта на етикета на регистъра (ID).*
 *Моля, посетете страницата с ръководството за потребителя на [https://mt.lv/um-bg](https://mt.lv/um-bg) за пълното актуализирано ръководство за употреба. Или сканирайте QR кода с мобилния си телефон.*
 *Технически спецификации, брошури и повече информация за продуктите на [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -120,8 +120,9 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 :::warning
 Toto zařízení musí být upgradováno na RouterOS v7.10.1 nebo na nejnovější verzi, aby bylo zajištěno dodržování předpisů místních úřadů.
 Je odpovědností koncových uživatelů dodržovat místní předpisy, včetně provozu v rámci legálních frekvenčních kanálů, výstupů požadavky na napájení, kabeláž a dynamický výběr frekvence (DFS). Všechna rádiová zařízení MikroTik musí být profesionálně nainstalován.
-Tato rychlá příručka „NetMetal 5“ zahrnuje modely: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 :::
+
+Tato rychlá příručka „NetMetal 5“ zahrnuje modely: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 
 *Toto je bezdrátové síťové zařízení. Název modelu produktu najdete na štítku případu (ID).*
 *Úplnou aktuální uživatelskou příručku naleznete na stránce uživatelské příručky na adrese [https://mt.lv/um-cs](https://mt.lv/um-cs). Nebo naskenujte QR kód pomocí mobilního telefonu.*
@@ -176,6 +177,8 @@ Denne enhed skal opgraderes til RouterOS v7.10.1 eller den nyeste version for at
 Det er slutbrugerens ansvar at følge lokale landes regler, herunder drift inden for lovlige frekvenskanaler, output strøm, kablingskrav og DFS-krav (Dynamic Frequency Selection). Alle MikroTik-radioenheder skal være professionelt installeret.
 :::
 
+Denne "NetMetal 5" serie hurtigvejledning dækker modeller: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
+
 *Dette er trådløs netværksenhed. Du kan finde produktmodelnavnet på sagetiketten (ID).*
 *Besøg siden med brugermanualen på [https://mt.lv/um-da](https://mt.lv/um-da) for den fulde ajourførte brugermanual. Eller skan QR-koden med din mobiltelefon.*
 *Tekniske specifikationer, brochurer og mere info om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -229,6 +232,8 @@ Dieses Gerät muss auf RouterOS v7.10.1 oder die neueste Version aktualisiert we
 Es liegt in der Verantwortung des Endbenutzers, die örtlichen Vorschriften zu befolgen, einschließlich des Betriebs innerhalb der gesetzlichen Frequenzkanäle und der Ausgabe Anforderungen an Stromversorgung, Verkabelung und dynamische Frequenzauswahl (Dynamic Frequency Selection, DFS). Alle MikroTik Funkgeräte müssen professionell installiert.
 :::
 
+Diese "NetMetal 5"-Serie Kurzanleitung behandelt Modelle: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
+
 *Dies ist ein drahtloses Netzwerkgerät. Den Produktmodellnamen finden Sie auf dem Gehäuseaufkleber (ID).*
 *Bitte besuchen Sie die Seite mit dem Benutzerhandbuch unter [https://mt.lv/um-de](https://mt.lv/um-de), um das vollständige und aktuelle Benutzerhandbuch zu erhalten. Oder scannen Sie den QR-Code mit Ihrem Handy.*
 *Technische Spezifikationen, Broschüren und weitere Informationen zu Produkten finden Sie unter [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -280,8 +285,9 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 :::warning
 Αυτή η συσκευή πρέπει να αναβαθμιστεί στο RouterOS v7.10.1 ή την τελευταία έκδοση για να διασφαλιστεί η συμμόρφωση με τους κανονισμούς της τοπικής αυτοδιοίκησης.
 Είναι ευθύνη των τελικών χρηστών να ακολουθούν τους τοπικούς κανονισμούς των χωρών, συμπεριλαμβανομένης της λειτουργίας εντός των νόμιμων καναλιών συχνότητας, της παραγωγής ισχύ, απαιτήσεις καλωδίωσης και απαιτήσεις δυναμικής επιλογής συχνότητας (DFS). Όλες οι ασύρματες συσκευές MikroTik πρέπει να είναι επαγγελματικά εγκατεστημένο.
-Αυτός ο γρήγορος οδηγός σειράς "NetMetal 5" καλύπτει μοντέλα: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 :::
+
+Αυτός ο γρήγορος οδηγός σειράς "NetMetal 5" καλύπτει μοντέλα: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 
 *Αυτή είναι η ασύρματη συσκευή δικτύου. Μπορείτε να βρείτε το όνομα του μοντέλου προϊόντος στην ετικέτα της θήκης (ID).*
 *Επισκεφτείτε τη σελίδα του εγχειριδίου χρήστη στο [https://mt.lv/um-el](https://mt.lv/um-el) για το πλήρες ενημερωμένο εγχειρίδιο χρήσης. Ή να σαρώσετε τον κωδικό QR με το κινητό σας τηλέφωνο.*
@@ -335,6 +341,8 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 Este dispositivo debe actualizarse a RouterOS v7.10.1 o la última versión para garantizar el cumplimiento de las regulaciones de las autoridades locales.
 Es responsabilidad del usuario final seguir las regulaciones locales del país, incluida la operación dentro de los canales legales de frecuencia, salida alimentación, requisitos de cableado y requisitos de selección de frecuencia dinámica (DFS). Todos los dispositivos de radio MikroTik deben ser instalado profesionalmente
 :::
+
+Esta serie de guías rápidas "NetMetal 5" cubre los modelos: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 
 *Este es un dispositivo de red inalámbrica. Puede encontrar el nombre del modelo del producto en la etiqueta del caso (ID).*
 *Visite la página del manual del usuario en [https://mt.lv/um-es](https://mt.lv/um-es) para obtener el manual del usuario actualizado. O escanee el código QR con su teléfono móvil.*
@@ -403,8 +411,9 @@ Por favor contacte a su distribuidor local para preguntas regionales específica
 :::warning
 Kohaliku omavalitsuse eeskirjade järgimise tagamiseks tuleb see seade uuendada versioonile RouterOS v7.10.1 või uusimale versioonile.
 Lõppkasutajate kohustus on järgida kohaliku riigi seadusi, sealhulgas toimimist seaduslikes sageduskanalites, väljund võimsus, kaabeldusnõuded ja dünaamilise sageduse valiku (DFS) nõuded. Kõik MikroTiku raadioseadmed peavad olema professionaalselt paigaldatud.
-See "NetMetal 5" seeria lühijuhend hõlmab mudeleid: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 :::
+
+See "NetMetal 5" seeria lühijuhend hõlmab mudeleid: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 
 *See on traadita võrguseade. Toote mudeli nime leiate kohvri sildilt (ID).*
 *Täieliku ja värske kasutusjuhendi saamiseks külastage kasutusjuhendit lehel [https://mt.lv/um-et](https://mt.lv/um-et). Või skannige oma mobiiltelefoniga QR-koodi.*
@@ -457,8 +466,9 @@ Tootja: Mikrotikls SIA, Unijas 2, Riia, Läti, LV1039.
 :::warning
 Tämä laite on päivitettävä RouterOS v7.10.1 -versioon tai uusimpaan versioon, jotta varmistetaan paikallisviranomaisten määräysten noudattaminen.
 Loppukäyttäjien vastuulla on noudattaa paikallisia maalakeja, mukaan lukien toiminta laillisilla taajuuskanavilla, lähtö teho, kaapelointivaatimukset ja dynaamisen taajuuden valinnan (DFS) vaatimukset. Kaikkien MikroTik-radiolaitteiden on oltava ammattimaisesti asennettu.
-Tämä "NetMetal 5" -sarjan pikaopas kattaa mallit: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 :::
+
+Tämä "NetMetal 5" -sarjan pikaopas kattaa mallit: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 
 *Tämä on langaton verkkolaite. Tuotemallin nimi löytyy kotelon etiketistä (ID).*
 *Katso täydelliset ja ajantasaiset käyttöohjeet sivulta [https://mt.lv/um-fi](https://mt.lv/um-fi) Tai skannaa QR-koodi matkapuhelimellasi.*
@@ -513,6 +523,8 @@ Cet appareil doit être mis à niveau vers RouterOS v7.10.1 ou la dernière vers
 Il est de la responsabilité des utilisateurs finaux de suivre les réglementations locales du pays, y compris le fonctionnement dans les canaux de fréquence légaux, la sortie les exigences d'alimentation, de câblage et de sélection dynamique de fréquence (DFS). Tous les appareils radio MikroTik doivent être installé professionnellement.
 :::
 
+Cette série de guides rapides "NetMetal 5" couvre les modèles : RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
+
 *Il s'agit d'un périphérique réseau sans fil. Vous pouvez trouver le nom du modèle du produit sur l'étiquette du boîtier (ID).*
 *Veuillez visiter la page du manuel d'utilisation sur [https://mt.lv/um-fr](https://mt.lv/um-fr) pour le manuel d'utilisation complet et à jour. Ou scannez le code QR avec votre téléphone portable.*
 *Spécifications techniques, brochures et plus d'informations sur les produits sur [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -564,8 +576,9 @@ Fabricant: Mikrotikls SIA, Unijas 2, Riga, Lettonie, LV1039.
 :::warning
 Ovaj je uređaj potrebno nadograditi na RouterOS v7.10.1 ili najnoviju verziju kako bi se osigurala sukladnost s lokalnim propisima.
 Odgovornost krajnjih korisnika je da slijede lokalne propise, uključujući rad unutar legalnih frekvencijskih kanala zahtjevi za napajanje, kabliranje i zahtjevi za dinamički odabir frekvencije (DFS). Svi MikroTik radijski uređaji moraju biti profesionalno instaliran.
-Ovaj kratki vodič serije "NetMetal 5" obuhvaća modele: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 :::
+
+Ovaj kratki vodič serije "NetMetal 5" obuhvaća modele: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 
 *Ovo je bežični mrežni uređaj. Naziv modela proizvoda možete pronaći na naljepnici kućišta (ID).*
 *Molimo posjetite stranicu s priručnikom na [https://mt.lv/um-hr](https://mt.lv/um-hr) za cjeloviti ažurirani korisnički priručnik. Ili skenirajte QR kod sa svojim mobilnim telefonom.*
@@ -618,8 +631,9 @@ Proizvođač: Mikrotikls SIA, Unijas 2, Riga, Latvija, LV1039.
 :::warning
 Ezt az eszközt frissíteni kell a RouterOS v7.10.1-ra vagy a legújabb verzióra, hogy biztosítsák a helyi hatóságok előírásainak való megfelelést.
 A végfelhasználók felelőssége a helyi országos előírások betartása, ideértve a törvényes frekvenciacsatornákon keresztüli működést is teljesítményre, kábelezésre és dinamikus frekvenciaválasztásra (DFS) vonatkozó követelmények. Az összes MikroTik rádiókészüléknek lennie kell szakszerűen telepítve.
-Ez a "NetMetal 5" sorozat Gyors útmutató a következő modellekre terjed ki: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 :::
+
+Ez a "NetMetal 5" sorozat Gyors útmutató a következő modellekre terjed ki: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 
 *Ez a vezeték nélküli hálózati eszköz. A terméktípus nevét a tok címkéjén (ID) találhatja meg.*
 *Kérjük, keresse fel a használati útmutatót a [https://mt.lv/um-hu](https://mt.lv/um-hu) oldalon a teljes, legfrissebb használati útmutatóért. Vagy beolvashatja a QR-kódot mobiltelefonjával.*
@@ -669,24 +683,21 @@ Gyártó: Mikrotikls SIA, Unijas 2, Riga, Lettország, LV1039.
 
 ## ID - Bahasa Indonesia. Panduan cepat
 
-*Perangkat ini harus diperbarui ke RouterOS v7.10.1 atau versi terbaru untuk mematuhi peraturan otoritas setempat.*
+:::warning
+Perangkat ini harus diperbarui ke RouterOS v7.10.1 atau versi terbaru untuk mematuhi peraturan otoritas setempat.
+Pengguna akhir bertanggung jawab untuk mematuhi peraturan setempat setempat, termasuk pengoperasian di saluran frekuensi resmi, daya keluaran, pemasangan kabel, dan persyaratan pemilihan frekuensi dinamis (DFS). Semua perangkat radio MikroTik harus dipasang secara profesional.
+:::
 
-*Pengguna akhir bertanggung jawab untuk mematuhi peraturan setempat setempat, termasuk pengoperasian di saluran frekuensi resmi, daya keluaran, pemasangan kabel, dan persyaratan pemilihan frekuensi dinamis (DFS). Semua perangkat radio MikroTik harus dipasang secara profesional.*
-
-Panduan mulai cepat seri "NetMetal 5" ini mencakup model: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM ( NetMetal 5SHP tiga kali lipat).
-![](./img/image2020-1-31_12-4-32.badge-101.png)
+Panduan mulai cepat seri "NetMetal 5" ini mencakup model: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 
 *Ini adalah perangkat jaringan nirkabel. Anda dapat menemukan nama model produk pada label casing (ID).*
-
 *Kunjungi halaman panduan pengguna di [https://mt.lv/um-id](https://mt.lv/um-id) untuk panduan pengguna yang diperbarui sepenuhnya. Atau pindai kode QR dengan ponsel Anda.*
-
 *Spesifikasi teknis, brosur, dan informasi produk lainnya di [https://mikrotik.com/products](https://mikrotik.com/products)*
-
 *Spesifikasi teknis terpenting untuk produk ini dapat ditemukan di halaman terakhir Panduan Memulai Cepat ini.*
-
 *Panduan konfigurasi software dalam bahasa Anda dengan informasi tambahan tersedia di [https://mt.lv/help-id](https://mt.lv/help-id)*
-
 *Perangkat MikroTik untuk penggunaan profesional. Jika Anda tidak memiliki kualifikasi, konsultasikan dengan konsultan [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
+
+![](./img/image2020-1-31_12-4-32.badge-101.png)
 
 *Bergantung pada antena yang digunakan, Anda perlu menyetel penguatannya dan menyetel setelan penginstalan ke 'Outdoor'. Ini untuk memastikan bahwa EIRP memenuhi batas yang ditetapkan oleh otoritas lokal.*
 
@@ -731,6 +742,8 @@ Pabrikan: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 Questo dispositivo deve essere aggiornato a RouterOS v7.10.1 o alla versione più recente per garantire la conformità alle normative delle autorità locali.
 È responsabilità dell'utente finale seguire le normative locali locali, incluso il funzionamento nei canali di frequenza legali, in uscita requisiti di alimentazione, cablaggio e selezione della frequenza dinamica (DFS). Tutti i dispositivi radio MikroTik devono essere installato professionalmente.
 :::
+
+Questa serie di guide rapide "NetMetal 5" copre i modelli: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 
 *Questo è un dispositivo di rete wireless. È possibile trovare il nome del modello del prodotto sull'etichetta della custodia (ID).*
 *Visitare la pagina del manuale dell'utente su [https://mt.lv/um-it](https://mt.lv/um-it) per il manuale utente completamente aggiornato. Oppure scansiona il codice QR con il tuo cellulare.*
@@ -783,8 +796,9 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 :::warning
 Það þarf að uppfæra þetta tæki í RouterOS v7.10.1 eða nýjustu útgáfuna til að tryggja samræmi við reglugerðir sveitarfélaga.
 Það er ábyrgð notendanna að fylgja reglugerðum á staðnum, þar með talið rekstri innan löglegra tíðnisviða, framleiðsla afl, kaðall kröfur og Dynamic Frequency Val (DFS) kröfur. Öll MikroTik útvarpstæki verða að vera faglega sett upp.
-Þessi „NetMetal 5“ röð snöggvísunar nær yfir módel: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 :::
+
+Þessi „NetMetal 5“ röð snöggvísunar nær yfir módel: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 
 *Þetta er þráðlaust net tæki. Þú getur fundið heiti vörulíkansins á merkimiðanum (ID).*
 *Vinsamlegast farðu á notendahandbókarsíðuna á [https://mt.lv/um-is](https://mt.lv/um-is) fyrir allar uppfærðar notendahandbækur. Eða skannaðu QR kóða með farsímanum þínum.*
@@ -839,6 +853,8 @@ Denne enheten må oppgraderes til RouterOS v7.10.1 eller den nyeste versjonen fo
 Det er sluttbrukernes ansvar å følge lokale lands forskrifter, inkludert drift innen lovlige frekvenskanaler, output strøm, kabling og krav til dynamisk frekvensvalg (DFS). Alle MikroTik-radioenheter må være profesjonelt installert.
 :::
 
+Denne "NetMetal 5" hurtigveiledningsserien dekker modellene: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
+
 *Dette er trådløs nettverksenhet. Du kan finne produktmodellnavnet på etiketten (ID).*
 *Vennligst besøk bruksanvisningen på [https://mt.lv/um-no](https://mt.lv/um-no) for den fulle oppdaterte bruksanvisningen. Eller skann QR-koden med mobiltelefonen din.*
 *Tekniske spesifikasjoner, brosjyrer og mer info om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -890,8 +906,9 @@ Produsent: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 :::warning
 Šį įrenginį reikia atnaujinti į „RouterOS v7.10.1“ arba naujausią versiją, kad būtų užtikrinta atitiktis vietinės valdžios nuostatoms.
 Galutiniai vartotojai yra atsakingi už vietinių šalies įstatymų laikymąsi, įskaitant veikimą legaliais dažnių kanalais galios, kabelių ir dinaminio dažnio pasirinkimo (DFS) reikalavimai. Visi „MikroTik“ radijo prietaisai turi būti profesionaliai sumontuota.
-Is „NetMetal 5“ serijos trumpasis vadovas apima modelius: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 :::
+
+Is „NetMetal 5“ serijos trumpasis vadovas apima modelius: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 
 *Tai yra belaidžio tinklo įrenginys. Produkto modelio pavadinimą galite rasti dėklo etiketėje (ID).*
 *Norėdami gauti išsamesnį vartotojo vadovą, apsilankykite vartotojo vadovo puslapyje [https://mt.lv/um-lt](https://mt.lv/um-lt). Arba nuskaitykite QR kodą savo mobiliuoju telefonu.*
@@ -944,8 +961,9 @@ Gamintojas: Mikrotikls SIA, Unijas 2, Ryga, Latvija, LV1039.
 :::warning
 Šīs ierīces programmatūra ir jāatjaunina uz RouterOS v7.10.1 vai jaunāku versiju, lai nodrošinātu atbilstību vietējās varas noteikumiem.
 Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot darbību likumīgos frekvences kanālos, jaudas izvadi, kabeļu prasības un dinamiskās frekvences izvēles (DFS) prasības. Visām MikroTik radio ierīcēm jābūt profesionāli uzstādītām.
-Šī īsā rokasgrāmata paredzēta modelim: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 :::
+
+Šī īsā rokasgrāmata paredzēta modelim: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 
 *Šī ir bezvadu tīkla ierīce. Produkta modeļa nosaukumu varat atrast uz produkta iepakojuma (ID).*
 *Lūdzu, apmeklējiet lietotāja rokasgrāmatas lapu [https://mt.lv/um-lv](https://mt.lv/um-lv), lai iegūtu pilnīgu un atjauninātu lietotāja rokasgrāmatu. Vai arī skenējiet QR kodu ar savu mobilo tālruni.*
@@ -998,8 +1016,9 @@ Ražotājs: Mikrotikls SIA, Ūnijas 2, Rīga, Latvija, LV1039.
 :::warning
 Dan l-apparat jeħtieġ li jiġi aġġornat għal RouterOS v7.10.1 jew l-aħħar verżjoni biex tkun assigurata l-konformità mar-regolamenti tal-awtorità lokali.
 Hija r-responsabbiltà tal-utenti finali li jsegwu r-regolamenti lokali tal-pajjiż, inkluż l-operazzjoni fil-kanali tal-frekwenza legali, tal-ħruġ qawwa, ħtiġiet ta 'kejbils, u Reklamar ta' Frekwenza Dinamika (DFS). L-apparati kollha tar-radju MikroTik għandhom ikunu installat professjonalment.
-Din is-serje "NetMetal 5" Gwida ta 'malajr tkopri mudelli: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 :::
+
+Din is-serje "NetMetal 5" Gwida ta 'malajr tkopri mudelli: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 
 *Dan huwa Apparat tan-Netwerk Wireless. Tista 'ssib l-isem tal-mudell tal-prodott fuq it-tikketta tal-każ (ID).*
 *Jekk jogħġbok żur il-paġna manwal tal-utent fuq [https://mt.lv/um-mt](https://mt.lv/um-mt) għall-manwal aġġornat tal-utent. Jew skennja l-kodiċi QR bit-telefon ċellulari tiegħek.*
@@ -1054,6 +1073,8 @@ Dit apparaat moet worden geüpgraded naar RouterOS v7.10.1 of de nieuwste versie
 Het is de verantwoordelijkheid van de eindgebruiker om de lokale landelijke voorschriften, inclusief werking binnen wettelijke frequentiekanalen, te volgen vermogen, bekabelingseisen en Dynamic Frequency Selection (DFS) -vereisten. Alle MikroTik-radioapparatuur moet zijn professioneel geïnstalleerd.
 :::
 
+Deze "NetMetal 5" serie snelgidsen behandelt modellen: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
+
 *Dit is een draadloos netwerkapparaat. U kunt de naam van het productmodel vinden op het etiket van de behuizing (ID).*
 *Ga naar de gebruikerspagina op [https://mt.lv/um-nl](https://mt.lv/um-nl) voor de volledige bijgewerkte gebruikershandleiding. Of scan de QR-code met uw mobiele telefoon.*
 *Technische specificaties, brochures en meer informatie over producten op [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -1105,8 +1126,9 @@ Fabrikant: Mikrotikls SIA, Unijas 2, Riga, Letland, LV1039.
 :::warning
 To urządzenie musi zostać zaktualizowane do wersji RouterOS v7.10.1 lub najnowszej wersji, aby zapewnić zgodność z przepisami władz lokalnych.
 Użytkownicy końcowi są zobowiązani do przestrzegania lokalnych przepisów krajowych, w tym działania w ramach legalnych kanałów częstotliwości wymagania dotyczące zasilania, okablowania i dynamicznego wyboru częstotliwości (DFS). Wszystkie urządzenia radiowe MikroTik muszą być profesjonalnie zainstalowany.
-Niniejsza skrócona instrukcja „NetMetal 5” obejmuje modele: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 :::
+
+Niniejsza skrócona instrukcja „NetMetal 5” obejmuje modele: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 
 *To jest urządzenie sieci bezprzewodowej. Nazwę modelu produktu można znaleźć na etykiecie skrzynki (ID).*
 *Odwiedź stronę instrukcji użytkownika na [https://mt.lv/um-pl](https://mt.lv/um-pl), aby uzyskać pełną aktualną instrukcję obsługi. Lub zeskanuj kod QR za pomocą telefonu komórkowego.*
@@ -1159,8 +1181,9 @@ Producent: Mikrotikls SIA, Unijas 2, Riga, Łotwa, LV1039.
 :::warning
 Este dispositivo precisa ser atualizado para o RouterOS v7.10.1 ou a versão mais recente para garantir a conformidade com os regulamentos das autoridades locais.
 É responsabilidade do usuário final seguir as regulamentações locais do país, incluindo a operação dentro dos canais de frequência legal, saída requisitos de alimentação, cabeamento e Seleção Dinâmica de Frequência (DFS). Todos os dispositivos de rádio MikroTik devem ser instalado profissionalmente.
-Este Guia Rápido da série "NetMetal 5" abrange modelos: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 :::
+
+Este Guia Rápido da série "NetMetal 5" abrange modelos: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 
 *Este é o dispositivo de rede sem fio. Você pode encontrar o nome do modelo do produto no rótulo da caixa (ID).*
 *Visite a página do manual do usuário em [https://mt.lv/um-pt](https://mt.lv/um-pt) para obter o manual do usuário completo e atualizado. Ou digitalize o código QR com seu telefone celular.*
@@ -1213,8 +1236,9 @@ Fabricante: Mikrotikls SIA, Unijas 2, Riga, Letônia, LV1039.
 :::warning
 Acest dispozitiv trebuie actualizat la RouterOS v7.10.1 sau cea mai recentă versiune pentru a asigura respectarea reglementărilor autorității locale.
 Este responsabilitatea utilizatorilor finali să urmeze reglementările locale ale țării, inclusiv operarea în cadrul canalelor de frecvență legale cerințe de alimentare, cabluri și cerințe de selecție a frecvenței dinamice (DFS). Toate dispozitivele radio MikroTik trebuie să fie instalat profesional.
-Acest Ghid rapid seria "NetMetal 5" acoperă modele: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 :::
+
+Acest Ghid rapid seria "NetMetal 5" acoperă modele: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 
 *Acesta este dispozitivul de rețea wireless. Puteți găsi numele modelului produsului pe eticheta carcasei (ID).*
 *Vă rugăm să vizitați pagina manualului utilizatorului de pe [https://mt.lv/um-ro](https://mt.lv/um-ro) pentru manualul complet actualizat. Sau scanează codul QR cu telefonul tău mobil.*
@@ -1267,8 +1291,9 @@ Producător: Mikrotikls SIA, Unijas 2, Riga, Letonia, LV1039.
 :::warning
 Toto zariadenie musí byť aktualizované na RouterOS v7.10.1 alebo na najnovšiu verziu, aby sa zabezpečilo dodržiavanie predpisov miestnych úradov.
 Je na koncových užívateľoch, aby dodržiavali miestne predpisy krajiny, vrátane prevádzky v rámci legálnych frekvenčných kanálov a výstupov požiadavky na energiu, kabeláž a dynamický výber frekvencie (DFS). Všetky rádiové zariadenia MikroTik musia byť profesionálne nainštalovaný.
-Táto stručná príručka „NetMetal 5“ zahŕňa modely: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 :::
+
+Táto stručná príručka „NetMetal 5“ zahŕňa modely: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 
 *Toto je bezdrôtové sieťové zariadenie. Názov modelu produktu nájdete na štítku prípadu (ID).*
 *Úplnú aktualizovanú používateľskú príručku nájdete na stránke používateľskej príručky na adrese [https://mt.lv/um-sk](https://mt.lv/um-sk). Alebo naskenujte QR kód pomocou mobilného telefónu.*
@@ -1321,8 +1346,9 @@ Výrobca: Mikrotikls SIA, Unijas 2, Riga, Lotyšsko, LV1039.
 :::warning
 To napravo je treba nadgraditi na RouterOS v7.10.1 ali najnovejšo različico, da se zagotovi skladnost z lokalnimi predpisi.
 Končni uporabniki so odgovorni za sledenje lokalnim predpisom, vključno z delovanjem v legalnih frekvenčnih kanalih, za doseganje rezultatov napajanje, zahteve za kabliranje in zahteve za dinamično izbiro frekvence (DFS). Vse radijske naprave MikroTik morajo biti strokovno nameščen.
-Ta hitri vodnik serije "NetMetal 5" zajema modele: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 :::
+
+Ta hitri vodnik serije "NetMetal 5" zajema modele: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 
 *To je brezžična omrežna naprava. Ime modela izdelka najdete na nalepki (ID).*
 *Za popoln posodobitev uporabniškega priročnika obiščite stran z navodili na strani [https://mt.lv/um-sl](https://mt.lv/um-sl). Ali pa skenirajte QR kodo s svojim mobilnim telefonom.*
@@ -1377,6 +1403,8 @@ Den här enheten måste uppgraderas till RouterOS v7.10.1 eller den senaste vers
 Det är slutanvändarnas ansvar att följa lokala landsregler, inklusive drift inom lagliga frekvenskanaler, output kraft, kablingskrav och DFS-krav (Dynamic Frequency Selection). Alla MikroTik-radioenheter måste vara professionellt installerat.
 :::
 
+Den här "NetMetal 5" snabbguideserien täcker modellerna: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
+
 *Det här är trådlöst nätverksenhet. Du hittar produktmodellnamnet på etiketten (ID).*
 *Besök användarmanualsidan på [https://mt.lv/um-sv](https://mt.lv/um-sv) för en fullständig uppdaterad användarmanual. Eller skanna QR-koden med din mobiltelefon.*
 *Tekniska specifikationer, broschyrer och mer information om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -1428,8 +1456,9 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 :::warning
 该设备需要升级到RouterOS v7.10.1或最新版本，以确保符合地方当局法规。
 最终用户有责任遵守当地的法规，包括在合法频道内操作，输出 电源，布线要求和动态频率选择（DFS）要求。 所有MikroTik无线电设备必须 专业安装。
-此“ NetMetal 5”系列快速指南涵盖以下型号：RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 :::
+
+此“ NetMetal 5”系列快速指南涵盖以下型号：RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 
 *这是无线网络设备。* *您可以在包装箱标签（ID）上找到产品型号名称。*
 
@@ -1488,6 +1517,8 @@ MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https:/
 Это устройство должно быть обновлено до RouterOS v7.10.1 или до последней версии, чтобы обеспечить соответствие требованиям местных органов власти.
 Конечные пользователи несут ответственность за соблюдение местных нормативов, в том числе за работу в пределах допустимых частотных каналов, вывод требования к питанию, кабелям и динамическому выбору частоты (DFS). Все радиоустройства MikroTik должны быть профессионально установлены.
 :::
+
+Эта серия кратких руководств "NetMetal 5" охватывает модели: RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple).
 
 *Это беспроводное сетевое устройство. Вы можете найти название модели продукта на ярлыке кейса (ID).*
 *Пожалуйста, посетите страницу руководства пользователя на [https://mt.lv/um-ru](https://mt.lv/um-ru) чтобы ознакомиться с полным актуальным руководством пользователя. Или отсканируйте QR-код с помощью мобильного телефона.*
@@ -1727,8 +1758,9 @@ The same type of antenna and lower antenna gain than those listed above may also
 
 ## CE Declaration of Conformity
 
-| *BG* | С настоящото Mikrotīkls SIA декларира, че този тип радиосъоръжение RouterBOARD е в съответствие с Директива 2014/53/ЕС. Цялостният текст на ЕС декларацията за съответствие може да се намери на следния интернет адрес: [https://mikrotik.com/products](https://mikrotik.com/products) |
+|  |  |
 | --- | --- |
+| BG | С настоящото Mikrotīkls SIA декларира, че този тип радиосъоръжение RouterBOARD е в съответствие с Директива 2014/53/ЕС. Цялостният текст на ЕС декларацията за съответствие може да се намери на следния интернет адрес: [https://mikrotik.com/products](https://mikrotik.com/products) |
 | CS | Tímto Mikrotīkls SIA prohlašuje, že typ rádiového zařízení RouterBOARD je v souladu se směrnicí 2014/53/EU. Úplné znění EU prohlášení o shodě je k dispozici na této internetové adrese: [https://mikrotik.com/products](https://mikrotik.com/products) |
 | DA | Hermed erklærer Mikrotīkls SIA, at radioudstyrstypen RouterBOARD er i overensstemmelse med direktiv 2014/53/EU. EU-overensstemmelseserklæringens fulde tekst kan findes på følgende internetadresse: [https://mikrotik.com/products](https://mikrotik.com/products) |
 | DE | Hiermit erklärt Mikrotīkls SIA, dass der Funkanlagentyp RouterBOARD der Richtlinie 2014/53/EU entspricht. Der vollständige Text der EU-Konformitätserklärung ist unter der folgenden Internetadresse verfügbar: [https://mikrotik.com/products](https://mikrotik.com/products) |
@@ -1770,7 +1802,9 @@ The same type of antenna and lower antenna gain than those listed above may also
     
   
 
+:::warning
 This MikroTik device meets Maximum TX power limits per ETSI regulations. For more detailed information see Declaration of Conformity above / Dieses MikroTik-Gerät erfüllt die maximalen Sendeleistungsgrenzwerte gemäß ETSI-Bestimmungen. Weitere Informationen finden Sie oben in der Konformitätserklärung. Nähere Informationen finden Sie oben in der Konformitätserklärung / Cet appareil MikroTik respecte les limites de puissance TX maximale via les réglementations ETSI. Pour plus d'informations, voir la déclaration de conformité ci-dessus / Questo dispositivo MikroTik soddisfa i limiti di potenza massima TX tramite le normative ETSI. Per informazioni più dettagliate consultare la Dichiarazione di conformità sopra / Este dispositivo MikroTik cumple con los límites máximos de potencia TX a través de las normas ETSI. Para obtener información más detallada, consulte la Declaración de conformidad anterior / Это устройство MikroTik соответствует ограничениям максимальной мощности передачи согласно правилам ETSI. Для получения более подробной информации см. Декларацию соответствия выше.
+:::
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:
 

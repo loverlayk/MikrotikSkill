@@ -239,7 +239,7 @@ RouterOS scripting language has the following data types:
 
 | Type                 | Description                                           |
 |:--|:--|
-| **num (number)**     | 64bit signed integer, possible hexadecimal input;     |
+| **num (number)**     | 64-bit signed integer, hexadecimal input is also accepted. |
 | **bool (boolean)**   | values can be `true` or `false`.                     |
 | **str (string)**     | character sequence.                                   |
 | **ip**               | IP address.                                           |
@@ -249,7 +249,9 @@ RouterOS scripting language has the following data types:
 | **id (internal ID)** | Hexadecimal value prefixed by `*` character. Each menu item has an assigned unique number - internal ID. |
 | **time**             | Date and time value.                                  |
 | **array**            | Sequence of values organized in an array.             |
-| **nil**              | Default variable type if no value is assigned.        |
+| **nil**              | A value with no data, such as `:nothing` or a failed conversion. `:typeof` reports it as `nil`. A declared variable that was never assigned reports `nothing` instead. |
+
+A number is a 64-bit signed integer and arithmetic wraps at its limits: `9223372036854775807 + 1` gives `-9223372036854775808`.
 
 ## Constant Escape Sequences
 
@@ -436,10 +438,10 @@ add name=myLeaseScript policy=\
 /ip dhcp-server set myServer lease-script=myLeaseScript
 ```
 
-Except for built-in RouterOS variables, every variable must be declared before you assign a value to it with the `local` or `global` keyword. Assigning a value to an undeclared variable results in a compilation error. For example:
+Except for built-in RouterOS variables, declare every variable with the `local` or `global` keyword before you assign a value to it. Assigning a value to an undeclared variable is a syntax error. For example:
 
 ```ros
-# following code will result in compilation error, because myVar is used without declaration
+# following code is a syntax error, because myVar is used without declaration
 :set myVar "my value";
 :put $myVar
 ```
@@ -457,13 +459,14 @@ Valid characters in variable names are letters and digits. If a variable name co
 ```ros
 #valid variable name
 :local myVar;
-#invalid variable name
+#invalid variable name, a parse error
 :local my-var;
 #valid because double quoted
 :global "my-var";
+:put $"my-var";
 ```
 
-If a variable is initially defined without a value, the [variable data type](#data-types) is set to ***nil***; otherwise, the scripting engine determines the data type automatically. Sometimes conversion from one data type to another is required. It can be achieved using [data conversion commands](#global-commands). Example:
+If a variable is defined without a value, its type is `nothing`; otherwise, the scripting engine determines the data type automatically. Sometimes conversion from one data type to another is required. It can be achieved using [data conversion commands](#global-commands). Example:
 
 ```ros
 #convert string to array
@@ -527,7 +530,7 @@ Every global command should start with the **`:`** token; otherwise it is treate
 | **global**      | `:global <var> [<value>]` | Define a global variable. | `:global myVar "something"; :put $myVar;` |
 | **local**       | `:local <var> [<value>]` | Define the local variable. | `{ :local myLocalVar "I am local"; :put $myLocalVar; }` |
 | **beep**        | `:beep frequency=[num] length=[num]` | Beep the built-in speaker. |  |
-| **convert**     | `:convert from=[arg] to=[arg] transform=[arg]` | Converts specified value from one format to another. By default uses an automatically parsed value, if the `from` format is not specified (for example, "001" becomes "1", "10.1" becomes "10.0.0.1", etc.).  **`from`** - Specifies the format of the value: *base32, base64, bit-array-lsb, bit-array-msb, byte-array, hex, num, raw, url*.  **`to`** - Specifies the format of the output value: *base32, base64, bit-array-lsb, bit-array-msb, byte-array, hex, num, raw, url*.   **`transform`** - Specifies how to transform values: *lc (transforms value to be in lowercases), uc (uppercases), lcfirst (first value to lowercase), ucfirst (first value to uppercase), crlf, ed25519-private-to-x25519-private, none, rot 13, x25519-private-to-x25519-public, ed25519-private-to-ed25519-public, ed25519-public-to-x25519-public, md5, reverse (reverses text), sha512.* | `:put [:convert 001 to=hex ]`  `31`  `:put [:convert [/ip dhcp-client/option/get hostname raw-value] from=hex to=raw ]`  `MikroTik`  `:put [:convert transform=lc "AAA"]`  `aaa` |
+| **convert**     | `:convert from=[arg] to=[arg] transform=[arg]` | Converts specified value from one format to another. By default uses an automatically parsed value, if the `from` format is not specified (for example, "001" becomes "1", "10.1" becomes "10.0.0.1", etc.).  **`from`** - Specifies the format of the value: *base32, base64, bit-array-lsb, bit-array-msb, byte-array, hex, num, raw, url*.  **`to`** - Specifies the format of the output value: *base32, base64, bit-array-lsb, bit-array-msb, byte-array, hex, num, raw, url*.   **`transform`** - Specifies how to transform values: *lc (transforms value to be in lowercases), uc (uppercases), lcfirst (first value to lowercase), ucfirst (first value to uppercase), crlf, ed25519-private-to-x25519-private, none, rot13, x25519-private-to-x25519-public, ed25519-private-to-ed25519-public, ed25519-public-to-x25519-public, md5, reverse (reverses text), sha512.* | `:put [:convert 001 to=hex ]`  `31`  `:put [:convert [/ip dhcp-client/option/get hostname raw-value] from=hex to=raw ]`  `MikroTik`  `:put [:convert transform=lc "AAA"]`  `aaa` |
 | **delay**       | `:delay <time>` | Do nothing for a given period of time. |  |
 | **environment** | `:environment print <start>` | Print initialized variable information. | `:global myVar true; :environment print;` |
 | **error**       | `:error <output>` | Generate console error and stop executing the script. |  |
@@ -539,7 +542,7 @@ Every global command should start with the **`:`** token; otherwise it is treate
 | **log**         | `:log <topic> <message>` | Write a message to the [system log](../../diagnostics-monitoring-and-troubleshooting/log/index.md). Available topics are `debug`, `error`, `info` and `warning`. | `:log info "Hello from script";` |
 | **onerror**     | `:onerror <var_name> in={<command>} do={<expression>}` | Catch errors and get error details. The **`do={...}`** block is executed, when **`in={...}`** block has an error,  and error details are written in `<var_name>` variable.   Parameter order is important. The `error` parameter must be set before `do` block, otherwise `do` block will not see the local variable.  `:onerror` will return `false` (if there is no error) and `true` (if there is an error) unless otherwise specified (with commands such as `:return` or `:error`), so it can be used in **`:if`** condition statement scripts. | `:onerror errorName in={ :error "failure" } do={ :put "Critical $errorName" }` |
 | **parse**       | `:parse <expression>` | Parse the string and return parsed console commands. Can be used as a function. | `:global myFunc [:parse ":put hello!"]; $myFunc;` |
-| **pick**        | `:pick <var> <start> [<end>]`                                                     | Return range of elements or substring. If the count is not specified, it will return only one element from an array. `var` - value to pick elements from.`start` - element to start picking from (the first element index is 0).`end` - terminating index (element at this index is not included). | `[admin@MikroTik] > :put [:pick "abcde" 1 3]``bc` |
+| **pick**        | `:pick <var> <start> [<end>]`                                                     | Return a range of elements or a substring. With three arguments, the element at `end` is not included, and without `end` the result is the single element or character at `start`. `var` - value to pick elements from.`start` - element to start picking from (the first element index is 0).`end` - terminating index (element at this index is not included). | `[admin@MikroTik] > :put [:pick "abcde" 1 3]``bc``:put [:pick "abcde" 2]``c` |
 | **put**         | `:put <expression>` | Print the supplied argument to the terminal. | `:put "Hello world"` |
 | **range**       | `:range <var> <var>` | Creates an array from the specified range. | `:put [:range 2 8] 2;3;4;5;6;7;8` |
 | **resolve**     | `:resolve <arg> [<domain-name>][<server>][<server-port>][<type>]` | Return the IP address of the given DNS name `domain-name` - DNS name that needs to be resolved.`server` - Specific server that will be used to resolve DNS name (returned results will not be cached).`server-port` - Server port to connect to.`type` - any/any6/ipv4/ipv6:`any` - Try to resolve ipv4, on failure try ipv6.`any6` - Try to resolve ipv6, on failure try ipv4.`ipv4` - Try to resolve only ipv4.`ipv6` - Try to resolve only ipv6. | `:put [:resolve "www.mikrotik.com"];`  `:put [:resolve domain-name="www.mikrotik.com"];`  `:put [:resolve domain-name="www.mikrotik.com" server=192.168.88.1 server-port=53];`  `:put [:resolve domain-name="www.mikrotik.com" type=ipv6];` |

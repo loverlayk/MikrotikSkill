@@ -130,4 +130,4 @@ For higher speeds in short links, you must choose 60 GHz devices, for longer dis
 
 #### Note
 
-For controlling large networks of access points you can use CAPsMAN — a controller that provisions many access points from one place. Use the controller that matches your devices' menu: [WiFi CAPsMAN](./wifi/capsman.md) for `/interface/wifi` devices (`wifi-qcom` / `wifi-qcom-ac`), or [CAPsMAN](./abgn/capsman/index.md) for legacy `/interface/wireless` devices. For controlling hundreds of access points, we advise using our CCR series devices. For controlling thousands of access points you might want to try using CHR or an x86 machine.
+For controlling large networks of access points you can use CAPsMAN — a controller that provisions many access points from one place. Use the controller that matches your devices' menu: [WiFi CAPsMAN](./wifi/capsman/) for `/interface/wifi` devices (`wifi-qcom` / `wifi-qcom-ac`), or [CAPsMAN](./abgn/capsman/index.md) for legacy `/interface/wireless` devices. For controlling hundreds of access points, we advise using our CCR series devices. For controlling thousands of access points you might want to try using CHR or an x86 machine.

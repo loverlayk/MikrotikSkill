@@ -16,7 +16,7 @@ Source-specific multicast forwarding is not supported for IGMPv3 and MLDv2.
 
 ![IGMP/MLD querier router sends queries through a snooping bridge to three clients, which answer with membership reports (join, leave)](./img/bridge-igmp-mld-snooping-01.webp)
 
-The bridge processes IGMP/MLD messages only when `igmp-snooping` is enabled. Additionally, the bridge must have an active IPv6 address to process MLD packets. Initially, the bridge does not restrict any multicast traffic and floods all multicast packets. Once an IGMP/MLD querier is detected—by receiving an IGMP/MLD query message (either from an external multicast router or locally from the bridge interface with `multicast-querier` enabled)—the bridge begins restricting unknown IP multicast traffic and forwards only known multicast streams from the Multicast Database (MDB). IGMP and MLD querier detection operate independently; detecting an IGMP querier does not affect IPv6 multicast forwarding, and vice versa. Querier detection also does not restrict the forwarding of non-IP and link-local multicast groups, such as 224.0.0.0/24 and ff02::1.
+The bridge processes IGMP/MLD messages only when [`igmp-snooping`](../../cli-reference/interface/bridge/#igmp-snooping) is enabled. Additionally, the bridge must have an active IPv6 address to process MLD packets. Initially, the bridge does not restrict any multicast traffic and floods all multicast packets. Once an IGMP/MLD querier is detected—by receiving an IGMP/MLD query message (either from an external multicast router or locally from the bridge interface with `multicast-querier` enabled)—the bridge begins restricting unknown IP multicast traffic and forwards only known multicast streams from the Multicast Database (MDB). IGMP and MLD querier detection operate independently; detecting an IGMP querier does not affect IPv6 multicast forwarding, and vice versa. Querier detection also does not restrict the forwarding of non-IP multicast and the subnet and all-nodes groups 224.0.0.0/24 and ff02::1.
 
 :::danger
 CRS3xx series devices with Marvell-98DX3236, Marvell-98DX224S, or Marvell-98DX226S switch chips cannot distinguish between non-IP, IPv4, and IPv6 multicast packets once an IGMP or MLD querier is detected. This means the switch will stop forwarding all unknown multicast traffic (regardless of protocol) when a querier is detected. This limitation does not apply to certain link-local multicast address ranges, such as 224.0.0.0/24 or ff02::1.
@@ -28,36 +28,7 @@ CRS3xx series devices with Marvell-98DX3236, Marvell-98DX224S, or Marvell-98DX22
 
 This section describes the IGMP and MLD snooping bridge configuration options.
 
-**Sub-menu:** `/interface/bridge`
-
-| Property | Description |
-| :-- | :-- |
-| **igmp-snooping** (*yes \| no*; Default: **no**) | Enables IGMP and MLD snooping. |
-| **igmp-version** (*2 \| 3*; Default: **2**) | Selects the IGMP version in which IGMP membership queries will be generated when the bridge interface is acting as an IGMP querier. This property only has an effect when `igmp-snooping` and `multicast-querier` are set to `yes`. |
-| **last-member-interval** (*time*; Default: **1s**) | When the last client on the bridge port unsubscribes from a multicast group and the bridge is acting as an active querier, the bridge will send a group-specific IGMP/MLD query, to make sure that no other client is still subscribed. The setting changes the response time for these queries. In case no membership reports are received in a certain time period (`last-member-interval` \* `last-member-query-count`), the multicast group is removed from the multicast database (MDB).  If the bridge port is configured with fast-leave, the multicast group is removed right away without sending any queries.  This property only has an effect when `igmp-snooping` and `multicast-querier` are set to `yes`. |
-| **last-member-query-count** (*integer: 0..4294967295*; Default: **2**) | How many times should `last-member-interval` pass until the IGMP/MLD snooping bridge stops forwarding a certain multicast stream. This property only has an effect when `igmp-snooping` and `multicast-querier` are set to `yes`. |
-| **membership-interval** (*time*; Default: **4m20s**) | The amount of time after an entry in the Multicast Database (MDB) is removed if no IGMP/MLD membership reports are received on a bridge port. This property only has an effect when `igmp-snooping` is set to `yes`. |
-| **mld-version** (*1 \| 2*; Default: **1**) | Selects the MLD version in which MLD membership queries will be generated, when the bridge interface is acting as an MLD querier. This property only has an effect when the bridge has an active IPv6 address, `igmp-snooping` and `multicast-querier` are set to `yes`. |
-| **multicast-querier** (*yes \| no*; Default: **no**) | Multicast querier generates periodic IGMP/MLD general membership queries to which all IGMP/MLD capable devices respond with an IGMP/MLD membership report, usually a PIM (multicast) router or IGMP proxy generates these queries.  By using this property you can make an IGMP/MLD snooping enabled bridge generate IGMP/MLD general membership queries. This property should be used whenever there is no active querier (PIM router or IGMP proxy) in a Layer2 network. Without a multicast querier in a Layer2 network, the Multicast Database (MDB) is not being updated, the learned entries will timeout and IGMP/MLD snooping will not function properly.  Only untagged IGMP/MLD general membership queries are generated, IGMP queries are sent with the bridge interface's own IPv4 address as the source address (see `querier-uses-bridge-address`), MLD queries are sent with IPv6 link-local address of the bridge interface. The bridge will not send queries if an external IGMP/MLD querier is detected (see the monitoring values `igmp-querier` and `mld-querier`).  This property only has an effect when `igmp-snooping` is set to `yes`. |
-| **multicast-router** (*disabled \| permanent \| temporary-query*; Default: **temporary-query**) | A multicast router port is a port where a multicast router or querier is connected. On this port, unregistered multicast streams and IGMP/MLD membership reports will be sent. This setting changes the state of the multicast router for a bridge interface itself. This property can be used to send IGMP/MLD membership reports and multicast traffic to the bridge interface for further multicast routing or proxying. This property only has an effect when `igmp-snooping` is set to `yes`.<code>disabled</code> - disabled multicast router state on the bridge interface. Unregistered multicast streams and IGMP/MLD membership reports are not sent to the bridge interface regardless of what is configured on the bridge interface.<code>permanent</code> - enabled multicast router state on the bridge interface. Unregistered multicast streams and IGMP/MLD membership reports are sent to the bridge interface itself regardless of what is configured on the bridge interface.<code>temporary-query</code> - automatically detect multicast router state on the bridge interface using IGMP/MLD queries. |
-| **querier-interval** (*time*; Default: **4m15s**) | Changes the timeout period for detected querier and multicast-router ports. This property only has an effect when `igmp-snooping` is set to `yes`. |
-| **querier-uses-bridge-address** (*yes \| no*; Default: **yes**) | When enabled, the bridge IGMP querier uses the bridge interface's own IPv4 address as the source address for IGMP query packets instead of the default 0.0.0.0. Some multicast clients consider queries from 0.0.0.0 invalid and do not respond, which can lead to multicast stream interruptions when snooping table entries time out. This property only has an effect when `igmp-snooping` and `multicast-querier` are set to `yes` and the bridge interface has an IPv4 address assigned. This setting applies only to IPv4 (IGMP). MLD queries always use the IPv6 link-local address of the bridge interface. |
-| **query-interval** (*time*; Default: **2m5s**) | Changes the interval at which IGMP/MLD general membership queries are sent out when the bridge interface is acting as an IGMP/MLD querier. The interval takes effect when the last startup query is sent. This property only has an effect when `igmp-snooping` and `multicast-querier` are set to `yes`. |
-| **query-response-interval** (*time*; Default: **10s**) | The setting changes the response time for general IGMP/MLD queries when the bridge is acting as an IGMP/MLD querier. This property only has an effect when `igmp-snooping` and `multicast-querier` are set to `yes`. |
-| **startup-query-count** (*integer: 0..4294967295*; Default: **2**) | Specifies how many times general IGMP/MLD queries must be sent when the bridge interface is enabled or active querier times out. This property only has an effect when `igmp-snooping` and `multicast-querier` are set to `yes`. |
-| **startup-query-interval** (*time*; Default: **31s250ms**) | Specifies the interval between startup general IGMP/MLD queries. This property only has an effect when `igmp-snooping` and `multicast-querier` are set to `yes`. |
-
-The `fast-leave`, `multicast-router` and `unknown-multicast-flood` properties are described in the [bridge port CLI reference](../../cli-reference/interface/bridge/port/).
-
-**Sub-menu:** `/interface/bridge/mdb`
-
-| Property | Description |
-| :-- | :-- |
-| **bridge** (*name*; Default: ) | The bridge interface to which the MDB entry is going to be assigned. |
-| **disabled** (*yes \| no*; Default: **no**) | Disables or enables the static MDB entry. |
-| **group** (*ipv4 \| ipv6 address*; Default: ) | The IPv4 or IPv6 multicast address. Static entries for link-local multicast groups 224.0.0.0/24 and ff02::1 cannot be created, as these packets are always flooded on all ports and VLANs. |
-| **ports** (*name*; Default: ) | The list of bridge ports to which the multicast group will be forwarded. |
-| **vid** (*integer: 1..4094*; Default: ) | The VLAN ID on which the MDB entry will be created, only applies when `vlan-filtering` is enabled. When the VLAN ID is not specified, the entry will work in shared-VLAN mode and dynamically apply on all defined VLAN IDs for particular ports. |
+The [`fast-leave`](../../cli-reference/interface/bridge/port/#fast-leave), [`multicast-router`](../../cli-reference/interface/bridge/port/#multicast-router) and [`unknown-multicast-flood`](../../cli-reference/interface/bridge/port/#unknown-multicast-flood) properties are described in the [bridge port CLI reference](../../cli-reference/interface/bridge/port/).
 
 ## Monitoring and troubleshooting
 
@@ -66,15 +37,6 @@ The `fast-leave`, `multicast-router` and `unknown-multicast-flood` properties ar
 This section describes the IGMP/MLD snooping bridge monitoring and troubleshooting options.
 
 To monitor learned multicast database (MDB) entries, use the `print` command.
-
-**Sub-menu:** `/interface/bridge/mdb`
-
-| Property | Description |
-| :-- | :-- |
-| **bridge** (*read-only: *name**) | Shows the bridge interface the entry belongs to. |
-| **group** (*read-only:* *ipv4 \| ipv6 address*) | Shows a multicast group address. |
-| **on-ports** (*read-only: name*) | Shows the bridge ports that are subscribed to a certain multicast group. |
-| **vid** (*read-only: integer*) | Shows the VLAN ID for the multicast group, only applies when `vlan-filtering` is enabled. |
 
 ```ros
 [admin@MikroTik] /interface/bridge/mdb/print 
@@ -96,14 +58,6 @@ Columns: GROUP, VID, ON-PORTS, BRIDGE
 
 To monitor the current status of a bridge interface, use the `monitor` command.
 
-**Sub-menu:** `/interface/bridge`
-
-| Property | Description |
-| :-- | :-- |
-| **igmp-querier** (*none*\| *interface & IPv4 address*) | Shows a bridge port and source IP address from the detected IGMP querier. Only shows the detected external IGMP querier, the local bridge IGMP querier (including IGMP proxy and PIM) will not be displayed. The monitoring value appears only when `igmp-snooping` is enabled. |
-| **mld-querier** (*none*\| *interface & IPv6 address*) | Shows a bridge port and source IPv6 address from the detected MLD querier. Only shows the detected external MLD querier, the local bridge MLD querier will not be displayed. The monitoring value appears only when `igmp-snooping` is enabled and the bridge has an active IPv6 address. |
-| **multicast-router** (*yes \| no*) | Shows if a multicast router is detected on the bridge interface. The monitoring value appears only when `igmp-snooping` is enabled. |
-
 ```ros
 [admin@MikroTik] /interface/bridge/monitor bridge1
                   state: enabled
@@ -122,7 +76,7 @@ To monitor the current status of a bridge interface, use the `monitor` command.
 
 To monitor the current status of bridge ports, use the `monitor` command.
 
-The `multicast-router` field is described in the [bridge port monitor CLI reference](../../cli-reference/interface/bridge/port/monitor).
+The [`multicast-router`](../../cli-reference/interface/bridge/port/monitor.md#multicast-router) field is described in the [bridge port monitor CLI reference](../../cli-reference/interface/bridge/port/monitor).
 
 ```ros
 [admin@MikroTik] > /interface/bridge/port/monitor [find]
@@ -153,7 +107,7 @@ The first example consists only of a single IGMP snooping bridge, a single multi
 
 ![IGMP snooping bridge with a multicast server on ether2 and IGMP clients on ether3, ether4 and ether5](./img/bridge-igmp-mld-snooping-02.webp)
 
-First, create a bridge interface with enabled IGMP snooping. In this example, there is no active IGMP querier (no multicast router or proxy), so a local IGMP querier must be enabled on the same bridge. This can be done with a `multicast-querier` setting. If there is no active IGMP querier in the LAN, the unregistered IP multicast will be flooded and multicast entries will always timeout from the multicast database.
+First, create a bridge interface with enabled IGMP snooping. In this example, there is no active IGMP querier (no multicast router or proxy), so a local IGMP querier must be enabled on the same bridge. This can be done with a [`multicast-querier`](../../cli-reference/interface/bridge/#multicast-querier) setting. If there is no active IGMP querier in the LAN, the unregistered IP multicast will be flooded and multicast entries will always timeout from the multicast database.
 
 ```ros
 /interface/bridge
@@ -274,7 +228,7 @@ set [find interface=sfp-sfpplus1] ingress-filtering=yes
 
 ### Static MDB entries
 
-Since RouterOS version 7.7, it is possible to create static MDB entries for IPv4 and IPv6 multicast groups. For example, to create a static MDB entry for multicast group 229.10.10.10 on ports ether2 and ether3 on VLAN 10, use the command below:
+Static MDB entries can be created for IPv4 and IPv6 multicast groups. For example, to create a static MDB entry for multicast group 229.10.10.10 on ports ether2 and ether3 on VLAN 10, use the command below:
 
 ```ros
 /interface/bridge/mdb

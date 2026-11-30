@@ -1,8 +1,6 @@
 # Quick Guide - nRAY series
 
-> Models: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY)
-
-**Models: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY)**
+> It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements....
 
 ![](./img/mt_logo_arrow_v2-02-90.png)
 
@@ -14,14 +12,14 @@ This device needs to be upgraded to RouterOS v7.10 or the latest stable version,
 It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements. All MikroTik radio devices must be installed according to instructions.
 :::
 
-*This "nRAY" series Quick Guide covers models: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).*
+This "nRAY" series Quick Guide covers models: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
 
 *This is a wireless network device. You can find the product model name on the case label (ID).*
 *The most important technical specifications for this product can be found on the last page of this Quick Guide.*
-*Please visit the user manual page on [[https://mt.lv/um](https://mt.lv/um)](https://mt.lv/um) for the full up-to-date user manual. Or scan the QR code with your mobile phone.*
-*Technical specifications, brochures, and more info about products at [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Configuration manual for software in your language with additional information can be found at [[https://mt.lv/help](https://mt.lv/help)](https://mt.lv/help)*
-*If you need help with configuration, please seek a consultant [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Please visit the user manual page on [https://mt.lv/um](https://mt.lv/um) for the full up-to-date user manual. Or scan the QR code with your mobile phone.*
+*Technical specifications, brochures, and more info about products at [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
+*If you need help with configuration, please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-1-31_12-4-32.badge-103.png)
 
@@ -32,12 +30,12 @@ It is the end users' responsibility to follow local country regulations, includi
 - Plug into the Ethernet port and screw clockwise tightly, to ensure water protection;
 - Connect the PoE injector into the computer;
 - Connect the power adapter to the PoE injector;
-- Download WinBox configuration tool [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- Establish a connection using a mobile application. Alternatively, use WebFig in a web browser or the "WinBox" configuration tool at [https://mt.lv/winbox](https://mt.lv/winbox); **multiple configuration methods are available to ensure accessibility;**
 - Default IP: 192.168.88.1, user name: *admin* and there is no password, for the paired models IP: 192.168.88.2/192.168.88.3, please find the password on the sticker;
 - Once connected, configure the device, so it has an active Internet connection https://mt.lv/configuration;
 - Click the "Check for updates" button and update RouterOS to the latest version;
-- For a manual update, visit the products page at [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) to find your product. The required packages are accessible under the "Support&Downloads" menu;
-- Upload downloaded packages to the Winbox "Files" menu and reboot the device;
+- For a manual update of the device, visit mikrotik.com, select your model, and locate the required packages in the "Downloads" section;
+- Upload downloaded packages to the WebFig or WinBox "Files" menu and reboot the device;
 - By upgrading your RouterOS software to the latest version, you can ensure optimal performance, stability, and security updates;
 - Connect again and select your Region in the Wireless menu, W60G tab, to apply country regulation settings;
 - For *nRAY 60G* models, set up your router password in the QuickSet menu, to the right and repeat it, it will be used to log in next time.
@@ -63,12 +61,14 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 Крайните потребители са отговорни да спазват местните разпоредби, включително работа в рамките на законни честотни канали, изходна мощност, изисквания за окабеляване и изисквания за динамичен избор на честота (DFS). Всички радиоустройства MikroTik трябва да бъдат инсталирани съгласно инструкциите.
 :::
 
+Това ръководство от серията "nRAY" обхваща модели: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
+
 *Това е устройство за безжична мрежа. Можете да намерите името на модела на продукта на етикета на регистъра (ID).*
 *Най-важните технически спецификации за този продукт могат да бъдат намерени на последната страница на това Кратко ръководство.*
-*Моля, посетете страницата с ръководството за потребителя на [[https://mt.lv/um-bg](https://mt.lv/um-bg)](https://mt.lv/um-bg) за пълното актуализирано ръководство за употреба. Или сканирайте QR кода с мобилния си телефон.*
-*Технически спецификации, брошури и повече информация за продуктите на [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [[https://mt.lv/help-bg](https://mt.lv/help-bg)](https://mt.lv/help-bg)*
-*Ако имате нужда от помощ при конфигуриране, моля, потърсете консултант [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Моля, посетете страницата с ръководството за потребителя на [https://mt.lv/um-bg](https://mt.lv/um-bg) за пълното актуализирано ръководство за употреба. Или сканирайте QR кода с мобилния си телефон.*
+*Технически спецификации, брошури и повече информация за продуктите на [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [https://mt.lv/help-bg](https://mt.lv/help-bg)*
+*Ако имате нужда от помощ при конфигуриране, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-15-57.badge-98.png)
 
@@ -79,12 +79,12 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 - Включете Ethernet порта и завийте плътно по посока на часовниковата стрелка, за да осигурите защита от вода;
 - Свържете PoE инжектора в компютъра;
 - Свържете захранващия адаптер към PoE инжектора;
-- Изтеглете инструмент за конфигуриране на WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- Установете връзка чрез мобилно приложение. Алтернативно, използвайте WebFig в уеб браузър или инструмента за конфигуриране "WinBox" на [https://mt.lv/winbox](https://mt.lv/winbox); **налични са множество методи за конфигуриране, за да се осигури достъпност;**
 - IP по подразбиране: 192.168.88.1, потребителско име: *admin* и няма парола, за сдвоените модели IP: 192.168.88.2/192.168.88.3, моля, намерете паролата на стикера;
 - Веднъж свързан конфигурира устройството, така че то има активна интернет връзка https://mt.lv/configuration-bg;
 - Кликнете на бутона "Check for updates" и актуализирайте RouterOS до последната версия;
-- За ръчна актуализация, посетете страницата с продукти на [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products), за да намерите вашия продукт. Необходимите пакети са достъпни в менюто "Support&Downloads";
-- Качете изтеглените пакети в менюто "Files" на Winbox и рестартирайте устройството;
+- За ръчно обновяване на устройството посетете mikrotik.com, изберете модела си и намерете необходимите пакети в секцията "Downloads";
+- Качете изтеглените пакети в менюто "Files" на WebFig или WinBox и рестартирайте устройството;
 - Чрез актуализиране на софтуера на вашия RouterOS до последната версия, можете да гарантирате оптимална производителност, стабилност и актуализации за сигурност;
 - Свържете се отново и изберете региона си в менюто Wireless, W60G, за да приложите настройките за регулиране на страната;
 - За единични модели задайте паролата на рутера в менюто QuickSet вдясно и я повторете, ще използвате d за влизане следващия път.
@@ -108,15 +108,16 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 :::warning
 Aby bylo zajištěno dodržování předpisů místních úřadů, musí být toto zařízení upgradováno na RouterOS v7.10 nebo na nejnovější stabilní verzi!
 Je na konečném uživateli, aby dodržoval místní předpisy, včetně provozu v rámci legálních frekvenčních kanálů, výstupního výkonu, požadavků na kabeláž a požadavků na dynamický výběr frekvence (DFS). Všechna rádiová zařízení MikroTik musí být nainstalována podle pokynů.
-Tento Stručný průvodce „nRAY“ zahrnuje modely: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
 :::
+
+Tento Stručný průvodce „nRAY“ zahrnuje modely: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
 
 *Toto je bezdrátové síťové zařízení. Název modelu produktu najdete na štítku případu (ID).*
 *Nejdůležitější technické specifikace tohoto produktu najdete na poslední stránce tohoto rychlého průvodce.*
-*Úplnou aktuální uživatelskou příručku naleznete na stránce uživatelské příručky na adrese [[https://mt.lv/um-cs](https://mt.lv/um-cs)](https://mt.lv/um-cs). Nebo naskenujte QR kód pomocí mobilního telefonu.*
-*Technické specifikace, brožury a další informace o produktech na adrese [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [[https://mt.lv/help-cs](https://mt.lv/help-cs)](https://mt.lv/help-cs)*
-*Pokud potřebujete pomoc s konfigurací, vyhledejte konzultanta [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Úplnou aktuální uživatelskou příručku naleznete na stránce uživatelské příručky na adrese [https://mt.lv/um-cs](https://mt.lv/um-cs). Nebo naskenujte QR kód pomocí mobilního telefonu.*
+*Technické specifikace, brožury a další informace o produktech na adrese [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)*
+*Pokud potřebujete pomoc s konfigurací, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-16-42.badge-98.png)
 
@@ -127,12 +128,12 @@ Tento Stručný průvodce „nRAY“ zahrnuje modely: nRAYG-60ad (nRAY 60G), nRA
 - Připojte se k portu Ethernet a pevně přišroubujte ve směru hodinových ručiček, abyste zajistili ochranu vody;
 - Připojte injektor PoE k počítači;
 - Připojte napájecí adaptér k injektoru PoE;
-- Stáhněte si konfigurační nástroj WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- Vytvořte spojení pomocí mobilní aplikace. Alternativně můžete použít WebFig v webovém prohlížeči nebo nástroj pro konfiguraci "WinBox" na [https://mt.lv/winbox](https://mt.lv/winbox); **je k dispozici více konfiguračních metod k zajištění přístupnosti;**
 - Výchozí IP: 192.168.88.1, uživatelské jméno: *admin* a neexistuje žádné heslo, u spárovaných modelů IP: 192.168.88.2/192.168.88.3 najdete heslo na nálepce;
 - Po připojení nakonfigurujte zařízení tak, aby mělo aktivní připojení k internetu https://mt.lv/configuration-cs;
 - Klepněte na tlačítko "Check for updates" a aktualizujte RouterOS na nejnovější verzi;
-- Pro ruční aktualizaci navštivte stránku produktů na [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products), abyste našli váš produkt. Požadované balíčky jsou dostupné v menu "Support&Downloads";
-- Nahrajte stáhnuté balíčky do menu "Files" ve Winboxu a restartujte zařízení;
+- Pro manuální aktualizaci zařízení navštivte mikrotik.com, vyberte svůj model a najděte požadované balíčky v sekci "Downloads";
+- Nahrajte stažené balíčky do nabídky "Files" na WebFig nebo WinBox a restartujte zařízení;
 - Aktualizací softwaru RouterOS na nejnovější verzi můžete zajistit optimální výkon, stabilitu a aktualizace zabezpečení;
 - Připojte se znovu a vyberte svůj region v nabídce Wireless připojení, karta W60G, pro použití nastavení regulace země;
 - U jednotlivých modelů nastavte heslo routeru v nabídce QuickSet napravo a opakujte jej, při příštím přihlášení se použije d.
@@ -158,12 +159,14 @@ Denne enhed skal opgraderes til RouterOS v7.10 eller den seneste stabile version
 Det er slutbrugerens ansvar at følge lokale landets regler, herunder drift inden for lovlige frekvenskanaler, udgangseffekt, kablingskrav og DFS-krav (Dynamic Frequency Selection). Alle MikroTik-radioenheder skal installeres i henhold til instruktionerne.
 :::
 
+Denne "nRAY" serie hurtigvejledning dækker modeller: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
+
 *Dette er trådløs netværksenhed. Du kan finde produktmodelnavnet på sagetiketten (ID).*
-*Besøg siden med brugermanualen på [[https://mt.lv/um-da](https://mt.lv/um-da)](https://mt.lv/um-da) for den fulde ajourførte brugermanual. Eller skan QR-koden med din mobiltelefon.*
+*Besøg siden med brugermanualen på [https://mt.lv/um-da](https://mt.lv/um-da) for den fulde ajourførte brugermanual. Eller skan QR-koden med din mobiltelefon.*
 *De vigtigste tekniske specifikationer for dette produkt findes på den sidste side i denne hurtigvejledning.*
-*Tekniske specifikationer, brochurer og mere info om produkter på [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [[https://mt.lv/help-da](https://mt.lv/help-da)](https://mt.lv/help-da)*
-*Hvis du har brug for hjælp til konfiguration, bedes du kontakte en konsulent [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Tekniske specifikationer, brochurer og mere info om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)*
+*Hvis du har brug for hjælp til konfiguration, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-13-55.badge-98.png)
 
@@ -174,12 +177,12 @@ Det er slutbrugerens ansvar at følge lokale landets regler, herunder drift inde
 - Tilslut Ethernet-porten og skru med uret med uret for at sikre vandbeskyttelse;
 - Tilslut PoE-injektoren til computeren;
 - Tilslut strømadapteren til PoE-injektoren;
-- Download WinBox-konfigurationsværktøj [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- Opret forbindelse ved hjælp af en mobilapplikation. Alternativt kan du bruge WebFig i en webbrowser eller "WinBox" konfigurationsværktøjet på [https://mt.lv/winbox](https://mt.lv/winbox); **flere konfigurationsmetoder er tilgængelige for at sikre tilgængelighed;**
 - Standard IP: 192.168.88.1, brugernavn: *admin* og der er ingen adgangskode, for de parrede modeller IP: 192.168.88.2/192.168.88.3 skal du finde adgangskoden på klistermærket;
 - Når først enheden er tilsluttet, konfigureres enheden, så den har en aktiv internetforbindelse https://mt.lv/configuration-da;
 - Klik på knappen "Check for updates" og opdater RouterOS til den nyeste version;
-- Til en manuel opdatering af enheden, besøg produktsiden på [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) for at finde dit produkt. De påkrævede pakker er tilgængelige under menuen "Support&Downloads";
-- Overfør de downloadede pakker til Winbox "Files" menuen og genstart enheden;
+- For manuel opdatering af enheden, besøg mikrotik.com, vælg din model og find de nødvendige pakker i sektionen "Downloads";
+- Upload de downloadede pakker til WebFig eller WinBox "Files" menuen og genstart enheden;
 - Ved at opgradere din RouterOS-software til den nyeste version kan du sikre optimal ydeevne, stabilitet og sikkerhedsopdateringer;
 - Forbind igen og vælg din region i menuen Wireless, fanen W60G, for at anvende indstillinger for landegulering;
 - For enkeltmodeller skal du indstille din routeradgangskode i QuickSet-menuen til højre og gentage den. Den bruges d til at logge ind næste gang.
@@ -205,13 +208,15 @@ Dieses Gerät muss auf RouterOS v7.10 oder die neueste stabile Version aktualisi
 Es liegt in der Verantwortung des Endbenutzers, die örtlichen Vorschriften einzuhalten, einschließlich des Betriebs innerhalb der gesetzlichen Frequenzkanäle, der Ausgangsleistung, der Verkabelungsanforderungen und der Anforderungen für die dynamische Frequenzauswahl (DFS). Alle MikroTik-Funkgeräte müssen gemäß den Anweisungen installiert werden.
 :::
 
+Diese "nRAY"-Serie Kurzanleitung behandelt Modelle: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
+
 *Dies ist ein drahtloses Netzwerkgerät. Den Produktmodellnamen finden Sie auf dem Gehäuseaufkleber (ID).*
 *Die wichtigsten technischen Daten für dieses Produkt finden Sie auf der letzten Seite dieser Kurzanleitung.*
 
-*Bitte besuchen Sie die Seite mit dem Benutzerhandbuch unter [[https://mt.lv/um-de](https://mt.lv/um-de)](https://mt.lv/um-de), um das vollständige und aktuelle Benutzerhandbuch zu erhalten. Oder scannen Sie den QR-Code mit Ihrem Handy.*
-*Technische Spezifikationen, Broschüren und weitere Informationen zu Produkten finden Sie unter [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [[https://mt.lv/help-de](https://mt.lv/help-de)](https://mt.lv/help-de)*
-*Wenn Sie Hilfe bei der Konfiguration benötigen, wenden Sie sich an einen Berater unter [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Bitte besuchen Sie die Seite mit dem Benutzerhandbuch unter [https://mt.lv/um-de](https://mt.lv/um-de), um das vollständige und aktuelle Benutzerhandbuch zu erhalten. Oder scannen Sie den QR-Code mit Ihrem Handy.*
+*Technische Spezifikationen, Broschüren und weitere Informationen zu Produkten finden Sie unter [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de)*
+*Wenn Sie Hilfe bei der Konfiguration benötigen, wenden Sie sich an einen Berater unter [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-20-45.badge-98.png)
 
@@ -222,12 +227,12 @@ Es liegt in der Verantwortung des Endbenutzers, die örtlichen Vorschriften einz
 - Schließen Sie den Ethernet-Anschluss an und schrauben Sie ihn fest im Uhrzeigersinn, um den Wasserschutz zu gewährleisten;
 - Schließen Sie den PoE-Injektor an den Computer an;
 - Schließen Sie das Netzteil an den PoE-Injektor an;
-- Laden Sie das WinBox-Konfigurationstool [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox) herunter;
+- Stellen Sie eine Verbindung mit einer mobilen Anwendung her. Alternativ können Sie WebFig in einem Webbrowser oder das "WinBox" Konfigurationswerkzeug unter [https://mt.lv/winbox](https://mt.lv/winbox) verwenden; **mehrere Konfigurationsmethoden stehen zur Verfügung, um die Barrierefreiheit sicherzustellen;**
 - Standard-IP: 192.168.88.1, Benutzername: *admin* und es gibt kein Passwort. Für die gekoppelten Modelle IP: 192.168.88.2/192.168.88.3 finden Sie das Passwort auf dem Aufkleber;
 - Sobald die Verbindung hergestellt ist, konfigurieren Sie das Gerät so, dass eine aktive Internetverbindung besteht. Https://mt.lv/configuration-de
 - Klicken Sie auf die Schaltfläche "Check for updates" und aktualisieren Sie RouterOS auf die neueste Version;
-- Für ein manuelles Update besuchen Sie die Produktseite unter [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products), um Ihr Produkt zu finden. Die erforderlichen Pakete finden Sie im Menü "Support&Downloads";
-- Laden Sie die heruntergeladenen Pakete in das Menü "Files" von Winbox hoch und starten Sie das Gerät neu;
+- Für ein manuelles Update des Geräts besuchen Sie mikrotik.com, wählen Ihr Modell aus und finden die erforderlichen Pakete im Abschnitt "Downloads";
+- Laden Sie die heruntergeladenen Pakete in das WebFig- oder WinBox-Menü "Files" hoch und starten Sie das Gerät neu;
 - Durch Aktualisieren Ihrer RouterOS-Software auf die neueste Version können Sie optimale Leistung, Stabilität und Sicherheitsupdates gewährleisten;
 - Stellen Sie erneut eine Verbindung her und wählen Sie Ihre Region im Menü Wireless auf der Registerkarte W60G aus, um die Länderregulierungseinstellungen anzuwenden;
 - Richten Sie für einzelne Modelle Ihr Router-Passwort im QuickSet-Menü rechts ein und wiederholen Sie es. Beim nächsten Anmelden wird es mit d verwendet.
@@ -251,15 +256,16 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 :::warning
 Αυτή η συσκευή πρέπει να αναβαθμιστεί σε RouterOS v7.10 ή την τελευταία σταθερή έκδοση, για να διασφαλιστεί η συμμόρφωση με τους κανονισμούς των τοπικών αρχών!
 Αποτελεί ευθύνη των τελικών χρηστών να ακολουθούν τους κανονισμούς της τοπικής χώρας, συμπεριλαμβανομένης της λειτουργίας εντός νόμιμων καναλιών συχνότητας, ισχύος εξόδου, απαιτήσεων καλωδίωσης και απαιτήσεων δυναμικής επιλογής συχνότητας (DFS). Όλες οι ραδιοφωνικές συσκευές MikroTik πρέπει να εγκατασταθούν σύμφωνα με τις οδηγίες.
-Αυτός ο γρήγορος οδηγός σειράς "nRAY" καλύπτει μοντέλα: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
 :::
+
+Αυτός ο γρήγορος οδηγός σειράς "nRAY" καλύπτει μοντέλα: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
 
 *Αυτή είναι η ασύρματη συσκευή δικτύου. Μπορείτε να βρείτε το όνομα του μοντέλου προϊόντος στην ετικέτα της θήκης (ID).*
 *Οι πιο σημαντικές τεχνικές προδιαγραφές για αυτό το προϊόν βρίσκονται στην τελευταία σελίδα αυτού του γρήγορου οδηγού.*
-*Επισκεφτείτε τη σελίδα του εγχειριδίου χρήστη στο [[https://mt.lv/um-el](https://mt.lv/um-el)](https://mt.lv/um-el) για το πλήρες ενημερωμένο εγχειρίδιο χρήσης. Ή να σαρώσετε τον κωδικό QR με το κινητό σας τηλέφωνο.*
-*Τεχνικές προδιαγραφές, φυλλάδια και περισσότερες πληροφορίες για τα προϊόντα στη διεύθυνση [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [[https://mt.lv/help-el](https://mt.lv/help-el)](https://mt.lv/help-el)*
-*Εάν χρειάζεστε βοήθεια σχετικά με τη διαμόρφωση, αναζητήστε έναν σύμβουλο [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Επισκεφτείτε τη σελίδα του εγχειριδίου χρήστη στο [https://mt.lv/um-el](https://mt.lv/um-el) για το πλήρες ενημερωμένο εγχειρίδιο χρήσης. Ή να σαρώσετε τον κωδικό QR με το κινητό σας τηλέφωνο.*
+*Τεχνικές προδιαγραφές, φυλλάδια και περισσότερες πληροφορίες για τα προϊόντα στη διεύθυνση [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)*
+*Εάν χρειάζεστε βοήθεια σχετικά με τη διαμόρφωση, αναζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-25-41.badge-98.png)
 
@@ -270,12 +276,12 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 - Συνδέστε τη θύρα Ethernet και βιδώστε σφιχτά δεξιόστροφα, για να διασφαλίσετε την προστασία του νερού;
 - Συνδέστε τον εγχυτήρα PoE στον υπολογιστή;
 - Συνδέστε το τροφοδοτικό στον εγχυτήρα PoE;
-- Λήψη του εργαλείου διαμόρφωσης WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- Δημιουργήστε σύνδεση χρησιμοποιώντας μια κινητή εφαρμογή. Εναλλακτικά, μπορείτε να χρησιμοποιήσετε το WebFig σε έναν περιηγητή ή το εργαλείο διαμόρφωσης "WinBox" στη διεύθυνση [https://mt.lv/winbox](https://mt.lv/winbox); **διατίθενται πολλαπλές μέθοδοι ρύθμισης για να διασφαλιστεί η προσβασιμότητα;**
 - Προεπιλεγμένη διεύθυνση IP: 192.168.88.1, όνομα χρήστη: *διαχειριστής* και δεν υπάρχει κωδικός πρόσβασης, για τα ζευγαρωμένα μοντέλα IP: 192.168.88.2/192.168.88.3, βρείτε τον κωδικό πρόσβασης στο αυτοκόλλητο;
 - Κάντε κλικ στο κουμπί "Check for updates" και ενημερώστε το RouterOS στην τελευταία έκδοση;
 - Αναβαθμίστε το λογισμικό RouterOS στην πιο πρόσφατη έκδοση https://mt.lv/upgrade-el;
-- Για μη αυτόματη ενημέρωση της συσκευής, επισκεφτείτε τη σελίδα προϊόντων στο [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) για να βρείτε το προϊόν σας. Τα απαιτούμενα πακέτα είναι προσβάσιμα στο μενού "Support&Downloads";
-- Ανεβάστε τα κατεβασμένα πακέτα στο μενού "Files" του Winbox και επανεκκινήστε τη συσκευή;
+- Για χειροκίνητη ενημέρωση της συσκευής, επισκεφθείτε το mikrotik.com, επιλέξτε το μοντέλο σας και εντοπίστε τα απαιτούμενα πακέτα στην ενότητα "Downloads";
+- Μεταφορτώστε τα ληφθέντα πακέτα στο μενού "Files" του WebFig ή WinBox και επανεκκινήστε τη συσκευή;
 - Με την αναβάθμιση του λογισμικού RouterOS στην τελευταία έκδοση, μπορείτε να διασφαλίσετε βέλτιστη απόδοση, σταθερότητα και ενημερώσεις ασφαλείας;
 - Συνδεθείτε ξανά και επιλέξτε την περιοχή σας στο μενού Wireless, καρτέλα W60G, για να εφαρμόσετε τις ρυθμίσεις κανονισμού χώρας;
 - Για μεμονωμένα μοντέλα, ρυθμίστε τον κωδικό πρόσβασης του δρομολογητή σας στο μενού QuickSet, στα δεξιά και επαναλάβετε τον, θα χρησιμοποιηθεί d για να συνδεθείτε την επόμενη φορά.
@@ -301,13 +307,15 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 Es responsabilidad del usuario final seguir las regulaciones locales del país, incluida la operación dentro de los canales de frecuencia legales, la potencia de salida, los requisitos de cableado y los requisitos de Selección de frecuencia dinámica (DFS). Todos los dispositivos de radio MikroTik deben instalarse de acuerdo con las instrucciones.
 :::
 
+Esta serie de guías rápidas "nRAY" cubre los modelos: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
+
 *Este es un dispositivo de red inalámbrica. Puede encontrar el nombre del modelo del producto en la etiqueta del caso (ID).*
 *Las especificaciones técnicas más importantes de este producto se pueden encontrar en la última página de esta Guía rápida.*
 
-*Visite la página del manual del usuario en [[https://mt.lv/um-es](https://mt.lv/um-es)](https://mt.lv/um-es) para obtener el manual del usuario actualizado. O escanee el código QR con su teléfono móvil.*
-*Especificaciones técnicas, folletos y más información sobre productos en [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Puede encontrar el manual de configuración del software en su idioma con información adicional en [[https://mt.lv/help-es](https://mt.lv/help-es)](https://mt.lv/help-es)*
-*Si necesita ayuda con la configuración, busque un consultor [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Visite la página del manual del usuario en [https://mt.lv/um-es](https://mt.lv/um-es) para obtener el manual del usuario actualizado. O escanee el código QR con su teléfono móvil.*
+*Especificaciones técnicas, folletos y más información sobre productos en [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)*
+*Si necesita ayuda con la configuración, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-27-25.badge-100.png)
 
@@ -318,12 +326,12 @@ Es responsabilidad del usuario final seguir las regulaciones locales del país, 
 - Enchúfelo en el puerto Ethernet y atorníllelo en sentido horario, para garantizar la protección del agua;
 - Conecte el inyector PoE a la computadora;
 - Conecte el adaptador de corriente al inyector PoE;
-- Descargue la herramienta de configuración de WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- Establecer una conexión mediante una aplicación móvil. Alternativamente, puede utilizar WebFig en un navegador web o la herramienta de configuración "WinBox" en [https://mt.lv/winbox](https://mt.lv/winbox); **hay varios métodos de configuración disponibles para garantizar la accesibilidad;**
 - IP predeterminada: 192.168.88.1, nombre de usuario: *admin* y no hay contraseña, para los modelos emparejados IP: 192.168.88.2/192.168.88.3, busque la contraseña en la etiqueta;
 - Una vez conectado, configure el dispositivo para que tenga una conexión a Internet activa https://mt.lv/configuration-es;
 - Haga clic en el botón "Check for updates" y actualice RouterOS a la última versión;
-- Para una actualización manual del dispositivo, visite la página de productos en [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) para encontrar su producto. Los paquetes necesarios están disponibles en el menú "Support&Downloads";
-- Cargue los paquetes descargados en el menú "Files" de Winbox y reinicie el dispositivo;
+- Para actualizar manualmente el dispositivo, visite mikrotik.com, seleccione su modelo y localice los paquetes requeridos en la sección "Downloads";
+- Cargue los paquetes descargados en el menú "Files" de WebFig o WinBox y reinicie el dispositivo;
 - Al actualizar el software RouterOS a la última versión, puede garantizar un rendimiento, estabilidad y actualizaciones de seguridad óptimos;
 - Conéctese nuevamente y seleccione su Región en el menú Wireless, pestaña W60G, para aplicar la configuración de la regulación del país;
 - Para modelos individuales, configure la contraseña de su enrutador en el menú QuickSet, a la derecha y repítala, se usará d para iniciar sesión la próxima vez.
@@ -363,15 +371,16 @@ Por favor contacte a su distribuidor local para preguntas regionales específica
 :::warning
 Kohaliku omavalitsuse eeskirjade järgimise tagamiseks tuleb see seade uuendada versioonile RouterOS v7.10 või uusimale stabiilsele versioonile!
 Lõppkasutajate kohustus on järgida kohaliku riigi seadusi, sealhulgas seaduslikes sageduskanalites toimimist, väljundvõimsust, kaabeldusnõudeid ja dünaamilise sageduse valiku (DFS) nõudeid. Kõik MikroTiku raadioseadmed tuleb installida vastavalt juhistele.
-See "nRAY" seeria lühijuhend hõlmab mudeleid: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
 :::
 
+See "nRAY" seeria lühijuhend hõlmab mudeleid: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
+
 *See on traadita võrguseade. Toote mudeli nime leiate kohvri sildilt (ID).*
-*Täieliku ja värske kasutusjuhendi saamiseks külastage kasutusjuhendit lehel [[https://mt.lv/um-et](https://mt.lv/um-et)](https://mt.lv/um-et). Või skannige oma mobiiltelefoniga QR-koodi.*
+*Täieliku ja värske kasutusjuhendi saamiseks külastage kasutusjuhendit lehel [https://mt.lv/um-et](https://mt.lv/um-et). Või skannige oma mobiiltelefoniga QR-koodi.*
 *Selle toote kõige olulisemad tehnilised andmed leiate selle kiirjuhendi viimaselt lehelt.*
-*Tehnilised kirjeldused, brošüürid ja lisateave toodete kohta leiate aadressilt [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [[https://mt.lv/help-et](https://mt.lv/help-et)](https://mt.lv/help-et)*
-*Kui vajate konfigureerimisel abi, pöörduge konsultandi poole [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Tehnilised kirjeldused, brošüürid ja lisateave toodete kohta leiate aadressilt [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)*
+*Kui vajate konfigureerimisel abi, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-31-19.badge-98.png)
 
@@ -382,12 +391,12 @@ See "nRAY" seeria lühijuhend hõlmab mudeleid: nRAYG-60ad (nRAY 60G), nRAYG-60a
 - Ühendage Etherneti pordiga ja keerake veekaitse tagamiseks tihedalt päripäeva;
 - Ühendage PoE-injektor arvutiga;
 - Ühendage toiteadapter PoE-injektoriga;
-- Laadige alla WinBoxi seadistusriist [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- Looge ühendus mobiilirakenduse abil. Alternatiivselt saate kasutada WebFig'i veebibrauseris või "WinBox" konfiguratsioonitööriista aadressil [https://mt.lv/winbox](https://mt.lv/winbox); **ligipääsetavuse tagamiseks on saadaval mitu seadistamismeetodit;**
 - Vaikimisi IP: 192.168.88.1, kasutajanimi: *admin* ja parooli pole, paaritud mudelite IP: 192.168.88.2/192.168.88.3 jaoks leidke parool kleebiselt;
 - Pärast ühenduse loomist seadistage seade, nii et sellel on aktiivne Interneti-ühendus https://mt.lv/configuration-et;
 - Klõpsake nupul "Check for updates" ja ajakohastage RouterOS viimasele versioonile;
-- Käsitsi seadme värskendamiseks külastage toodete lehte aadressil [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products), et leida oma toode. Vajalikud paketid on saadaval menüüs "Support&Downloads";
-- Laadige alla laaditud paketid Winboxi "Files" menüüsse ja taaskäivitage seade;
+- Seadme käsitsi uuendamiseks külastage mikrotik.com, valige oma mudel ja leidke vajalikud paketid jaotises "Downloads";
+- Laadige allalaaditud paketid üles WebFig või WinBox "Files" menüüsse ja taaskäivitage seade;
 - Värskendades oma RouterOS tarkvara viimasele versioonile, saate tagada optimaalse jõudluse, stabiilsuse ja turvavärskendused;
 - Ühendage uuesti ja valige raadiosidemenüü Wireless, W60G oma piirkond, et rakendada riigi reguleerimise sätteid;
 - Üksikute mudelite korral seadke oma ruuteri parool menüüst QuickSet paremale ja korrake seda, järgmine kord sisselogimiseks kasutatakse d nuppu.
@@ -411,15 +420,16 @@ Tootja: Mikrotikls SIA, Unijas 2, Riia, Läti, LV1039.
 :::warning
 Tämä laite on päivitettävä RouterOS v7.10 tai uusin vakaa versio, jotta varmistetaan paikallisviranomaisten asetusten noudattaminen!
 Loppukäyttäjien vastuulla on noudattaa paikallisia maakohtaisia ​​määräyksiä, mukaan lukien toiminta laillisilla taajuuskanavilla, lähtöteho, kaapelointivaatimukset ja DFS (Dynamic Frequency Selection) vaatimukset. Kaikki MikroTik-radiolaitteet on asennettava ohjeiden mukaan.
-Tämä "nRAY" -sarjan pikaopas kattaa mallit: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
 :::
 
+Tämä "nRAY" -sarjan pikaopas kattaa mallit: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
+
 *Tämä on langaton verkkolaite. Tuotemallin nimi löytyy kotelon etiketistä (ID).*
-*Katso täydelliset ja ajantasaiset käyttöohjeet sivulta [[https://mt.lv/um-fi](https://mt.lv/um-fi)](https://mt.lv/um-fi). Tai skannaa QR-koodi matkapuhelimellasi.*
+*Katso täydelliset ja ajantasaiset käyttöohjeet sivulta [https://mt.lv/um-fi](https://mt.lv/um-fi). Tai skannaa QR-koodi matkapuhelimellasi.*
 *Tämän tuotteen tärkeimmät tekniset tiedot ovat tämän pikaoppaan viimeisellä sivulla.*
-*Tekniset tiedot, esitteet ja lisätietoja tuotteista osoitteessa [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [[https://mt.lv/help-fi](https://mt.lv/help-fi)](https://mt.lv/help-fi)*
-*Jos tarvitset ohjeita konfiguroinnissa, kysy neuvoa [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Tekniset tiedot, esitteet ja lisätietoja tuotteista osoitteessa [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)*
+*Jos tarvitset ohjeita konfiguroinnissa, kysy neuvoa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-33-3.badge-98.png)
 
@@ -430,12 +440,12 @@ Tämä "nRAY" -sarjan pikaopas kattaa mallit: nRAYG-60ad (nRAY 60G), nRAYG-60adp
 - Kytke Ethernet-porttiin ja ruuvaa myötäpäivään tiukasti veden suojauksen varmistamiseksi;
 - Kytke PoE-injektori tietokoneeseen;
 - Kytke verkkolaite PoE-injektoriin;
-- Lataa WinBox-määritystyökalu [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- Muodosta yhteys käyttämällä mobiilisovellusta. Vaihtoehtoisesti voit käyttää WebFigiä selaimessa tai "WinBox" konfiguraatiotyökalua osoitteessa [https://mt.lv/winbox](https://mt.lv/winbox); **useita määritysmenetelmiä on saatavilla saavutettavuuden varmistamiseksi;**
 - Oletus-IP: 192.168.88.1, käyttäjänimi: *admin* ja salasanaa ei ole. Paritut mallit IP: 192.168.88.2/192.168.88.3 löytyvät tarrasta;
 - Kun yhteys on muodostettu, määritä laite, joten sillä on aktiivinen Internet-yhteys https://mt.lv/configuration-fi;
 - Napsauta "Check for updates" -painiketta ja päivitä RouterOS uusimpaan versioon;
-- Manuaalista päivitystä varten vieraile tuotesivulla osoitteessa [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) löytääksesi tuotteesi. Tarvittavat paketit ovat saatavilla valikossa "Support&Downloads";
-- Lataa ladatut paketit Winboxin "Files" -valikkoon ja käynnistä laite uudelleen;
+- Laitteen manuaalista päivitystä varten siirry osoitteeseen mikrotik.com, valitse mallisi ja etsi tarvittavat paketit osiossa "Downloads";
+- Lataa ladatut paketit WebFig- tai WinBox-"Files"-valikkoon ja käynnistä laite uudelleen;
 - Päivittämällä RouterOS-ohjelmistosi uusimpaan versioon voit varmistaa optimaalisen suorituskyvyn, vakauden ja turvapäivitykset;
 - Yhdistä uudelleen ja valitse alueesi Wireless-valikossa, W60G-välilehdessä, jotta voit käyttää maan sääntelyasetuksia;
 - Aseta yksittäisten mallien kohdalla reitittimen salasana QuickSet-valikossa oikealle ja toista se, sitä käytetään kirjautumaan sisään seuraavalla kerralla.
@@ -461,12 +471,14 @@ Cet appareil doit être mis à niveau vers RouterOS v7.10 ou la dernière versio
 Il incombe aux utilisateurs finaux de suivre les réglementations locales du pays, y compris le fonctionnement dans les canaux de fréquence légaux, la puissance de sortie, les exigences de câblage et les exigences de sélection dynamique de fréquence (DFS). Tous les appareils radio MikroTik doivent être installés conformément aux instructions.
 :::
 
+Cette série de guides rapides "nRAY" couvre les modèles : nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
+
 *Il s'agit d'un périphérique réseau sans fil. Vous pouvez trouver le nom du modèle du produit sur l'étiquette du boîtier (ID).*
-*Veuillez visiter la page du manuel d'utilisation sur [[https://mt.lv/um-fr](https://mt.lv/um-fr)](https://mt.lv/um-fr) pour le manuel d'utilisation complet et à jour. Ou scannez le code QR avec votre téléphone portable.*
+*Veuillez visiter la page du manuel d'utilisation sur [https://mt.lv/um-fr](https://mt.lv/um-fr) pour le manuel d'utilisation complet et à jour. Ou scannez le code QR avec votre téléphone portable.*
 *Les spécifications techniques les plus importantes de ce produit se trouvent sur la dernière page de ce guide rapide.*
-*Spécifications techniques, brochures et plus d'informations sur les produits sur [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [[https://mt.lv/help-fr](https://mt.lv/help-fr)](https://mt.lv/help-fr)*
-*Si vous avez besoin d'aide pour la configuration, veuillez consulter un consultant [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Spécifications techniques, brochures et plus d'informations sur les produits sur [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)*
+*Si vous avez besoin d'aide pour la configuration, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-35-53.badge-98.png)
 
@@ -477,12 +489,12 @@ Il incombe aux utilisateurs finaux de suivre les réglementations locales du pay
 - Branchez le port Ethernet et vissez fermement dans le sens des aiguilles d'une montre pour assurer la protection contre l'eau;
 - Connectez l'injecteur PoE à l'ordinateur;
 - Connectez l'adaptateur d'alimentation à l'injecteur PoE;
-- Téléchargez l'outil de configuration WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- Établir une connexion à l'aide d'une application mobile. Vous pouvez également utiliser WebFig dans un navigateur Web ou l'outil de configuration "WinBox" à l'adresse [https://mt.lv/winbox](https://mt.lv/winbox); **plusieurs méthodes de configuration sont disponibles pour garantir l’accessibilité;**
 - IP par défaut: 192.168.88.1, nom d'utilisateur: *admin* et il n'y a pas de mot de passe, pour les modèles jumelés IP: 192.168.88.2/192.168.88.3, veuillez trouver le mot de passe sur l'autocollant;
 - Une fois connecté, configurez l'appareil pour qu'il dispose d'une connexion Internet active https://mt.lv/configuration-fr;
 - Cliquez sur le bouton "Check for updates" et mettez à jour RouterOS vers la dernière version;
-- Pour une mise à jour manuelle de l'appareil, visitez la page des produits sur [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) pour trouver votre produit. Les paquets nécessaires sont accessibles sous le menu "Support&Downloads";
-- Téléchargez les packages téléchargés dans le menu "Files" de Winbox et redémarrez l'appareil;
+- Pour une mise à jour manuelle de l'appareil, rendez-vous sur mikrotik.com, sélectionnez votre modèle et localisez les paquets requis dans la section "Downloads";
+- Téléchargez les paquets téléchargés dans le menu "Files" de WebFig ou WinBox et redémarrez l'appareil;
 - En mettant à jour votre logiciel RouterOS vers la dernière version, vous pouvez garantir des performances optimales, la stabilité et les mises à jour de sécurité;
 - Connectez-vous à nouveau et sélectionnez votre région dans le menu Wireless fil, onglet W60G, pour appliquer les paramètres de réglementation du pays;
 - Pour les modèles simples, configurez le mot de passe de votre routeur dans le menu QuickSet, à droite et répétez-le, il sera utilisé pour vous connecter la prochaine fois.
@@ -506,15 +518,16 @@ Fabricant: Mikrotikls SIA, Unijas 2, Riga, Lettonie, LV1039.
 :::warning
 Ovaj uređaj treba nadograditi na RouterOS v7.10 ili najnoviju stabilnu verziju, kako bi se osigurala sukladnost s lokalnim propisima!
 Krajnji su korisnici dužni slijediti lokalne propise, uključujući rad unutar legalnih frekvencijskih kanala, izlaznu snagu, zahtjeve za kabliranje i zahtjeve za dinamičkim odabirom frekvencije (DFS). Svi MikroTik radio uređaji moraju biti instalirani prema uputama.
-Ovaj kratki vodič serije "nRAY" obuhvaća modele: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
 :::
 
+Ovaj kratki vodič serije "nRAY" obuhvaća modele: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
+
 *Ovo je bežični mrežni uređaj. Naziv modela proizvoda možete pronaći na naljepnici kućišta (ID).*
-*Molimo posjetite stranicu s priručnikom na [[https://mt.lv/um-hr](https://mt.lv/um-hr)](https://mt.lv/um-hr) za cjeloviti ažurirani korisnički priručnik. Ili skenirajte QR kod sa svojim mobilnim telefonom.*
+*Molimo posjetite stranicu s priručnikom na [https://mt.lv/um-hr](https://mt.lv/um-hr) za cjeloviti ažurirani korisnički priručnik. Ili skenirajte QR kod sa svojim mobilnim telefonom.*
 *Najvažnije tehničke specifikacije za ovaj proizvod mogu se naći na posljednjoj stranici ovog Kratkog vodiča.*
-*Tehničke specifikacije, brošure i više informacija o proizvodima na [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [[https://mt.lv/help-hr](https://mt.lv/help-hr)](https://mt.lv/help-hr)*
-*Ako vam je potrebna pomoć u vezi s konfiguracijom, potražite konzultanta [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Tehničke specifikacije, brošure i više informacija o proizvodima na [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)*
+*Ako vam je potrebna pomoć u vezi s konfiguracijom, potražite konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-37-28.badge-98.png)
 
@@ -525,12 +538,12 @@ Ovaj kratki vodič serije "nRAY" obuhvaća modele: nRAYG-60ad (nRAY 60G), nRAYG-
 - Uključite Ethernet priključak i čvrsto zavijte u smjeru kazaljke na satu kako biste osigurali zaštitu od vode;
 - Spojite PoE injektor u računalo;
 - Priključite ispravljač na PoE injektor;
-- Preuzmite alat za konfiguraciju WinBox-a [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- Uspostavite vezu pomoću mobilne aplikacije. Opcionalno, koristite WebFig u web pregledniku ili alat za konfiguraciju "WinBox" na [https://mt.lv/winbox](https://mt.lv/winbox); **dostupne su različite metode konfiguracije kako bi se osigurala pristupačnost;**
 - Zadani IP: 192.168.88.1, korisničko ime: *admin* i nema lozinke, za uparene modele IP: 192.168.88.2/192.168.88.3, lozinku potražite na naljepnici;
 - Nakon spajanja konfigurirajte uređaj tako da ima aktivnu internetsku vezu https://mt.lv/configuration-hr;
 - Kliknite na gumb "Check for updates" i ažurirajte RouterOS na najnoviju verziju;
-- Za ručno ažuriranje uređaja, posjetite stranicu proizvoda na [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) kako biste pronašli svoj proizvod. Potrebni paketi dostupni su u izborniku "Support&Downloads";
-- Učitajte preuzete pakete u izbornik "Files" Winboxa i ponovno pokrenite uređaj;
+- Za ručnu nadogradnju uređaja posjetite mikrotik.com, odaberite svoj model i pronađite potrebne pakete u odjeljku "Downloads";
+- Učitajte preuzete pakete u WebFig ili WinBox "Files" izbornik i ponovno pokrenite uređaj;
 - Ažuriranjem softvera RouterOS na najnoviju verziju možete osigurati optimalne performanse, stabilnost i sigurnosna ažuriranja;
 - Ponovo se povežite i odaberite svoju regiju na izborniku Wireless, kartica W60G, da biste primijenili postavke regulacije zemlje;
 - Za pojedinačne modele postavite lozinku usmjerivača u QuickSet izborniku s desne strane i ponovite je, koristit će se d za sljedeću prijavu.
@@ -554,15 +567,16 @@ Proizvođač: Mikrotikls SIA, Unijas 2, Riga, Latvija, LV1039.
 :::warning
 Ezt az eszközt frissíteni kell a RouterOS v7.10-ra vagy a legújabb stabil verzióra, hogy biztosítsák a helyi hatóságok előírásainak való megfelelést!
 A végfelhasználók felelőssége a helyi országos előírások betartása, ideértve a törvényes frekvenciacsatornákon történő működést, a kimeneti teljesítményt, a kábelezési követelményeket és a dinamikus frekvenciaválasztási (DFS) követelményeket. Az összes MikroTik rádiókészüléket az utasításoknak megfelelően kell telepíteni.
-Ez a "nRAY" sorozat Gyors útmutató a következő modellekre terjed ki: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
 :::
 
+Ez a "nRAY" sorozat Gyors útmutató a következő modellekre terjed ki: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
+
 *Ez a vezeték nélküli hálózati eszköz. A terméktípus nevét a tok címkéjén (ID) találhatja meg.*
-*Kérjük, keresse fel a használati útmutatót a [[https://mt.lv/um-hu](https://mt.lv/um-hu)](https://mt.lv/um-hu) oldalon a teljes, legfrissebb használati útmutatóért. Vagy beolvashatja a QR-kódot mobiltelefonjával.*
+*Kérjük, keresse fel a használati útmutatót a [https://mt.lv/um-hu](https://mt.lv/um-hu) oldalon a teljes, legfrissebb használati útmutatóért. Vagy beolvashatja a QR-kódot mobiltelefonjával.*
 *A termék legfontosabb műszaki specifikációi a Gyors útmutató utolsó oldalán találhatók.*
-*Műszaki leírások, brosúrák és további információk a termékekről a [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [[https://mt.lv/help-hu](https://mt.lv/help-hu)](https://mt.lv/help-hu)*
-*Ha segítségre van szüksége a konfigurálás során, kérjen tanácsadót a [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Műszaki leírások, brosúrák és további információk a termékekről a [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)*
+*Ha segítségre van szüksége a konfigurálás során, kérjen tanácsadót a [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-0-20.badge-98.png)
 
@@ -573,12 +587,12 @@ Ez a "nRAY" sorozat Gyors útmutató a következő modellekre terjed ki: nRAYG-6
 - Dugja be az Ethernet portba és csavarja be szorosan az óramutató járásával megegyező irányban a vízvédelem biztosítása érdekében;
 - Csatlakoztassa a PoE injektort a számítógéphez;
 - Csatlakoztassa a hálózati adaptert a PoE injektorhoz;
-- Töltse le a WinBox konfigurációs eszközt: [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- Kapcsolat létesítése mobilalkalmazás segítségével. Vagy használja a WebFig-et egy webböngészőben vagy a "WinBox" konfigurációs eszközt a [https://mt.lv/winbox](https://mt.lv/winbox) címen; **számos konfigurációs módszer áll rendelkezésre az akadálymentesség biztosításához;**
 - Alapértelmezett IP: 192.168.88.1, felhasználói név: *admin* és nincs jelszó, a párosított modellekhez kérjük IP: 192.168.88.2/192.168.88.3, keresse meg a jelszót a matricán;
 - A csatlakoztatás után konfigurálja az eszközt, tehát aktív internetkapcsolattal rendelkezik: https://mt.lv/configuration-hu;
 - Kattintson az "Check for updates" gombra, és frissítse a RouterOS-t a legújabb verzióra;
-- A készülék kézi frissítéséhez látogasson el a [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) termékei oldalra, hogy megtalálja a termékét. A szükséges csomagok elérhetők a "Support&Downloads" menüpont alatt;
-- Töltse fel a letöltött csomagokat a Winbox "Files" menübe, majd indítsa újra az eszközt;
+- Az eszköz kézi frissítéséhez látogasson el a mikrotik.com oldalra, válassza ki a modelljét, és találja meg a szükséges csomagokat a "Downloads" részben;
+- Töltse fel a letöltött csomagokat a WebFig vagy WinBox "Files" menübe, majd indítsa újra az eszközt;
 - Az RouterOS szoftver frissítésével a legújabb verzióra biztosíthatja az optimális teljesítményt, stabilitást és biztonsági frissítéseket;
 - Csatlakozzon ismét és válassza ki a Régiót a Wireless nélküli menü W60G fülén az országszabályozási beállítások alkalmazásához;
 - Egyedi modellek esetén állítsa be az útválasztó jelszavát a QuickSet menüből jobbra, és ismételje meg, a d gomb használatával jelentkezik be legközelebb.
@@ -602,15 +616,16 @@ Gyártó: Mikrotikls SIA, Unijas 2, Riga, Lettország, LV1039.
 :::warning
 Perangkat ini perlu ditingkatkan ke RouterOS v7.10 atau versi stabil terbaru, untuk memastikan kepatuhan terhadap peraturan otoritas setempat!
 Pengguna akhir bertanggung jawab untuk mengikuti peraturan negara setempat, termasuk pengoperasian dalam saluran frekuensi resmi, daya keluaran, persyaratan perkabelan, dan persyaratan Pemilihan Frekuensi Dinamis (DFS). Semua perangkat radio MikroTik harus diinstal sesuai petunjuk.
-Panduan Cepat seri "nRAY" ini mencakup model: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Kabel Nirkabel nRAY).
 :::
+
+Panduan Cepat seri "nRAY" ini mencakup model: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Kabel Nirkabel nRAY).
 
 *Ini adalah perangkat jaringan nirkabel. Anda dapat menemukan nama model produk pada label casing (ID).*
 *Spesifikasi teknis terpenting untuk produk ini dapat ditemukan di halaman terakhir Panduan Cepat ini.*
-*Kunjungi halaman panduan pengguna di [[https://mt.lv/um](https://mt.lv/um)](https://mt.lv/um) untuk mendapatkan panduan pengguna terbaru dan lengkap. Atau pindai kode QR dengan ponsel Anda.*
-*Spesifikasi teknis, brosur, dan info lebih lanjut mengenai produk di [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Panduan konfigurasi untuk software dalam bahasa Anda dan informasi tambahan dapat ditemukan di [[https://mt.lv/help](https://mt.lv/help)](https://mt.lv/help)*
-*Jika Anda memerlukan bantuan dalam konfigurasi, silakan mencari konsultan [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Kunjungi halaman panduan pengguna di [https://mt.lv/um](https://mt.lv/um) untuk mendapatkan panduan pengguna terbaru dan lengkap. Atau pindai kode QR dengan ponsel Anda.*
+*Spesifikasi teknis, brosur, dan info lebih lanjut mengenai produk di [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Panduan konfigurasi untuk software dalam bahasa Anda dan informasi tambahan dapat ditemukan di [https://mt.lv/help](https://mt.lv/help)*
+*Jika Anda memerlukan bantuan dalam konfigurasi, silakan mencari konsultan [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/indonesian.badge-35.png)
 
@@ -621,12 +636,12 @@ Panduan Cepat seri "nRAY" ini mencakup model: nRAYG-60ad (nRAY 60G), nRAYG-60adp
 - Colokkan ke port Ethernet dan sekrup searah jarum jam dengan kencang, untuk memastikan perlindungan terhadap air;
 - Sambungkan PoE injector ke komputer;
 - Sambungkan adaptor daya ke PoE injector;
-- Unduh alat konfigurasi WinBox di [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- Buat koneksi menggunakan aplikasi seluler. Alternatifnya, gunakan WebFig dalam peramban web atau alat konfigurasi "WinBox" di [https://mt.lv/winbox](https://mt.lv/winbox); **berbagai metode konfigurasi tersedia untuk memastikan aksesibilitas;**
 - IP default: 192.168.88.1, nama pengguna: admin, dan tidak ada kata sandi. Untuk model berpasangan IP: 192.168.88.2/192.168.88.3, cari kata sandi pada stiker;
 - Setelah terhubung, konfigurasi perangkat untuk memiliki koneksi Internet aktif di https://mt.lv/configuration;
 - Klik tombol "Check for updates" dan perbarui RouterOS ke versi terbaru;
-- Untuk pembaruan manual, kunjungi halaman produk di [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) untuk menemukan produk Anda. Paket yang diperlukan dapat diakses di bawah menu "Support&Downloads";
-- Unggah paket yang diunduh ke menu "Files" Winbox dan reboot perangkat;
+- Untuk pembaruan manual perangkat, kunjungi mikrotik.com, pilih model Anda, dan temukan paket yang diperlukan di bagian "Downloads";
+- Unggah paket-paket yang diunduh ke menu "Files" WebFig atau WinBox dan reboot perangkat;
 - Dengan meng-upgrade perangkat lunak RouterOS ke versi terbaru, Anda dapat memastikan kinerja, stabilitas, dan pembaruan keamanan yang optimal;
 - Sambungkan kembali dan pilih Wilayah Anda di menu Nirkabel, tab W60G, untuk menerapkan pengaturan regulasi negara;
 - Untuk model nRAY 60G, atur kata sandi router Anda di menu QuickSet, ke kanan dan ulangi, ini akan digunakan untuk masuk pada kesempatan berikutnya.
@@ -652,12 +667,14 @@ Questo dispositivo deve essere aggiornato a RouterOS v7.10 o all'ultima versione
 È responsabilità dell'utente finale seguire le normative nazionali locali, incluso il funzionamento nei canali di frequenza legali, la potenza di uscita, i requisiti di cablaggio e i requisiti di selezione della frequenza dinamica (DFS). Tutti i dispositivi radio MikroTik devono essere installati secondo le istruzioni.
 :::
 
+Questa serie di guide rapide "nRAY" copre i modelli: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
+
 *Questo è un dispositivo di rete wireless. È possibile trovare il nome del modello del prodotto sull'etichetta della custodia (ID).*
 *Le specifiche tecniche più importanti per questo prodotto si trovano nell'ultima pagina di questa Guida rapida.*
-*Visitare la pagina del manuale dell'utente su [[https://mt.lv/um-it](https://mt.lv/um-it)](https://mt.lv/um-it) per il manuale utente completamente aggiornato. Oppure scansiona il codice QR con il tuo cellulare.*
-*Specifiche tecniche, brochure e maggiori informazioni sui prodotti su [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [[https://mt.lv/help-it](https://mt.lv/help-it)](https://mt.lv/help-it)*
-*Se hai bisogno di aiuto con la configurazione, cerca un consulente [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Visitare la pagina del manuale dell'utente su [https://mt.lv/um-it](https://mt.lv/um-it) per il manuale utente completamente aggiornato. Oppure scansiona il codice QR con il tuo cellulare.*
+*Specifiche tecniche, brochure e maggiori informazioni sui prodotti su [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)*
+*Se hai bisogno di aiuto con la configurazione, cerca un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-11-13.badge-98.png)
 
@@ -668,12 +685,12 @@ Questo dispositivo deve essere aggiornato a RouterOS v7.10 o all'ultima versione
 - Collegare alla porta Ethernet e avvitare saldamente in senso orario, per garantire la protezione dell'acqua;
 - Collegare l'iniettore PoE al computer;
 - Collegare l'alimentatore all'iniettore PoE;
-- Scarica lo strumento di configurazione WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- Stabilire una connessione tramite un'applicazione mobile. In alternativa, utilizza WebFig in un browser web o lo strumento di configurazione "WinBox" all'indirizzo [https://mt.lv/winbox](https://mt.lv/winbox); **sono disponibili diversi metodi di configurazione per garantire l’accessibilità;**
 - IP predefinito: 192.168.88.1, nome utente: *admin* e non c'è password, per i modelli accoppiati IP: 192.168.88.2/192.168.88.3, trovare la password sull'adesivo;
 - Una volta connesso, configura il dispositivo, quindi ha una connessione Internet attiva https://mt.lv/configuration-it;
 - Fai clic sul pulsante "Check for updates" e aggiorna RouterOS all'ultima versione;
-- Per un aggiornamento manuale del dispositivo, visita la pagina dei prodotti su [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) per trovare il tuo prodotto. I pacchetti richiesti sono accessibili nel menu "Support&Downloads";
-- Carica i pacchetti scaricati nel menu "Files" di Winbox e riavvia il dispositivo;
+- Per aggiornare manualmente il dispositivo, visitare mikrotik.com, selezionare il modello e individuare i pacchetti necessari nella sezione "Downloads";
+- Carica i pacchetti scaricati nel menu "Files" di WebFig o WinBox e riavvia il dispositivo;
 - Aggiornando il software RouterOS alla versione più recente, puoi garantire prestazioni ottimali, stabilità e aggiornamenti di sicurezza;
 - Connettiti di nuovo e seleziona la tua regione nel menu Wireless, scheda W60G, per applicare le impostazioni di regolamentazione del paese;
 - Per i modelli singoli, impostare la password del router nel menu QuickSet, a destra e ripeterla, verrà utilizzata d per accedere la prossima volta.
@@ -697,15 +714,16 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 :::warning
 Það þarf að uppfæra þetta tæki í RouterOS v7.10 eða nýjustu stöðugu útgáfuna, til að tryggja að farið sé að reglugerðum sveitarfélaga!
 Það er endanleg notandi að fylgja reglugerðum á hverjum stað, þar með talin notkun innan löglegra tíðnisviða, afköst, kaðallkröfur og DFS (Dynamic Frequency Selection) kröfur. Öll MikroTik útvarpstæki verða að vera sett upp samkvæmt leiðbeiningum.
-Þessi „nRAY“ röð skyndihandbók nær yfir gerðir: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
 :::
 
+Þessi „nRAY“ röð skyndihandbók nær yfir gerðir: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
+
 *Þetta er þráðlaust net tæki. Þú getur fundið heiti vörulíkansins á merkimiðanum (ID).*
-*Vinsamlegast farðu á notendahandbókarsíðuna á [[https://mt.lv/um-is](https://mt.lv/um-is)](https://mt.lv/um-is) fyrir allar uppfærðar notendahandbækur. Eða skannaðu QR kóða með farsímanum þínum.*
+*Vinsamlegast farðu á notendahandbókarsíðuna á [https://mt.lv/um-is](https://mt.lv/um-is) fyrir allar uppfærðar notendahandbækur. Eða skannaðu QR kóða með farsímanum þínum.*
 *Mikilvægustu tækniforskriftirnar fyrir þessa vöru er að finna á síðustu síðu þessarar hraðhandbókar.*
-*Tæknilýsingar, bæklingar og frekari upplýsingar um vörur á [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [[https://mt.lv/help-is](https://mt.lv/help-is)](https://mt.lv/help-is)*
-*Ef þú þarft hjálp við stillingar, vinsamlegast leitaðu til ráðgjafa [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Tæknilýsingar, bæklingar og frekari upplýsingar um vörur á [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is)*
+*Ef þú þarft hjálp við stillingar, vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-12-32.badge-98.png)
 
@@ -716,12 +734,12 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 - Stingdu í Ethernet tengið og skrúfaðu réttsælis til að tryggja vatnsvernd;
 - Tengdu PoE inndælingartækið við tölvuna;
 - Tengdu rafmagnsinnstunguna við PoE inndælingartækið;
-- Sæktu WinBox stillitól [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- Búið til tengingu með því að nota farsímaforrit. Eða notaðu WebFig í vafra eða stilliverkfærið "WinBox" á [https://mt.lv/winbox](https://mt.lv/winbox); **margar stillingaraðferðir eru í boði til að tryggja aðgengi;**
 - Sjálfgefið IP: 192.168.88.1, notandanafn: *admin* og það er ekkert lykilorð, fyrir pöruð módel IP: 192.168.88.2/192.168.88.3, vinsamlegast finndu lykilorðið á límmiðanum;
 - Þegar tækið er tengt er það stillt þannig að það er með virka internettengingu https://mt.lv/configuration-is;
 - Smelltu á "Check for updates" hnappinn og uppfærðu RouterOS á nýjustu útgáfu;
-- Fyrir handvirk uppfærslu á tækinu, heimsaðu á vefsíðuna á [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) til að finna vöruna þína. Nauðsynlegir pakkar eru aðgengilegir í "Support&Downloads" valkostnum;
-- Hlaða niður pakka í Winbox "Files" valkostinn og endurræsa tækið;
+- Til að uppfæra tækið handvirkt, farðu á mikrotik.com, veldu módelið þitt og finndu nauðsynlegu pakkana í kaflanum "Downloads";
+- Hlaða niður pökkum í WebFig eða WinBox "Files" valmynd og endurræsa tækið;
 - Með því að uppfæra hugbúnaðinn á RouterOS í nýjustu útgáfu getur þú tryggjað bestu mögulegu afköst, stöðugleika og öryggisuppfærslur;
 - Tengdu aftur og veldu land þitt vinstra megin á skjánum til að beita stillingum landsreglugerðar;
 - Fyrir stakar gerðir, settu upp leiðarlykilorðið þitt í QuickSet valmyndinni, til hægri og endurtakið það, það verður að nota d til að skrá þig inn næst.
@@ -747,12 +765,14 @@ Denne enheten må oppgraderes til RouterOS v7.10 eller den siste stabile versjon
 Det er sluttbrukerens ansvar å følge lokale landsbestemmelser, inkludert drift innenfor lovlige frekvenskanaler, utgangseffekt, kablingskrav og krav til dynamisk frekvensvalg (DFS). Alle MikroTik radioenheter må installeres i henhold til instruksjonene.
 :::
 
+This "nRAY" series Quick Guide covers models: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY)
+
 *Dette er trådløs nettverksenhet. Du kan finne produktmodellnavnet på etiketten (ID).*
-*Vennligst besøk bruksanvisningen på [[https://mt.lv/um-no](https://mt.lv/um-no)](https://mt.lv/um-no) for den fulle oppdaterte bruksanvisningen. Eller skann QR-koden med mobiltelefonen din.*
+*Vennligst besøk bruksanvisningen på [https://mt.lv/um-no](https://mt.lv/um-no) for den fulle oppdaterte bruksanvisningen. Eller skann QR-koden med mobiltelefonen din.*
 *De viktigste tekniske spesifikasjonene for dette produktet finner du på siste side i denne hurtigveiledningen.*
-*Tekniske spesifikasjoner, brosjyrer og mer info om produkter på [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [[https://mt.lv/help-no](https://mt.lv/help-no)](https://mt.lv/help-no)*
-*Hvis du trenger hjelp med konfigurering, kan du søke en konsulent [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Tekniske spesifikasjoner, brosjyrer og mer info om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)*
+*Hvis du trenger hjelp med konfigurering, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-13-45.badge-98.png)
 
@@ -763,12 +783,12 @@ Det er sluttbrukerens ansvar å følge lokale landsbestemmelser, inkludert drift
 - Plugg inn Ethernet-porten og skru den med klokka for å sikre vannbeskyttelse;
 - Koble PoE-injektoren til datamaskinen;
 - Koble strømadapteren til PoE-injektoren;
-- Last ned konfigurasjonsverktøyet WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- Opprett forbindelse ved hjelp av en mobilapplikasjon. Alternativt kan du bruke WebFig i en nettleser eller konfigurasjonsverktøyet "WinBox" på [https://mt.lv/winbox](https://mt.lv/winbox); **flere konfigurasjonsmetoder er tilgjengelige for å sikre tilgjengelighet;**
 - Standard IP: 192.168.88.1, brukernavn: *admin,* og det er ikke noe passord. For de sammenkoblede modellene IP: 192.168.88.2/192.168.88.3, vennligst finn passordet på klistremerket;
 - Når du er tilkoblet, konfigurer enheten, så den har en aktiv Internett-tilkobling https://mt.lv/configuration-no;
 - Klikk på knappen "Check for updates" og oppdater RouterOS til den nyeste versjonen;
-- For manuell oppdatering av enheten, besøk produktsiden på [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) for å finne produktet ditt. De nødvendige pakkene er tilgjengelige under "Support&Downloads" -menyen;
-- Last opp nedlastede pakker til Winbox "Files" -menyen og start enheten på nytt;
+- For manuell oppdatering av enheten, gå til mikrotik.com, velg modellen din og finn de nødvendige pakkene i seksjonen "Downloads";
+- Last opp nedlastede pakker til WebFig- eller WinBox-"Files" -menyen og start enheten på nytt;
 - Ved å oppgradere RouterOS-programvaren til den nyeste versjonen kan du sikre optimal ytelse, stabilitet og sikkerhetsoppdateringer;
 - Koble til igjen og velg din region i Wireless-menyen, W60G-fanen, for å bruke innstillinger for landsregulering;
 - For enkeltmodeller, sett opp rutepassordet ditt i QuickSet-menyen, til høyre og gjenta det, det vil bruke d til å logge inn neste gang.
@@ -792,15 +812,16 @@ Produsent: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 :::warning
 Šį įrenginį reikia atnaujinti į „RouterOS v7.10“ arba naujausią stabilią versiją, kad būtų užtikrinta, jog laikomasi vietos valdžios institucijų taisyklių!
 Galutiniai vartotojai privalo laikytis vietos įstatymų, įskaitant veikimą teisėtais dažnio kanalais, išėjimo galią, kabelių reikalavimus ir dinaminio dažnio pasirinkimo (DFS) reikalavimus. Visi „MikroTik“ radijo įrenginiai turi būti įdiegti pagal instrukcijas.
-Šis „nRAY“ serijos trumpasis vadovas apima modelius: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
 :::
 
+Šis „nRAY“ serijos trumpasis vadovas apima modelius: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
+
 *Tai yra belaidžio tinklo įrenginys. Produkto modelio pavadinimą galite rasti dėklo etiketėje (ID).*
-*Norėdami gauti išsamesnį vartotojo vadovą, apsilankykite vartotojo vadovo puslapyje [[https://mt.lv/um-lt](https://mt.lv/um-lt)](https://mt.lv/um-lt). Arba nuskaitykite QR kodą savo mobiliuoju telefonu.*
+*Norėdami gauti išsamesnį vartotojo vadovą, apsilankykite vartotojo vadovo puslapyje [https://mt.lv/um-lt](https://mt.lv/um-lt). Arba nuskaitykite QR kodą savo mobiliuoju telefonu.*
 *Svarbiausias šio gaminio technines specifikacijas galite rasti paskutiniame šio greito vadovo puslapyje.*
-*Techninės specifikacijos, brošiūros ir daugiau informacijos apie gaminius rasite [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [[https://mt.lv/help-lt](https://mt.lv/help-lt)](https://mt.lv/help-lt)*
-*Jei jums reikia pagalbos dėl konfigūravimo, kreipkitės į konsultantą [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Techninės specifikacijos, brošiūros ir daugiau informacijos apie gaminius rasite [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)*
+*Jei jums reikia pagalbos dėl konfigūravimo, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-15-30.badge-97.png)
 
@@ -811,12 +832,12 @@ Galutiniai vartotojai privalo laikytis vietos įstatymų, įskaitant veikimą te
 - Įkiškite į eterneto prievadą ir tvirtai prisukite pagal laikrodžio rodyklę, kad užtikrintumėte vandens apsaugą;
 - Prijunkite „PoE“ purkštuvą prie kompiuterio;
 - Prijunkite maitinimo adapterį prie „PoE“ purkštuko;
-- Atsisiųskite „WinBox“ konfigūravimo įrankį [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- Sukurkite ryšį naudodami mobilųjį programėlę. Alternatyviai naudokite WebFig naršyklėje arba konfigūracijos įrankį "WinBox" adresu [https://mt.lv/winbox](https://mt.lv/winbox); **galimi keli konfigūravimo metodai prieinamumui užtikrinti;**
 - Numatytasis IP: 192.168.88.1, vartotojo vardas: *admin* ir nėra slaptažodžio, suporuotų modelių IP: 192.168.88.2/192.168.88.3 slaptažodį rasite ant lipduko;
 - Prijungę sukonfigūruokite įrenginį, taigi jis turi aktyvų interneto ryšį https://mt.lv/configuration-lt;
 - Spustelėkite "Check for updates" mygtuką ir atnaujinkite RouterOS į naujausią versiją;
-- Norint rankiniu būdu atnaujinti įrenginį, apsilankykite produkto puslapyje adresu [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products), kad rastumėte savo produktą. Reikalingi paketai prieinami "Support&Downloads" meniu;
-- Įkraukite parsisiųstus paketus į Winbox "Files" meniu ir paleiskite įrenginį iš naujo;
+- Norėdami rankiniu būdu atnaujinti įrenginį, eikite į mikrotik.com, pasirinkite savo modelį ir raskite reikalingus paketus skiltyje "Downloads";
+- Įkraukite atsisiųstus paketus į WebFig arba WinBox "Files" meniu ir paleiskite prietaisą iš naujo;
 - Atnaujindami RouterOS programinę įrangą iki naujausios versijos, galite užtikrinti optimalų našumą, stabilumą ir saugumo atnaujinimus;
 - Vėl prisijunkite ir pasirinkite savo regioną belaidžio Wireless meniu, skirtuke W60G, kad pritaikytumėte šalies reguliavimo parametrus;
 - Atskiriems modeliams nustatykite maršrutizatoriaus slaptažodį „QuickSet“ meniu dešinėje ir pakartokite jį, jis bus naudojamas d norint prisijungti kitą kartą.
@@ -840,15 +861,16 @@ Gamintojas: Mikrotikls SIA, Unijas 2, Ryga, Latvija, LV1039.
 :::warning
 Šīs ierīces programmatūra ir jāatjaunina uz RouterOS v7.10 stabilo vai jaunāku versiju, lai nodrošinātu atbilstību vietējās varas noteikumiem.
 Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot darbību likumīgos frekvences kanālos, jaudas izvadi, kabeļu prasības un dinamiskās frekvences izvēles (DFS) prasības. Visām MikroTik radio ierīcēm jābūt uzstādītām atbilstoši instrukcijai.
-Šī īsā rokasgrāmata paredzēta modeļiem: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
 :::
 
+Šī īsā rokasgrāmata paredzēta modeļiem: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
+
 *Šī ir bezvadu tīkla ierīce. Produkta modeļa nosaukumu varat atrast uz produkta iepakojuma (ID).*
-*Lūdzu, apmeklējiet lietotāja rokasgrāmatas lapu [[https://mt.lv/um-lv](https://mt.lv/um-lv)](https://mt.lv/um-lv), lai iegūtu pilnīgu un atjauninātu lietotāja rokasgrāmatu. Vai arī skenējiet QR kodu ar savu mobilo tālruni.*
-*Tehniskās specifikācijas, brošūras un vairāk informācijas par produktiem vietnē [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Lūdzu, apmeklējiet lietotāja rokasgrāmatas lapu [https://mt.lv/um-lv](https://mt.lv/um-lv), lai iegūtu pilnīgu un atjauninātu lietotāja rokasgrāmatu. Vai arī skenējiet QR kodu ar savu mobilo tālruni.*
+*Tehniskās specifikācijas, brošūras un vairāk informācijas par produktiem vietnē [https://mikrotik.com/products](https://mikrotik.com/products)*
 *Vissvarīgākās šī produkta tehniskās specifikācijas ir atrodamas šīs rokasgrāmatas pēdējā lappusē.*
-*Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [[https://mt.lv/help-lv](https://mt.lv/help-lv)](https://mt.lv/help-lv)*
-*Ja jums nepieciešama palīdzība ar konfigurēšanu, lūdzu, konsultējieties vietnē [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv)*
+*Ja jums nepieciešama palīdzība ar konfigurēšanu, lūdzu, konsultējieties vietnē [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-18-11.badge-98.png)
 
@@ -859,12 +881,12 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 - Pievienojiet Ethernet kabeli portam, aizveriet vāku un cieši pieskrūvējiet pulksteņrādītāja virzienā, lai nodrošinātu ūdens aizsardzību;
 - Pievienojiet PoE inžektoru datoram;
 - Pievienojiet strāvas adapteri PoE inžektoram;
-- Lejupielādējiet WinBox konfigurācijas rīku [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- Izveidojiet savienojumu, izmantojot mobilās lietotnes. Kā alternatīvu varat izmantot WebFig pārlūkprogrammā vai konfigurācijas rīku "WinBox" vietnē [https://mt.lv/winbox](https://mt.lv/winbox); **vairāki konfigurēšanas veidi ir pieejami piekļūstamības nodrošināšanai;**
 - Noklusējuma IP: 192.168.88.1, lietotājvārds: *admin* un parole nav uzstādīta, modeļi, kuri tirgojās pāros IP: 192.168.88.2/192.168.88.3, lūdzu, meklējiet paroli uz uzlīmes;
 - Pēc savienojuma konfigurējiet ierīci, lai tai būtu aktīvs Interneta savienojums https://mt.lv/configuration-lv;
 - Noklikšķiniet uz pogas "Check for updates" un atjaunojiet RouterOS līdz jaunākajai versijai;
-- Manuālai ierīces atjaunināšanai apmeklējiet produktu lapu vietnē [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products), lai atrastu savu produktu. Nepieciešamie pakotnes ir pieejamas sadaļā "Support&Downloads";
-- Ielādējiet lejupielādētās pakotnes Winbox "Files" izvēlnē un restartējiet ierīci;
+- Lai manuāli atjauninātu ierīci, apmeklējiet mikrotik.com, izvēlieties savu modeli un atrodiet nepieciešamās pakotnes sadaļā "Downloads";
+- Augšupielādējiet lejupielādētās pakotnes uz WebFig vai WinBox sadaļu "Files" un pārstartējiet ierīci;
 - Jauninot RouterOS programmatūru uz jaunāko versiju, jūs varat nodrošināt optimālu veiktspēju, stabilitāti un drošības atjauninājumus;
 - Pievienojieties vēlreiz un izvēlnē Wireless, cilnē W60G, atlasiet savu reģionu, lai lietotu valsts regulēšanas iestatījumus;
 - *nRAY 60G* modeļiem iestatiet maršrutētāja paroli izvēlnē QuickSet labajā pusē un atkārtojiet to, tā tiks izmantota, lai pieteiktos nākamreiz.
@@ -890,12 +912,14 @@ Dan l-apparat jeħtieġ li jiġi aġġornat għal RouterOS v7.10 jew l-aħħar v
 Hija r-responsabbiltà tal-utenti finali li jsegwu r-regolamenti lokali tal-pajjiż, inkluż operazzjoni fi ħdan kanali tal-frekwenza legali, qawwa tal-ħruġ, rekwiżiti tal-kejbils u rekwiżiti tal-Għażla tal-Frekwenza Dinamika (DFS). L-apparati kollha tar-radju MikroTik għandhom jiġu installati skond l-istruzzjonijiet.
 :::
 
+Din is-serje "nRAY" Gwida Quick tkopri mudelli: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
+
 *Dan huwa Apparat tan-Netwerk Wireless. Tista 'ssib l-isem tal-mudell tal-prodott fuq it-tikketta tal-każ (ID).*
-*Jekk jogħġbok żur il-paġna manwal tal-utent fuq [[https://mt.lv/um-mt](https://mt.lv/um-mt)](https://mt.lv/um-mt) għall-manwal aġġornat tal-utent. Jew skennja l-kodiċi QR bit-telefon ċellulari tiegħek.*
+*Jekk jogħġbok żur il-paġna manwal tal-utent fuq [https://mt.lv/um-mt](https://mt.lv/um-mt) għall-manwal aġġornat tal-utent. Jew skennja l-kodiċi QR bit-telefon ċellulari tiegħek.*
 *L-iktar speċifikazzjonijiet tekniċi importanti għal dan il-prodott jistgħu jinstabu fl-aħħar paġna ta 'din il-Gwida ta' Ħeffa.*
-*Speċifikazzjonijiet tekniċi, fuljetti u aktar tagħrif dwar il-prodotti fuq [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [[https://mt.lv/help-mt](https://mt.lv/help-mt)](https://mt.lv/help-mt)*
-*Jekk għandek bżonn għajnuna fil-konfigurazzjoni, jekk jogħġbok tfittex konsulent [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Speċifikazzjonijiet tekniċi, fuljetti u aktar tagħrif dwar il-prodotti fuq [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)*
+*Jekk għandek bżonn għajnuna fil-konfigurazzjoni, jekk jogħġbok tfittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-20-59.badge-98.png)
 
@@ -906,12 +930,12 @@ Hija r-responsabbiltà tal-utenti finali li jsegwu r-regolamenti lokali tal-pajj
 - Ipplaggja fil-port Ethernet u kamin sewwa mal-arloġġ, biex tiżgura l-protezzjoni tal-ilma;
 - Qabbad l-injettur PoE fil-kompjuter;
 - Qabbad l-adapter tal-qawwa mal-injettur PoE;
-- Niżżel l-għodda ta 'konfigurazzjoni WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- Ewlenija bl-użu ta 'applikazzjoni mobbli. Bħala alternattiva, uża l-WebFig f'browser jew l-għodda ta' konfigurazzjoni "WinBox" fuq [https://mt.lv/winbox](https://mt.lv/winbox); **metodi multipli ta’ konfigurazzjoni huma disponibbli biex tiġi żgurata l-aċċessibbiltà;**
 - IP Default: 192.168.88.1, isem tal-utent: *admin* u m'hemm l-ebda password, għall-mudelli paired IP: 192.168.88.2/192.168.88.3, jekk jogħġbok sib il-password fuq l-istiker;
 - Ladarba jkun ikkonfigurat it-tagħmir, huwa għandu konnessjoni tal-internet attiva https://mt.lv/configuration-mt;
 - Ikklikkja fuq il-buttuna "Check for updates" u aġġorna l-RouterOS għall-aħħar verżjoni;
-- Għal aġġornament manwali tal-apparat, żur il-paġna tal-prodotti fuq [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) biex issib il-prodott tiegħek. Il-pakketti meħtieġa huma aċċessibbli taħt il-meni "Support&Downloads";
-- Ipposta l-pakketti li jużaw lura fil-meni "Files" tal-Winbox u reboot l-apparat;
+- Għal aġġornament manwali tal-apparat, żur mikrotik.com, agħżel il-mudell tiegħek u sib il-pakketti meħtieġa fis-sezzjoni "Downloads";
+- Żid id-pakketti li dawn tniżżel fil-meni "Files" ta 'WebFig jew WinBox u rirreboot l-apparat;
 - Billi taġġorna l-softwer tal-RouterOS għall-aħħar verżjoni, tista 'tissikura prestazzjoni, stabbiltà u aġġornamenti ta' sikurezza ottimali;
 - Qabbad mill-ġdid u agħżel ir-Reġjun tiegħek fil-menu Wireless, tab W60G, biex tapplika l-issettjar tar-regolamentazzjoni tal-pajjiż;
 - Għal mudelli singoli, waqqaf il-password tar-router tiegħek fil-menu QuickSet, fuq il-lemin u rrepetiha, se tuża d biex tidħol il-ħin li jmiss.
@@ -937,12 +961,14 @@ Dit apparaat moet worden geüpgraded naar RouterOS v7.10 of de nieuwste stabiele
 Het is de verantwoordelijkheid van de eindgebruiker om de lokale landelijke voorschriften te volgen, waaronder de werking binnen de wettelijke frequentiekanalen, uitgangsvermogen, bekabelingsvereisten en vereisten voor dynamische frequentiekeuze (DFS). Alle MikroTik-radioapparaten moeten volgens de instructies worden geïnstalleerd.
 :::
 
+Deze "nRAY" serie snelgidsen behandelt modellen: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
+
 *Dit is een draadloos netwerkapparaat. U kunt de naam van het productmodel vinden op het etiket van de behuizing (ID).*
-*Ga naar de gebruikerspagina op [[https://mt.lv/um-nl](https://mt.lv/um-nl)](https://mt.lv/um-nl) voor de volledige bijgewerkte gebruikershandleiding. Of scan de QR-code met uw mobiele telefoon.*
+*Ga naar de gebruikerspagina op [https://mt.lv/um-nl](https://mt.lv/um-nl) voor de volledige bijgewerkte gebruikershandleiding. Of scan de QR-code met uw mobiele telefoon.*
 *De belangrijkste technische specificaties voor dit product vindt u op de laatste pagina van deze Quick Guide.*
-*Technische specificaties, brochures en meer informatie over producten op [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [[https://mt.lv/help-nl](https://mt.lv/help-nl)](https://mt.lv/help-nl)*
-*Als je hulp nodig hebt bij het configureren, zoek dan een consultant [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Technische specificaties, brochures en meer informatie over producten op [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl)*
+*Als je hulp nodig hebt bij het configureren, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-22-25.badge-98.png)
 
@@ -953,12 +979,12 @@ Het is de verantwoordelijkheid van de eindgebruiker om de lokale landelijke voor
 - Sluit hem aan op de Ethernet-poort en draai hem rechtsom vast om waterbescherming te garanderen;
 - Sluit de PoE-injector aan op de computer;
 - Sluit de voedingsadapter aan op de PoE-injector;
-- Configuratietool WinBox downloaden [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- Maak verbinding met behulp van een mobiele applicatie. Als alternatief kunt u WebFig gebruiken in een webbrowser of het configuratiehulpmiddel "WinBox" op [https://mt.lv/winbox](https://mt.lv/winbox); **er zijn meerdere configuratiemethoden beschikbaar om toegankelijkheid te waarborgen;**
 - Standaard IP: 192.168.88.1, gebruikersnaam: *admin* en er is geen wachtwoord, voor de gekoppelde modellen IP: 192.168.88.2/192.168.88.3 vindt u het wachtwoord op de sticker;
 - Eenmaal verbonden, configureert u het apparaat, zodat het een actieve internetverbinding heeft https://mt.lv/configuration-nl;
 - Klik op de knop "Check for updates" en update RouterOS naar de nieuwste versie;
-- Voor een handmatige update van het apparaat, bezoek de productpagina op [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) om uw product te vinden. De benodigde pakketten zijn toegankelijk onder het menu "Support&Downloads";
-- Upload gedownloade pakketten naar het Winbox "Files" menu en herstart het apparaat;
+- Voor een handmatige update van het apparaat, ga naar mikrotik.com, selecteer uw model en vind de benodigde pakketten in de sectie "Downloads";
+- Upload gedownloade pakketten naar het WebFig- of WinBox-"Files"-menu en herstart het apparaat;
 - Door uw RouterOS-software bij te werken naar de nieuwste versie, kunt u optimale prestaties, stabiliteit en beveiligingsupdates garanderen;
 - Maak opnieuw verbinding en selecteer uw regio in het menu Wireless, tabblad W60G, om de regelgevingsinstellingen van het land toe te passen;
 - Stel voor enkele modellen uw routerwachtwoord in het QuickSet-menu in aan de rechterkant en herhaal het, het wordt gebruikt om de volgende keer in te loggen.
@@ -982,15 +1008,16 @@ Fabrikant: Mikrotikls SIA, Unijas 2, Riga, Letland, LV1039.
 :::warning
 To urządzenie musi zostać zaktualizowane do wersji RouterOS v7.10 lub najnowszej stabilnej wersji, aby zapewnić zgodność z lokalnymi przepisami!
 Użytkownicy końcowi są zobowiązani do przestrzegania lokalnych przepisów krajowych, w tym działania w ramach legalnych kanałów częstotliwości, mocy wyjściowej, wymagań dotyczących okablowania i wymagań dynamicznego wyboru częstotliwości (DFS). Wszystkie urządzenia radiowe MikroTik należy zainstalować zgodnie z instrukcjami.
-Niniejsza skrócona instrukcja „nRAY” obejmuje modele: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
 :::
 
+Niniejsza skrócona instrukcja „nRAY” obejmuje modele: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
+
 *To jest urządzenie sieci bezprzewodowej. Nazwę modelu produktu można znaleźć na etykiecie skrzynki (ID).*
-*Odwiedź stronę instrukcji użytkownika na [[https://mt.lv/um-pl](https://mt.lv/um-pl)](https://mt.lv/um-pl), aby uzyskać pełną aktualną instrukcję obsługi. Lub zeskanuj kod QR za pomocą telefonu komórkowego.*
+*Odwiedź stronę instrukcji użytkownika na [https://mt.lv/um-pl](https://mt.lv/um-pl), aby uzyskać pełną aktualną instrukcję obsługi. Lub zeskanuj kod QR za pomocą telefonu komórkowego.*
 *Najważniejsze dane techniczne tego produktu można znaleźć na ostatniej stronie tego skróconego przewodnika.*
-*Dane techniczne, broszury i więcej informacji o produktach na stronie [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [[https://mt.lv/help-pl](https://mt.lv/help-pl)](https://mt.lv/help-pl)*
-*Jeśli potrzebujesz pomocy w konfiguracji, poszukaj konsultanta [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Dane techniczne, broszury i więcej informacji o produktach na stronie [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)*
+*Jeśli potrzebujesz pomocy w konfiguracji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-39-6.badge-98.png)
 
@@ -1001,12 +1028,12 @@ Niniejsza skrócona instrukcja „nRAY” obejmuje modele: nRAYG-60ad (nRAY 60G)
 - Podłącz do portu Ethernet i dokręć mocno zgodnie z ruchem wskazówek zegara, aby zapewnić ochronę przed wodą;
 - Podłącz wtryskiwacz PoE do komputera;
 - Podłącz zasilacz do wtryskiwacza PoE;
-- Pobierz narzędzie do konfiguracji WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- Utwórz połączenie za pomocą aplikacji mobilnej. Alternatywnie użyj WebFig w przeglądarce internetowej lub narzędzia konfiguracyjnego "WinBox" pod adresem [https://mt.lv/winbox](https://mt.lv/winbox); **dostępnych jest wiele metod konfiguracji w celu zapewnienia dostępności;**
 - Domyślny adres IP: 192.168.88.1, nazwa użytkownika: *admin* i nie ma hasła, w przypadku sparowanych modeli IP: 192.168.88.2/192.168.88.3 hasło należy znaleźć na naklejce;
 - Po podłączeniu skonfiguruj urządzenie, aby miało aktywne połączenie z Internetem https://mt.lv/configuration-pl;
 - Kliknij przycisk "Check for updates" i zaktualizuj RouterOS do najnowszej wersji;
-- W przypadku ręcznej aktualizacji urządzenia, odwiedź stronę produktów na [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products), aby znaleźć swój produkt. Wymagane pakiety są dostępne w menu "Support&Downloads";
-- Wgraj pobrane pakiety do menu "Files" w Winbox i zrestartuj urządzenie;
+- Aby ręcznie zaktualizować urządzenie, odwiedź mikrotik.com, wybierz swój model i znajdź wymagane pakiety w sekcji "Downloads";
+- Wgraj pobrane pakiety do menu "Files" w WebFig lub WinBox i zrestartuj urządzenie;
 - Aktualizując oprogramowanie RouterOS do najnowszej wersji, zapewnisz optymalną wydajność, stabilność i aktualizacje zabezpieczeń;
 - Połącz się ponownie i wybierz swój region w menu Wireless na karcie W60G, aby zastosować ustawienia przepisów krajowych;
 - W przypadku pojedynczych modeli ustaw hasło routera w menu QuickSet po prawej stronie i powtórz je, będzie ono używane do zalogowania się następnym razem.
@@ -1030,15 +1057,16 @@ Producent: Mikrotikls SIA, Unijas 2, Riga, Łotwa, LV1039.
 :::warning
 Este dispositivo precisa ser atualizado para o RouterOS v7.10 ou a versão estável mais recente, para garantir a conformidade com os regulamentos das autoridades locais!
 É responsabilidade do usuário final seguir as regulamentações locais do país, incluindo a operação dentro dos canais legais de frequência, potência de saída, requisitos de cabeamento e requisitos de Seleção Dinâmica de Frequência (DFS). Todos os dispositivos de rádio MikroTik devem ser instalados de acordo com as instruções.
-Este guia rápido da série "nRAY" abrange os modelos: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
 :::
 
+Este guia rápido da série "nRAY" abrange os modelos: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
+
 *Este é o dispositivo de rede sem fio. Você pode encontrar o nome do modelo do produto no rótulo da caixa (ID).*
-*Visite a página do manual do usuário em [[https://mt.lv/um-pt](https://mt.lv/um-pt)](https://mt.lv/um-pt) para obter o manual do usuário completo e atualizado. Ou digitalize o código QR com seu telefone celular.*
+*Visite a página do manual do usuário em [https://mt.lv/um-pt](https://mt.lv/um-pt) para obter o manual do usuário completo e atualizado. Ou digitalize o código QR com seu telefone celular.*
 *As especificações técnicas mais importantes para este produto podem ser encontradas na última página deste Guia Rápido.*
-*Especificações técnicas, brochuras e mais informações sobre produtos em [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [[https://mt.lv/help-pt](https://mt.lv/help-pt)](https://mt.lv/help-pt)*
-*Se precisar de ajuda com a configuração, procure um consultor [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Especificações técnicas, brochuras e mais informações sobre produtos em [https://mikrotik.com/products](https://mikrotik.com/products)*
+*O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)*
+*Se precisar de ajuda com a configuração, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-40-42.badge-98.png)
 
@@ -1049,12 +1077,12 @@ Este guia rápido da série "nRAY" abrange os modelos: nRAYG-60ad (nRAY 60G), nR
 - Conecte na porta Ethernet e aperte firmemente no sentido horário, para garantir a proteção da água;
 - Conecte o injetor PoE ao computador;
 - Conecte o adaptador de energia ao injetor PoE;
-- Faça o download da ferramenta de configuração WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- Estabelecer uma conexão usando um aplicativo móvel. Alternativamente, use o WebFig em um navegador da web ou a ferramenta de configuração "WinBox" em [https://mt.lv/winbox](https://mt.lv/winbox); **estão disponíveis vários métodos de configuração para garantir a acessibilidade;**
 - IP padrão: 192.168.88.1, nome de usuário: *admin* e não há senha; para os modelos emparelhados IP: 192.168.88.2/192.168.88.3, localize a senha no adesivo;
 - Uma vez conectado, configure o dispositivo, para que ele tenha uma conexão ativa com a Internet https://mt.lv/configuration-pt;
 - Clique no botão "Check for updates" e atualize o RouterOS para a versão mais recente;
-- Para uma atualização manual do dispositivo, visite a página de produtos em [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) para encontrar seu produto. Os pacotes necessários estão acessíveis no menu "Support&Downloads";
-- Faça o upload dos pacotes baixados no menu "Files" do Winbox e reinicie o dispositivo;
+- Para atualizar manualmente o dispositivo, visite mikrotik.com, selecione o seu modelo e localize os pacotes necessários na seção "Downloads";
+- Carregue os pacotes baixados no menu "Files" do WebFig ou WinBox e reinicie o dispositivo;
 - Ao atualizar o software do RouterOS para a versão mais recente, você pode garantir desempenho, estabilidade e atualizações de segurança ideais;
 - Conecte-se novamente e selecione sua região no menu Wireless, guia W60G, para aplicar as configurações de regulamentação do país;
 - Para modelos individuais, configure a senha do roteador no menu QuickSet, à direita e repita, ela será usada para fazer o login na próxima vez.
@@ -1078,15 +1106,16 @@ Fabricante: Mikrotikls SIA, Unijas 2, Riga, Letônia, LV1039.
 :::warning
 Acest dispozitiv trebuie actualizat la RouterOS v7.10 sau la cea mai recentă versiune stabilă, pentru a asigura respectarea reglementărilor autorității locale!
 Este responsabilitatea utilizatorilor finali să urmeze reglementările locale ale țării, inclusiv operarea în cadrul canalelor de frecvență legale, puterea de ieșire, cerințele de cablare și cerințele de selecție a frecvenței dinamice (DFS). Toate dispozitivele radio MikroTik trebuie instalate conform instrucțiunilor.
-Acest ghid rapid seria „nRAY” acoperă modele: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
 :::
 
+Acest ghid rapid seria „nRAY” acoperă modele: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
+
 *Acesta este dispozitivul de rețea wireless. Puteți găsi numele modelului produsului pe eticheta carcasei (ID).*
-*Vă rugăm să vizitați pagina manualului utilizatorului de pe [[https://mt.lv/um-ro](https://mt.lv/um-ro)](https://mt.lv/um-ro) pentru manualul complet actualizat. Sau scanează codul QR cu telefonul tău mobil.*
+*Vă rugăm să vizitați pagina manualului utilizatorului de pe [https://mt.lv/um-ro](https://mt.lv/um-ro) pentru manualul complet actualizat. Sau scanează codul QR cu telefonul tău mobil.*
 *Cele mai importante specificații tehnice pentru acest produs pot fi găsite pe ultima pagină a acestui Ghid rapid.*
-*Specificații tehnice, broșuri și mai multe informații despre produse la [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [[https://mt.lv/help-ro](https://mt.lv/help-ro)](https://mt.lv/help-ro)*
-*Dacă aveți nevoie de ajutor pentru configurare, vă rugăm să căutați un consultant [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Specificații tehnice, broșuri și mai multe informații despre produse la [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro)*
+*Dacă aveți nevoie de ajutor pentru configurare, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-42-33.badge-96.png)
 
@@ -1097,12 +1126,12 @@ Acest ghid rapid seria „nRAY” acoperă modele: nRAYG-60ad (nRAY 60G), nRAYG-
 - Introduceți în portul Ethernet și înșurubați strâns în sens orar, pentru a asigura protecția apei;
 - Conectați injectorul PoE la computer;
 - Conectați adaptorul de alimentare la injectorul PoE;
-- Descărcați instrumentul de configurare WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- Stabiliți o conexiune folosind o aplicație mobilă. Alternativ, utilizați WebFig într-un browser web sau instrumentul de configurare "WinBox" la [https://mt.lv/winbox](https://mt.lv/winbox); **sunt disponibile mai multe metode de configurare pentru a asigura accesibilitatea;**
 - IP implicit: 192.168.88.1, nume utilizator: *admin* și nu există nicio parolă, pentru modelele împerecheate IP: 192.168.88.2/192.168.88.3, vă rugăm să găsiți parola pe autocolant;
 - Odată conectat configurați dispozitivul, deci are o conexiune la Internet activă https://mt.lv/configuration-ro;
 - Faceți clic pe butonul "Check for updates" și actualizați RouterOS la cea mai recentă versiune;
-- Pentru o actualizare manuală a dispozitivului, vizitați pagina de produse la [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) pentru a găsi produsul dvs. Pachetele necesare sunt accesibile în meniul "Support&Downloads";
-- Încărcați pachetele descărcate în meniul "Files" din Winbox și reporniți dispozitivul;
+- Pentru actualizarea manuală a dispozitivului, accesați mikrotik.com, selectați modelul dvs. și găsiți pachetele necesare în secțiunea "Downloads";
+- Încărcați pachetele descărcate în meniul "Files" al WebFig sau WinBox și reporniți dispozitivul;
 - Prin actualizarea software-ului RouterOS la cea mai recentă versiune, puteți asigura performanțe, stabilitate și actualizări de securitate optime;
 - Conectați-vă din nou și selectați Regiunea în meniul Wireless, fila W60G, pentru a aplica setările de reglementare a țării;
 - Pentru modele individuale, setați parola routerului în meniul QuickSet, în dreapta și repetați-l, va fi folosit d pentru a vă autentifica data viitoare.
@@ -1126,15 +1155,16 @@ Producător: Mikrotikls SIA, Unijas 2, Riga, Letonia, LV1039.
 :::warning
 Toto zariadenie musí byť aktualizované na RouterOS v7.10 alebo na najnovšiu stabilnú verziu, aby sa zabezpečilo dodržiavanie predpisov miestnych úradov!
 Je na konečných používateľoch, aby dodržiavali miestne predpisy, vrátane prevádzky v rámci legálnych frekvenčných kanálov, výstupného výkonu, požiadaviek na kabeláž a požiadaviek na dynamický výber frekvencie (DFS). Všetky rádiové zariadenia MikroTik musia byť nainštalované podľa pokynov.
-Táto stručná príručka „nRAY“ pokrýva modely: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
 :::
 
+Táto stručná príručka „nRAY“ pokrýva modely: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
+
 *Toto je bezdrôtové sieťové zariadenie. Názov modelu produktu nájdete na štítku prípadu (ID).*
-*Úplnú aktualizovanú používateľskú príručku nájdete na stránke používateľskej príručky na adrese [[https://mt.lv/um-sk](https://mt.lv/um-sk)](https://mt.lv/um-sk). Alebo naskenujte QR kód pomocou mobilného telefónu.*
+*Úplnú aktualizovanú používateľskú príručku nájdete na stránke používateľskej príručky na adrese [https://mt.lv/um-sk](https://mt.lv/um-sk). Alebo naskenujte QR kód pomocou mobilného telefónu.*
 *Najdôležitejšie technické špecifikácie tohto produktu nájdete na poslednej strane tohto stručného sprievodcu.*
-*Technické špecifikácie, brožúry a ďalšie informácie o produktoch nájdete na adrese [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [[https://mt.lv/help-sk](https://mt.lv/help-sk)](https://mt.lv/help-sk)*
-*Ak potrebujete pomoc s konfiguráciou, vyhľadajte konzultanta [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Technické špecifikácie, brožúry a ďalšie informácie o produktoch nájdete na adrese [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk)*
+*Ak potrebujete pomoc s konfiguráciou, vyhľadajte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-44-55.badge-98.png)
 
@@ -1145,12 +1175,12 @@ Táto stručná príručka „nRAY“ pokrýva modely: nRAYG-60ad (nRAY 60G), nR
 - Zapojte do ethernetového portu a pevne priskrutkujte v smere hodinových ručičiek, aby ste zaistili ochranu vody;
 - Pripojte injektor PoE k počítaču;
 - Pripojte napájací adaptér k injektoru PoE;
-- Stiahnite si konfiguračný nástroj WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- Vytvorte pripojenie pomocou mobilnej aplikácie. Alternatívne použite WebFig v webovom prehliadači alebo nástroj na konfiguráciu "WinBox" na adrese [https://mt.lv/winbox](https://mt.lv/winbox); **na zabezpečenie prístupnosti sú k dispozícii viaceré metódy konfigurácie;**
 - Predvolená IP: 192.168.88.1, meno používateľa: *admin* a neexistuje žiadne heslo, pre spárované modely IP: 192.168.88.2/192.168.88.3, nájdete heslo na nálepke;
 - Po pripojení nakonfigurujte zariadenie tak, aby malo aktívne internetové pripojenie https://mt.lv/configuration-sk;
 - Kliknite na tlačidlo "Check for updates" a aktualizujte RouterOS na najnovšiu verziu;
-- Pre manuálnu aktualizáciu zariadenia navštívte stránku produktov na [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products), aby ste našli váš produkt. Potrebné balíky sú dostupné v menu "Support&Downloads";
-- Nahrajte stiahnuté balíky do menu "Files" v Winbox a reštartujte zariadenie;
+- Na manuálnu aktualizáciu zariadenia navštívte mikrotik.com, vyberte svoj model a nájdite požadované balíčky v sekcii "Downloads";
+- Nahrajte stiahnuté balíky do menu "Files" v aplikácii WebFig alebo WinBox a reštartujte zariadenie;
 - Aktualizáciou softvéru RouterOS na najnovšiu verziu môžete zabezpečiť optimálny výkon, stabilitu a aktualizácie zabezpečenia;
 - Znovu sa pripojte a vyberte svoj región v ponuke Wireless pripojenie, karta W60G, aby ste použili nastavenia regulácie krajiny;
 - V prípade jednotlivých modelov nastavte heslo smerovača v ponuke QuickSet napravo a opakujte ho. Pri ďalšom prihlásení sa použije písmeno d.
@@ -1174,15 +1204,16 @@ Výrobca: Mikrotikls SIA, Unijas 2, Riga, Lotyšsko, LV1039.
 :::warning
 To napravo je treba nadgraditi na RouterOS v7.10 ali najnovejšo stabilno različico, da se zagotovi skladnost z lokalnimi predpisi!
 Končni uporabniki so odgovorni za upoštevanje lokalnih predpisov, vključno z delovanjem v zakonitih frekvenčnih kanalih, izhodno močjo, zahtevami za kabliranje in zahtevami dinamičnega izbiranja frekvenc (DFS). Vse radijske naprave MikroTik morajo biti nameščene v skladu z navodili.
-Ta hitri vodnik serije "nRAY" zajema modele: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
 :::
 
+Ta hitri vodnik serije "nRAY" zajema modele: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
+
 *To je brezžična omrežna naprava. Ime modela izdelka najdete na nalepki (ID).*
-*Za popoln posodobitev uporabniškega priročnika obiščite stran z navodili na strani [[https://mt.lv/um-sl](https://mt.lv/um-sl)](https://mt.lv/um-sl). Ali pa skenirajte QR kodo s svojim mobilnim telefonom.*
+*Za popoln posodobitev uporabniškega priročnika obiščite stran z navodili na strani [https://mt.lv/um-sl](https://mt.lv/um-sl). Ali pa skenirajte QR kodo s svojim mobilnim telefonom.*
 *Najpomembnejše tehnične specifikacije za ta izdelek najdete na zadnji strani tega Hitrega vodnika.*
-*Tehnične specifikacije, brošure in več informacij o izdelkih na [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [[https://mt.lv/help-sl](https://mt.lv/help-sl)](https://mt.lv/help-sl)*
-*Če potrebujete pomoč pri konfiguraciji, poiščite svetovalca [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Tehnične specifikacije, brošure in več informacij o izdelkih na [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)*
+*Če potrebujete pomoč pri konfiguraciji, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-46-47.badge-98.png)
 
@@ -1193,12 +1224,12 @@ Ta hitri vodnik serije "nRAY" zajema modele: nRAYG-60ad (nRAY 60G), nRAYG-60adpa
 - Priključite v vrata Ethernet in tesno privijte v smeri urinega kazalca, da zagotovite zaščito pred vodo;
 - PoE priključite injektor v računalnik;
 - Napajalnik priključite na PoE injektor;
-- Prenesite orodje za konfiguracijo WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- Ustvarite povezavo z uporabo mobilne aplikacije. Kot alternativo uporabite WebFig v spletnem brskalniku ali orodje za konfiguracijo "WinBox" na [https://mt.lv/winbox](https://mt.lv/winbox); **na voljo je več metod konfiguracije za zagotovitev dostopnosti;**
 - Privzeti IP: 192.168.88.1, uporabniško ime: *admin* in ni gesla, za seznanjene modele IP: 192.168.88.2/192.168.88.3, poiščite geslo na nalepki;
 - Ko je povezava konfigurirana, tako da ima aktivno internetno povezavo https://mt.lv/configuration-sl;
 - Kliknite na gumb "Check for updates" in posodobite RouterOS na najnovejšo različico;
-- Za ročno posodobitev naprave obiščite stran izdelkov na [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products), da najdete svoj izdelek. Potrebni paketi so dostopni v meniju "Support&Downloads";
-- Naložite prenesene pakete v meni "Files" v Winboxu in znova zaženite napravo;
+- Za ročno posodobitev naprave obiščite mikrotik.com, izberite svoj model in poiščite potrebne pakete v razdelku "Downloads";
+- Naložite prenesene pakete v meni "Files" v aplikaciji WebFig ali WinBox in znova zaženite napravo;
 - Z nadgradnjo programske opreme RouterOS na najnovejšo različico zagotovite optimalne zmogljivosti, stabilnost in varnostne posodobitve;
 - Ponovno se povežite in izberite območje v meniju Wireless, zavihek W60G, da uporabite nastavitve za državno ureditev;
 - Za enojne modele nastavite geslo usmerjevalnika v meniju QuickSet na desni in ga ponovite, naslednjič bo uporabljen d za prijavo.
@@ -1224,12 +1255,14 @@ Den här enheten måste uppgraderas till RouterOS v7.10 eller den senaste stabil
 Det är slutanvändarnas ansvar att följa lokala landsregler, inklusive drift inom lagliga frekvenskanaler, utgångseffekt, kablingskrav och DFS-krav (Dynamic Frequency Selection). Alla MikroTik-radioenheter måste installeras enligt instruktionerna.
 :::
 
+Den här "nRAY"-snabbguideserien täcker modellerna: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
+
 *Det här är trådlöst nätverksenhet. Du hittar produktmodellnamnet på etiketten (ID).*
-*Besök användarmanualsidan på [[https://mt.lv/um-sv](https://mt.lv/um-sv)](https://mt.lv/um-sv) för en fullständig uppdaterad användarmanual. Eller skanna QR-koden med din mobiltelefon.*
+*Besök användarmanualsidan på [https://mt.lv/um-sv](https://mt.lv/um-sv) för en fullständig uppdaterad användarmanual. Eller skanna QR-koden med din mobiltelefon.*
 *De viktigaste tekniska specifikationerna för denna produkt finns på den sista sidan i denna snabbguide.*
-*Tekniska specifikationer, broschyrer och mer information om produkter på [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [[https://mt.lv/help-sv](https://mt.lv/help-sv)](https://mt.lv/help-sv)*
-*Om du behöver hjälp med konfiguration, vänligen kontakta en konsult [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Tekniska specifikationer, broschyrer och mer information om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)*
+*Om du behöver hjälp med konfiguration, vänligen kontakta en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-47-44.badge-98.png)
 
@@ -1240,12 +1273,12 @@ Det är slutanvändarnas ansvar att följa lokala landsregler, inklusive drift i
 - Anslut Ethernet-porten och skruva medurs medurs för att säkerställa vattenskydd;
 - Anslut PoE-injektorn till datorn;
 - Anslut nätadaptern till PoE-injektorn;
-- Ladda ner WinBox konfigurationsverktyg [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- Skapa en anslutning med hjälp av en mobilapplikation. Alternativt använd WebFig i en webbläsare eller konfigurationsverktyget "WinBox" på [https://mt.lv/winbox](https://mt.lv/winbox); **flera konfigurationsmetoder är tillgängliga för att säkerställa tillgänglighet;**
 - Standard IP: 192.168.88.1, användarnamn: *admin* och det finns inget lösenord, för de parade modellerna, IP: 192.168.88.2/192.168.88.3 vänligen hitta lösenordet på klistermärket;
 - När du är ansluten konfigurerar du enheten så att den har en aktiv internetanslutning https://mt.lv/configuration-sv;
 - Klicka på knappen "Check for updates" och uppdatera RouterOS till den senaste versionen;
-- För manuell uppdatering av enheten, besök produktsidan på [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) för att hitta din produkt. De nödvändiga paketen finns tillgängliga under "Support&Downloads";
-- Ladda upp nedladdade paket till Winbox "Files" -menyn och starta om enheten;
+- För manuell uppdatering av enheten, gå till mikrotik.com, välj din modell och hitta de nödvändiga paketen i avsnittet "Downloads";
+- Ladda upp nedladdade paket till WebFig eller WinBox "Files" -menyn och starta om enheten;
 - Genom att uppdatera RouterOS-programvaran till den senaste versionen kan du säkerställa optimal prestanda, stabilitet och säkerhetsuppdateringar;
 - Anslut igen och välj din region i den Wireless menyn, W60G-fliken, för att tillämpa landsregleringsinställningar;
 - För enstaka modeller, ställ in ditt routerlösenord i QuickSet-menyn till höger och upprepa det, det kommer att användas d för att logga in nästa gång.
@@ -1272,12 +1305,14 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 此“ nRAY”系列快速指南涵盖以下型号：RBCube-60ad（Cube Lite60）。
 :::
 
+本“nRAY”系列快速指南涵盖以下型号：nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
+
 *这是无线网络设备。* *您可以在包装箱标签（ID）上找到产品型号名称。*
-*请访问[[https://mt.lv/um-zh](https://mt.lv/um-zh)](https://mt.lv/um-zh) 上的用户手册页面，以获取最新的用户手册。 或使用手机扫描QR码。*
+*请访问[https://mt.lv/um-zh](https://mt.lv/um-zh) 上的用户手册页面，以获取最新的用户手册。 或使用手机扫描QR码。*
 *该产品最重要的技术规格可在本快速指南的最后一页找到。*
-*有关产品的技术规格，手册和更多信息， 请访问[[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [[https://mt.lv/help-zh](https://mt.lv/help-zh)](https://mt.lv/help-zh)*
-*如果您需要配置方面的帮助，请寻求顾问 [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*有关产品的技术规格，手册和更多信息， 请访问[https://mikrotik.com/products](https://mikrotik.com/products)*
+*可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)*
+*如果您需要配置方面的帮助，请寻求顾问 [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-49-44.badge-99.png)
 
@@ -1288,12 +1323,12 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 - 插入以太网端口并顺时针拧紧，以确保防水。
 - 将PoE注入器连接至计算机；
 - 将电源适配器连接到PoE注入器；
-- 下载WinBox配置工具[[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- 使用移动应用程序建立连接。或者，使用WebFig在Web浏览器中或在[https://mt.lv/winbox](https://mt.lv/winbox) 上的"WinBox"配置工具; **提供多种配置方法以确保可访问性；**
 - 默认IP：192.168.88.1，用户名：*admin*，没有密码，对于配对的机型 IP: 192.168.88.2/192.168.88.3，请在贴纸上找到密码；
 - 连接后，配置设备，使其具有活动的Internet连接https://mt.lv/configuration-zh
 - 单击"Check for updates"按钮并将RouterOS更新到最新版本;
-- 对于设备的手动更新，请访问[[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) 上的产品页面查找您的产品。所需的软件包可在"Support&Downloads"菜单下找到;
-- 将下载的软件包上传到Winbox的"Files"菜单并重新启动设备;
+- 要手动更新设备，请访问 mikrotik.com，选择您的型号，并在"Downloads"部分找到所需的软件包；
+- 将下载的软件包上传到WebFig或WinBox的"Files"菜单，并重新启动设备;
 - 通过将RouterOS软件更新到最新版本，您可以确保最佳性能，稳定性和安全更新;
 - 再次连接并在“Wireless”菜单的“ W60G”选项卡中选择您的“地区”以应用国家/地区法规设置；
 - 对于单个型号，请在右侧的QuickSet菜单中设置路由器密码，然后重复输入一次，下次将使用 d登录。
@@ -1319,12 +1354,14 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 Конечные пользователи несут ответственность за соблюдение местных нормативных требований, включая работу в рамках допустимых частотных каналов, выходную мощность, требования к кабельным системам и требования к динамическому выбору частоты (DFS). Все радиоустройства MikroTik должны быть установлены в соответствии с инструкциями.
 :::
 
+Эта серия кратких руководств "nRAY" охватывает модели: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
+
 *Это беспроводное сетевое устройство. Вы можете найти название модели продукта на ярлыке кейса (ID).*
-*Пожалуйста, посетите страницу руководства пользователя на [[https://mt.lv/um-ru](https://mt.lv/um-ru)](https://mt.lv/um-ru), чтобы ознакомиться с полным актуальным руководством пользователя. Или отсканируйте QR-код с помощью мобильного телефона.*
+*Пожалуйста, посетите страницу руководства пользователя на [https://mt.lv/um-ru](https://mt.lv/um-ru), чтобы ознакомиться с полным актуальным руководством пользователя. Или отсканируйте QR-код с помощью мобильного телефона.*
 *Наиболее важные технические характеристики этого продукта можно найти на последней странице этого Краткого руководства.*
-*Технические характеристики, брошюры и дополнительная информация о продуктах на [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [[https://mt.lv/help-ru](https://mt.lv/help-ru)](https://mt.lv/help-ru)*
-*Если вам нужна помощь с настройкой, обратитесь к консультанту [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Технические характеристики, брошюры и дополнительная информация о продуктах на [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)*
+*Если вам нужна помощь с настройкой, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-51-14.badge-97.png)
 
@@ -1335,12 +1372,12 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 - Подключите к порту Ethernet и плотно закрутите по часовой стрелке, чтобы обеспечить защиту от воды;
 - Подключите PoE-инжектор к компьютеру;
 - Подключите адаптер питания к PoE-инжектору;
-- Загрузите инструмент настройки WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- Установите соединение с помощью мобильного приложения. В качестве альтернативы используйте WebFig в веб-браузере или инструмент конфигурации "WinBox" доступный по адресу [https://mt.lv/winbox](https://mt.lv/winbox); **существует несколько методов настройки для обеспечения доступности;**
 - IP-адрес по умолчанию: 192.168.88.1, имя пользователя: *admin,* пароль отсутствует, для парных моделей IP: 192.168.88.2/192.168.88.3, найдите пароль на наклейке;
 - После подключения настройте устройство, чтобы у него было активное подключение к Интернету https://mt.lv/configuration-ru;
 - Нажмите кнопку "Check for updates" и обновите RouterOS до последней версии;
-- Для ручного обновления устройства посетите страницу продукта на [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products), чтобы найти свой продукт. Необходимые пакеты доступны в меню "Support&Downloads";
-- Загрузите скачанные пакеты в меню "Files" Winbox и перезагрузите устройство;
+- Для ручного обновления устройства зайдите на mikrotik.com, выберите свою модель и найдите необходимые пакеты в разделе "Downloads";
+- Загрузите скачанные пакеты в меню "Files" в WebFig или WinBox и перезагрузите устройство;
 - Обновив программное обеспечение RouterOS до последней версии, вы можете обеспечить оптимальную производительность, стабильность и обновления безопасности;
 - Подключитесь снова и выберите свой регион в меню «Wireless» на вкладке W60G, чтобы применить настройки страны;
 - Для *nRAY 60G* моделей установите пароль маршрутизатора в меню QuickSet и повторите его, он будет использоваться для входа в следующий раз.
@@ -1427,11 +1464,11 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 Цей короткий посібник серії "nRAY" охоплює моделі: nRAYG-60ad (nRAY 60G), nRAYG-60adpair (Wireless Wire nRAY).
 
 *Це пристрій бездротової мережі. Ви можете знайти назву моделі продукту на етикетці корпусу (ID).*
-*Будь ласка, відвідайте сторінку посібника користувача на [[https://mt.lv/um-ua](https://mt.lv/um-ua)](https://mt.lv/um-ua) для повної оновленої версії посібника користувача. Або скануйте QR-код за допомогою мобільного телефону.*
-*Технічні характеристики, брошури та додаткова інформація про продукцію на [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Будь ласка, відвідайте сторінку посібника користувача на [https://mt.lv/um-ua](https://mt.lv/um-ua) для повної оновленої версії посібника користувача. Або скануйте QR-код за допомогою мобільного телефону.*
+*Технічні характеристики, брошури та додаткова інформація про продукцію на [https://mikrotik.com/products](https://mikrotik.com/products)*
 *Найважливіші технічні характеристики цього виробу можна знайти на останній сторінці цього короткого посібника.*
-*Посібник з налаштування програмного забезпечення вашою мовою з додатковою інформацією можна знайти за посиланням [[https://mt.lv/help-ua](https://mt.lv/help-ua)](https://mt.lv/help-ua)*
-*Якщо вам потрібна допомога з налаштуванням, зверніться до консультанта [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Посібник з налаштування програмного забезпечення вашою мовою з додатковою інформацією можна знайти за посиланням [https://mt.lv/help-ua](https://mt.lv/help-ua)*
+*Якщо вам потрібна допомога з налаштуванням, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image-2022-12-9_12-48-16.badge-40.png)
 
@@ -1442,12 +1479,12 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 - Підключіть його до Ethernet-порту та закрутіть за годинниковою стрілкою, щоб забезпечити захист від води;
 - Підключіть PoE-інжектор до комп'ютера;
 - Підключіть адаптер живлення до PoE-інжектора;
-- Завантажте інструмент конфігурації WinBox за посиланням [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
+- Встановіть з'єднання за допомогою мобільного додатка. Альтернативно, використовуйте WebFig у веб-браузері, або інструмент конфігурації "WinBox", доступний за адресою [https://mt.lv/winbox](https://mt.lv/winbox); **існує декілька методів налаштування для забезпечення доступності;**
 - IP-адреса за замовчуванням: 192.168.88.1, ім'я користувача: admin, і відсутній пароль. Для парних моделей IP: 192.168.88.2/192.168.88.3, знайдіть пароль на наклейці;
 - Після підключення налаштуйте пристрій для активного Інтернет-з'єднання https://mt.lv/configuration-ua;
 - Натисніть кнопку "Check for updates" і оновіть RouterOS до останньої версії;
-- Щоб оновити пристрій вручну, відвідайте сторінку продуктів за адресою [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products), щоб знайти свій продукт. Необхідні пакети доступні в меню "Support&Downloads";
-- Завантажте завантажені пакети в меню "Files" Winbox та перезапустіть пристрій;
+- Щоб оновити пристрій вручну, відвідайте сторінку продуктів за адресою mikrotik.com, виберіть свою модель і знайдіть потрібні пакети в розділі "Downloads";
+- Завантажте завантажені пакети в меню "Files" у WebFig або WinBox та перезавантажте пристрій;
 - Оновивши програмне забезпечення RouterOS до останньої версії, ви можете забезпечити оптимальну продуктивність, стабільність та оновлення безпеки;
 - Для моделей nRAY 60G налаштуйте пароль маршрутизатора в меню QuickSet та повторіть його, він буде використовуватися для входу наступного разу.
 
@@ -1514,43 +1551,52 @@ Cet équipement est conforme aux limites d'exposition aux rayonnements IC établ
 
 ## CE Declaration of Conformity
 
-| *BG* | С настоящото Mikrotīkls SIA декларира, че този тип радиосъоръжение nRAYG-60ad, nRAYG-60adpair е в съответствие с Директива nRAYG-60ad, nRAYG-60adpair 2014/53/ЕС. Цялостният текст на ЕС декларацията за съответствие може да се намери на следния интернет адрес: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
+|  |  |
 | --- | --- |
-| CS | Tímto Mikrotīkls SIA prohlašuje, že typ rádiového zařízení nRAYG-60ad, nRAYG-60adpair je v souladu se směrnicí 2014/53/EU. Úplné znění EU prohlášení o shodě je k dispozici na této internetové adrese: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| DA | Hermed erklærer Mikrotīkls SIA, at radioudstyrstypen nRAYG-60ad, nRAYG-60adpair er i overensstemmelse med direktiv 2014/53/EU. EU-overensstemmelseserklæringens fulde tekst kan findes på følgende internetadresse: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| DE | Hiermit erklärt Mikrotīkls SIA, dass der Funkanlagentyp nRAYG-60ad, nRAYG-60adpair der Richtlinie 2014/53/EU entspricht. Der vollständige Text der EU-Konformitätserklärung ist unter der folgenden Internetadresse verfügbar: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| EL | Με την παρούσα ο/η Mikrotīkls SIA, δηλώνει ότι ο ραδιοεξοπλισμός nRAYG-60ad, nRAYG-60adpair πληροί την οδηγία 2014/53/ΕΕ. Το πλήρες κείμενο της δήλωσης συμμόρφωσης ΕΕ διατίθεται στην ακόλουθη ιστοσελίδα στο διαδίκτυο: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| EN | Hereby, Mikrotīkls SIA declares that the radio equipment type nRAYG-60ad, nRAYG-60adpair is in compliance with Directive 2014/53/EU. The full text of the EU declaration of conformity is available at the following internet address: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| ES | Por la presente, Mikrotīkls SIA declara que el tipo de equipo radioeléctrico nRAYG-60ad, nRAYG-60adpair es conforme con la Directiva 2014/53/UE. El texto completo de la declaración UE de conformidad está disponible en la dirección Internet siguiente: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| ET | Käesolevaga deklareerib Mikrotīkls SIA, et käesolev raadioseadme tüüp nRAYG-60ad, nRAYG-60adpair vastab direktiivi 2014/53/EL nõuetele. ELi vastavusdeklaratsiooni täielik tekst on kättesaadav järgmisel internetiaadressil: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| FI | Mikrotīkls SIA vakuuttaa, että radiolaitetyyppi nRAYG-60ad, nRAYG-60adpair on direktiivin 2014/53/EU mukainen. EU-vaatimustenmukaisuusvakuutuksen täysimittainen teksti on saatavilla seuraavassa internetosoitteessa: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| FR | Le soussigné, Mikrotīkls SIA, déclare que l'équipement radioélectrique du type nRAYG-60ad, nRAYG-60adpair est conforme à la directive 2014/53/UE. Le texte complet de la déclaration UE de conformité est disponible à l'adresse internet suivante: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| HR | Mikrotīkls SIA ovime izjavljuje da je radijska oprema tipa nRAYG-60ad, nRAYG-60adpair u skladu s Direktivom 2014/53/EU. Cjeloviti tekst EU izjave o sukladnosti dostupan je na sljedećoj internetskoj adresi: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| HU | Mikrotīkls SIA igazolja, hogy a nRAYG-60ad, nRAYG-60adpair típusú rádióberendezés megfelel a 2014/53/EU irányelvnek. Az EU-megfelelőségi nyilatkozat teljes szövege elérhető a következő internetes címen: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| IT | Il fabbricante, Mikrotīkls SIA, dichiara che il tipo di apparecchiatura radio nRAYG-60ad, nRAYG-60adpair è conforme alla direttiva 2014/53/UE. Il testo completo della dichiarazione di conformità UE è disponibile al seguente indirizzo Internet: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| IS | Hér með lýsir Mikrotīkls SIA því yfir að nRAYG-60ad, nRAYG-60adpair er í samræmi við grunnkröfur og aðrar kröfur, sem gerðar eru í tilskipun 2014/53/EU. Fullur texti ESB samræmisyfirlýsingar er að finna á eftirfarandi veffangi: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| LT | Aš, Mikrotīkls SIA, patvirtinu, kad radijo įrenginių tipas nRAYG-60ad, nRAYG-60adpair atitinka Direktyvą 2014/53/ES. Visas ES atitikties deklaracijos tekstas prieinamas šiuo interneto adresu: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| LV | Ar šo Mikrotīkls SIA deklarē, ka radioiekārta nRAYG-60ad, nRAYG-60adpair atbilst Direktīvai 2014/53/ES. Pilns ES atbilstības deklarācijas teksts ir pieejams šādā interneta vietnē: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| MT | B'dan, Mikrotīkls SIA, niddikjara li dan it-tip ta' tagħmir tar-radju nRAYG-60ad, nRAYG-60adpair huwa konformi mad-Direttiva 2014/53/UE. It-test kollu tad-dikjarazzjoni ta' konformità tal-UE huwa disponibbli f'dan l-indirizz tal-Internet li ġej: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| NL | Hierbij verklaar ik, Mikrotīkls SIA, dat het type radioapparatuur nRAYG-60ad, nRAYG-60adpair conform is met Richtlijn 2014/53/EU. De volledige tekst van de EU-conformiteitsverklaring kan worden geraadpleegd op het volgende internetadres: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| NO | Mikrotīkls SIA erklærer herved at utstyret nRAYG-60ad, nRAYG-60adpair er i samsvar med de grunnleggende krav og øvrige relevante krav i direktiv 2014/53/EU. Den fulle teksten til EU-samsvarserklæringen er tilgjengelig på følgende internettadresse: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| PL | Mikrotīkls SIA niniejszym oświadcza, że typ urządzenia radiowego nRAYG-60ad, nRAYG-60adpair jest zgodny z dyrektywą 2014/53/UE. Pełny tekst deklaracji zgodności UE jest dostępny pod następującym adresem internetowym: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| PT | O(a) abaixo assinado(a) Mikrotīkls SIA declara que o presente tipo de equipamento de rádio nRAYG-60ad, nRAYG-60adpair está em conformidade com a Diretiva 2014/53/UE. O texto integral da declaração de conformidade está disponível no seguinte endereço de Internet: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| RO | Prin prezenta, Mikrotīkls SIA declară că tipul de echipamente radio nRAYG-60ad, nRAYG-60adpair este în conformitate cu Directiva 2014/53/UE. Textul integral al declarației UE de conformitate este disponibil la următoarea adresă internet: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| SK | Mikrotīkls SIA týmto vyhlasuje, že rádiové zariadenie typu nRAYG-60ad, nRAYG-60adpair je v súlade so smernicou 2014/53/EÚ. Úplné EÚ vyhlásenie o zhode je k dispozícii na tejto internetovej adrese: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| SL | Mikrotīkls SIA potrjuje, da je tip radijske opreme nRAYG-60ad, nRAYG-60adpair skladen z Direktivo 2014/53/EU. Celotno besedilo izjave EU o skladnosti je na voljo na naslednjem spletnem naslovu: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| SV | Härmed försäkrar Mikrotīkls SIA att denna typ av radioutrustning nRAYG-60ad, nRAYG-60adpair överensstämmer med direktiv 2014/53/EU. Den fullständiga texten till EU-försäkran om överensstämmelse finns på följande webbadress: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
+| BG | С настоящото Mikrotīkls SIA декларира, че този тип радиосъоръжение nRAYG-60ad, nRAYG-60adpair е в съответствие с Директива nRAYG-60ad, nRAYG-60adpair 2014/53/ЕС. Цялостният текст на ЕС декларацията за съответствие може да се намери на следния интернет адрес: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| CS | Tímto Mikrotīkls SIA prohlašuje, že typ rádiového zařízení nRAYG-60ad, nRAYG-60adpair je v souladu se směrnicí 2014/53/EU. Úplné znění EU prohlášení o shodě je k dispozici na této internetové adrese: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| DA | Hermed erklærer Mikrotīkls SIA, at radioudstyrstypen nRAYG-60ad, nRAYG-60adpair er i overensstemmelse med direktiv 2014/53/EU. EU-overensstemmelseserklæringens fulde tekst kan findes på følgende internetadresse: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| DE | Hiermit erklärt Mikrotīkls SIA, dass der Funkanlagentyp nRAYG-60ad, nRAYG-60adpair der Richtlinie 2014/53/EU entspricht. Der vollständige Text der EU-Konformitätserklärung ist unter der folgenden Internetadresse verfügbar: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| EL | Με την παρούσα ο/η Mikrotīkls SIA, δηλώνει ότι ο ραδιοεξοπλισμός nRAYG-60ad, nRAYG-60adpair πληροί την οδηγία 2014/53/ΕΕ. Το πλήρες κείμενο της δήλωσης συμμόρφωσης ΕΕ διατίθεται στην ακόλουθη ιστοσελίδα στο διαδίκτυο: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| EN | Hereby, Mikrotīkls SIA declares that the radio equipment type nRAYG-60ad, nRAYG-60adpair is in compliance with Directive 2014/53/EU. The full text of the EU declaration of conformity is available at the following internet address: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| ES | Por la presente, Mikrotīkls SIA declara que el tipo de equipo radioeléctrico nRAYG-60ad, nRAYG-60adpair es conforme con la Directiva 2014/53/UE. El texto completo de la declaración UE de conformidad está disponible en la dirección Internet siguiente: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| ET | Käesolevaga deklareerib Mikrotīkls SIA, et käesolev raadioseadme tüüp nRAYG-60ad, nRAYG-60adpair vastab direktiivi 2014/53/EL nõuetele. ELi vastavusdeklaratsiooni täielik tekst on kättesaadav järgmisel internetiaadressil: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| FI | Mikrotīkls SIA vakuuttaa, että radiolaitetyyppi nRAYG-60ad, nRAYG-60adpair on direktiivin 2014/53/EU mukainen. EU-vaatimustenmukaisuusvakuutuksen täysimittainen teksti on saatavilla seuraavassa internetosoitteessa: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| FR | Le soussigné, Mikrotīkls SIA, déclare que l'équipement radioélectrique du type nRAYG-60ad, nRAYG-60adpair est conforme à la directive 2014/53/UE. Le texte complet de la déclaration UE de conformité est disponible à l'adresse internet suivante: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| HR | Mikrotīkls SIA ovime izjavljuje da je radijska oprema tipa nRAYG-60ad, nRAYG-60adpair u skladu s Direktivom 2014/53/EU. Cjeloviti tekst EU izjave o sukladnosti dostupan je na sljedećoj internetskoj adresi: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| HU | Mikrotīkls SIA igazolja, hogy a nRAYG-60ad, nRAYG-60adpair típusú rádióberendezés megfelel a 2014/53/EU irányelvnek. Az EU-megfelelőségi nyilatkozat teljes szövege elérhető a következő internetes címen: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| IT | Il fabbricante, Mikrotīkls SIA, dichiara che il tipo di apparecchiatura radio nRAYG-60ad, nRAYG-60adpair è conforme alla direttiva 2014/53/UE. Il testo completo della dichiarazione di conformità UE è disponibile al seguente indirizzo Internet: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| IS | Hér með lýsir Mikrotīkls SIA því yfir að nRAYG-60ad, nRAYG-60adpair er í samræmi við grunnkröfur og aðrar kröfur, sem gerðar eru í tilskipun 2014/53/EU. Fullur texti ESB samræmisyfirlýsingar er að finna á eftirfarandi veffangi: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| LT | Aš, Mikrotīkls SIA, patvirtinu, kad radijo įrenginių tipas nRAYG-60ad, nRAYG-60adpair atitinka Direktyvą 2014/53/ES. Visas ES atitikties deklaracijos tekstas prieinamas šiuo interneto adresu: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| LV | Ar šo Mikrotīkls SIA deklarē, ka radioiekārta nRAYG-60ad, nRAYG-60adpair atbilst Direktīvai 2014/53/ES. Pilns ES atbilstības deklarācijas teksts ir pieejams šādā interneta vietnē: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| MT | B'dan, Mikrotīkls SIA, niddikjara li dan it-tip ta' tagħmir tar-radju nRAYG-60ad, nRAYG-60adpair huwa konformi mad-Direttiva 2014/53/UE. It-test kollu tad-dikjarazzjoni ta' konformità tal-UE huwa disponibbli f'dan l-indirizz tal-Internet li ġej: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| NL | Hierbij verklaar ik, Mikrotīkls SIA, dat het type radioapparatuur nRAYG-60ad, nRAYG-60adpair conform is met Richtlijn 2014/53/EU. De volledige tekst van de EU-conformiteitsverklaring kan worden geraadpleegd op het volgende internetadres: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| NO | Mikrotīkls SIA erklærer herved at utstyret nRAYG-60ad, nRAYG-60adpair er i samsvar med de grunnleggende krav og øvrige relevante krav i direktiv 2014/53/EU. Den fulle teksten til EU-samsvarserklæringen er tilgjengelig på følgende internettadresse: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| PL | Mikrotīkls SIA niniejszym oświadcza, że typ urządzenia radiowego nRAYG-60ad, nRAYG-60adpair jest zgodny z dyrektywą 2014/53/UE. Pełny tekst deklaracji zgodności UE jest dostępny pod następującym adresem internetowym: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| PT | O(a) abaixo assinado(a) Mikrotīkls SIA declara que o presente tipo de equipamento de rádio nRAYG-60ad, nRAYG-60adpair está em conformidade com a Diretiva 2014/53/UE. O texto integral da declaração de conformidade está disponível no seguinte endereço de Internet: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| RO | Prin prezenta, Mikrotīkls SIA declară că tipul de echipamente radio nRAYG-60ad, nRAYG-60adpair este în conformitate cu Directiva 2014/53/UE. Textul integral al declarației UE de conformitate este disponibil la următoarea adresă internet: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| SK | Mikrotīkls SIA týmto vyhlasuje, že rádiové zariadenie typu nRAYG-60ad, nRAYG-60adpair je v súlade so smernicou 2014/53/EÚ. Úplné EÚ vyhlásenie o zhode je k dispozícii na tejto internetovej adrese: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| SL | Mikrotīkls SIA potrjuje, da je tip radijske opreme nRAYG-60ad, nRAYG-60adpair skladen z Direktivo 2014/53/EU. Celotno besedilo izjave EU o skladnosti je na voljo na naslednjem spletnem naslovu: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| SV | Härmed försäkrar Mikrotīkls SIA att denna typ av radioutrustning nRAYG-60ad, nRAYG-60adpair överensstämmer med direktiv 2014/53/EU. Den fullständiga texten till EU-försäkran om överensstämmelse finns på följande webbadress: [https://mikrotik.com/products](https://mikrotik.com/products) |
 
-This device meets the Maximum TX power limit per ETSI regulations. The frequency and the maximum transmitted power in the EU are listed below: 57 - 66 GHz: 35.57 dBm. An Operational mode in the 60 GHz band: 58.32 GHz, 60.48 GHz, 62.64 GHz. This device is certified for outdoor use in Point to Multipoint applications. In the following countries this device cannot be used in Fixed Point-to-Point applications:
+:::warning
+This device meets the Maximum TX power limit per ETSI regulations. The frequency and the maximum transmitted power in the EU are listed below: 57 - 66 GHz: 36.46 dBm. An Operational mode in the 60 GHz band: 58.32 GHz, 60.48 GHz, 62.64 GHz. This device is certified for an outdoor use in Point to Multipoint applications. In the following countries this device cannot be used in Fixed Point-to-Point applications:
 
 ![](./img/tab-6.png)
+:::
 
 ## WiGig
 
-| Operational channels / Maximum output power Betriebskanäle / maximale Ausgangsleistung Canaux opérationnels / puissance de sortie maximale Canali operativi / massima potenza di uscita Canales operacionales / potencia de salida máxima Операционные каналы / максимальная выходная мощность | 58.32 GHz / &lt;40 dBm |
-| --- | --- |
-| 60.48 GHz / &lt;40 dBm | |
-| 62.64 GHz / &lt;40 dBm | |
+Operational channels / Maximum output power
+Betriebskanäle / maximale Ausgangsleistung
+Canaux opérationnels / puissance de sortie maximale
+Canali operativi / massima potenza di uscita
+Canales operacionales / potencia de salida máxima
+Операционные каналы / максимальная выходная мощность
+
+58.32 GHz / &lt;40 dBm
+60.48 GHz / &lt;40 dBm
+62.64 GHz / &lt;40 dBm
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:
 

@@ -23,6 +23,13 @@ Ports where the router is an 802.1X supplicant and authenticates to the network.
 <ArgTableRow arg="password" typ="string">Password of the client. Not used with `eap-tls`.</ArgTableRow>
 <ArgTableRow arg="anon-identity" typ="string">Name for the outer authentication of `eap-peap` and `eap-ttls`. When empty, `identity` is used.</ArgTableRow>
 <ArgTableRow arg="certificate" typ="enum (none)">Client certificate with a private key, for `eap-tls`. Default: `none`.</ArgTableRow>
+<ArgTableRow arg="check-certificate" typ="enum (no | yes | yes-without-crl)">
+Whether the client verifies the certificate of the RADIUS server with `eap-peap`, `eap-ttls` and `eap-tls`. `eap-mschapv2` never uses it. Default: `yes`.
+
+- `no` - accepts any server certificate. The authentication works with an authority the client does not trust.
+- `yes` - the certificate must be signed by a trusted authority in `/certificate`, and the client refuses a revoked certificate when `/certificate/settings` has `crl-use=yes`.
+- `yes-without-crl` - verifies the signer, but skips the revocation list even with `crl-use=yes`.
+</ArgTableRow>
 </ArgTable>
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">

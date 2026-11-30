@@ -12,14 +12,14 @@ The Profiler tool shows CPU usage for each process running in RouterOS. It helps
 
 Processes are grouped by type (classifiers), for example `wireless`, `bridging` or `console`, and each classifier's CPU usage is shown separately. Only the classifiers with running processes appear, so the rows depend on the device and the features in use.
 
-On multi-core systems, the `cpu` parameter selects the view: `cpu=total` (the default) sums the usage of all cores, `cpu=all` shows every core separately with per-core `cpuN` summary rows, and `cpu=<number>` shows only that core. Both views are demonstrated in the example below.
+On multi-core systems, the `cpu` parameter selects the view: `cpu=total` (the default) averages the usage across all cores, so one fully busy core of four shows as 25%, `cpu=all` shows every core separately with per-core `cpuN` summary rows, and `cpu=<number>` shows only that core. Both views are demonstrated in the example below.
 Without a `duration`, the profile keeps refreshing until you stop it; `freeze-frame-interval` (in seconds) sets how often a new frame is printed, and each frame shows the usage measured since the previous frame. With `duration`, the tool stops after the given number of seconds. The first one or two frames show only the `total` row before the sampled data arrives.
 
 For a plain per-core load summary without the process split (for example for scripts), use [`/system/resource/cpu/print`](../cli-reference/system/resource/cpu).
 
 ## Find a busy process
 
-A runaway script keeps one core busy. In the summed view (`cpu=total`), 100% usage of one core of a 4-core router shows as 25%:
+A runaway script keeps one core busy. In the `cpu=total` view, averaged over cores, 100% usage of one core of a 4-core router shows as 25%:
 
 ```ros
 [admin@MikroTik] > /tool/profile cpu=total freeze-frame-interval=1 duration=5

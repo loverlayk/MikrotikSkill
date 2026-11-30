@@ -903,7 +903,7 @@ The following examples use the same tests as the walkthrough's results, on the C
 - **A 200 Gbit/s link carries only about 100 Gbit/s:** the application uses one interface. Give it both RDMA devices (`NCCL_IB_HCA`, `NCCL_IB_MERGE_NICS`).
 - **NCCL finds no RoCE device after a link restart:** check with `ip -br addr` that each address is on its own interface. A NetworkManager profile that is not bound to its interface can come up on the other interface of the port; the MTU commands bind each profile.
 - **`tx-drop-queue3-packet` grows on the CRS804:** check that the units trust DSCP and run PFC on priority 3 (`mlnx_qos -i enp1s0f0np0`, `systemctl status fabric-qos`), and that the QoS port print shows no comment line.
-- **Text generation almost stops while a large transfer runs:** the transfer is marked for the lossless class, and ECN is off on queue 3 or the PFC profile uses higher thresholds than the CRS804 example. Use the PFC and ECN settings of the CRS804 example.
+- **Text generation slows down by more than 10% while a large transfer runs:** the transfer is not marked, or it is marked for the lossless class and ECN is off on queue 3. Mark RDMA bulk transfers with traffic class 106 and use the PFC and ECN settings of the CRS804 example.
 - **The model server starts again after `docker rm -f vllm`:** the `vllm-watch` script starts it. Stop the script first with `sudo systemctl stop vllm-watch`.
 - **The first start of the model server takes half an hour:** the server compiles and tunes its GPU code on the first start, and keeps the result in `~/.cache` for later starts.
 - **A client gets HTTP 400 from the model server:** the client sends the thinking effort `medium` or `minimal`. Set the effort to `low`, `high` or `max`, or map the levels of the client as in the Pi configuration.
@@ -928,7 +928,7 @@ The IP traffic class is the whole IP header byte: DSCP 26 shifted by two bits (1
 
 A pause threshold is set in bytes, for example `pause-threshold=128KiB`, or as a share of the free lossless buffer, as in the CRS804 example. With the default, `auto`, RouterOS chooses thresholds that work in most configurations; the thresholds and ECN of the CRS804 example are tuned for the traffic of these units. On the CRS804, the switch rounds the value to one of a few steps, so close values behave the same. The resume threshold is the distance below the pause threshold at which a paused unit can send again.
 
-Every threshold keeps the class lossless. The switch pauses only the units that send to a busy port, unless its whole lossless buffer reaches a global limit: then it pauses every unit (see [PFC](../quality-of-service#priority-based-flow-control-pfc)). On the CRS504, keep the pause threshold at 25% or less: it has no dynamic buffers, and at 50% two units sending to a third can make it pause all four. The CRS804 reaches its global limit only at a much higher fill level. Without ECN, the switch holds the paused units' data up to the threshold, and inference traffic that shares the class with a bulk transfer waits behind it: the higher the threshold, the slower text generation gets. With ECN, the senders slow down before they reach the threshold, the queues stay short, and the threshold matters much less. ECN does not replace PFC: without PFC, the receiving units drop packets.
+Every threshold keeps the class lossless. The switch pauses only the units that send to a busy port, unless its whole lossless buffer reaches a global limit: then it pauses every unit (see [PFC](../quality-of-service#priority-based-flow-control-pfc)). On the CRS504, keep the pause threshold at 25% or less: it has no dynamic buffers, and at 50% two units sending to a third can make it pause all four. The CRS804 reaches its global limit only at a much higher fill level. Without ECN, the switch holds the paused units' data up to the threshold, and inference traffic that shares the class with a bulk transfer waits behind it. With ECN, the senders slow down before they reach the threshold, the queues stay short, and the threshold matters much less. ECN does not replace PFC: without PFC, packets are lost under congestion.
 
 The size of the lossless buffer (`lossless-buffers` in `/interface/ethernet/switch/qos/settings`) and cut-through forwarding can stay at their defaults.
 
@@ -938,18 +938,19 @@ This example uses a 27-billion-parameter model on four units connected to a CRS8
 
 | Bulk traffic | Flow control | One user | Eight users | Bulk packets lost |
 | :-- | :-- | --: | --: | :-- |
-| Marked (traffic class 3) | PFC 10% / 5% and ECN, as in the CRS804 example | 95% | 89% | None |
-| Marked (traffic class 3) | PFC 128 KiB / 64 KiB and ECN | 94% | 84% | None |
-| Unmarked (default class) | PFC | 92% | 68% | Yes, recovered by the senders |
-| Marked (traffic class 3) | PFC 128 KiB / 64 KiB, no ECN | 88% | 54% | None |
-| Marked (traffic class 3) | PFC 10% / 5%, no ECN | 71% | 35% | None |
-| Marked (traffic class 3) | PFC 25% / 12%, no ECN | 30% | 15% | None |
-| Marked (traffic class 3) | ECN, no PFC | 9% | 2% | Some |
+| Marked (traffic class 3) | PFC 10% / 5% and ECN, as in the CRS804 example | 95% | 90% | None |
+| Marked (traffic class 3) | PFC with the default thresholds, and ECN | 95% | 88% | None |
+| Marked (traffic class 3) | PFC 128 KiB / 64 KiB and ECN | 95% | 81% | None |
+| Marked (traffic class 3) | PFC 10% / 5%, no ECN | 90% | 85% | None |
+| Marked (traffic class 3) | PFC 25% / 12%, no ECN | 87% | 85% | None |
+| Marked (traffic class 3) | PFC 128 KiB / 64 KiB, no ECN | 89% | 87% | None |
+| Marked (traffic class 3) | ECN, no PFC | 92% | 87% | Yes, recovered by the senders |
+| Unmarked (default class) | PFC | 92% | 65% | Yes, recovered by the senders |
 
-- With PFC and ECN, marked bulk traffic loses nothing and costs text generation the least: the senders slow down before the switch pauses them, so the inference traffic does not wait behind bulk data.
-- Unmarked bulk traffic loses packets under congestion. The senders resend what the switch drops.
-- With PFC alone, the switch pauses the senders, and their inference traffic waits behind their own bulk traffic. The higher the pause threshold, the more bulk traffic waits in the switch, and the slower text generation gets.
-- With ECN alone, the receiving units drop packets, and the units slow down the inference traffic together with the bulk traffic.
+- With PFC and ECN as in the CRS804 example, marked bulk traffic loses nothing and costs text generation the least: the senders slow down before the switch pauses them, so the inference traffic does not wait behind bulk data. The default thresholds work about as well; a low fixed threshold such as 128 KiB costs eight users more.
+- With PFC alone, the switch pauses the senders, and their inference traffic waits behind their own bulk traffic. Text generation then keeps 85–90% of its speed, whatever the threshold.
+- With ECN alone, the switch drops packets under congestion, and the senders resend them.
+- Unmarked bulk traffic loses packets under congestion and costs eight users the most. The senders resend what the switch drops.
 
 ### Network load of a model server
 

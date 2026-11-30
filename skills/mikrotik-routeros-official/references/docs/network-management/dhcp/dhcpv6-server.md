@@ -158,6 +158,111 @@ Clients behave differently with this configuration. For example, macOS gets an a
 
 :::
 
+### Send DNS servers, a domain search list and NTP servers
+
+The server sends other settings as DHCPv6 options, defined in [`/ipv6/dhcp-server/option`](../../cli-reference/ipv6/dhcp-server/option/). An option value is written like a [DHCP (IPv4) option value](../../cli-reference/ip/dhcp-server/option/): an IPv6 address in quotes becomes 16 bytes, text in quotes is sent as text, and `0x` starts a hex string. Parts written next to each other are joined, so `"'2001:db8:1::53''2001:db8:1::54'"` sends two DNS servers.
+
+This example gives out addresses on ether2 and sends three options:
+
+- **DNS server** (option 23): the address of the DNS server.
+- **Domain search list** (option 24): domain names in DNS format. Each part of a name follows its length, written as one hex byte, and a zero byte ends the name. `office.example.com` is written as `0x06'office'0x07'example'0x03'com'0x00`. For several domains, write the encoded names one after another.
+- **NTP server** (option 56): suboption 1 (the server address) with length 16, written as `0x00010010`, followed by the address.
+
+An option set (`/ipv6/dhcp-server/option/sets`) groups the options, so the server needs only one name in `dhcp-option`:
+
+```ros
+/ipv6/address
+add address=2001:db8:1::1/64 interface=ether2 advertise=no
+/ipv6/pool
+add name=lan-pool prefix=2001:db8:1::1000/116 prefix-length=128
+/ipv6/dhcp-server/option
+add name=dns code=23 value="'2001:db8:1::53'"
+add name=domain-search code=24 \
+    value="0x06'office'0x07'example'0x03'com'0x00"
+add name=ntp code=56 value="0x00010010'2001:db8:1::123'"
+/ipv6/dhcp-server/option/sets
+add name=lan-options options=dns,domain-search,ntp
+/ipv6/dhcp-server
+add name=lan interface=ether2 address-pool=lan-pool \
+    dhcp-option=lan-options
+```
+
+Hosts such as computers use DHCPv6 only when the router advertisements on their network tell them to. Set the managed address configuration flag as shown in the address delegation example.
+
+The server sends a configured option only when the client asks for it in its Option Request option (option 6). RouterOS has no setting to send an option that the client did not request.
+
+A RouterOS DHCPv6 client asks only for DNS servers. To request more options, add a client option with code 6 that lists the option codes in two bytes each: `0x0017` (23), `0x0018` (24) and `0x0038` (56). `dhcp-options` replaces the client's default list, so keep `fqdn` in it to keep sending the router's identity as its name. The script stores the options the client receives in a global variable:
+
+```ros
+/ipv6/dhcp-client/option
+add name=request-options code=6 value=0x001700180038
+/ipv6/dhcp-client
+add interface=ether2 request=address \
+    dhcp-options=fqdn,request-options \
+    script=":global dhcpv6Options \$options"
+```
+
+To see the received options, by option code, in hex:
+
+```ros
+:global dhcpv6Options
+:foreach c,v in=$dhcpv6Options do={:put "$c $[:convert $v to=hex]"}
+```
+
+Option 24 carries `office.example.com` and option 56 the NTP server `2001:db8:1::123`. The list also holds the client and server identifiers (options 1 and 2), the address (option 3) and Rapid Commit (option 14):
+
+```ros
+1 0003000102000000e102
+14
+2 0003000102000000e101
+23 20010db8000100000000000000000053
+24 066f6666696365076578616d706c6503636f6d00
+3 000000030001fa4000032a000005001820010db800010000000000000000100000038f400003f480
+56 0001001020010db8000100000000000000000123
+```
+
+The RouterOS client uses the received DNS server (`use-peer-dns`). Its NTP client does not take the NTP server from DHCPv6.
+
+### Options for one client
+
+A binding can carry its own options in `dhcp-option`. An option of the binding replaces the server option with the same code, and the client still gets the server's other options. A static binding cannot be added with the DUID and IAID of an existing dynamic binding; make the dynamic binding static instead. Find the client's binding first:
+
+```ros
+[admin@Server] > /ipv6/dhcp-server/binding/print
+Flags: D - DYNAMIC
+Columns: ADDRESS, DUID, SERVER, STATUS
+#   ADDRESS               DUID                    SERVER  STATUS
+0 D 2001:db8:1::1000/128  0x0003000102000000e102  lan     bound
+```
+
+In this example, the client from the previous example gets a different NTP server:
+
+```ros
+/ipv6/dhcp-server/option
+add name=ntp-lab code=56 value="0x00010010'2001:db8:1::124'"
+/ipv6/dhcp-server/binding
+make-static [find address=2001:db8:1::1000/128]
+set [find address=2001:db8:1::1000/128] dhcp-option=ntp-lab
+```
+
+The server sends the binding's options from its next reply to the client. With `use-reconfigure=yes`, the server makes the client renew at once (see Server-initiated renewal). To see the new options on a RouterOS client, release the address; the client requests a new one within a few seconds, and the script stores the new options:
+
+```ros
+/ipv6/dhcp-client/release [find interface=ether2]
+```
+
+The same check as before now shows the NTP server `2001:db8:1::124` in option 56:
+
+```ros
+1 0003000102000000e102
+14
+2 0003000102000000e101
+23 20010db8000100000000000000000053
+24 066f6666696365076578616d706c6503636f6d00
+3 000000030001fa4000032a000005001820010db800010000000000000000100000038f400003f480
+56 0001001020010db8000100000000000000000124
+```
+
 ## Properties
 
 All properties of the DHCPv6 server are described in the [`/ipv6/dhcp-server`](../../cli-reference/ipv6/dhcp-server/) CLI reference. The following behavior needs more explanation.

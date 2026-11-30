@@ -1,8 +1,6 @@
 # Quick Guide - RB912UAG-2HPnD
 
-> Models: RB912UAG-2HPnD
-
-**Models: RB912UAG-2HPnD**
+> It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements....
 
 ![](./img/mt_logo_arrow_v2-02-97.png)
 
@@ -37,11 +35,13 @@ Depending on the antenna used, you must set its gain. This is to ensure that EIR
 - Before connecting the device to the power source, please attach the antennas to the connectors;
 - Connect the device to the power source;
 - Connect your PC to the Ethernet port;
-- Configuration should be made using the WinBox configuration tool [https://mt.lv/winbox](https://mt.lv/winbox);
+- Establish a connection using a mobile application. Alternatively, use WebFig in a web browser or the "WinBox" configuration tool at [https://mt.lv/winbox](https://mt.lv/winbox); **multiple configuration methods are available to ensure accessibility;**
 - Download and open "*WinBox"*, and choose the "*Neighbors"* tab to find the device;
 - Click on the MAC address. The username is "*admin"* and there is no password (or, for some models, check user and wireless passwords on the sticker);
+- Click the "Check for updates" button and update RouterOS to the latest version;
 - For a manual update of the device, visit mikrotik.com, select your model, and locate the required packages in the "Downloads" section;
-- Upload downloaded packages to the "*WinBox* *Files"* menu and reboot the device. By upgrading your RouterOS software to the latest version, you can ensure optimal performance, stability, and security updates;
+- Upload downloaded packages to the WebFig or WinBox "Files" menu and reboot the device;
+- By upgrading your RouterOS software to the latest version, you can ensure optimal performance, stability, and security updates;
 - In the "*QuickSet"* menu set up the *"PTP Bridge AP"* mode and choose your country, to apply country regulation settings;
 - Set the antenna gain, depending on the antenna used;
 - Set up your router password in the bottom field.
@@ -68,6 +68,8 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 Крайните потребители са отговорни за спазването на местните разпоредби, включително работата в рамките на законни честотни канали, извеждане на продукция изисквания за захранване, окабеляване и изисквания за динамичен избор на честота (DFS). Всички радиоустройства на MikroTik трябва да бъдат професионално инсталиран.
 :::
 
+Това кратко ръководство от серията "RB912UAG-2HPnD" обхваща модели: RB912UAG-2HPnD.
+
 *Това е устройство за безжична мрежа. Можете да намерите името на модела на продукта на етикета на регистъра (ID).*
 *Моля, посетете страницата с ръководството за потребителя на [https://mt.lv/um-bg](https://mt.lv/um-bg) за пълното актуализирано ръководство за употреба. Или сканирайте QR кода с мобилния си телефон.*
 *Технически спецификации, брошури и повече информация за продуктите на [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -89,11 +91,12 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 - Преди да свържете устройството към източника на захранване, моля, прикрепете антените към конекторите;
 - Свържете устройството към източника на захранване;
 - Свържете вашия компютър към Ethernet порта;
-- Конфигурацията трябва да се извърши с помощта на инструмента за конфигуриране *"WinBox"* [https://mt.lv/winbox](https://mt.lv/winbox);
+- Установете връзка чрез мобилно приложение. Алтернативно, използвайте WebFig в уеб браузър или инструмента за конфигуриране "WinBox" на [https://mt.lv/winbox](https://mt.lv/winbox); **налични са множество методи за конфигуриране, за да се осигури достъпност;**
 - Изтеглете и отворете *"WinBox"* и изберете раздела *"Neighbors"*, за да намерите устройството;
 - Кликнете върху MAC адреса. Потребителското име е *"admin"* и няма парола (или, за някои модели, проверете потребителските и безжичните пароли на стикера);
+- Натиснете бутона "Check for updates" и актуализирайте RouterOS до последната версия;
 - За ръчно обновяване на устройството посетете mikrotik.com, изберете модела си и намерете необходимите пакети в секцията "Downloads";
-- Качете изтеглените пакети в менюто *"WinBox Files"* и рестартирайте устройството. Чрез надграждане на софтуера на RouterOS до най-новата версия можете да осигурите оптимална производителност, стабилност и актуализации за сигурност;
+- Качете изтеглените пакети в менюто "Files" на WebFig или WinBox и рестартирайте устройството;
 - В менюто *"QuickSet"* настройте режима *"PTP Bridge AP"* и изберете вашата държава, за да приложите настройките за регулиране на страната;
 - Задайте усилването на антената в зависимост от използваната антена;
 - Задайте паролата на вашия рутер в долното поле.
@@ -118,8 +121,9 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 :::warning
 Toto zařízení musí být upgradováno na RouterOS v7.6 nebo na nejnovější verzi, aby bylo zajištěno dodržování předpisů místních úřadů.
 Je odpovědností koncových uživatelů dodržovat místní předpisy, včetně provozu v rámci legálních frekvenčních kanálů, výstupů požadavky na napájení, kabeláž a dynamický výběr frekvence (DFS). Všechna rádiová zařízení MikroTik musí být profesionálně nainstalován.
-Tento Stručný průvodce „RB912UAG-2HPnD“ zahrnuje modely: RB912UAG-2HPnD.
 :::
+
+Tento Stručný průvodce „RB912UAG-2HPnD“ zahrnuje modely: RB912UAG-2HPnD.
 
 *Toto je bezdrátové síťové zařízení. Název modelu produktu najdete na štítku případu (ID).*
 *Úplnou aktuální uživatelskou příručku naleznete na stránce uživatelské příručky na adrese [https://mt.lv/um-cs](https://mt.lv/um-cs). Nebo naskenujte QR kód pomocí mobilního telefonu.*
@@ -142,11 +146,12 @@ V závislosti na použité anténě musíte nastavit její zisk. Tím je zajišt
 - Před připojením zařízení ke zdroji napájení připojte antény ke konektorům;
 - Připojte zařízení ke zdroji napájení;
 - Připojte svůj počítač k portu Ethernet;
-- Konfigurace by měla být provedena pomocí konfiguračního nástroje *"WinBox"* [https://mt.lv/winbox](https://mt.lv/winbox);
+- Vytvořte spojení pomocí mobilní aplikace. Alternativně můžete použít WebFig v webovém prohlížeči nebo nástroj pro konfiguraci "WinBox" na [https://mt.lv/winbox](https://mt.lv/winbox); **je k dispozici více konfiguračních metod k zajištění přístupnosti;**
 - Stáhněte a otevřete *"WinBox"* a vyberte kartu *"Neighbors"*, abyste našli zařízení;
 - Klikněte na MAC adresu. Uživatelské jméno je *"admin"* a není zde žádné heslo (nebo u některých modelů zkontrolujte uživatelské a bezdrátové heslo na štítku);
+- Klikněte na tlačítko "Check for updates" a aktualizujte RouterOS na nejnovější verzi;
 - Pro manuální aktualizaci zařízení navštivte mikrotik.com, vyberte svůj model a najděte požadované balíčky v sekci "Downloads";
-- Nahrajte stažené balíčky do nabídky *"WinBox Files"* a restartujte zařízení. Upgradováním softwaru RouterOS na nejnovější verzi můžete zajistit optimální výkon, stabilitu a aktualizace zabezpečení;
+- Nahrajte stažené balíčky do nabídky "Files" na WebFig nebo WinBox a restartujte zařízení;
 - V nabídce *"QuickSet"* nastavte režim *"PTP Bridge AP"* a vyberte svou zemi pro použití nastavení regulace země;
 - Nastavte zisk antény v závislosti na použité anténě;
 - Ve spodním poli nastavte heslo routeru.
@@ -173,6 +178,8 @@ Denne enhed skal opgraderes til RouterOS v7.6 eller den nyeste version for at si
 Det er slutbrugerens ansvar at følge lokale landes regler, herunder drift inden for lovlige frekvenskanaler, output strøm, kablingskrav og DFS-krav (Dynamic Frequency Selection). Alle MikroTik-radioenheder skal være professionelt installeret.
 :::
 
+Denne "RB912UAG-2HPnD" serie hurtigvejledning dækker modeller: RB912UAG-2HPnD.
+
 *Dette er trådløs netværksenhed. Du kan finde produktmodelnavnet på sagetiketten (ID).*
 *Besøg siden med brugermanualen på [https://mt.lv/um-da](https://mt.lv/um-da) for den fulde ajourførte brugermanual. Eller skan QR-koden med din mobiltelefon.*
 *Tekniske specifikationer, brochurer og mere info om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -194,11 +201,12 @@ Afhængigt af den anvendte antenne skal du indstille dens forstærkning. Dette e
 - Før du tilslutter enheden til strømkilden, skal du tilslutte antennerne til stikkene;
 - Tilslut enheden til strømkilden;
 - Tilslut din pc til Ethernet-porten;
-- Konfiguration skal foretages ved hjælp af *"WinBox"* konfigurationsværktøjet [https://mt.lv/winbox](https://mt.lv/winbox);
+- Opret forbindelse ved hjælp af en mobilapplikation. Alternativt kan du bruge WebFig i en webbrowser eller "WinBox" konfigurationsværktøjet på [https://mt.lv/winbox](https://mt.lv/winbox); **flere konfigurationsmetoder er tilgængelige for at sikre tilgængelighed;**
 - Download og åbn *"WinBox"*, og vælg fanen *"Neighbors"* for at finde enheden;
 - Klik på MAC-adressen. Brugernavnet er *"admin"*, og der er ingen adgangskode (eller, for nogle modeller, tjek brugeradgangskoder og trådløse adgangskoder på klistermærket);
+- Klik på knappen "Check for updates" og opdater RouterOS til den nyeste version;
 - For manuel opdatering af enheden, besøg mikrotik.com, vælg din model og find de nødvendige pakker i sektionen "Downloads";
-- Upload downloadede pakker til *"WinBox Files"-* menuen og genstart enheden. Ved at opgradere din RouterOS-software til den nyeste version kan du sikre optimal ydeevne, stabilitet og sikkerhedsopdateringer;
+- Upload de downloadede pakker til WebFig eller WinBox "Files" menuen og genstart enheden;
 - Indstil *"PTP Bridge AP"-* tilstanden i *"QuickSet"-* menuen og vælg dit land for at anvende landereguleringsindstillinger;
 - Indstil antenneforstærkningen afhængigt af den anvendte antenne;
 - Indstil din router-adgangskode i det nederste felt.
@@ -225,6 +233,8 @@ Dieses Gerät muss auf RouterOS v7.6 oder die neueste Version aktualisiert werde
 Es liegt in der Verantwortung des Endbenutzers, die örtlichen Vorschriften zu befolgen, einschließlich des Betriebs innerhalb der gesetzlichen Frequenzkanäle und der Ausgabe Anforderungen an Stromversorgung, Verkabelung und dynamische Frequenzauswahl (Dynamic Frequency Selection, DFS). Alle MikroTik Funkgeräte müssen professionell installiert.
 :::
 
+Diese "RB912UAG-2HPnD"-Serie Kurzanleitung behandelt Modelle: RB912UAG-2HPnD.
+
 *Dies ist ein drahtloses Netzwerkgerät. Den Produktmodellnamen finden Sie auf dem Gehäuseaufkleber (ID).*
 *Bitte besuchen Sie die Seite mit dem Benutzerhandbuch unter [https://mt.lv/um-de](https://mt.lv/um-de), um das vollständige und aktuelle Benutzerhandbuch zu erhalten. Oder scannen Sie den QR-Code mit Ihrem Handy.*
 *Technische Spezifikationen, Broschüren und weitere Informationen zu Produkten finden Sie unter [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -246,11 +256,12 @@ Abhängig von der verwendeten Antenne müssen Sie die Verstärkung einstellen. D
 - Bevor Sie das Gerät an die Stromquelle anschließen, befestigen Sie bitte die Antennen an den Anschlüssen;
 - Schließen Sie das Gerät an die Stromquelle an;
 - Verbinden Sie Ihren PC mit dem Ethernet-Port;
-- *Die Konfiguration sollte mit dem "WinBox" -* Konfigurationstool [https://mt.lv/winbox](https://mt.lv/winbox) erfolgen;
+- Stellen Sie eine Verbindung mit einer mobilen Anwendung her. Alternativ können Sie WebFig in einem Webbrowser oder das "WinBox" Konfigurationswerkzeug unter [https://mt.lv/winbox](https://mt.lv/winbox) verwenden; **mehrere Konfigurationsmethoden stehen zur Verfügung, um die Barrierefreiheit sicherzustellen;**
 - *Laden Sie "WinBox"* herunter, öffnen Sie es und wählen Sie die Registerkarte *"Neighbors",* um das Gerät zu finden.
 - Klicken Sie auf die MAC-Adresse. Der Benutzername lautet *"admin"* und es gibt kein Passwort (bei einigen Modellen überprüfen Sie die Benutzer- und WLAN-Passwörter auf dem Aufkleber);
+- Klicken Sie auf die Schaltfläche "Check for updates" und aktualisieren Sie RouterOS auf die neueste Version;
 - Für ein manuelles Update des Geräts besuchen Sie mikrotik.com, wählen Ihr Modell aus und finden die erforderlichen Pakete im Abschnitt "Downloads";
-- Laden Sie heruntergeladene Pakete in das Menü *"WinBox Files"* hoch und starten Sie das Gerät neu. Durch ein Upgrade Ihrer RouterOS-Software auf die neueste Version können Sie optimale Leistung, Stabilität und Sicherheitsupdates gewährleisten;
+- Laden Sie die heruntergeladenen Pakete in das WebFig- oder WinBox-Menü "Files" hoch und starten Sie das Gerät neu;
 - Richten Sie im Menü *"QuickSet"* den *"PTP Bridge AP"*-Modus ein und wählen Sie Ihr Land aus, um die Länderregulierungseinstellungen anzuwenden;
 - Stellen Sie den Antennengewinn je nach verwendeter Antenne ein;
 - Richten Sie im unteren Feld Ihr Router-Passwort ein.
@@ -275,8 +286,9 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 :::warning
 Αυτή η συσκευή πρέπει να αναβαθμιστεί στο RouterOS v7.6 ή την τελευταία έκδοση για να διασφαλιστεί η συμμόρφωση με τους κανονισμούς της τοπικής αυτοδιοίκησης.
 Είναι ευθύνη των τελικών χρηστών να ακολουθούν τους τοπικούς κανονισμούς των χωρών, συμπεριλαμβανομένης της λειτουργίας εντός των νόμιμων καναλιών συχνότητας, της παραγωγής ισχύ, απαιτήσεις καλωδίωσης και απαιτήσεις δυναμικής επιλογής συχνότητας (DFS). Όλες οι ασύρματες συσκευές MikroTik πρέπει να είναι επαγγελματικά εγκατεστημένο.
-Αυτός ο γρήγορος οδηγός σειράς "RB912UAG-2HPnD" καλύπτει τα μοντέλα: RB912UAG-2HPnD.
 :::
+
+Αυτός ο γρήγορος οδηγός σειράς "RB912UAG-2HPnD" καλύπτει τα μοντέλα: RB912UAG-2HPnD.
 
 *Αυτή είναι η ασύρματη συσκευή δικτύου. Μπορείτε να βρείτε το όνομα του μοντέλου προϊόντος στην ετικέτα της θήκης (ID).*
 *Επισκεφτείτε τη σελίδα του εγχειριδίου χρήστη στο [https://mt.lv/um-el](https://mt.lv/um-el) για το πλήρες ενημερωμένο εγχειρίδιο χρήσης. Ή να σαρώσετε τον κωδικό QR με το κινητό σας τηλέφωνο.*
@@ -298,11 +310,12 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 - Πριν συνδέσετε τη συσκευή στην πηγή ρεύματος, συνδέστε τις κεραίες στις υποδοχές.
 - Συνδέστε τη συσκευή στην πηγή ρεύματος.
 - Συνδέστε τον υπολογιστή σας στη θύρα Ethernet.
-- Η διαμόρφωση πρέπει να γίνει χρησιμοποιώντας το εργαλείο διαμόρφωσης *"WinBox"* [https://mt.lv/winbox](https://mt.lv/winbox);
+- Δημιουργήστε σύνδεση χρησιμοποιώντας μια κινητή εφαρμογή. Εναλλακτικά, μπορείτε να χρησιμοποιήσετε το WebFig σε έναν περιηγητή ή το εργαλείο διαμόρφωσης "WinBox" στη διεύθυνση [https://mt.lv/winbox](https://mt.lv/winbox); **διατίθενται πολλαπλές μέθοδοι ρύθμισης για να διασφαλιστεί η προσβασιμότητα;**
 - Κάντε λήψη και ανοίξτε το *"WinBox"* και επιλέξτε την καρτέλα *"Neighbors"* για να βρείτε τη συσκευή.
 - Κάντε κλικ στη διεύθυνση MAC. Το όνομα χρήστη είναι *"admin"* και δεν υπάρχει κωδικός πρόσβασης (ή, για ορισμένα μοντέλα, ελέγξτε τους κωδικούς πρόσβασης χρήστη και ασύρματου δικτύου στο αυτοκόλλητο).
+- Κάντε κλικ στο κουμπί "Check for updates" και ενημερώστε το RouterOS στην πιο πρόσφατη έκδοση;
 - Για χειροκίνητη ενημέρωση της συσκευής, επισκεφθείτε το mikrotik.com, επιλέξτε το μοντέλο σας και εντοπίστε τα απαιτούμενα πακέτα στην ενότητα "Downloads";
-- Μεταφορτώστε τα ληφθέντα πακέτα στο μενού *"WinBox Files"* και επανεκκινήστε τη συσκευή. Αναβαθμίζοντας το λογισμικό RouterOS στην πιο πρόσφατη έκδοση, μπορείτε να εξασφαλίσετε βέλτιστη απόδοση, σταθερότητα και ενημερώσεις ασφαλείας.
+- Μεταφορτώστε τα ληφθέντα πακέτα στο μενού "Files" του WebFig ή WinBox και επανεκκινήστε τη συσκευή;
 - Στο μενού *"QuickSet"* ρυθμίστε τη λειτουργία *"PTP Bridge AP"* και επιλέξτε τη χώρα σας, για να εφαρμόσετε ρυθμίσεις ρύθμισης χώρας.
 - Ρυθμίστε το κέρδος κεραίας, ανάλογα με την κεραία που χρησιμοποιείται.
 - Ρυθμίστε τον κωδικό πρόσβασης του δρομολογητή σας στο κάτω πεδίο.
@@ -329,6 +342,8 @@ Este dispositivo debe actualizarse a RouterOS v7.6 o la última versión para ga
 Es responsabilidad del usuario final seguir las regulaciones locales del país, incluida la operación dentro de los canales legales de frecuencia, salida alimentación, requisitos de cableado y requisitos de selección de frecuencia dinámica (DFS). Todos los dispositivos de radio MikroTik deben ser instalado profesionalmente.
 :::
 
+Esta serie de guías rápidas "RB912UAG-2HPnD" cubre los modelos: RB912UAG-2HPnD.
+
 *Este es un dispositivo de red inalámbrica. Puede encontrar el nombre del modelo del producto en la etiqueta del caso (ID).*
 *Visite la página del manual del usuario en [https://mt.lv/um-es](https://mt.lv/um-es) para obtener el manual del usuario actualizado. O escanee el código QR con su teléfono móvil.*
 *Especificaciones técnicas, folletos y más información sobre productos en [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -350,11 +365,12 @@ Dependiendo de la antena utilizada, debe establecer su ganancia. Esto es para ga
 - Antes de conectar el dispositivo a la fuente de alimentación, conecte las antenas a los conectores;
 - Conecte el dispositivo a la fuente de alimentación;
 - Conecte su PC al puerto Ethernet;
-- La configuración debe realizarse utilizando la herramienta de configuración *"WinBox"* [https://mt.lv/winbox](https://mt.lv/winbox);
+- Establecer una conexión mediante una aplicación móvil. Alternativamente, puede utilizar WebFig en un navegador web o la herramienta de configuración "WinBox" en [https://mt.lv/winbox](https://mt.lv/winbox); **hay varios métodos de configuración disponibles para garantizar la accesibilidad;**
 - Descargue y abra *"WinBox"* y elija la pestaña *"Neighbors"* para encontrar el dispositivo;
 - Haga clic en la dirección MAC. El nombre de usuario es *"admin"* y no hay contraseña (o, para algunos modelos, verifique las contraseñas de usuario e inalámbricas en la etiqueta);
+- Haga clic en el botón "Check for updates" y actualice RouterOS a la última versión;
 - Para actualizar manualmente el dispositivo, visite mikrotik.com, seleccione su modelo y localice los paquetes requeridos en la sección "Downloads";
-- Cargue los paquetes descargados en el menú *"WinBox Files"* y reinicie el dispositivo. Al actualizar su software RouterOS a la última versión, puede garantizar un rendimiento, estabilidad y actualizaciones de seguridad óptimos;
+- Cargue los paquetes descargados en el menú "Files" de WebFig o WinBox y reinicie el dispositivo;
 - En el menú *"QuickSet"* configure el modo *"PTP Bridge AP"* y elija su país, para aplicar la configuración de la regulación del país;
 - Establezca la ganancia de la antena, según la antena utilizada;
 - Configure la contraseña de su enrutador en el campo inferior.
@@ -395,8 +411,9 @@ Por favor contacte a su distribuidor local para preguntas regionales específica
 :::warning
 Kohaliku omavalitsuse eeskirjade järgimise tagamiseks tuleb see seade uuendada versioonile RouterOS v7.6 või uusimale versioonile.
 Lõppkasutajate kohustus on järgida kohaliku riigi seadusi, sealhulgas toimimist seaduslikes sageduskanalites, väljund võimsus, kaabeldusnõuded ja dünaamilise sageduse valiku (DFS) nõuded. Kõik MikroTiku raadioseadmed peavad olema professionaalselt paigaldatud.
-See "RB912UAG-2HPnD" seeria lühijuhend hõlmab mudeleid: RB912UAG-2HPnD.
 :::
+
+See "RB912UAG-2HPnD" seeria lühijuhend hõlmab mudeleid: RB912UAG-2HPnD.
 
 *See on traadita võrguseade. Toote mudeli nime leiate kohvri sildilt (ID).*
 *Täieliku ja värske kasutusjuhendi saamiseks külastage kasutusjuhendit lehel [https://mt.lv/um-et](https://mt.lv/um-et). Või skannige oma mobiiltelefoniga QR-koodi.*
@@ -419,11 +436,12 @@ Sõltuvalt kasutatavast antennist peate määrama selle võimenduse. Selle eesm�
 - Enne seadme ühendamist toiteallikaga ühendage antennid pistikutesse;
 - Ühendage seade toiteallikaga;
 - Ühendage arvuti Etherneti porti;
-- Seadistamine tuleks teha *"WinBox"* konfiguratsioonitööriista abil [https://mt.lv/winbox](https://mt.lv/winbox);
+- Looge ühendus mobiilirakenduse abil. Alternatiivselt saate kasutada WebFig'i veebibrauseris või "WinBox" konfiguratsioonitööriista aadressil [https://mt.lv/winbox](https://mt.lv/winbox); **ligipääsetavuse tagamiseks on saadaval mitu seadistamismeetodit;**
 - Laadige alla ja avage *"WinBox"* ning valige seadme leidmiseks vahekaart "Neighbors"*;*
 - Klõpsake MAC-aadressil. Kasutajanimi on *"admin"* ja parool puudub (või mõne mudeli puhul kontrollige kleebiselt kasutaja ja traadita ühenduse paroole);
+- Klõpsake nupul "Check for updates" ja värskendage RouterOS-i viimasele versioonile;
 - Seadme käsitsi uuendamiseks külastage mikrotik.com, valige oma mudel ja leidke vajalikud paketid jaotises "Downloads";
-- Laadige allalaaditud paketid üles menüüsse *"WinBox Files"* ja taaskäivitage seade. Uuendades oma RouterOS-i tarkvara uusimale versioonile, saate tagada optimaalse jõudluse, stabiilsuse ja turvavärskendused;
+- Laadige allalaaditud paketid üles WebFig või WinBox "Files" menüüsse ja taaskäivitage seade;
 - Seadistage menüüs *"QuickSet"* *režiim* *"PTP Bridge AP"* ja valige riigi reguleerimise sätete rakendamiseks oma riik;
 - Määrake antenni võimendus sõltuvalt kasutatavast antennist;
 - Seadistage alumisel väljal ruuteri parool.
@@ -448,8 +466,9 @@ Tootja: Mikrotikls SIA, Unijas 2, Riia, Läti, LV1039.
 :::warning
 Tämä laite on päivitettävä RouterOS v7.6 -versioon tai uusimpaan versioon, jotta varmistetaan paikallisviranomaisten määräysten noudattaminen.
 Loppukäyttäjien vastuulla on noudattaa paikallisia maalakeja, mukaan lukien toiminta laillisilla taajuuskanavilla, lähtö teho, kaapelointivaatimukset ja dynaamisen taajuuden valinnan (DFS) vaatimukset. Kaikkien MikroTik-radiolaitteiden on oltava ammattimaisesti asennettu.
-Tämä "RB912UAG-2HPnD" -sarjan pikaopas kattaa mallit: RB912UAG-2HPnD.
 :::
+
+Tämä "RB912UAG-2HPnD" -sarjan pikaopas kattaa mallit: RB912UAG-2HPnD.
 
 *Tämä on langaton verkkolaite. Tuotemallin nimi löytyy kotelon etiketistä (ID).*
 *Katso täydelliset ja ajantasaiset käyttöohjeet sivulta [https://mt.lv/um-fi](https://mt.lv/um-fi) Tai skannaa QR-koodi matkapuhelimellasi.*
@@ -472,11 +491,12 @@ Käytettävän antennin mukaan sinun on asetettava sen vahvistus. Tällä varmis
 - Ennen kuin liität laitteen virtalähteeseen, kiinnitä antennit liittimiin;
 - Liitä laite virtalähteeseen;
 - Liitä tietokoneesi Ethernet-porttiin;
-- Määritykset tulee tehdä käyttämällä *"WinBox" -* määritystyökalua [https://mt.lv/winbox](https://mt.lv/winbox);
+- Muodosta yhteys käyttämällä mobiilisovellusta. Vaihtoehtoisesti voit käyttää WebFigiä selaimessa tai "WinBox" konfiguraatiotyökalua osoitteessa [https://mt.lv/winbox](https://mt.lv/winbox); **useita määritysmenetelmiä on saatavilla saavutettavuuden varmistamiseksi;**
 - Lataa ja avaa *"WinBox"* ja etsi laite valitsemalla *"Neighbors" -* välilehti;
 - Napsauta MAC-osoitetta. Käyttäjätunnus on *"admin"*, eikä salasanaa ole (tai joissakin malleissa tarkista käyttäjän ja langattoman verkon salasanat tarrasta);
+- Klikkaa "Check for updates" -painiketta ja päivitä RouterOS uusimpaan versioon;
 - Laitteen manuaalista päivitystä varten siirry osoitteeseen mikrotik.com, valitse mallisi ja etsi tarvittavat paketit osiossa "Downloads";
-- Lataa ladatut paketit *"WinBox Files" -* valikkoon ja käynnistä laite uudelleen. Päivittämällä RouterOS-ohjelmistosi uusimpaan versioon voit varmistaa optimaalisen suorituskyvyn, vakauden ja tietoturvapäivitykset;
+- Lataa ladatut paketit WebFig- tai WinBox-"Files"-valikkoon ja käynnistä laite uudelleen;
 - Aseta *"QuickSet"* -valikossa *"PTP Bridge AP"* -tila ja valitse maasi, jotta maakohtaiset asetukset otetaan käyttöön;
 - Aseta antennin vahvistus käytetyn antennin mukaan;
 - Aseta reitittimen salasana alakenttään.
@@ -503,6 +523,8 @@ Cet appareil doit être mis à niveau vers RouterOS v7.6 ou la dernière version
 Il est de la responsabilité des utilisateurs finaux de suivre les réglementations locales du pays, y compris le fonctionnement dans les canaux de fréquence légaux, la sortie les exigences d'alimentation, de câblage et de sélection dynamique de fréquence (DFS). Tous les appareils radio MikroTik doivent être installé professionnellement.
 :::
 
+Cette série de guides rapides "RB912UAG-2HPnD" couvre les modèles : RB912UAG-2HPnD.
+
 *Il s'agit d'un périphérique réseau sans fil. Vous pouvez trouver le nom du modèle du produit sur l'étiquette du boîtier (ID).*
 *Veuillez visiter la page du manuel d'utilisation sur [https://mt.lv/um-fr](https://mt.lv/um-fr) pour le manuel d'utilisation complet et à jour. Ou scannez le code QR avec votre téléphone portable.*
 *Spécifications techniques, brochures et plus d'informations sur les produits sur [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -524,11 +546,12 @@ Selon l'antenne utilisée, vous devez régler son gain. Il s'agit de garantir qu
 - Avant de connecter l'appareil à la source d'alimentation, veuillez fixer les antennes aux connecteurs;
 - Connectez l'appareil à la source d'alimentation;
 - Connectez votre PC au port Ethernet;
-- La configuration doit être effectuée à l'aide de l' outil de configuration *"WinBox"* [https://mt.lv/winbox](https://mt.lv/winbox);
+- Établir une connexion à l'aide d'une application mobile. Vous pouvez également utiliser WebFig dans un navigateur Web ou l'outil de configuration "WinBox" à l'adresse [https://mt.lv/winbox](https://mt.lv/winbox); **plusieurs méthodes de configuration sont disponibles pour garantir l’accessibilité;**
 - Téléchargez et ouvrez "WinBox" et *choisissez* l' onglet *"Neighbors"* pour trouver l'appareil;
 - Cliquez sur l'adresse MAC. Le nom d'utilisateur est *"admin"* et il n'y a pas de mot de passe (ou, pour certains modèles, vérifiez les mots de passe utilisateur et sans fil sur l'autocollant);
+- Cliquez sur le bouton "Check for updates" et mettez à jour RouterOS vers la dernière version;
 - Pour une mise à jour manuelle de l'appareil, rendez-vous sur mikrotik.com, sélectionnez votre modèle et localisez les paquets requis dans la section "Downloads";
-- Téléchargez les packages téléchargés dans le menu *"WinBox Files"* et redémarrez l'appareil. En mettant à niveau votre logiciel RouterOS vers la dernière version, vous pouvez garantir des performances, une stabilité et des mises à jour de sécurité optimales;
+- Téléchargez les paquets téléchargés dans le menu "Files" de WebFig ou WinBox et redémarrez l'appareil;
 - Dans le menu *"QuickSet"*, configurez le mode *"PTP Bridge AP"* et choisissez votre pays pour appliquer les paramètres de réglementation du pays;
 - Réglez le gain de l'antenne en fonction de l'antenne utilisée;
 - Configurez le mot de passe de votre routeur dans le champ inférieur.
@@ -553,8 +576,9 @@ Fabricant: Mikrotikls SIA, Unijas 2, Riga, Lettonie, LV1039.
 :::warning
 Ovaj je uređaj potrebno nadograditi na RouterOS v7.6 ili najnoviju verziju kako bi se osigurala sukladnost s lokalnim propisima.
 Odgovornost krajnjih korisnika je da slijede lokalne propise, uključujući rad unutar legalnih frekvencijskih kanala zahtjevi za napajanje, kabliranje i zahtjevi za dinamički odabir frekvencije (DFS). Svi MikroTik radijski uređaji moraju biti profesionalno instaliran.
-Ovaj „RB912UAG-2HPnD“ serija brzi vodič obuhvaća modele: RB912UAG-2HPnD.
 :::
+
+Ovaj „RB912UAG-2HPnD“ serija brzi vodič obuhvaća modele: RB912UAG-2HPnD.
 
 *Ovo je bežični mrežni uređaj. Naziv modela proizvoda možete pronaći na naljepnici kućišta (ID).*
 *Molimo posjetite stranicu s priručnikom na [https://mt.lv/um-hr](https://mt.lv/um-hr) za cjeloviti ažurirani korisnički priručnik. Ili skenirajte QR kod sa svojim mobilnim telefonom.*
@@ -577,11 +601,12 @@ Ovisno o anteni koja se koristi, morate postaviti njezino pojačanje. Time se os
 - Prije spajanja uređaja na izvor napajanja, priključite antene na konektore;
 - Spojite uređaj na izvor napajanja;
 - Spojite svoje računalo na Ethernet priključak;
-- Konfiguraciju treba izvršiti pomoću alata za konfiguraciju *"WinBox"* [https://mt.lv/winbox](https://mt.lv/winbox);
+- Uspostavite vezu pomoću mobilne aplikacije. Opcionalno, koristite WebFig u web pregledniku ili alat za konfiguraciju "WinBox" na [https://mt.lv/winbox](https://mt.lv/winbox); **dostupne su različite metode konfiguracije kako bi se osigurala pristupačnost;**
 - Preuzmite i otvorite *"WinBox"* i odaberite karticu *"Neighbors"* kako biste pronašli uređaj;
 - Kliknite na MAC adresu. Korisničko ime je *"admin"* i nema zaporke (ili, za neke modele, provjerite korisničku i bežičnu lozinku na naljepnici);
+- Kliknite gumb "Check for updates" i ažurirajte RouterOS na najnoviju verziju;
 - Za ručnu nadogradnju uređaja posjetite mikrotik.com, odaberite svoj model i pronađite potrebne pakete u odjeljku "Downloads";
-- Učitajte preuzete pakete u izbornik *"WinBox Files"* i ponovno pokrenite uređaj. Nadogradnjom vašeg RouterOS softvera na najnoviju verziju, možete osigurati optimalne performanse, stabilnost i sigurnosna ažuriranja;
+- Učitajte preuzete pakete u WebFig ili WinBox "Files" izbornik i ponovno pokrenite uređaj;
 - U izborniku *"QuickSet"* postavite način rada *"PTP Bridge AP"* i odaberite svoju državu kako biste primijenili postavke propisa zemlje;
 - Postavite pojačanje antene, ovisno o korištenoj anteni;
 - U donjem polju postavite lozinku za usmjerivač.
@@ -606,8 +631,9 @@ Proizvođač: Mikrotikls SIA, Unijas 2, Riga, Latvija, LV1039.
 :::warning
 Ezt az eszközt frissíteni kell a RouterOS v7.6-ra vagy a legújabb verzióra, hogy biztosítsák a helyi hatóságok előírásainak való megfelelést.
 A végfelhasználók felelőssége a helyi országos előírások betartása, ideértve a törvényes frekvenciacsatornákon keresztüli működést is teljesítményre, kábelezésre és dinamikus frekvenciaválasztásra (DFS) vonatkozó követelmények. Az összes MikroTik rádiókészüléknek lennie kell szakszerűen telepítve.
-Ez a "RB912UAG-2HPnD" sorozat Gyors útmutató a következő modellekre terjed ki: RB912UAG-2HPnD.
 :::
+
+Ez a "RB912UAG-2HPnD" sorozat Gyors útmutató a következő modellekre terjed ki: RB912UAG-2HPnD.
 
 *Ez a vezeték nélküli hálózati eszköz. A terméktípus nevét a tok címkéjén (ID) találhatja meg.*
 *Kérjük, keresse fel a használati útmutatót a [https://mt.lv/um-hu](https://mt.lv/um-hu) oldalon a teljes, legfrissebb használati útmutatóért. Vagy beolvashatja a QR-kódot mobiltelefonjával.*
@@ -630,11 +656,12 @@ A használt antennától függően be kell állítania annak erősítését. Enn
 - Mielőtt csatlakoztatná a készüléket az áramforráshoz, csatlakoztassa az antennákat a csatlakozókhoz;
 - Csatlakoztassa a készüléket az áramforráshoz;
 - Csatlakoztassa számítógépét az Ethernet porthoz;
-- *A konfigurációt a "WinBox"* konfigurációs eszközzel kell elvégezni: [https://mt.lv/winbox](https://mt.lv/winbox);
+- Kapcsolat létesítése mobilalkalmazás segítségével. Vagy használja a WebFig-et egy webböngészőben vagy a "WinBox" konfigurációs eszközt a [https://mt.lv/winbox](https://mt.lv/winbox) címen; **számos konfigurációs módszer áll rendelkezésre az akadálymentesség biztosításához;**
 - Töltse le és nyissa meg *a "WinBox"-t*, majd válassza ki a *"Neighbors"* lapot az eszköz megkereséséhez;
 - Kattintson a MAC-címre. A felhasználónév *"admin"*, és nincs jelszó (vagy egyes modelleknél ellenőrizze a felhasználói és vezeték nélküli jelszavakat a matricán);
+- Kattintson a "Check for updates" gombra, és frissítse a RouterOS-t a legújabb verzióra;
 - Az eszköz kézi frissítéséhez látogasson el a mikrotik.com oldalra, válassza ki a modelljét, és találja meg a szükséges csomagokat a "Downloads" részben;
-- Töltse fel a letöltött csomagokat a *"WinBox Files"* menübe, és indítsa újra az eszközt. A RouterOS szoftverének a legújabb verzióra való frissítésével optimális teljesítményt, stabilitást és biztonsági frissítéseket biztosíthat;
+- Töltse fel a letöltött csomagokat a WebFig vagy WinBox "Files" menübe, majd indítsa újra az eszközt;
 - A *"QuickSet"* menüben állítsa be a *"PTP Bridge AP"* módot, és válassza ki az országot az országszabályozási beállítások alkalmazásához;
 - Állítsa be az antenna erősítését a használt antennától függően;
 - Állítsa be az útválasztó jelszavát az alsó mezőben.
@@ -718,6 +745,8 @@ Questo dispositivo deve essere aggiornato a RouterOS v7.6 o alla versione più r
 È responsabilità dell'utente finale seguire le normative locali locali, incluso il funzionamento nei canali di frequenza legali, in uscita requisiti di alimentazione, cablaggio e selezione della frequenza dinamica (DFS). Tutti i dispositivi radio MikroTik devono essere installato professionalmente.
 :::
 
+Questa serie di guide rapide "RB912UAG-2HPnD" copre i modelli: RB912UAG-2HPnD.
+
 *Questo è un dispositivo di rete wireless. È possibile trovare il nome del modello del prodotto sull'etichetta della custodia (ID).*
 *Visitare la pagina del manuale dell'utente su [https://mt.lv/um-it](https://mt.lv/um-it) per il manuale utente completamente aggiornato. Oppure scansiona il codice QR con il tuo cellulare.*
 *Specifiche tecniche, brochure e maggiori informazioni sui prodotti su [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -739,11 +768,12 @@ A seconda dell'antenna utilizzata, è necessario impostare il suo guadagno. Ques
 - Prima di collegare il dispositivo alla fonte di alimentazione, collegare le antenne ai connettori;
 - Collegare il dispositivo alla fonte di alimentazione;
 - Collega il tuo PC alla porta Ethernet;
-- La configurazione deve essere effettuata utilizzando lo strumento di configurazione *"WinBox"* [https://mt.lv/winbox](https://mt.lv/winbox);
+- Stabilire una connessione tramite un'applicazione mobile. In alternativa, utilizza WebFig in un browser web o lo strumento di configurazione "WinBox" all'indirizzo [https://mt.lv/winbox](https://mt.lv/winbox); **sono disponibili diversi metodi di configurazione per garantire l’accessibilità;**
 - Scarica e apri *"WinBox"* e scegli la scheda *"Neighbors"* per trovare il dispositivo;
 - Fare clic sull'indirizzo MAC. Il nome utente è *"admin"* e non è presente alcuna password (oppure, per alcuni modelli, controllare le password utente e wireless sull'adesivo);
+- Fai clic sul pulsante "Check for updates" e aggiorna RouterOS all'ultima versione;
 - Per aggiornare manualmente il dispositivo, visitare mikrotik.com, selezionare il modello e individuare i pacchetti necessari nella sezione "Downloads";
-- Carica i pacchetti scaricati nel menu *"WinBox Files"* e riavvia il dispositivo. Aggiornando il software RouterOS all'ultima versione, puoi garantire prestazioni, stabilità e aggiornamenti di sicurezza ottimali;
+- Carica i pacchetti scaricati nel menu "Files" di WebFig o WinBox e riavvia il dispositivo;
 - Nel menu *"QuickSet"* impostare la modalità *"PTP Bridge AP"* e scegliere il proprio paese, per applicare le impostazioni della normativa nazionale;
 - Impostare il guadagno dell'antenna, a seconda dell'antenna utilizzata;
 - Imposta la password del tuo router nel campo in basso.
@@ -768,8 +798,9 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 :::warning
 Það þarf að uppfæra þetta tæki í RouterOS v7.6 eða nýjustu útgáfuna til að tryggja samræmi við reglugerðir sveitarfélaga.
 Það er ábyrgð notendanna að fylgja reglugerðum á staðnum, þar með talið rekstri innan löglegra tíðnisviða, framleiðsla afl, kaðall kröfur og Dynamic Frequency Val (DFS) kröfur. Öll MikroTik útvarpstæki verða að vera faglega sett upp.
-Þessi „RB912UAG-2HPnD“ röð flýtileiðbeiningar ná yfir gerðir: RB912UAG-2HPnD.
 :::
+
+Þessi „RB912UAG-2HPnD“ röð flýtileiðbeiningar ná yfir gerðir: RB912UAG-2HPnD.
 
 *Þetta er þráðlaust net tæki. Þú getur fundið heiti vörulíkansins á merkimiðanum (ID).*
 *Vinsamlegast farðu á notendahandbókarsíðuna á [https://mt.lv/um-is](https://mt.lv/um-is) fyrir allar uppfærðar notendahandbækur. Eða skannaðu QR kóða með farsímanum þínum.*
@@ -792,11 +823,12 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 - Áður en tækið er tengt við aflgjafann skaltu tengja loftnetin við tengin;
 - Tengdu tækið við aflgjafa;
 - Tengdu tölvuna þína við Ethernet tengið;
-- Stillingar ættu að fara fram með því að nota *"WinBox"* stillingartólið [https://mt.lv/winbox](https://mt.lv/winbox);
+- Búið til tengingu með því að nota farsímaforrit. Eða notaðu WebFig í vafra eða stilliverkfærið "WinBox" á [https://mt.lv/winbox](https://mt.lv/winbox); **margar stillingaraðferðir eru í boði til að tryggja aðgengi;**
 - Sæktu og opnaðu "WinBox" og *veldu* "Neighbors" flipann *til* að finna tækið;
 - Smelltu á MAC vistfangið. Notandanafnið er *"admin"* og það er ekkert lykilorð (eða, fyrir sumar gerðir, athugaðu notanda og þráðlausa lykilorð á límmiðanum);
+- Smelltu á "Check for updates" hnappinn og uppfærðu RouterOS í nýjustu útgáfu;
 - Til að uppfæra tækið handvirkt, farðu á mikrotik.com, veldu módelið þitt og finndu nauðsynlegu pakkana í kaflanum "Downloads";
-- Hladdu niður niðurhaluðum pakka í *"WinBox Files"* valmyndina og endurræstu tækið. Með því að uppfæra RouterOS hugbúnaðinn þinn í nýjustu útgáfuna geturðu tryggt hámarksafköst, stöðugleika og öryggisuppfærslur;
+- Hlaða niður pökkum í WebFig eða WinBox "Files" valmynd og endurræsa tækið;
 - Í *"QuickSet"* valmyndinni skaltu setja upp *"PTP Bridge AP"* ham og velja land þitt, til að beita landsreglustillingum;
 - Stilltu loftnetsstyrkinn, eftir því hvaða loftnet er notað;
 - Settu upp lykilorðið þitt fyrir leiðina í neðsta reitnum.
@@ -823,6 +855,8 @@ Denne enheten må oppgraderes til RouterOS v7.6 eller den nyeste versjonen for �
 Det er sluttbrukernes ansvar å følge lokale lands forskrifter, inkludert drift innen lovlige frekvenskanaler, output strøm, kabling og krav til dynamisk frekvensvalg (DFS). Alle MikroTik-radioenheter må være profesjonelt installert.
 :::
 
+Denne "RB912UAG-2HPnD" hurtigveiledningsserien dekker modellene: RB912UAG-2HPnD.
+
 *Dette er trådløs nettverksenhet. Du kan finne produktmodellnavnet på etiketten (ID).*
 *Vennligst besøk bruksanvisningen på [https://mt.lv/um-no](https://mt.lv/um-no) for den fulle oppdaterte bruksanvisningen. Eller skann QR-koden med mobiltelefonen din.*
 *Tekniske spesifikasjoner, brosjyrer og mer info om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -844,11 +878,12 @@ Avhengig av hvilken antenne du bruker, må du stille inn dens forsterkning. Dett
 - Før du kobler enheten til strømkilden, må du feste antennene til kontaktene;
 - Koble enheten til strømkilden;
 - Koble PC-en til Ethernet-porten;
-- Konfigurasjon bør gjøres ved å bruke *"WinBox"-* konfigurasjonsverktøyet [https://mt.lv/winbox](https://mt.lv/winbox);
+- Opprett forbindelse ved hjelp av en mobilapplikasjon. Alternativt kan du bruke WebFig i en nettleser eller konfigurasjonsverktøyet "WinBox" på [https://mt.lv/winbox](https://mt.lv/winbox); **flere konfigurasjonsmetoder er tilgjengelige for å sikre tilgjengelighet;**
 - Last ned og åpne *"WinBox"*, og velg fanen *"Neighbors"* for å finne enheten;
 - Klikk på MAC-adressen. Brukernavnet er *"admin"* og det er ikke noe passord (eller, for noen modeller, sjekk bruker- og trådløst passord på klistremerket);
+- Klikk på "Check for updates" -knappen og oppdater RouterOS til den nyeste versjonen;
 - For manuell oppdatering av enheten, gå til mikrotik.com, velg modellen din og finn de nødvendige pakkene i seksjonen "Downloads";
-- Last ned nedlastede pakker til *"WinBox Files"*-menyen og start enheten på nytt. Ved å oppgradere RouterOS-programvaren til den nyeste versjonen kan du sikre optimal ytelse, stabilitet og sikkerhetsoppdateringer;
+- Last opp nedlastede pakker til WebFig- eller WinBox-"Files" -menyen og start enheten på nytt;
 - I *"QuickSet"-* menyen setter du opp *"PTP Bridge AP"-* modus og velger ditt land for å bruke landreguleringsinnstillinger;
 - Still inn antenneforsterkningen, avhengig av antennen som brukes;
 - Sett opp ruterpassordet ditt i det nederste feltet.
@@ -873,8 +908,9 @@ Produsent: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 :::warning
 Šį įrenginį reikia atnaujinti į „RouterOS v7.6“ arba naujausią versiją, kad būtų užtikrinta atitiktis vietinės valdžios nuostatoms.
 Galutiniai vartotojai yra atsakingi už vietinių šalies įstatymų laikymąsi, įskaitant veikimą legaliais dažnių kanalais galios, kabelių ir dinaminio dažnio pasirinkimo (DFS) reikalavimai. Visi „MikroTik“ radijo prietaisai turi būti profesionaliai sumontuota.
-Šis „RB912UAG-2HPnD“ serijos trumpasis vadovas apima modelius: RB912UAG-2HPnD.
 :::
+
+Šis „RB912UAG-2HPnD“ serijos trumpasis vadovas apima modelius: RB912UAG-2HPnD.
 
 *Tai yra belaidžio tinklo įrenginys. Produkto modelio pavadinimą galite rasti dėklo etiketėje (ID).*
 *Norėdami gauti išsamesnį vartotojo vadovą, apsilankykite vartotojo vadovo puslapyje [https://mt.lv/um-lt](https://mt.lv/um-lt). Arba nuskaitykite QR kodą savo mobiliuoju telefonu.*
@@ -897,11 +933,12 @@ Priklausomai nuo naudojamos antenos, turite nustatyti jos stiprinimą. Tuo sieki
 - Prieš prijungdami įrenginį prie maitinimo šaltinio, prijunkite antenas prie jungčių;
 - Prijunkite įrenginį prie maitinimo šaltinio;
 - Prijunkite kompiuterį prie Ethernet prievado;
-- Konfigūruoti reikia naudojant *"WinBox"* konfigūravimo įrankį [https://mt.lv/winbox](https://mt.lv/winbox);
+- Sukurkite ryšį naudodami mobilųjį programėlę. Alternatyviai naudokite WebFig naršyklėje arba konfigūracijos įrankį "WinBox" adresu [https://mt.lv/winbox](https://mt.lv/winbox); **galimi keli konfigūravimo metodai prieinamumui užtikrinti;**
 - Atsisiųskite ir atidarykite *"WinBox"* ir pasirinkite skirtuką *"Neighbors"*, kad surastumėte įrenginį;
 - Spustelėkite MAC adresą. Vartotojo vardas yra *"admin"* ir nėra slaptažodžio (arba, kai kuriuose modeliuose, patikrinkite vartotojo ir belaidžio ryšio slaptažodžius ant lipduko);
+- Paspauskite mygtuką "Check for updates" ir atnaujinkite RouterOS iki naujausios versijos;
 - Norėdami rankiniu būdu atnaujinti įrenginį, eikite į mikrotik.com, pasirinkite savo modelį ir raskite reikalingus paketus skiltyje "Downloads";
-- Įkelkite atsisiųstus paketus į *"WinBox Files"* meniu ir paleiskite įrenginį iš naujo. Atnaujinę RouterOS programinę įrangą į naujausią versiją, galite užtikrinti optimalų našumą, stabilumą ir saugos naujinimus;
+- Įkraukite atsisiųstus paketus į WebFig arba WinBox "Files" meniu ir paleiskite prietaisą iš naujo;
 - *"QuickSet"* meniu nustatykite *"PTP Bridge AP"* režimą ir pasirinkite savo šalį, kad pritaikytumėte šalies reguliavimo nustatymus;
 - Nustatykite antenos stiprinimą, priklausomai nuo naudojamos antenos;
 - Apatiniame lauke nustatykite maršrutizatoriaus slaptažodį.
@@ -926,9 +963,10 @@ Gamintojas: Mikrotikls SIA, Unijas 2, Ryga, Latvija, LV1039.
 :::warning
 Šīs ierīces programmatūra ir jāatjaunina uz RouterOS v7.6 vai jaunāku versiju, lai nodrošinātu atbilstību vietējai likumdošanai.
 Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot darbību likumīgos frekvences kanālos, jaudas izvadi, kabeļu prasības un dinamiskās frekvences izvēles (DFS) prasības. Visām MikroTik radio ierīcēm jābūt profesionāli uzstādītām.
-Šī ir RB912UAG-2HPnD produkta īsā rokasgrāmata.
 
 :::
+
+Šī ir RB912UAG-2HPnD produkta īsā rokasgrāmata.
 
 -
 
@@ -953,11 +991,12 @@ Atkarībā no izmantotās antenas jums jāiestata tās pastiprinājums. Tas ir p
 - Pirms ierīces pievienošanas strāvas avotam, lūdzu, pievienojiet antenas savienotājiem;
 - Pievienojiet ierīci strāvas avotam;
 - Pievienojiet datoru Ethernet portam;
-- Konfigurācija jāveic, izmantojot konfigurācijas rīku *"WinBox"* [https://mt.lv/winbox](https://mt.lv/winbox);
+- Izveidojiet savienojumu, izmantojot mobilās lietotnes. Kā alternatīvu varat izmantot WebFig pārlūkprogrammā vai konfigurācijas rīku "WinBox" vietnē [https://mt.lv/winbox](https://mt.lv/winbox); **vairāki konfigurēšanas veidi ir pieejami piekļūstamības nodrošināšanai;**
 - Lejupielādējiet un atveriet *"WinBox"* un izvēlieties cilni *"Neighbors"*, lai atrastu ierīci;
 - Noklikšķiniet uz MAC adreses. Lietotājvārds ir *"admin"* un nav paroles (vai dažiem modeļiem pārbaudiet lietotāja un bezvadu paroles uz uzlīmes);
+- Noklikšķiniet uz pogas "Check for updates" un atjauniniet RouterOS līdz jaunākajai versijai;
 - Lai manuāli atjauninātu ierīci, apmeklējiet mikrotik.com, izvēlieties savu modeli un atrodiet nepieciešamās pakotnes sadaļā "Downloads";
-- Augšupielādējiet lejupielādētās pakotnes izvēlnē *"WinBox Files"* un restartējiet ierīci. Jauninot savu RouterOS programmatūru uz jaunāko versiju, varat nodrošināt optimālu veiktspēju, stabilitāti un drošības atjauninājumus;
+- Augšupielādējiet lejupielādētās pakotnes uz WebFig vai WinBox sadaļu "Files" un pārstartējiet ierīci;
 - Izvēlnē *"QuickSet"* iestatiet *"PTP Bridge AP"* režīmu un izvēlieties savu valsti, lai piemērotu likumā noteiktos iestatījumus;
 - Iestatiet antenas pastiprinājumu atkarībā no izmantotās antenas;
 - Apakšējā laukā iestatiet maršrutētāja paroli.
@@ -982,8 +1021,9 @@ Ražotājs: Mikrotikls SIA, Ūnijas 2, Rīga, Latvija, LV1039.
 :::warning
 Dan l-apparat jeħtieġ li jiġi aġġornat għal RouterOS v7.6 jew l-aħħar verżjoni biex tkun assigurata l-konformità mar-regolamenti tal-awtorità lokali.
 Hija r-responsabbiltà tal-utenti finali li jsegwu r-regolamenti lokali tal-pajjiż, inkluż l-operazzjoni fil-kanali tal-frekwenza legali, tal-ħruġ qawwa, ħtiġiet ta 'kejbils, u Reklamar ta' Frekwenza Dinamika (DFS). L-apparati kollha tar-radju MikroTik għandhom ikunu installat professjonalment.
-Din is-serje "RB912UAG-2HPnD" Gwida ta 'malajr tkopri mudelli: RB912UAG-2HPnD.
 :::
+
+Din is-serje "RB912UAG-2HPnD" Gwida ta 'malajr tkopri mudelli: RB912UAG-2HPnD.
 
 *Dan huwa Apparat tan-Netwerk Wireless. Tista 'ssib l-isem tal-mudell tal-prodott fuq it-tikketta tal-każ (ID).*
 *Jekk jogħġbok żur il-paġna manwal tal-utent fuq [https://mt.lv/um-mt](https://mt.lv/um-mt) għall-manwal aġġornat tal-utent. Jew skennja l-kodiċi QR bit-telefon ċellulari tiegħek.*
@@ -1006,11 +1046,12 @@ Jiddependi fuq l-antenna użata, trid tissettja l-gwadann tagħha. Dan biex jiż
 - Qabel ma tgħaqqad l-apparat mas-sors tal-enerġija, jekk jogħġbok waħħal l-antenni mal-konnetturi;
 - Qabbad l-apparat mas-sors tal-enerġija;
 - Qabbad il-PC tiegħek mal-port Ethernet;
-- Il-konfigurazzjoni għandha ssir bl-użu tal -għodda tal-konfigurazzjoni *"WinBox"* [https://mt.lv/winbox](https://mt.lv/winbox);
+- Ewlenija bl-użu ta 'applikazzjoni mobbli. Bħala alternattiva, uża l-WebFig f'browser jew l-għodda ta' konfigurazzjoni "WinBox" fuq [https://mt.lv/winbox](https://mt.lv/winbox); **metodi multipli ta’ konfigurazzjoni huma disponibbli biex tiġi żgurata l-aċċessibbiltà;**
 - Niżżel u tiftaħ *"WinBox"*, u agħżel it- tab *"Neighbors"* biex issib l-apparat;
 - Ikklikkja fuq l-indirizz MAC. L-isem tal-utent huwa *"admin"* u m'hemm l-ebda password (jew, għal xi mudelli, iċċekkja l-passwords tal-utent u mingħajr fili fuq l-istiker);
+- Ikklikkja fuq il-buttuna "Check for updates" u agħġorna l-RouterOS għall-aħħar verżjoni;
 - Għal aġġornament manwali tal-apparat, żur mikrotik.com, agħżel il-mudell tiegħek u sib il-pakketti meħtieġa fis-sezzjoni "Downloads";
-- Ittella pakketti mniżżla fil- menu *"WinBox Files"* u reboot l-apparat. Billi taġġorna s-softwer RouterOS tiegħek għall-aħħar verżjoni, tista 'tiżgura l-aħjar prestazzjoni, stabbiltà u aġġornamenti tas-sigurtà;
+- Żid id-pakketti li dawn tniżżel fil-meni "Files" ta 'WebFig jew WinBox u rirreboot l-apparat;
 - Fil- menu *"QuickSet"* waqqaf il -mod *"PTP Bridge AP"* u agħżel pajjiżek, biex tapplika l-issettjar tar-regolamentazzjoni tal-pajjiż;
 - Issettja l-gwadann tal-antenna, skont l-antenna użata;
 - Issettja l-password tar-router tiegħek fil-qasam t'isfel.
@@ -1037,6 +1078,8 @@ Dit apparaat moet worden geüpgraded naar RouterOS v7.6 of de nieuwste versie om
 Het is de verantwoordelijkheid van de eindgebruiker om de lokale landelijke voorschriften, inclusief werking binnen wettelijke frequentiekanalen, te volgen vermogen, bekabelingseisen en Dynamic Frequency Selection (DFS) -vereisten. Alle MikroTik-radioapparatuur moet zijn professioneel geïnstalleerd.
 :::
 
+Deze "RB912UAG-2HPnD" serie snelgidsen behandelt modellen: RB912UAG-2HPnD.
+
 *Dit is een draadloos netwerkapparaat. U kunt de naam van het productmodel vinden op het etiket van de behuizing (ID).*
 *Ga naar de gebruikerspagina op [https://mt.lv/um-nl](https://mt.lv/um-nl) voor de volledige bijgewerkte gebruikershandleiding. Of scan de QR-code met uw mobiele telefoon.*
 *Technische specificaties, brochures en meer informatie over producten op [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -1058,11 +1101,12 @@ Afhankelijk van de gebruikte antenne, moet u de versterking instellen. Dit is om
 - Voordat u het apparaat op de stroombron aansluit, sluit u de antennes aan op de connectoren;
 - Sluit het apparaat aan op de stroombron;
 - Sluit uw pc aan op de Ethernet-poort;
-- Configuratie moet worden gemaakt met behulp van de *"WinBox"* -configuratietool [https://mt.lv/winbox](https://mt.lv/winbox);
+- Maak verbinding met behulp van een mobiele applicatie. Als alternatief kunt u WebFig gebruiken in een webbrowser of het configuratiehulpmiddel "WinBox" op [https://mt.lv/winbox](https://mt.lv/winbox); **er zijn meerdere configuratiemethoden beschikbaar om toegankelijkheid te waarborgen;**
 - Download en open *"WinBox"* en kies het tabblad *"Neighbors"* om het apparaat te vinden;
 - Klik op het MAC-adres. De gebruikersnaam is *"admin"* en er is geen wachtwoord (of, voor sommige modellen, controleer gebruikers- en draadloze wachtwoorden op de sticker);
+- Klik op de knop "Check for updates" en update RouterOS naar de nieuwste versie;
 - Voor een handmatige update van het apparaat, ga naar mikrotik.com, selecteer uw model en vind de benodigde pakketten in de sectie "Downloads";
-- Upload gedownloade pakketten naar het menu *"WinBox Files"* en start het apparaat opnieuw op. Door uw RouterOS-software te upgraden naar de nieuwste versie, kunt u zorgen voor optimale prestaties, stabiliteit en beveiligingsupdates;
+- Upload gedownloade pakketten naar het WebFig- of WinBox-"Files"-menu en herstart het apparaat;
 - Stel in het menu *"QuickSet"* de modus *"PTP Bridge AP"* in en kies uw land om de instellingen voor landregulering toe te passen;
 - Stel de antenneversterking in, afhankelijk van de gebruikte antenne;
 - Stel uw routerwachtwoord in het onderste veld in.
@@ -1087,8 +1131,9 @@ Fabrikant: Mikrotikls SIA, Unijas 2, Riga, Letland, LV1039.
 :::warning
 To urządzenie musi zostać zaktualizowane do wersji RouterOS v7.6 lub najnowszej wersji, aby zapewnić zgodność z przepisami władz lokalnych.
 Użytkownicy końcowi są zobowiązani do przestrzegania lokalnych przepisów krajowych, w tym działania w ramach legalnych kanałów częstotliwości wymagania dotyczące zasilania, okablowania i dynamicznego wyboru częstotliwości (DFS). Wszystkie urządzenia radiowe MikroTik muszą być profesjonalnie zainstalowany.
-Niniejsza skrócona instrukcja „RB912UAG-2HPnD” obejmuje modele: RB912UAG-2HPnD.
 :::
+
+Niniejsza skrócona instrukcja „RB912UAG-2HPnD” obejmuje modele: RB912UAG-2HPnD.
 
 *To jest urządzenie sieci bezprzewodowej. Nazwę modelu produktu można znaleźć na etykiecie skrzynki (ID).*
 *Odwiedź stronę instrukcji użytkownika na [https://mt.lv/um-pl](https://mt.lv/um-pl), aby uzyskać pełną aktualną instrukcję obsługi. Lub zeskanuj kod QR za pomocą telefonu komórkowego.*
@@ -1111,11 +1156,12 @@ W zależności od zastosowanej anteny należy ustawić jej wzmocnienie. Ma to na
 - Przed podłączeniem urządzenia do źródła zasilania należy podłączyć anteny do złączy;
 - Podłącz urządzenie do źródła zasilania;
 - Podłącz swój komputer do portu Ethernet;
-- Konfiguracji należy dokonać za pomocą narzędzia konfiguracyjnego *"WinBox"* [https://mt.lv/winbox](https://mt.lv/winbox);
+- Utwórz połączenie za pomocą aplikacji mobilnej. Alternatywnie użyj WebFig w przeglądarce internetowej lub narzędzia konfiguracyjnego "WinBox" pod adresem [https://mt.lv/winbox](https://mt.lv/winbox); **dostępnych jest wiele metod konfiguracji w celu zapewnienia dostępności;**
 - Pobierz i otwórz *"WinBox"*, a następnie wybierz kartę *"Neighbors"*, aby znaleźć urządzenie;
 - Kliknij adres MAC. Nazwa użytkownika to *"admin"* i nie ma hasła (lub, w przypadku niektórych modeli, sprawdź hasło użytkownika i hasła sieci bezprzewodowej na naklejce);
+- Kliknij przycisk "Check for updates" i zaktualizuj RouterOS do najnowszej wersji;
 - Aby ręcznie zaktualizować urządzenie, odwiedź mikrotik.com, wybierz swój model i znajdź wymagane pakiety w sekcji "Downloads";
-- Prześlij pobrane pakiety do menu *"WinBox Files"* i uruchom ponownie urządzenie. Aktualizując oprogramowanie RouterOS do najnowszej wersji, możesz zapewnić optymalną wydajność, stabilność i aktualizacje zabezpieczeń;
+- Wgraj pobrane pakiety do menu "Files" w WebFig lub WinBox i zrestartuj urządzenie;
 - W menu *"QuickSet"* ustaw tryb *"PTP Bridge AP"* i wybierz swój kraj, aby zastosować ustawienia przepisów krajowych;
 - Ustaw wzmocnienie anteny w zależności od używanej anteny;
 - Skonfiguruj hasło routera w dolnym polu.
@@ -1140,8 +1186,9 @@ Producent: Mikrotikls SIA, Unijas 2, Riga, Łotwa, LV1039.
 :::warning
 Este dispositivo precisa ser atualizado para o RouterOS v7.6 ou a versão mais recente para garantir a conformidade com os regulamentos das autoridades locais.
 É responsabilidade do usuário final seguir as regulamentações locais do país, incluindo a operação dentro dos canais de frequência legal, saída requisitos de alimentação, cabeamento e Seleção Dinâmica de Frequência (DFS). Todos os dispositivos de rádio MikroTik devem ser instalado profissionalmente.
-Este Guia Rápido da série "RB912UAG-2HPnD" abrange modelos: RB912UAG-2HPnD.
 :::
+
+Este Guia Rápido da série "RB912UAG-2HPnD" abrange modelos: RB912UAG-2HPnD.
 
 *Este é o dispositivo de rede sem fio. Você pode encontrar o nome do modelo do produto no rótulo da caixa (ID).*
 *Visite a página do manual do usuário em [https://mt.lv/um-pt](https://mt.lv/um-pt) para obter o manual do usuário completo e atualizado. Ou digitalize o código QR com seu telefone celular.*
@@ -1164,11 +1211,12 @@ Dependendo da antena usada, você deve definir seu ganho. Isso é para garantir 
 - Antes de conectar o dispositivo à fonte de alimentação, conecte as antenas aos conectores;
 - Conecte o dispositivo à fonte de alimentação;
 - Conecte seu PC à porta Ethernet;
-- A configuração deve ser feita através da ferramenta de configuração "WinBox" [https://mt.lv/winbox](https://mt.lv/winbox);
+- Estabelecer uma conexão usando um aplicativo móvel. Alternativamente, use o WebFig em um navegador da web ou a ferramenta de configuração "WinBox" em [https://mt.lv/winbox](https://mt.lv/winbox); **estão disponíveis vários métodos de configuração para garantir a acessibilidade;**
 - Baixe e abra o “WinBox” e escolha o guia “Vizinhos” para encontrar um dispositivo;
 - Clique no endereço MAC. O nome de usuário é “admin” e não há senha (ou, para alguns modelos, verifique se a senha do usuário é wireless sem adesivo);
+- Clique no botão "Check for updates" e atualize o RouterOS para a versão mais recente;
 - Para atualizar manualmente o dispositivo, visite mikrotik.com, selecione o seu modelo e localize os pacotes necessários na seção "Downloads";
-- Carregue os pacotes baixados para o menu "WinBox Files" e reinicie o dispositivo. Ao atualizar o software RouterOS para a versão mais recente, você pode garantir desempenho ideal, estabilidade e atualizações de segurança;
+- Carregue os pacotes baixados no menu "Files" do WebFig ou WinBox e reinicie o dispositivo;
 - No menu “QuickSet”, configure o modo “PTP Bridge AP” e escolha o seu país, para aplicar as configurações regulatórias do país;
 - Definir um gancho de antena, dependendo da antena utilizada;
 - Configure uma senha do roteador no campo inferior.
@@ -1193,8 +1241,9 @@ Fabricante: Mikrotikls SIA, Unijas 2, Riga, Letônia, LV1039.
 :::warning
 Acest dispozitiv trebuie actualizat la RouterOS v7.6 sau cea mai recentă versiune pentru a asigura respectarea reglementărilor autorității locale.
 Este responsabilitatea utilizatorilor finali să urmeze reglementările locale ale țării, inclusiv operarea în cadrul canalelor de frecvență legale cerințe de alimentare, cabluri și cerințe de selecție a frecvenței dinamice (DFS). Toate dispozitivele radio MikroTik trebuie să fie instalat profesional.
-Acest Ghid rapid seria "RB912UAG-2HPnD" acoperă modele: RB912UAG-2HPnD.
 :::
+
+Acest Ghid rapid seria "RB912UAG-2HPnD" acoperă modele: RB912UAG-2HPnD.
 
 *Acesta este dispozitivul de rețea wireless. Puteți găsi numele modelului produsului pe eticheta carcasei (ID).*
 *Vă rugăm să vizitați pagina manualului utilizatorului de pe [https://mt.lv/um-ro](https://mt.lv/um-ro) pentru manualul complet actualizat. Sau scanează codul QR cu telefonul tău mobil.*
@@ -1217,11 +1266,13 @@ Acest Ghid rapid seria "RB912UAG-2HPnD" acoperă modele: RB912UAG-2HPnD.
 - Înainte de a conecta dispozitivul la sursa de alimentare, vă rugăm să atașați antenele la conectori;
 - Conectați dispozitivul la sursa de alimentare;
 - Conectați computerul la portul Ethernet;
-- O configurație se face folosind instrumentul de configurare "WinBox" [https://mt.lv/winbox](https://mt.lv/winbox);
+- Stabiliți o conexiune folosind o aplicație mobilă. Alternativ, utilizați WebFig într-un browser web sau instrumentul de configurare "WinBox" la [https://mt.lv/winbox](https://mt.lv/winbox); **sunt disponibile mai multe metode de configurare pentru a asigura accesibilitatea;**
 - Faça o download e abra "WinBox" and scolha a guide "Neighbours" pentru a găsi o dispozitiv;
 - Clic fără adresa MAC. O nome de ususivo é "admin" e não há senha (ou, para alguns modelos, verificare as senhas de ususivo e wireless no adesivo);
+- Faceți clic pe butonul "Check for updates" și actualizați RouterOS la cea mai recentă versiune;
 - Pentru actualizarea manuală a dispozitivului, accesați mikrotik.com, selectați modelul dvs. și găsiți pachetele necesare în secțiunea "Downloads";
-- Căutați pacotele scăzute pentru meniul „Fișiere WinBox” și reinițializați dispozitivul. Actualizându-vă software-ul RouterOS la cea mai recentă versiune, puteți garanta performanță optimă, stabilitate și actualizări de securitate;
+- Încărcați pachetele descărcate în meniul "Files" al WebFig sau WinBox și reporniți dispozitivul;
+- Prin actualizarea software-ului RouterOS la cea mai recentă versiune, puteți asigura performanță, stabilitate și actualizări de securitate optime;
 - Din meniul "QuickSet", configurați modul „PTP Bridge AP” și alegeți țara dvs., pentru a aplica setările de reglementare ale țării;
 - Defina o ganho da antenna, in functie de antena folosita;
 - Configurați un senha do roteador no campo inferior.
@@ -1246,8 +1297,9 @@ Producător: Mikrotikls SIA, Unijas 2, Riga, Letonia, LV1039.
 :::warning
 Toto zariadenie musí byť aktualizované na RouterOS v7.6 alebo na najnovšiu verziu, aby sa zabezpečilo dodržiavanie predpisov miestnych úradov.
 Je na koncových užívateľoch, aby dodržiavali miestne predpisy krajiny, vrátane prevádzky v rámci legálnych frekvenčných kanálov a výstupov požiadavky na energiu, kabeláž a dynamický výber frekvencie (DFS). Všetky rádiové zariadenia MikroTik musia byť profesionálne nainštalovaný.
-Táto stručná príručka „RB912UAG-2HPnD“ zahŕňa modely: RB912UAG-2HPnD.
 :::
+
+Táto stručná príručka „RB912UAG-2HPnD“ zahŕňa modely: RB912UAG-2HPnD.
 
 *Toto je bezdrôtové sieťové zariadenie. Názov modelu produktu nájdete na štítku prípadu (ID).*
 *Úplnú aktualizovanú používateľskú príručku nájdete na stránke používateľskej príručky na adrese [https://mt.lv/um-sk](https://mt.lv/um-sk). Alebo naskenujte QR kód pomocou mobilného telefónu.*
@@ -1270,11 +1322,12 @@ V závislosti od použitej antény musíte nastaviť jej zisk. Tým sa zabezpeč
 - Pred pripojením zariadenia k zdroju napájania pripojte antény ku konektorom;
 - Pripojte zariadenie k zdroju napájania;
 - Pripojte počítač k portu Ethernet;
-- Konfigurácia by mala byť vykonaná pomocou konfiguračného nástroja *"WinBox"* [https://mt.lv/winbox](https://mt.lv/winbox);
+- Vytvorte pripojenie pomocou mobilnej aplikácie. Alternatívne použite WebFig v webovom prehliadači alebo nástroj na konfiguráciu "WinBox" na adrese [https://mt.lv/winbox](https://mt.lv/winbox); **na zabezpečenie prístupnosti sú k dispozícii viaceré metódy konfigurácie;**
 - Stiahnite si a otvorte *"WinBox"* a vyberte kartu *"Neighbors"*, aby ste našli zariadenie;
 - Kliknite na MAC adresu. Používateľské meno je *"admin"* a neexistuje žiadne heslo (alebo pri niektorých modeloch skontrolujte používateľské a bezdrôtové heslo na nálepke);
+- Kliknite na tlačidlo "Check for updates" a aktualizujte RouterOS na najnovšiu verziu;
 - Na manuálnu aktualizáciu zariadenia navštívte mikrotik.com, vyberte svoj model a nájdite požadované balíčky v sekcii "Downloads";
-- Nahrajte stiahnuté balíčky do ponuky *"WinBox Files"* a reštartujte zariadenie. Inováciou softvéru RouterOS na najnovšiu verziu môžete zaistiť optimálny výkon, stabilitu a aktualizácie zabezpečenia;
+- Nahrajte stiahnuté balíky do menu "Files" v aplikácii WebFig alebo WinBox a reštartujte zariadenie;
 - V ponuke *"QuickSet"* nastavte režim *"PTP Bridge AP"* a vyberte svoju krajinu, aby ste použili nastavenia regulácie krajiny;
 - Nastavte zisk antény v závislosti od použitej antény;
 - V spodnom poli nastavte heslo smerovača.
@@ -1299,8 +1352,9 @@ Výrobca: Mikrotikls SIA, Unijas 2, Riga, Lotyšsko, LV1039.
 :::warning
 To napravo je treba nadgraditi na RouterOS v7.6 ali najnovejšo različico, da se zagotovi skladnost z lokalnimi predpisi.
 Končni uporabniki so odgovorni za sledenje lokalnim predpisom, vključno z delovanjem v legalnih frekvenčnih kanalih, za doseganje rezultatov napajanje, zahteve za kabliranje in zahteve za dinamično izbiro frekvence (DFS). Vse radijske naprave MikroTik morajo biti strokovno nameščen.
-Ta hitri vodnik serije RB912UAG-2HPnD zajema modele: RB912UAG-2HPnD.
 :::
+
+Ta hitri vodnik serije RB912UAG-2HPnD zajema modele: RB912UAG-2HPnD.
 
 *To je brezžična omrežna naprava. Ime modela izdelka najdete na nalepki (ID).*
 *Za popoln posodobitev uporabniškega priročnika obiščite stran z navodili na strani [https://mt.lv/um-sl](https://mt.lv/um-sl). Ali pa skenirajte QR kodo s svojim mobilnim telefonom.*
@@ -1323,11 +1377,12 @@ Glede na uporabljeno anteno morate nastaviti njeno ojačanje. Tako bi zagotovili
 - Preden napravo priključite na vir napajanja, priključite antene na priključke;
 - Priključite napravo na vir napajanja;
 - Priključite računalnik na vrata Ethernet;
-- Konfiguracijo je treba opraviti s konfiguracijskim orodjem *"WinBox"* [https://mt.lv/winbox](https://mt.lv/winbox);
+- Ustvarite povezavo z uporabo mobilne aplikacije. Kot alternativo uporabite WebFig v spletnem brskalniku ali orodje za konfiguracijo "WinBox" na [https://mt.lv/winbox](https://mt.lv/winbox); **na voljo je več metod konfiguracije za zagotovitev dostopnosti;**
 - Prenesite in odprite *"WinBox"* ter izberite zavihek *"Neighbors"*, da poiščete napravo;
 - Kliknite naslov MAC. Uporabniško ime je *"admin"* in ni gesla (ali pri nekaterih modelih preverite uporabniško in brezžično geslo na nalepki);
+- Kliknite gumb "Check for updates" in posodobite RouterOS na najnovejšo različico;
 - Za ročno posodobitev naprave obiščite mikrotik.com, izberite svoj model in poiščite potrebne pakete v razdelku "Downloads";
-- Naložite prenesene pakete v meni *"WinBox Files"* in znova zaženite napravo. Z nadgradnjo programske opreme RouterOS na najnovejšo različico lahko zagotovite optimalno zmogljivost, stabilnost in varnostne posodobitve;
+- Naložite prenesene pakete v meni "Files" v aplikaciji WebFig ali WinBox in znova zaženite napravo;
 - V meniju *"QuickSet"* nastavite način *"PTP Bridge AP"* in izberite svojo državo, da uporabite nastavitve državnih predpisov;
 - Nastavite ojačanje antene glede na uporabljeno anteno;
 - V spodnjem polju nastavite geslo usmerjevalnika.
@@ -1354,6 +1409,8 @@ Den här enheten måste uppgraderas till RouterOS v7.6 eller den senaste version
 Det är slutanvändarnas ansvar att följa lokala landsregler, inklusive drift inom lagliga frekvenskanaler, output kraft, kablingskrav och DFS-krav (Dynamic Frequency Selection). Alla MikroTik-radioenheter måste vara professionellt installerat.
 :::
 
+Den här "RB912UAG-2HPnD" snabbguideserien täcker modellerna: RB912UAG-2HPnD.
+
 *Det här är trådlöst nätverksenhet. Du hittar produktmodellnamnet på etiketten (ID).*
 *Besök användarmanualsidan på [https://mt.lv/um-sv](https://mt.lv/um-sv) för en fullständig uppdaterad användarmanual. Eller skanna QR-koden med din mobiltelefon.*
 *Tekniska specifikationer, broschyrer och mer information om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -1375,11 +1432,12 @@ Beroende på vilken antenn som används måste du ställa in förstärkningen. D
 - Innan du ansluter enheten till strömkällan, vänligen anslut antennerna till kontakterna;
 - Anslut enheten till strömkällan;
 - Anslut din dator till Ethernet-porten;
-- Konfiguration bör göras med hjälp av konfigurationsverktyget *"WinBox"* [https://mt.lv/winbox](https://mt.lv/winbox);
+- Skapa en anslutning med hjälp av en mobilapplikation. Alternativt använd WebFig i en webbläsare eller konfigurationsverktyget "WinBox" på [https://mt.lv/winbox](https://mt.lv/winbox); **flera konfigurationsmetoder är tillgängliga för att säkerställa tillgänglighet;**
 - Ladda ner och öppna *"WinBox"* och välj fliken *"Neighbors"* för att hitta enheten;
 - Klicka på MAC-adressen. Användarnamnet är *"admin"* och det finns inget lösenord (eller, för vissa modeller, kontrollera användar- och trådlösa lösenord på klistermärket);
+- Klicka på knappen "Check for updates" och uppdatera RouterOS till den senaste versionen;
 - För manuell uppdatering av enheten, gå till mikrotik.com, välj din modell och hitta de nödvändiga paketen i avsnittet "Downloads";
-- Ladda ner nedladdade paket till *"WinBox Files"* -menyn och starta om enheten. Genom att uppgradera din RouterOS-programvara till den senaste versionen kan du säkerställa optimal prestanda, stabilitet och säkerhetsuppdateringar;
+- Ladda upp nedladdade paket till WebFig eller WinBox "Files" -menyn och starta om enheten;
 - I *"QuickSet" -* menyn, ställ in *"PTP Bridge AP" -* läget och välj ditt land för att tillämpa inställningarna för landsbestämmelser;
 - Ställ in antennförstärkningen, beroende på vilken antenn som används;
 - Ställ in ditt routerlösenord i det nedre fältet.
@@ -1404,8 +1462,9 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 :::warning
 该设备需要升级到RouterOS v7.6或最新版本，以确保符合地方当局法规。
 最终用户有责任遵守当地的法规，包括在合法频道内操作，输出 电源，布线要求和动态频率选择（DFS）要求。 所有MikroTik无线电设备必须 专业安装。
-该“ RB912UAG-2HPnD”系列快速指南涵盖以下型号：RB912UAG-2HPnD。
 :::
+
+该“ RB912UAG-2HPnD”系列快速指南涵盖以下型号：RB912UAG-2HPnD。
 
 *这是无线网络设备。* *您可以在包装箱标签（ID）上找到产品型号名称。*
 *请访问[https://mt.lv/um-zh](https://mt.lv/um-zh) 上的用户手册页面，以获取最新的用户手册。 或使用手机扫描QR码。*
@@ -1428,11 +1487,12 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 - 在将设备连接到电源之前，请将天线连接到连接器上；
 - 将设备连接至电源；
 - 将您的 PC 连接到以太网端口；
-- 应使用 *"WinBox"* 配置工具[https://mt.lv/winbox](https://mt.lv/winbox) 进行配置；
+- 使用移动应用程序建立连接。或者，使用WebFig在Web浏览器中或在[https://mt.lv/winbox](https://mt.lv/winbox) 上的"WinBox"配置工具; **提供多种配置方法以确保可访问性；**
 - 下载并打开 *"WinBox"*，选择 *"Neighbors"* 选项 卡找到设备；
 - 单击 MAC 地址。 用户名是 *"admin"* 并且没有密码 （或者，对于某些型号，检查标签上的用户和无线密码）；
+- 单击"Check for updates"按钮并将RouterOS更新到最新版本;
 - 要手动更新设备，请访问 mikrotik.com，选择您的型号，并在"Downloads"部分找到所需的软件包；
-- 将下载的包上传到 *"WinBox Files"* 菜单并重新启动设备。通过将您的 RouterOS 软件升级到最新版本，您可以确保最佳性能、稳定性和安全更新；
+- 将下载的软件包上传到WebFig或WinBox的"Files"菜单，并重新启动设备;
 - 在 *"QuickSet"* 菜单中设置 *"PTP Bridge AP"* 模式，选择你的国家，应用国家法规设置；
 - 根据使用的天线设置天线增益；
 - 在底部字段中设置您的路由器密码。
@@ -1459,6 +1519,8 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 Конечные пользователи несут ответственность за соблюдение местных нормативов, в том числе за работу в пределах допустимых частотных каналов, вывод требования к питанию, кабелям и динамическому выбору частоты (DFS). Все радиоустройства MikroTik должны быть профессионально установлены.
 :::
 
+Эта серия кратких руководств "RB912UAG-2HPnD" охватывает модели: RB912UAG-2HPnD.
+
 *Это беспроводное сетевое устройство. Вы можете найти название модели продукта на ярлыке кейса (ID).*
 *Пожалуйста, посетите страницу руководства пользователя на [https://mt.lv/um-ru](https://mt.lv/um-ru), чтобы ознакомиться с полным актуальным руководством пользователя. Или отсканируйте QR-код с помощью мобильного телефона.*
 *Технические характеристики, брошюры и дополнительная информация о продуктах на [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -1480,11 +1542,12 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 - Перед подключением устройства к источнику питания, подключите антенны к разъемам;
 - Подключите устройство к источнику питания;
 - Подключите компьютер к порту Ethernet;
-- Конфигурация должна быть выполнена с помощью инструмента конфигурации *"WinBox"* [https://mt.lv/winbox](https://mt.lv/winbox);
+- Установите соединение с помощью мобильного приложения. В качестве альтернативы используйте WebFig в веб-браузере или инструмент конфигурации "WinBox" доступный по адресу [https://mt.lv/winbox](https://mt.lv/winbox); **существует несколько методов настройки для обеспечения доступности;**
 - Загрузите и откройте *"WinBox"* и выберите вкладку *"Neighbors"*, чтобы найти устройство;
 - Нажмите на MAC-адрес. Имя пользователя *"admin"* и пароль отсутствует (или, для некоторых моделей, проверьте пароль пользователя и беспроводной сети на наклейке);
+- Нажмите кнопку "Check for updates" и обновите RouterOS до последней версии;
 - Для ручного обновления устройства зайдите на mikrotik.com, выберите свою модель и найдите необходимые пакеты в разделе "Downloads";
-- Загрузите загруженные пакеты в меню *"WinBox Files"* и перезагрузите устройство. Обновив программное обеспечение RouterOS до последней версии, вы можете обеспечить оптимальную производительность, стабильность и обновления безопасности;
+- Загрузите скачанные пакеты в меню "Files" в WebFig или WinBox и перезагрузите устройство;
 - В меню *"QuickSet"* настройте режим *"PTP Bridge AP"* и выберите свою страну, чтобы применить настройки регулирования страны;
 - Установите коэффициент усиления антенны в зависимости от используемой антенны;
 - Установите пароль маршрутизатора в нижнем поле.
@@ -1567,8 +1630,9 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 :::warning
 Цей пристрій потрібно оновити до RouterOS v7.6 або останньої версії, щоб забезпечити відповідність місцевим нормам влади!
 Кінцеві користувачі несуть відповідальність за дотримання місцевих правил, включаючи функціонування в межах законних частотних каналів, вихідну потужність, вимоги до кабелів та вимоги щодо вибору динамічної частоти (DFS). Всі радіопристрої MikroTik повинні бути встановлені відповідно до інструкцій.
-Цей короткий посібник серії "RB912UAG-2HPnD" охоплює моделі: RB912UAG-2HPnD.
 :::
+
+Цей короткий посібник серії "RB912UAG-2HPnD" охоплює моделі: RB912UAG-2HPnD.
 
 *Це пристрій бездротової мережі. Ви можете знайти назву моделі продукту на етикетці корпусу (ID).*
 *Будь ласка, відвідайте сторінку посібника користувача на [https://mt.lv/um-ua](https://mt.lv/um-ua) для повної оновленої версії посібника користувача. Або скануйте QR-код за допомогою мобільного телефону.*
@@ -1591,11 +1655,12 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 - Перед підключенням пристрою до джерела живлення, приєднайте антени до роз’ємів;
 - Підключіть пристрій до джерела живлення;
 - Підключіть ПК до порту Ethernet;
-- Конфігурацію слід виконати за допомогою інструменту налаштування *"WinBox"* [https://mt.lv/winbox](https://mt.lv/winbox);
+- Встановіть з'єднання за допомогою мобільного додатка. Альтернативно, використовуйте WebFig у веб-браузері, або інструмент конфігурації "WinBox", доступний за адресою [https://mt.lv/winbox](https://mt.lv/winbox); **існує декілька методів налаштування для забезпечення доступності;**
 - Завантажте та відкрийте *"WinBox"* і виберіть вкладку *"Neighbors"*, щоб знайти пристрій;
 - Натисніть на MAC-адресу. Ім’я користувача – *"admin"* і немає пароля (або, для деяких моделей, перевірте пароль користувача та пароль бездротового зв’язку на наклейці);
+- Клацніть кнопку "Check for updates" і оновіть RouterOS до останньої версії;
 - Щоб оновити пристрій вручну, відвідайте сторінку продуктів за адресою mikrotik.com, виберіть свою модель і знайдіть потрібні пакети в розділі "Downloads";
-- Завантажте завантажені пакети в меню *"WinBox Files"* і перезавантажте пристрій. Оновивши програмне забезпечення RouterOS до останньої версії, ви зможете забезпечити оптимальну продуктивність, стабільність і оновлення безпеки;
+- Завантажте завантажені пакети в меню "Files" у WebFig або WinBox та перезавантажте пристрій;
 - У меню *"QuickSet"* встановіть режим *"PTP Bridge AP"* і виберіть свою країну, щоб застосувати налаштування регулювані у вашій країні;
 - Встановіть рівень посилення антени залежно від використовуваної антени;
 - У нижньому полі встановіть пароль маршрутизатора.
@@ -1675,8 +1740,9 @@ The same type of antenna and lower antenna gain than those listed above may also
 
 ## CE Declaration of Conformity
 
-| *BG* | С настоящото Mikrotīkls SIA декларира, че този тип радиосъоръжение RouterBOARD е в съответствие с Директива 2014/53/ЕС. Цялостният текст на ЕС декларацията за съответствие може да се намери на следния интернет адрес: [https://mikrotik.com/products](https://mikrotik.com/products) |
+|  |  |
 | --- | --- |
+| BG | С настоящото Mikrotīkls SIA декларира, че този тип радиосъоръжение RouterBOARD е в съответствие с Директива 2014/53/ЕС. Цялостният текст на ЕС декларацията за съответствие може да се намери на следния интернет адрес: [https://mikrotik.com/products](https://mikrotik.com/products) |
 | CS | Tímto Mikrotīkls SIA prohlašuje, že typ rádiového zařízení RouterBOARD je v souladu se směrnicí 2014/53/EU. Úplné znění EU prohlášení o shodě je k dispozici na této internetové adrese: [https://mikrotik.com/products](https://mikrotik.com/products) |
 | DA | Hermed erklærer Mikrotīkls SIA, at radioudstyrstypen RouterBOARD er i overensstemmelse med direktiv 2014/53/EU. EU-overensstemmelseserklæringens fulde tekst kan findes på følgende internetadresse: [https://mikrotik.com/products](https://mikrotik.com/products) |
 | DE | Hiermit erklärt Mikrotīkls SIA, dass der Funkanlagentyp RouterBOARD der Richtlinie 2014/53/EU entspricht. Der vollständige Text der EU-Konformitätserklärung ist unter der folgenden Internetadresse verfügbar: [https://mikrotik.com/products](https://mikrotik.com/products) |
@@ -1718,7 +1784,9 @@ The same type of antenna and lower antenna gain than those listed above may also
     
   
 
+:::warning
 This MikroTik device meets Maximum TX power limits per ETSI regulations. For more detailed information see Declaration of Conformity above / Dieses MikroTik-Gerät erfüllt die maximalen Sendeleistungsgrenzwerte gemäß ETSI-Bestimmungen. Weitere Informationen finden Sie oben in der Konformitätserklärung. Nähere Informationen finden Sie oben in der Konformitätserklärung / Cet appareil MikroTik respecte les limites de puissance TX maximale via les réglementations ETSI. Pour plus d'informations, voir la déclaration de conformité ci-dessus / Questo dispositivo MikroTik soddisfa i limiti di potenza massima TX tramite le normative ETSI. Per informazioni più dettagliate consultare la Dichiarazione di conformità sopra / Este dispositivo MikroTik cumple con los límites máximos de potencia TX a través de las normas ETSI. Para obtener información más detallada, consulte la Declaración de conformidad anterior / Это устройство MikroTik соответствует ограничениям максимальной мощности передачи согласно правилам ETSI. Для получения более подробной информации см. Декларацию соответствия выше.
+:::
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:
 

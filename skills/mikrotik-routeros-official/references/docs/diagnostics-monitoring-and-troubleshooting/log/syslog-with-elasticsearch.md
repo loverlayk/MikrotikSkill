@@ -1,14 +1,14 @@
 # Syslog with Elasticsearch
 
-> This guide explains how to configure Syslog data collection and analysis using Elasticsearch, Kibana, and Fleet Server with MikroTik RouterOS devices. It covers prerequisites, setup steps for both Elastic and...
+> How to configure Syslog data collection and analysis using Elasticsearch, Kibana, and Fleet Server with MikroTik RouterOS devices. It covers prerequisites, setup steps for both Elastic and RouterOS components,...
 
 # Syslog with Elasticsearch
 
 ## Introduction
 
-Elasticsearch is a popular NoSQL database that can be used to store a wide range of data, including Syslog data. Alongside Kibana you can create a powerful tool to analyze Syslog data from your RouterOS devices. This guide will rely on Elasticsearch integrations and for it to work you need to have a working Elasticsearch setup. This guide will not cover setup instructions for Elasticsearch and Kibana, but will cover the relevant steps to set up Syslog data collection and analysis.
+Elasticsearch is a popular NoSQL database that can be used to store a wide range of data, including Syslog data. Alongside Kibana you can create a powerful tool to analyze Syslog data from your RouterOS devices. The steps rely on Elasticsearch integrations and for it to work you need to have a working Elasticsearch setup. The steps below do not cover setup instructions for Elasticsearch and Kibana, but will cover the relevant steps to set up Syslog data collection and analysis.
 
-There are many possible configurations that can be made with Elasticsearch, but for the sake of this guide we will use the following principle:
+Elasticsearch allows many configurations. The steps below use this one:
 
 - A RouterOS (10.0.0.1) device sends out Syslog data to a server (10.0.0.2) running [Custom UDP logs](https://www.elastic.co/docs/current/integrations/udp).
 - The server (10.0.0.2) running the Custom UDP logs integration ingests Syslog data, processes the data and sends it to a [Fleet Server](https://www.elastic.co/guide/en/fleet/current/fleet-server.html) (10.0.0.3).
@@ -16,7 +16,7 @@ There are many possible configurations that can be made with Elasticsearch, but 
 - [Kibana](https://www.elastic.co/kibana) (10.0.0.5) retrieves data from Elasticsearch (10.0.0.4), analyzes it and allows you to search the data.
 
 :::info
-This guide will not use [Logstash](https://www.elastic.co/logstash) as a part of analyzing Syslog data; it has been replaced by a Fleet Server.
+The steps below do not use [Logstash](https://www.elastic.co/logstash) as a part of analyzing Syslog data; it has been replaced by a Fleet Server.
 
 :::
 
@@ -492,8 +492,8 @@ Kibana allows you to search the ingested Syslog data. To see ingested logs, do t
    Select a value: routeros
    ```
 
-4. For simplicity we recommend [searching for fields](https://www.elastic.co/guide/en/kibana/current/discover-get-started.html#explore-fields-in-your-data) in the Discover menu and searching for "message", then adding it to the view.
-5. We also recommend searching for the "log.syslog.hostname" field and adding it to the view as well.
+4. In the Discover menu, [search for fields](https://www.elastic.co/guide/en/kibana/current/discover-get-started.html#explore-fields-in-your-data), find "message" and add it to the view.
+5. Search for the "log.syslog.hostname" field and add it to the view too.
 6. Consider [saving the search](https://www.elastic.co/guide/en/kibana/current/save-open-search.html#_save_a_search) for easier access later.
 7. Done.
 

@@ -301,8 +301,9 @@ With a name and a password:
     eap-methods=eap-peap identity=tst password=Example-pass-1
 ```
 
-- EAP-PEAP, EAP-TTLS and EAP-TLS check the certificate of the RADIUS server. Import the certificate authority that signed it as a trusted [certificate](certificates) first. Without it the client stays in `authenticating`, and the log has `no trusted CA certificate found`.
+- EAP-PEAP, EAP-TTLS and EAP-TLS check the certificate of the RADIUS server. Import the certificate authority that signed it as a trusted [certificate](certificates) first. Without it the authentication is refused, and the log has `rejected: ssl: no trusted CA certificate found`.
 - EAP-MSCHAPv2 needs no certificate, but it does not check the server.
+- `check-certificate` decides how the client treats the server certificate. The default is `yes`. With `no`, the client accepts any server certificate, and the authentication works with an authority the client does not trust. With `yes`, the signer must be trusted, and a revoked certificate is refused when revocation checking is on. `yes-without-crl` checks the signer and skips the revocation list.
 - `anon-identity` is the name that EAP-PEAP and EAP-TTLS show outside the encrypted tunnel. Without it, `identity` is used. With it, the authenticator lists the session with the outer name.
 - `eap-methods` can list several methods.
 
@@ -317,7 +318,7 @@ EAP-TLS uses a client certificate in place of the password. Import the certifica
 [admin@MikroTik] > /interface/dot1x/client/print detail
 0  ;;; d1x
    interface=ether2 eap-methods=eap-tls identity="tst" anon-identity=""
-   certificate=dot1x-client status="authenticated"
+   certificate=dot1x-client check-certificate=yes status="authenticated"
 ```
 
 | Status | Meaning |
@@ -335,7 +336,7 @@ EAP-TLS uses a client certificate in place of the password. Import the certifica
 | :-- | :-- |
 | The port stays `un-authorized`. | The device has no supplicant. For such devices, use `guest-vlan-id` or `auth-types=dot1x,mac-auth`. |
 | The port is `rejected-holding`, the client is `rejected`. | The RADIUS server refused the name, the password or the certificate. Check the log of the server. |
-| The client stays `authenticating`, and its log has `no trusted CA certificate found`. | Import the certificate authority of the RADIUS server on the client as a trusted certificate. |
+| The client is `rejected`, and its log has `no trusted CA certificate found`. | Import the certificate authority of the RADIUS server on the client as a trusted certificate, or set `check-certificate=no` to accept any server certificate. |
 | The client stays `authenticating` and the RADIUS server gets no request. | The authenticator cannot reach the server. Check the `/radius` entry: it needs `service=dot1x`, the address and the secret. See [RADIUS](radius). |
 | The device is authenticated but not in the VLAN. | The bridge needs `vlan-filtering=yes`, and the Access-Accept must have the three tunnel attributes. Check them with the `radius,debug` log topics. |
 

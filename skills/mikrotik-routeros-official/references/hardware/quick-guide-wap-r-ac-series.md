@@ -1,8 +1,6 @@
 # Quick Guide - wAP R ac series
 
-> Models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit)
-
-**Models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit)**
+> It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements....
 
 ![](./img/mt_logo_arrow_v2-02-106.png)
 
@@ -14,34 +12,34 @@ This device needs to be upgraded to RouterOS v7.2.3 or the latest version to ens
 It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements. All MikroTik radio devices must be professionally installed.
 :::
 
-*This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).*
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
 
 *This is Wireless Network Device. You can find the product model name on the case label (ID).*
-*Please visit the user manual page on [[https://mt.lv/um](https://mt.lv/um)](https://mt.lv/um) for the full up-to-date user manual. Or scan the QR code with your mobile phone.*
+*Please visit the user manual page on [https://mt.lv/um](https://mt.lv/um) for the full up-to-date user manual. Or scan the QR code with your mobile phone.*
 *The most important technical specifications for this product can be found on the last page of this Quick Guide.*
-*Technical specifications, brochures, and more info about products at [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Configuration manual for software in your language with additional information can be found at [[https://mt.lv/help](https://mt.lv/help)](https://mt.lv/help)*
-*MikroTik devices are for professional use. If you do not have qualifications please seek a consultant [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Technical specifications, brochures, and more info about products at [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
+*MikroTik devices are for professional use. If you do not have qualifications please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-1-31_12-4-32.badge-121.png)
 
 **First steps:**
 
-- Open the cover and insert the SIM card. For the wAP R ac model, install your modem into miniPCIe slot;
-- To install the modem, remove the screw located under the cover and split the case apart;
+- Make sure your ISP is allowing hardware change and will issue an automatic IP address;
+- Open the bottom lid;
 - Connect the device to the power source;
-- Open network connections on your PC, search for MikroTik wireless network, and connect to it;
-- Open the web browser, go to http://192.168.88.1 to start the configuration;
-- User name: admin and there is no password by default (or, for some models, check user and wireless passwords on the sticker);
-- Update the device by clicking the Check for updates on the right side and updating your RouterOS software to the latest version. Must have a valid SIM card inserted;
-- To manually update the device, please go to https://mikrotik.com/download;
-- Choose (ARM) packages for this device and download them to your PC;
-- Upload downloaded packages to the (WebFig) (Files) menu and reboot the device;
-- Updating your RouterOS software to the latest version will ensure the best performance, stability, and security updates;
-- In the (QuickSet) menu set up the following: Choose your country, to apply country regulation settings;
-- Set the *Installation* to indoors or outdoors, depending on the usage type;
+- Connect your ISP cable to the Ethernet port;
+- Navigate to the network connections section on your computer and locate the wireless network named *"MikroTik-..."*. Proceed to connect to it (check the wireless passwords on the sticker);
+- Establish a connection using a mobile application. Alternatively, use WebFig in a web browser or the "WinBox" configuration tool at [https://mt.lv/WinBox](https://mt.lv/WinBox); **multiple configuration methods are available to ensure accessibility;**
+- Download and open *Winbox*, and choose the *Neighbors* tab to find the device;
+- The default IP address is 192.168.88.1. Click on the IP address. If the IP is not available, use *Winbox* and connect using the MAC address. The username is *"admin"* and there is no password (or, for some models, check user and wireless passwords on the sticker);
+- Click the "Check for updates" button and update RouterOS to the latest version;
+- For a manual update of the device, visit mikrotik.com, select your model, and locate the required packages in the "Downloads" section;
+- Upload downloaded packages to the *WebFig or* *Winbox* *"Files"* menu and reboot the device;
+- By upgrading your RouterOS software to the latest version, you can ensure optimal performance, stability, and security updates;
+- In the *"QuickSet"* menu set up the following: Choose your country, to apply country regulation settings;
 - Set up your wireless network password in the left field;
-- Set up your router password in the bottom field.
+- Set up your router password in the bottom field;
 
 **Safety Information:**
 
@@ -64,32 +62,34 @@ Manufacturer: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
 Крайните потребители са отговорни за спазването на местните разпоредби, включително работата в рамките на законни честотни канали, извеждане на продукция изисквания за захранване, окабеляване и изисквания за динамичен избор на честота (DFS). Всички радиоустройства на MikroTik трябва да бъдат професионално инсталиран.
 :::
 
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
+
 *Това е устройство за безжична мрежа. Можете да намерите името на модела на продукта на етикета на регистъра (ID).*
-*Моля, посетете страницата с ръководството за потребителя на [[https://mt.lv/um-bg](https://mt.lv/um-bg)](https://mt.lv/um-bg) за пълното актуализирано ръководство за употреба. Или сканирайте QR кода с мобилния си телефон.*
+*Моля, посетете страницата с ръководството за потребителя на [https://mt.lv/um-bg](https://mt.lv/um-bg) за пълното актуализирано ръководство за употреба. Или сканирайте QR кода с мобилния си телефон.*
 *Най-важните технически спецификации за този продукт могат да бъдат намерени на последната страница на това Кратко ръководство.*
-*Технически спецификации, брошури и повече информация за продуктите на [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [[https://mt.lv/help-bg](https://mt.lv/help-bg)](https://mt.lv/help-bg)*
-*Устройствата MikroTik са за професионална употреба. Ако нямате квалификация, моля, потърсете консултант [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Технически спецификации, брошури и повече информация за продуктите на [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [https://mt.lv/help-bg](https://mt.lv/help-bg)*
+*Устройствата MikroTik са за професионална употреба. Ако нямате квалификация, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-15-57.badge-114.png)
 
 **Първи стъпки:**
 
-- Отворете капака и поставете SIM картата. За модела WAP R ac, инсталирайте вашия модем в слот miniPCIe;
-- За да инсталирате модема, извадете винта, разположен под капака, и разделете кутията един от друг;
+- Уверете се, че вашият интернет доставчик позволява промяна на хардуера и ще издаде автоматичен IP адрес;
+- Отворете долния капак;
 - Свържете устройството към източника на захранване;
-- Отворете мрежовите връзки на вашия компютър, потърсете безжична мрежа MikroTik и се свържете към нея;
-- Отворете уеб браузъра, отидете на http://192.168.88.1, за да стартирате конфигурацията;
-- Потребителско име: admin и по подразбиране няма парола (или, за някои модели, проверете потребителските и безжичните пароли на стикера);
-- Актуализирайте устройството, като щракнете върху Check for updates от дясната страна и актуализирайте софтуера на RouterOS до най-новата версия. Трябва да е поставена валидна SIM карта;
-- За да актуализирате устройството ръчно, моля, отидете на https://mikrotik.com/download;
-- Изберете (ARM) пакети за това устройство и го изтеглете на вашия компютър;
-- Качете изтеглените пакети в менюто (WebFig) (Fails) и рестартирайте устройството;
-- Актуализирането на софтуера на RouterOS до най-новата версия ще гарантира най-добрата производителност, стабилност и актуализации за сигурност;
-- В менюто (QuickSet) настройте следното: Изберете вашата страна, за да приложите настройките за регулиране на страната;
-- Задайте инсталацията на *Outdoors* или на *Indoors*, в зависимост от вида на употреба;
-- Настройте паролата за безжичната мрежа в лявото поле;
-- Задайте паролата си на рутера в долното поле.
+- Свържете вашия ISP кабел към Ethernet порта;
+- Отидете до секцията за мрежови връзки на вашия компютър и намерете безжичната мрежа с име *"MikroTik-..."*. Продължете да се свързвате с него ( проверете безжичните пароли на стикера);
+- Установете връзка чрез мобилно приложение. Алтернативно, използвайте WebFig в уеб браузър или инструмента за конфигуриране "WinBox" на [https://mt.lv/WinBox](https://mt.lv/WinBox); **налични са множество методи за конфигуриране, за да се осигури достъпност;**
+- Изтеглете и отворете *Winbox* и изберете раздела *Neighbors*, за да намерите устройството;
+- IP адресът по подразбиране е 192.168.88.1. Кликнете върху IP адреса. Ако IP не е наличен, използвайте *Winbox* и се свържете с MAC адреса. Потребителското име е *"admin"* и няма парола (или, за някои модели, проверете потребителските и безжичните пароли на стикера);
+- Щракнете върху бутона *"Check for updates"* и актуализирайте RouterOS до най-новата версия;
+- За ръчно обновяване на устройството посетете mikrotik.com, изберете модела си и намерете необходимите пакети в секцията "Downloads";
+- Качете изтеглените пакети в менюто *WebFig или Winbox"Files"* и рестартирайте устройството;
+- Чрез надграждане на софтуера на RouterOS до най-новата версия можете да осигурите оптимална производителност, стабилност и актуализации за сигурност;
+- В менюто *"QuickSet"* настройте следното: Изберете вашата страна, за да приложите настройките за регулиране на страната;
+- Настройте паролата за вашата безжична мрежа в лявото поле;
+- Задайте паролата на вашия рутер в долното поле;
 
 **Информация за безопасност:**
 
@@ -113,33 +113,35 @@ Je odpovědností koncových uživatelů dodržovat místní předpisy, včetně
 Tato rychlá příručka „WAP R ac“ zahrnuje modely: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
 :::
 
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
+
 *Toto je bezdrátové síťové zařízení. Název modelu produktu najdete na štítku případu (ID).*
-*Úplnou aktuální uživatelskou příručku naleznete na stránce uživatelské příručky na adrese [[https://mt.lv/um-cs](https://mt.lv/um-cs)](https://mt.lv/um-cs). Nebo naskenujte QR kód pomocí mobilního telefonu.*
+*Úplnou aktuální uživatelskou příručku naleznete na stránce uživatelské příručky na adrese [https://mt.lv/um-cs](https://mt.lv/um-cs). Nebo naskenujte QR kód pomocí mobilního telefonu.*
 *Nejdůležitější technické specifikace tohoto produktu najdete na poslední stránce tohoto rychlého průvodce.*
 *Nejdůležitější technické specifikace tohoto produktu najdete na poslední stránce tohoto rychlého průvodce.*
-*Technické specifikace, brožury a další informace o produktech na adrese [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [[https://mt.lv/help-cs](https://mt.lv/help-cs)](https://mt.lv/help-cs)*
-*Zařízení MikroTik jsou určena pro profesionální použití. Pokud nemáte kvalifikaci, vyhledejte konzultanta [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Technické specifikace, brožury a další informace o produktech na adrese [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)*
+*Zařízení MikroTik jsou určena pro profesionální použití. Pokud nemáte kvalifikaci, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-16-42.badge-115.png)
 
 **První kroky:**
 
-- Otevřete kryt a vložte SIM kartu. U modelu WAP R ac nainstalujte modem do slotu miniPCIe;
-- Chcete-li nainstalovat modem, odstraňte šroub umístěný pod krytem a rozdělte případ od sebe;
+- Ujistěte se, že váš ISP povoluje hardwarovou změnu a vydá automatickou IP adresu;
+- Otevřete spodní víko;
 - Připojte zařízení ke zdroji napájení;
-- Otevřete v počítači síťová připojení, vyhledejte bezdrátovou síť MikroTik a připojte se k ní;
-- Spusťte webový prohlížeč, přejděte na adresu http://192.168.88.1 a spusťte konfiguraci;
-- Uživatelské jméno: admin a ve výchozím nastavení není heslo (nebo u některých modelů zkontrolujte uživatelské a bezdrátové heslo na štítku);
-- Aktualizujte zařízení kliknutím na Check for updates na pravé straně a aktualizujte software RouterOS na nejnovější verzi. Musí být vložena platná SIM karta;
-- Chcete-li zařízení aktualizovat ručně, navštivte prosím https://mikrotik.com/download;
-- Vyberte (ARM) balíčky pro toto zařízení a stáhněte si je do svého PC;
-- Nahrajte stažené balíčky do nabídky (WebFig) (Files) a restartujte zařízení;
-- Aktualizace softwaru RouterOS na nejnovější verzi zajistí nejlepší výkon, stabilitu a aktualizace zabezpečení;
-- V nabídce (QuickSet) nastavte následující možnosti: Zvolte svou zemi, chcete-li použít nastavení regulace země;
-- Nastavte instalaci na ''*Indoors*'' nebo ''*Outdoors*'' v závislosti na typu použití;
-- Nastavte heslo bezdrátové sítě v levém poli;
-- Ve spodním poli nastavte heslo routeru.
+- Připojte kabel ISP k portu Ethernet;
+- Přejděte na svém počítači do části síťová připojení a vyhledejte bezdrátovou síť s názvem *"MikroTik-..."*. Pokračujte v připojení ( zkontrolujte hesla bezdrátového připojení na štítku);
+- Vytvořte spojení pomocí mobilní aplikace. Alternativně můžete použít WebFig v webovém prohlížeči nebo nástroj pro konfiguraci "WinBox" na [https://mt.lv/WinBox](https://mt.lv/WinBox); **je k dispozici více konfiguračních metod k zajištění přístupnosti;**
+- Stáhněte a otevřete *Winbox* a vyberte kartu *Neighbors*, abyste našli zařízení;
+- Výchozí IP adresa je 192.168.88.1. Klikněte na IP adresu. Pokud IP není k dispozici, použijte *Winbox* a připojte se pomocí MAC adresy. Uživatelské jméno je *"admin"* a není zde žádné heslo (nebo u některých modelů zkontrolujte uživatelské a bezdrátové heslo na štítku);
+- Klikněte na tlačítko *"Check for updates"* a aktualizujte RouterOS na nejnovější verzi;
+- Pro manuální aktualizaci zařízení navštivte mikrotik.com, vyberte svůj model a najděte požadované balíčky v sekci "Downloads";
+- Nahrajte stažené balíčky do nabídky *WebFig nebo Winbox"Files"* a restartujte zařízení;
+- Upgradováním softwaru RouterOS na nejnovější verzi můžete zajistit optimální výkon, stabilitu a aktualizace zabezpečení;
+- V nabídce *"QuickSet"* nastavte následující: Vyberte svou zemi, chcete-li použít nastavení regulace země;
+- V levém poli nastavte heslo bezdrátové sítě;
+- Ve spodním poli nastavte heslo routeru;
 
 **Bezpečná informace:**
 
@@ -162,32 +164,34 @@ Denne enhed skal opgraderes til RouterOS v7.2.3 eller den nyeste version for at 
 Det er slutbrugerens ansvar at følge lokale landes regler, herunder drift inden for lovlige frekvenskanaler, output strøm, kablingskrav og DFS-krav (Dynamic Frequency Selection). Alle MikroTik-radioenheder skal være professionelt installeret.
 :::
 
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
+
 *Dette er trådløs netværksenhed. Du kan finde produktmodelnavnet på sagetiketten (ID).*
-*Besøg siden med brugermanualen på [[https://mt.lv/um-da](https://mt.lv/um-da)](https://mt.lv/um-da) for den fulde ajourførte brugermanual. Eller skan QR-koden med din mobiltelefon.*
+*Besøg siden med brugermanualen på [https://mt.lv/um-da](https://mt.lv/um-da) for den fulde ajourførte brugermanual. Eller skan QR-koden med din mobiltelefon.*
 *De vigtigste tekniske specifikationer for dette produkt findes på den sidste side i denne hurtigvejledning.*
-*Tekniske specifikationer, brochurer og mere info om produkter på [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [[https://mt.lv/help-da](https://mt.lv/help-da)](https://mt.lv/help-da)*
-*MikroTik-enheder er til professionel brug. Hvis du ikke har kvalifikationer, bedes du kontakte en konsulent [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Tekniske specifikationer, brochurer og mere info om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)*
+*MikroTik-enheder er til professionel brug. Hvis du ikke har kvalifikationer, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-13-55.badge-115.png)
 
 **Første trin:**
 
-- Åbn dækslet, og indsæt SIM-kortet. For wAP R ac-modellen skal du installere dit modem i miniPCIe-slot;
-- For at installere modemet skal du fjerne skruen, der er placeret under dækslet og dele kabinettet fra hinanden;
+- Sørg for, at din internetudbyder tillader hardwareændring og vil udstede en automatisk IP-adresse;
+- Åbn bundlåget;
 - Tilslut enheden til strømkilden;
-- Åbn netværksforbindelser på din pc, søg efter MikroTik trådløse netværk og opret forbindelse til det;
-- Åbn webbrowseren, gå til http://192.168.88.1 for at starte konfigurationen;
-- Brugernavn: admin, og der er som standard ingen adgangskode (eller, for nogle modeller, tjek bruger- og trådløs adgangskoder på mærkaten);
-- Opdater enheden ved at klikke på Check for updates til højre og opdatere din RouterOS-software til den nyeste version. Skal have et gyldigt SIM-kort indsat;
-- For at manuelt opdatere enheden skal du gå til https://mikrotik.com/download;
-- Vælg (ARM) -pakker til denne enhed, og download dem til din pc;
-- Upload downloadede pakker til menuen (WebFig) (Files), og genstart enheden;
-- Opdatering af din RouterOS-software til den nyeste version sikrer den bedste ydeevne, stabilitet og sikkerhedsopdateringer;
-- Opsæt følgende i menuen (QuickSet): Vælg dit land for at anvende indstillinger for landegulering;
-- Indstil installationen til *Indoors* eller *Outdoors*, afhængigt af brugstypen;
-- Konfigurer din adgangskode til det trådløse netværk i det venstre felt;
-- Konfigurer din routeradgangskode i det nederste felt.
+- Tilslut dit ISP-kabel til Ethernet-porten;
+- Naviger til afsnittet om netværksforbindelser på din computer, og find det trådløse netværk med navnet *"MikroTik-..."*. Fortsæt med at oprette forbindelse til den (tjek de trådløse adgangskoder på mærkaten);
+- Opret forbindelse ved hjælp af en mobilapplikation. Alternativt kan du bruge WebFig i en webbrowser eller "WinBox" konfigurationsværktøjet på [https://mt.lv/WinBox](https://mt.lv/WinBox); **flere konfigurationsmetoder er tilgængelige for at sikre tilgængelighed;**
+- Download og åbn *Winbox*, og vælg fanen *Neighbors* for at finde enheden;
+- Standard IP-adressen er 192.168.88.1. Klik på IP-adressen. Hvis IP-adressen ikke er tilgængelig, skal du bruge *Winbox* og oprette forbindelse ved hjælp af MAC-adressen. Brugernavnet er *"admin"*, og der er ingen adgangskode (eller, for nogle modeller, tjek brugeradgangskoder og trådløse adgangskoder på mærkaten);
+- Klik på knappen *"Check for updates"*, og opdater RouterOS til den nyeste version;
+- For manuel opdatering af enheden, besøg mikrotik.com, vælg din model og find de nødvendige pakker i sektionen "Downloads";
+- Upload downloadede pakker til menuen *WebFig eller Winbox"Files"* og genstart enheden;
+- Ved at opgradere din RouterOS-software til den nyeste version kan du sikre optimal ydeevne, stabilitet og sikkerhedsopdateringer;
+- I menuen *"QuickSet"* skal du indstille følgende: Vælg dit land for at anvende landereguleringsindstillinger;
+- Indstil dit trådløse netværksadgangskode i venstre felt;
+- Indstil din router-adgangskode i det nederste felt;
 
 **Sikkerhedsoplysninger:**
 
@@ -210,32 +214,34 @@ Dieses Gerät muss auf RouterOS v7.2.3 oder die neueste Version aktualisiert wer
 Es liegt in der Verantwortung des Endbenutzers, die örtlichen Vorschriften zu befolgen, einschließlich des Betriebs innerhalb der gesetzlichen Frequenzkanäle und der Ausgabe Anforderungen an Stromversorgung, Verkabelung und dynamische Frequenzauswahl (Dynamic Frequency Selection, DFS). Alle MikroTik Funkgeräte müssen professionell installiert.
 :::
 
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
+
 *Dies ist ein drahtloses Netzwerkgerät. Den Produktmodellnamen finden Sie auf dem Gehäuseaufkleber (ID).*
-*Bitte besuchen Sie die Seite mit dem Benutzerhandbuch unter [[https://mt.lv/um-de](https://mt.lv/um-de)](https://mt.lv/um-de), um das vollständige und aktuelle Benutzerhandbuch zu erhalten. Oder scannen Sie den QR-Code mit Ihrem Handy.*
+*Bitte besuchen Sie die Seite mit dem Benutzerhandbuch unter [https://mt.lv/um-de](https://mt.lv/um-de), um das vollständige und aktuelle Benutzerhandbuch zu erhalten. Oder scannen Sie den QR-Code mit Ihrem Handy.*
 *Die wichtigsten technischen Daten für dieses Produkt finden Sie auf der letzten Seite dieser Kurzanleitung.*
-*Technische Spezifikationen, Broschüren und weitere Informationen zu Produkten finden Sie unter [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [[https://mt.lv/help-de](https://mt.lv/help-de)](https://mt.lv/help-de)*
-*MikroTik-Geräte sind für den professionellen Einsatz bestimmt. Wenn Sie keine Qualifikationen haben, suchen Sie bitte einen Berater [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Technische Spezifikationen, Broschüren und weitere Informationen zu Produkten finden Sie unter [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de)*
+*MikroTik-Geräte sind für den professionellen Einsatz bestimmt. Wenn Sie keine Qualifikationen haben, suchen Sie bitte einen Berater [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-20-45.badge-115.png)
 
 **Erste Schritte:**
 
-- Öffnen Sie die Abdeckung und legen Sie die SIM-Karte ein. Installieren Sie für das wAP R ac-Modell Ihr Modem im miniPCIe-Steckplatz;
-- Entfernen Sie zum Installieren des Modems die Schraube unter der Abdeckung und teilen Sie das Gehäuse auseinander;
+- Stellen Sie sicher, dass Ihr ISP Hardwareänderungen zulässt und eine automatische IP-Adresse vergibt;
+- Öffne den unteren Deckel;
 - Schließen Sie das Gerät an die Stromquelle an;
-- Öffnen Sie Netzwerkverbindungen auf Ihrem PC, suchen Sie nach dem drahtlosen MikroTik-Netzwerk und stellen Sie eine Verbindung her;
-- Öffnen Sie den Webbrowser und rufen Sie http://192.168.88.1 auf, um die Konfiguration zu starten;
-- Benutzername: admin und standardmäßig gibt es kein Passwort (oder überprüfen Sie bei einigen Modellen die Benutzer- und WLAN-Passwörter auf dem Aufkleber);
-- Aktualisieren Sie das Gerät, indem Sie rechts auf Check for updates klicken und Ihre RouterOS-Software auf die neueste Version aktualisieren. Es muss eine gültige SIM-Karte eingelegt sein;
-- Um das Gerät manuell zu aktualisieren, gehen Sie bitte zu https://mikrotik.com/download;
-- Wählen Sie (ARM) -Pakete für dieses Gerät und laden Sie es auf Ihren PC herunter;
-- Laden Sie heruntergeladene Pakete in das Menü (WebFig) (Files) hoch und starten Sie das Gerät neu;
-- Durch das Aktualisieren Ihrer RouterOS-Software auf die neueste Version werden die besten Updates für Leistung, Stabilität und Sicherheit sichergestellt;
-- Richten Sie im Menü (QuickSet) Folgendes ein: Wählen Sie Ihr Land aus, um die Länderregulierungseinstellungen anzuwenden;
-- Stellen Sie die Installation je nach Nutzungsart auf „*Indoors*“ oder „*Outdoors*“ ein;
+- Verbinden Sie Ihr ISP-Kabel mit dem Ethernet-Port;
+- Navigieren Sie zum Abschnitt „Netzwerkverbindungen“ auf Ihrem Computer und suchen Sie das drahtlose Netzwerk mit dem Namen *"MikroTik-..."*. Stellen Sie eine Verbindung her (überprüfen Sie die WLAN-Passwörter auf dem Aufkleber);
+- Stellen Sie eine Verbindung mit einer mobilen Anwendung her. Alternativ können Sie WebFig in einem Webbrowser oder das "WinBox" Konfigurationswerkzeug unter [https://mt.lv/WinBox](https://mt.lv/WinBox) verwenden; **mehrere Konfigurationsmethoden stehen zur Verfügung, um die Barrierefreiheit sicherzustellen;**
+- *Laden Sie Winbox* herunter, öffnen Sie es und wählen Sie die Registerkarte *Neighbors*, um das Gerät zu finden;
+- Die Standard-IP-Adresse ist 192.168.88.1. Klicken Sie auf die IP-Adresse. Wenn die IP nicht verfügbar ist, verwenden Sie *Winbox* und stellen Sie eine Verbindung über die MAC-Adresse her. Der Benutzername lautet *"admin"* und es gibt kein Passwort (oder überprüfen Sie bei einigen Modellen die Benutzer- und WLAN-Passwörter auf dem Aufkleber);
+- Klicken Sie auf die Schaltfläche *"Check for updates"* und aktualisieren Sie RouterOS auf die neueste Version;
+- Für ein manuelles Update des Geräts besuchen Sie mikrotik.com, wählen Ihr Modell aus und finden die erforderlichen Pakete im Abschnitt "Downloads";
+- Laden Sie heruntergeladene Pakete in das Menü *WebFig oder Winbox"Files"* hoch und starten Sie das Gerät neu;
+- Durch ein Upgrade Ihrer RouterOS-Software auf die neueste Version können Sie optimale Leistung, Stabilität und Sicherheitsupdates gewährleisten;
+- Richten Sie im Menü *"QuickSet"* Folgendes ein: Wählen Sie Ihr Land aus, um die länderspezifischen Regulierungseinstellungen anzuwenden;
 - Richten Sie im linken Feld Ihr WLAN-Passwort ein;
-- Richten Sie Ihr Router-Passwort im unteren Feld ein.
+- Richten Sie im unteren Feld Ihr Router-Passwort ein;
 
 **Sicherheitsinformation:**
 
@@ -259,32 +265,34 @@ Hersteller: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 Αυτός ο γρήγορος οδηγός της σειράς wAP R ac καλύπτει τα μοντέλα: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
 :::
 
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
+
 *Αυτή είναι η ασύρματη συσκευή δικτύου. Μπορείτε να βρείτε το όνομα του μοντέλου προϊόντος στην ετικέτα της θήκης (ID).*
-*Επισκεφτείτε τη σελίδα του εγχειριδίου χρήστη στο [[https://mt.lv/um-el](https://mt.lv/um-el)](https://mt.lv/um-el) για το πλήρες ενημερωμένο εγχειρίδιο χρήσης. Ή να σαρώσετε τον κωδικό QR με το κινητό σας τηλέφωνο.*
+*Επισκεφτείτε τη σελίδα του εγχειριδίου χρήστη στο [https://mt.lv/um-el](https://mt.lv/um-el) για το πλήρες ενημερωμένο εγχειρίδιο χρήσης. Ή να σαρώσετε τον κωδικό QR με το κινητό σας τηλέφωνο.*
 *Οι πιο σημαντικές τεχνικές προδιαγραφές για αυτό το προϊόν βρίσκονται στην τελευταία σελίδα αυτού του γρήγορου οδηγού.*
-*Τεχνικές προδιαγραφές, φυλλάδια και περισσότερες πληροφορίες για τα προϊόντα στη διεύθυνση [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [[https://mt.lv/help-el](https://mt.lv/help-el)](https://mt.lv/help-el)*
-*Οι συσκευές MikroTik προορίζονται για επαγγελματική χρήση. Εάν δεν έχετε τα προσόντα παρακαλώ ζητήστε έναν σύμβουλο [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Τεχνικές προδιαγραφές, φυλλάδια και περισσότερες πληροφορίες για τα προϊόντα στη διεύθυνση [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)*
+*Οι συσκευές MikroTik προορίζονται για επαγγελματική χρήση. Εάν δεν έχετε τα προσόντα παρακαλώ ζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-25-41.badge-115.png)
 
 **Πρώτα βήματα:**
 
-- Ανοίξτε το κάλυμμα και τοποθετήστε την κάρτα SIM. Για το μοντέλο wap R ac, εγκαταστήστε το μόντεμ σας σε υποδοχή miniPCIe;
-- Για να εγκαταστήσετε το μόντεμ, αφαιρέστε τη βίδα που βρίσκεται κάτω από το κάλυμμα και χωρίστε την θήκη;
-- Συνδέστε τη συσκευή στην πηγή τροφοδοσίας;
-- Ανοίξτε τις συνδέσεις δικτύου στον υπολογιστή σας, αναζητήστε ασύρματο δίκτυο MikroTik και συνδεθείτε με αυτό;
-- Ανοίξτε το πρόγραμμα περιήγησης ιστού, μεταβείτε στη διεύθυνση http://192.168.88.1 για να ξεκινήσετε τη διαμόρφωση;
-- Όνομα χρήστη: ''admin'' και δεν υπάρχει κωδικός πρόσβασης από προεπιλογή (ή, για ορισμένα μοντέλα, ελέγξτε τους κωδικούς πρόσβασης χρήστη και ασύρματης σύνδεσης στο αυτοκόλλητο);
-- Ενημερώστε τη συσκευή κάνοντας κλικ στο κουμπί Check for updates στη δεξιά πλευρά και ενημερώνοντας το λογισμικό RouterOS στην πιο πρόσφατη έκδοση. Πρέπει να έχει τοποθετηθεί μια έγκυρη κάρτα SIM;
-- Για μη αυτόματη ενημέρωση της συσκευής, μεταβείτε στη διεύθυνση https://mikrotik.com/download;
-- Επιλέξτε (πακέτα) (ARM) για αυτήν τη συσκευή και κάντε λήψη στον υπολογιστή σας;
-- Μεταφορτώστε τα ληφθέντα πακέτα στο μενού (WebFig) (Files) και επανεκκινήστε τη συσκευή;
-- Η ενημέρωση του λογισμικού RouterOS στην πιο πρόσφατη έκδοση θα εξασφαλίσει τις καλύτερες επιδόσεις, σταθερότητα και ενημερώσεις ασφαλείας;
-- Στο μενού (QuickSet) ρυθμίστε τα εξής: Επιλέξτε τη χώρα σας, για να εφαρμόσετε ρυθμίσεις ρύθμισης χώρας;
-- Ρυθμίστε την εγκατάσταση σε ''*Indoors*'' ή ''*Outdoors*'', ανάλογα με τον τύπο χρήσης;
-- Ρυθμίστε τον κωδικό πρόσβασης ασύρματου δικτύου στο αριστερό πεδίο;
-- Ρυθμίστε τον κωδικό πρόσβασης του δρομολογητή στο κάτω πεδίο.
+- Βεβαιωθείτε ότι ο ISP σας επιτρέπει την αλλαγή υλικού και θα εκδώσει μια αυτόματη διεύθυνση IP.
+- Ανοίξτε το κάτω καπάκι.
+- Συνδέστε τη συσκευή στην πηγή ρεύματος.
+- Συνδέστε το καλώδιο ISP στη θύρα Ethernet.
+- Μεταβείτε στην ενότητα συνδέσεις δικτύου στον υπολογιστή σας και εντοπίστε το ασύρματο δίκτυο με το όνομα *"MikroTik-..."*. Συνεχίστε να συνδεθείτε σε αυτό (ελέγξτε τους κωδικούς πρόσβασης ασύρματου δικτύου στο αυτοκόλλητο).
+- Δημιουργήστε σύνδεση χρησιμοποιώντας μια κινητή εφαρμογή. Εναλλακτικά, μπορείτε να χρησιμοποιήσετε το WebFig σε έναν περιηγητή ή το εργαλείο διαμόρφωσης "WinBox" στη διεύθυνση [https://mt.lv/WinBox](https://mt.lv/WinBox); **διατίθενται πολλαπλές μέθοδοι ρύθμισης για να διασφαλιστεί η προσβασιμότητα;**
+- Κάντε λήψη και ανοίξτε το *Winbox* και επιλέξτε την καρτέλα *Neighbors* για να βρείτε τη συσκευή.
+- Η προεπιλεγμένη διεύθυνση IP είναι 192.168.88.1. Κάντε κλικ στη διεύθυνση IP. Εάν η IP δεν είναι διαθέσιμη, χρησιμοποιήστε το *Winbox* και συνδεθείτε χρησιμοποιώντας τη διεύθυνση MAC. Το όνομα χρήστη είναι *"admin"* και δεν υπάρχει κωδικός πρόσβασης (ή, για ορισμένα μοντέλα, ελέγξτε τους κωδικούς πρόσβασης χρήστη και ασύρματης σύνδεσης στο αυτοκόλλητο).
+- Κάντε κλικ στο κουμπί *"Check for updates"* και ενημερώστε το RouterOS στην πιο πρόσφατη έκδοση.
+- Για χειροκίνητη ενημέρωση της συσκευής, επισκεφθείτε το mikrotik.com, επιλέξτε το μοντέλο σας και εντοπίστε τα απαιτούμενα πακέτα στην ενότητα "Downloads";
+- Μεταφορτώστε τα ληφθέντα πακέτα στο μενού *WebFig ή Winbox"Files"* και επανεκκινήστε τη συσκευή.
+- Αναβαθμίζοντας το λογισμικό RouterOS στην πιο πρόσφατη έκδοση, μπορείτε να εξασφαλίσετε βέλτιστη απόδοση, σταθερότητα και ενημερώσεις ασφαλείας.
+- Στο μενού *"QuickSet"* ρυθμίστε τα εξής: Επιλέξτε τη χώρα σας, για να εφαρμόσετε ρυθμίσεις κανονισμού χώρας.
+- Ρυθμίστε τον κωδικό πρόσβασης του ασύρματου δικτύου σας στο αριστερό πεδίο.
+- Ρυθμίστε τον κωδικό πρόσβασης του δρομολογητή σας στο κάτω πεδίο.
 
 **Οδηγίες ασφαλείας:**
 
@@ -307,32 +315,34 @@ Este dispositivo debe actualizarse a RouterOS v7.2.3 o la última versión para 
 Es responsabilidad del usuario final seguir las regulaciones locales del país, incluida la operación dentro de los canales legales de frecuencia, salida alimentación, requisitos de cableado y requisitos de selección de frecuencia dinámica (DFS). Todos los dispositivos de radio MikroTik deben ser instalado profesionalmente
 :::
 
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
+
 *Este es un dispositivo de red inalámbrica. Puede encontrar el nombre del modelo del producto en la etiqueta del caso (ID).*
-*Visite la página del manual del usuario en [[https://mt.lv/um-es](https://mt.lv/um-es)](https://mt.lv/um-es) para obtener el manual del usuario actualizado. O escanee el código QR con su teléfono móvil.*
+*Visite la página del manual del usuario en [https://mt.lv/um-es](https://mt.lv/um-es) para obtener el manual del usuario actualizado. O escanee el código QR con su teléfono móvil.*
 *Las especificaciones técnicas más importantes de este producto se pueden encontrar en la última página de esta Guía rápida.*
-*Especificaciones técnicas, folletos y más información sobre productos en [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Puede encontrar el manual de configuración del software en su idioma con información adicional en [[https://mt.lv/help-es](https://mt.lv/help-es)](https://mt.lv/help-es)*
-*Los dispositivos MikroTik son para uso profesional. Si no tiene calificaciones, busque un consultor [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Especificaciones técnicas, folletos y más información sobre productos en [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)*
+*Los dispositivos MikroTik son para uso profesional. Si no tiene calificaciones, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-27-25.badge-117.png)
 
 **Primeros pasos:**
 
-- Abra la tapa e inserte la tarjeta SIM. Para el modelo wAP R ac, instale su módem en la ranura miniPCIe;
-- Para instalar el módem, retire el tornillo ubicado debajo de la cubierta y separe la carcasa;
+- Asegúrese de que su ISP permita cambios de hardware y emita una dirección IP automática;
+- Abra la tapa inferior;
 - Conecte el dispositivo a la fuente de alimentación;
-- Abra las conexiones de red en su PC, busque la red inalámbrica MikroTik y conéctese a ella;
-- Abra el navegador web, vaya a http://192.168.88.1 para iniciar la configuración;
-- Nombre de usuario: admin y no hay contraseña de forma predeterminada (o, en algunos modelos, verifique las contraseñas de usuario y de conexión inalámbrica en la etiqueta);
-- Actualice el dispositivo haciendo clic en (Verificar_actualizaciones) en el lado derecho y actualizando su software RouterOS a la última versión. Debe tener una tarjeta SIM válida insertada;
-- Para actualizar manualmente el dispositivo, vaya a https://mikrotik.com/download;
-- Elija los paquetes (ARM) para este dispositivo y descárguelo a su PC;
-- Cargue los paquetes descargados en el menú (WebFig) (Files) y reinicie el dispositivo;
-- Actualizar su software RouterOS a la última versión asegurará el mejor rendimiento, estabilidad y actualizaciones de seguridad;
-- En el menú (QuickSet) configure lo siguiente: Elija su país, para aplicar la configuración de la regulación del país;
-- Configure la Instalación en *Indoors* o *Outdoors*, según el tipo de uso;
-- Configure su contraseña de red inalámbrica en el campo izquierdo;
-- Configure la contraseña de su enrutador en el campo inferior.
+- Conecte el cable de su ISP al puerto Ethernet;
+- Navegue hasta la sección de conexiones de red en su computadora y ubique la red inalámbrica llamada *"MikroTik-..."*. Proceda a conectarse (verifique las contraseñas inalámbricas en la etiqueta);
+- Establecer una conexión mediante una aplicación móvil. Alternativamente, puede utilizar WebFig en un navegador web o la herramienta de configuración "WinBox" en [https://mt.lv/WinBox](https://mt.lv/WinBox); **hay varios métodos de configuración disponibles para garantizar la accesibilidad;**
+- Descargue y abra *Winbox*, y elija la pestaña *Neighbors* para encontrar el dispositivo;
+- La dirección IP predeterminada es 192.168.88.1. Haga clic en la dirección IP. Si la IP no está disponible, use *Winbox* y conéctese usando la dirección MAC. El nombre de usuario es *"admin"* y no hay contraseña (o, para algunos modelos, verifique las contraseñas de usuario y de conexión inalámbrica en la etiqueta);
+- Haga clic en el botón *"Check for updates"* y actualice RouterOS a la última versión;
+- Para actualizar manualmente el dispositivo, visite mikrotik.com, seleccione su modelo y localice los paquetes requeridos en la sección "Downloads";
+- Cargue los paquetes descargados en el menú *WebFig o Winbox"Files"* y reinicie el dispositivo;
+- Al actualizar el software RouterOS a la última versión, puede garantizar un rendimiento óptimo, estabilidad y actualizaciones de seguridad;
+- En el menú *"QuickSet"* configure lo siguiente: Elija su país para aplicar la configuración de regulación del país;
+- Configure la contraseña de su red inalámbrica en el campo izquierdo;
+- Configure la contraseña de su enrutador en el campo inferior;
 
 **Información de seguridad:**
 
@@ -375,32 +385,34 @@ Lõppkasutajate kohustus on järgida kohaliku riigi seadusi, sealhulgas toimimis
 See "wAP R ac" -seeria lühijuhend hõlmab mudeleid: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
 :::
 
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
+
 *See on traadita võrguseade. Toote mudeli nime leiate kohvri sildilt (ID).*
-*Täieliku ja värske kasutusjuhendi saamiseks külastage kasutusjuhendit lehel [[https://mt.lv/um-et](https://mt.lv/um-et)](https://mt.lv/um-et). Või skannige oma mobiiltelefoniga QR-koodi.*
+*Täieliku ja värske kasutusjuhendi saamiseks külastage kasutusjuhendit lehel [https://mt.lv/um-et](https://mt.lv/um-et). Või skannige oma mobiiltelefoniga QR-koodi.*
 *Selle toote kõige olulisemad tehnilised andmed leiate selle kiirjuhendi viimaselt lehelt.*
-*Tehnilised kirjeldused, brošüürid ja lisateave toodete kohta leiate aadressilt [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [[https://mt.lv/help-et](https://mt.lv/help-et)](https://mt.lv/help-et)*
-*MikroTik seadmed on mõeldud professionaalseks kasutamiseks. Kui teil pole kvalifikatsiooni, pöörduge konsultandi poole [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Tehnilised kirjeldused, brošüürid ja lisateave toodete kohta leiate aadressilt [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)*
+*MikroTik seadmed on mõeldud professionaalseks kasutamiseks. Kui teil pole kvalifikatsiooni, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-31-19.badge-115.png)
 
 **Esimesed sammud:**
 
-- Avage kaas ja sisestage SIM-kaart. WAP R ac mudeli jaoks installige modem miniPCIe pesasse;
-- Modemi paigaldamiseks eemaldage katte all olev kruvi ja jagage ümbris omavahel;
+- Veenduge, et teie Interneti-teenuse pakkuja lubaks riistvara muutmist ja väljastab automaatse IP-aadressi;
+- Avage alumine kaas;
 - Ühendage seade toiteallikaga;
-- Avage oma arvuti võrguühendused, otsige MikroTik traadita võrku ja looge sellega ühendus;
-- Konfiguratsiooni alustamiseks avage veebibrauser ja minge aadressile http://192.168.88.1
-- Kasutajanimi: admin ja vaikimisi pole parooli (või mõne mudeli puhul kontrollige kleebiselt kasutaja ja traadita ühenduse paroole);
-- Värskendage seadet, klõpsates paremal asuval nupul Check for updates ja värskendades tarkvara RouterOS uusimale versioonile. Peab olema sisestatud kehtiv SIM-kaart;
-- Seadme käsitsi värskendamiseks minge https://mikrotik.com/download;
-- Valige selle seadme (ARM) paketid ja laadige see oma arvutisse;
-- Laadige allalaaditud paketid üles (WebFig) (Files) menüüsse ja taaskäivitage seade;
-- RouterOS-i tarkvara värskendamine uusimale versioonile tagab parima jõudluse, stabiilsuse ja turbevärskendused;
-- Seadistage (QuickSet) menüüs järgmine: Valige riik, et rakendada riigi regulatsioonisätteid;
-- Määrake paigalduseks "*Indoors*" või "*Outdoors*", olenevalt kasutustüübist;
-- Seadke traadita võrgu parool vasakpoolsesse välja;
-- Seadistage ruuteri parool alumisel väljal.
+- Ühendage oma ISP-kaabel Etherneti porti;
+- Liikuge arvutis võrguühenduste jaotisesse ja leidke traadita võrk nimega *"MikroTik-..."*. Jätkake sellega ühenduse loomist (kontrollige kleebis olevaid juhtmevabasid paroole);
+- Looge ühendus mobiilirakenduse abil. Alternatiivselt saate kasutada WebFig'i veebibrauseris või "WinBox" konfiguratsioonitööriista aadressil [https://mt.lv/WinBox](https://mt.lv/WinBox); **ligipääsetavuse tagamiseks on saadaval mitu seadistamismeetodit;**
+- Laadige alla ja avage *Winbox* ning valige seadme leidmiseks vahekaart *Neighbors*;
+- Vaikimisi IP-aadress on 192.168.88.1. Klõpsake IP-aadressil. Kui IP pole saadaval, kasutage *Winbox* ja looge MAC-aadressi abil. Kasutajanimi on *"admin"* ja parool puudub (või mõne mudeli puhul kontrollige kleebiselt kasutaja ja traadita ühenduse paroole);
+- Klõpsake nuppu *"Check for updates"* ja värskendage RouterOS uusimale versioonile;
+- Seadme käsitsi uuendamiseks külastage mikrotik.com, valige oma mudel ja leidke vajalikud paketid jaotises "Downloads";
+- Laadige allalaaditud paketid üles menüüsse *WebFig või Winbox"Files"* ja taaskäivitage seade;
+- Uuendades oma RouterOS-i tarkvara uusimale versioonile, saate tagada optimaalse jõudluse, stabiilsuse ja turvavärskendused;
+- Menüüs *"QuickSet"* seadistage järgmine: Valige riik, et rakendada riigi reguleerimise sätteid;
+- Seadistage vasakpoolsel väljal traadita võrgu parool;
+- Seadistage alumisel väljal ruuteri parool;
 
 **Ohutusteave:**
 
@@ -424,32 +436,34 @@ Loppukäyttäjien vastuulla on noudattaa paikallisia maalakeja, mukaan lukien to
 Tämä "wAP R ac" -sarjan pikaopas kattaa mallit: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
 :::
 
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
+
 *Tämä on langaton verkkolaite. Tuotemallin nimi löytyy kotelon etiketistä (ID).*
-*Katso täydelliset ja ajantasaiset käyttöohjeet sivulta [[https://mt.lv/um-fi](https://mt.lv/um-fi)](https://mt.lv/um-fi). Tai skannaa QR-koodi matkapuhelimellasi.*
+*Katso täydelliset ja ajantasaiset käyttöohjeet sivulta [https://mt.lv/um-fi](https://mt.lv/um-fi). Tai skannaa QR-koodi matkapuhelimellasi.*
 *Tämän tuotteen tärkeimmät tekniset tiedot ovat tämän pikaoppaan viimeisellä sivulla.*
-*Tekniset tiedot, esitteet ja lisätietoja tuotteista osoitteessa [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [[https://mt.lv/help-fi](https://mt.lv/help-fi)](https://mt.lv/help-fi)*
-*MikroTik-laitteet on tarkoitettu ammattikäyttöön. Jos sinulla ei ole pätevyyttä, ota yhteys konsulttiin [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Tekniset tiedot, esitteet ja lisätietoja tuotteista osoitteessa [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)*
+*MikroTik-laitteet on tarkoitettu ammattikäyttöön. Jos sinulla ei ole pätevyyttä, ota yhteys konsulttiin [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-33-3.badge-115.png)
 
 **Ensiaskeleet:**
 
-- Avaa kansi ja aseta SIM-kortti. Asenna modeemi miniPCIe-paikkaan wAP R ac -mallia varten;
-- Asenna modeemi poistamalla kannen alla oleva ruuvi ja jaa kotelo erilleen;
-- Kytke laite virtalähteeseen;
-- Avaa verkkoyhteydet tietokoneellasi, etsi langaton MikroTik-verkko ja muodosta yhteys siihen;
-- Avaa verkkoselain, siirry osoitteeseen http://192.168.88.1 aloittaaksesi määritykset;
-- Käyttäjätunnus: admin ja salasanaa ei ole oletuksena (tai joissakin malleissa tarkista käyttäjän ja langattoman verkon salasanat tarrasta);
-- Päivitä laite napsauttamalla Check for updates oikealla puolella ja päivittämällä RouterOS-ohjelmistosi uusimpaan versioon. Pitävä voimassa oleva SIM-kortti;
-- Päivitä laite manuaalisesti siirtymällä osoitteeseen https://mikrotik.com/download
-- Valitse (ARM) paketit tälle laitteelle ja lataa se tietokoneellesi;
-- Lataa ladatut paketit (WebFig) (Files) -valikkoon ja käynnistä laite uudelleen;
-- RouterOS-ohjelmiston päivittäminen uusimpaan versioon varmistaa parhaan suorituskyvyn, vakauden ja tietoturvapäivitykset;
-- Määritä (QuickSet) -valikossa seuraava: Valitse maa, jos haluat käyttää maa-asetusasetuksia;
-- Aseta asennus asetukseksi "*Indoors*" tai "Outdoors" käyttötyypistä riippuen;
-- Aseta langattoman verkon salasana vasemmalle kentälle;
-- Aseta reitittimen salasana alakenttään.
+- Varmista, että Internet-palveluntarjoajasi sallii laitteiston muuttamisen ja antaa automaattisen IP-osoitteen.
+- Avaa pohjakansi;
+- Liitä laite virtalähteeseen;
+- Liitä ISP-kaapeli Ethernet-porttiin;
+- Siirry tietokoneesi verkkoyhteydet-osioon ja etsi langaton verkko nimeltä *"MikroTik-..."*. Jatka yhteyden muodostamista siihen (tarkista tarrassa olevat langattomat salasanat);
+- Muodosta yhteys käyttämällä mobiilisovellusta. Vaihtoehtoisesti voit käyttää WebFigiä selaimessa tai "WinBox" konfiguraatiotyökalua osoitteessa [https://mt.lv/WinBox](https://mt.lv/WinBox); **useita määritysmenetelmiä on saatavilla saavutettavuuden varmistamiseksi;**
+- Lataa ja avaa Winbox ja *etsi* laite valitsemalla *Neighbors-* välilehti;
+- IP-oletusosoite on 192.168.88.1. Napsauta IP-osoitetta. Jos IP-osoite ei ole saatavilla, käytä *numeroa Winbox* ja muodosta yhteys MAC-osoitteen avulla. Käyttäjätunnus on *"admin"*, eikä salasanaa ole (tai joissakin malleissa tarkista käyttäjän ja langattoman verkon salasanat tarrasta);
+- Napsauta *"Check for updates"-* painiketta ja päivitä RouterOS uusimpaan versioon;
+- Laitteen manuaalista päivitystä varten siirry osoitteeseen mikrotik.com, valitse mallisi ja etsi tarvittavat paketit osiossa "Downloads";
+- Lataa ladatut paketit valikkoon *WebFig tai Winbox"Files"* ja käynnistä laite uudelleen;
+- Päivittämällä RouterOS-ohjelmistosi uusimpaan versioon voit varmistaa optimaalisen suorituskyvyn, vakauden ja tietoturvapäivitykset;
+- *"QuickSet"-* valikossa määritä seuraavat: Valitse maasi ottaaksesi käyttöön maakohtaiset asetukset;
+- Aseta langattoman verkon salasana vasemmassa kentässä;
+- Aseta reitittimen salasana alakenttään;
 
 **Turvallisuustieto:**
 
@@ -472,32 +486,34 @@ Cet appareil doit être mis à niveau vers RouterOS v7.2.3 ou la dernière versi
 Il est de la responsabilité des utilisateurs finaux de suivre les réglementations locales du pays, y compris le fonctionnement dans les canaux de fréquence légaux, la sortie les exigences d'alimentation, de câblage et de sélection dynamique de fréquence (DFS). Tous les appareils radio MikroTik doivent être installé professionnellement.
 :::
 
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
+
 *Il s'agit d'un périphérique réseau sans fil. Vous pouvez trouver le nom du modèle du produit sur l'étiquette du boîtier (ID).*
-*Veuillez visiter la page du manuel d'utilisation sur [[https://mt.lv/um-fr](https://mt.lv/um-fr)](https://mt.lv/um-fr) pour le manuel d'utilisation complet et à jour. Ou scannez le code QR avec votre téléphone portable.*
+*Veuillez visiter la page du manuel d'utilisation sur [https://mt.lv/um-fr](https://mt.lv/um-fr) pour le manuel d'utilisation complet et à jour. Ou scannez le code QR avec votre téléphone portable.*
 *Les spécifications techniques les plus importantes de ce produit se trouvent sur la dernière page de ce guide rapide.*
-*Spécifications techniques, brochures et plus d'informations sur les produits sur [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [[https://mt.lv/help-fr](https://mt.lv/help-fr)](https://mt.lv/help-fr)*
-*Les appareils MikroTik sont destinés à un usage professionnel. Si vous n'avez pas de qualifications, veuillez consulter un consultant [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Spécifications techniques, brochures et plus d'informations sur les produits sur [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)*
+*Les appareils MikroTik sont destinés à un usage professionnel. Si vous n'avez pas de qualifications, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-35-53.badge-115.png)
 
 **Premiers pas:**
 
-- Ouvrez le couvercle et insérez la carte SIM. Pour le modèle wAP R ac, installez votre modem dans l'emplacement miniPCIe;
-- Pour installer le modem, retirez la vis située sous le couvercle et séparez le boîtier;
+- Assurez-vous que votre FAI autorise le changement de matériel et émettra une adresse IP automatique;
+- Ouvrez le couvercle inférieur;
 - Connectez l'appareil à la source d'alimentation;
-- Ouvrez les connexions réseau sur votre PC, recherchez le réseau sans fil MikroTik et connectez-vous à celui-ci;
-- Ouvrez le navigateur Web, accédez à http://192.168.88.1 pour démarrer la configuration;
-- Nom d'utilisateur: admin et il n'y a pas de mot de passe par défaut (ou, pour certains modèles, vérifiez les mots de passe utilisateur et sans fil sur l'autocollant);
-- Mettez à jour l'appareil en cliquant sur Check for updates sur le côté droit et en mettant à jour votre logiciel RouterOS vers la dernière version. Doit avoir une carte SIM valide insérée;
-- Pour mettre à jour manuellement l'appareil, rendez-vous sur https://mikrotik.com/download
-- Choisissez les packages (ARM) pour cet appareil et téléchargez-les sur votre PC;
-- Téléchargez les packages téléchargés dans le menu (WebFig) (Files) et redémarrez l'appareil;
-- La mise à jour de votre logiciel RouterOS vers la dernière version garantira les meilleures mises à jour de performances, de stabilité et de sécurité;
-- Dans le menu (QuickSet), configurez les éléments suivants: Choisissez votre pays pour appliquer les paramètres de réglementation du pays;
-- Réglez l'installation sur *Indoors* ou *Outdoors*, selon le type d'utilisation;
-- Configurez votre mot de passe de réseau sans fil dans le champ de gauche;
-- Configurez le mot de passe de votre routeur dans le champ inférieur.
+- Connectez votre câble FAI au port Ethernet;
+- Accédez à la section des connexions réseau sur votre ordinateur et localisez le réseau sans fil nommé *"MikroTik-..."*. Procédez à votre connexion (vérifiez les mots de passe sans fil sur l'autocollant);
+- Établir une connexion à l'aide d'une application mobile. Vous pouvez également utiliser WebFig dans un navigateur Web ou l'outil de configuration "WinBox" à l'adresse [https://mt.lv/WinBox](https://mt.lv/WinBox); **plusieurs méthodes de configuration sont disponibles pour garantir l’accessibilité;**
+- Téléchargez et ouvrez *Winbox*, puis choisissez l' onglet *Neighbors* pour trouver l'appareil;
+- L'adresse IP par défaut est 192.168.88.1. Cliquez sur l'adresse IP. Si l'adresse IP n'est pas disponible, utilisez *Winbox* et connectez-vous en utilisant l'adresse MAC. Le nom d'utilisateur est *"admin"* et il n'y a pas de mot de passe (ou, pour certains modèles, vérifiez les mots de passe utilisateur et sans fil sur l'autocollant);
+- Cliquez sur le bouton *"Check for updates"* et mettez à jour RouterOS vers la dernière version;
+- Pour une mise à jour manuelle de l'appareil, rendez-vous sur mikrotik.com, sélectionnez votre modèle et localisez les paquets requis dans la section "Downloads";
+- Téléchargez les packages téléchargés dans le menu *WebFig ou Winbox"Files"* et redémarrez l'appareil;
+- En mettant à niveau votre logiciel RouterOS vers la dernière version, vous pouvez garantir des performances, une stabilité et des mises à jour de sécurité optimales;
+- Dans le menu *"QuickSet"*, configurez les éléments suivants: Choisissez votre pays pour appliquer les paramètres de réglementation du pays;
+- Configurez le mot de passe de votre réseau sans fil dans le champ de gauche;
+- Configurez le mot de passe de votre routeur dans le champ du bas;
 
 **Information sur la sécurité:**
 
@@ -521,32 +537,34 @@ Odgovornost krajnjih korisnika je da slijede lokalne propise, uključujući rad 
 Ovaj "wAP R ac" serija Brzi vodič obuhvaća modele: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
 :::
 
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
+
 *Ovo je bežični mrežni uređaj. Naziv modela proizvoda možete pronaći na naljepnici kućišta (ID).*
-*Molimo posjetite stranicu s priručnikom na [[https://mt.lv/um-hr](https://mt.lv/um-hr)](https://mt.lv/um-hr) za cjeloviti ažurirani korisnički priručnik. Ili skenirajte QR kod sa svojim mobilnim telefonom.*
+*Molimo posjetite stranicu s priručnikom na [https://mt.lv/um-hr](https://mt.lv/um-hr) za cjeloviti ažurirani korisnički priručnik. Ili skenirajte QR kod sa svojim mobilnim telefonom.*
 *Najvažnije tehničke specifikacije za ovaj proizvod mogu se naći na posljednjoj stranici ovog Kratkog vodiča.*
-*Tehničke specifikacije, brošure i više informacija o proizvodima na [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [[https://mt.lv/help-hr](https://mt.lv/help-hr)](https://mt.lv/help-hr)*
-*MikroTik uređaji su za profesionalnu upotrebu. Ako nemate kvalifikacije, potražite savjetnika [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Tehničke specifikacije, brošure i više informacija o proizvodima na [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)*
+*MikroTik uređaji su za profesionalnu upotrebu. Ako nemate kvalifikacije, potražite savjetnika [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-37-28.badge-115.png)
 
 **Prvi koraci:**
 
-- Otvorite poklopac i umetnite SIM karticu. Za model WAP R ac, instalirajte svoj modem u utor miniPCIe;
-- Da biste postavili modem, uklonite vijak koji se nalazi ispod poklopca i razdvojite kućište;
-- Priključite uređaj na izvor napajanja;
-- Otvorite mrežne veze na računalu, potražite MikroTik bežičnu mrežu i povežite se s njom;
-- Otvorite web preglednik, idite na http://192.168.88.1 da biste pokrenuli konfiguraciju;
-- Korisničko ime: admin i nema zaporke prema zadanim postavkama (ili, za neke modele, provjerite korisničku i bežičnu lozinku na naljepnici);
-- Ažurirajte uređaj klikom na Check for updates s desne strane i ažuriranjem softvera RouterOS na najnoviju verziju. Mora biti umetnuta valjana SIM kartica;
-- Da biste ručno ažurirali uređaj, idite na https://mikrotik.com/download
-- Odaberite (ARM) pakete za ovaj uređaj i preuzmite ga na svoje računalo;
-- Učitajte preuzete pakete u izbornik (WebFig) (Files) i ponovno pokrenite uređaj;
-- Ažuriranje softvera RouterOS na najnoviju verziju osigurat će najbolje performanse, stabilnost i sigurnosna ažuriranja;
-- U izborniku (QuickSet) postavite sljedeće: Odaberite svoju zemlju da biste primijenili postavke regulacije zemlje;
-- Postavite Instalaciju na *Indoors* ili *Outdoors*, ovisno o vrsti upotrebe;
-- Postavljanje lozinke za bežičnu mrežu u lijevom polju;
-- U donjem polju postavite lozinku za usmjerivač.
+- Provjerite dopušta li vaš ISP promjenu hardvera i da će izdati automatsku IP adresu;
+- Otvorite donji kapak;
+- Spojite uređaj na izvor napajanja;
+- Spojite ISP kabel na Ethernet port;
+- Dođite do odjeljka mrežnih veza na računalu i pronađite bežičnu mrežu pod nazivom *"MikroTik-..."*. Nastavite s povezivanjem s njim (provjerite bežične lozinke na naljepnici);
+- Uspostavite vezu pomoću mobilne aplikacije. Opcionalno, koristite WebFig u web pregledniku ili alat za konfiguraciju "WinBox" na [https://mt.lv/WinBox](https://mt.lv/WinBox); **dostupne su različite metode konfiguracije kako bi se osigurala pristupačnost;**
+- Preuzmite i otvorite *Winbox* i odaberite karticu *Neighbors* kako biste pronašli uređaj;
+- Zadana IP adresa je 192.168.88.1. Kliknite na IP adresu. Ako IP nije dostupan, koristite *Winbox* i povežite se pomoću MAC adrese. Korisničko ime je *"admin"* i nema zaporke (ili, za neke modele, provjerite korisničku i bežičnu lozinku na naljepnici);
+- Pritisnite gumb *"Check for updates"* i ažurirajte RouterOS na najnoviju verziju;
+- Za ručnu nadogradnju uređaja posjetite mikrotik.com, odaberite svoj model i pronađite potrebne pakete u odjeljku "Downloads";
+- Učitajte preuzete pakete u izbornik *WebFig ili Winbox"Files"* i ponovno pokrenite uređaj;
+- Nadogradnjom vašeg RouterOS softvera na najnoviju verziju, možete osigurati optimalne performanse, stabilnost i sigurnosna ažuriranja;
+- U izborniku *"QuickSet"* postavite sljedeće: Odaberite svoju zemlju za primjenu postavki propisa zemlje;
+- U lijevom polju postavite lozinku bežične mreže;
+- Postavite lozinku usmjerivača u donjem polju;
 
 **Sigurnosne informacije:**
 
@@ -570,32 +588,34 @@ A végfelhasználók felelőssége a helyi országos előírások betartása, id
 Ez a "wAP R ac" sorozatú Gyors útmutató modellekre terjed ki: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
 :::
 
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
+
 *Ez a vezeték nélküli hálózati eszköz. A terméktípus nevét a tok címkéjén (ID) találhatja meg.*
-*Kérjük, keresse fel a használati útmutatót a [[https://mt.lv/um-hu](https://mt.lv/um-hu)](https://mt.lv/um-hu) oldalon a teljes, legfrissebb használati útmutatóért. Vagy beolvashatja a QR-kódot mobiltelefonjával.*
+*Kérjük, keresse fel a használati útmutatót a [https://mt.lv/um-hu](https://mt.lv/um-hu) oldalon a teljes, legfrissebb használati útmutatóért. Vagy beolvashatja a QR-kódot mobiltelefonjával.*
 *A termék legfontosabb műszaki specifikációi a Gyors útmutató utolsó oldalán találhatók.*
-*Műszaki leírások, brosúrák és további információk a termékekről a [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) oldalon*
-*Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [[https://mt.lv/help-hu](https://mt.lv/help-hu)](https://mt.lv/help-hu)*
-*A MikroTik eszközök professzionális használatra készültek. Ha nem rendelkezik képesítéssel, kérjen tanácsadót [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Műszaki leírások, brosúrák és további információk a termékekről a [https://mikrotik.com/products](https://mikrotik.com/products) oldalon*
+*Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)*
+*A MikroTik eszközök professzionális használatra készültek. Ha nem rendelkezik képesítéssel, kérjen tanácsadót [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-0-20.badge-114.png)
 
 **Első lépések:**
 
-- Nyissa fel a fedelet és helyezze be a SIM-kártyát. A wAP R ac modellhez telepítse a modemet a miniPCIe nyílásba;
-- A modem beszereléséhez távolítsa el a fedél alatt található csavart, és ossza szét a házat;
+- Győződjön meg arról, hogy internetszolgáltatója engedélyezi a hardvercserét, és automatikus IP-címet ad ki;
+- Nyissa ki az alsó fedelet;
 - Csatlakoztassa a készüléket az áramforráshoz;
-- Nyissa meg a számítógépes hálózati kapcsolatokat, keresse meg a MikroTik vezeték nélküli hálózatot, és csatlakozzon hozzá;
-- Nyissa meg a webböngészőt, lépjen a http://192.168.88.1 webhelyre a konfiguráció elindításához;
-- Felhasználónév: admin, és alapértelmezés szerint nincs jelszó (vagy egyes modelleknél ellenőrizze a felhasználói és vezeték nélküli jelszavakat a matricán);
-- Frissítse az eszközt a jobb oldalon található Check for updates linkre kattintva, és frissítse a RouterOS szoftvert a legújabb verzióra. Érvényes SIM-kártyát kell behelyezni;
-- Az eszköz manuális frissítéséhez kérjük, keresse fel a https://mikrotik.com/download oldalt
-- Válasszon (ARM) csomagokat ehhez az eszközhöz, és töltse le a számítógépére;
-- Töltse fel a letöltött csomagokat a (WebFig) (Files) menübe, és indítsa újra az eszközt;
-- A RouterOS szoftver legfrissebb verziójára történő frissítése biztosítja a legjobb teljesítményt, stabilitást és biztonsági frissítéseket;
-- A (QuickSet) menüben állítsa be a következőket: Válassza ki országát, hogy alkalmazza az országszabályozási beállításokat;
-- Állítsa a telepítést "*Indoors*" vagy "*Outdoors*" értékre, a felhasználás típusától függően;
-- Állítsa be a vezeték nélküli hálózat jelszavát a bal mezőben;
-- Állítsa be az útválasztó jelszavát az alsó mezőben.
+- Csatlakoztassa az ISP-kábelt az Ethernet-porthoz;
+- Keresse meg számítógépén a hálózati kapcsolatok szakaszt, és keresse meg a *"MikroTik-..."* nevű vezeték nélküli hálózatot. Folytassa a csatlakozással (ellenőrizze a vezeték nélküli jelszavakat a matricán);
+- Kapcsolat létesítése mobilalkalmazás segítségével. Vagy használja a WebFig-et egy webböngészőben vagy a "WinBox" konfigurációs eszközt a [https://mt.lv/WinBox](https://mt.lv/WinBox) címen; **számos konfigurációs módszer áll rendelkezésre az akadálymentesség biztosításához;**
+- Töltse le és nyissa meg *a Winbox-at*, majd válassza ki a *Neighbors* lapot az eszköz megkereséséhez;
+- Az alapértelmezett IP-cím 192.168.88.1. Kattintson az IP-címre. Ha az IP nem elérhető, használja *a Winbox-at*, és csatlakozzon a MAC-cím használatával. A felhasználónév *"admin"*, és nincs jelszó (vagy egyes modelleknél ellenőrizze a felhasználói és vezeték nélküli jelszavakat a matricán);
+- Kattintson a *"Check for updates"* gombra, és frissítse a RouterOS-t a legújabb verzióra;
+- Az eszköz kézi frissítéséhez látogasson el a mikrotik.com oldalra, válassza ki a modelljét, és találja meg a szükséges csomagokat a "Downloads" részben;
+- Töltse fel a letöltött csomagokat a *WebFig vagy Winbox"Files"* menübe, és indítsa újra az eszközt;
+- A RouterOS szoftverének a legújabb verzióra való frissítésével optimális teljesítményt, stabilitást és biztonsági frissítéseket biztosíthat;
+- A *"QuickSet"* menüben állítsa be a következőket: Válassza ki az országot az országszabályozási beállítások alkalmazásához;
+- Állítsa be vezeték nélküli hálózati jelszavát a bal oldali mezőben;
+- Állítsa be az útválasztó jelszavát az alsó mezőben;
 
 **Biztonsági információk:**
 
@@ -618,32 +638,34 @@ Questo dispositivo deve essere aggiornato a RouterOS v7.2.3 o alla versione più
 È responsabilità dell'utente finale seguire le normative locali locali, incluso il funzionamento nei canali di frequenza legali, in uscita requisiti di alimentazione, cablaggio e selezione della frequenza dinamica (DFS). Tutti i dispositivi radio MikroTik devono essere installato professionalmente.
 :::
 
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
+
 *Questo è un dispositivo di rete wireless. È possibile trovare il nome del modello del prodotto sull'etichetta della custodia (ID).*
-*Visitare la pagina del manuale dell'utente su [[https://mt.lv/um-it](https://mt.lv/um-it)](https://mt.lv/um-it) per il manuale utente completamente aggiornato. Oppure scansiona il codice QR con il tuo cellulare.*
+*Visitare la pagina del manuale dell'utente su [https://mt.lv/um-it](https://mt.lv/um-it) per il manuale utente completamente aggiornato. Oppure scansiona il codice QR con il tuo cellulare.*
 *Le specifiche tecniche più importanti per questo prodotto si trovano nell'ultima pagina di questa Guida rapida.*
-*Specifiche tecniche, brochure e maggiori informazioni sui prodotti su [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [[https://mt.lv/help-it](https://mt.lv/help-it)](https://mt.lv/help-it)*
-*I dispositivi MikroTik sono per uso professionale. Se non si dispone di qualifiche, consultare un consulente [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Specifiche tecniche, brochure e maggiori informazioni sui prodotti su [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)*
+*I dispositivi MikroTik sono per uso professionale. Se non si dispone di qualifiche, consultare un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-11-13.badge-115.png)
 
 **Primi passi:**
 
-- Aprire il coperchio e inserire la carta SIM. Per il modello wAP R ac, installare il modem nello slot miniPCIe;
-- Per installare il modem, rimuovere la vite situata sotto il coperchio e dividere la custodia;
+- Assicurati che il tuo ISP consenta la modifica dell'hardware e rilasci un indirizzo IP automatico;
+- Aprire il coperchio inferiore;
 - Collegare il dispositivo alla fonte di alimentazione;
-- Apri le connessioni di rete sul tuo PC, cerca la rete wireless MikroTik e connettiti ad essa;
-- Aprire il browser Web, andare su http://192.168.88.1 per avviare la configurazione;
-- Nome utente: admin e per impostazione predefinita non è presente alcuna password (o, per alcuni modelli, controllare l'utente e le password wireless sull'adesivo);
-- Aggiorna il dispositivo facendo clic su Check for updates sul lato destro e aggiornando il software RouterOS alla versione più recente. Deve essere inserita una carta SIM valida;
-- Per aggiornare manualmente il dispositivo, visitare https://mikrotik.com/download
-- Scegli i pacchetti (ARM) per questo dispositivo e scaricalo sul tuo PC;
-- Carica i pacchetti scaricati nel menu (WebFig) (Files) e riavvia il dispositivo;
-- L'aggiornamento del software RouterOS all'ultima versione garantirà le migliori prestazioni, stabilità e aggiornamenti di sicurezza;
-- Nel menu (QuickSet) impostare quanto segue: Scegliere il proprio paese per applicare le impostazioni relative alle normative nazionali;
-- Impostare l'Installazione su ''*indoor*'' o ''*outdoor*'', a seconda del tipo di utilizzo;
+- Collega il cavo del tuo ISP alla porta Ethernet;
+- Passare alla sezione delle connessioni di rete sul computer e individuare la rete wireless denominata *"MikroTik-..."*. Procedere alla connessione (controllare le password wireless sull'adesivo);
+- Stabilire una connessione tramite un'applicazione mobile. In alternativa, utilizza WebFig in un browser web o lo strumento di configurazione "WinBox" all'indirizzo [https://mt.lv/WinBox](https://mt.lv/WinBox); **sono disponibili diversi metodi di configurazione per garantire l’accessibilità;**
+- Scarica e apri *Winbox* e scegli la scheda *Neighbors* per trovare il dispositivo;
+- L'indirizzo IP predefinito è 192.168.88.1. Fare clic sull'indirizzo IP. Se l'IP non è disponibile, utilizzare *Winbox* e connettersi utilizzando l'indirizzo MAC. Il nome utente è *"admin"* e non è presente alcuna password (o, per alcuni modelli, verificare utente e password wireless sull'adesivo);
+- Fare clic sul pulsante *"Check for updates"* e aggiornare RouterOS all'ultima versione;
+- Per aggiornare manualmente il dispositivo, visitare mikrotik.com, selezionare il modello e individuare i pacchetti necessari nella sezione "Downloads";
+- Carica i pacchetti scaricati nel menu *WebFig o Winbox"Files"* e riavvia il dispositivo;
+- Aggiornando il software RouterOS alla versione più recente, puoi garantire prestazioni, stabilità e aggiornamenti di sicurezza ottimali;
+- Nel menu *"QuickSet"* imposta quanto segue: Scegli il tuo paese, per applicare le impostazioni della regolamentazione nazionale;
 - Imposta la password della tua rete wireless nel campo a sinistra;
-- Imposta la password del router nel campo inferiore.
+- Imposta la password del tuo router nel campo in basso;
 
 **Informazioni sulla sicurezza:**
 
@@ -667,32 +689,34 @@ Produttore: Mikrotikls SIA, Unijas iela 2, Riga, Lettonia, LV1039.
 Þessi „wAP R ac“ röð flýtileiðbeiningar ná yfir gerðir: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
 :::
 
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
+
 *Þetta er þráðlaust net tæki. Þú getur fundið heiti vörulíkansins á merkimiðanum (ID).*
-*Vinsamlegast farðu á notendahandbókarsíðuna á [[https://mt.lv/um-is](https://mt.lv/um-is)](https://mt.lv/um-is) fyrir allar uppfærðar notendahandbækur. Eða skannaðu QR kóða með farsímanum þínum.*
+*Vinsamlegast farðu á notendahandbókarsíðuna á [https://mt.lv/um-is](https://mt.lv/um-is) fyrir allar uppfærðar notendahandbækur. Eða skannaðu QR kóða með farsímanum þínum.*
 *Mikilvægustu tækniforskriftirnar fyrir þessa vöru er að finna á síðustu síðu þessarar hraðhandbókar.*
-*Tæknilýsingar, bæklingar og frekari upplýsingar um vörur á [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [[https://mt.lv/help-is](https://mt.lv/help-is)](https://mt.lv/help-is)*
-*MikroTik tæki eru til atvinnu notkunar. Ef þú ert ekki með hæfi vinsamlegast leitaðu til ráðgjafa [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Tæknilýsingar, bæklingar og frekari upplýsingar um vörur á [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is)*
+*MikroTik tæki eru til atvinnu notkunar. Ef þú ert ekki með hæfi vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-12-32.badge-115.png)
 
 **Fyrstu skrefin:**
 
-- Opnaðu hlífina og settu SIM kortið í. Fyrir wAP R AC líkanið skaltu setja mótaldið í miniPCIe raufina;
-- Til að setja mótaldið upp, fjarlægðu skrúfuna sem er staðsett undir hlífinni og skiptu um borð í sundur;
-- Tengdu tækið við aflgjafann;
-- Opnaðu nettengingar á tölvunni þinni, leitaðu að þráðlausu MikroTik neti og tengdu það;
-- Opnaðu vafrann, farðu á http://192.168.88.1 til að hefja stillingarnar;
-- Notandanafn: admin og það er ekkert lykilorð sjálfgefið (eða, fyrir sumar gerðir, athugaðu notenda- og þráðlaus lykilorð á límmiðanum);
-- Uppfærðu tækið með því að smella á Check for updates hægra megin og uppfæra RouterOS hugbúnaðinn í nýjustu útgáfuna. Verður að hafa gilt SIM-kort í;
-- Til að uppfæra tækið handvirkt, vinsamlegast farðu https://mikrotik.com/download
-- Veldu (ARM) pakka fyrir þetta tæki og halaðu því niður á tölvuna þína;
-- Settu niður niðurhalaða pakka í (WebFig) (Files) valmyndina og endurræstu tækið;
-- Að uppfæra RouterOS hugbúnaðinn þinn í nýjustu útgáfuna mun tryggja besta árangur, stöðugleika og öryggisuppfærslur;
-- Í (QuickSet) valmyndinni settu upp eftirfarandi: Veldu land þitt, til að beita stillingum landsreglugerðar;
-- Stilltu uppsetninguna á ''*Indoors*'' eða ''*Outdoors*'', allt eftir notkunartegundinni;
-- Settu upp lykilorð þráðlausa netsins í vinstri reitnum;
-- Settu upp lykilorð routersins í neðsta reitnum.
+- Gakktu úr skugga um að ISP þinn leyfi vélbúnaðarbreytingar og gefi út sjálfvirka IP tölu;
+- Opnaðu botnlokið;
+- Tengdu tækið við aflgjafa;
+- Tengdu ISP snúruna við Ethernet tengið;
+- Farðu í nettengingarhlutann á tölvunni þinni og finndu þráðlausa netið sem heitir *"MikroTik-...".* Haltu áfram að tengjast því (athugaðu þráðlausu lykilorðin á límmiðanum);
+- Búið til tengingu með því að nota farsímaforrit. Eða notaðu WebFig í vafra eða stilliverkfærið "WinBox" á [https://mt.lv/WinBox](https://mt.lv/WinBox); **margar stillingaraðferðir eru í boði til að tryggja aðgengi;**
+- Sæktu og opnaðu *Winbox* og veldu *Neighbors* flipann til að finna tækið;
+- Sjálfgefið IP-tala er 192.168.88.1. Smelltu á IP töluna. Ef IP er ekki tiltækt, notaðu *Winbox* og tengdu með MAC vistfanginu. Notandanafnið er *"admin"* og það er ekkert lykilorð (eða, fyrir sumar gerðir, athugaðu notanda og þráðlausa lykilorð á límmiðanum);
+- Smelltu á *"Check for updates"* hnappinn og uppfærðu RouterOS í nýjustu útgáfuna;
+- Til að uppfæra tækið handvirkt, farðu á mikrotik.com, veldu módelið þitt og finndu nauðsynlegu pakkana í kaflanum "Downloads";
+- Hladdu niður niðurhaluðum pakka í *WebFig eða Winbox"Files"* valmyndina og endurræstu tækið;
+- Með því að uppfæra RouterOS hugbúnaðinn þinn í nýjustu útgáfuna geturðu tryggt hámarksafköst, stöðugleika og öryggisuppfærslur;
+- Í *"QuickSet"* valmyndinni skaltu setja upp eftirfarandi: Veldu land þitt, til að beita landsreglustillingum;
+- Settu upp lykilorðið þitt fyrir þráðlausa netið í vinstri reitnum;
+- Settu upp lykilorðið þitt fyrir leiðina í neðsta reitnum;
 
 **Öryggisupplýsingar:**
 
@@ -715,32 +739,34 @@ Denne enheten må oppgraderes til RouterOS v7.2.3 eller den nyeste versjonen for
 Det er sluttbrukernes ansvar å følge lokale lands forskrifter, inkludert drift innen lovlige frekvenskanaler, output strøm, kabling og krav til dynamisk frekvensvalg (DFS). Alle MikroTik-radioenheter må være profesjonelt installert.
 :::
 
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
+
 *Dette er trådløs nettverksenhet. Du kan finne produktmodellnavnet på etiketten (ID).*
-*Vennligst besøk bruksanvisningen på [[https://mt.lv/um-no](https://mt.lv/um-no)](https://mt.lv/um-no) for den fulle oppdaterte bruksanvisningen. Eller skann QR-koden med mobiltelefonen din.*
+*Vennligst besøk bruksanvisningen på [https://mt.lv/um-no](https://mt.lv/um-no) for den fulle oppdaterte bruksanvisningen. Eller skann QR-koden med mobiltelefonen din.*
 *De viktigste tekniske spesifikasjonene for dette produktet finner du på siste side i denne hurtigveiledningen.*
-*Tekniske spesifikasjoner, brosjyrer og mer info om produkter på [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [[https://mt.lv/help-no](https://mt.lv/help-no)](https://mt.lv/help-no)*
-*MikroTik-enheter er til profesjonell bruk. Hvis du ikke har kvalifikasjoner, kan du søke en konsulent [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Tekniske spesifikasjoner, brosjyrer og mer info om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)*
+*MikroTik-enheter er til profesjonell bruk. Hvis du ikke har kvalifikasjoner, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-13-45.badge-115.png)
 
 **Første steg:**
 
-- Åpne dekselet og sett inn SIM-kortet. For wAP R ac-modellen, installer modemet i miniPCIe-sporet;
-- For å installere modemet, fjern skruen som er plassert under dekselet og del saken fra hverandre;
+- Sørg for at Internett-leverandøren din tillater maskinvareendringer og vil utstede en automatisk IP-adresse;
+- Åpne bunnlokket;
 - Koble enheten til strømkilden;
-- Åpne nettverkstilkoblinger på PCen din, søk etter det trådløse MikroTik-nettverket og koble til det;
-- Åpne nettleseren, gå til http://192.168.88.1 for å starte konfigurasjonen;
-- Brukernavn: admin og det er ikke noe passord som standard (eller, for noen modeller, sjekk bruker- og trådløst passord på klistremerket);
-- Oppdater enheten ved å klikke på Check for updates på høyre side og oppdatere RouterOS-programvaren til den nyeste versjonen. Må ha et gyldig SIM-kort satt inn;
-- For å oppdatere enheten manuelt, gå til https://mikrotik.com/download
-- Velg (ARM) pakker for denne enheten og last dem ned til PC-en din;
-- Last opp nedlastede pakker til (WebFig) (Files) -menyen, og start enheten på nytt;
-- Oppdatering av RouterOS-programvaren til den nyeste versjonen vil sikre best ytelse, stabilitet og sikkerhetsoppdateringer;
-- Konfigurer følgende i (QuickSet) -menyen: Velg ditt land for å bruke innstillinger for landsregulering;
-- Sett installasjonen til *Indoors* eller *Outdoors*, avhengig av brukstype;
-- Sett opp passordet for det trådløse nettverket i det venstre feltet;
-- Sett opp rutepassordet ditt i nederste felt.
+- Koble ISP-kabelen til Ethernet-porten;
+- Naviger til delen for nettverkstilkoblinger på datamaskinen og finn det trådløse nettverket som heter *"MikroTik-..."*. Fortsett å koble til den (sjekk de trådløse passordene på klistremerket);
+- Opprett forbindelse ved hjelp av en mobilapplikasjon. Alternativt kan du bruke WebFig i en nettleser eller konfigurasjonsverktøyet "WinBox" på [https://mt.lv/WinBox](https://mt.lv/WinBox); **flere konfigurasjonsmetoder er tilgjengelige for å sikre tilgjengelighet;**
+- Last ned og åpne *Winbox*, og velg *Neighbors-* fanen for å finne enheten;
+- Standard IP-adresse er 192.168.88.1. Klikk på IP-adressen. Hvis IP-en ikke er tilgjengelig, bruk *Winbox* og koble til med MAC-adressen. Brukernavnet er *"admin"* og det er ikke noe passord (eller, for noen modeller, sjekk bruker- og trådløst passord på klistremerket);
+- Klikk på *"Check for updates"-* knappen og oppdater RouterOS til den nyeste versjonen;
+- For manuell oppdatering av enheten, gå til mikrotik.com, velg modellen din og finn de nødvendige pakkene i seksjonen "Downloads";
+- Last ned nedlastede pakker til *WebFig eller Winbox"Files"-* menyen og start enheten på nytt;
+- Ved å oppgradere RouterOS-programvaren til den nyeste versjonen kan du sikre optimal ytelse, stabilitet og sikkerhetsoppdateringer;
+- I *"QuickSet"-* menyen konfigurerer du følgende: Velg ditt land for å bruke landreguleringsinnstillinger;
+- Sett opp passordet for det trådløse nettverket i venstre felt;
+- Sett opp ruterpassordet ditt i det nederste feltet;
 
 **Sikkerhetsinformasjon:**
 
@@ -764,32 +790,34 @@ Galutiniai vartotojai yra atsakingi už vietinių šalies įstatymų laikymąsi,
 Šis „wAP R ac“ serijos trumpasis vadovas apima modelius: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
 :::
 
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
+
 *Tai yra belaidžio tinklo įrenginys. Produkto modelio pavadinimą galite rasti dėklo etiketėje (ID).*
-*Norėdami gauti išsamesnį vartotojo vadovą, apsilankykite vartotojo vadovo puslapyje [[https://mt.lv/um-lt](https://mt.lv/um-lt)](https://mt.lv/um-lt). Arba nuskaitykite QR kodą savo mobiliuoju telefonu.*
+*Norėdami gauti išsamesnį vartotojo vadovą, apsilankykite vartotojo vadovo puslapyje [https://mt.lv/um-lt](https://mt.lv/um-lt). Arba nuskaitykite QR kodą savo mobiliuoju telefonu.*
 *Svarbiausias šio gaminio technines specifikacijas galite rasti paskutiniame šio greito vadovo puslapyje.*
-*Techninės specifikacijos, brošiūros ir daugiau informacijos apie gaminius rasite [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [[https://mt.lv/help-lt](https://mt.lv/help-lt)](https://mt.lv/help-lt)*
-*„MikroTik“ prietaisai yra skirti profesionaliam naudojimui. Jei neturite kvalifikacijos, kreipkitės į konsultantą [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Techninės specifikacijos, brošiūros ir daugiau informacijos apie gaminius rasite [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)*
+*„MikroTik“ prietaisai yra skirti profesionaliam naudojimui. Jei neturite kvalifikacijos, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-15-30.badge-114.png)
 
 **Pirmieji žingsniai:**
 
-- Atidarykite dangtelį ir įdėkite SIM kortelę. Jei norite naudoti „wAP R ac“ modelį, modemą įdiekite į „miniPCIe“ lizdą;
-- Norėdami įdiegti modemą, nuimkite varžtą, esantį po dangteliu, ir padalinkite korpusą;
+- Įsitikinkite, kad jūsų IPT leidžia keisti aparatinę įrangą ir išduos automatinį IP adresą;
+- Atidarykite apatinį dangtį;
 - Prijunkite įrenginį prie maitinimo šaltinio;
-- Atidarykite tinklo jungtis savo kompiuteryje, suraskite „MikroTik“ belaidį tinklą ir prisijunkite prie jo;
-- Atidarykite žiniatinklio naršyklę, eikite į http://192.168.88.1 ir pradėkite konfigūraciją;
-- Vartotojo vardas: admin ir pagal numatytuosius nustatymus nėra slaptažodžio (arba kai kuriuose modeliuose patikrinkite naudotojo ir belaidžio ryšio slaptažodžius ant lipduko);
-- Atnaujinkite įrenginį spustelėdami Check for updates dešinėje ir atnaujindami „RouterOS“ programinę įrangą į naujausią versiją. Turi būti įdėta galiojanti SIM kortelė;
-- Norėdami rankiniu būdu atnaujinti įrenginį, eikite į https://mikrotik.com/download
-- Pasirinkite (ARM) šio įrenginio paketus ir atsisiųskite juos į savo kompiuterį;
-- Įkelkite atsisiųstus paketus į (WebFig) (Fails) meniu ir paleiskite įrenginį iš naujo;
-- Atnaujinę „RouterOS“ programinę įrangą į naujausią versiją, užtikrinsite geriausią našumą, stabilumą ir saugos atnaujinimus;
-- Meniu („QuickSet“) nustatykite: Pasirinkite savo šalį, kad pritaikytumėte šalies reguliavimo parametrus;
-- Nustatykite diegimą į „Indoors“ arba „Outdoors“, priklausomai nuo naudojimo tipo;
+- Prijunkite savo IPT kabelį prie Ethernet prievado;
+- Kompiuteryje eikite į tinklo ryšių skyrių ir suraskite belaidį tinklą, pavadintą *"MikroTik-..."*. Prisijunkite prie jo (patikrinkite belaidžio ryšio slaptažodžius ant lipduko);
+- Sukurkite ryšį naudodami mobilųjį programėlę. Alternatyviai naudokite WebFig naršyklėje arba konfigūracijos įrankį "WinBox" adresu [https://mt.lv/WinBox](https://mt.lv/WinBox); **galimi keli konfigūravimo metodai prieinamumui užtikrinti;**
+- Atsisiųskite ir atidarykite *Winbox* ir pasirinkite skirtuką *Neighbors*, kad surastumėte įrenginį;
+- Numatytasis IP adresas yra 192.168.88.1. Spustelėkite IP adresą. Jei IP nėra, naudokite *Winbox* ir prisijunkite naudodami MAC adresą. Vartotojo vardas yra *"admin"* ir nėra slaptažodžio (arba, kai kuriuose modeliuose, patikrinkite vartotojo ir belaidžio ryšio slaptažodžius ant lipduko);
+- Spustelėkite mygtuką *"Check for updates"* ir atnaujinkite RouterOS į naujausią versiją;
+- Norėdami rankiniu būdu atnaujinti įrenginį, eikite į mikrotik.com, pasirinkite savo modelį ir raskite reikalingus paketus skiltyje "Downloads";
+- Įkelkite atsisiųstus paketus į *WebFig arba Winbox"Files"* meniu ir perkraukite įrenginį;
+- Atnaujinę RouterOS programinę įrangą į naujausią versiją, galite užtikrinti optimalų našumą, stabilumą ir saugos naujinimus;
+- *"QuickSet"* meniu nustatykite šiuos veiksmus: Pasirinkite šalį, kad būtų taikomi šalies reguliavimo nustatymai;
 - Kairiajame lauke nustatykite belaidžio tinklo slaptažodį;
-- Apatiniame lauke nustatykite maršrutizatoriaus slaptažodį.
+- Apatiniame lauke nustatykite maršrutizatoriaus slaptažodį;
 
 **Saugumo informacija:**
 
@@ -813,32 +841,34 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 Šī "wAP R ac" sērijas instrukcija ietver sevī modeļus: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
 :::
 
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
+
 *Šī ir bezvadu tīkla ierīce. Produkta modeļa nosaukumu varat atrast uz produkta iepakojuma (ID).*
-*Lūdzu, apmeklējiet lietotāja rokasgrāmatas lapu [[https://mt.lv/um-lv](https://mt.lv/um-lv)](https://mt.lv/um-lv), lai iegūtu pilnīgu lietotāja rokasgrāmatu. Vai arī skenējiet QR kodu ar savu mobilo tālruni.*
+*Lūdzu, apmeklējiet lietotāja rokasgrāmatas lapu [https://mt.lv/um-lv](https://mt.lv/um-lv), lai iegūtu pilnīgu lietotāja rokasgrāmatu. Vai arī skenējiet QR kodu ar savu mobilo tālruni.*
 *Vissvarīgākās šī produkta tehniskās specifikācijas ir atrodamas šīs rokasgrāmatas pēdējā lappusē.*
-*Tehniskās specifikācijas, brošūras un vairāk informācijas par produktiem vietnē [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Konfigurācijas rokasgrāmata programmatūrai ar papildus informāciju atrodama vietnē [[https://mt.lv/help-lv](https://mt.lv/help-lv)](https://mt.lv/help-lv)*
-*MikroTik ierīces ir paredzētas profesionālai lietošanai. Ja jums nav kvalifikācijas, lūdzu, meklējiet konsultanta palīdzību [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Tehniskās specifikācijas, brošūras un vairāk informācijas par produktiem vietnē [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Konfigurācijas rokasgrāmata programmatūrai ar papildus informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv)*
+*MikroTik ierīces ir paredzētas profesionālai lietošanai. Ja jums nav kvalifikācijas, lūdzu, meklējiet konsultanta palīdzību [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-18-11.badge-115.png)
 
 **Pirmie soļi:**
 
-- Atveriet produkta vāciņu un ievietojiet SIM karti. WAP R ac modelim uzstādiet Jūsu modemu miniPCIe slotā;
-- Lai uzstādītu modemu, atskrūvējiet skrūvi, kas atrodas zem vāciņa, un sadaliet korpusu divās daļās;
+- Pārliecinieties, vai jūsu ISP atļauj aparatūras maiņu un izsniegs automātisku IP adresi;
+- Atveriet apakšējo vāku;
 - Pievienojiet ierīci strāvas avotam;
-- Datorā atveriet tīkla savienojumus, atrodiet MikroTik bezvadu tīklu un izveidojiet savienojumu ar to;
-- Atveriet tīmekļa pārlūku, dodieties uz vietni http://192.168.88.1, lai sāktu konfigurēšanu;
-- Lietotājvārds: admin, un pēc noklusējuma nav paroles (vai dažiem modeļiem pārbaudiet uzlīmes lietotāja un bezvadu paroles);
-- Atjauniniet ierīci, labajā pusē noklikšķinot uz Check for updates un atjauninot programmatūru RouterOS uz jaunāko versiju. Jābūt ievietotai derīgai SIM kartei;
-- Lai atjauninātu ierīci, kad SIM karte nav pieejama, lūdzu, dodieties uz https://mikrotik.com/download
-- Izvēlieties (ARM) pakas, kuras paredzētas Jūsu ierīcei un lejupielādējiet to savā datorā;
-- Augšupielādējiet lejupielādētās pakas izvēlnē (WebFig) (Files) un restartējiet ierīci;
-- RouterOS programmatūras atjaunināšana uz jaunāko versiju nodrošinās vislabāko veiktspēju, stabilitāti un drošības atjauninājumus;
-- Izvēlnē (QuickSet) iestatiet tālāk minētās lietas: Izvēlieties valsti, lai lietotu valsts normatīvajos aktos paredzētos iestatījumus;
-- *Installation* sadaļā iestatiet *Indoors* vai *Outdoors*, atkarībā no lietošanas veida;
-- Kreisajā laukā ievadiet bezvadu tīkla paroli;
-- Apakšējā laukā ievadiet maršrutētāja paroli.
+- Pievienojiet ISP kabeli Ethernet portam;
+- Datorā atveriet tīkla savienojumus un meklējiet MikroTik bezvadu tīklu *"MikroTik-..."*. Turpiniet, un ar to izveidojiet savienojumu (atrodiet bezvadu tīklaparoli uz uzlīmes);
+- Izveidojiet savienojumu, izmantojot mobilās lietotnes. Kā alternatīvu varat izmantot WebFig pārlūkprogrammā vai konfigurācijas rīku "WinBox" vietnē [https://mt.lv/WinBox](https://mt.lv/WinBox); **vairāki konfigurēšanas veidi ir pieejami piekļūstamības nodrošināšanai;**
+- Lejupielādējiet un atveriet *Winbox* un izvēlieties cilni *Neighbors*, lai atrastu ierīci;
+- Noklusējuma IP adrese ir 192.168.88.1. Noklikšķiniet uz IP adreses. Ja IP nav pieejams, izmantojiet *Winbox* un izveidojiet savienojumu, izmantojot MAC adresi. Lietotājvārds ir *"admin"* un nav paroles (vai dažiem modeļiem pārbaudiet lietotāja un bezvadu paroles uz uzlīmes);
+- Noklikšķiniet uz pogas *Check for updates* un atjauniniet savu RouterOS programmatūru uz jaunāko versiju;
+- Lai manuāli atjauninātu ierīci, apmeklējiet mikrotik.com, izvēlieties savu modeli un atrodiet nepieciešamās pakotnes sadaļā "Downloads";
+- Augšupielādējiet lejupielādētās pakas izvēlnē *WebFig* vai Winbox *"Files"* un restartējiet ierīci;
+- RouterOS programmatūras atjaunināšana uz jaunāko versiju nodrošinās vislabāko veiktspēju, stabilitāti un drošību;
+- Izvēlnē *"QuickSet"* iestatiet zemāk minētās leitas: Izvēlieties valsti, lai lietotu valsts likumā paredzētos iestatījumus;
+- Kreisajā laukā iestatiet bezvadu tīkla paroli;
+- Apakšējā laukā iestatiet maršrutētāja paroli;
 
 **Drošības informācija:**
 
@@ -862,32 +892,34 @@ Hija r-responsabbiltà tal-utenti finali li jsegwu r-regolamenti lokali tal-pajj
 Din is-serje "wAP R ac" ta 'Gwida ta' malajr tkopri mudelli: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
 :::
 
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
+
 *Dan huwa Apparat tan-Netwerk Wireless. Tista 'ssib l-isem tal-mudell tal-prodott fuq it-tikketta tal-każ (ID).*
-*Jekk jogħġbok żur il-paġna manwal tal-utent fuq [[https://mt.lv/um-mt](https://mt.lv/um-mt)](https://mt.lv/um-mt) għall-manwal aġġornat tal-utent. Jew skennja l-kodiċi QR bit-telefon ċellulari tiegħek.*
+*Jekk jogħġbok żur il-paġna manwal tal-utent fuq [https://mt.lv/um-mt](https://mt.lv/um-mt) għall-manwal aġġornat tal-utent. Jew skennja l-kodiċi QR bit-telefon ċellulari tiegħek.*
 *L-iktar speċifikazzjonijiet tekniċi importanti għal dan il-prodott jistgħu jinstabu fl-aħħar paġna ta 'din il-Gwida ta' Ħeffa.*
-*Speċifikazzjonijiet tekniċi, fuljetti u aktar tagħrif dwar il-prodotti fuq [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [[https://mt.lv/help-mt](https://mt.lv/help-mt)](https://mt.lv/help-mt)*
-*L-apparat MikroTik huwa għal użu professjonali. Jekk m'għandekx kwalifiki jekk jogħġbok fittex konsulent [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Speċifikazzjonijiet tekniċi, fuljetti u aktar tagħrif dwar il-prodotti fuq [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)*
+*L-apparat MikroTik huwa għal użu professjonali. Jekk m'għandekx kwalifiki jekk jogħġbok fittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-20-59.badge-115.png)
 
 **L-ewwel passi:**
 
-- Iftaħ il-qoxra u daħħal il-SIM card. Għall-mudell wAP R ac, installa l-modem tiegħek fis-slot miniPCIe;
-- Biex tinstalla l-modem, neħħi l-kamin li jinsab taħt il-qoxra u aqsam il-kaxxa minn xulxin;
-- Qabbad it-tagħmir mas-sors tal-enerġija;
-- Iftaħ konnessjonijiet għan-netwerk fuq il-PC tiegħek, fittex netwerk mingħajr fili MikroTik u qabbad miegħu;
-- Iftaħ il-web browser, mur http://192.168.88.1 biex tibda l-konfigurazzjoni;
-- Isem tal-utent: admin u m'hemm l-ebda password awtomatikament (jew, għal xi mudelli, iċċekkja l-passwords tal-utent u wireless fuq l-istiker);
-- Aġġorna l-apparat billi tikklikkja l- Check for updates fuq in-naħa tal-lemin u taġġorna s-softwer RouterOS għall-aħħar verżjoni. Irid ikollha karta SIM valida mdaħħla;
-- Biex taġġorna manwalment it-tagħmir, jekk jogħġbok mur https://mikrotik.com/download
-- Agħżel (ARM) pakketti għal dan l-apparat u niżżlu fil-PC tiegħek;
-- Qiegħed il-pakketti mniżżla fil-menu (WebFig) (Fails) u rristartja l-apparat;
-- L-aġġornament tas-softwer RouterOS tiegħek għall-aħħar verżjoni se jiżgura l-aħjar prestazzjoni, stabbiltà u aġġornamenti tas-sigurtà;
-- Fil-menu (QuickSet) waqqaf dan li ġej: Agħżel il-pajjiż tiegħek, biex tapplika l-issettjar tar-regolamentazzjoni tal-pajjiż;
-- Issettja l-Installazzjoni għal *Indoors* jew *Outdoors*, skond it-tip ta 'użu;
-- Twaqqaf il-password tan-netwerk bla fili tiegħek fil-qasam tax-xellug;
-- Twaqqaf il-password tar-router tiegħek fil-qasam tal-qiegħ.
+- Kun żgur li l-ISP tiegħek qed jippermetti bidla fil-ħardwer u se joħroġ indirizz IP awtomatiku;
+- Iftaħ l-għatu tal-qiegħ;
+- Qabbad l-apparat mas-sors tal-enerġija;
+- Qabbad il-kejbil ISP tiegħek mal-port Ethernet;
+- Innaviga lejn is-sezzjoni tal-konnessjonijiet tan-netwerk fuq il-kompjuter tiegħek u sib in-netwerk bla fili bl-isem *"MikroTik-..."*. Ipproċedi biex tikkonnettja magħha (iċċekkja l-passwords mingħajr fili fuq l-istiker);
+- Ewlenija bl-użu ta 'applikazzjoni mobbli. Bħala alternattiva, uża l-WebFig f'browser jew l-għodda ta' konfigurazzjoni "WinBox" fuq [https://mt.lv/WinBox](https://mt.lv/WinBox); **metodi multipli ta’ konfigurazzjoni huma disponibbli biex tiġi żgurata l-aċċessibbiltà;**
+- Niżżel u tiftaħ *Winbox*, u agħżel it- tab *Neighbors* biex issib l-apparat;
+- L-indirizz IP default huwa 192.168.88.1. Ikklikkja fuq l-indirizz IP. Jekk l-IP ma jkunx disponibbli, uża *Winbox* u qabbad billi tuża l-indirizz MAC. L-isem tal-utent huwa *"admin"* u m'hemm l-ebda password (jew, għal xi mudelli, iċċekkja l-passwords tal-utent u mingħajr fili fuq l-istiker);
+- Ikklikkja l -buttuna *"Check for updates"* u aġġorna RouterOS għall-aħħar verżjoni;
+- Għal aġġornament manwali tal-apparat, żur mikrotik.com, agħżel il-mudell tiegħek u sib il-pakketti meħtieġa fis-sezzjoni "Downloads";
+- Tella' pakketti mniżżla fil- menu *WebFig jew Winbox"Files"* u reboot l-apparat;
+- Billi taġġorna s-softwer RouterOS tiegħek għall-aħħar verżjoni, tista 'tiżgura l-aħjar prestazzjoni, stabbiltà u aġġornamenti tas-sigurtà;
+- Fil- menu *"QuickSet"* waqqaf dan li ġej: Agħżel pajjiżek, biex tapplika s-settings tar-regolamentazzjoni tal-pajjiż;
+- Issettja l-password tan-netwerk bla fili tiegħek fil-qasam tax-xellug;
+- Issettja l-password tar-router tiegħek fil-qasam t'isfel;
 
 **Informazzjoni dwar is-Sikurezza:**
 
@@ -910,32 +942,34 @@ Dit apparaat moet worden geüpgraded naar RouterOS v7.2.3 of de nieuwste versie 
 Het is de verantwoordelijkheid van de eindgebruiker om de lokale landelijke voorschriften, inclusief werking binnen wettelijke frequentiekanalen, te volgen vermogen, bekabelingseisen en Dynamic Frequency Selection (DFS) -vereisten. Alle MikroTik-radioapparatuur moet zijn professioneel geïnstalleerd.
 :::
 
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
+
 *Dit is een draadloos netwerkapparaat. U kunt de naam van het productmodel vinden op het etiket van de behuizing (ID).*
-*Ga naar de gebruikerspagina op [[https://mt.lv/um-nl](https://mt.lv/um-nl)](https://mt.lv/um-nl) voor de volledige bijgewerkte gebruikershandleiding. Of scan de QR-code met uw mobiele telefoon.*
+*Ga naar de gebruikerspagina op [https://mt.lv/um-nl](https://mt.lv/um-nl) voor de volledige bijgewerkte gebruikershandleiding. Of scan de QR-code met uw mobiele telefoon.*
 *De belangrijkste technische specificaties voor dit product vindt u op de laatste pagina van deze Quick Guide.*
-*Technische specificaties, brochures en meer informatie over producten op [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [[https://mt.lv/help-nl](https://mt.lv/help-nl)](https://mt.lv/help-nl)*
-*MikroTik-apparaten zijn voor professioneel gebruik. Als u geen kwalificaties hebt, zoek dan een consultant [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Technische specificaties, brochures en meer informatie over producten op [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl)*
+*MikroTik-apparaten zijn voor professioneel gebruik. Als u geen kwalificaties hebt, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-22-25.badge-115.png)
 
 **Eerste stappen:**
 
-- Open het klepje en plaats de simkaart. Voor het wAP R ac-model installeert u uw modem in de miniPCIe-sleuf;
-- Om de modem te installeren, verwijdert u de schroef onder het deksel en splitst u de behuizing uit elkaar;
+- Zorg ervoor dat uw ISP hardwarewijzigingen toestaat en automatisch een IP-adres verstrekt;
+- Open het onderste deksel;
 - Sluit het apparaat aan op de stroombron;
-- Open netwerkverbindingen op uw pc, zoek naar MikroTik draadloos netwerk en maak verbinding;
-- Open de webbrowser, ga naar http://192.168.88.1 om de configuratie te starten;
-- Gebruikersnaam: admin en er is standaard geen wachtwoord (of controleer bij sommige modellen de gebruikers- en draadloze wachtwoorden op de sticker);
-- Werk het apparaat bij door aan de rechterkant op Check for updates te klikken en uw RouterOS-software bij te werken naar de nieuwste versie. Er moet een geldige simkaart zijn geplaatst;
-- Ga naar https://mikrotik.com/download om het apparaat handmatig bij te werken;
-- Kies (ARM) pakketten voor dit apparaat en download het naar uw pc;
-- Upload gedownloade pakketten naar het menu (WebFig) (Files) en start het apparaat opnieuw op;
-- Bijwerken van uw RouterOS-software naar de nieuwste versie zorgt voor de beste prestaties, stabiliteit en beveiligingsupdates;
-- Stel in het menu (QuickSet) het volgende in: Kies uw land om de instellingen voor landregelgeving toe te passen;
-- Postavite instalaciju na ''*Indoors*'' ili ''na *Outdoors*'', ovisno o vrsti upotrebe;
-- Stel uw draadloze netwerkwachtwoord in het linker veld in;
-- Stel uw routerwachtwoord in het onderste veld in.
+- Sluit uw ISP-kabel aan op de Ethernet-poort;
+- Navigeer naar het gedeelte Netwerkverbindingen op uw computer en zoek het draadloze netwerk met de naam *"MikroTik-..."*. Ga verder met het verbinden (controleer de draadloze wachtwoorden op de sticker);
+- Maak verbinding met behulp van een mobiele applicatie. Als alternatief kunt u WebFig gebruiken in een webbrowser of het configuratiehulpmiddel "WinBox" op [https://mt.lv/WinBox](https://mt.lv/WinBox); **er zijn meerdere configuratiemethoden beschikbaar om toegankelijkheid te waarborgen;**
+- Download en open *Winbox* en kies het tabblad *Neighbors* om het apparaat te vinden;
+- Het standaard IP-adres is 192.168.88.1. Klik op het IP-adres. Als het IP-adres niet beschikbaar is, gebruikt u *Winbox* en maakt u verbinding via het MAC-adres. De gebruikersnaam is *"admin"* en er is geen wachtwoord (of, voor sommige modellen, controleer de gebruikers- en draadloze wachtwoorden op de sticker);
+- Klik op de knop *"Check for updates"* en update RouterOS naar de nieuwste versie;
+- Voor een handmatige update van het apparaat, ga naar mikrotik.com, selecteer uw model en vind de benodigde pakketten in de sectie "Downloads";
+- Upload gedownloade pakketten naar het menu *WebFig of Winbox"Files"* en start het apparaat opnieuw op;
+- Door uw RouterOS-software te upgraden naar de nieuwste versie, kunt u optimale prestaties, stabiliteit en beveiligingsupdates garanderen;
+- In het *"QuickSet"-* menu stelt u het volgende in: Kies uw land om de landregelgevingsinstellingen toe te passen;
+- Stel uw draadloze netwerkwachtwoord in het linkerveld in;
+- Stel uw routerwachtwoord in het onderste veld in;
 
 **Veiligheidsinformatie:**
 
@@ -959,32 +993,34 @@ Użytkownicy końcowi są zobowiązani do przestrzegania lokalnych przepisów kr
 Niniejsza skrócona instrukcja „serii WAP R ac” obejmuje modele: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
 :::
 
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
+
 *To jest urządzenie sieci bezprzewodowej. Nazwę modelu produktu można znaleźć na etykiecie skrzynki (ID).*
-*Odwiedź stronę instrukcji użytkownika na [[https://mt.lv/um-pl](https://mt.lv/um-pl)](https://mt.lv/um-pl), aby uzyskać pełną aktualną instrukcję obsługi. Lub zeskanuj kod QR za pomocą telefonu komórkowego.*
+*Odwiedź stronę instrukcji użytkownika na [https://mt.lv/um-pl](https://mt.lv/um-pl), aby uzyskać pełną aktualną instrukcję obsługi. Lub zeskanuj kod QR za pomocą telefonu komórkowego.*
 *Najważniejsze dane techniczne tego produktu można znaleźć na ostatniej stronie tego skróconego przewodnika.*
-*Dane techniczne, broszury i więcej informacji o produktach na stronie [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [[https://mt.lv/help-pl](https://mt.lv/help-pl)](https://mt.lv/help-pl)*
-*Urządzenia MikroTik są przeznaczone do użytku profesjonalnego. Jeśli nie masz kwalifikacji, poszukaj konsultanta [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Dane techniczne, broszury i więcej informacji o produktach na stronie [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)*
+*Urządzenia MikroTik są przeznaczone do użytku profesjonalnego. Jeśli nie masz kwalifikacji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-39-6.badge-115.png)
 
 **Pierwsze kroki:**
 
-- Otwórz pokrywę i włóż kartę SIM. W przypadku modelu wAP R ac zainstaluj modem w gnieździe miniPCIe;
-- Aby zainstalować modem, wykręć śrubę znajdującą się pod pokrywą i rozdziel obudowę;
+- Upewnij się, że Twój dostawca usług internetowych pozwala na zmianę sprzętu i automatycznie przydzieli adres IP;
+- Otwórz dolną pokrywę;
 - Podłącz urządzenie do źródła zasilania;
-- Otwórz połączenia sieciowe na komputerze, wyszukaj sieć bezprzewodową MikroTik i połącz się z nią;
-- Otwórz przeglądarkę internetową, przejdź do strony http://192.168.88.1, aby rozpocząć konfigurację;
-- Nazwa użytkownika: admin i domyślnie nie ma hasła (lub w przypadku niektórych modeli sprawdź hasła użytkownika i hasła bezprzewodowe na naklejce);
-- Zaktualizuj urządzenie, klikając Check for updates po prawej stronie i aktualizując oprogramowanie RouterOS do najnowszej wersji. Musi być włożona ważna karta SIM;
-- Aby ręcznie zaktualizować urządzenie, przejdź na stronę https://mikrotik.com/download
-- Wybierz pakiety (ARM) dla tego urządzenia i pobierz je na swój komputer;
-- Prześlij pobrane pakiety do menu (WebFig) (Files) i uruchom ponownie urządzenie;
-- Aktualizacja oprogramowania RouterOS do najnowszej wersji zapewni najlepszą wydajność, stabilność i aktualizacje zabezpieczeń;
-- W menu (QuickSet) skonfiguruj: Wybierz swój kraj, aby zastosować ustawienia przepisów krajowych;
-- Ustaw instalację na ''*Indoors*'' lub ''*Outdoors*'', w zależności od typu użytkowania;
-- Ustaw hasło sieci bezprzewodowej w lewym polu;
-- Ustaw hasło routera w dolnym polu.
+- Podłącz kabel ISP do portu Ethernet;
+- Przejdź do sekcji połączeń sieciowych na swoim komputerze i zlokalizuj sieć bezprzewodową o nazwie *"MikroTik-..."*. Kontynuuj połączenie z nim (sprawdź hasła sieci bezprzewodowej na naklejce);
+- Utwórz połączenie za pomocą aplikacji mobilnej. Alternatywnie użyj WebFig w przeglądarce internetowej lub narzędzia konfiguracyjnego "WinBox" pod adresem [https://mt.lv/WinBox](https://mt.lv/WinBox); **dostępnych jest wiele metod konfiguracji w celu zapewnienia dostępności;**
+- Pobierz i otwórz *Winbox* i wybierz zakładkę *Neighbors*, aby znaleźć urządzenie;
+- Domyślny adres IP to 192.168.88.1. Kliknij adres IP. Jeśli adres IP nie jest dostępny, użyj *Winbox* i połącz się przy użyciu adresu MAC. Nazwa użytkownika to *"admin"* i nie ma hasła (lub, w przypadku niektórych modeli, sprawdź hasło użytkownika i hasło sieci bezprzewodowej na naklejce);
+- Kliknij przycisk *"Check for updates"* i zaktualizuj RouterOS do najnowszej wersji;
+- Aby ręcznie zaktualizować urządzenie, odwiedź mikrotik.com, wybierz swój model i znajdź wymagane pakiety w sekcji "Downloads";
+- Prześlij pobrane pakiety do menu *WebFig lub Winbox"Files"* i zrestartuj urządzenie;
+- Aktualizując oprogramowanie RouterOS do najnowszej wersji, możesz zapewnić optymalną wydajność, stabilność i aktualizacje zabezpieczeń;
+- W menu *"QuickSet"* skonfiguruj następujące opcje: Wybierz swój kraj, aby zastosować ustawienia przepisów krajowych;
+- Ustaw hasło do sieci bezprzewodowej w lewym polu;
+- Ustaw hasło routera w dolnym polu;
 
 **Informacje dotyczące bezpieczeństwa:**
 
@@ -1008,32 +1044,34 @@ Este dispositivo precisa ser atualizado para o RouterOS v7.2.3 ou a versão mais
 Este Guia Rápido da série "wAP R ac" abrange os modelos: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
 :::
 
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
+
 *Este é o dispositivo de rede sem fio. Você pode encontrar o nome do modelo do produto no rótulo da caixa (ID).*
-*Visite a página do manual do usuário em [[https://mt.lv/um-pt](https://mt.lv/um-pt)](https://mt.lv/um-pt) para obter o manual do usuário completo e atualizado. Ou digitalize o código QR com seu telefone celular.*
+*Visite a página do manual do usuário em [https://mt.lv/um-pt](https://mt.lv/um-pt) para obter o manual do usuário completo e atualizado. Ou digitalize o código QR com seu telefone celular.*
 *As especificações técnicas mais importantes para este produto podem ser encontradas na última página deste Guia Rápido.*
-*Especificações técnicas, brochuras e mais informações sobre produtos em [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [[https://mt.lv/help-pt](https://mt.lv/help-pt)](https://mt.lv/help-pt)*
-*Os dispositivos MikroTik são para uso profissional. Se você não possui qualificações, procure um consultor [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Especificações técnicas, brochuras e mais informações sobre produtos em [https://mikrotik.com/products](https://mikrotik.com/products)*
+*O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)*
+*Os dispositivos MikroTik são para uso profissional. Se você não possui qualificações, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-40-42.badge-115.png)
 
 **Primeiros passos:**
 
-- Abra a tampa e insira o cartão SIM. Para o modelo wAP R ac, instale o modem no slot miniPCIe;
-- Para instalar o modem, remova o parafuso localizado sob a tampa e divida a caixa;
-- Conecte o dispositivo à fonte de energia;
-- Abra as conexões de rede no seu PC, procure a rede sem fio MikroTik e conecte-se a ela;
-- Abra o navegador da web, vá para http://192.168.88.1 para iniciar a configuração;
-- Nome de usuário: admin e não há senha por padrão (ou, para alguns modelos, verifique as senhas de usuário e de rede sem fio no adesivo);
-- Atualize o dispositivo clicando em Check for updates no lado direito e atualizando o software RouterOS para a versão mais recente. Deve ter um cartão SIM válido inserido;
-- Para atualizar manualmente o dispositivo, acesse https://mikrotik.com/download
-- Escolha os pacotes (ARM) deste dispositivo e faça o download para o seu PC;
-- Carregue os pacotes baixados no menu (WebFig) (Files) e reinicie o dispositivo;
-- A atualização do software RouterOS para a versão mais recente garantirá as melhores atualizações de desempenho, estabilidade e segurança;
-- No menu (QuickSet), configure o seguinte: Escolha seu país para aplicar as configurações de regulamentação do país;
-- Configure a Instalação para ''*indoors*'' ou ''*outdoors*'', dependendo do tipo de uso;
-- Configure sua senha de rede sem fio no campo esquerdo;
-- Configure a senha do seu roteador no campo inferior.
+- Certifique-se de que seu ISP esteja permitindo alterações de hardware e emitirá um endereço IP automático;
+- Abra a tampa inferior;
+- Conecte o dispositivo à fonte de alimentação;
+- Conecte seu cabo ISP à porta Ethernet;
+- Navegue até a seção de conexões de rede em seu computador e localize a rede sem fio chamada *"MikroTik-..."*. Prossiga para se conectar a ele (verifique as senhas wireless no adesivo);
+- Estabelecer uma conexão usando um aplicativo móvel. Alternativamente, use o WebFig em um navegador da web ou a ferramenta de configuração "WinBox" em [https://mt.lv/WinBox](https://mt.lv/WinBox); **estão disponíveis vários métodos de configuração para garantir a acessibilidade;**
+- Baixe e abra *Winbox* e escolha a aba *Neighbors* para encontrar o dispositivo;
+- O endereço IP padrão é 192.168.88.1. Clique no endereço IP. Se o IP não estiver disponível, use *Winbox* e conecte-se usando o endereço MAC. O nome de usuário é *"admin"* e não há senha (ou, para alguns modelos, verifique as senhas de usuário e wireless no adesivo);
+- Clique no botão *"Check for updates"* e atualize o RouterOS para a versão mais recente;
+- Para atualizar manualmente o dispositivo, visite mikrotik.com, selecione o seu modelo e localize os pacotes necessários na seção "Downloads";
+- Carregue os pacotes baixados no menu *WebFig ou Winbox"Files"* e reinicie o dispositivo;
+- Ao atualizar o software RouterOS para a versão mais recente, você pode garantir desempenho, estabilidade e atualizações de segurança ideais;
+- No menu *"QuickSet"* configure o seguinte: Escolha o seu país, para aplicar as configurações de regulamentação do país;
+- Configure a senha da sua rede wireless no campo esquerdo;
+- Configure a senha do seu roteador no campo inferior;
 
 **Informação de Segurança:**
 
@@ -1057,32 +1095,34 @@ Este responsabilitatea utilizatorilor finali să urmeze reglementările locale a
 Acest ghid rapid seria „wAP R ac” acoperă modele: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
 :::
 
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
+
 *Acesta este dispozitivul de rețea wireless. Puteți găsi numele modelului produsului pe eticheta carcasei (ID).*
-*Vă rugăm să vizitați pagina manualului utilizatorului de pe [[https://mt.lv/um-ro](https://mt.lv/um-ro)](https://mt.lv/um-ro) pentru manualul complet actualizat. Sau scanează codul QR cu telefonul tău mobil.*
+*Vă rugăm să vizitați pagina manualului utilizatorului de pe [https://mt.lv/um-ro](https://mt.lv/um-ro) pentru manualul complet actualizat. Sau scanează codul QR cu telefonul tău mobil.*
 *Cele mai importante specificații tehnice pentru acest produs pot fi găsite pe ultima pagină a acestui Ghid rapid.*
-*Specificații tehnice, broșuri și mai multe informații despre produse la [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [[https://mt.lv/help-ro](https://mt.lv/help-ro)](https://mt.lv/help-ro)*
-*Dispozitivele MikroTik sunt destinate utilizării profesionale. Dacă nu aveți calificări, vă rugăm să căutați un consultant [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Specificații tehnice, broșuri și mai multe informații despre produse la [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro)*
+*Dispozitivele MikroTik sunt destinate utilizării profesionale. Dacă nu aveți calificări, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-42-33.badge-112.png)
 
 **Primii pasi:**
 
-- Deschideți capacul și introduceți cartela SIM. Pentru modelul wAP R ac, instalați-vă modemul în slotul miniPCIe;
-- Pentru a instala modemul, îndepărtați șurubul situat sub capac și despărțiți carcasa;
+- Asigurați-vă că ISP-ul dvs. permite schimbarea hardware-ului și va emite o adresă IP automată;
+- Deschideți capacul inferior;
 - Conectați dispozitivul la sursa de alimentare;
-- Deschideți conexiunile de rețea pe computer, căutați rețeaua wireless MikroTik și conectați-vă la aceasta;
-- Deschideți browserul web, accesați http://192.168.88.1 pentru a începe configurația;
-- Nume de utilizator: admin și nu există o parolă în mod implicit (sau, pentru unele modele, verificați parolele de utilizator și wireless pe autocolant);
-- Actualizați dispozitivul dând clic pe (Verificați_pentru data) din partea dreaptă și actualizați software-ul RouterOS la cea mai recentă versiune. Trebuie să fie introdusă o cartelă SIM valabilă;
-- Pentru a actualiza manual dispozitivul, accesați https://mikrotik.com/download
-- Alegeți pachetele (ARM) pentru acest dispozitiv și descărcați-l pe computer;
-- Încărcați pachetele descărcate în meniul (WebFig) (Files) și reporniți dispozitivul;
-- Actualizarea software-ului RouterOS la cea mai recentă versiune va asigura cele mai bune performanțe, stabilitate și actualizări de securitate;
-- În meniul (QuickSet) configurați următoarele: Alegeți țara dvs. pentru a aplica setările de reglementare a țării;
-- Defina a instalação para *Indoors* ou *Outdoors*, dependendo do tipo de uso;
-- Configurați parola pentru rețeaua wireless în câmpul din stânga;
-- Configurați parola routerului în câmpul de jos.
+- Conectați cablul ISP la portul Ethernet;
+- Navigați la secțiunea de conexiuni la rețea de pe computer și localizați rețeaua fără fir numită *"MikroTik-..."*. Continuați să vă conectați la acesta (verificați parolele wireless de pe autocolant);
+- Stabiliți o conexiune folosind o aplicație mobilă. Alternativ, utilizați WebFig într-un browser web sau instrumentul de configurare "WinBox" la [https://mt.lv/WinBox](https://mt.lv/WinBox); **sunt disponibile mai multe metode de configurare pentru a asigura accesibilitatea;**
+- Descărcați și deschideți *Winbox* și alegeți fila *Neighbors* pentru a găsi dispozitivul;
+- Adresa IP implicită este 192.168.88.1. Faceți clic pe adresa IP. Dacă IP-ul nu este disponibil, utilizați *Winbox* și conectați-vă folosind adresa MAC. Numele de utilizator este *"admin"* și nu există nicio parolă (sau, pentru unele modele, verificați parolele de utilizator și wireless pe autocolant);
+- Faceți clic pe butonul *"Check for updates"* și actualizați RouterOS la cea mai recentă versiune;
+- Pentru actualizarea manuală a dispozitivului, accesați mikrotik.com, selectați modelul dvs. și găsiți pachetele necesare în secțiunea "Downloads";
+- Încărcați pachetele descărcate în meniul *WebFig sau Winbox"Files"* și reporniți dispozitivul;
+- Prin actualizarea software-ului RouterOS la cea mai recentă versiune, puteți asigura performanță optimă, stabilitate și actualizări de securitate;
+- În meniul *"QuickSet"* configurați următoarele: Alegeți țara, pentru a aplica setările de reglementare a țării;
+- Configurați parola rețelei wireless în câmpul din stânga;
+- Configurați parola routerului în câmpul de jos;
 
 **Informații de siguranță:**
 
@@ -1106,32 +1146,34 @@ Je na koncových užívateľoch, aby dodržiavali miestne predpisy krajiny, vrá
 Táto stručná príručka „WAP R ac“ zahŕňa modely: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
 :::
 
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
+
 *Toto je bezdrôtové sieťové zariadenie. Názov modelu produktu nájdete na štítku prípadu (ID).*
-*Úplnú aktualizovanú používateľskú príručku nájdete na stránke používateľskej príručky na adrese [[https://mt.lv/um-sk](https://mt.lv/um-sk)](https://mt.lv/um-sk). Alebo naskenujte QR kód pomocou mobilného telefónu.*
+*Úplnú aktualizovanú používateľskú príručku nájdete na stránke používateľskej príručky na adrese [https://mt.lv/um-sk](https://mt.lv/um-sk). Alebo naskenujte QR kód pomocou mobilného telefónu.*
 *Najdôležitejšie technické špecifikácie tohto produktu nájdete na poslednej strane tohto stručného sprievodcu.*
-*Technické špecifikácie, brožúry a ďalšie informácie o produktoch nájdete na adrese [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [[https://mt.lv/help-sk](https://mt.lv/help-sk)](https://mt.lv/help-sk)*
-*Zariadenia MikroTik sú určené pre profesionálne použitie. Ak nemáte kvalifikáciu, obráťte sa na konzultanta [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Technické špecifikácie, brožúry a ďalšie informácie o produktoch nájdete na adrese [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk)*
+*Zariadenia MikroTik sú určené pre profesionálne použitie. Ak nemáte kvalifikáciu, obráťte sa na konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-44-55.badge-115.png)
 
 **Prvé kroky:**
 
-- Otvorte kryt a vložte SIM kartu. V prípade modelu wAP R ac nainštalujte modem do slotu miniPCIe;
-- Ak chcete nainštalovať modem, odstráňte skrutku umiestnenú pod krytom a oddeľte puzdro od seba;
+- Uistite sa, že váš ISP povoľuje zmenu hardvéru a vydá automatickú IP adresu;
+- Otvorte spodné veko;
 - Pripojte zariadenie k zdroju napájania;
-- Na počítači otvorte sieťové pripojenia, vyhľadajte bezdrôtovú sieť MikroTik a pripojte sa k nej;
-- Otvorte webový prehľadávač, prejdite na stránku http://192.168.88.1 a spustite konfiguráciu;
-- Používateľské meno: admin a v predvolenom nastavení nie je žiadne heslo (alebo pri niektorých modeloch skontrolujte používateľské a bezdrôtové heslá na nálepke);
-- Aktualizujte zariadenie kliknutím na Check for updates na pravej strane a aktualizujte softvér RouterOS na najnovšiu verziu. Musíte mať vloženú platnú SIM kartu;
-- Ak chcete zariadenie aktualizovať ručne, prejdite na stránku https://mikrotik.com/download
-- Vyberte (ARM) balíky pre toto zariadenie a stiahnite ich do svojho PC;
-- Nahrajte stiahnuté balíčky do ponuky (WebFig) (Files) a reštartujte zariadenie;
-- Aktualizácia softvéru RouterOS na najnovšiu verziu zabezpečí najlepší výkon, stabilitu a aktualizácie zabezpečenia;
-- V ponuke (QuickSet) nastavte nasledujúce možnosti: Vyberte svoju krajinu, ak chcete použiť nastavenia krajiny;
-- Nastavte Inštaláciu na *Indoors* alebo *Outdoors* v závislosti od typu použitia;
+- Pripojte kábel ISP k portu Ethernet;
+- V počítači prejdite do časti sieťové pripojenia a nájdite bezdrôtovú sieť s názvom *"MikroTik-..."*. Pripojte sa k nemu (skontrolujte bezdrôtové heslá na nálepke);
+- Vytvorte pripojenie pomocou mobilnej aplikácie. Alternatívne použite WebFig v webovom prehliadači alebo nástroj na konfiguráciu "WinBox" na adrese [https://mt.lv/WinBox](https://mt.lv/WinBox); **na zabezpečenie prístupnosti sú k dispozícii viaceré metódy konfigurácie;**
+- Stiahnite si a otvorte *Winbox* a vyberte kartu *Neighbors*, aby ste našli zariadenie;
+- Predvolená adresa IP je 192.168.88.1. Kliknite na IP adresu. Ak IP nie je k dispozícii, použite *Winbox* a pripojte sa pomocou adresy MAC. Používateľské meno je *"admin"* a neexistuje žiadne heslo (alebo pri niektorých modeloch skontrolujte používateľské a bezdrôtové heslo na nálepke);
+- Kliknite na tlačidlo *"Check for updates"* a aktualizujte RouterOS na najnovšiu verziu;
+- Na manuálnu aktualizáciu zariadenia navštívte mikrotik.com, vyberte svoj model a nájdite požadované balíčky v sekcii "Downloads";
+- Nahrajte stiahnuté balíčky do ponuky *WebFig alebo Winbox"Files"* a reštartujte zariadenie;
+- Inováciou softvéru RouterOS na najnovšiu verziu môžete zaistiť optimálny výkon, stabilitu a aktualizácie zabezpečenia;
+- V ponuke *"QuickSet"* nastavte nasledovné: Vyberte svoju krajinu, ak chcete použiť nastavenia regulácie krajiny;
 - V ľavom poli nastavte heslo bezdrôtovej siete;
-- V spodnom poli nastavte heslo smerovača.
+- V spodnom poli nastavte heslo smerovača;
 
 **Bezpečnostné informácie:**
 
@@ -1155,32 +1197,34 @@ Končni uporabniki so odgovorni za sledenje lokalnim predpisom, vključno z delo
 Ta hitri vodnik serije "wAP R ac" zajema modele: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
 :::
 
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
+
 *To je brezžična omrežna naprava. Ime modela izdelka najdete na nalepki (ID).*
-*Za popoln posodobitev uporabniškega priročnika obiščite stran z navodili na strani [[https://mt.lv/um-sl](https://mt.lv/um-sl)](https://mt.lv/um-sl). Ali pa skenirajte QR kodo s svojim mobilnim telefonom.*
+*Za popoln posodobitev uporabniškega priročnika obiščite stran z navodili na strani [https://mt.lv/um-sl](https://mt.lv/um-sl). Ali pa skenirajte QR kodo s svojim mobilnim telefonom.*
 *Najpomembnejše tehnične specifikacije za ta izdelek najdete na zadnji strani tega Hitrega vodnika.*
-*Tehnične specifikacije, brošure in več informacij o izdelkih na [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [[https://mt.lv/help-sl](https://mt.lv/help-sl)](https://mt.lv/help-sl)*
-*Naprave MikroTik so namenjene profesionalni uporabi. Če nimate kvalifikacij, poiščite svetovalca [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Tehnične specifikacije, brošure in več informacij o izdelkih na [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)*
+*Naprave MikroTik so namenjene profesionalni uporabi. Če nimate kvalifikacij, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-46-47.badge-115.png)
 
 **Prvi koraki:**
 
-- Odprite pokrov in vstavite kartico SIM. Za model WAP R ac namestite svoj modem v režo miniPCIe;
-- Če želite namestiti modem, odstranite vijak, ki se nahaja pod pokrovom, in ločite ohišje;
-- Napravo priključite na vir napajanja;
-- V računalniku odprite omrežne povezave, poiščite brezžično omrežje MikroTik in se povežite z njim;
-- Odprite spletni brskalnik, za začetek konfiguracije pojdite na http://192.168.88.1.
-- Uporabniško ime: admin in privzeto ni gesla (ali pri nekaterih modelih preverite uporabniško in brezžično geslo na nalepki);
-- Posodobite napravo tako, da na desni strani kliknete Check for updates in posodobite programsko opremo RouterOS na najnovejšo različico. Vstaviti mora veljavno kartico SIM;
-- Če želite ročno posodobiti napravo, obiščite https://mikrotik.com/download
-- Izberite (ARM) pakete za to napravo in jo naložite v svoj računalnik;
-- Naložite pakete v meni (WebFig) (Files) in znova zaženite napravo;
-- Posodobitev programske opreme RouterOS na najnovejšo različico bo zagotovila najboljše delovanje, stabilnost in varnostne posodobitve;
-- V meniju (QuickSet) nastavite naslednje: Izberite državo in uporabite nastavitve države;
-- Nastavite namestitev na ''*Indoors*'' ali ''*Outdoors*'', odvisno od vrste uporabe;
+- Prepričajte se, da vaš ponudnik internetnih storitev dovoljuje spremembo strojne opreme in bo izdal samodejni naslov IP;
+- Odprite spodnji pokrov;
+- Priključite napravo na vir napajanja;
+- Priključite kabel ponudnika internetnih storitev na vrata Ethernet;
+- Pomaknite se do razdelka za omrežne povezave v računalniku in poiščite brezžično omrežje z imenom *"MikroTik-..."*. Nadaljujte s povezavo (preverite brezžična gesla na nalepki);
+- Ustvarite povezavo z uporabo mobilne aplikacije. Kot alternativo uporabite WebFig v spletnem brskalniku ali orodje za konfiguracijo "WinBox" na [https://mt.lv/WinBox](https://mt.lv/WinBox); **na voljo je več metod konfiguracije za zagotovitev dostopnosti;**
+- Prenesite in odprite *Winbox* ter izberite zavihek *Neighbors*, da poiščete napravo;
+- Privzeti naslov IP je 192.168.88.1. Kliknite naslov IP. Če IP ni na voljo, uporabite *Winbox* in se povežite z naslovom MAC. Uporabniško ime je *"admin"* in ni gesla (ali pri nekaterih modelih preverite uporabniško in brezžično geslo na nalepki);
+- Kliknite gumb *"Check for updates"* in posodobite RouterOS na najnovejšo različico;
+- Za ročno posodobitev naprave obiščite mikrotik.com, izberite svoj model in poiščite potrebne pakete v razdelku "Downloads";
+- Prenesene pakete naložite v meni *WebFig ali Winbox"Files"* in znova zaženite napravo;
+- Z nadgradnjo programske opreme RouterOS na najnovejšo različico lahko zagotovite optimalno zmogljivost, stabilnost in varnostne posodobitve;
+- V meniju *"QuickSet"* nastavite naslednje: Izberite svojo državo, da uporabite nastavitve državnih predpisov;
 - V levem polju nastavite geslo za brezžično omrežje;
-- V spodnjem polju nastavite geslo usmerjevalnika.
+- V spodnjem polju nastavite geslo usmerjevalnika;
 
 **Varnostne informacije:**
 
@@ -1203,32 +1247,34 @@ Den här enheten måste uppgraderas till RouterOS v7.2.3 eller den senaste versi
 Det är slutanvändarnas ansvar att följa lokala landsregler, inklusive drift inom lagliga frekvenskanaler, output kraft, kablingskrav och DFS-krav (Dynamic Frequency Selection). Alla MikroTik-radioenheter måste vara professionellt installerat.
 :::
 
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
+
 *Det här är trådlöst nätverksenhet. Du hittar produktmodellnamnet på etiketten (ID).*
-*Besök användarmanualsidan på [[https://mt.lv/um-sv](https://mt.lv/um-sv)](https://mt.lv/um-sv) för en fullständig uppdaterad användarmanual. Eller skanna QR-koden med din mobiltelefon.*
+*Besök användarmanualsidan på [https://mt.lv/um-sv](https://mt.lv/um-sv) för en fullständig uppdaterad användarmanual. Eller skanna QR-koden med din mobiltelefon.*
 *De viktigaste tekniska specifikationerna för denna produkt finns på den sista sidan i denna snabbguide.*
-*Tekniska specifikationer, broschyrer och mer information om produkter på [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [[https://mt.lv/help-sv](https://mt.lv/help-sv)](https://mt.lv/help-sv)*
-*MikroTik-enheter är för professionellt bruk. Om du inte har behörighet, sök en konsult [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Tekniska specifikationer, broschyrer och mer information om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)*
+*MikroTik-enheter är för professionellt bruk. Om du inte har behörighet, sök en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-47-44.badge-115.png)
 
 **Första stegen:**
 
-- Öppna luckan och sätt i SIM-kortet. För wAP R ac-modellen installerar du ditt modem i miniPCIe-kortplatsen;
-- För att installera modemet, ta bort skruven som sitter under locket och dela höljet isär;
+- Se till att din internetleverantör tillåter maskinvaruändring och kommer att utfärda en automatisk IP-adress;
+- Öppna bottenlocket;
 - Anslut enheten till strömkällan;
-- Öppna nätverksanslutningar på din dator, sök efter MikroTik trådlösa nätverk och anslut till det;
-- Öppna webbläsaren, gå till http://192.168.88.1 för att starta konfigurationen;
-- Användarnamn: admin och det finns inget lösenord som standard (eller, för vissa modeller, kontrollera användar- och trådlösa lösenord på dekalen);
-- Uppdatera enheten genom att klicka på Check for updates till höger och uppdatera din RouterOS-programvara till den senaste versionen. Måste ha ett giltigt SIM-kort isatt;
-- För att manuellt uppdatera enheten, gå till https://mikrotik.com/download
-- Välj (ARM) paket för den här enheten och ladda ner det till din dator;
-- Ladda upp nedladdade paket till (WebFig) (Files) -menyn och starta om enheten;
-- Att uppdatera din RouterOS-programvara till den senaste versionen kommer att garantera bästa prestanda, stabilitet och säkerhetsuppdateringar;
-- Ställ in följande i (QuickSet) -menyn: Välj ditt land, för att tillämpa landets regleringsinställningar;
-- Ställ in installationen på *Indoors* eller *Outdoors*, beroende på användningstyp;
-- Ställ in ditt lösenord för det trådlösa nätverket i det vänstra fältet;
-- Ställ in ditt routerlösenord i det nedre fältet.
+- Anslut din ISP-kabel till Ethernet-porten;
+- Navigera till avsnittet nätverksanslutningar på din dator och leta reda på det trådlösa nätverket som heter *"MikroTik-..."*. Fortsätt att ansluta till den (kontrollera de trådlösa lösenorden på klistermärket);
+- Skapa en anslutning med hjälp av en mobilapplikation. Alternativt använd WebFig i en webbläsare eller konfigurationsverktyget "WinBox" på [https://mt.lv/WinBox](https://mt.lv/WinBox); **flera konfigurationsmetoder är tillgängliga för att säkerställa tillgänglighet;**
+- Ladda ner och öppna *Winbox* och välj fliken *Neighbors* för att hitta enheten;
+- Standard-IP-adressen är 192.168.88.1. Klicka på IP-adressen. Om IP-adressen inte är tillgänglig, använd *Winbox* och anslut med MAC-adressen. Användarnamnet är *"admin"* och det finns inget lösenord (eller, för vissa modeller, kontrollera användar- och trådlösa lösenord på klistermärket);
+- Klicka på knappen *"Check for updates"* och uppdatera RouterOS till den senaste versionen;
+- För manuell uppdatering av enheten, gå till mikrotik.com, välj din modell och hitta de nödvändiga paketen i avsnittet "Downloads";
+- Ladda ner nedladdade paket till menyn *WebFig eller Winbox"Files"* och starta om enheten;
+- Genom att uppgradera din RouterOS-programvara till den senaste versionen kan du säkerställa optimal prestanda, stabilitet och säkerhetsuppdateringar;
+- I *"QuickSet"* -menyn ställer du in följande: Välj ditt land för att tillämpa inställningar för landsföreskrifter;
+- Ställ in lösenordet för ditt trådlösa nätverk i det vänstra fältet;
+- Ställ in ditt routerlösenord i det nedre fältet;
 
 **Säkerhetsinformation:**
 
@@ -1252,25 +1298,34 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 此“ wAP R ac”系列快速指南涵盖以下型号： RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
 :::
 
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
+
 *这是无线网络设备。* *您可以在包装箱标签（ID）上找到产品型号名称。*
-*请访问[[https://mt.lv/um-zh](https://mt.lv/um-zh)](https://mt.lv/um-zh) 上的用户手册页面，以获取最新的用户手册。 或使用手机扫描QR码。*
+*请访问[https://mt.lv/um-zh](https://mt.lv/um-zh) 上的用户手册页面，以获取最新的用户手册。 或使用手机扫描QR码。*
 *该产品最重要的技术规格可在本快速指南的最后一页找到。*
-*有关产品的技术规格，手册和更多信息， 请访问[[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [[https://mt.lv/help-zh](https://mt.lv/help-zh)](https://mt.lv/help-zh)*
-*MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*有关产品的技术规格，手册和更多信息， 请访问[https://mikrotik.com/products](https://mikrotik.com/products)*
+*可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)*
+*MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-49-44.badge-116.png)
 
 **第一步：**
 
-- 打开盖子并插入SIM卡。对于 wAP R ac 型号，将调制解调器安装在 miniPCIe 插槽中；
-- 要安装调制解调器，请拆下盖子下方的螺钉并拉开外壳；
+- 确保您的 ISP 允许硬件更改并会发布自动 IP 地址；
+- 打开底盖；
 - 将设备连接至电源；
-- 打开电脑上的网络连接，找到MikroTik无线网络并连接；
-- 打开网络浏览器并转到 http://192.168.88.1 开始设置；
-- 用户名：admin，无默认密码（或者，对于某些型号，请检查贴纸上的用户密码和无线网络密码）；
-- 单击右侧的检查更新并将 RouterOS 软件更新到最新版本来更新您的设备。必须安装有效的SIM卡；
-- 要手动更新您的设备，请点击链接 https://mikrotik.com/download 选择该设备的（ARM）包并将其下载到您的PC；将下载的包加载到（WebFig）（失败）菜单中并重新启动设备；将RouterOS软件更新到最新版本将提供更好的性能、稳定性和安全性；在 (QuickSet) 菜单中，配置以下内容： 选择您所在的国家/地区以应用国家/地区法规设置；根据使用类型将安装设置为室内或室外；在左侧字段中设置您的无线网络密码；在底部字段中设置您的路由器密码。
+- 将 ISP 电缆连接到以太网端口；
+- 导航到计算机上的网络连接部分，找到名为 *"MikroTik-..."* 的无线网络。继续连接（检查贴纸上的无线密码）；
+- 使用移动应用程序建立连接。或者，使用WebFig在Web浏览器中或在[https://mt.lv/WinBox](https://mt.lv/WinBox) 上的"WinBox"配置工具; **提供多种配置方法以确保可访问性；**
+- 下载并打开 *Winbox*， 选择 *Neighbors* 选项卡查找设备；
+- 默认 IP 地址是 192.168.88.1。单击 IP 地址。如果 IP 不可用，请使用 *Winbox* 并使用 MAC 地址进行连接。用户名是 *"admin"*，没有密码（或者，对于某些型号，请检查贴纸上的用户和无线密码）；
+- 点击 *"Check for updates"* 按钮，将RouterOS更新到最新版本；
+- 要手动更新设备，请访问 mikrotik.com，选择您的型号，并在"Downloads"部分找到所需的软件包；
+- 将下载的包上传到 *WebFig 或 Winbox"Files"* 菜单并重启设备；
+- 通过将 RouterOS 软件升级到最新版本，您可以确保最佳性能、稳定性和安全更新；
+- 在 *"QuickSet"* 菜单中进行以下设置： 选择您所在的国家/地区，以应用国家/地区法规设置；
+- 在左侧字段中设置您的无线网络密码；
+- 在底部字段中设置您的路由器密码；
 
 **安全信息：**
 
@@ -1293,32 +1348,34 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 Конечные пользователи несут ответственность за соблюдение местных нормативов, в том числе за работу в пределах допустимых частотных каналов, вывод требования к питанию, кабелям и динамическому выбору частоты (DFS). Все радиоустройства MikroTik должны быть профессионально установлены.
 :::
 
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
+
 *Это беспроводное сетевое устройство. Вы можете найти название модели продукта на ярлыке кейса (ID).*
-*Пожалуйста, посетите страницу руководства пользователя на [[https://mt.lv/um-ru](https://mt.lv/um-ru)](https://mt.lv/um-ru), чтобы ознакомиться с полным актуальным руководством. Или отсканируйте QR-код с помощью мобильного телефона.*
+*Пожалуйста, посетите страницу руководства пользователя на [https://mt.lv/um-ru](https://mt.lv/um-ru), чтобы ознакомиться с полным актуальным руководством. Или отсканируйте QR-код с помощью мобильного телефона.*
 *Наиболее важные технические характеристики этого продукта можно найти на последней странице этого Краткого руководства.*
-*Технические характеристики, брошюры и дополнительная информация о продуктах на [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [[https://mt.lv/help-ru](https://mt.lv/help-ru)](https://mt.lv/help-ru)*
-*Устройства MikroTik предназначены для профессионального использования. Если у вас нет квалификации, пожалуйста, обратитесь к консультанту [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Технические характеристики, брошюры и дополнительная информация о продуктах на [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)*
+*Устройства MikroTik предназначены для профессионального использования. Если у вас нет квалификации, пожалуйста, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-51-14.badge-114.png)
 
 **Первые шаги:**
 
-- Откройте крышку и вставьте SIM-карту. Для модели wAP R ac установите модем в слот miniPCIe;
-- Чтобы установить модем, выверните винт, расположенный под крышкой, и раздвиньте корпус;
+- Убедитесь, что ваш интернет-провайдер разрешает замену оборудования и автоматически выдает IP-адрес;
+- Откройте нижнюю крышку;
 - Подключите устройство к источнику питания;
-- Откройте сетевые подключения на вашем компьютере, найдите беспроводную сеть MikroTik и подключитесь к ней;
-- Откройте веб-браузер, перейдите по адресу http://192.168.88.1, чтобы начать настройку;
-- Имя пользователя: admin, пароль по умолчанию отсутствует (или, для некоторых моделей, проверьте пароль пользователя и пароль беспроводной сети на наклейке);
-- Обновите устройство, щелкнув Check for updates справа и обновив программное обеспечение RouterOS до последней версии. Должна быть установлена ​​действующая SIM-карта;
-- Чтобы обновить устройство вручную, перейдите по ссылке https://mikrotik.com/download;
-- Выберите (ARM) пакеты для этого устройства и загрузите его на свой ПК;
-- Загрузите загруженные пакеты в меню (WebFig) (Fails) и перезагрузите устройство;
-- Обновление программного обеспечения RouterOS до последней версии обеспечит лучшую производительность, стабильность и безопасность;
-- В меню (QuickSet) настройте следующее: Выберите свою страну, чтобы применить настройки нормативов страны;
-- Установите установку в *Indoors* или *Outdoors*, в зависимости от типа использования;
-- Установите пароль вашей беспроводной сети в левом поле;
-- Установите пароль маршрутизатора в нижнем поле.
+- Подключите кабель интернет-провайдера к порту Ethernet;
+- Перейдите в раздел сетевых подключений на своем компьютере и найдите беспроводную сеть с именем *"MikroTik-..."*. Приступайте к подключению (проверьте пароли беспроводной сети на наклейке);
+- Установите соединение с помощью мобильного приложения. В качестве альтернативы используйте WebFig в веб-браузере или инструмент конфигурации "WinBox" по адресу [https://mt.lv/WinBox](https://mt.lv/WinBox); **существует несколько методов настройки для обеспечения доступности;**
+- Загрузите и откройте *Winbox* и выберите вкладку *Neighbors*, чтобы найти устройство;
+- IP-адрес по умолчанию - 192.168.88.1. Нажмите на IP-адрес. Если IP-адрес недоступен, используйте *Winbox* и подключитесь по MAC-адресу. Имя пользователя - *"admin"*, пароль отсутствует (или, для некоторых моделей, проверьте пароль пользователя и пароль беспроводной сети на наклейке);
+- Нажмите кнопку "Check for updates" и обновите RouterOS до последней версии;
+- Для ручного обновления устройства зайдите на mikrotik.com, выберите свою модель и найдите необходимые пакеты в разделе "Downloads";
+- Загрузите скачанные пакеты в меню *WebFig или Winbox"Files"* и перезагрузите устройство;
+- Обновив программное обеспечение RouterOS до последней версии, вы можете обеспечить оптимальную производительность, стабильность и обновления безопасности;
+- В меню *"QuickSet"* настройте следующее: Выберите свою страну, чтобы применить настройки регулирования страны;
+- Установите пароль беспроводной сети в левом поле;
+- Установите пароль маршрутизатора в нижнем поле;
 
 **Информация по технике безопасности:**
 
@@ -1399,32 +1456,34 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 Цей короткий посібник серії "wAP R ac" охоплює моделі: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
 :::
 
+This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), RBwAPGR-5HacD2HnD&R11e-4G (wAP ac 4G kit), RBwAPGR-5HacD2HnD&R11e-LTE (wAP ac LTE kit), RBwAPGR-5HacD2HnD&R11e-LTE-US (wAP ac LTE kit),RBwAPGR-5HacD2HnD&R11e-LTE6 (wAP ac LTE6 kit).
+
 *Це пристрій бездротової мережі. Ви можете знайти назву моделі продукту на етикетці корпусу (ID).*
-*Будь ласка, відвідайте сторінку посібника користувача на [[https://mt.lv/um-ua](https://mt.lv/um-ua)](https://mt.lv/um-ua) для повної оновленої посібника користувача. Або скануйте QR-код за допомогою мобільного телефону.*
+*Будь ласка, відвідайте сторінку посібника користувача на [https://mt.lv/um-ua](https://mt.lv/um-ua) для повної оновленої посібника користувача. Або скануйте QR-код за допомогою мобільного телефону.*
 *Найважливіші технічні характеристики цього виробу можна знайти на останній сторінці цього короткого посібника.*
-*Технічні характеристики, брошури та додаткова інформація про продукцію на [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
-*Посібник з налаштування програмного забезпечення на вашій мові з додатковою інформацією можна знайти за посиланням [[https://mt.lv/help](https://mt.lv/help)](https://mt.lv/help)*
-*Пристрої MikroTik призначені для професійного використання. Якщо у вас немає кваліфікації, зверніться до консультанта [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
+*Технічні характеристики, брошури та додаткова інформація про продукцію на [https://mikrotik.com/products](https://mikrotik.com/products)*
+*Посібник з налаштування програмного забезпечення на вашій мові з додатковою інформацією можна знайти за посиланням [https://mt.lv/help](https://mt.lv/help)*
+*Пристрої MikroTik призначені для професійного використання. Якщо у вас немає кваліфікації, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/ukraina.badge-11.png)
 
 **Перші кроки:**
 
-- Відкрийте кришку та вставте SIM-карту. Для моделі WAP R змінного струму встановіть свій модем у слот miniPCIe;
-- Щоб встановити модем, вийміть гвинт, розташований під кришкою, і розділіть корпус;
-- Підключіть пристрій до джерела живлення;
-- Відкрийте мережеві з'єднання на своєму ПК, знайдіть бездротову мережу MikroTik та підключіться до неї;
-- Відкрийте веб-браузер, перейдіть за посиланням http://192.168.88.1 для запуску конфігурації;
-- Ім’я користувача: admin і пароль за замовчуванням відсутній (або, для деяких моделей, перевірте пароль користувача та пароль бездротового зв’язку на наклейці);
-- Оновіть пристрій, натиснувши Check for updates праворуч та оновивши програмне забезпечення RouterOS до останньої версії. Повинна бути вставлена ​​дійсна SIM-карта;
-- Щоб оновити пристрій вручну, перейдіть за посиланням https://mikrotik.com/download
-- Виберіть (ARM) пакети для цього пристрою та завантажте його на свій ПК;
-- Завантажте завантажені пакети до меню (WebFig) (Файли) та перезавантажте пристрій;
-- Оновлення програмного забезпечення RouterOS до останньої версії забезпечить найкращі оновлення продуктивності, стабільності та безпеки;
-- У меню (QuickSet) встановіть наступне: Виберіть свою країну, щоб застосувати настройки регулювання країни;
-- Встановіть установку в *Indoors* або *Outdoors*, залежно від типу використання;
-- Встановіть пароль своєї бездротової мережі в лівому полі;
-- Встановіть свій пароль маршрутизатора в нижньому полі.
+- Переконайтеся, що ваш постачальник послуг Інтернету дозволяє змінити апаратне забезпечення та видасть автоматичну IP-адресу;
+- Відкрийте нижню кришку;
+- Підключити пристрій до джерела живлення;
+- Підключіть кабель провайдера до порту Ethernet;
+- Перейдіть до розділу мережевих підключень на вашому комп’ютері та знайдіть бездротову мережу під назвою *"MikroTik-..."*. Перейдіть до підключення до нього (перевірте бездротові паролі на наклейці);
+- Встановіть з'єднання за допомогою мобільного додатка. В іншому випадку використовуйте WebFig у веб-браузері, або інструмент конфігурації "WinBox" за адресою [https://mt.lv/WinBox](https://mt.lv/WinBox); **існує декілька методів налаштування для забезпечення доступності;**
+- Завантажте та відкрийте *Winbox* і виберіть вкладку *Neighbors*, щоб знайти пристрій;
+- IP-адреса за замовчуванням 192.168.88.1. Натисніть на IP-адресу. Якщо IP-адреса недоступна, використовуйте *Winbox* і підключіться за MAC-адресою. Ім’я користувача – *"admin"* і немає пароля (або, для деяких моделей, перевірте пароль користувача та пароль бездротового зв’язку на наклейці);
+- Натисніть кнопку *"Check for updates"* і оновіть RouterOS до останньої версії;
+- Щоб оновити пристрій вручну, відвідайте сторінку продуктів за адресою mikrotik.com, виберіть свою модель і знайдіть потрібні пакети в розділі "Downloads";
+- Завантажте завантажені пакети в меню *WebFig або Winbox"Files"* і перезавантажте пристрій;
+- Оновивши програмне забезпечення RouterOS до останньої версії, ви зможете забезпечити оптимальну продуктивність, стабільність і оновлення безпеки;
+- У меню *"QuickSet"* налаштуйте наступне: Виберіть свою країну, щоб застосувати налаштування країни;
+- Налаштуйте пароль бездротової мережі в лівому полі;
+- В нижньому полі встановіть пароль маршрутизатора;
 
 **Інформація про безпеку:**
 
@@ -1500,32 +1559,33 @@ Les dispositifs fonctionnant dans la bande de 5 150 à 5 250 MHz sont réservés
 
 ## CE Declaration of Conformity
 
-| *BG* | С настоящото Mikrotīkls SIA декларира, че този тип радиосъоръжение RouterBOARD е в съответствие с Директива 2014/53/ЕС. Цялостният текст на ЕС декларацията за съответствие може да се намери на следния интернет адрес: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
+|  |  |
 | --- | --- |
-| CS | Tímto Mikrotīkls SIA prohlašuje, že typ rádiového zařízení RouterBOARD je v souladu se směrnicí 2014/53/EU. Úplné znění EU prohlášení o shodě je k dispozici na této internetové adrese: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| DA | Hermed erklærer Mikrotīkls SIA, at radioudstyrstypen RouterBOARD er i overensstemmelse med direktiv 2014/53/EU. EU-overensstemmelseserklæringens fulde tekst kan findes på følgende internetadresse: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| DE | Hiermit erklärt Mikrotīkls SIA, dass der Funkanlagentyp RouterBOARD der Richtlinie 2014/53/EU entspricht. Der vollständige Text der EU-Konformitätserklärung ist unter der folgenden Internetadresse verfügbar: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| EL | Με την παρούσα ο/η Mikrotīkls SIA, δηλώνει ότι ο ραδιοεξοπλισμός RouterBOARD πληροί την οδηγία 2014/53/ΕΕ. Το πλήρες κείμενο της δήλωσης συμμόρφωσης ΕΕ διατίθεται στην ακόλουθη ιστοσελίδα στο διαδίκτυο: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| EN | Hereby, Mikrotīkls SIA declares that the radio equipment type RouterBOARD is in compliance with Directive 2014/53/EU. The full text of the EU declaration of conformity is available at the following internet address: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| ES | Por la presente, Mikrotīkls SIA declara que el tipo de equipo radioeléctrico RouterBOARD es conforme con la Directiva 2014/53/UE. El texto completo de la declaración UE de conformidad está disponible en la dirección Internet siguiente: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| ET | Käesolevaga deklareerib Mikrotīkls SIA, et käesolev raadioseadme tüüp RouterBOARD vastab direktiivi 2014/53/EL nõuetele. ELi vastavusdeklaratsiooni täielik tekst on kättesaadav järgmisel internetiaadressil: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| FI | Mikrotīkls SIA vakuuttaa, että radiolaitetyyppi RouterBOARD on direktiivin 2014/53/EU mukainen. EU-vaatimustenmukaisuusvakuutuksen täysimittainen teksti on saatavilla seuraavassa internetosoitteessa: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| FR | Le soussigné, Mikrotīkls SIA, déclare que l'équipement radioélectrique du type RouterBOARD est conforme à la directive 2014/53/UE. Le texte complet de la déclaration UE de conformité est disponible à l'adresse internet suivante: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| HR | Mikrotīkls SIA ovime izjavljuje da je radijska oprema tipa RouterBOARD u skladu s Direktivom 2014/53/EU. Cjeloviti tekst EU izjave o sukladnosti dostupan je na sljedećoj internetskoj adresi: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| HU | Mikrotīkls SIA igazolja, hogy a RouterBOARD típusú rádióberendezés megfelel a 2014/53/EU irányelvnek. Az EU-megfelelőségi nyilatkozat teljes szövege elérhető a következő internetes címen: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| IT | Il fabbricante, Mikrotīkls SIA, dichiara che il tipo di apparecchiatura radio RouterBOARD è conforme alla direttiva 2014/53/UE. Il testo completo della dichiarazione di conformità UE è disponibile al seguente indirizzo Internet: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| IS | Hér með lýsir Mikrotīkls SIA því yfir að RouterBOARD er í samræmi við grunnkröfur og aðrar kröfur, sem gerðar eru í tilskipun 2014/53/EU. Fullur texti ESB samræmisyfirlýsingar er að finna á eftirfarandi veffangi: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| LT | Aš, Mikrotīkls SIA, patvirtinu, kad radijo įrenginių tipas RouterBOARD atitinka Direktyvą 2014/53/ES. Visas ES atitikties deklaracijos tekstas prieinamas šiuo interneto adresu: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| LV | Ar šo Mikrotīkls SIA deklarē, ka radioiekārta RouterBOARD atbilst Direktīvai 2014/53/ES. Pilns ES atbilstības deklarācijas teksts ir pieejams šādā interneta vietnē: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| MT | B'dan, Mikrotīkls SIA, niddikjara li dan it-tip ta' tagħmir tar-radju RouterBOARD huwa konformi mad-Direttiva 2014/53/UE. It-test kollu tad-dikjarazzjoni ta' konformità tal-UE huwa disponibbli f'dan l-indirizz tal-Internet li ġej: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| NL | Hierbij verklaar ik, Mikrotīkls SIA, dat het type radioapparatuur RouterBOARD conform is met Richtlijn 2014/53/EU. De volledige tekst van de EU-conformiteitsverklaring kan worden geraadpleegd op het volgende internetadres: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| NO | Mikrotīkls SIA erklærer herved at utstyret RouterBOARD er i samsvar med de grunnleggende krav og øvrige relevante krav i direktiv 2014/53/EU. Den fulle teksten til EU-samsvarserklæringen er tilgjengelig på følgende internettadresse: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| PL | Mikrotīkls SIA niniejszym oświadcza, że typ urządzenia radiowego RouterBOARD jest zgodny z dyrektywą 2014/53/UE. Pełny tekst deklaracji zgodności UE jest dostępny pod następującym adresem internetowym: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| PT | O(a) abaixo assinado(a) Mikrotīkls SIA declara que o presente tipo de equipamento de rádio RouterBOARD está em conformidade com a Diretiva 2014/53/UE. O texto integral da declaração de conformidade está disponível no seguinte endereço de Internet: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| RO | Prin prezenta, Mikrotīkls SIA declară că tipul de echipamente radio RouterBOARD este în conformitate cu Directiva 2014/53/UE. Textul integral al declarației UE de conformitate este disponibil la următoarea adresă internet: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| SK | Mikrotīkls SIA týmto vyhlasuje, že rádiové zariadenie typu RouterBOARD je v súlade so smernicou 2014/53/EÚ. Úplné EÚ vyhlásenie o zhode je k dispozícii na tejto internetovej adrese: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| SL | Mikrotīkls SIA potrjuje, da je tip radijske opreme RouterBOARD skladen z Direktivo 2014/53/EU. Celotno besedilo izjave EU o skladnosti je na voljo na naslednjem spletnem naslovu: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| SV | Härmed försäkrar Mikrotīkls SIA att denna typ av radioutrustning RouterBOARD överensstämmer med direktiv 2014/53/EU. Den fullständiga texten till EU-försäkran om överensstämmelse finns på följande webbadress: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
+| BG | С настоящото Mikrotīkls SIA декларира, че този тип радиосъоръжение RouterBOARD е в съответствие с Директива 2014/53/ЕС. Цялостният текст на ЕС декларацията за съответствие може да се намери на следния интернет адрес: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| CS | Tímto Mikrotīkls SIA prohlašuje, že typ rádiového zařízení RouterBOARD je v souladu se směrnicí 2014/53/EU. Úplné znění EU prohlášení o shodě je k dispozici na této internetové adrese: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| DA | Hermed erklærer Mikrotīkls SIA, at radioudstyrstypen RouterBOARD er i overensstemmelse med direktiv 2014/53/EU. EU-overensstemmelseserklæringens fulde tekst kan findes på følgende internetadresse: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| DE | Hiermit erklärt Mikrotīkls SIA, dass der Funkanlagentyp RouterBOARD der Richtlinie 2014/53/EU entspricht. Der vollständige Text der EU-Konformitätserklärung ist unter der folgenden Internetadresse verfügbar: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| EL | Με την παρούσα ο/η Mikrotīkls SIA, δηλώνει ότι ο ραδιοεξοπλισμός RouterBOARD πληροί την οδηγία 2014/53/ΕΕ. Το πλήρες κείμενο της δήλωσης συμμόρφωσης ΕΕ διατίθεται στην ακόλουθη ιστοσελίδα στο διαδίκτυο: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| EN | Hereby, Mikrotīkls SIA declares that the radio equipment type RouterBOARD is in compliance with Directive 2014/53/EU. The full text of the EU declaration of conformity is available at the following internet address: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| ES | Por la presente, Mikrotīkls SIA declara que el tipo de equipo radioeléctrico RouterBOARD es conforme con la Directiva 2014/53/UE. El texto completo de la declaración UE de conformidad está disponible en la dirección Internet siguiente: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| ET | Käesolevaga deklareerib Mikrotīkls SIA, et käesolev raadioseadme tüüp RouterBOARD vastab direktiivi 2014/53/EL nõuetele. ELi vastavusdeklaratsiooni täielik tekst on kättesaadav järgmisel internetiaadressil: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| FI | Mikrotīkls SIA vakuuttaa, että radiolaitetyyppi RouterBOARD on direktiivin 2014/53/EU mukainen. EU-vaatimustenmukaisuusvakuutuksen täysimittainen teksti on saatavilla seuraavassa internetosoitteessa: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| FR | Le soussigné, Mikrotīkls SIA, déclare que l'équipement radioélectrique du type RouterBOARD est conforme à la directive 2014/53/UE. Le texte complet de la déclaration UE de conformité est disponible à l'adresse internet suivante: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| HR | Mikrotīkls SIA ovime izjavljuje da je radijska oprema tipa RouterBOARD u skladu s Direktivom 2014/53/EU. Cjeloviti tekst EU izjave o sukladnosti dostupan je na sljedećoj internetskoj adresi: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| HU | Mikrotīkls SIA igazolja, hogy a RouterBOARD típusú rádióberendezés megfelel a 2014/53/EU irányelvnek. Az EU-megfelelőségi nyilatkozat teljes szövege elérhető a következő internetes címen: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| IT | Il fabbricante, Mikrotīkls SIA, dichiara che il tipo di apparecchiatura radio RouterBOARD è conforme alla direttiva 2014/53/UE. Il testo completo della dichiarazione di conformità UE è disponibile al seguente indirizzo Internet: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| IS | Hér með lýsir Mikrotīkls SIA því yfir að RouterBOARD er í samræmi við grunnkröfur og aðrar kröfur, sem gerðar eru í tilskipun 2014/53/EU. Fullur texti ESB samræmisyfirlýsingar er að finna á eftirfarandi veffangi: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| LT | Aš, Mikrotīkls SIA, patvirtinu, kad radijo įrenginių tipas RouterBOARD atitinka Direktyvą 2014/53/ES. Visas ES atitikties deklaracijos tekstas prieinamas šiuo interneto adresu: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| LV | Ar šo Mikrotīkls SIA deklarē, ka radioiekārta RouterBOARD atbilst Direktīvai 2014/53/ES. Pilns ES atbilstības deklarācijas teksts ir pieejams šādā interneta vietnē: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| MT | B'dan, Mikrotīkls SIA, niddikjara li dan it-tip ta' tagħmir tar-radju RouterBOARD huwa konformi mad-Direttiva 2014/53/UE. It-test kollu tad-dikjarazzjoni ta' konformità tal-UE huwa disponibbli f'dan l-indirizz tal-Internet li ġej: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| NL | Hierbij verklaar ik, Mikrotīkls SIA, dat het type radioapparatuur RouterBOARD conform is met Richtlijn 2014/53/EU. De volledige tekst van de EU-conformiteitsverklaring kan worden geraadpleegd op het volgende internetadres: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| NO | Mikrotīkls SIA erklærer herved at utstyret RouterBOARD er i samsvar med de grunnleggende krav og øvrige relevante krav i direktiv 2014/53/EU. Den fulle teksten til EU-samsvarserklæringen er tilgjengelig på følgende internettadresse: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| PL | Mikrotīkls SIA niniejszym oświadcza, że typ urządzenia radiowego RouterBOARD jest zgodny z dyrektywą 2014/53/UE. Pełny tekst deklaracji zgodności UE jest dostępny pod następującym adresem internetowym: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| PT | O(a) abaixo assinado(a) Mikrotīkls SIA declara que o presente tipo de equipamento de rádio RouterBOARD está em conformidade com a Diretiva 2014/53/UE. O texto integral da declaração de conformidade está disponível no seguinte endereço de Internet: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| RO | Prin prezenta, Mikrotīkls SIA declară că tipul de echipamente radio RouterBOARD este în conformitate cu Directiva 2014/53/UE. Textul integral al declarației UE de conformitate este disponibil la următoarea adresă internet: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| SK | Mikrotīkls SIA týmto vyhlasuje, že rádiové zariadenie typu RouterBOARD je v súlade so smernicou 2014/53/EÚ. Úplné EÚ vyhlásenie o zhode je k dispozícii na tejto internetovej adrese: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| SL | Mikrotīkls SIA potrjuje, da je tip radijske opreme RouterBOARD skladen z Direktivo 2014/53/EU. Celotno besedilo izjave EU o skladnosti je na voljo na naslednjem spletnem naslovu: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| SV | Härmed försäkrar Mikrotīkls SIA att denna typ av radioutrustning RouterBOARD överensstämmer med direktiv 2014/53/EU. Den fullständiga texten till EU-försäkran om överensstämmelse finns på följande webbadress: [https://mikrotik.com/products](https://mikrotik.com/products) |
 
 ## WLAN
 
@@ -1546,11 +1606,13 @@ Les dispositifs fonctionnant dans la bande de 5 150 à 5 250 MHz sont réservés
     5470-5725 MHz / 27 dBm
   
 
+:::warning
 This MikroTik device meets Maximum WLAN and LTE transmit power limits per ETSI regulations. For more detailed information see Declaration of Conformity above / Dieses MikroTik-Gerät erfüllt die maximalen WLAN- und LTE-Sendeleistung Grenzwerte gemäß ETSI-Bestimmungen. Weitere Informationen finden Sie oben unter Konformitätserklärung / Cet appareil MikroTik respecte les limites maximales de puissance de transmission WLAN et LTE conformément aux réglementations ETSI. Pour plus d'informations, voir la déclaration de conformité ci-dessus / Questo dispositivo MikroTik è conforme ai limiti massimi di potenza di trasmissione WLAN e LTE in conformità con le normative ETSI. Per ulteriori informazioni, consultare la dichiarazione di conformità sopra / Este dispositivo MikroTik cumple con los límites máximos de potencia de transmisión WLAN y LTE de acuerdo con las regulaciones ETSI. Para obtener más información, consulte la declaración de conformidad anterior / Это устройство MikroTik соответствует максимальным пределам мощности передачи WLAN и LTE в соответствии с правилами ETSI. Для получения дополнительной информации см. Декларацию соответствия выше.
 
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.
 
 ![](./img/picto-24.png)
+:::
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:
 

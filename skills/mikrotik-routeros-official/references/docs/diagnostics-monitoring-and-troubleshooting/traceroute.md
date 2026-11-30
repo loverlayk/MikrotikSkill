@@ -183,6 +183,6 @@ To trace the path as traffic from a particular network sees it, for example from
 
 ### Host names in WinBox and WebFig
 
-When you enter a host name in Tools > Traceroute in WinBox 4 or in WebFig, the router resolves the name with its own [DNS resolver](../network-management/dns). WinBox 3 resolves the name on the computer it runs on.
+When you enter a host name in Tools > Traceroute in WinBox or in WebFig, the router resolves the name with its own [DNS resolver](../network-management/dns). The legacy WinBox 3 client resolves the name on the computer it runs on.
 
 For all parameters, see [`/tool/traceroute`](../cli-reference/tool/traceroute) in the CLI reference.

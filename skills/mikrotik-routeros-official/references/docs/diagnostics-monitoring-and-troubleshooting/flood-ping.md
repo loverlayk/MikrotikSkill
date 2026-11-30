@@ -35,9 +35,9 @@ For an IPv6 host, give the IPv6 address:
 ## Limits
 
 - `count` - Up to 1000 requests per run.
-- `size` - Size of each request, 10 to 1500.
+- `size` - Size of each request as the whole IP packet, 38 to 1500.
 - `timeout` - How long to wait for each reply, 10 ms to 5 s.
-- `interval` - Time between requests, 20 ms to 5 s.
+- `interval` - Refresh interval of the running display, 20 ms to 5 s. It does not change how often requests are sent: flood ping sends the next request as soon as the previous reply arrives or its `timeout` expires.
 
 For more requests, a longer test, or options such as a source address or a VRF, use [ping](ping) with `count` and `interval`.
 

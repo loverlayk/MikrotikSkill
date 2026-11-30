@@ -6,7 +6,7 @@
 
 The per connection classifier (PCC) is a firewall matcher that divides connections into groups and keeps all packets of a connection in the same group. Its most common use is to share the connections of a network between two or more internet links.
 
-PCC takes selected fields of the packet header (addresses, ports), makes a 32-bit hash of them, divides the hash by a number (the denominator) and compares the remainder with a given value. The syntax is:
+PCC takes selected fields of the packet headers (addresses from the IP header, ports from the transport header), makes a 32-bit hash of them, divides the hash by a number (the denominator) and compares the remainder with a given value. The syntax is:
 
 ```ros
 per-connection-classifier=
@@ -149,6 +149,10 @@ add chain=srcnat action=masquerade out-interface=ether_ISP2
 - `/ip/firewall/connection/print` shows the mark of each connection in `connection-mark`.
 
 With `both-addresses`, all connections between one device and one server use the same provider. Different servers can use different providers, so a test to a single server always shows the same link.
+
+A classifier that hashes ports reads them only from TCP, UDP, UDPLITE, SCTP and DCCP packets. Other protocols, such as ICMP, GRE or ESP, add no port bytes to the hash. A port-only field then has no input at all, so every such packet matches the same remainder and uses one link, and an address-and-port field hashes the addresses alone. Test the balancing with TCP or UDP traffic, not with ping.
+
+The hash seed is chosen at random when the classifier loads. Within one run the same input always gives the same result, but after a reboot the same connection can land in a different group.
 
 ## Connections of the router
 

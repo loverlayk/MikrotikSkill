@@ -8,7 +8,7 @@ The `/ip/service` menu lists the services the router offers for management and a
 
 The same menu also shows dynamic entries: the ports that other features and containers listen on, and the connections that are open to the router's services. Use the list to see which ports are open on the router and what the firewall has to allow or block.
 
-For advice on which services to disable, how to change the SSH port and how to protect management access with the firewall, see [Securing your router](../getting-started/securing-your-router#management-service-ports).
+For advice on which services to disable and how to protect management access with the firewall or a VPN, see [Securing your router](../getting-started/securing-your-router#management-service-ports).
 
 | Service | Default port | Used for |
 | :-- | :-- | :-- |
@@ -133,7 +133,7 @@ The following tables list the ports and IP protocols that RouterOS uses. Most po
 | 1723 | [PPTP](../virtual-private-networks/pptp) server |
 | 2000 | [Bandwidth test](../diagnostics-monitoring-and-troubleshooting/bandwidth-test) server |
 | 2828 | [UPnP](../firewall-and-quality-of-service/upnp) control, on the internal interfaces |
-| 5246 | [CAPsMAN](../wireless/wifi/capsman) for WiFi |
+| 5246 | [CAPsMAN](../wireless/wifi/capsman/) control for WiFi |
 | 8080 | [Web proxy](../network-management/proxy/web-proxy), default port |
 | 8291 | [WinBox](../management-tools/winbox) (`winbox` service) |
 | 8728 | [API](../developer-guides/api/) (`api` service) |
@@ -161,6 +161,7 @@ The following tables list the ports and IP protocols that RouterOS uses. Most po
 | 4500 | IPsec NAT traversal |
 | 5246 | CAPsMAN control, for [WiFi](../wireless/wifi/capsman) and for [legacy wireless](../wireless/abgn/capsman/ap-controller-capsman) |
 | 5247 | CAPsMAN data, for legacy wireless |
+| 5248 | [CAPsMAN](../wireless/wifi/capsman/) data for WiFi, when client traffic is processed on CAPsMAN |
 | 5350 | [NAT-PMP](../firewall-and-quality-of-service/nat-pmp) announcements, which the router sends to clients at 224.0.0.1 |
 | 5351 | [NAT-PMP](../firewall-and-quality-of-service/nat-pmp) server |
 | 5678 | MikroTik Neighbor Discovery Protocol ([MNDP](neighbor-discovery)) |

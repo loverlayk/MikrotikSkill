@@ -7,7 +7,7 @@
 IP scan finds the devices on a network. It works in two ways:
 
 - Scan an address range: the router probes every address in the range and lists the hosts that answer, with their MAC address, response time, DNS name and SNMP name.
-- Listen on an interface: the router sends no probes to the hosts and lists the addresses it sees in the traffic on that interface.
+- Listen on an interface: the router takes the subnet from the first packet it sees on the interface and scans that subnet like an address range, so it lists hosts that send nothing themselves.
 
 Use it to find the address of a printer or a camera, to check that an address is free before you assign it, or to see which devices are on a network segment. IP scan works with IPv4 only. It is not available on devices with the SMIPS architecture; `architecture-name` in `/system/resource/print` shows the architecture of a router.
 
@@ -52,20 +52,20 @@ An empty list means that no device answered at that moment. A device that is swi
 
 ## Find a device with an unknown address
 
-A device with a static address from another subnet, for example a camera or a switch with its factory address, does not answer a scan of the LAN range. Listen on the interface instead: when the device sends traffic, for example an ARP request for its gateway, the router lists its address. A device sends such traffic when it starts, so restart it while the scan runs:
+A device with a static address from another subnet, for example a camera or a switch with its factory address, does not answer a scan of the LAN range. Listen on the interface instead: the first packet the device sends, for example an ARP request for its gateway, sets the subnet the router then scans. A device sends such traffic when it starts, so restart it while the scan runs:
 
 ```ros
 /tool/ip-scan interface=bridge duration=30s
 ```
 
 ```text
-Columns: ADDRESS, MAC-ADDRESS, TIME
-ADDRESS       MAC-ADDRESS        TIME
-172.16.99.5   FE:6B:12:9C:3A:05
-192.168.88.1                     0ms
+Columns: ADDRESS, MAC-ADDRESS, TIME, SNMP
+ADDRESS        MAC-ADDRESS        TIME  SNMP
+172.16.99.5    FE:6B:12:9C:3A:05
+172.16.99.20   CC:2D:E0:1A:44:71  3ms
 ```
 
-The device at 172.16.99.5 is on the bridge, although its address is not in the LAN subnet. The router's own address is listed too. To reach the device from the router, add an address from its subnet to the bridge for the time you need it, and remove it afterwards:
+The scan covers the whole 172.16.99.0/24 subnet of the device that sent the first packet, so it lists the hosts of that subnet that answer, not only the sender. To reach the device from the router, add an address from its subnet to the bridge for the time you need it, and remove it afterwards:
 
 ```ros
 /ip/address/add address=172.16.99.1/24 interface=bridge
@@ -75,7 +75,7 @@ The device at 172.16.99.5 is on the bridge, although its address is not in the L
 
 The router reaches the device directly in its subnet. A computer on the LAN reaches it through the router only when the device's gateway is the address you added; otherwise, give the computer a second address from the device's subnet.
 
-In this mode, the router lists the addresses it sees in the traffic that reaches its CPU on the interface. On a bridge with hardware offloading, that is broadcast traffic, such as ARP requests, and traffic to the router; traffic between two other devices is not seen. A device that sends nothing does not appear.
+In this mode the router waits for the first packet that reaches its CPU on the interface, takes that sender's /24 as the range and scans it. On a bridge with hardware offloading only broadcast traffic, such as ARP requests, and traffic to the router reaches the CPU, so the scan starts when such traffic appears; traffic between two other devices is not seen. Once the range is set, every host of that subnet that answers appears, including hosts that send nothing.
 
 ## Scan a remote network
 
@@ -95,7 +95,7 @@ ADDRESS       TIME  SNMP
 
 The hosts found there also get the SNMP and NetBIOS queries.
 
-When you give both `address-range` and `interface`, the router scans the range, and the results are the same as without `interface`.
+When you give both `address-range` and `interface`, the router scans the range out of that interface. A host has a MAC address in the result only when it is on the segment of that interface; a range reached through another router is found by ping alone.
 
 ## Technical details
 

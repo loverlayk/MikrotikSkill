@@ -60,6 +60,8 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 Отговорност на крайните потребители е да спазват местните разпоредби на държавата. Всички устройства MikroTik трябва да бъдат професионално инсталирани.
 :::
 
+Това кратко ръководство обхваща модела: RB5009UPr+S+OUT.
+
 *Това е мрежово устройство. Можете да намерите името на модела на продукта на етикета на регистъра (ID).*
 *Моля, посетете страницата с ръководството за потребителя на [https://mt.lv/um-bg](https://mt.lv/um-bg) за пълното актуализирано ръководство за употреба. Или сканирайте QR кода с мобилния си телефон.*
 *Най-важните технически спецификации за този продукт могат да бъдат намерени на последната страница на това Кратко ръководство.*
@@ -104,8 +106,9 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 :::warning
 Toto zařízení je třeba upgradovat na v7.8 nebo nejnovější verzi softwaru, aby bylo zajištěno splnění předpisů místních úřadů!
 Je odpovědností koncových uživatelů dodržovat místní předpisy dané země. Všechna zařízení MikroTik musí být odborně nainstalována.
-Tento Stručný průvodce se týká modelu: RB5009UPr+S+OUT.
 :::
+
+Tento Stručný průvodce se týká modelu: RB5009UPr+S+OUT.
 
 *Toto je síťové zařízení. Název modelu produktu najdete na štítku případu (ID).*
 *Úplnou aktuální uživatelskou příručku naleznete na stránce uživatelské příručky na adrese [https://mt.lv/um-cs](https://mt.lv/um-cs). Nebo naskenujte QR kód pomocí mobilního telefonu.*
@@ -153,6 +156,8 @@ Denne enhed skal opgraderes til v7.8 eller den seneste softwareversion for at si
 Det er slutbrugernes ansvar at følge lokale landeregler. Alle MikroTik-enheder skal være professionelt installeret.
 :::
 
+Denne hurtigvejledning dækker modellen: RB5009UPr+S+OUT.
+
 *Dette er netværksenhed. Du kan finde produktmodelnavnet på sagetiketten (ID).*
 *Besøg siden med brugermanualen på [https://mt.lv/um-da](https://mt.lv/um-da) for den fulde ajourførte brugermanual. Eller skan QR-koden med din mobiltelefon.*
 *De vigtigste tekniske specifikationer for dette produkt findes på den sidste side i denne hurtigvejledning.*
@@ -197,8 +202,9 @@ Producent: Mikrotikls SIA, Unijas 2, Riga, Letland, LV1039.
 :::warning
 Dieses Gerät muss auf v7.8 oder die neueste Softwareversion aktualisiert werden, um die Einhaltung der örtlichen behördlichen Vorschriften sicherzustellen!
 Es liegt in der Verantwortung des Endbenutzers, die örtlichen Landesvorschriften einzuhalten. Alle MikroTik-Geräte müssen professionell installiert werden.
-Diese Kurzanleitung behandelt das Modell: RB5009UPr+S+OUT.
 :::
+
+Diese Kurzanleitung behandelt das Modell: RB5009UPr+S+OUT.
 
 *Dies ist das Netzwerkgerät. Den Produktmodellnamen finden Sie auf dem Gehäuseaufkleber (ID).*
 *Bitte besuchen Sie die Seite mit dem Benutzerhandbuch unter [https://mt.lv/um-de](https://mt.lv/um-de), um das vollständige und aktuelle Benutzerhandbuch zu erhalten. Oder scannen Sie den QR-Code mit Ihrem Handy.*
@@ -244,8 +250,9 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 :::warning
 Αυτή η συσκευή πρέπει να αναβαθμιστεί στην έκδοση 7.8 ή στην πιο πρόσφατη έκδοση λογισμικού για να διασφαλιστεί η συμμόρφωση με τους κανονισμούς των τοπικών αρχών!
 Είναι ευθύνη των τελικών χρηστών να ακολουθούν τους τοπικούς κανονισμούς της χώρας. Όλες οι συσκευές MikroTik πρέπει να εγκατασταθούν επαγγελματικά.
-Αυτός ο γρήγορος οδηγός καλύπτει το μοντέλο: RB5009UPr+S+OUT.
 :::
+
+Αυτός ο γρήγορος οδηγός καλύπτει το μοντέλο: RB5009UPr+S+OUT.
 
 *Αυτή είναι η συσκευή δικτύου*. *Μπορείτε να βρείτε το όνομα του μοντέλου προϊόντος στην ετικέτα της θήκης (ID).*
 *Επισκεφτείτε τη σελίδα του εγχειριδίου χρήστη στο [https://mt.lv/um-el](https://mt.lv/um-el) για το πλήρες ενημερωμένο εγχειρίδιο χρήσης. Ή να σαρώσετε τον κωδικό QR με το κινητό σας τηλέφωνο.*
@@ -291,8 +298,9 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 :::warning
 ¡Este dispositivo debe actualizarse a la versión 7.8 o a la última versión del software para garantizar el cumplimiento de las regulaciones de las autoridades locales!
 Es responsabilidad de los usuarios finales seguir la normativa local del país. Todos los dispositivos MikroTik deben ser instalados por un profesional.
-Esta guía rápida cubre el modelo: RB5009UPr+S+OUT.
 :::
+
+Esta guía rápida cubre el modelo: RB5009UPr+S+OUT.
 
 *Este es un dispositivo de red. Puede encontrar el nombre del modelo del producto en la etiqueta del caso (ID).*
 *Visite la página del manual del usuario en [https://mt.lv/um-es](https://mt.lv/um-es) para obtener el manual del usuario actualizado. O escanee el código QR con su teléfono móvil.*
@@ -350,8 +358,9 @@ Por favor contacte a su distribuidor local para preguntas regionales específica
 :::warning
 See seade tuleb uuendada versioonile 7.8 või uusimale tarkvaraversioonile, et tagada vastavus kohalike omavalitsuste eeskirjadele!
 Lõppkasutajate kohustus on järgida kohalikke riigi eeskirju. Kõik MikroTik seadmed peavad olema professionaalselt paigaldatud.
-See kiirjuhend hõlmab mudelit: RB5009UPr+S+OUT.
 :::
+
+See kiirjuhend hõlmab mudelit: RB5009UPr+S+OUT.
 
 *See on võrguseade. Toote mudeli nime leiate kohvri sildilt (ID).*
 *Täieliku ja värske kasutusjuhendi saamiseks külastage kasutusjuhendit lehel [https://mt.lv/um-et](https://mt.lv/um-et). Või skannige oma mobiiltelefoniga QR-koodi.*
@@ -397,8 +406,9 @@ Tootja: Mikrotikls SIA, Unijas 2, Riia, Läti, LV1039.
 :::warning
 Tämä laite on päivitettävä versioon 7.8 tai uusimpaan ohjelmistoversioon paikallisten viranomaisten säädösten noudattamisen varmistamiseksi!
 Loppukäyttäjien vastuulla on noudattaa paikallisia maakohtaisia ​​määräyksiä. Kaikki MikroTik-laitteet on asennettava ammattimaisesti.
-Tämä pikaopas kattaa mallin: RB5009UPr+S+OUT.
 :::
+
+Tämä pikaopas kattaa mallin: RB5009UPr+S+OUT.
 
 *Tämä on verkkolaite. Tuotemallin nimi löytyy kotelon etiketistä (ID).*
 *Katso täydelliset ja ajantasaiset käyttöohjeet sivulta [https://mt.lv/um-fi](https://mt.lv/um-fi). Tai skannaa QR-koodi matkapuhelimellasi.*
@@ -446,6 +456,8 @@ Cet appareil doit être mis à niveau vers la version 7.8 ou la dernière versio
 Il est de la responsabilité des utilisateurs finaux de suivre la réglementation locale du pays. Tous les appareils MikroTik doivent être installés par un professionnel.
 :::
 
+Ce guide rapide couvre le modèle : RB5009UPr+S+OUT.
+
 *Ceci est un périphérique réseau. Vous pouvez trouver le nom du modèle du produit sur l'étiquette du boîtier (ID).*
 *Veuillez visiter la page du manuel d'utilisation sur [https://mt.lv/um-fr](https://mt.lv/um-fr) pour le manuel d'utilisation complet et à jour. Ou scannez le code QR avec votre téléphone portable.*
 *Les spécifications techniques les plus importantes de ce produit se trouvent sur la dernière page de ce guide rapide.*
@@ -487,24 +499,21 @@ Fabricant: Mikrotikls SIA, Unijas 2, Riga, Lettonie, LV1039.
 
 ## HI - हिंदी. त्वरित मार्गदर्शिका
 
-*इस डिवाइस को स्थानीय प्राधिकरण के नियमों का पालन सुनिश्चित करने के लिए v7.8 या नवीनतम सॉफ़्टवेयर संस्करण में अपग्रेड करना आवश्यक है!*
+:::warning
+इस डिवाइस को स्थानीय प्राधिकरण के नियमों का पालन सुनिश्चित करने के लिए v7.8 या नवीनतम सॉफ़्टवेयर संस्करण में अपग्रेड करना आवश्यक है!
+स्थानीय देश के नियमों का पालन करना अंतिम उपयोगकर्ताओं की ज़िम्मेदारी है। सभी MikroTik डिवाइसों को पेशेवर रूप से इंस्टॉल किया जाना चाहिए।
+:::
 
-*स्थानीय देश के नियमों का पालन करना अंतिम उपयोगकर्ताओं की ज़िम्मेदारी है। सभी MikroTik डिवाइसों को पेशेवर रूप से इंस्टॉल किया जाना चाहिए।*
-
-*यह क्विक गाइड निम्नलिखित मॉडल को कवर करता है: RB5009UPr+S+OUT*
+यह क्विक गाइड निम्नलिखित मॉडल को कवर करता है: RB5009UPr+S+OUT.
 
 *यह एक नेटवर्क डिवाइस है। आप उत्पाद मॉडल का नाम केस लेबल (ID) पर पा सकते हैं।*
-
-पूर्ण और अद्यतन उपयोगकर्ता मैनुअल के लिए कृपया [https://mt.lv/um](https://mt.lv/um) पर जाएँ या अपने मोबाइल फोन से QR कोड स्कैन करें।
-![](./img/hi-um_2.badge-4.png)
-
-*इस उत्पाद के सबसे प्रासंगिक तकनीकी विनिर्देश इस क्विक गाइड के अंतिम पृष्ठ पर पाए जा सकते हैं।*
-
+*पूर्ण और अद्यतन उपयोगकर्ता मैनुअल के लिए कृपया [https://mt.lv/um](https://mt.lv/um) पर जाएँ या अपने मोबाइल फोन से QR कोड स्कैन करें।*
 *तकनीकी विनिर्देश, EU अनुपालन घोषणा, ब्रॉशर, और उत्पादों की अधिक जानकारी के लिए देखें: [https://mikrotik.com/products](https://mikrotik.com/products)*
-
+*इस उत्पाद के सबसे प्रासंगिक तकनीकी विनिर्देश इस क्विक गाइड के अंतिम पृष्ठ पर पाए जा सकते हैं।*
 *आपकी भाषा में सॉफ़्टवेयर के लिए कॉन्फ़िगरेशन मैनुअल और अतिरिक्त जानकारी उपलब्ध है: [https://mt.lv/help](https://mt.lv/help)*
-
 *MikroTik डिवाइस पेशेवर उपयोग के लिए हैं। यदि आपके पास आवश्यक योग्यताएँ नहीं हैं, तो कृपया किसी सलाहकार से संपर्क करें: [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
+
+![](./img/hi-um_2.badge-4.png)
 
 **प्रारंभिक चरण:**
 
@@ -542,8 +551,9 @@ Fabricant: Mikrotikls SIA, Unijas 2, Riga, Lettonie, LV1039.
 :::warning
 Ovaj uređaj treba nadograditi na v7.8 ili najnoviju verziju softvera kako bi se osigurala usklađenost s propisima lokalnih vlasti!
 Odgovornost je krajnjih korisnika da se pridržavaju lokalnih propisa zemlje. Svi MikroTik uređaji moraju biti profesionalno instalirani.
-Ovaj brzi vodič pokriva model: RB5009UPr+S+OUT.
 :::
+
+Ovaj brzi vodič pokriva model: RB5009UPr+S+OUT.
 
 *Ovo je mrežni uređaj. Naziv modela proizvoda možete pronaći na naljepnici kućišta (ID).*
 *Molimo posjetite stranicu s priručnikom na [https://mt.lv/um-hr](https://mt.lv/um-hr) za cjeloviti ažurirani korisnički priručnik. Ili skenirajte QR kod sa svojim mobilnim telefonom.*
@@ -589,8 +599,9 @@ Proizvođač: Mikrotikls SIA, Unijas 2, Riga, Latvija, LV1039.
 :::warning
 Ezt az eszközt a 7.8-es verzióra vagy a legújabb szoftververzióra kell frissíteni a helyi hatóságok előírásainak való megfelelés érdekében!
 A végfelhasználók felelőssége, hogy betartsák az ország helyi szabályozását. Minden MikroTik eszközt szakszerűen kell telepíteni.
-Ez a gyors útmutató a következőre vonatkozik: RB5009UPr+S+OUT.
 :::
+
+Ez a gyors útmutató a következőre vonatkozik: RB5009UPr+S+OUT.
 
 *Ez hálózati eszköz. A terméktípus nevét a tok címkéjén (ID) találhatja meg.*
 *Kérjük, keresse fel a használati útmutatót a [https://mt.lv/um-hu](https://mt.lv/um-hu) oldalon a teljes, legfrissebb használati útmutatóért. Vagy beolvashatja a QR-kódot mobiltelefonjával.*
@@ -636,8 +647,9 @@ Gyártó: Mikrotikls SIA, Unijas 2, Riga, Lettország, LV1039.
 :::warning
 Perangkat ini perlu ditingkatkan ke v7.8 atau versi perangkat lunak terbaru untuk memastikan kepatuhan terhadap peraturan otoritas setempat!
 Merupakan tanggung jawab pengguna akhir untuk mengikuti peraturan setempat. Semua perangkat MikroTik harus diinstal secara profesional.
-Panduan memulai cepat ini mencakup model: RB5009UPr+S+OUT.
 :::
+
+Panduan memulai cepat ini mencakup model: RB5009UPr+S+OUT.
 
 *Ini adalah perangkat jaringan. Anda dapat menemukan nama model produk Anda pada label casing (ID).*
 *Silakan kunjungi halaman panduan pengguna di [https://mt.lv/um-id](https://mt.lv/um-id) untuk panduan pengguna yang diperbarui sepenuhnya. Atau pindai kode QR dengan ponsel Anda.*
@@ -683,8 +695,9 @@ Pabrikan: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 :::warning
 Questo dispositivo deve essere aggiornato alla versione v7.8 o all'ultima versione del software per garantire la conformità alle normative delle autorità locali!
 È responsabilità dell'utente finale seguire le normative nazionali locali. Tutti i dispositivi MikroTik devono essere installati professionalmente.
-Questa guida rapida copre il modello: RB5009UPr+S+OUT.
 :::
+
+Questa guida rapida copre il modello: RB5009UPr+S+OUT.
 
 *Questo è il dispositivo di rete. È possibile trovare il nome del modello del prodotto sull'etichetta della custodia (ID).*
 *Visitare la pagina del manuale dell'utente su [https://mt.lv/um-it](https://mt.lv/um-it) per il manuale utente completamente aggiornato. Oppure scansiona il codice QR con il tuo cellulare.*
@@ -730,8 +743,9 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 :::warning
 Þetta tæki þarf að uppfæra í v7.8 eða nýjustu hugbúnaðarútgáfuna til að tryggja samræmi við reglugerðir sveitarfélaga!
 Það er á ábyrgð endanlegra notenda að fylgja landsbundnum reglum. Öll MikroTik tæki verða að vera fagmannlega sett upp.
-Þessi snögga leiðbeining nær yfir gerðina: RB5009UPr+S+OUT.
 :::
+
+Þessi snögga leiðbeining nær yfir gerðina: RB5009UPr+S+OUT.
 
 *Þetta er net tæki. Þú getur fundið heiti vörulíkansins á merkimiðanum (ID).*
 *Vinsamlegast farðu á notendahandbókarsíðuna á [https://mt.lv/um-is](https://mt.lv/um-is) fyrir allar uppfærðar notendahandbækur. Eða skannaðu QR kóða með farsímanum þínum.*
@@ -779,6 +793,8 @@ Denne enheten må oppgraderes til v7.8 eller den nyeste programvareversjonen for
 Det er sluttbrukernes ansvar å følge lokale forskrifter. Alle MikroTik-enheter må være profesjonelt installert.
 :::
 
+Denne hurtigveiledningen dekker modellen: RB5009UPr+S+OUT.
+
 *Dette er nettverksenhet. Du kan finne produktmodellnavnet på etiketten (ID).*
 *Vennligst besøk bruksanvisningen på [https://mt.lv/um-no](https://mt.lv/um-no) for den fulle oppdaterte bruksanvisningen. Eller skann QR-koden med mobiltelefonen din.*
 *De viktigste tekniske spesifikasjonene for dette produktet finner du på siste side i denne hurtigveiledningen.*
@@ -823,8 +839,9 @@ Produsent: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 :::warning
 Šis įrenginys turi būti atnaujintas iki 7.8 arba naujausios programinės įrangos versijos, kad būtų laikomasi vietos valdžios taisyklių!
 Galutiniai vartotojai yra atsakingi už vietinių šalies taisyklių laikymąsi. Visi MikroTik įrenginiai turi būti profesionaliai sumontuoti.
-Šis trumpasis vadovas apima modelį: RB5009UPr+S+OUT.
 :::
+
+Šis trumpasis vadovas apima modelį: RB5009UPr+S+OUT.
 
 *Tai yra tinklo įrenginys. Produkto modelio pavadinimą galite rasti dėklo etiketėje (ID).*
 *Norėdami gauti išsamesnį vartotojo vadovą, apsilankykite vartotojo vadovo puslapyje [https://mt.lv/um-lt](https://mt.lv/um-lt). Arba nuskaitykite QR kodą savo mobiliuoju telefonu.*
@@ -870,8 +887,9 @@ Gamintojas: Mikrotikls SIA, Unijas 2, Ryga, Latvija, LV1039.
 :::warning
 Šīs ierīces programmatūras versiju ir jāatjaunina uz v7.8, vai jaunāko pieejamo, lai nodrošinātu atbilstību vietējās varas normatīviem!
 Galalietotāju pienākums ir ievērot vietējos valsts noteikumus. Visām MikroTik ierīcēm jābūt profesionāli uzstādītām.
-Šī īsā rokasgrāmata attiecas uz modeli: RB5009UPr+S+OUT.
 :::
+
+Šī īsā rokasgrāmata attiecas uz modeli: RB5009UPr+S+OUT.
 
 *Šī ir tīkla ierīce. Produkta modeļa nosaukumu varat atrast uz produkta iepakojuma (ID).*
 *Lūdzu, apmeklējiet lietotāja rokasgrāmatas lapu [https://mt.lv/um-lv](https://mt.lv/um-lv), lai iegūtu pilnīgu un atjauninātu lietotāja rokasgrāmatu. Vai arī skenējiet QR kodu ar savu mobilo tālruni.*
@@ -917,8 +935,9 @@ Ražotājs: Mikrotikls SIA, Ūnijas 2, Rīga, Latvija, LV1039.
 :::warning
 Dan l-apparat jeħtieġ li jiġi aġġornat għal v7.8 jew l-aħħar verżjoni tas-softwer biex tiġi żgurata l-konformità mar-regolamenti tal-awtorità lokali!
 Hija r-responsabbiltà tal-utenti finali li jsegwu r-regolamentazzjoni lokali tal-pajjiż. L-apparati kollha MikroTik iridu jkunu installati professjonalment.
-Din il-Gwida Quick tkopri l-mudell: RB5009UPr+S+OUT.
 :::
+
+Din il-Gwida Quick tkopri l-mudell: RB5009UPr+S+OUT.
 
 *Dan huwa apparat tan-netwerk. Tista 'ssib l-isem tal-mudell tal-prodott fuq it-tikketta tal-każ (ID).*
 *Jekk jogħġbok żur il-paġna manwal tal-utent fuq [https://mt.lv/um-mt](https://mt.lv/um-mt) għall-manwal aġġornat tal-utent. Jew skennja l-kodiċi QR bit-telefon ċellulari tiegħek.*
@@ -966,6 +985,8 @@ Dit apparaat moet worden geüpgraded naar v7.8 of de nieuwste softwareversie om 
 Het is de verantwoordelijkheid van de eindgebruikers om de lokale regelgeving te volgen. Alle MikroTik-apparaten moeten professioneel worden geïnstalleerd.
 :::
 
+Deze snelgids behandelt het model: RB5009UPr+S+OUT.
+
 *Dit is een netwerkapparaat. U kunt de naam van het productmodel vinden op het etiket van de behuizing (ID).*
 *Ga naar de gebruikerspagina op [https://mt.lv/um-nl](https://mt.lv/um-nl) voor de volledige bijgewerkte gebruikershandleiding. Of scan de QR-code met uw mobiele telefoon.*
 *De belangrijkste technische specificaties van dit product vindt u op de laatste pagina van deze Quick Guide.*
@@ -1010,8 +1031,9 @@ Fabrikant: Mikrotikls SIA, Unijas 2, Riga, Letland, LV1039.
 :::warning
 To urządzenie wymaga aktualizacji do wersji 7.8 lub najnowszej wersji oprogramowania, aby zapewnić zgodność z przepisami władz lokalnych!
 Obowiązkiem użytkowników końcowych jest przestrzeganie lokalnych przepisów krajowych. Wszystkie urządzenia MikroTik muszą być profesjonalnie zainstalowane.
-Niniejszy Krótki przewodnik obejmuje model: RB5009UPr+S+OUT.
 :::
+
+Niniejszy Krótki przewodnik obejmuje model: RB5009UPr+S+OUT.
 
 *To jest urządzenie sieciowe. Nazwę modelu produktu można znaleźć na etykiecie skrzynki (ID).*
 *Odwiedź stronę instrukcji użytkownika na [https://mt.lv/um-pl](https://mt.lv/um-pl), aby uzyskać pełną aktualną instrukcję obsługi. Lub zeskanuj kod QR za pomocą telefonu komórkowego.*
@@ -1057,8 +1079,9 @@ Producent: Mikrotikls SIA, Unijas 2, Riga, Łotwa, LV1039.
 :::warning
 Este dispositivo precisa ser atualizado para a versão 7.8 ou para a versão de software mais recente para garantir a conformidade com os regulamentos das autoridades locais!
 É responsabilidade dos usuários finais seguir a regulamentação local do país. Todos os dispositivos MikroTik devem ser instalados profissionalmente.
-Este Guia Rápido cobre o modelo: RB5009UPr+S+OUT.
 :::
+
+Este Guia Rápido cobre o modelo: RB5009UPr+S+OUT.
 
 *Este é o dispositivo de rede. Você pode encontrar o nome do modelo do produto no rótulo da caixa (ID).*
 *Visite a página do manual do usuário em [https://mt.lv/um-pt](https://mt.lv/um-pt) para obter o manual do usuário completo e atualizado. Ou digitalize o código QR com seu telefone celular.*
@@ -1104,8 +1127,9 @@ Fabricante: Mikrotikls SIA, Unijas 2, Riga, Letônia, LV1039.
 :::warning
 Acest dispozitiv trebuie să fie actualizat la v7.8 sau la cea mai recentă versiune de software pentru a asigura conformitatea cu reglementările autorităților locale!
 Este responsabilitatea utilizatorilor finali să respecte reglementările locale ale țării. Toate dispozitivele MikroTik trebuie instalate profesional.
-Acest Ghid rapid acoperă modelul: RB5009UPr+S+OUT.
 :::
+
+Acest Ghid rapid acoperă modelul: RB5009UPr+S+OUT.
 
 *Acesta este dispozitivul de rețea. Puteți găsi numele modelului produsului pe eticheta carcasei (ID).*
 *Vă rugăm să vizitați pagina manualului utilizatorului de pe [https://mt.lv/um-ro](https://mt.lv/um-ro) pentru manualul complet actualizat. Sau scanează codul QR cu telefonul tău mobil.*
@@ -1151,8 +1175,9 @@ Producător: Mikrotikls SIA, Unijas 2, Riga, Letonia, LV1039.
 :::warning
 Toto zariadenie je potrebné aktualizovať na verziu 7.8 alebo najnovšiu verziu softvéru, aby sa zabezpečil súlad s predpismi miestnych úradov!
 Je zodpovednosťou koncových používateľov dodržiavať miestne predpisy krajiny. Všetky zariadenia MikroTik musia byť profesionálne nainštalované.
-Táto Stručná príručka sa týka modelu: RB5009UPr+S+OUT.
 :::
+
+Táto Stručná príručka sa týka modelu: RB5009UPr+S+OUT.
 
 *Toto je sieťové zariadenie. Názov modelu produktu nájdete na štítku prípadu (ID).*
 *Úplnú aktualizovanú používateľskú príručku nájdete na stránke používateľskej príručky na adrese [https://mt.lv/um-sk](https://mt.lv/um-sk). Alebo naskenujte QR kód pomocou mobilného telefónu.*
@@ -1198,8 +1223,9 @@ Výrobca: Mikrotikls SIA, Unijas 2, Riga, Lotyšsko, LV1039.
 :::warning
 To napravo je treba nadgraditi na v7.8 ali najnovejšo različico programske opreme, da zagotovite skladnost s predpisi lokalnih oblasti!
 Končni uporabniki so odgovorni za upoštevanje lokalnih državnih predpisov. Vse naprave MikroTik morajo biti strokovno nameščene.
-Ta hitri vodnik zajema model: RB5009UPr+S+OUT.
 :::
+
+Ta hitri vodnik zajema model: RB5009UPr+S+OUT.
 
 *To je omrežna naprava. Ime modela izdelka najdete na nalepki (ID).*
 *Za popoln posodobitev uporabniškega priročnika obiščite stran z navodili na strani [https://mt.lv/um-sl](https://mt.lv/um-sl). Ali pa skenirajte QR kodo s svojim mobilnim telefonom.*
@@ -1247,6 +1273,8 @@ Den här enheten måste uppgraderas till v7.8 eller den senaste mjukvaruversione
 Det är slutanvändarnas ansvar att följa lokala landsbestämmelser. Alla MikroTik-enheter måste vara professionellt installerade.
 :::
 
+Den här snabbguiden täcker modellen: RB5009UPr+S+OUT.
+
 *Det här är nätverksenhet. Du hittar produktmodellnamnet på etiketten (ID).*
 *Besök användarmanualsidan på [https://mt.lv/um-sv](https://mt.lv/um-sv) för en fullständig uppdaterad användarmanual. Eller skanna QR-koden med din mobiltelefon.*
 *De viktigaste tekniska specifikationerna för denna produkt finns på den sista sidan i denna snabbguide.*
@@ -1291,8 +1319,9 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 :::warning
 该设备需要升级到v7.8或最新软件版本，以确保符合当地政府法规！
 最终用户有责任遵守当地国家的法规。所有 MikroTik 设备都必须经过专业安装。
-本快速指南介绍了以下型号：RB5009UPr+S+OUT。
 :::
+
+本快速指南介绍了以下型号：RB5009UPr+S+OUT。
 
 *这是网络设备。* *您可以在包装箱标签（ID）上找到产品型号名称。*
 *请访问[https://mt.lv/um-zh](https://mt.lv/um-zh) 上的用户手册页面，以获取最新的用户手册。 或使用手机扫描QR码。*
@@ -1339,8 +1368,9 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 Это устройство необходимо обновить до RouterOS v7.8 или до последней стабильной версии, чтобы обеспечить соответствие местным нормативным требованиям!
 
 Конечные пользователи несут ответственность за соблюдение местных правил страны. Все устройства MikroTik должны быть установлены профессионально.
-Это краткое руководство охватывает модель: RB5009UPr+S+OUT.
 :::
+
+Это краткое руководство охватывает модель: RB5009UPr+S+OUT.
 
 *Это сетевое устройство. Вы можете найти название модели продукта на ярлыке кейса (ID).*
 *Пожалуйста, посетите страницу руководства пользователя на [https://mt.lv/um-ru](https://mt.lv/um-ru), чтобы ознакомиться с полным актуальным руководством пользователя. Или отсканируйте QR-код с помощью мобильного телефона.*

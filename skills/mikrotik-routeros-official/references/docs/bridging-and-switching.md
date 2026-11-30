@@ -16,66 +16,12 @@ Network loops may emerge (intentionally or not) in complex topologies. Without a
 
 ---
 
-To combine a number of networks into one bridge, a bridge interface should be created. Later, all the desired interfaces should be set up as its ports. By default, bridge MAC address will be chosen automatically, depending on the bridge port configuration. To avoid unwanted MAC address changes, it is recommended to disable `auto-mac` and manually specify the MAC address by using `admin-mac`.
+To combine a number of networks into one bridge, a bridge interface should be created. Later, all the desired interfaces should be set up as its ports. By default, bridge MAC address will be chosen automatically, depending on the bridge port configuration. To avoid unwanted MAC address changes, it is recommended to disable [`auto-mac`](../cli-reference/interface/bridge/#auto-mac) and manually specify the MAC address by using [`admin-mac`](../cli-reference/interface/bridge/#admin-mac).
 
-**Sub-menu:** `/interface/bridge`
+:::warning
 
-| Property | Description |
-| :-- | :-- |
-| **add-dhcp-option82** (*yes* \| *no*; Default: **no**) | **Important:** Starting from **RouterOS version 7.23**, this setting has been removed. Custom Remote ID and Circuit ID values can now be configured using predefined variables (such as BRIDGEMAC, HOSTNAME, INTERFACE, VID). See the `dhcp-agent-circuit-id` and `dhcp-agent-remote-id` properties below for details. If this setting was enabled in earlier versions (7.22 or earlier), upgrading will automatically update the configuration to the new format.   Whether to add DHCP Option 82 information (Agent Remote ID and Agent Circuit ID) to DHCP packets. Can be used together with an Option 82 capable DHCP server to assign IP addresses and implement policies. This property only has an effect when `dhcp-snooping` is set to `yes`.  In RouterOS versions 7.22 or earlier, the values are predefined and cannot be modified: For Agent Remote ID, RouterOS uses the bridge interface MAC address, formatted as "xx:xx:xx:xx:xx:xx" (lowercase, colon-separated).For Agent Circuit ID, RouterOS uses the interface name and VLAN ID separated by a colon (interface:vlan-id) where the DHCP client is connected. The VLAN ID is included only if <code>vlan-filtering</code> is enabled on the bridge. For example (`vlan-filtering=yes`):  Agent Remote ID - cc:2d:e0:01:6a:43 Agent Circuit ID - ether2:10  |
-| **admin-mac** (*MAC address*; Default: **none**) | Static MAC address of the bridge. This property only has an effect when `auto-mac` is set to `no`. |
-| **ageing-time** (*time*; Default: **00:05:00**) | How long a host's information will be kept in the bridge database. |
-| **arp** (*disabled* \| *enabled* \| *local-proxy-arp \| proxy-arp \| reply-only*; Default: **enabled**) | Address Resolution Protocol setting<code>disabled</code> - the interface will not use ARP<code>enabled</code> - the interface will use ARP<code>local-proxy-arp</code> -  the router performs proxy ARP on the interface and sends replies to the same interface<code>proxy-arp</code> - the router performs proxy ARP on the interface and sends replies to other interfaces<code>reply-only</code> - the interface will only respond to requests originating from matching IP address/MAC address combinations that are entered as static entries in the IP/ARP table. No dynamic entries will be automatically stored in the IP/ARP table. Therefore, for communications to be successful, a valid static entry must already exist. |
-| **arp-inspection** (*yes \| no*; Default: **no**) | Enables or disables ARP inspection. When enabled, ARP packets arriving on untrusted ports are validated against the DHCP snooping binding database. Packets whose sender MAC–IP pair does not match a binding entry are dropped. On trusted ports, all ARP packets are forwarded without verification. This property only has an effect when `dhcp-snooping` is set to `yes`. |
-| **arp-timeout** (*auto \| integer*; Default: **auto**) | How long the ARP record is kept in the ARP table after no packets are received from an IP address. Value `auto` equals the value of `arp-timeout` in `/ip/settings`, default is 30s. |
-| **auto-mac** (*yes \| no*; Default: **yes**) | When `auto-mac=yes` is configured, the bridge will automatically select a MAC address for the bridge interface based on the following order of priority: From an Ethernet interface that is part of the bridge;From a non-Ethernet interface in the bridge (e.g., WiFi or tunnel);A randomly generated address if none of the above is available. If the configuration is changed, for example, if you add a new port to the bridge, the bridge’s MAC address will be updated only if a higher-priority address source becomes available. For example, if the bridge initially used a randomly generated MAC, then an Ethernet interface was added, the MAC would update according to the highest available priority (in this case, the Ethernet interface). The bridge will also update the MAC address if the current MAC is associated with a port that is moved to a different bridge.  The current MAC address and its priority level are saved and will be reused after a reboot.  When `auto-mac=no` is configured, you can set a static MAC address manually using the `admin-mac` property. |
-| **comment** (*string*; Default: ) | Short description of the interface. |
-| **dhcp-agent-circuit-id** (*string*; Default: **!dhcp-agent-circuit-id**) | Specify the **Circuit ID** suboption value of Option 82 for DHCP messages passing through the bridge. The string length is limited to 255 characters.  This setting replaces the now deprecated `add-dhcp-option82` property. If `add-dhcp-option82` was enabled in earlier versions (7.22 or earlier), upgrading will automatically update the configuration to the new format: $(INTERFACE):$(VID). This format will also be shown when configuring the setting through the GUI.  The following variables are supported: $(BRIDGEMAC) - current bridge MAC address, formatted as "xx:xx:xx:xx:xx:xx" (lowercase, colon-separated);$(HOSTNAME) - system identity;$(INTERFACE) - interface name where the DHCP client is connected;$(VID) - VLAN ID used by the DHCP client. If the DHCP client is untagged, the VID corresponds to the port's <code>pvid</code>.  Applies only when <code>vlan-filtering</code> is enabled on the bridge. Variable syntax rules Variables must be enclosed in parentheses and prefixed with a dollar sign ($).When configuring from the terminal, the dollar sign must be escaped with a backslash (\), otherwise it will be interpreted as a RouterOS script variable. Example:  `/interface/bridge``add add-dhcp-option82=yes dhcp-agent-circuit-id="interface: \$(INTERFACE), vlan: \$(VID)" dhcp-snooping=yes name=bridge1 vlan-filtering=yes`  This property has an effect only when `dhcp-snooping` is set to yes.  |
-| **dhcpv6-agent-circuit-id** (*string*; Default: **!dhcpv6-agent-circuit-id**) | Specify the **Interface ID** suboption value of Option 18 for DHCPv6 messages passing through the bridge. The `dhcpv6-agent-circuit-id` property follows the same rules as `dhcp-agent-circuit-id`.  |
-| **dhcp-agent-remote-id** (*string*; Default: **!dhcp-agent-remote-id**) | Specify the **Remote ID** suboption value of Option 82 for DHCP messages passing through the bridge. The string length is limited to 255 characters.  This setting replaces the now deprecated `add-dhcp-option82` property. If `add-dhcp-option82` was enabled in earlier versions (7.22 or earlier), upgrading will automatically update the configuration to the new format: $(BRIDGEMAC). This format will also be shown when configuring the setting through the GUI.  The following variables are supported: $(BRIDGEMAC) - current bridge MAC address, formatted as "xx:xx:xx:xx:xx:xx" (lowercase, colon-separated);$(HOSTNAME) - system identity;$(INTERFACE) - interface name where the DHCP client is connected;$(VID) - VLAN ID used by the DHCP client. If the DHCP client is untagged, the VID corresponds to the port's <code>pvid</code>.  Applies only when <code>vlan-filtering</code> is enabled on the bridge. Variable syntax rules Variables must be enclosed in parentheses and prefixed with a dollar sign ($).When configuring from the terminal, the dollar sign must be escaped with a backslash (\), otherwise it will be interpreted as a RouterOS script variable. Example:  `/interface/bridge``add add-dhcp-option82=yes dhcp-agent-remote-id="ip: 192.168.88.1, identity: \$(HOSTNAME), mac: \$(BRIDGEMAC)" dhcp-snooping=yes name=bridge1 vlan-filtering=yes`  This property has an effect only when `dhcp-snooping` is set to yes.  |
-| **dhcpv6-agent-remote-id** (*string*; Default: **!dhcpv6-agent-remote-id**) | Specify the **Remote ID** suboption value of Option 37 for DHCPv6 messages passing through the bridge. The `dhcpv6-agent-remote-id` property follows the same rules as `dhcp-agent-remote-id`.  |
-| **dhcp-snooping** (*yes \| no*; Default: **no**) | Enables or disables DHCP Snooping on the bridge. **Caution:** Enabling the DHCP snooping feature will turn off bridge [fast-path](../firewall-and-quality-of-service/packet-flow-in-routeros.md#fast-path), which in turn affects the ability to [fasttrack](../firewall-and-quality-of-service/packet-flow-in-routeros.md#fasttrack) connections going over that bridge.  |
-| **dhcpv6-snooping**(*yes \| no*; Default: **no**) | Enables or disables DHCPv6 Snooping on the bridge. **Caution:** Enabling the DHCP snooping feature will turn off bridge [fast-path](../firewall-and-quality-of-service/packet-flow-in-routeros.md#fast-path), which in turn affects the ability to [fasttrack](../firewall-and-quality-of-service/packet-flow-in-routeros.md#fasttrack) connections going over that bridge.  |
-| **disabled** (*yes \| no*; Default: **no**) | Changes whether the bridge is disabled. |
-| **ether-type** (*0x9100 \| 0x8100 \| 0x88a8*; Default: **0x8100**) | Changes the EtherType, which will be used to determine if a packet has a VLAN tag. Packets that have a matching EtherType are considered as tagged packets. This property only has an effect when `vlan-filtering` is set to `yes`. |
-| **fast-forward** (*yes \| no*; Default: **yes**) | A special and faster case of Fast Path which works only on bridges with 2 interfaces (enabled by default only for new bridges). More details can be found in the Fast Forward section. |
-| **forward-delay** (*time*; Default: **00:00:15**) | The time which is spent during the initialization phase of the bridge interface (i.e., after router startup or enabling the interface) in the listening/learning state before the bridge will start functioning normally. |
-| **forward-reserved-addresses** (*yes \| no*: Default: **no**) | Whether to forward IEEE reserved multicast MAC addresses that are in the **01:80:C2:00:00:0x** range. Bridges compliant with R/M/STP standards should refrain from forwarding these packets; this property can only be applied when `protocol-mode` is set to `none`.  Enabling forwarding of reserved MAC addresses may affect certain protocols relying on these addresses. It is advisable to enable forwarding only when absolutely necessary, such as in transparent bridging setups (e.g., extending long links, using bridges as media converters, or conducting network analysis).  Here are some notable MAC addresses and protocols used by RouterOS: 01:80:C2:00:00:00 - Spanning Tree Protocol (STP);01:80:C2:00:00:01 - Ethernet Flow Control;01:80:C2:00:00:02 - Link Aggregation Control Protocol (LACP);01:80:C2:00:00:03 - Dot1x client and server;01:80:C2:00:00:08 - Spanning Tree Protocol (for 802.1ad bridges, using <code>ether-type=0x88a8</code>);01:80:C2:00:00:0D - Multiple VLAN Registration protocol (for 802.1ad bridges, using <code>ether-type=0x88a8</code>);01:80:C2:00:00:0E - Link Layer Discovery Protocol, Multi-chassis Link Aggregation Group and Precision Time Protocol;**Important:** The Flow Control MAC address 01:80:C2:00:00:01 is an exception; it does not get forwarded by the bridge.  |
-| **frame-types** (*admit-all \| admit-only-untagged-and-priority-tagged \| admit-only-vlan-tagged*; Default: **admit-all**) | Specifies allowed frame types on a bridge port. This property only has an effect when `vlan-filtering` is set to `yes`. |
-| **igmp-snooping** (*yes \| no*; Default: **no**) | Enables multicast group and port learning to prevent multicast traffic from flooding all interfaces in a bridge. |
-| **igmp-version** (*2 \| 3*; Default: **2**) | Selects the IGMP version in which IGMP membership queries will be generated when the bridge interface is acting as an IGMP querier. This property only has an effect when `igmp-snooping` and `multicast-querier` are set to `yes`. |
-| **ingress-filtering** (*yes \| no*; Default: **yes**) | Enables or disables VLAN ingress filtering, which checks if the ingress port is a member of the received VLAN ID in the bridge VLAN table. By default, VLANs that don't exist in the bridge VLAN table are dropped before they are sent out (egress), but this property allows you to drop the packets when they are received (ingress). Should be used with `frame-types` to specify if the ingress traffic should be tagged or untagged. This property only has an effect when `vlan-filtering` is set to `yes`. The setting is enabled by default since RouterOS v7. |
-| **ip-source-guard** (*yes \| no*; Default: **no**) | Enables or disables IP Source Guard. When enabled, the bridge validates the source IP address of IPv4 packets arriving on untrusted ports against the DHCP snooping binding database. Packets whose source MAC–IP pair does not match a binding entry for the ingress port are dropped. On trusted ports, all packets are forwarded without verification. This property also blocks RouterOS MAC access features (MAC Telnet, MAC WinBox and MAC ping) on untrusted ports. This property only has an effect when `dhcp-snooping` is set to `yes`. |
-| **l2mtu** (*read-only*; Default: ) | L2MTU indicates the maximum size of the frame without a MAC header that can be sent by this interface. The L2MTU value will be automatically set by the bridge and it will use the lowest L2MTU value of any associated bridge port. This value cannot be manually changed. |
-| **last-member-interval** (*time*; Default: **1s**) | When the last client on the bridge port unsubscribes from a multicast group and the bridge is acting as an active querier, the bridge will send a group-specific IGMP/MLD query, to make sure that no other client is still subscribed. The setting changes the response time for these queries. In case no membership reports are received in a certain time period (`last-member-interval` \* `last-member-query-count`), the multicast group is removed from the multicast database (MDB).  If the bridge port is configured with fast-leave, the multicast group is removed right away without sending any queries.  This property only has an effect when `igmp-snooping` and `multicast-querier` are set to `yes`. |
-| **last-member-query-count** (*integer: 0..4294967295*; Default: **2**) | How many times should `last-member-interval` pass until the IGMP/MLD snooping bridge stops forwarding a certain multicast stream. This property only has an effect when `igmp-snooping` and `multicast-querier` are set to `yes`. |
-| **max-hops** (*integer: 6..40*; Default: **20**) | Bridge count which a BPDU can pass in an MSTP enabled network in the same region before BPDU is being ignored. This property only has an effect when `protocol-mode` is set to `mstp`. |
-| **max-learned-entries** (*integer: 0..4294967295 \| auto \| unlimited*; Default: **auto**) | Sets the maximum number of learned hosts for the bridge interface. The default value is `auto`, and it depends on the installed amount of RAM. It is possible to set a higher value than the default or choose the `unlimited` option, but it increases the risk of an out-of-memory condition.  The default values for certain RAM sizes: 8192 for 64 MB;16384 for 128 MB;32768 for 256 MB;65536 for 512 MB;131072 for 1024 MB or higher. This limit specifically applies to the bridge interface, not the hardware limits on the switch FDB table. Even if the bridge limit is reached, the switch can continue to learn hosts up to its hardware limits and make correct forwarding decisions. However, these additional hosts will not show up in the `/interface/bridge/host` table nor can they be monitored. Additionally, hitting this limit could impact MLAG host synchronization.  This setting has been available since RouterOS version 7.16. |
-| **max-message-age** (*time: 6s..40s*; Default: **00:00:20**) | Changes the Max Age value in BPDU packets, which are transmitted by the root bridge. A root bridge sends BPDUs with Max Age set to `max-message-age` value and a Message Age of 0. Every sequential bridge will increment the Message Age before sending its BPDUs. Once a bridge receives a BPDU where Message Age is equal to or greater than Max Age, the BPDU is ignored. This property only has an effect when `protocol-mode` is set to `stp` or `rstp`. |
-| **membership-interval** (*time*; Default: **4m20s**) | The amount of time after an entry in the Multicast Database (MDB) is removed if no IGMP/MLD membership reports are received on a bridge port. This property only has an effect when `igmp-snooping` is set to `yes`. |
-| **mld-version** (*1 \| 2*; Default: **1**) | Selects the MLD version in which MLD membership queries will be generated, when the bridge interface is acting as an MLD querier. This property only has an effect when the bridge has an active IPv6 address, `igmp-snooping` and `multicast-querier` are set to `yes`. |
-| **mtu** (*integer*; Default: **auto**) | Maximum transmission unit. By default, the bridge will set MTU automatically and it will use the lowest MTU value of any associated bridge port. The default bridge MTU value without any bridge ports added is 1500. The MTU value can be set manually, but it cannot exceed the bridge L2MTU or the lowest bridge port L2MTU. If a new bridge port is added with L2MTU which is smaller than the `actual-mtu` of the bridge (set by the `mtu` property), then the manually set value will be ignored and the bridge will act as if `mtu=auto` is set.  When adding VLAN interfaces on the bridge, and when VLAN is using higher MTU than the default 1500, it is recommended to manually set the MTU of the bridge. |
-| **multicast-querier** (*yes \| no*; Default: **no**) | Multicast querier generates periodic IGMP/MLD general membership queries to which all IGMP/MLD capable devices respond with an IGMP/MLD membership report. Usually, a PIM (multicast) router or IGMP proxy generates these queries.  By using this property you can make an IGMP/MLD snooping enabled bridge generate IGMP/MLD general membership queries. This property should be used whenever there is no active querier (PIM router or IGMP proxy) in a Layer2 network. Without a multicast querier in a Layer2 network, the Multicast Database (MDB) is not being updated; the learned entries will timeout and IGMP/MLD snooping will not function properly.  Only untagged IGMP/MLD general membership queries are generated. IGMP queries are sent with the bridge interface's own IPv4 address as the source address (see `querier-uses-bridge-address`), MLD queries are sent with the IPv6 link-local address of the bridge interface. The bridge will not send queries if an external IGMP/MLD querier is detected (see the monitoring values `igmp-querier` and `mld-querier`).  This property only has an effect when `igmp-snooping` is set to `yes`. |
-| **multicast-router** (*disabled \| permanent \| temporary-query*; Default: **temporary-query**) | A multicast router port is a port where a multicast router or querier is connected. On this port, unregistered multicast streams and IGMP/MLD membership reports will be sent. This setting changes the state of the multicast router for a bridge interface itself. This property can be used to send IGMP/MLD membership reports to the bridge interface for further multicast routing or proxying. This property only has an effect when `igmp-snooping` is set to `yes`.<code>disabled</code> - disabled multicast router state on the bridge interface. Unregistered multicast and IGMP/MLD membership reports are not sent to the bridge interface regardless of what is configured on the bridge interface.<code>permanent</code> - enabled multicast router state on the bridge interface. Unregistered multicast and IGMP/MLD membership reports are sent to the bridge interface itself regardless of what is configured on the bridge interface.<code>temporary-query</code> - automatically detect multicast router state on the bridge interface using IGMP/MLD queries. |
-| **name** (*text*; Default: **bridgeN**) | Name of the bridge interface. |
-| **port-cost-mode** (*long \| short*; Default: **long**) | Changes the port path-cost and internal-path-cost mode for bridged ports, utilizing automatic values based on interface speed. This setting does not impact bridged ports with manually configured `path-cost`  or `internal-path-cost` properties. Below are examples illustrating the path-costs corresponding to specific data rates (with proportionate calculations for intermediate rates):  <details><summary>Path-cost table</summary>Data rateLongShort10 Mbps2,000,000100100 Mbps200,000191 Gbps20,000410 Gbps2,000225 Gbps800140 Gbps500150 Gbps4001100 Gbps2001</details> For HW offloaded bond interfaces, the highest path-cost among all bonded member ports is applied; this value remains unaffected by the total link speed of the bonding.  For virtual interfaces (such as VLAN, EoIP, VXLAN and non-HW offloaded bond), as well as wifi, wireless, and 60GHz interfaces, a path-cost of 20,000 is assigned for long mode, and 10 for short mode.  For dynamically bridged interfaces (e.g. wifi, wireless, PPP, VPLS), the path-cost defaults to 20,000 for long mode and 10 for short mode. However, this can be manually overridden by the service that dynamically adds interfaces to the bridge, for instance, by using the CAPsMAN `datapath.bridge-cost` setting.  Use [port monitor](index.md#bridge-port-monitoring) to observe the applied path-cost.  This property has an effect when `protocol-mode` is set to `stp`, `rstp`, or `mstp`. |
-| **priority** (*integer: 0..65535 decimal format or 0x0000-0xffff hex format*; Default: **32768 / 0x8000**) | Bridge priority, used by R/STP to determine the root bridge, used by MSTP to determine the CIST and IST regional root bridge. This property has no effect when `protocol-mode` is set to `none`.  **Valid values:** The bridge priority must be set in steps of 4096 (0x1000). The 12 lowest bits are ignored. Valid values are: 0x0000, 0x1000, 0x2000, 0x3000, 0x4000, 0x5000, 0x6000, 0x7000, 0x8000, 0x9000, 0xa000, 0xb000, 0xc000, 0xd000, 0xe000, 0xf000 (or their decimal equivalents: 0, 4096, 8192, 12288, 16384, 20480, 24576, 28672, 32768, 36864, 40960, 45056, 49152, 53248, 57344, 61440). |
-| **protocol-mode** (*none \| rstp \| stp \| mstp*; Default: **rstp**) | Select Spanning tree protocol (STP) or Rapid spanning tree protocol (RSTP) to ensure a loop-free topology for any bridged LAN. RSTP provides a faster spanning tree convergence after a topology change. Select MSTP to ensure loop-free topology across multiple VLANs.  The forwarding of reserved MAC addresses that are in the **01:80:C2:00:00:0x** range is separated from `protocol-mode=none`, and is now available as a controllable property `forward-reserved-addresses` since RouterOS v7.16. |
-| **pvid** (*integer: 1..4094*; Default: **1**) | Port VLAN ID (pvid) specifies which VLAN the untagged ingress traffic is assigned to. It applies e.g. to frames sent from bridge IP and destined to a bridge port. This property only has an effect when `vlan-filtering` is set to `yes`. |
-| **querier-interval** (*time*; Default: **4m15s**) | Changes the timeout period for detected querier and multicast-router ports. This property only has an effect when `igmp-snooping` is set to `yes`. |
-| **querier-uses-bridge-address** (*yes \| no*; Default: **yes**) | When enabled, the bridge IGMP querier uses the bridge interface's own IPv4 address as the source address for IGMP query packets instead of the default 0.0.0.0. Some multicast clients consider queries from 0.0.0.0 invalid and do not respond, which can lead to multicast stream interruptions when snooping table entries time out. This property only has an effect when `igmp-snooping` and `multicast-querier` are set to `yes` and the bridge interface has an IPv4 address assigned. This setting applies only to IPv4 (IGMP). MLD queries always use the IPv6 link-local address of the bridge interface. |
-| **query-interval** (*time*; Default: **2m5s**) | Changes the interval at which IGMP/MLD general membership queries are sent out when the bridge interface is acting as an IGMP/MLD querier. The interval takes place when the last startup query is sent. This property only has an effect when `igmp-snooping` and `multicast-querier` is set to `yes`. |
-| **query-response-interval** (*time*; Default: **10s**) | The setting changes the response time for general IGMP/MLD queries when the bridge is active as an IGMP/MLD querier. This property only has an effect when `igmp-snooping` and `multicast-querier` is set to `yes`. |
-| **region-name** (*text*; Default: ) | MSTP region name. This property only has an effect when `protocol-mode` is set to `mstp`. |
-| **region-revision** (*integer: 0..65535*; Default: **0**) | MSTP configuration revision number. This property only has an effect when `protocol-mode` is set to `mstp`. |
-| **ra-guard** (*yes \| no*; Default: **no**) | RA guard - a security feature that validates incoming Router Advertisements against a list of authorized, trusted ports. |
-| **startup-query-count** (*integer: 0..4294967295*; Default: **2**) | Specifies how many times general IGMP/MLD queries must be sent when the bridge interface is enabled or the active querier times out. This property only has an effect when `igmp-snooping` and `multicast-querier` is set to `yes`. |
-| **startup-query-interval** (*time*; Default: **31s250ms**) | Specifies the interval between startup general IGMP/MLD queries. This property only has an effect when `igmp-snooping` and `multicast-querier` is set to `yes`. |
-| **transmit-hold-count** (*integer: 1..10*; Default: **6**) | The Transmit Hold Count used by the Port Transmit state machine to limit the transmission rate. |
-| **vlan-filtering** (*yes \| no*; Default: **no**) | Globally enables or disables VLAN functionality for the bridge. |
+Changing certain properties restarts the bridge spanning tree, so non-edge ports can be blocked for a while until the topology is recalculated and packets are dropped in the meantime. Take this into account on production networks. Such properties include [`vlan-filtering`](../cli-reference/interface/bridge/#vlan-filtering), [`protocol-mode`](../cli-reference/interface/bridge/#protocol-mode), [`igmp-snooping`](../cli-reference/interface/bridge/#igmp-snooping), [`fast-forward`](../cli-reference/interface/bridge/#fast-forward) and others.
 
-:::danger
-Changing certain properties can cause the bridge to temporarily disable all ports. This must be taken into account whenever changing such properties on production environments since it can cause all packets to be temporarily dropped. Such properties include `vlan-filtering`, `protocol-mode`, `igmp-snooping`, `fast-forward` and others.
 :::
 
 ### Example
@@ -83,69 +29,46 @@ Changing certain properties can cause the bridge to temporarily disable all port
 The following example demonstrates how to create and verify a basic bridge interface for simple Layer 2 switching. This configuration creates a bridge that combines multiple Ethernet ports into a single switched network segment.
 
 ```ros
-[admin@MikroTik] > /interface/bridge/add
+/interface bridge
+add name=bridge1
+/interface bridge port
+add bridge=bridge1 interface=sfp-sfpplus1
+add bridge=bridge1 interface=sfp-sfpplus2
+add bridge=bridge1 interface=sfp-sfpplus3
+add bridge=bridge1 interface=sfp-sfpplus4
 [admin@MikroTik] > interface bridge print 
-Flags: X - disabled, R - running 
-0 R name="bridge1" mtu=auto actual-mtu=1500 l2mtu=65535 arp=enabled arp-timeout=auto mac-address=5E:D2:42:95:56:7F protocol-mode=rstp fast-forward=yes 
-igmp-snooping=no auto-mac=yes ageing-time=5m priority=0x8000 max-message-age=20s forward-delay=15s transmit-hold-count=6 vlan-filtering=no 
-dhcp-snooping=no 
+Flags: R - RUNNING
+0 R name="bridge1" mtu=auto actual-mtu=1500 l2mtu=1584 arp=enabled
+    arp-timeout=auto mac-address=DC:2C:6E:8C:D2:C3 protocol-mode=rstp
+    fast-forward=yes igmp-snooping=no auto-mac=yes ageing-time=5m
+    priority=0x8000 max-message-age=20s forward-delay=15s transmit-hold-count=6
+    vlan-filtering=no dhcp-snooping=no dhcpv6-snooping=no ra-guard=no
+    port-cost-mode=long max-learned-entries=auto mlag-peer-port=none
+    mlag-priority=128 mlag-heartbeat=5s mlag-init-delay=1m
+    mlag-lacp-fallback=yes current-mac=DC:2C:6E:8C:D2:C3 current-mac-src=3
 ```
 
 ### Bridge Monitoring
 
-To monitor the current status of a bridge interface, use the `monitor` command.
-
-**Sub-menu:** `/interface/bridge/monitor`
-
-| Property | Description |
-| :-- | :-- |
-| **bridge-id** (*priority.MAC address*) | Local bridge identifier, which is in the form of bridge-priority.bridge-MAC-address. |
-| **current-mac-address** (*MAC address*) | Current MAC address of the bridge. |
-| **designated-port-count** (*integer*) | Number of designated bridge ports. |
-| **declared-vlan-ids** (*integer 1..4094*) | VLANs declared on the bridge interface via [MVRP protocol](./index.md#mvrp). |
-| **fast-forward** (*yes \| no*) | Whether bridge fast-forward is active. |
-| **forward-delay** (*time*) | Currently used Forward Delay timer, learned from the root bridge or the locally configured `forward-delay` when the bridge is the root. |
-| **hello-time** (*time*) | Currently used Hello timer. |
-| **igmp-querier** (*none* \| *interface & IPv4 address*) | Shows a bridge port and source IP address from the detected IGMP querier. Only shows detected external IGMP querier, local bridge IGMP querier (including IGMP proxy and PIM) will not be displayed. Monitoring value appears only when `igmp-snooping` is enabled. |
-| **last-topology-change** (*time*) | Last topology change timer, records time since the last change. |
-| **max-age** (*time*) | Currently used Max Age timer, learned from the root bridge or the locally configured `max-message-age` when the bridge is the root. |
-| **mld-querier** (*none* \| *interface & IPv6 address*) | Shows a bridge port and source IPv6 address from the detected MLD querier. Only shows detected external MLD querier, local bridge MLD querier will not be displayed. Monitoring value appears only when `igmp-snooping` is enabled and the bridge has an active IPv6 address. |
-| **mst-config-digest** (*integer*) | Computed hash of VLAN mappings to MST Instance IDs. |
-| **multicast-router** (*yes \| no*) | Shows if a multicast router is detected on the port. Monitoring value appears only when `igmp-snooping` is enabled. |
-| **port-count** (*integer*) | Number of the bridge ports. |
-| **regional-root-bridge-id** (*priority.MAC address*) | The regional root bridge ID, which is in the form of bridge-priority.bridge-MAC-address. Only applies when MSTP is enabled. |
-| **registered-vlan-ids** (*integer 1..4094*) | VLANs registered on the bridge interface via [MVRP protocol](./index.md#mvrp). |
-| **root-bridge** (*yes \| no*) | Shows whether the bridge is the root bridge of the spanning tree. |
-| **root-bridge-id** (*priority.MAC address*) | The root bridge ID, which is in the form of bridge-priority.bridge-MAC-address. |
-| **root-path-cost** (*integer*) | The total cost of the path to the root-bridge. |
-| **root-port** (*name*) | Port to which the root bridge is connected. |
-| **state** (*enabled \| disabled*) | State of the bridge. |
-| **topology-changes** (*integer*) | Topology change counter for the CIST. |
+To monitor the current status of a bridge interface, use the [`monitor`](../cli-reference/interface/bridge/monitor) command.
 
 ```ros
 [admin@MikroTik] /interface/bridge/monitor bridge1
-                    state: enabled                         
-      current-mac-address: 2C:C8:1B:FF:92:F4               
-                bridge-id: 0x1000.2C:C8:1B:FF:92:F4        
-              root-bridge: yes                             
-           root-bridge-id: 0x1000.2C:C8:1B:FF:92:F4        
-  regional-root-bridge-id: 0x1000.2C:C8:1B:FF:92:F4        
-           root-path-cost: 0                               
-                root-port: none                            
-               port-count: 2                               
-    designated-port-count: 2                               
-         topology-changes: 4                               
-     last-topology-change: 24s                             
-                  max-age: 20s                             
-               hello-time: 2s                              
-            forward-delay: 15s                             
-        mst-config-digest: d2b171a8ad95f593c241fc33d419a88c
-             fast-forward: no                              
-         multicast-router: no                              
-             igmp-querier: none                            
-              mld-querier: none                            
-        declared-vlan-ids: 1                               
-      registered-vlan-ids: 1                               
+                  state: enabled                 
+    current-mac-address: DC:2C:6E:8C:D2:C3       
+              bridge-id: 0x8000.DC:2C:6E:8C:D2:C3
+            root-bridge: no                      
+         root-bridge-id: 0x1000.08:55:31:A5:9D:49
+         root-path-cost: 2000                    
+              root-port: sfp-sfpplus1            
+             port-count: 4                       
+  designated-port-count: 3                       
+       topology-changes: 7                       
+   last-topology-change: 5h43m12s                
+                max-age: 20s                     
+             hello-time: 2s                      
+          forward-delay: 15s                     
+           fast-forward: no                      
 ```
 
 ## Spanning Tree Protocol
@@ -154,8 +77,8 @@ To monitor the current status of a bridge interface, use the `monitor` command.
 
 RouterOS bridge interfaces are capable of running Spanning Tree Protocol to ensure a loop-free and redundant topology. For small networks with just 2 bridges, STP does not bring many benefits, but for larger networks, properly configured STP is very crucial, leaving STP-related values at default may result in a completely unreachable network in case of even a single bridge failure. To achieve a proper loop-free and redundant topology, it is necessary to properly set bridge priorities, port path costs, and port priorities.
 
-:::danger
-In RouterOS it is possible to set any value for bridge priority between 0 and 65535, the IEEE 802.1W standard states that the bridge priority must be in steps of 4096. This can cause incompatibility issues between devices that do not support such values. To avoid compatibility issues, it is recommended to use only these priorities: 0, 4096, 8192, 12288, 16384, 20480, 24576, 28672, 32768, 36864, 40960, 45056, 49152, 53248, 57344, 61440
+:::warning
+The bridge priority accepts any value between 0 and 65535, but the IEEE 802.1W standard requires it in steps of 4096. When a different value is configured, RouterOS stores it as entered but ignores the 12 lowest bits, so the priority actually advertised is rounded down to the nearest multiple of 4096. For example, `1234` is advertised as `0` and `65535` as `0xF000`. To avoid incompatible or misleading values, use only 0 (`0x0000`), 4096 (`0x1000`), 8192 (`0x2000`) … 61440 (`0xF000`).
 :::
 
 STP has multiple variants; currently, RouterOS supports STP, RSTP, and MSTP. Depending on needs, either one of them can be used; some devices are able to run some of these protocols using hardware offloading; detailed information about which devices support it can be found in the Hardware Offloading section. STP is considered to be outdated and slow; it has been almost entirely replaced in all network topologies by RSTP, which is backward compatible with STP. For network topologies that depend on VLANs, it is recommended to use MSTP since it is a VLAN-aware protocol and gives the ability to do load balancing per VLAN groups. There are a lot of considerations that should be made when designing an STP-enabled network, more detailed case studies can be found in the [Spanning Tree Protocol](./user-guides/spanning-tree-protocol.md) article. In RouterOS, the `protocol-mode` property controls the used STP variant.
@@ -172,7 +95,7 @@ By the IEEE 802.1ad standard, the BPDUs from bridges that comply with IEEE 802.1
 
 There might be certain situations where you want to limit STP functionality on a single port or multiple ports. Below you can find examples for different use cases.
 
-:::danger
+:::warning
 Be careful when changing the default (R/M)STP functionality; make sure you understand the working principles of STP and BPDUs. Misconfigured (R/M)STP can cause unexpected behavior.
 :::
 
@@ -266,31 +189,15 @@ add bridge=bridge1 interface=ether2
 
 Under the bridge settings menu, it is possible to control certain features for all bridge interfaces and monitor global bridge counters.
 
-**Sub-menu:** `/interface/bridge/settings`
-
-| Property | Description |
-| :-- | :-- |
-| **use-ip-firewall** (*yes \| no*; Default: **no**) | Direct bridged traffic to [IP/IPv6 firewall](../firewall-and-quality-of-service/firewall/index.md) (prerouting, forward, and postrouting sections of IP/IPv6 routing, see more details on [Packet Flow](../firewall-and-quality-of-service/packet-flow-in-routeros.md#flow-of-a-bridged-packet) article). Bridged traffic bypasses the IP/IPv6 firewall unless this setting is enabled. Enable it to use IP/IPv6 firewall rules, [Simple Queues](../firewall-and-quality-of-service/queues/simple-queue) or a global [Queue Tree](../firewall-and-quality-of-service/queues/queue-tree) on traffic flowing through bridged ports. **Caution:** Enabling the `use-ip-firewall` feature will turn off bridge [Fast Path](../firewall-and-quality-of-service/packet-flow-in-routeros.md#fast-path), which in turn affects the ability to [fasttrack](../firewall-and-quality-of-service/packet-flow-in-routeros.md#fasttrack) connections going over that bridge. And because this setting introduces additional processing steps (prerouting, forward and postrouting chains), it will increase CPU usage even more when forwarding packets.  **Routed traffic**, including traffic from VLAN interfaces (e.g., `/interface/vlan` created on the bridge), **is already processed by the IP firewall**. In such cases, enabling this setting has no additional effect.  |
-| **use-ip-firewall-for-pppoe** (*yes \| no*; Default: **no**) | Direct bridged un-encrypted PPPoE encapsulated traffic to IP/IPv6 firewall. This property only has an effect when `use-ip-firewall` is set to `yes`. |
-| **use-ip-firewall-for-vlan** (*yes \| no*; Default: **no**) | Direct bridged VLAN tagged traffic to IP/IPv6 firewall. This property only has an effect when `use-ip-firewall` is set to `yes`.  If you need to use the IP/IPv6 firewall and bridge `vlan-filtering` is enabled (which involves VLAN tag handling), then you should also enable `use-ip-firewall-for-vlan=yes`.  When this setting is enabled and packets are routed between VLAN interfaces (e.g., `/interface/vlan`), the `in-interface` in the IP firewall's **prerouting** chain will match the bridge interface instead of the individual VLAN interface. |
-| **allow-fast-path** (*yes \| no*; Default: **yes**) | Whether to enable a bridge Fast Path globally. |
-| **bridge-fast-path-active** (*yes \| no*; Default: *)* | Shows whether a bridge Fast Path is active globally. Fast Path status per bridge interface is not displayed. |
-| **bridge-fast-path-packets** (*integer*; Default: *)* | Shows packet count forwarded by bridge Fast Path. |
-| **bridge-fast-path-bytes** (*integer*; Default: *)* | Shows byte count forwarded by bridge Fast Path. |
-| **bridge-fast-forward-packets** (*integer*; Default: *)* | Shows packet count forwarded by bridge Fast Forward. |
-| **bridge-fast-forward-bytes** (*integer*; Default: *)* | Shows byte count forwarded by bridge Fast Forward. |
-
 :::warning
-In case you want to assign Simple Queues or global Queue Trees to traffic that is being forwarded by a bridge, then you need to enable the `use-ip-firewall` property. Without using this property the bridge traffic will never reach the postrouting chain. Simple Queues and global Queue Trees are working in the postrouting chain. To assign Simple Queues or global Queue Trees for VLAN or PPPoE traffic in a bridge you should enable the appropriate properties as well.
+In case you want to assign Simple Queues or global Queue Trees to traffic that is being forwarded by a bridge, then you need to enable the [`use-ip-firewall`](../cli-reference/interface/bridge/settings.md#use-ip-firewall) property. Without using this property the bridge traffic will never reach the postrouting chain. Simple Queues and global Queue Trees are working in the postrouting chain. To assign Simple Queues or global Queue Trees for VLAN or PPPoE traffic in a bridge you should enable the appropriate properties as well.
 :::
 
 ## Port Settings
 
 ---
 
-The Port submenu is used to add interfaces in a particular bridge.
-
-For all bridge port properties, their defaults and their values, see the [bridge port CLI reference](../cli-reference/interface/bridge/port/).
+The Port submenu is used to add interfaces in a particular bridge with the [`interface`](../cli-reference/interface/bridge/port/#interface), [`bridge`](../cli-reference/interface/bridge/port/#bridge), [`pvid`](../cli-reference/interface/bridge/port/#pvid), [`priority`](../cli-reference/interface/bridge/port/#priority) and [`path-cost`](../cli-reference/interface/bridge/port/#path-cost) settings.
 
 :::info
 RouterOS can handle a maximum of 1024 bridged interfaces per bridge; this limit is fixed and cannot be modified. If you try to add more interfaces as bridge ports, it may lead to unpredictable behavior.
@@ -303,8 +210,9 @@ This example demonstrates how to add Ethernet ports to an existing bridge interf
 First, add each port to the bridge interface:
 
 ```ros
-[admin@MikroTik] /interface/bridge/port/add bridge=bridge1 interface=ether1
-[admin@MikroTik] /interface/bridge/port/add bridge=bridge1 interface=ether2
+/interface bridge port
+add bridge=bridge1 interface=ether1
+add bridge=bridge1 interface=ether2
 ```
 
 Verify the configuration by displaying the bridge port table:
@@ -321,7 +229,7 @@ The output confirms both ports are now bridged together. The **H** flag indicate
 
 ### Interface Lists
 
-Starting with RouterOS v6.41, interface lists can be added as bridge ports and sorted. Interface lists simplify firewall rule configuration by grouping multiple interfaces together. The following example demonstrates how to add an interface list to a bridge:
+Interface lists can be added as bridge ports and sorted. Interface lists simplify firewall rule configuration by grouping multiple interfaces together. The following example demonstrates how to add an interface list to a bridge:
 
 ```ros
 /interface/list
@@ -354,7 +262,7 @@ Flags: X - disabled, I - inactive, D - dynamic, H - hw-offload
 The order in which interface lists appear can be rearranged using the `move` command. The second parameter specifies the position before which the selected interface list should be placed. The following example demonstrates how to sort interface lists:
 
 ```ros
-[admin@MikroTik] > /interface/bridge/port/move 3 0
+/interface bridge port move 3 0
 [admin@MikroTik] > /interface/bridge/port/print
 Flags: X - disabled, I - inactive, D - dynamic, H - hw-offload 
  #     INTERFACE       BRIDGE       HW  PVID PRIORITY  PATH-COST INTERNAL-PATH-COST    HORIZON
@@ -372,9 +280,9 @@ When using the `move` command, the second parameter represents the "before id" p
 
 ### Interface Lists in VLAN Table
 
-Starting from RouterOS version 7.17, you can use interface lists for the `tagged` and `untagged` properties in the bridge VLAN table. This enhancement allows for more flexible VLAN assignment to ports by simply modifying the interface list members, rather than updating each bridge VLAN entry individually.
+Interface lists can be used for the [`tagged`](../cli-reference/interface/bridge/vlan/vlan.md#tagged) and [`untagged`](../cli-reference/interface/bridge/vlan/vlan.md#untagged) properties in the bridge VLAN table. This makes VLAN assignment to ports flexible: modify the interface list members instead of updating each bridge VLAN entry individually.
 
-If different interface lists are specified for the `tagged` and `untagged` settings, and there is overlap between the interface members, the `untagged` list takes priority. You can check the current interface configuration using the `current-tagged` and `current-untagged` properties with the `print` command.
+If different interface lists are specified for the [`tagged`](../cli-reference/interface/bridge/vlan/vlan.md#tagged) and [`untagged`](../cli-reference/interface/bridge/vlan/vlan.md#untagged) settings, and there is overlap between the interface members, the [`untagged`](../cli-reference/interface/bridge/vlan/vlan.md#untagged) list takes priority. You can check the current interface configuration using the [`current-tagged`](../cli-reference/interface/bridge/vlan/vlan.md#current-tagged) and [`current-untagged`](../cli-reference/interface/bridge/vlan/vlan.md#current-untagged) properties with the `print` command.
 
 The following example demonstrates how new interfaces can be added to existing interface lists, automatically updating the bridge port and VLAN table without directly modifying settings in those menus:
 
@@ -459,9 +367,9 @@ Columns: BRIDGE, VLAN-IDS, CURRENT-TAGGED, CURRENT-UNTAGGED
 
 ### Bridge Port Monitoring
 
-To monitor the current status of bridge ports, use the `monitor` command.
+To monitor the current status of bridge ports, use the [`monitor`](../cli-reference/interface/bridge/port/monitor) command.
 
-For all monitored port fields and their meanings, see the [bridge port monitor CLI reference](../cli-reference/interface/bridge/port/monitor).
+The output reports the [`status`](../cli-reference/interface/bridge/port/monitor.md#status), [`role`](../cli-reference/interface/bridge/port/monitor.md#role), [`edge-port`](../cli-reference/interface/bridge/port/monitor.md#edge-port), [`forwarding`](../cli-reference/interface/bridge/port/monitor.md#forwarding), [`actual-path-cost`](../cli-reference/interface/bridge/port/monitor.md#actual-path-cost) and [`topology-changes`](../cli-reference/interface/bridge/port/monitor.md#topology-changes) of the port.
 
 ```ros
 [admin@MikroTik] /interface/bridge/port/monitor [find interface=ether1] 
@@ -499,9 +407,7 @@ For all monitored port fields and their meanings, see the [bridge port monitor C
 
 ---
 
-The hosts table displays MAC addresses that have been learned on a bridge interface. This table also shows various flags that provide additional information about each host entry. Access the hosts table through the `/interface/bridge/host` submenu.
-
-For all host table properties, flags, and their descriptions, see the [bridge host CLI reference](../cli-reference/interface/bridge/host).
+The hosts table displays MAC addresses that have been learned on a bridge interface. Each entry shows the [`mac-address`](../cli-reference/interface/bridge/host.md#mac-address), the [`vid`](../cli-reference/interface/bridge/host.md#vid), the [`on-interface`](../cli-reference/interface/bridge/host.md#on-interface) where it was learned and the [`bridge`](../cli-reference/interface/bridge/host.md#bridge) it belongs to. This table also shows various flags that provide additional information about each host entry. Access the hosts table through the `/interface/bridge/host` submenu.
 
 ### Monitoring
 
@@ -531,7 +437,7 @@ The output shows:
 
 The bridge host table supports static MAC address entries configuration. Static entries are useful in two primary scenarios: directing specific traffic through a designated port, and securing device resources by disabling dynamic MAC learning while relying solely on pre-configured static entries.
 
-For all configurable parameters and their defaults, see the [bridge host CLI reference](../cli-reference/interface/bridge/host).
+The static entry sets the [`mac-address`](../cli-reference/interface/bridge/host.md#mac-address), the [`interface`](../cli-reference/interface/bridge/host.md#interface) it is pinned to and the [`vid`](../cli-reference/interface/bridge/host.md#vid) it applies to.
 
 **Example:** To forward all traffic destined for MAC address **4C:5E:0C:4D:12:43** exclusively through **ether2**, use the following command:
 
@@ -549,15 +455,6 @@ The Multicast Table displays multicast group membership information learned thro
 Note that packets addressed to link-local multicast groups 224.0.0.0/24 and ff02::1 are exceptions to this behavior - these addresses are always flooded to all ports and VLANs without restriction, as they are used for network protocol operations.
 
 To view the current multicast database entries table, use the `print` command in the multicast database submenu.
-
-**Sub-menu:** `/interface/bridge/mdb`
-
-| Property | Description |
-| :-- | :-- |
-| **bridge** (*read-only: name*) | Shows the bridge interface the entry belongs to. |
-| **group** (*read-only:*ipv4 | ipv6 | MAC address*) | Shows a multicast group address. |
-| **on-interface** (*read-only: name*) | Shows the bridge ports which are subscribed to the multicast group. |
-| **vid** (*read-only: integer*) | Shows the VLAN ID for the multicast group, only applies when `vlan-filtering` is enabled. |
 
 ```ros
 [admin@MikroTik] /interface/bridge/mdb/print 
@@ -579,17 +476,7 @@ Columns: GROUP, VID, ON-PORTS, BRIDGE
 
 ### Static entries
 
-Since RouterOS version 7.7, it is possible to create static MDB entries for IPv4 and IPv6 multicast groups.
-
-**Sub-menu:** `/interface/bridge/mdb`
-
-| Property | Description |
-| :-- | :-- |
-| **bridge** (*name*; Default: ) | The bridge interface to which the MDB entry is going to be assigned. |
-| **disabled** (*yes \| no*; Default: **no**) | Disables or enables the static MDB entry. |
-| **group** (*ipv4 \| ipv6 \| MAC address*; Default: ) | The IPv4, IPv6 or MAC multicast address. Static entries for link-local multicast groups 224.0.0.0/24 and ff02::1 cannot be created, as these packets are always flooded on all ports and VLANs. |
-| **interface** (*name*; Default: ) | The list of bridge ports to which the multicast group will be forwarded. |
-| **vid** (*integer: 1..4094*; Default: ) | The VLAN ID on which the MDB entry will be created only applies when `vlan-filtering` is enabled. When VLAN ID is not specified, the entry will work in shared-VLAN mode and dynamically apply to all defined VLAN IDs for particular ports. |
+Static MDB entries can be created for IPv4 and IPv6 multicast groups.
 
 For example, to create a static MDB entry for multicast group 229.10.10.10 on ports ether2 and ether3 on VLAN 10, use the command below:
 
@@ -863,7 +750,7 @@ Columns: INTERFACE, BRIDGE, HW, HORIZON, TRUSTED, TRUSTED-RA, TRUSTED-DHCPV6, FA
 
 Bridge VLAN Filtering enables VLAN-aware Layer 2 forwarding and allows VLAN tag modification within the bridge. This feature makes the bridge operate more like a traditional Ethernet switch and helps resolve Spanning Tree compatibility issues that can occur when VLAN interfaces are bridged. Configuring Bridge VLAN Filtering is highly recommended to comply with STP (IEEE 802.1D) and RSTP (IEEE 802.1W) standards, and it is mandatory to enable MSTP (IEEE 802.1s) support in RouterOS.
 
-The primary VLAN setting is `vlan-filtering`, which globally controls VLAN awareness and VLAN tag processing for the bridge. When `vlan-filtering` is set to `no`, the bridge ignores VLAN tags, operates in shared-VLAN-learning (SVL) mode, and cannot modify VLAN tags of packets. Enabling `vlan-filtering` activates all bridge VLAN-related functionality and switches to independent-VLAN-learning (IVL) mode. In addition to joining ports for Layer 2 forwarding, the bridge itself functions as an interface and therefore has a Port VLAN ID (pvid).
+The primary VLAN setting is [`vlan-filtering`](../cli-reference/interface/bridge/#vlan-filtering), which globally controls VLAN awareness and VLAN tag processing for the bridge. When [`vlan-filtering`](../cli-reference/interface/bridge/#vlan-filtering) is set to `no`, the bridge ignores VLAN tags, operates in shared-VLAN-learning (SVL) mode, and cannot modify VLAN tags of packets. Enabling [`vlan-filtering`](../cli-reference/interface/bridge/#vlan-filtering) activates all bridge VLAN-related functionality and switches to independent-VLAN-learning (IVL) mode. In addition to joining ports for Layer 2 forwarding, the bridge itself functions as an interface and therefore has a Port VLAN ID (pvid).
 
 :::warning
 Currently, MikroTik devices with Marvell Prestera switch and RTL8367, 88E6393X, 88E6191X, 88E6190, MT7621, MT7531, EN7523 and QCA8386 switch chips can use bridge VLAN filtering and hardware offloading simultaneously. Other devices cannot utilize the benefits of a built-in switch chip when bridge VLAN filtering is enabled. These devices should be configured according to the method described in the Basic VLAN switching guide. Using an improper configuration method can cause throughput issues in your network.
@@ -871,28 +758,18 @@ Currently, MikroTik devices with Marvell Prestera switch and RTL8367, 88E6393X, 
 
 ### Bridge VLAN Table
 
-The Bridge VLAN table defines per-VLAN port membership and specifies the VLAN tag action for egress traffic. Ports configured as `tagged` transmit frames with their corresponding VLAN ID, while ports configured as `untagged` remove the VLAN tag before transmitting frames. Bridge ports with `frame-types` set to `admit-all` or `admit-only-untagged-and-priority-tagged` are automatically added as untagged ports for their configured PVID.
-
-**Sub-menu:** `/interface/bridge/vlan`
-
-| Property | Description |
-| :-- | :-- |
-| **bridge** (*name*; Default: **none**) | The bridge interface to which this VLAN entry applies. |
-| **disabled** (*yes* | *no*; Default: **no**) | Enables or disables the VLAN entry. |
-| **tagged** (*interface*; Default: **none**) | Interfaces or [interface list](../cli-reference/interface/list) that transmit frames with a VLAN tag. This setting accepts comma-separated values, for example `tagged=ether1,ether2`. |
-| **untagged** (*interface*; Default: **none**) | Interfaces or [interface list](../cli-reference/interface/list) that transmit frames without a VLAN tag. This setting accepts comma-separated values, for example `untagged=ether3,ether4`. |
-| **vlan-ids** (*integer 1..4094*; Default: **1**) | The VLAN ID or list of VLAN IDs for this port configuration. This setting accepts VLAN ID ranges as well as comma-separated values, for example `vlan-ids=100-115,120,122,128-130`. |
+The Bridge VLAN table defines per-VLAN port membership and specifies the VLAN tag action for egress traffic. Ports configured as [`tagged`](../cli-reference/interface/bridge/vlan/vlan.md#tagged) transmit frames with their corresponding VLAN ID, while ports configured as [`untagged`](../cli-reference/interface/bridge/vlan/vlan.md#untagged) remove the VLAN tag before transmitting frames. Bridge ports with [`frame-types`](../cli-reference/interface/bridge/port/#frame-types) set to `admit-all` or `admit-only-untagged-and-priority-tagged` are automatically added as untagged ports for their configured PVID.
 
 :::danger
-The `vlan-ids` parameter can specify a set or range of VLANs, but this should only be used for tagged ports configurations. When multiple VLANs are specified for access ports configurations, tagged packets may be sent as untagged packets through the wrong access port, regardless of the PVID value.
+The [`vlan-ids`](../cli-reference/interface/bridge/vlan/vlan.md#vlan-ids) parameter can specify a set or range of VLANs, but this should only be used for tagged ports configurations. When multiple VLANs are specified for access ports configurations, tagged packets may be sent as untagged packets through the wrong access port, regardless of the PVID value.
 :::
 
 :::warning
 Ensure all required interfaces are added to the bridge VLAN table when using bridge VLAN filtering.
 
-For routing functions to work properly on the same device through ports using bridge VLAN filtering, you must allow access to the bridge interface (this includes the switch-cpu port when hardware-offloaded VLAN filtering is used). This can be done manually by adding the bridge interface itself to the VLAN table as a tagged port. Since RouterOS v7.16, this is done automatically when adding a VLAN interface to a bridge with VLAN filtering enabled (a dynamic entry with the comment "added by vlan on bridge" appears under the `/interface/bridge/vlan` menu). Additional examples can be found in the inter-VLAN routing and management access sections.
+For routing functions to work properly on the same device through ports using bridge VLAN filtering, you must allow access to the bridge interface (this includes the switch-cpu port when hardware-offloaded VLAN filtering is used). This can be done manually by adding the bridge interface itself to the VLAN table as a tagged port. This is done automatically when a VLAN interface is added to a bridge with VLAN filtering enabled (a dynamic entry with the comment "added by vlan on bridge" appears under the `/interface/bridge/vlan` menu). Additional examples can be found in the inter-VLAN routing and management access sections.
 
-Since RouterOS 7.20, a dynamic tagged entry named "added by switch-cpu" is added when the same VLAN ID spans multiple switch chips or is used on both hardware and software ports.
+A dynamic tagged entry named "added by switch-cpu" is added when the same VLAN ID spans multiple switch chips or is used on both hardware and software ports.
 :::
 
 :::danger
@@ -907,7 +784,7 @@ Improperly configured bridge VLAN filtering can cause security issues. Ensure yo
 
 Each bridge port has multiple VLAN-related settings that control untagged VLAN membership, VLAN tagging and untagging behavior, and packet filtering based on VLAN tag presence.
 
-The VLAN-related port settings `frame-types`, `ingress-filtering`, `pvid` and `tag-stacking` are described in the [bridge port CLI reference](../cli-reference/interface/bridge/port/).
+The VLAN-related port settings [`frame-types`](../cli-reference/interface/bridge/port/#frame-types), [`ingress-filtering`](../cli-reference/interface/bridge/port/#ingress-filtering), [`pvid`](../cli-reference/interface/bridge/port/#pvid) and [`tag-stacking`](../cli-reference/interface/bridge/port/#tag-stacking) are described in the [bridge port CLI reference](../cli-reference/interface/bridge/port/).
 
 ### Bridge host table
 
@@ -929,7 +806,7 @@ This section demonstrates how to configure a basic VLAN setup with one trunk por
 
 #### Step 1: Create the Bridge Interface
 
-Create a bridge interface with `vlan-filtering` disabled. This is important because enabling VLAN filtering immediately restricts traffic, which could lock you out of the device before the configuration is complete. For detailed information on managing access to the device during VLAN configuration, refer to the [Management access configuration](#management-access-configuration) section.
+Create a bridge interface with [`vlan-filtering`](../cli-reference/interface/bridge/#vlan-filtering) disabled. This is important because enabling VLAN filtering immediately restricts traffic, which could lock you out of the device before the configuration is complete. For detailed information on managing access to the device during VLAN configuration, refer to the [Management access configuration](#management-access-configuration) section.
 
 ```ros
 /interface/bridge
@@ -938,7 +815,7 @@ add name=bridge1 vlan-filtering=no
 
 #### Step 2: Add Bridge Ports and Configure PVID
 
-Add the physical interfaces to the bridge and configure the Port VLAN ID (pvid) for access ports. The pvid determines which VLAN untagged traffic is assigned to when entering the bridge. The `frame-types` setting controls what kind of traffic each port accepts: tagged only, untagged only, or both.
+Add the physical interfaces to the bridge and configure the Port VLAN ID (pvid) for access ports. The pvid determines which VLAN untagged traffic is assigned to when entering the bridge. The [`frame-types`](../cli-reference/interface/bridge/port/#frame-types) setting controls what kind of traffic each port accepts: tagged only, untagged only, or both.
 
 ```ros
 /interface/bridge/port
@@ -979,14 +856,14 @@ As an optional security measure, you can set the bridge to reject untagged traff
 
 ![Switch with trunk port ether2 carrying VLAN 200, 300 and 400 tagged, and hybrid ports ether6, ether7 and ether8, each untagged in one VLAN and tagged in the other two](./img/index-04.webp)
 
-Create a bridge with disabled `vlan-filtering` to avoid losing access to the router before VLANs are completely configured. If you need management access to the bridge, see the [Management access configuration](index.md#management-access-configuration) section.
+Create a bridge with disabled [`vlan-filtering`](../cli-reference/interface/bridge/#vlan-filtering) to avoid losing access to the router before VLANs are completely configured. If you need management access to the bridge, see the [Management access configuration](index.md#management-access-configuration) section.
 
 ```ros
 /interface/bridge
 add name=bridge1 vlan-filtering=no
 ```
 
-Add bridge ports and specify `pvid` on hybrid VLAN ports to assign untagged traffic to the intended VLAN.  Use the `frame-types` setting to accept only tagged packets on ether2.
+Add bridge ports and specify `pvid` on hybrid VLAN ports to assign untagged traffic to the intended VLAN.  Use the [`frame-types`](../cli-reference/interface/bridge/port/#frame-types) setting to accept only tagged packets on ether2.
 
 ```ros
 /interface/bridge/port
@@ -996,7 +873,7 @@ add bridge=bridge1 interface=ether7 pvid=300
 add bridge=bridge1 interface=ether8 pvid=400
 ```
 
-Add Bridge VLAN entries and specify tagged ports in them. In this example, egress VLAN tagging is done on ether6, ether7, ether8 ports too, making them into hybrid ports. Bridge ports with `frame-types` set to `admit-all` will be automatically added as untagged ports for the `pvid` VLAN.
+Add Bridge VLAN entries and specify tagged ports in them. In this example, egress VLAN tagging is done on ether6, ether7, ether8 ports too, making them into hybrid ports. Bridge ports with [`frame-types`](../cli-reference/interface/bridge/port/#frame-types) set to `admit-all` will be automatically added as untagged ports for the `pvid` VLAN.
 
 ```ros
 /interface/bridge/vlan 
@@ -1025,14 +902,14 @@ You don't have to add access ports as untagged ports, because they will be added
 
 ![Switch with access ports ether6, ether7 and ether8 untagged in VLAN 200, 300 and 400, and bridge1 tagged in all three VLANs with the addresses 20.0.0.1/24, 30.0.0.1/24 and 40.0.0.1/24](./img/index-05.webp)
 
-Create a bridge with disabled `vlan-filtering` to avoid losing access to the router before VLANs are completely configured.  If you need management access to the bridge, see the [Management access configuration](index.md#management-access-configuration) section.
+Create a bridge with disabled [`vlan-filtering`](../cli-reference/interface/bridge/#vlan-filtering) to avoid losing access to the router before VLANs are completely configured.  If you need management access to the bridge, see the [Management access configuration](index.md#management-access-configuration) section.
 
 ```ros
 /interface/bridge
 add name=bridge1 vlan-filtering=no
 ```
 
-Add bridge ports and specify `pvid` for VLAN access ports to assign their untagged traffic to the intended VLAN. Use the `frame-types` setting to accept only untagged packets.
+Add bridge ports and specify `pvid` for VLAN access ports to assign their untagged traffic to the intended VLAN. Use the [`frame-types`](../cli-reference/interface/bridge/port/#frame-types) setting to accept only untagged packets.
 
 ```ros
 /interface/bridge/port
@@ -1041,7 +918,7 @@ add bridge=bridge1 interface=ether7 pvid=300 frame-types=admit-only-untagged-and
 add bridge=bridge1 interface=ether8 pvid=400 frame-types=admit-only-untagged-and-priority-tagged
 ```
 
-Add Bridge VLAN entries and specify tagged ports in them. In this example **bridge1** interface is the VLAN trunk that will send traffic further to do InterVLAN routing. Bridge ports with `frame-types` set to `admit-only-untagged-and-priority-tagged` will be automatically added as untagged ports for the `pvid` VLAN.
+Add Bridge VLAN entries and specify tagged ports in them. In this example **bridge1** interface is the VLAN trunk that will send traffic further to do InterVLAN routing. Bridge ports with [`frame-types`](../cli-reference/interface/bridge/port/#frame-types) set to `admit-only-untagged-and-priority-tagged` will be automatically added as untagged ports for the `pvid` VLAN.
 
 ```ros
 /interface/bridge/vlan
@@ -1076,7 +953,7 @@ An optional step is to set `frame-types=admit-only-vlan-tagged` on the bridge in
 /interface/bridge/set bridge1 frame-types=admit-only-vlan-tagged
 ```
 
-Since RouterOS v7, it is possible to route traffic using L3 HW offloading on certain devices. See more details on [L3 Hardware Offloading](./l3-hardware-offloading.md).
+Traffic can be routed with L3 HW offloading on certain devices. See more details on [L3 Hardware Offloading](./l3-hardware-offloading.md).
 
 ### Management access configuration
 
@@ -1205,7 +1082,7 @@ If the connection to the router/switch through an IP address is not required, th
 
 ### VLAN Tunneling (QinQ)
 
-Since RouterOS v6.43 the RouterOS bridge is IEEE 802.1ad compliant and it is possible to filter VLAN IDs based on Service VLAN ID (0x88a8) rather than Customer VLAN ID (0x8100). The same principles can be applied as with IEEE 802.1Q VLAN filtering (the same setup examples can be used). Below is a topology for a common **Provider bridge**:
+The RouterOS bridge is IEEE 802.1ad compliant and can filter VLAN IDs based on the Service VLAN ID (0x88a8) rather than the Customer VLAN ID (0x8100). The same principles can be applied as with IEEE 802.1Q VLAN filtering (the same setup examples can be used). Below is a topology for a common **Provider bridge**:
 
 ![SW1 and SW2 connected on ether3 with SVID 200 and SVID 300, R1 and R3 on ether1 in SVID 200, R2 and R4 on ether2 in SVID 300](./img/index-06.webp)
 
@@ -1246,7 +1123,7 @@ Note that if you are using the new EtherType/TPID 0x88a8 (service tag) and you a
 :::
 
 :::danger
-When `ether-type=0x8100` is configured, the bridge checks the outer VLAN tag to see if it is using EtherType `0x8100`. If the bridge receives a packet with an outer tag that has a different EtherType, it will mark the packet as `untagged`. Since RouterOS only checks the outer tag of a packet, it is not possible to filter 802.1Q packets when the 802.1ad protocol is used.
+When `ether-type=0x8100` is configured, the bridge checks the outer VLAN tag to see if it is using EtherType `0x8100`. If the bridge receives a packet with an outer tag that has a different EtherType, it will mark the packet as [`untagged`](../cli-reference/interface/bridge/vlan/vlan.md#untagged). Since RouterOS only checks the outer tag of a packet, it is not possible to filter 802.1Q packets when the 802.1ad protocol is used.
 :::
 
 :::warning
@@ -1259,7 +1136,7 @@ Devices with switch chip Marvell-98DX3257 (e.g. CRS354 series) do not support VL
 
 ### Tag stacking
 
-Since RouterOS v6.43 it is possible to forcefully add a new VLAN tag over any existing VLAN tags. This feature can be used to achieve a CVID stacking setup, where a CVID (0x8100) tag is added before an existing CVID tag. This type of setup is very similar to the Provider bridge setup. To achieve the same setup but with multiple CVID tags (CVID stacking) we can use the same topology:
+A new VLAN tag can be forcefully added over any existing VLAN tags. This feature can be used to achieve a CVID stacking setup, where a CVID (0x8100) tag is added before an existing CVID tag. This type of setup is very similar to the Provider bridge setup. To achieve the same setup but with multiple CVID tags (CVID stacking) we can use the same topology:
 
 ![SW1 and SW2 connected on ether3 with CVID 200 and CVID 300, R1 and R3 on ether1 in CVID 200, R2 and R4 on ether2 in CVID 300](./img/index-07.webp)
 
@@ -1324,13 +1201,7 @@ The point-to-point ports speed up the process of registration (or leaving). Manu
 
 #### Property Reference
 
-**Sub-menu:** `/interface/bridge`
-
-| Property | Description |
-| :-- | :-- |
-| **mvrp** (*yes* \| *no*; Default: **no**) | Enables MVRP for bridge. It ensures that the MAC address 01:80:C2:00:00:21 is trapped and not forwarded. The `vlan-filtering` must be enabled. |
-
-The port menu controls the applicant and registrar settings on a per-port basis. The `mvrp-applicant-state` and `mvrp-registrar-state` properties are described in the [bridge port CLI reference](../cli-reference/interface/bridge/port/), and their monitoring fields in the [bridge port monitor CLI reference](../cli-reference/interface/bridge/port/monitor).
+The port menu controls the applicant and registrar settings on a per-port basis. The [`mvrp-applicant-state`](../cli-reference/interface/bridge/port/#mvrp-applicant-state) and [`mvrp-registrar-state`](../cli-reference/interface/bridge/port/#mvrp-registrar-state) properties are described in the [bridge port CLI reference](../cli-reference/interface/bridge/port/), and their monitoring fields in the [bridge port monitor CLI reference](../cli-reference/interface/bridge/port/monitor).
 
 To monitor the currently declared and registered VLAN IDs, use the `monitor` command.
 
@@ -1353,26 +1224,11 @@ To monitor the currently declared and registered VLAN IDs, use the `monitor` com
   registered-vlan-ids: 1,10,20,30-33
 ```
 
-**Sub-menu:** `/interface/bridge/vlan`
-
 All ports that are members of static VLANs or dynamic untagged VLANs created by the port `pvid` setting are treated as "fixed." This means the registrar disregards all MRP messages and remains registered (IN) for those VLANs.
 
-When a VLAN is neither manually configured nor created by the port `pvid` setting, incoming registrations on a bridge port can dynamically designate that specific port as a tagged VLAN member. The `mvrp-forbidden` feature allows creating a list of ports that are restricted from registering for a specific VLAN ID.
+When a VLAN is neither manually configured nor created by the port `pvid` setting, incoming registrations on a bridge port can dynamically designate that specific port as a tagged VLAN member. The [`mvrp-forbidden`](../cli-reference/interface/bridge/vlan/vlan.md#mvrp-forbidden) feature allows creating a list of ports that are restricted from registering for a specific VLAN ID.
 
-VLANs that are static or dynamic will be declared by the applicants unless this functionality is disabled by the port's `mvrp-applicant-state`, or by the VLAN's `mvrp-forbidden` setting.
-
-| Property | Description |
-| :-- | :-- |
-| **mvrp-forbidden** (*interfaces*; Default: ) | Ports that ignore all MRP messages and remain Not Registered (MT), as well as disable applicant from declaring specific VLAN ID. |
-
-**Sub-menu:** `/interface/bridge/vlan/mvrp`
-
-The MVRP attributes menu can be used to see internal MVRP attribute states, as specified in the IEEE 802.1Q-2011.
-
-| Property | Description |
-| :-- | :-- |
-| **applicant-state** | The Applicant state machine that declares attributes. Its state can be VO, VP, VN, AN, AA, QA, LA, AO, QO, AP, QP, or LO. Each state consists of two letters.  The first letter indicates the state: V—Very anxious;A—Anxious;Q—Quiet;L—Leaving. The second letter indicates the membership state: A - Active member;P - Passive member;O - Observer;N - New. For example, VP indicates "Very anxious, Passive member." |
-| **registrar-state** | The Registrar state machine that records the registration state of attributes declared by other participants. Its state can be IN, LV, or MT: IN—Registered;LV—Previously registered, but now being timed out;MT—Not registered. |
+VLANs that are static or dynamic will be declared by the applicants unless this functionality is disabled by the port's `mvrp-applicant-state`, or by the VLAN's [`mvrp-forbidden`](../cli-reference/interface/bridge/vlan/vlan.md#mvrp-forbidden) setting.
 
 ```ros
 [admin@Mikrotik] /interface/bridge/vlan/mvrp/print where vlan-id=10
@@ -1429,7 +1285,7 @@ It is possible to check how many packets were processed by Fast Forward:
 If packets are processed by Fast Path, then Fast Forward is not active. Packet count can be used as an indicator of whether Fast Forward is active or not.
 :::
 
-Since RouterOS 6.44 it is possible to monitor Fast Forward status, for example:
+Fast Forward status can be monitored, for example:
 
 ```ros
 [admin@MikroTik] /interface/bridge/monitor bridge1 
@@ -1460,7 +1316,7 @@ The bridge supports IGMP/MLD snooping. It controls multicast streams and prevent
 
 DHCP Snooping and DHCP Option 82 are supported by bridge. The DHCP Snooping is a Layer2 security feature that prevents unauthorized DHCP servers from providing malicious information to users. In RouterOS, you can specify which bridge ports are trusted (where a known DHCP server resides and DHCP messages should be forwarded) and which are untrusted (usually used for access ports, received DHCP server messages will be dropped). The DHCP Option 82 is additional information (Agent Circuit ID and Agent Remote ID) provided by DHCP Snooping enabled devices that allows identifying the device itself and DHCP clients.
 
-By default, DHCP snooping applies to all VLANs of the bridge. When `vlan-filtering` is enabled, the `dhcp-snooping-vlan-ids` property limits it to the listed VLAN IDs. DHCP messages in other VLANs are forwarded without snooping, including DHCP server messages received on untrusted ports.
+By default, DHCP snooping applies to all VLANs of the bridge. When [`vlan-filtering`](../cli-reference/interface/bridge/#vlan-filtering) is enabled, the `dhcp-snooping-vlan-ids` property limits it to the listed VLAN IDs. DHCP messages in other VLANs are forwarded without snooping, including DHCP server messages received on untrusted ports.
 
 ![DHCP snooping: SW1 and SW2 add option 82 and forward the DHCP Offer from the server on trusted ports, SW2 drops the Offer of a rogue DHCP server on untrusted ether3](./img/index-09.webp)
 
@@ -1698,68 +1554,6 @@ There are two bridge firewall tables:
 
 You can put packet marks in the bridge firewall (filter and NAT), which are the same as the packet marks in the IP firewall configured by `'/ip/firewall/mangle'`. In this way, packet marks put by the bridge firewall can be used in the 'IP firewall', and vice versa.
 
-General bridge firewall properties are described in this section. Some parameters that differ between nat and filter rules are described in further sections.
-
-**Sub-menu:** `/interface/bridge/filter, /interface/bridge/nat`
-
-| Property | Description |
-| :-- | :-- |
-| **802.3-sap** (*integer*; Default: ) | DSAP (Destination Service Access Point) and SSAP (Source Service Access Point) are 2 one-byte fields, which identify the network protocol entities which use the link-layer service. These bytes are always equal. Two hexadecimal digits may be specified here to match an SAP byte. |
-| **802.3-type** (*integer*; Default: ) | Ethernet protocol type, placed after the IEEE 802.2 frame header. Works only if 802.3-sap is 0xAA (SNAP - Sub-Network Attachment Point header). For example, AppleTalk can be indicated by the SAP code of 0xAA followed by a SNAP type code of 0x809B. |
-| **action** (*accept \| drop \| jump \| log \| mark-packet \| passthrough \| return \| set-priority*; Default: ) | Action to take if the packet is matched by the rule:accept - accept the packet. The packet is not passed to the next firewall ruledrop - silently drop the packetjump - jump to the user-defined chain specified by the value of <code>jump-target</code> parameterlog - add a message to the system log containing the following data: in-interface, out-interface, src-mac, protocol, src-ip:port-&gt;dst-ip:port and length of the packet. After the packet is matched it is passed to the next rule in the list, similar as <code>passthrough</code>mark-packet - place a mark specified by the new-packet-mark parameter on a packet that matches the rulepassthrough - if the packet is matched by the rule, increase counter and go to next rule (useful for statistics)return - passes control back to the chain from where the jump took placeset-priority - set priority specified by the new-priority parameter on the packets sent out through a link that is capable of transporting priority (VLAN or WMM-enabled wireless interface). Read more |
-| **arp-dst-address** (*IP address*; Default: ) | ARP destination IP address. |
-| **arp-dst-mac-address** (*MAC address*; Default: ) | ARP destination MAC address. |
-| **arp-gratuitous** (*yes \| no*; Default: ) | Matches ARP gratuitous packets. |
-| **arp-hardware-type** (*integer*; Default: **1**) | ARP hardware type. This is normally Ethernet (Type 1). |
-| **arp-opcode** (*arp-nak \| drarp-error \| drarp-reply \| drarp-request \| inarp-reply \| inarp-request \| reply \| reply-reverse \| request \| request-reverse*; Default: ) | ARP opcode (packet type)arp-nak - negative ARP reply (rarely used, mostly in ATM networks)drarp-error - Dynamic RARP error code, saying that an IP address for the given MAC address can not be allocateddrarp-reply - Dynamic RARP reply, with a temporary IP address assignment for a hostdrarp-request - Dynamic RARP request to assign a temporary IP address for the given MAC addressinarp-reply - InverseARP Replyinarp-request - InverseARP Requestreply - standard ARP reply with a MAC addressreply-reverse - reverse ARP (RARP) reply with an IP address assignedrequest - standard ARP request to a known IP address to find out unknown MAC addressrequest-reverse - reverse ARP (RARP) request to a known MAC address to find out the unknown IP address (intended to be used by hosts to find out their own IP address, similarly to DHCP service) |
-| **arp-packet-type** (*integer 0..65535 \| hex 0x0000-0xffff*; Default: ) | ARP Packet Type. |
-| **arp-src-address** (*IP address*; Default: ) | ARP source IP address. |
-| **arp-src-mac-address** (*MAC addres*; Default: ) | ARP source MAC address. |
-| **chain** (*text*; Default: ) | Bridge firewall chain, which the filter is functioning in (either a built-in one, or a user-defined one). |
-| **dst-address** (*IP address*; Default: ) | Destination IP address (only if MAC protocol is set to IP). |
-| **dst-address6** (*IPv6 address*; Default: ) | Destination IPv6 address (only if MAC protocol is set to IPv6). |
-| **dst-mac-address** (*MAC address*; Default: ) | Destination MAC address. |
-| **dst-port** (*integer 0..65535*; Default: ) | Destination port number or range (only for TCP or UDP protocols). |
-| **in-bridge** (*name*; Default: ) | Bridge interface through which the packet is coming in. |
-| **in-bridge-list** (*name*; Default: ) | Set of bridge interfaces defined in interface list. Works the same as `in-bridge`. |
-| **in-interface** (*name*; Default: ) | Physical interface (i.e., bridge port) through which the packet is coming in. |
-| **in-interface-list** (*name*; Default: ) | Set of interfaces defined in interface list. Works the same as `in-interface`. |
-| **ingress-priority** (*integer 0..63*; Default: ) | Matches the priority of an ingress packet. Priority may be derived from VLAN, WMM, DSCP or MPLS EXP bit. [read more](./user-guides/wmm-and-vlan-priority.md) |
-| **ip-protocol** (*dccp \| ddp \| egp \| encap \| etherip \| ggp \| gre \| hmp \| icmp \| icmpv6 \| idpr-cmtp \| igmp \| ipencap \| ipip \| ipsec-ah \| ipsec-esp \| ipv6 \| ipv6-frag \| ipv6-nonxt \| ipv6-opts \| ipv6-route \| iso-tp4 \| l2tp \| ospf \| pim \| pup \| rdp \| rspf \| rsvp \| sctp \| st \| tcp \| udp \| udp-lite \| vmtp \| vrrp \| xns-idp \| xtp*; Default: ) | IP protocol (only if MAC protocol is set to IPv4)dccp - Datagram Congestion Control Protocolddp - Datagram Delivery Protocolegp - Exterior Gateway Protocolencap - Encapsulation Headeretherip - Ethernet-within-IP Encapsulationggp - Gateway-to-Gateway Protocolgre - Generic Routing Encapsulationhmp - Host Monitoring Protocolicmp - IPv4 Internet Control Message Protocolicmpv6 - IPv6 Internet Control Message Protocolidpr-cmtp - Inter-Domain Policy Routing Control Message Transport Protocoligmp - Internet Group Management Protocolipencap - IP in IP (encapsulation)ipip - IP-within-IP Encapsulation Protocolipsec-ah - IPsec Authentication Headeripsec-esp - IPsec Encapsulating Security Payloadipv6 - Internet Protocol version 6ipv6-frag - Fragment Header for IPv6ipv6-nonxt - No Next Header for IPv6ipv6-opts - Destination Options for IPv6ipv6-route - Routing Header for IPv6iso-tp4 - ISO Transport Protocol Class 4l2tp - Layer Two Tunneling Protocolospf - Open Shortest Path Firstpim - Protocol Independent Multicastpup - PARC Universal Packetrdp - Reliable Data Protocolrspf - Radio Shortest Path Firstrsvp - Reservation Protocolsctp - Stream Control Transmission Protocolst - Internet Stream Protocoltcp - Transmission Control Protocoludp - User Datagram Protocoludp-lite - Lightweight User Datagram Protocolvmtp - Versatile Message Transaction Protocolvrrp - Virtual Router Redundancy Protocolxns-idp - Xerox Network Systems Internet Datagram Protocolxtp - Xpress Transport Protocol |
-| **jump-target** (*name*; Default: ) | If `action=jump` specified, then specifies the user-defined firewall chain to process the packet. |
-| **limit** (*integer/time,integer*; Default: ) | Matches packets up to a limited rate. A rule using this matcher will match until this limit is reached. count - maximum average packet rate, measured in packets per second (pps), unless followed by Time optiontime - specifies the time interval over which the packet rate is measuredburst - number of packets to match in a burst |
-| **log**(*yes \| no; Default:***no**) | Add a message to the system log containing the following data: in-interface, out-interface, src-mac, dst-mac, eth-protocol, ip-protocol, src-ip:port->dst-ip:port, and length of the packet. |
-| **log-prefix** (*text*; Default: ) | Defines the prefix to be printed before the logging information. |
-| **mac-protocol** (*802.2 \| arp \| capsman \| dot1x \| homeplug-av \| ip \| ipv6 \| ipx \| lacp \| length \| lldp \| loop-protect \| macsec \| mpls-multicast \| mpls-unicast \| mvrp \| packing-compr \| packing-simple \| pppoe \| pppoe-discovery \| rarp \| romon \| service-vlan \| vlan \| integer 0..65535 \| hex 0x0000-0xffff*; Default: ) | Ethernet payload type (MAC-level protocol). To match protocol type for VLAN encapsulated frames (0x8100 or 0x88a8), a vlan-encap property should be used.802.2 - 802.2 Frames (0x0004)arp - Address Resolution Protocol (0x0806)homeplug-av - HomePlug AV MME (0x88E1)ip - Internet Protocol version 4 (0x0800)ipv6 - Internet Protocol Version 6 (0x86DD)ipx - Internetwork Packet Exchange (0x8137)length - Packets with length field (0x0000-0x05DC)lldp - Link Layer Discovery Protocol (0x88CC)loop-protect - Loop Protect Protocol (0x9003)mpls-multicast - MPLS multicast (0x8848)mpls-unicast - MPLS unicast (0x8847)mvrp - Multiple VLAN Registration protocol (0x88F5)packing-compr - Encapsulated packets with compressed IP packing (0x9001)packing-simple - Encapsulated packets with simple IP packing (0x9000)pppoe - PPPoE Session Stage (0x8864)pppoe-discovery - PPPoE Discovery Stage (0x8863)rarp - Reverse Address Resolution Protocol (0x8035)service-vlan - Provider Bridging (IEEE 802.1ad) &amp; Shortest Path Bridging IEEE 802.1aq (0x88A8)vlan - VLAN-tagged frame (IEEE 802.1Q) and Shortest Path Bridging IEEE 802.1aq with NNI compatibility (0x8100) |
-| **new-packet-mark** (*string*; Default: ) | Sets a new packet-mark value. |
-| **new-priority** (*integer \| from-ingress*; Default: ) | Sets a new priority for a packet. This can be the VLAN, WMM or MPLS EXP priority [Read more](./user-guides/wmm-and-vlan-priority.md). This property can also be used to set an internal priori |
-| **out-bridge** (*name*; Default: ) | Outgoing bridge interface. |
-| **out-bridge-list** (*name*; Default: ) | Set of bridge interfaces defined in interface list. Works the same as `out-bridge`. |
-| **out-interface** (*name*; Default: ) | Interface that the packet is leaving the bridge through. |
-| **out-interface-list** (*name*; Default: ) | Set of interfaces defined in [interface list](../getting-started/configuration-management/list-of-menus-with-sensitive-parameters.md). Works the same as `out-interface`. |
-| **packet-mark** (*name*; Default: ) | Match packets with a certain packet mark. |
-| **packet-type** (*broadcast \| host \| multicast \| other-host*; Default: ) | MAC frame type:broadcast - broadcast MAC packethost - packet is destined to the bridge itselfmulticast - multicast MAC packetother-host - packet is destined to some other unicast address, not to the bridge itself |
-| **src-address** (*IP address*; Default: ) | Source IP address (only if MAC protocol is set to IPv4). |
-| **src-address6** (*IPv6 address*; Default: ) | Source IPv6 address (only if MAC protocol is set to IPv6). |
-| **src-mac-address** (*MAC address*; Default: ) | Source MAC address. |
-| **src-port** (*integer 0..65535*; Default: ) | Source port number or range (only for TCP or UDP protocols). |
-| **stp-flags** (*topology-change \| topology-change-ack*; Default: ) | The BPDU (Bridge Protocol Data Unit) flags. Bridges exchange configuration messages named BPDU periodically for preventing loopstopology-change - topology change flag is set when a bridge detects port state change, to force all other bridges to drop their host tables and recalculate network topologytopology-change-ack - topology change acknowledgment flag is sent in replies to the notification packets |
-| **stp-forward-delay** (*integer 0..65535*; Default: ) | Forward delay timer. |
-| **stp-hello-time** (*integer 0..65535*; Default: ) | STP hello packets time. |
-| **stp-max-age** (*integer 0..65535*; Default: ) | Maximal STP message age. |
-| **stp-msg-age** (*integer 0..65535*; Default: ) | STP message age. |
-| **stp-port** (*integer 0..65535*; Default: ) | STP port identifier. |
-| **stp-root-address** (*MAC address*; Default: ) | Root bridge MAC address. |
-| **stp-root-cost** (*integer 0..65535*; Default: ) | Root bridge cost. |
-| **stp-root-priority** (*integer 0..65535*; Default: ) | Root bridge priority. |
-| **stp-sender-address** (*MAC address*; Default: ) | STP message sender MAC address. |
-| **stp-sender-priority** (*integer 0..65535*; Default: ) | STP sender priority. |
-| **stp-type** (*config \| tcn*; Default: ) | The BPDU type:config - configuration BPDUtcn - topology change notification |
-| **tls-host** (*string*; Default: ) | Allows matching https traffic based on TLS SNI hostname. Accepts [GLOB syntax](https://en.wikipedia.org/wiki/Glob_(programming)) for wildcard matching. Note that the matcher will not be able to match the hostname if the TLS handshake frame is fragmented into multiple TCP segments (packets). |
-| **vlan-encap** (*802.2 \| arp \| ip \| ipv6 \| ipx \| length \| mpls-multicast \| mpls-unicast \| pppoe \| pppoe-discovery \| rarp \| vlan \| integer 0..65535 \| hex 0x0000-0xffff*; Default: ) | Matches the MAC protocol type encapsulated in the VLAN frame. |
-| **vlan-id** (*integer 0..4095*; Default: ) | Matches the VLAN identifier field. |
-| **vlan-priority** (*integer 0..7*; Default: ) | Matches the VLAN priority (priority code point) |
-
 Footnotes:
 
 - STP matchers are only valid if the destination MAC address is `01:80:C2:00:00:00/FF:FF:FF:FF:FF:FF` (Bridge Group address), also STP should be enabled.
@@ -1776,24 +1570,9 @@ Footnotes:
 
 This section describes specific bridge filter options.
 
-**Sub-menu:** `/interface/bridge/filter`
-
-| Property | Description |
-| :-- | :-- |
-| **action** (*accept \| drop \| jump \| log \| mark-packet \| passthrough \| return \| set-priority*; Default: **accept**) | Action to take if the packet is matched by the rule:accept - accept the packet. No action, i.e., the packet is passed through without undertaking any action, and no more rules are processed in the relevant list/chaindrop - silently drop the packet (without sending the ICMP reject message)jump - jump to the chain specified by the value of the jump-target argumentlog - add a message to the system log containing the following data: in-interface, out-interface, src-mac, dst-mac, eth-proto, protocol, src-ip:port-&gt;dst-ip:port and length of the packet. After the packet is matched it is passed to the next rule in the list, similar to passthroughmark - mark the packet to use the mark laterpassthrough - ignore this rule and go on to the next one. Acts the same way as a disabled rule, except for the ability to count packetsreturn - return to the previous chain, from where the jump took placeset-priority - set priority specified by the new-priority parameter on the packets sent out through a link that is capable of transporting priority (VLAN or WMM-enabled wireless interface). Read more |
-
 ### Bridge NAT
 
 This section describes specific bridge NAT options.
-
-**Sub-menu:** `/interface/bridge/nat`
-
-| Property | Description |
-| :-- | :-- |
-| **action** (*accept \| drop \| jump \| mark-packet \| redirect \| set-priority \| arp-reply \| dst-nat \| log \| passthrough \| return \| src-nat*; Default: **accept**) | Action to take if the packet is matched by the rule:accept - accept the packet. No action, i.e., the packet is passed through without undertaking any action, and no more rules are processed in the relevant list/chainarp-reply - send a reply to an ARP request (any other packets will be ignored by this rule) with the specified MAC address (only valid in dstnat chain)drop - silently drop the packet (without sending the ICMP reject message)dst-nat - change the destination MAC address of a packet (only valid in dstnat chain)jump - jump to the chain specified by the value of the jump-target argumentlog - log the packetmark - mark the packet to use the mark laterpassthrough - ignore this rule and go on to the next one. Acts the same way as a disabled rule, except for the ability to count packetsredirect - redirect the packet to the bridge itself (only valid in dstnat chain)return - return to the previous chain, from where the jump took placeset-priority - set the priority specified by the new-priority parameter on the packets sent out through a link that is capable of transporting priority (VLAN or WMM-enabled wireless interface). Read moresrc-nat - change the source MAC address of a packet (only valid in srcnat chain) |
-| **to-arp-reply-mac-address** (*MAC address*; Default: ) | Source MAC address to put in the Ethernet frame and the ARP payload, when `action=arp-reply` is selected |
-| **to-dst-mac-address** (*MAC address*; Default: ) | Destination MAC address to put in Ethernet frames, when `action=dst-nat` is selected |
-| **to-src-mac-address** (*MAC address*; Default: ) | Source MAC address to put in Ethernet frames, when `action=src-nat` is selected |
 
 ## See also
 

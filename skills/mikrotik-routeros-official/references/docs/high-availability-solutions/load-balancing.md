@@ -16,8 +16,9 @@ There are two kinds of balancing:
 |  Firewall Mangle | Nth | **Yes** | **Yes** |
 |  | PCC (Per Connection Classifier) | **Yes** | No |
 |  | Other matchers | **Yes** | **Yes** |
-| ECMP (Equal Cost Multi-Path) |  | **Yes** | **No** |
-| Bonding |  | No | **Yes** |
+| ECMP (Equal Cost Multi-Path) |  | **Yes** | No |
+| Bonding | balance-rr | **Yes** | **Yes** |
+|  | Other modes | **Yes** | No |
 | OSPF |  | **Yes** | No |
 | BGP |  | **Yes** | No |
 
@@ -26,6 +27,7 @@ There are two kinds of balancing:
 | Use the second internet link only when the first fails | [Failover (WAN Backup)](failover-wan-backup) |
 | Use two internet links at the same time | [Per connection classifier](per-connection-classifier) |
 | Join several links between two of your own devices | [Bonding](../bonding) |
+| Check how a recursive route picks its next hop | [Routing decision](../../user-guides/routing-and-networking-protocols/routing-decision) |
 | Balance over equal routes of a routing protocol | [OSPF](../../user-guides/routing-and-networking-protocols/unicast/ospf/) |
 | Mark packets and connections for your own balancing rules | [Mangle](../../firewall-and-quality-of-service/firewall/mangle) |
 

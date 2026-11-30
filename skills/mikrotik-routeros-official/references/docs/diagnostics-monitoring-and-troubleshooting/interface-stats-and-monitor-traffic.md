@@ -49,10 +49,12 @@ Flags: X - DISABLED; R - RUNNING; S - SLAVE
          rx-bits-per-second: 26.4kbps
    fp-rx-packets-per-second:       26
       fp-rx-bits-per-second: 25.6kbps
+        rx-drops-per-second:        0
       tx-packets-per-second:        2
          tx-bits-per-second: 12.7kbps
    fp-tx-packets-per-second:        0
       fp-tx-bits-per-second:     0bps
+        tx-drops-per-second:        0
   tx-queue-drops-per-second:        0
 ```
 
@@ -71,7 +73,7 @@ The [`/tool/traffic-monitor`](../cli-reference/tool/traffic-monitor) menu runs a
 ```
 
 :::warning
-The `/tool/traffic-monitor` menu runs scripts with the `ftp`, `reboot`, `read`, `write`, and `test` policies. See [script permissions](../developer-guides/scripting/#script-permissions) for more information.
+The `/tool/traffic-monitor` menu runs scripts with the `ftp`, `reboot`, `read`, `write`, `test`, and `romon` policies. See [script permissions](../developer-guides/scripting/#script-permissions) for more information.
 :::
 
 ## Technical details

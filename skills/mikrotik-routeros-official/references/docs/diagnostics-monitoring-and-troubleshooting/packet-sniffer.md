@@ -129,10 +129,10 @@ For all settings, see [`/tool/sniffer`](../cli-reference/tool/sniffer/) in the C
 - While the sniffer runs, the router turns off IPv4 [fast path](../firewall-and-quality-of-service/packet-flow-in-routeros#fast-path), and with it FastTrack, so forwarded traffic takes more CPU.
 - Packets that a bridge forwards in hardware (hardware offloading) never reach the router's CPU and are not captured; flooded packets, such as broadcast, multicast and unknown unicast, can be.
 - Unicast traffic between wireless clients with client-to-client forwarding does not pass the sniffer.
-- Packets of the [traffic generator](traffic-generator) are not visible on the same interface unless its `fast-path` parameter is set.
+- Packets of the [traffic generator](traffic-generator) do not reach the sniffer: the generator sends them below the point where the sniffer captures, so they do not appear even on the interface they leave.
 
 ## Technical details
 
 - The packet list shows the time in seconds since the start of the capture, with microseconds.
-- `save` and `file-name` write pcapng files from RouterOS 7.20; earlier versions wrote pcap. The traffic generator's `inject-pcap` reads pcapng files from RouterOS 7.21.
+- `save` and `file-name` write pcapng files; earlier releases wrote pcap. The traffic generator's `inject-pcap` reads both pcap and pcapng files.
 - The TZSP stream uses TZSP version 1 with Ethernet encapsulation and carries each captured frame complete.

@@ -26,15 +26,16 @@ This Quick Guide covers models: RB4011iGS+5HacQ2HnD-IN
 **First steps:**
 
 - Ensure your Internet Service Provider (ISP) allows hardware changes and automatically assigns an IP address;
+- Please attach antennas to the device, before connecting to the power source;
 - Connect the ISP cable to the Ethernet1 port;
 - Connect the device to the power source;
 - Connect to the device through any of the ports, excluding Ethernet1, or the wireless network "MikroTik-..." (ensure to check the wireless passwords on the sticker);
-- Establish a connection using a mobile application. Alternatively, use Webfig in a web browser or the "WinBox" configuration tool at [https://mt.lv/winbox](https://mt.lv/winbox);
-- Start configuration within the chosen tool, using the default IP address 192.168.88.1. If the IP address is unavailable, use Winbox and choose the "Neighbors" tab to find the device;
-- Proceed to connect using the MAC address. The username is "admin," and there is no password (or, for some models, check user and wireless passwords on the sticker);
+- Establish a connection using a mobile application. Alternatively, use WebFig in a web browser or the "WinBox" configuration tool at [https://mt.lv/winbox](https://mt.lv/winbox); **multiple configuration methods are available to ensure accessibility;**
+- Start configuration within the chosen tool, using the default IP address 192.168.88.1. If the IP address is unavailable, use WinBox and choose the "Neighbors" tab to find the device;
+- Proceed to connect using the MAC address. The username is "admin" and there is no password (or, for some models, check user and wireless passwords on the sticker);
 - Click the "Check for updates" button and update RouterOS to the latest version;
-- For a manual update of the device, visit the products page at [https://mikrotik.com/products](https://mikrotik.com/products) to find your product. The required packages are accessible under the "Support&Downloads" menu;
-- Upload downloaded packages to the WebFig or Winbox "Files" menu and reboot the device;
+- For a manual update of the device, visit mikrotik.com, select your model, and locate the required packages in the "Downloads" section;
+- Upload downloaded packages to the WebFig or WinBox "Files" menu and reboot the device;
 - By upgrading your RouterOS software to the latest version, you can ensure optimal performance, stability, and security updates;
 - In the "QuickSet" menu set up the following: Choose your country, to apply country regulation settings;
 - Set up your wireless network password in the left field;
@@ -61,6 +62,8 @@ Manufacturer: Mikrotikls SIA,Unijas 2,Riga, Latvia, LV1039.
 Крайните потребители са отговорни да спазват местните разпоредби, включително работа в рамките на законни честотни канали, изходна мощност, изисквания за окабеляване и изисквания за динамичен избор на честота (DFS). Всички радиоустройства MikroTik трябва да бъдат инсталирани съгласно инструкциите.
 :::
 
+Това кратко ръководство обхваща модели: RB4011iGS+5HacQ2HnD-IN.
+
 *Това е устройство за безжична мрежа. Можете да намерите името на модела на продукта на етикета на регистъра (ID).*
 *Моля, посетете страницата с ръководството за потребителя на [https://mt.lv/um-bg](https://mt.lv/um-bg) за пълното актуализирано ръководство за употреба. Или сканирайте QR кода с мобилния си телефон.*
 *Най-важните технически спецификации за този продукт могат да бъдат намерени на последната страница на това Кратко ръководство.*
@@ -73,15 +76,16 @@ Manufacturer: Mikrotikls SIA,Unijas 2,Riga, Latvia, LV1039.
 **Първи стъпки:**
 
 - Уверете се, че доставчикът на интернет услуги позволява промяна на хардуера и автоматично присвоява IP адрес;
+- Моля, прикрепете антени към устройството, преди да го свържете към източника на захранване;
 - Свържете кабела на доставчика към порт Ethernet1;
 - Свържете устройството към източника на захранване;
 - Свържете се с устройството чрез някой от портовете, с изключение на Ethernet1, или безжичната мрежа "MikroTik-..." (проверете паролите за безжична връзка на стикера);
-- Установете връзка чрез мобилно приложение. Алтернативно, използвайте Webfig в уеб браузър или инструмента за конфигуриране "WinBox" на [https://mt.lv/winbox](https://mt.lv/winbox);
-- Начнете конфигурацията с избран инструмент, използвайки стандартния IP адрес 192.168.88.1. Ако IP адресът не е достъпен, използвайте Winbox и изберете раздела "Neighbors", за да намерите устройството;
+- Установете връзка чрез мобилно приложение. Алтернативно, използвайте WebFig в уеб браузър или инструмента за конфигуриране "WinBox" на [https://mt.lv/winbox](https://mt.lv/winbox); **налични са множество методи за конфигуриране, за да се осигури достъпност;**
+- Начнете конфигурацията с избран инструмент, използвайки стандартния IP адрес 192.168.88.1. Ако IP адресът не е достъпен, използвайте WinBox и изберете раздела "Neighbors", за да намерите устройството;
 - Продължете да се свързвате чрез MAC адреса. Потребителското име е "admin", и няма парола (или, за някои модели, проверете потребителските и безжичните пароли на стикера);
 - Натиснете бутона "Check for updates" и актуализирайте RouterOS до последната версия;
-- За ръчно актуализиране, посетете страницата с продукти на [https://mikrotik.com/products](https://mikrotik.com/products), за да намерите вашия продукт. Необходимите пакети са достъпни в менюто "Support&Downloads";
-- Качете изтеглените пакети в менюто "Files" на WebFig или Winbox и рестартирайте устройството;
+- За ръчно обновяване на устройството посетете mikrotik.com, изберете модела си и намерете необходимите пакети в секцията "Downloads";
+- Качете изтеглените пакети в менюто "Files" на WebFig или WinBox и рестартирайте устройството;
 - Чрез актуализиране на софтуера на вашия RouterOS до последната версия, можете да гарантирате оптимална производителност, стабилност и актуализации за сигурност;
 - В менюто "QuickSet" настройте следното: Изберете вашата държава, за да приложите настройките за страната;
 - Настройте паролата на вашата безжична мрежа в лявото поле;
@@ -106,8 +110,9 @@ Manufacturer: Mikrotikls SIA,Unijas 2,Riga, Latvia, LV1039.
 :::warning
 Aby bylo zajištěno dodržování předpisů místních úřadů, musí být toto zařízení upgradováno na RouterOS v7.10 nebo na nejnovější stabilní verzi!
 Je na koncových uživatelích, aby dodržovali místní předpisy, včetně provozu v rámci legálních frekvenčních kanálů, výstupního výkonu, požadavků na kabeláž a požadavků na dynamický výběr frekvence (DFS). Všechna rádiová zařízení MikroTik musí být nainstalována podle pokynů.
-Tento Stručný průvodce se vztahuje na modely: RB4011iGS+5HacQ2HnD-IN
 :::
+
+Tento Stručný průvodce se vztahuje na modely: RB4011iGS+5HacQ2HnD-IN
 
 *Toto je bezdrátové síťové zařízení. Název modelu produktu najdete na štítku případu (ID).*
 *Úplnou aktuální uživatelskou příručku naleznete na stránce uživatelské příručky na adrese [https://mt.lv/um-cs](https://mt.lv/um-cs). Nebo naskenujte QR kód pomocí mobilního telefonu.*
@@ -121,15 +126,16 @@ Tento Stručný průvodce se vztahuje na modely: RB4011iGS+5HacQ2HnD-IN
 **První kroky:**
 
 - Ujistěte se, že váš poskytovatel internetových služeb umožňuje změnu hardwaru a automaticky přiřazuje IP adresu;
+- Před připojením ke zdroji napájení připojte k zařízení antény;
 - Připojte kabel od poskytovatele k portu Ethernet1;
 - Připojte zařízení k zdroji napájení;
 - Připojte se k zařízení prostřednictvím kteréhokoli portu kromě Ethernet1 nebo bezdrátové sítě "MikroTik-..." (zkontrolujte hesla k bezdrátové síti na štítku);
-- Vytvořte spojení pomocí mobilní aplikace. Alternativně můžete použít Webfig v webovém prohlížeči nebo nástroj pro konfiguraci "WinBox" na [https://mt.lv/winbox](https://mt.lv/winbox);
-- Zahajte konfiguraci ve zvoleném nástroji s výchozí IP adresou 192.168.88.1. Pokud není IP adresa k dispozici, použijte Winbox a vyberte kartu "Neighbors", abyste zařízení našli;
+- Vytvořte spojení pomocí mobilní aplikace. Alternativně můžete použít WebFig v webovém prohlížeči nebo nástroj pro konfiguraci "WinBox" na [https://mt.lv/winbox](https://mt.lv/winbox); **je k dispozici více konfiguračních metod k zajištění přístupnosti;**
+- Zahajte konfiguraci ve zvoleném nástroji s výchozí IP adresou 192.168.88.1. Pokud není IP adresa k dispozici, použijte WinBox a vyberte kartu "Neighbors", abyste zařízení našli;
 - Pokračujte v připojení pomocí MAC adresy. Uživatelské jméno je "admin", a není žádné heslo (nebo, pro některé modely, zkontrolujte uživatelská a bezdrátová hesla na štítku);
 - Klikněte na tlačítko "Check for updates" a aktualizujte RouterOS na nejnovější verzi;
-- Pro ruční aktualizaci zařízení navštivte stránku s produkty na [https://mikrotik.com/products](https://mikrotik.com/products), abyste našli svůj produkt. Požadované balíčky jsou dostupné v nabídce "Support&Downloads";
-- Nahrajte stažené balíčky do nabídky "Files" na WebFig nebo Winbox a restartujte zařízení;
+- Pro manuální aktualizaci zařízení navštivte mikrotik.com, vyberte svůj model a najděte požadované balíčky v sekci "Downloads";
+- Nahrajte stažené balíčky do nabídky "Files" na WebFig nebo WinBox a restartujte zařízení;
 - Aktualizací softwaru RouterOS na nejnovější verzi zajistíte optimální výkon, stabilitu a aktualizace zabezpečení;
 - V nabídce "QuickSet" proveďte následující nastavení: Vyberte svou zemi, abyste aplikovali nastavení pro regulaci země;
 - Nastavte heslo k bezdrátové síti v levém poli;
@@ -156,6 +162,8 @@ Denne enhed skal opgraderes til RouterOS v7.10 eller den seneste stabile version
 Det er slutbrugerens ansvar at følge lokale landets regler, herunder drift inden for lovlige frekvenskanaler, udgangseffekt, kablingskrav og DFS-krav (Dynamic Frequency Selection). Alle MikroTik-radioenheder skal installeres i henhold til instruktionerne.
 :::
 
+Denne hurtigvejledning dækker modeller: RB4011iGS+5HacQ2HnD-IN.
+
 *Dette er trådløs netværksenhed. Du kan finde produktmodelnavnet på sagetiketten (ID).*
 *Besøg siden med brugermanualen på [https://mt.lv/um-da](https://mt.lv/um-da) for den fulde ajourførte brugermanual. Eller skan QR-koden med din mobiltelefon.*
 *De vigtigste tekniske specifikationer for dette produkt findes på den sidste side i denne hurtigvejledning.*
@@ -168,15 +176,16 @@ Det er slutbrugerens ansvar at følge lokale landets regler, herunder drift inde
 **Første trin:**
 
 - Sørg for, at din internetudbyder tillader ændringer i hardware og tildeler en IP-adresse automatisk;
+- Tilslut venligst antenner til enheden, før du tilslutter til strømkilden;
 - Tilslut ISP-kablet til Ethernet1-porten;
 - Tilslut enheden til strømkilden;
 - Forbind til enheden gennem en af portene, undtagen Ethernet1, eller det trådløse netværk "MikroTik-..." (sørg for at tjekke de trådløse adgangskoder på klistermærket);
-- Opret forbindelse ved hjælp af en mobilapplikation. Alternativt kan du bruge Webfig i en webbrowser eller "WinBox" konfigurationsværktøjet på [https://mt.lv/winbox](https://mt.lv/winbox);
-- Start konfigurationen inden for det valgte værktøj ved hjælp af standard IP-adressen 192.168.88.1. Hvis IP-adressen ikke er tilgængelig, skal du bruge Winbox og vælge fanen "Neighbors" for at finde enheden;
+- Opret forbindelse ved hjælp af en mobilapplikation. Alternativt kan du bruge WebFig i en webbrowser eller "WinBox" konfigurationsværktøjet på [https://mt.lv/winbox](https://mt.lv/winbox); **flere konfigurationsmetoder er tilgængelige for at sikre tilgængelighed;**
+- Start konfigurationen inden for det valgte værktøj ved hjælp af standard IP-adressen 192.168.88.1. Hvis IP-adressen ikke er tilgængelig, skal du bruge WinBox og vælge fanen "Neighbors" for at finde enheden;
 - Fortsæt med at oprette forbindelse ved at bruge MAC-adressen. Brugernavnet er "admin", og der er ingen adgangskode (eller, for nogle modeller, tjek bruger- og trådløse adgangskoder på klistermærket);
 - Klik på knappen "Check for updates" og opdater RouterOS til den nyeste version;
-- For manuel opdatering af enheden, besøg produktsiden på [https://mikrotik.com/products](https://mikrotik.com/products) for at finde dit produkt. De påkrævede pakker er tilgængelige under menuen "Support&Downloads";
-- Upload de downloadede pakker til WebFig eller Winbox "Files" menuen og genstart enheden;
+- For manuel opdatering af enheden, besøg mikrotik.com, vælg din model og find de nødvendige pakker i sektionen "Downloads";
+- Upload de downloadede pakker til WebFig eller WinBox "Files" menuen og genstart enheden;
 - Ved at opgradere din RouterOS-software til den nyeste version sikrer du optimal ydeevne, stabilitet og sikkerhedsopdateringer;
 - I menuen "QuickSet" konfigurer følgende: Vælg dit land for at anvende landsreguleringsindstillinger;
 - Indstil dit trådløse netværkspassword i det venstre felt;
@@ -201,8 +210,9 @@ Producent: Mikrotikls SIA, Unijas 2,Riga, Letland, LV1039.
 :::warning
 Dieses Gerät muss auf RouterOS v7.10 oder die neueste stabile Version aktualisiert werden, um die Einhaltung der örtlichen Vorschriften zu gewährleisten!
 Es liegt in der Verantwortung des Endbenutzers, die örtlichen Vorschriften einzuhalten, einschließlich des Betriebs innerhalb der gesetzlichen Frequenzkanäle, der Ausgangsleistung, der Verkabelungsanforderungen und der Anforderungen für die dynamische Frequenzauswahl (DFS). Alle MikroTik-Funkgeräte müssen gemäß den Anweisungen installiert werden.
-Diese Kurzanleitung behandelt Modelle: RB4011iGS+5HacQ2HnD-IN
 :::
+
+Diese Kurzanleitung behandelt Modelle: RB4011iGS+5HacQ2HnD-IN
 
 *Dies ist ein drahtloses Netzwerkgerät. Den Produktmodellnamen finden Sie auf dem Gehäuseaufkleber (ID).*
 *Bitte besuchen Sie die Seite mit dem Benutzerhandbuch unter [https://mt.lv/um-de](https://mt.lv/um-de), um das vollständige und aktuelle Benutzerhandbuch zu erhalten. Oder scannen Sie den QR-Code mit Ihrem Handy.*
@@ -216,15 +226,16 @@ Diese Kurzanleitung behandelt Modelle: RB4011iGS+5HacQ2HnD-IN
 **Erste Schritte:**
 
 - Stellen Sie sicher, dass Ihr Internetdienstanbieter Hardwareänderungen zulässt und automatisch eine IP-Adresse vergibt;
+- Bitte befestigen Sie die Antennen am Gerät, bevor Sie es an die Stromquelle anschließen;
 - Schließen Sie das ISP-Kabel an den Ethernet1-Port an;
 - Schließen Sie das Gerät an die Stromquelle an;
 - Verbinden Sie sich mit dem Gerät über einen der Ports, außer Ethernet1, oder das drahtlose Netzwerk "MikroTik-..." (überprüfen Sie die drahtlosen Passwörter auf dem Aufkleber);
-- Stellen Sie eine Verbindung mit einer mobilen Anwendung her. Alternativ können Sie Webfig in einem Webbrowser oder das "WinBox" Konfigurationswerkzeug unter [https://mt.lv/winbox](https://mt.lv/winbox) verwenden;
-- Starten Sie die Konfiguration im gewählten Tool mit der Standard-IP-Adresse 192.168.88.1. Wenn die IP-Adresse nicht verfügbar ist, verwenden Sie Winbox und wählen Sie die Registerkarte "Neighbors", um das Gerät zu finden;
+- Stellen Sie eine Verbindung mit einer mobilen Anwendung her. Alternativ können Sie WebFig in einem Webbrowser oder das "WinBox" Konfigurationswerkzeug unter [https://mt.lv/winbox](https://mt.lv/winbox) verwenden; **mehrere Konfigurationsmethoden stehen zur Verfügung, um die Barrierefreiheit sicherzustellen;**
+- Starten Sie die Konfiguration im gewählten Tool mit der Standard-IP-Adresse 192.168.88.1. Wenn die IP-Adresse nicht verfügbar ist, verwenden Sie WinBox und wählen Sie die Registerkarte "Neighbors", um das Gerät zu finden;
 - Fahren Sie fort, sich über die MAC-Adresse zu verbinden. Der Benutzername lautet "admin", und es gibt kein Passwort (oder, für einige Modelle, überprüfen Sie Benutzer- und drahtlose Passwörter auf dem Aufkleber);
 - Klicken Sie auf die Schaltfläche "Check for updates" und aktualisieren Sie RouterOS auf die neueste Version;
-- Für ein manuelles Update des Geräts besuchen Sie die Produktseite unter [https://mikrotik.com/products](https://mikrotik.com/products), um Ihr Produkt zu finden. Die erforderlichen Pakete finden Sie im Menü "Support&Downloads";
-- Laden Sie die heruntergeladenen Pakete in das WebFig- oder Winbox-Menü "Files" hoch und starten Sie das Gerät neu;
+- Für ein manuelles Update des Geräts besuchen Sie mikrotik.com, wählen Ihr Modell aus und finden die erforderlichen Pakete im Abschnitt "Downloads";
+- Laden Sie die heruntergeladenen Pakete in das WebFig- oder WinBox-Menü "Files" hoch und starten Sie das Gerät neu;
 - Durch das Aktualisieren Ihrer RouterOS-Software auf die neueste Version können Sie eine optimale Leistung, Stabilität und Sicherheitsupdates gewährleisten;
 - Konfigurieren Sie im Menü "QuickSet" folgendes: Wählen Sie Ihr Land aus, um länderspezifische Einstellungen anzuwenden;
 - Legen Sie Ihr drahtloses Netzwerkkennwort im linken Feld fest;
@@ -249,8 +260,9 @@ Hersteller: Mikrotikls SIA,Unijas 2,Riga, Lettland, LV1039.
 :::warning
 Αυτή η συσκευή πρέπει να αναβαθμιστεί σε RouterOS v7.10 ή την τελευταία σταθερή έκδοση, για να διασφαλιστεί η συμμόρφωση με τους κανονισμούς των τοπικών αρχών!
 Αποτελεί ευθύνη των τελικών χρηστών να ακολουθούν τους κανονισμούς της τοπικής χώρας, συμπεριλαμβανομένης της λειτουργίας εντός νόμιμων καναλιών συχνότητας, ισχύος εξόδου, απαιτήσεων καλωδίωσης και απαιτήσεων δυναμικής επιλογής συχνότητας (DFS). Όλες οι ραδιοφωνικές συσκευές MikroTik πρέπει να εγκατασταθούν σύμφωνα με τις οδηγίες.
-Αυτός ο γρήγορος οδηγός καλύπτει μοντέλα: RB4011iGS+5HacQ2HnD-IN
 :::
+
+Αυτός ο γρήγορος οδηγός καλύπτει μοντέλα: RB4011iGS+5HacQ2HnD-IN
 
 *Αυτή είναι η ασύρματη συσκευή δικτύου. Μπορείτε να βρείτε το όνομα του μοντέλου προϊόντος στην ετικέτα της θήκης (ID).*
 *Επισκεφτείτε τη σελίδα του εγχειριδίου χρήστη στο [https://mt.lv/um-el](https://mt.lv/um-el) για το πλήρες ενημερωμένο εγχειρίδιο χρήσης. Ή να σαρώσετε τον κωδικό QR με το κινητό σας τηλέφωνο.*
@@ -264,15 +276,16 @@ Hersteller: Mikrotikls SIA,Unijas 2,Riga, Lettland, LV1039.
 **Πρώτα βήματα:**
 
 - Βεβαιωθείτε ότι ο πάροχος υπηρεσιών internet επιτρέπει τις αλλαγές στον εξοπλισμό και αναθέτει αυτόματα μια διεύθυνση IP;
+- Παρακαλούμε συνδέστε τις κεραίες στη συσκευή, πριν συνδεθείτε στην πηγή τροφοδοσίας;
 - Συνδέστε το καλώδιο του παροχέα στη θύρα Ethernet1;
 - Συνδέστε τη συσκευή στην πηγή ισχύος;
 - Συνδεθείτε στη συσκευή μέσω οποιασδήποτε από τις θύρες, εξαιρουμένης της Ethernet1, ή του ασύρματου δικτύου "MikroTik-..." (βεβαιωθείτε ότι ελέγχετε τους κωδικούς πρόσβασης στο αυτοκόλλητο);
-- Δημιουργήστε σύνδεση χρησιμοποιώντας μια κινητή εφαρμογή. Εναλλακτικά, μπορείτε να χρησιμοποιήσετε το Webfig σε έναν περιηγητή ή το εργαλείο διαμόρφωσης "WinBox" στη διεύθυνση [https://mt.lv/winbox](https://mt.lv/winbox);
-- Ξεκινήστε τη διαμόρφωση μέσα από το επιλεγμένο εργαλείο, χρησιμοποιώντας την προεπιλεγμένη διεύθυνση IP 192.168.88.1. Αν η διεύθυνση IP δεν είναι διαθέσιμη, χρησιμοποιήστε το Winbox και επιλέξτε την καρτέλα "Neighbors" για να βρείτε τη συσκευή;
+- Δημιουργήστε σύνδεση χρησιμοποιώντας μια κινητή εφαρμογή. Εναλλακτικά, μπορείτε να χρησιμοποιήσετε το WebFig σε έναν περιηγητή ή το εργαλείο διαμόρφωσης "WinBox" στη διεύθυνση [https://mt.lv/winbox](https://mt.lv/winbox); **διατίθενται πολλαπλές μέθοδοι ρύθμισης για να διασφαλιστεί η προσβασιμότητα;**
+- Ξεκινήστε τη διαμόρφωση μέσα από το επιλεγμένο εργαλείο, χρησιμοποιώντας την προεπιλεγμένη διεύθυνση IP 192.168.88.1. Αν η διεύθυνση IP δεν είναι διαθέσιμη, χρησιμοποιήστε το WinBox και επιλέξτε την καρτέλα "Neighbors" για να βρείτε τη συσκευή;
 - Συνεχίστε να συνδέεστε χρησιμοποιώντας τη διεύθυνση MAC. Το όνομα χρήστη είναι "admin", και δεν υπάρχει κωδικός (ή, για κάποια μοντέλα, ελέγξτε τους κωδικούς χρήστη και ασύρματους στο αυτοκόλλητο);
 - Κάντε κλικ στο κουμπί "Check for updates" και ενημερώστε το RouterOS στην πιο πρόσφατη έκδοση;
-- Για χειροκίνητη ενημέρωση της συσκευής, επισκεφθείτε τη σελίδα προϊόντων στη διεύθυνση [https://mikrotik.com/products](https://mikrotik.com/products) για να βρείτε το προϊόν σας. Τα απαιτούμενα πακέτα είναι προσβάσιμα υπό το μενού "Support&Downloads";
-- Μεταφορτώστε τα ληφθέντα πακέτα στο μενού "Files" του WebFig ή Winbox και επανεκκινήστε τη συσκευή;
+- Για χειροκίνητη ενημέρωση της συσκευής, επισκεφθείτε το mikrotik.com, επιλέξτε το μοντέλο σας και εντοπίστε τα απαιτούμενα πακέτα στην ενότητα "Downloads";
+- Μεταφορτώστε τα ληφθέντα πακέτα στο μενού "Files" του WebFig ή WinBox και επανεκκινήστε τη συσκευή;
 - Αναβαθμίζοντας το λογισμικό του RouterOS στην πιο πρόσφατη έκδοση, μπορείτε να εξασφαλίσετε βέλτιστη απόδοση, σταθερότητα και ενημερώσεις ασφαλείας;
 - Στο μενού "QuickSet" ρυθμίστε τα εξής: Επιλέξτε τη χώρα σας, για να εφαρμόσετε ρυθμίσεις κανονισμού για τη χώρα;
 - Ρυθμίστε τον κωδικό πρόσβασης του ασύρματου δικτύου σας στο αριστερό πεδίο;
@@ -297,8 +310,9 @@ Hersteller: Mikrotikls SIA,Unijas 2,Riga, Lettland, LV1039.
 :::warning
 ¡Este dispositivo debe actualizarse a RouterOS v7.10 o la última versión estable, para garantizar el cumplimiento de las regulaciones de las autoridades locales!
 Es responsabilidad del usuario final seguir las regulaciones locales del país, incluida la operación dentro de los canales de frecuencia legales, la potencia de salida, los requisitos de cableado y los requisitos de Selección de frecuencia dinámica (DFS). Todos los dispositivos de radio MikroTik deben instalarse de acuerdo con las instrucciones.
-Esta guía rápida cubre los modelos: RB4011iGS+5HacQ2HnD-IN
 :::
+
+Esta guía rápida cubre los modelos: RB4011iGS+5HacQ2HnD-IN
 
 *Este es un dispositivo de red inalámbrica. Puede encontrar el nombre del modelo del producto en la etiqueta del caso (ID).*
 *Visite la página del manual del usuario en [https://mt.lv/um-es](https://mt.lv/um-es) para obtener el manual del usuario actualizado. O escanee el código QR con su teléfono móvil.*
@@ -312,15 +326,16 @@ Esta guía rápida cubre los modelos: RB4011iGS+5HacQ2HnD-IN
 **Primeros pasos:**
 
 - Asegúrese de que su proveedor de servicios de Internet permita cambios de hardware y asigne automáticamente una dirección IP;
+- Conecte antenas al dispositivo antes de conectarlo a la fuente de alimentación;
 - Conecte el cable del proveedor de servicios de Internet al puerto Ethernet1;
 - Conecte el dispositivo a la fuente de alimentación;
 - Conéctese al dispositivo a través de cualquiera de los puertos, excluyendo Ethernet1, o la red inalámbrica "MikroTik-..." (asegúrese de verificar las contraseñas inalámbricas en la etiqueta);
-- Establecer una conexión mediante una aplicación móvil. Alternativamente, puede utilizar Webfig en un navegador web o la herramienta de configuración "WinBox" en [https://mt.lv/winbox](https://mt.lv/winbox);
-- Inicie la configuración dentro de la herramienta seleccionada, utilizando la dirección IP predeterminada 192.168.88.1. Si la dirección IP no está disponible, utilice Winbox y elija la pestaña "Neighbors" para encontrar el dispositivo;
+- Establecer una conexión mediante una aplicación móvil. Alternativamente, puede utilizar WebFig en un navegador web o la herramienta de configuración "WinBox" en [https://mt.lv/winbox](https://mt.lv/winbox); **hay varios métodos de configuración disponibles para garantizar la accesibilidad;**
+- Inicie la configuración dentro de la herramienta seleccionada, utilizando la dirección IP predeterminada 192.168.88.1. Si la dirección IP no está disponible, utilice WinBox y elija la pestaña "Neighbors" para encontrar el dispositivo;
 - Proceda a conectarse utilizando la dirección MAC. El nombre de usuario es "admin", y no hay contraseña (o, para algunos modelos, verifique las contraseñas de usuario e inalámbricas en la etiqueta);
 - Haga clic en el botón "Check for updates" y actualice RouterOS a la última versión;
-- Para una actualización manual del dispositivo, visite la página de productos en [https://mikrotik.com/products](https://mikrotik.com/products) para encontrar su producto. Los paquetes necesarios están disponibles en el menú "Support&Downloads";
-- Cargue los paquetes descargados en el menú "Files" de WebFig o Winbox y reinicie el dispositivo;
+- Para actualizar manualmente el dispositivo, visite mikrotik.com, seleccione su modelo y localice los paquetes requeridos en la sección "Downloads";
+- Cargue los paquetes descargados en el menú "Files" de WebFig o WinBox y reinicie el dispositivo;
 - Al actualizar el software RouterOS a la última versión, puede garantizar un rendimiento, estabilidad y actualizaciones de seguridad óptimos;
 - En el menú "QuickSet" configure lo siguiente: Elija su país para aplicar configuraciones de regulación del país;
 - Configure la contraseña de su red inalámbrica en el campo izquierdo;
@@ -357,8 +372,9 @@ Por favor contacte a su distribuidor local para preguntas regionales específica
 :::warning
 Kohaliku omavalitsuse eeskirjade järgimise tagamiseks tuleb see seade uuendada versioonile RouterOS v7.10 või uusimale stabiilsele versioonile!
 Lõppkasutajate kohustus on järgida kohaliku riigi seadusi, sealhulgas seaduslikes sageduskanalites toimimist, väljundvõimsust, kaabeldusnõudeid ja dünaamilise sageduse valiku (DFS) nõudeid. Kõik MikroTiku raadioseadmed tuleb installida vastavalt juhistele.
-See lühijuhend hõlmab mudeleid: RB4011iGS+5HacQ2HnD-IN
 :::
+
+See lühijuhend hõlmab mudeleid: RB4011iGS+5HacQ2HnD-IN
 
 *See on traadita võrguseade. Toote mudeli nime leiate kohvri sildilt (ID).*
 *Täieliku ja värske kasutusjuhendi saamiseks külastage kasutusjuhendit lehel [https://mt.lv/um-et](https://mt.lv/um-et). Või skannige oma mobiiltelefoniga QR-koodi.*
@@ -372,15 +388,16 @@ See lühijuhend hõlmab mudeleid: RB4011iGS+5HacQ2HnD-IN
 **Esimesed sammud:**
 
 - Veenduge, et teie internetiteenuse pakkuja lubab riistvara muudatusi ja määrab automaatselt IP-aadressi;
+- Enne toiteallikaga ühendamist ühendage seadmega antennid;
 - Ühendage teenusepakkujalt saadud kaabel Ethernet1 pordiga;
 - Ühendage seade toiteallikaga;
 - Ühenduge seadmega läbi ühe võrgupordi, välja arvatud Ethernet1, või traadita võrguga "MikroTik-..." (veenduge, et kontrollite kleebisel olevaid traadita paroole);
-- Looge ühendus mobiilirakenduse abil. Alternatiivselt saate kasutada Webfig'i veebibrauseris või "WinBox" konfiguratsioonitööriista aadressil [https://mt.lv/winbox](https://mt.lv/winbox);
-- Alustage konfiguratsiooni valitud tööriista abil, kasutades vaikimisi IP-aadressi 192.168.88.1. Kui IP-aadress pole saadaval, kasutage Winboxi ja valige seade leidmiseks vahekaart "Neighbors";
+- Looge ühendus mobiilirakenduse abil. Alternatiivselt saate kasutada WebFig'i veebibrauseris või "WinBox" konfiguratsioonitööriista aadressil [https://mt.lv/winbox](https://mt.lv/winbox); **ligipääsetavuse tagamiseks on saadaval mitu seadistamismeetodit;**
+- Alustage konfiguratsiooni valitud tööriista abil, kasutades vaikimisi IP-aadressi 192.168.88.1. Kui IP-aadress pole saadaval, kasutage WinBoxi ja valige seade leidmiseks vahekaart "Neighbors";
 - Jätkake ühendumist MAC-aadressi kasutades. Kasutajanimi on "admin" ja parooli pole (või mõne mudeli puhul kontrollige kasutaja ja traadita paroole kleebisel);
 - Klõpsake nupul "Check for updates" ja värskendage RouterOS-i viimasele versioonile;
-- Seadme käsitsi värskendamiseks külastage toodete lehte aadressil [https://mikrotik.com/products](https://mikrotik.com/products), et leida oma toode. Nõutavad paketid on kättesaadavad menüüs "Support&Downloads";
-- Laadige allalaaditud paketid üles WebFig või Winbox "Files" menüüsse ja taaskäivitage seade;
+- Seadme käsitsi uuendamiseks külastage mikrotik.com, valige oma mudel ja leidke vajalikud paketid jaotises "Downloads";
+- Laadige allalaaditud paketid üles WebFig või WinBox "Files" menüüsse ja taaskäivitage seade;
 - Uuendades RouterOS tarkvara viimasele versioonile, saate tagada optimaalse jõudluse, stabiilsuse ja turvavärskendused;
 - Menüüs "QuickSet" konfigureerige järgmist: Valige oma riik, et rakendada riigipõhiseid seadeid;
 - Seadke traadita võrgu parool vasakusse välja;
@@ -405,8 +422,9 @@ Tootja: Mikrotikls SIA,Unijas 2,Riia, Läti, LV1039.
 :::warning
 Tämä laite on päivitettävä RouterOS v7.10 tai uusin vakaa versio, jotta varmistetaan paikallisviranomaisten asetusten noudattaminen!
 Loppukäyttäjien vastuulla on noudattaa paikallisia maakohtaisia ​​määräyksiä, mukaan lukien toiminta laillisilla taajuuskanavilla, lähtöteho, kaapelointivaatimukset ja DFS (Dynamic Frequency Selection) vaatimukset. Kaikki MikroTik-radiolaitteet on asennettava ohjeiden mukaan.
-Tämä pikaopas kattaa mallit: RB4011iGS+5HacQ2HnD-IN
 :::
+
+Tämä pikaopas kattaa mallit: RB4011iGS+5HacQ2HnD-IN
 
 *Tämä on langaton verkkolaite. Tuotemallin nimi löytyy kotelon etiketistä (ID).*
 *Katso täydelliset ja ajantasaiset käyttöohjeet sivulta [https://mt.lv/um-fi](https://mt.lv/um-fi). Tai skannaa QR-koodi matkapuhelimellasi.*
@@ -420,15 +438,16 @@ Tämä pikaopas kattaa mallit: RB4011iGS+5HacQ2HnD-IN
 **Ensiaskeleet:**
 
 - Varmista, että Internet-palveluntarjoajasi sallii laitteiston muutokset ja antaa automaattisesti IP-osoitteen;
+- Kiinnitä antennit laitteeseen ennen kuin liität sen virtalähteeseen;
 - Kytke ISP-kaapeli Ethernet1-porttiin;
 - Liitä laite virtalähteeseen;
 - Yhdistä laite mihin tahansa porttiin, poislukien Ethernet1, tai langattomaan verkkoon "MikroTik-..." (varmista, että tarkistat langattomien salasanojen tarroja);
-- Muodosta yhteys käyttämällä mobiilisovellusta. Vaihtoehtoisesti voit käyttää Webfigiä selaimessa tai "WinBox" konfiguraatiotyökalua osoitteessa [https://mt.lv/winbox](https://mt.lv/winbox);
-- Aloita konfigurointi valitussa työkalussa käyttäen oletus-IP-osoitetta 192.168.88.1. Jos IP-osoite ei ole saatavilla, käytä Winboxia ja valitse "Neighbors"-välilehti laitteen löytämiseksi;
+- Muodosta yhteys käyttämällä mobiilisovellusta. Vaihtoehtoisesti voit käyttää WebFigiä selaimessa tai "WinBox" konfiguraatiotyökalua osoitteessa [https://mt.lv/winbox](https://mt.lv/winbox); **useita määritysmenetelmiä on saatavilla saavutettavuuden varmistamiseksi;**
+- Aloita konfigurointi valitussa työkalussa käyttäen oletus-IP-osoitetta 192.168.88.1. Jos IP-osoite ei ole saatavilla, käytä WinBoxia ja valitse "Neighbors"-välilehti laitteen löytämiseksi;
 - Jatka yhteyden muodostamista MAC-osoitteen avulla. Käyttäjänimi on "admin", eikä salasanaa ole (tai joissakin malleissa tarkista käyttäjä- ja langattomat salasanat tarraan);
 - Klikkaa "Check for updates" -painiketta ja päivitä RouterOS uusimpaan versioon;
-- Manuaalista päivitystä varten vieraile laitteen tuotesivulla osoitteessa [https://mikrotik.com/products](https://mikrotik.com/products) löytääksesi laitteesi. Tarvittavat paketit ovat saatavilla "Support&Downloads" -valikossa;
-- Lataa ladatut paketit WebFig- tai Winbox-"Files"-valikkoon ja käynnistä laite uudelleen;
+- Laitteen manuaalista päivitystä varten siirry osoitteeseen mikrotik.com, valitse mallisi ja etsi tarvittavat paketit osiossa "Downloads";
+- Lataa ladatut paketit WebFig- tai WinBox-"Files"-valikkoon ja käynnistä laite uudelleen;
 - Päivittämällä RouterOS-ohjelmiston uusimpaan versioon voit varmistaa optimaalisen suorituskyvyn, vakauden ja turvapäivitykset;
 - "QuickSet"-valikossa aseta seuraavat: Valitse maasi, jotta voit soveltaa maasääntelyasetuksia;
 - Aseta langattoman verkkosi salasana vasempaan kenttään;
@@ -455,6 +474,8 @@ Cet appareil doit être mis à niveau vers RouterOS v7.10 ou la dernière versio
 Il est de la responsabilité des utilisateurs finaux de suivre les réglementations locales du pays, y compris le fonctionnement dans les canaux de fréquence légaux, la puissance de sortie, les exigences de câblage et les exigences de sélection dynamique de fréquence (DFS). Tous les appareils radio MikroTik doivent être installés conformément aux instructions.
 :::
 
+Ce guide rapide couvre les modèles : RB4011iGS+5HacQ2HnD-IN.
+
 *Il s'agit d'un périphérique réseau sans fil. Vous pouvez trouver le nom du modèle du produit sur l'étiquette du boîtier (ID).*
 *Veuillez visiter la page du manuel d'utilisation sur [https://mt.lv/um-fr](https://mt.lv/um-fr) pour le manuel d'utilisation complet et à jour. Ou scannez le code QR avec votre téléphone portable.*
 *Les spécifications techniques les plus importantes de ce produit se trouvent sur la dernière page de ce guide rapide.*
@@ -467,15 +488,16 @@ Il est de la responsabilité des utilisateurs finaux de suivre les réglementati
 **Premiers pas:**
 
 - Assurez-vous que votre fournisseur de services Internet autorise les modifications matérielles et attribue automatiquement une adresse IP;
+- Veuillez fixer les antennes à l'appareil avant de vous connecter à la source d'alimentation;
 - Connectez le câble de votre fournisseur de services Internet au port Ethernet1;
 - Connectez l'appareil à la source d'alimentation;
 - Connectez-vous à l'appareil via l'un des ports, à l'exclusion d'Ethernet1, ou du réseau sans fil "MikroTik-..." (assurez-vous de vérifier les mots de passe sans fil sur l'autocollant);
-- Établir une connexion à l'aide d'une application mobile. Vous pouvez également utiliser Webfig dans un navigateur Web ou l'outil de configuration "WinBox" à l'adresse [https://mt.lv/winbox](https://mt.lv/winbox);
-- Démarrez la configuration dans l'outil choisi en utilisant l'adresse IP par défaut 192.168.88.1. Si l'adresse IP n'est pas disponible, utilisez Winbox et choisissez l'onglet "Neighbors" pour trouver le périphérique;
+- Établir une connexion à l'aide d'une application mobile. Vous pouvez également utiliser WebFig dans un navigateur Web ou l'outil de configuration "WinBox" à l'adresse [https://mt.lv/winbox](https://mt.lv/winbox); **plusieurs méthodes de configuration sont disponibles pour garantir l’accessibilité;**
+- Démarrez la configuration dans l'outil choisi en utilisant l'adresse IP par défaut 192.168.88.1. Si l'adresse IP n'est pas disponible, utilisez WinBox et choisissez l'onglet "Neighbors" pour trouver le périphérique;
 - Procédez à la connexion en utilisant l'adresse MAC. Le nom d'utilisateur est "admin", et il n'y a pas de mot de passe (ou, pour certains modèles, vérifiez les mots de passe utilisateur et sans fil sur l'autocollant);
 - Cliquez sur le bouton "Check for updates" et mettez à jour RouterOS vers la dernière version;
-- Pour une mise à jour manuelle de l'appareil, visitez la page des produits sur [https://mikrotik.com/products](https://mikrotik.com/products) pour trouver votre produit. Les paquets nécessaires sont accessibles dans le menu "Support&Downloads";
-- Téléchargez les paquets téléchargés dans le menu "Files" de WebFig ou Winbox et redémarrez l'appareil;
+- Pour une mise à jour manuelle de l'appareil, rendez-vous sur mikrotik.com, sélectionnez votre modèle et localisez les paquets requis dans la section "Downloads";
+- Téléchargez les paquets téléchargés dans le menu "Files" de WebFig ou WinBox et redémarrez l'appareil;
 - En mettant à jour votre logiciel RouterOS vers la dernière version, vous pouvez garantir des performances optimales, une stabilité et des mises à jour de sécurité;
 - Dans le menu "QuickSet", configurez ce qui suit: Choisissez votre pays pour appliquer les paramètres de régulation du pays;
 - Configurez le mot de passe de votre réseau sans fil dans le champ de gauche;
@@ -500,8 +522,9 @@ Fabricant: Mikrotikls SIA,Unijas 2,Riga, Lettonie, LV1039.
 :::warning
 Ovaj uređaj treba nadograditi na RouterOS v7.10 ili najnoviju stabilnu verziju, kako bi se osigurala sukladnost s lokalnim propisima!
 Krajnji su korisnici dužni slijediti lokalne propise, uključujući rad unutar legalnih frekvencijskih kanala, izlaznu snagu, zahtjeve za kabliranje i zahtjeve za dinamičkim odabirom frekvencije (DFS). Svi MikroTik radio uređaji moraju biti instalirani prema uputama.
-Ovaj brzi vodič pokriva modela: RB4011iGS+5HacQ2HnD-IN
 :::
+
+Ovaj brzi vodič pokriva modela: RB4011iGS+5HacQ2HnD-IN
 
 *Ovo je bežični mrežni uređaj. Naziv modela proizvoda možete pronaći na naljepnici kućišta (ID).*
 *Molimo posjetite stranicu s priručnikom na [https://mt.lv/um-hr](https://mt.lv/um-hr) za cjeloviti ažurirani korisnički priručnik. Ili skenirajte QR kod sa svojim mobilnim telefonom.*
@@ -515,15 +538,16 @@ Ovaj brzi vodič pokriva modela: RB4011iGS+5HacQ2HnD-IN
 **Prvi koraci:**
 
 - Provjerite je li vaš pružatelj internetskih usluga dopušta promjene hardvera i automatski dodjeljuje IP adresu;
+- Pričvrstite antene na uređaj prije spajanja na izvor napajanja;
 - Povežite ISP kabel s Ethernet1 priključkom;
 - Povežite uređaj s izvorom napajanja;
 - Povežite se s uređajem putem bilo kojeg od priključaka, isključujući Ethernet1, ili bežične mreže "MikroTik-..." (obavezno provjerite bežične lozinke na naljepnici);
-- Uspostavite vezu pomoću mobilne aplikacije. Opcionalno, koristite Webfig u web pregledniku ili alat za konfiguraciju "WinBox" na [https://mt.lv/winbox](https://mt.lv/winbox);
-- Pokrenite konfiguraciju unutar odabranog alata, koristeći zadanu IP adresu 192.168.88.1. Ako IP adresa nije dostupna, koristite Winbox i odaberite karticu "Neighbors" da biste pronašli uređaj;
+- Uspostavite vezu pomoću mobilne aplikacije. Opcionalno, koristite WebFig u web pregledniku ili alat za konfiguraciju "WinBox" na [https://mt.lv/winbox](https://mt.lv/winbox); **dostupne su različite metode konfiguracije kako bi se osigurala pristupačnost;**
+- Pokrenite konfiguraciju unutar odabranog alata, koristeći zadanu IP adresu 192.168.88.1. Ako IP adresa nije dostupna, koristite WinBox i odaberite karticu "Neighbors" da biste pronašli uređaj;
 - Nastavite s povezivanjem putem MAC adrese. Korisničko ime je "admin", a nema lozinke (ili, za neke modele, provjerite korisničke i bežične lozinke na naljepnici);
 - Kliknite gumb "Check for updates" i ažurirajte RouterOS na najnoviju verziju;
-- Za ručno ažuriranje uređaja posjetite stranicu proizvoda na [https://mikrotik.com/products](https://mikrotik.com/products) kako biste pronašli svoj proizvod. Potrebni paketi dostupni su u izborniku "Support&Downloads";
-- Učitajte preuzete pakete u WebFig ili Winbox "Files" izbornik i ponovno pokrenite uređaj;
+- Za ručnu nadogradnju uređaja posjetite mikrotik.com, odaberite svoj model i pronađite potrebne pakete u odjeljku "Downloads";
+- Učitajte preuzete pakete u WebFig ili WinBox "Files" izbornik i ponovno pokrenite uređaj;
 - Ažuriranjem RouterOS softvera na najnoviju verziju možete osigurati optimalne performanse, stabilnost i sigurnosna ažuriranja;
 - U "QuickSet" izborniku postavite sljedeće: Odaberite svoju zemlju da biste primijenili postavke regulacije za tu zemlju;
 - Postavite lozinku za svoju bežičnu mrežu u lijevo polje;
@@ -548,8 +572,9 @@ Proizvođač: Mikrotikls SIA,Unijas 2,Riga, Latvija, LV1039.
 :::warning
 Ezt az eszközt frissíteni kell a RouterOS v7.10-ra vagy a legújabb stabil verzióra, hogy biztosítsák a helyi hatóságok előírásainak való megfelelést!
 A végfelhasználók felelőssége a helyi országos előírások betartása, ideértve a törvényes frekvenciacsatornákon történő működést, a kimeneti teljesítményt, a kábelezési követelményeket és a dinamikus frekvenciaválasztási (DFS) követelményeket. Az összes MikroTik rádiókészüléket az utasításoknak megfelelően kell telepíteni.
-Ez a gyors útmutató a következő modellekre terjed ki: RB4011iGS+5HacQ2HnD-IN
 :::
+
+Ez a gyors útmutató a következő modellekre terjed ki: RB4011iGS+5HacQ2HnD-IN
 
 *Ez a vezeték nélküli hálózati eszköz. A terméktípus nevét a tok címkéjén (ID) találhatja meg.*
 *Kérjük, keresse fel a használati útmutatót a [https://mt.lv/um-hu](https://mt.lv/um-hu) oldalon a teljes, legfrissebb használati útmutatóért. Vagy beolvashatja a QR-kódot mobiltelefonjával.*
@@ -563,15 +588,16 @@ Ez a gyors útmutató a következő modellekre terjed ki: RB4011iGS+5HacQ2HnD-IN
 **Első lépések:**
 
 - Győződjön meg róla, hogy az internet szolgáltatója lehetővé teszi a hardverváltozásokat, és automatikusan hozzárendel egy IP-címet;
+- Kérjük, csatlakoztassa az antennákat a készülékhez, mielőtt csatlakoztatná az áramforráshoz;
 - Csatlakoztassa az ISP kábelt az Ethernet1 portra;
 - Csatlakoztassa az eszközt az áramforráshoz;
 - Csatlakozzon az eszközhöz bármelyik porton, kivéve az Ethernet1-et, vagy a "MikroTik-..." nevű vezeték nélküli hálózaton keresztül (győződjön meg róla, hogy ellenőrzi a matricán található vezeték nélküli jelszavakat);
-- Kapcsolat létesítése mobilalkalmazás segítségével. Vagy használja a Webfig-et egy webböngészőben vagy a "WinBox" konfigurációs eszközt a [https://mt.lv/winbox](https://mt.lv/winbox) címen;
-- Indítsa el a konfigurációt az választott eszközön, az alapértelmezett 192.168.88.1 IP-cím használatával. Ha az IP-cím nem érhető el, használja a Winboxot, és válassza ki a "Neighbors" lapot az eszköz megtalálásához;
+- Kapcsolat létesítése mobilalkalmazás segítségével. Vagy használja a WebFig-et egy webböngészőben vagy a "WinBox" konfigurációs eszközt a [https://mt.lv/winbox](https://mt.lv/winbox) címen; **számos konfigurációs módszer áll rendelkezésre az akadálymentesség biztosításához;**
+- Indítsa el a konfigurációt az választott eszközön, az alapértelmezett 192.168.88.1 IP-cím használatával. Ha az IP-cím nem érhető el, használja a WinBoxot, és válassza ki a "Neighbors" lapot az eszköz megtalálásához;
 - Folytassa a kapcsolatot a MAC cím használatával. A felhasználónév "admin", és nincs jelszó (vagy néhány modell esetén ellenőrizze a felhasználói és vezeték nélküli jelszavakat a matricán);
 - Kattintson a "Check for updates" gombra, és frissítse a RouterOS-t a legújabb verzióra;
-- Az eszköz kézi frissítéséhez látogasson el a [https://mikrotik.com/products](https://mikrotik.com/products) termékek oldalára, hogy megtalálja a termékét. A szükséges csomagok a "Support&Downloads" menüpontban érhetők el;
-- Töltse fel a letöltött csomagokat a WebFig vagy Winbox "Files" menübe, majd indítsa újra az eszközt;
+- Az eszköz kézi frissítéséhez látogasson el a mikrotik.com oldalra, válassza ki a modelljét, és találja meg a szükséges csomagokat a "Downloads" részben;
+- Töltse fel a letöltött csomagokat a WebFig vagy WinBox "Files" menübe, majd indítsa újra az eszközt;
 - A RouterOS szoftver frissítésével a legújabb verzióra optimális teljesítményt, stabilitást és biztonsági frissítéseket biztosíthat;
 - A "QuickSet" menüben állítsa be a következőket: Válassza ki az országát a szabályozási beállítások alkalmazásához;
 - Állítsa be a vezeték nélküli hálózati jelszavát a bal oldali mezőben;
@@ -596,8 +622,9 @@ Gyártó: Mikrotikls SIA,Unijas 2,Riga, Lettország, LV1039.
 :::warning
 Questo dispositivo deve essere aggiornato a RouterOS v7.10 o all'ultima versione stabile, per garantire la conformità con le normative delle autorità locali!
 È responsabilità dell'utente finale seguire le normative nazionali locali, incluso il funzionamento nei canali di frequenza legali, la potenza di uscita, i requisiti di cablaggio e i requisiti di selezione della frequenza dinamica (DFS). Tutti i dispositivi radio MikroTik devono essere installati secondo le istruzioni.
-Questa Guida rapida copre i modelli: RB4011iGS+5HacQ2HnD-IN
 :::
+
+Questa Guida rapida copre i modelli: RB4011iGS+5HacQ2HnD-IN
 
 *Questo è un dispositivo di rete wireless. È possibile trovare il nome del modello del prodotto sull'etichetta della custodia (ID).*
 *Visitare la pagina del manuale dell'utente su [https://mt.lv/um-it](https://mt.lv/um-it) per il manuale utente completamente aggiornato. Oppure scansiona il codice QR con il tuo cellulare.*
@@ -611,15 +638,16 @@ Questa Guida rapida copre i modelli: RB4011iGS+5HacQ2HnD-IN
 **Primi passi:**
 
 - Assicurati che il tuo fornitore di servizi Internet permetta le modifiche hardware e assegni automaticamente un indirizzo IP;
+- Collegare le antenne al dispositivo prima di collegarlo alla fonte di alimentazione;
 - Collega il cavo del provider di servizi Internet alla porta Ethernet1;
 - Collega il dispositivo all'adattatore di corrente incluso;
 - Collegati al dispositivo attraverso uno dei porti Ethernet, escludendo Ethernet1, o alla rete wireless chiamata "MikroTik-..." (assicurati di controllare le password wireless sull'etichetta);
-- Stabilire una connessione tramite un'applicazione mobile. In alternativa, utilizza Webfig in un browser web o lo strumento di configurazione "WinBox" all'indirizzo [https://mt.lv/winbox](https://mt.lv/winbox);
-- Inizia la configurazione all'interno dello strumento scelto, utilizzando l'indirizzo IP predefinito 192.168.88.1. Se l'indirizzo IP non è disponibile, utilizza Winbox e scegli la scheda "Neighbors" per trovare il dispositivo;
+- Stabilire una connessione tramite un'applicazione mobile. In alternativa, utilizza WebFig in un browser web o lo strumento di configurazione "WinBox" all'indirizzo [https://mt.lv/winbox](https://mt.lv/winbox); **sono disponibili diversi metodi di configurazione per garantire l’accessibilità;**
+- Inizia la configurazione all'interno dello strumento scelto, utilizzando l'indirizzo IP predefinito 192.168.88.1. Se l'indirizzo IP non è disponibile, utilizza WinBox e scegli la scheda "Neighbors" per trovare il dispositivo;
 - Prosegui per connetterti utilizzando l'indirizzo MAC. Il nome utente è "admin," e non c'è alcuna password (o, per alcuni modelli, controlla le password dell'utente e wireless sull'etichetta);
 - Fai clic sul pulsante "Check for updates" e aggiorna RouterOS all'ultima versione;
-- Per un aggiornamento manuale del dispositivo, visita la pagina dei prodotti su [https://mikrotik.com/products](https://mikrotik.com/products) per trovare il tuo prodotto. I pacchetti richiesti sono accessibili nel menu "Support&Downloads";
-- Carica i pacchetti scaricati nel menu "Files" di WebFig o Winbox e riavvia il dispositivo;
+- Per aggiornare manualmente il dispositivo, visitare mikrotik.com, selezionare il modello e individuare i pacchetti necessari nella sezione "Downloads";
+- Carica i pacchetti scaricati nel menu "Files" di WebFig o WinBox e riavvia il dispositivo;
 - Aggiornando il software RouterOS alla versione più recente, puoi garantire prestazioni ottimali, stabilità e aggiornamenti di sicurezza;
 - Nel menu "QuickSet" imposta quanto segue: Scegli il tuo paese per applicare le impostazioni di regolamentazione nazionale;
 - Imposta la password della tua rete wireless nel campo sinistro;
@@ -644,8 +672,9 @@ Produttore: Mikrotikls SIA,Unijas 2,Riga, Lettonia, LV1039.
 :::warning
 Það þarf að uppfæra þetta tæki í RouterOS v7.10 eða nýjustu stöðugu útgáfuna, til að tryggja að farið sé að reglugerðum sveitarfélaga!
 Það er endanleg notandi að fylgja reglugerðum á hverjum stað, þar með talin notkun innan löglegra tíðnisviða, afköst, kaðallkröfur og DFS (Dynamic Frequency Selection) kröfur. Öll MikroTik útvarpstæki verða að vera sett upp samkvæmt leiðbeiningum.
-Þessi snögga leiðarvísi nær yfir gerðir: RB4011iGS+5HacQ2HnD-IN
 :::
+
+Þessi snögga leiðarvísi nær yfir gerðir: RB4011iGS+5HacQ2HnD-IN
 
 *Þetta er þráðlaust net tæki. Þú getur fundið heiti vörulíkansins á merkimiðanum (ID).*
 *Vinsamlegast farðu á notendahandbókarsíðuna á [https://mt.lv/um-is](https://mt.lv/um-is) fyrir allar uppfærðar notendahandbækur. Eða skannaðu QR kóða með farsímanum þínum.*
@@ -659,15 +688,16 @@ Produttore: Mikrotikls SIA,Unijas 2,Riga, Lettonia, LV1039.
 **Fyrstu skrefin:**
 
 - Ábyrgðu þig á að Internet-þjónustuveitandinn þinn leyfi breytingar á öruggu og úthluta sjálfkrafa IP-tölu;
+- Vinsamlegast tengdu loftnet við tækið áður en þú tengir það við aflgjafa;
 - Tengdu ISP snúruna við Ethernet1 portinn;
 - Tengdu tækið við rafmagnsaflið;
 - Tengdu þig við tækið í gegnum einhvern af netþáttum, nema Ethernet1, eða þráðlausa netið "MikroTik-..." (gangtu úr skugga um að athuga þráðlausa lykla á merki);
-- Búið til tengingu með því að nota farsímaforrit. Eða notaðu Webfig í vafra eða stilliverkfærið "WinBox" á [https://mt.lv/winbox](https://mt.lv/winbox);
-- Byrjaðu uppsetningu innan valins tóls með sjálfgefinni IP-tölu 192.168.88.1. Ef IP-talan er ekki tiltæk, nottu Winbox og veldu "Neighbors" flipann til að finna tækið;
+- Búið til tengingu með því að nota farsímaforrit. Eða notaðu WebFig í vafra eða stilliverkfærið "WinBox" á [https://mt.lv/winbox](https://mt.lv/winbox); **margar stillingaraðferðir eru í boði til að tryggja aðgengi;**
+- Byrjaðu uppsetningu innan valins tóls með sjálfgefinni IP-tölu 192.168.88.1. Ef IP-talan er ekki tiltæk, nottu WinBox og veldu "Neighbors" flipann til að finna tækið;
 - Halda áfram að tengjast með því að nota MAC-tölu. Notendanafnið er "admin" og engin lykilorð (eða, í sumum gerðum, athugaðu notenda- og þráðlaus lykilorð á klisterinu);
 - Smelltu á "Check for updates" hnappinn og uppfærðu RouterOS í nýjustu útgáfu;
-- Ef þú vilt uppfæra tækið handvirkt, heimsaðu á vefsíðu vöru á [https://mikrotik.com/products](https://mikrotik.com/products) til að finna vöruna þína. Þau pakkar sem þú þarfnast eru að finna í "Support&Downloads" valmyndinni;
-- Hlaða niður pökkum í WebFig eða Winbox "Files" valmynd og endurræsa tækið;
+- Til að uppfæra tækið handvirkt, farðu á mikrotik.com, veldu módelið þitt og finndu nauðsynlegu pakkana í kaflanum "Downloads";
+- Hlaða niður pökkum í WebFig eða WinBox "Files" valmynd og endurræsa tækið;
 - Með því að uppfæra RouterOS hugbúnaðinn á nýjustu útgáfu getur þú tryggt besta árangur, stöðugleika og öryggisuppfærslur;
 - Í "QuickSet" valmyndinni stilltu eftirfarandi: Veldu landið þitt til að nota landsreglugerðarstillingar;
 - Stilltu lykilorðið fyrir þitt þráðlausa net í vinstra reitnum;
@@ -694,6 +724,8 @@ Denne enheten må oppgraderes til RouterOS v7.10 eller den siste stabile versjon
 Det er sluttbrukerens ansvar å følge lokale landsbestemmelser, inkludert drift innen lovlige frekvenskanaler, utgangseffekt, kablingskrav og DFS-krav (Dynamic Frequency Selection). Alle MikroTik radioenheter må installeres i henhold til instruksjonene.
 :::
 
+Denne hurtigveiledningen dekker modellene: RB4011iGS+5HacQ2HnD-IN.
+
 *Dette er trådløs nettverksenhet. Du kan finne produktmodellnavnet på etiketten (ID).*
 *Vennligst besøk bruksanvisningen på [https://mt.lv/um-no](https://mt.lv/um-no) for den fulle oppdaterte bruksanvisningen. Eller skann QR-koden med mobiltelefonen din.*
 *De viktigste tekniske spesifikasjonene for dette produktet finner du på siste side i denne hurtigveiledningen.*
@@ -706,15 +738,16 @@ Det er sluttbrukerens ansvar å følge lokale landsbestemmelser, inkludert drift
 **Første steg:**
 
 - Sørg for at Internettleverandøren din tillater endringer i maskinvaren og automatisk tildeler en IP-adresse;
+- Fest antenner til enheten før du kobler til strømkilden;
 - Koble ISP-kabelen til Ethernet1-porten;
 - Koble enheten til strømkilden;
 - Koble til enheten gjennom en av portene, unntatt Ethernet1, eller det trådløse nettverket "MikroTik-..." (pass på å sjekke de trådløse passordene på etiketten);
-- Opprett forbindelse ved hjelp av en mobilapplikasjon. Alternativt kan du bruke Webfig i en nettleser eller konfigurasjonsverktøyet "WinBox" på [https://mt.lv/winbox](https://mt.lv/winbox);
-- Start konfigurasjonen innenfor det valgte verktøyet ved hjelp av standard IP-adresse 192.168.88.1. Hvis IP-adressen ikke er tilgjengelig, bruk Winbox og velg fanen "Neighbors" for å finne enheten;
+- Opprett forbindelse ved hjelp av en mobilapplikasjon. Alternativt kan du bruke WebFig i en nettleser eller konfigurasjonsverktøyet "WinBox" på [https://mt.lv/winbox](https://mt.lv/winbox); **flere konfigurasjonsmetoder er tilgjengelige for å sikre tilgjengelighet;**
+- Start konfigurasjonen innenfor det valgte verktøyet ved hjelp av standard IP-adresse 192.168.88.1. Hvis IP-adressen ikke er tilgjengelig, bruk WinBox og velg fanen "Neighbors" for å finne enheten;
 - Fortsett å koble til ved å bruke MAC-adressen. Brukernavnet er "admin", og det er ingen passord (eller, for noen modeller, sjekk bruker- og trådløse passord på etiketten);
 - Klikk på "Check for updates" -knappen og oppdater RouterOS til den nyeste versjonen;
-- For manuell oppdatering av enheten, besøk produktsiden på [https://mikrotik.com/products](https://mikrotik.com/products) for å finne produktet ditt. De nødvendige pakkene er tilgjengelige under menyen "Support&Downloads";
-- Last opp nedlastede pakker til WebFig- eller Winbox-"Files" -menyen og start enheten på nytt;
+- For manuell oppdatering av enheten, gå til mikrotik.com, velg modellen din og finn de nødvendige pakkene i seksjonen "Downloads";
+- Last opp nedlastede pakker til WebFig- eller WinBox-"Files" -menyen og start enheten på nytt;
 - Ved å oppgradere RouterOS-programvaren til den nyeste versjonen, kan du sikre optimal ytelse, stabilitet og sikkerhetsoppdateringer;
 - I "QuickSet" -menyen setter du opp følgende: Velg landet ditt for å bruke landsreguleringsinnstillinger;
 - Sett opp passordet for det trådløse nettverket ditt i det venstre feltet;
@@ -739,8 +772,9 @@ Produsent: Mikrotikls SIA,Unijas 2,Riga, Latvia, LV1039.
 :::warning
 Šį įrenginį reikia atnaujinti į „RouterOS v7.10“ arba naujausią stabilią versiją, kad būtų užtikrinta, jog laikomasi vietos valdžios institucijų taisyklių!
 Galutiniai vartotojai privalo laikytis vietos įstatymų, įskaitant veikimą teisėtais dažnio kanalais, išėjimo galią, kabelių reikalavimus ir dinaminio dažnio pasirinkimo (DFS) reikalavimus. Visi „MikroTik“ radijo įrenginiai turi būti įdiegti pagal instrukcijas.
-Šis trumpasis vadovas apima modelius: RB4011iGS+5HacQ2HnD-IN
 :::
+
+Šis trumpasis vadovas apima modelius: RB4011iGS+5HacQ2HnD-IN
 
 *Tai yra belaidžio tinklo įrenginys. Produkto modelio pavadinimą galite rasti dėklo etiketėje (ID).*
 *Norėdami gauti išsamesnį vartotojo vadovą, apsilankykite vartotojo vadovo puslapyje [https://mt.lv/um-lt](https://mt.lv/um-lt). Arba nuskaitykite QR kodą savo mobiliuoju telefonu.*
@@ -754,15 +788,16 @@ Galutiniai vartotojai privalo laikytis vietos įstatymų, įskaitant veikimą te
 **Pirmieji žingsniai:**
 
 - Įsitikinkite, kad jūsų interneto paslaugų teikėjas leidžia atlikti aparatinės įrangos pakeitimus ir automatiškai priskiria IP adresą;
+- Prieš jungdami prie maitinimo šaltinio, prie įrenginio pritvirtinkite antenas;
 - Prijunkite ISP kabelį prie Ethernet1 prievado;
 - Prijunkite įrenginį prie maitinimo šaltinio;
 - Prijunkite įrenginį per bet kurį iš prievadų, išskyrus Ethernet1, arba belaidžiu tinklu "MikroTik-..." (įsitikinkite, kad patikrinate belaidžių slaptažodžius ant lipduko);
-- Sukurkite ryšį naudodami mobilųjį programėlę. Alternatyviai naudokite Webfig naršyklėje arba konfigūracijos įrankį "WinBox" adresu [https://mt.lv/winbox](https://mt.lv/winbox);
-- Pradėkite konfigūraciją pasirinktame įrankyje, naudodami numatytąją IP adresą 192.168.88.1. Jei IP adresas nepasiekiamas, naudokite Winbox ir pasirinkite skirtuką "Neighbors", kad rastumėte įrenginį;
+- Sukurkite ryšį naudodami mobilųjį programėlę. Alternatyviai naudokite WebFig naršyklėje arba konfigūracijos įrankį "WinBox" adresu [https://mt.lv/winbox](https://mt.lv/winbox); **galimi keli konfigūravimo metodai prieinamumui užtikrinti;**
+- Pradėkite konfigūraciją pasirinktame įrankyje, naudodami numatytąją IP adresą 192.168.88.1. Jei IP adresas nepasiekiamas, naudokite WinBox ir pasirinkite skirtuką "Neighbors", kad rastumėte įrenginį;
 - Tęskite prisijungdami naudodami MAC adresą. Vartotojo vardas yra "admin", ir nėra slaptažodžio (arba, kai kuriems modeliams, patikrinkite vartotojo ir belaidžio slaptažodžius ant lipduko);
 - Paspauskite mygtuką "Check for updates" ir atnaujinkite RouterOS iki naujausios versijos;
-- Rankiniam prietaiso atnaujinimui apsilankykite produktų puslapyje adresu [https://mikrotik.com/products](https://mikrotik.com/products) ir suraskite savo produktą. Reikalingi paketai prieinami "Support&Downloads" meniu;
-- Įkraukite atsisiųstus paketus į WebFig arba Winbox "Files" meniu ir paleiskite prietaisą iš naujo;
+- Norėdami rankiniu būdu atnaujinti įrenginį, eikite į mikrotik.com, pasirinkite savo modelį ir raskite reikalingus paketus skiltyje "Downloads";
+- Įkraukite atsisiųstus paketus į WebFig arba WinBox "Files" meniu ir paleiskite prietaisą iš naujo;
 - Atnaujindami RouterOS programinę įrangą iki naujausios versijos, galite užtikrinti optimalų našumą, stabilumą ir saugumo atnaujinimus;
 - Meniu "QuickSet" nustatykite šiuos parametrus: Pasirinkite savo šalį, kad galėtumėte taikyti šalies reguliavimo nustatymus;
 - Nustatykite belaidžio tinklo slaptažodį kairėje srityje;
@@ -787,8 +822,9 @@ Gamintojas: Mikrotikls SIA,Unijas 2,Ryga, Latvija, LV1039.
 :::warning
 Šīs ierīces programmatūra ir jāatjaunina uz RouterOS v7.10 vai jaunāku stabilo versiju, lai nodrošinātu atbilstību vietējās valsts likumdošanai.
 Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot darbību likumīgos frekvences kanālos, jaudas izvadi, kabeļu prasības un dinamiskās frekvences izvēles (DFS) prasības. Visām MikroTik radio ierīcēm jābūt uzstādītām atbilstoši instrukcijām.
-Šī īsā rokasgrāmata aptver modeļus: RB4011iGS+5HacQ2HnD-IN
 :::
+
+Šī īsā rokasgrāmata aptver modeļus: RB4011iGS+5HacQ2HnD-IN
 
 *Šī ir bezvadu tīkla ierīce. Produkta modeļa nosaukumu varat atrast uz produkta iepakojuma (ID).*
 *Lūdzu, apmeklējiet lietotāja rokasgrāmatas lapu [https://mt.lv/um-lv](https://mt.lv/um-lv), lai iegūtu pilnīgu un atjauninātu lietotāja rokasgrāmatu. Vai arī skenējiet QR kodu ar savu mobilo tālruni.*
@@ -802,15 +838,16 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 **Pirmie soļi:**
 
 - Pārliecinieties, vai jūsu interneta pakalpojumu sniedzējs ļauj veikt aparatūras izmaiņas un automātiski piešķir IP adresi;
+- Lūdzu, savienojiet antenas ar ierīci pirms pieslēdzat strāvas avotu;
 - Pieslēdziet ISP kabeli pie Ethernet1 portas;
 - Pieslēdziet ierīci strāvas avotam;
 - Pieslēdzieties ierīcei caur jebkuru no portiem, izņemot Ethernet1, vai bezvadu tīklam "MikroTik-..." (pārliecinieties, ka pārbaudāt bezvadu paroles uz uzlīmes);
-- Izveidojiet savienojumu, izmantojot mobilās lietotnes. Kā alternatīvu varat izmantot Webfig pārlūkprogrammā vai konfigurācijas rīku "WinBox" vietnē [https://mt.lv/winbox](https://mt.lv/winbox);
-- Sāciet konfigurēt izvēlētajā rīkā, izmantojot noklusēto IP adresi 192.168.88.1. Ja IP adrese nav pieejama, izmantojiet Winbox un izvēlieties cilni "Neighbors", lai atrastu ierīci;
+- Izveidojiet savienojumu, izmantojot mobilās lietotnes. Kā alternatīvu varat izmantot WebFig pārlūkprogrammā vai konfigurācijas rīku "WinBox" vietnē [https://mt.lv/winbox](https://mt.lv/winbox); **vairāki konfigurēšanas veidi ir pieejami piekļūstamības nodrošināšanai;**
+- Sāciet konfigurēt izvēlētajā rīkā, izmantojot noklusēto IP adresi 192.168.88.1. Ja IP adrese nav pieejama, izmantojiet WinBox un izvēlieties cilni "Neighbors", lai atrastu ierīci;
 - Turpiniet savienojumu, izmantojot MAC adresi. Lietotājvārds ir "admin", un nav paroles (vai dažiem modeļiem pārbaudiet lietotāja un bezvadu paroles uz uzlīmes);
 - Noklikšķiniet uz pogas "Check for updates" un atjauniniet RouterOS līdz jaunākajai versijai;
-- Ierīces manuālai atjaunināšanai apmeklējiet produktu lapu vietnē [https://mikrotik.com/products](https://mikrotik.com/products), lai atrastu savu produktu. Nepieciešamie pakotnes ir pieejamas izvēlnē "Support&Downloads";
-- Augšupielādējiet lejupielādētās pakotnes uz WebFig vai Winbox sadaļu "Files" un pārstartējiet ierīci;
+- Lai manuāli atjauninātu ierīci, apmeklējiet mikrotik.com, izvēlieties savu modeli un atrodiet nepieciešamās pakotnes sadaļā "Downloads";
+- Augšupielādējiet lejupielādētās pakotnes uz WebFig vai WinBox sadaļu "Files" un pārstartējiet ierīci;
 - Atjauninot savu RouterOS programmatūru līdz jaunākajai versijai, varat nodrošināt optimālu veiktspēju, stabilitāti un drošības atjauninājumus;
 - Sadaļā "QuickSet" iestatiet šādi: Izvēlieties savu valsti, lai piemērotu valsts regulējuma iestatījumus;
 - Iestatiet savu bezvadu tīkla paroli kreisajā laukumā;
@@ -835,8 +872,9 @@ Ražotājs: Mikrotikls SIA, Ūnijas 2,Rīga, Latvija, LV1039.
 :::warning
 Dan l-apparat jeħtieġ li jiġi aġġornat għal RouterOS v7.10 jew l-aħħar verżjoni stabbli, sabiex tkun assigurata l-konformità mar-regolamenti tal-awtorità lokali!
 Hija r-responsabbiltà tal-utenti finali li jsegwu r-regolamenti lokali tal-pajjiż, inkluż it-tħaddim fil-kanali tal-frekwenza legali, l-enerġija tal-ħruġ, ir-rekwiżiti tal-kejbils u r-rekwiżiti tal-Għażla Dinamika tal-Frekwenza (DFS). L-apparati kollha tar-radju MikroTik għandhom jiġu installati skond l-istruzzjonijiet.
-Din il-Gwida Quick tkopri mudelli: RB4011iGS+5HacQ2HnD-IN
 :::
+
+Din il-Gwida Quick tkopri mudelli: RB4011iGS+5HacQ2HnD-IN
 
 *Dan huwa Apparat tan-Netwerk Wireless. Tista 'ssib l-isem tal-mudell tal-prodott fuq it-tikketta tal-każ (ID).*
 *Jekk jogħġbok żur il-paġna manwal tal-utent fuq [https://mt.lv/um-mt](https://mt.lv/um-mt) għall-manwal aġġornat tal-utent. Jew skennja l-kodiċi QR bit-telefon ċellulari tiegħek.*
@@ -850,15 +888,16 @@ Din il-Gwida Quick tkopri mudelli: RB4011iGS+5HacQ2HnD-IN
 **L-ewwel passi:**
 
 - Ċertifika li l-fornitur ta 'servizz tal-internet tiegħek tippermetti bidliet fil-ħardwer u jintwera awtomatikament indirizz IP;
+- Jekk jogħġbok waħħal antenni mal-apparat, qabel ma tikkonnettja mas-sors tal-enerġija;
 - Ikkonnetta il-kaċċatur tal-fornitur tal-internet għall-port Ethernet1;
 - Ikkonnetta l-apparat għall-sors tal-ħasil;
 - Ikkonnetta mal-apparat permezz ta 'waħda mill-portijiet, bla Ethernet1, jew il-ħsieb bla wajers "MikroTik-..." (assigura li tikkontrolla l-passwords bla wajers fuq il-marcatur);
-- Ewlenija bl-użu ta 'applikazzjoni mobbli. Bħala alternattiva, uża l-Webfig f'browser jew l-għodda ta' konfigurazzjoni "WinBox" fuq [https://mt.lv/winbox](https://mt.lv/winbox);
-- Ibda l-konfigurazzjoni fi ħdan l-għażla tal-għodda, bl-użu tal-indirizz IP predefinit 192.168.88.1. Jekk l-indirizz IP mhux disponibbli, uża l-Winbox u għażel it-tab "Neighbors" biex issib id-dispożitt;
+- Ewlenija bl-użu ta 'applikazzjoni mobbli. Bħala alternattiva, uża l-WebFig f'browser jew l-għodda ta' konfigurazzjoni "WinBox" fuq [https://mt.lv/winbox](https://mt.lv/winbox); **metodi multipli ta’ konfigurazzjoni huma disponibbli biex tiġi żgurata l-aċċessibbiltà;**
+- Ibda l-konfigurazzjoni fi ħdan l-għażla tal-għodda, bl-użu tal-indirizz IP predefinit 192.168.88.1. Jekk l-indirizz IP mhux disponibbli, uża l-WinBox u għażel it-tab "Neighbors" biex issib id-dispożitt;
 - Żomm mill-quddiem biex tikkolet b'indirizz MAC. L-username huwa "admin," u m'hemm l-ebda password (jew, għal xi mudelli, iċċekkja l-kodiċijiet tal-utent u t-tal-wi-fi fuq l-isticker);
 - Ikklikkja fuq il-buttuna "Check for updates" u agħġorna l-RouterOS għall-aħħar verżjoni;
-- Għal aġġornament manwali tal-apparat, żur il-paġna tal-prodotti fuq [https://mikrotik.com/products](https://mikrotik.com/products) biex tiskopri l-prodott tiegħek. Il-pakketti meħtieġa huma disponibbli taħt il-meni "Support&Downloads";
-- Żid id-pakketti li dawn tniżżel fil-meni "Files" ta 'WebFig jew Winbox u rirreboot l-apparat;
+- Għal aġġornament manwali tal-apparat, żur mikrotik.com, agħżel il-mudell tiegħek u sib il-pakketti meħtieġa fis-sezzjoni "Downloads";
+- Żid id-pakketti li dawn tniżżel fil-meni "Files" ta 'WebFig jew WinBox u rirreboot l-apparat;
 - Billi taġġorna l-software RouterOS għall-aħħar verżjoni, tista 'tiżgura prestazzjoni, stabbiltà u aġġornamenti ta' sikurezza ottimali;
 - Fl-menù "QuickSet" iwaqqaf l-iskont segwenti: Agħżel pajjiżek biex tapplika settings tar-regolazzjoni tal-pajjiż;
 - Isetta il-password tal-netwerk tal-wi-fi tiegħek fis-suq;
@@ -883,8 +922,9 @@ Manifattur: Mikrotikls SIA, Unijas 2, Riga, il-Latvja, LV1039.
 :::warning
 Dit apparaat moet worden geüpgraded naar RouterOS v7.10 of de nieuwste stabiele versie, om te voldoen aan de lokale regelgeving!
 Het is de verantwoordelijkheid van de eindgebruiker om de lokale landelijke voorschriften te volgen, waaronder de werking binnen de wettelijke frequentiekanalen, uitgangsvermogen, bekabelingsvereisten en vereisten voor dynamische frequentiekeuze (DFS). Alle MikroTik-radioapparaten moeten volgens de instructies worden geïnstalleerd.
-Deze beknopte handleiding behandelt modellen: RB4011iGS+5HacQ2HnD-IN
 :::
+
+Deze beknopte handleiding behandelt modellen: RB4011iGS+5HacQ2HnD-IN
 
 *Dit is een draadloos netwerkapparaat. U kunt de naam van het productmodel vinden op het etiket van de behuizing (ID).*
 *Ga naar de gebruikerspagina op [https://mt.lv/um-nl](https://mt.lv/um-nl) voor de volledige bijgewerkte gebruikershandleiding. Of scan de QR-code met uw mobiele telefoon.*
@@ -898,15 +938,16 @@ Deze beknopte handleiding behandelt modellen: RB4011iGS+5HacQ2HnD-IN
 **Eerste stappen:**
 
 - Zorg ervoor dat uw internetprovider hardwarewijzigingen toestaat en automatisch een IP-adres toewijst;
+- Bevestig antennes op het apparaat voordat u het op de stroombron aansluit;
 - Sluit de ISP-kabel aan op poort Ethernet1;
 - Sluit het apparaat aan op de stroombron;
 - Verbind met het apparaat via een van de poorten, met uitzondering van Ethernet1, of het draadloze netwerk "MikroTik-..." (controleer de draadloze wachtwoorden op het etiket);
-- Maak verbinding met behulp van een mobiele applicatie. Als alternatief kunt u Webfig gebruiken in een webbrowser of het configuratiehulpmiddel "WinBox" op [https://mt.lv/winbox](https://mt.lv/winbox);
-- Start de configuratie binnen het gekozen gereedschap met het standaard IP-adres 192.168.88.1. Als het IP-adres niet beschikbaar is, gebruik Winbox en kies het tabblad "Neighbors" om het apparaat te vinden;
+- Maak verbinding met behulp van een mobiele applicatie. Als alternatief kunt u WebFig gebruiken in een webbrowser of het configuratiehulpmiddel "WinBox" op [https://mt.lv/winbox](https://mt.lv/winbox); **er zijn meerdere configuratiemethoden beschikbaar om toegankelijkheid te waarborgen;**
+- Start de configuratie binnen het gekozen gereedschap met het standaard IP-adres 192.168.88.1. Als het IP-adres niet beschikbaar is, gebruik WinBox en kies het tabblad "Neighbors" om het apparaat te vinden;
 - Ga verder met verbinden met behulp van het MAC-adres. De gebruikersnaam is "admin" en er is geen wachtwoord (of, voor sommige modellen, controleer de gebruikers- en draadloze wachtwoorden op de sticker);
 - Klik op de knop "Check for updates" en update RouterOS naar de nieuwste versie;
-- Voor een handmatige update van het apparaat, bezoek de productpagina op [https://mikrotik.com/products](https://mikrotik.com/products) om uw product te vinden. De benodigde pakketten zijn toegankelijk onder het menu "Support&Downloads";
-- Upload gedownloade pakketten naar het WebFig- of Winbox-"Files"-menu en herstart het apparaat;
+- Voor een handmatige update van het apparaat, ga naar mikrotik.com, selecteer uw model en vind de benodigde pakketten in de sectie "Downloads";
+- Upload gedownloade pakketten naar het WebFig- of WinBox-"Files"-menu en herstart het apparaat;
 - Door uw RouterOS-software bij te werken naar de nieuwste versie, kunt u optimale prestaties, stabiliteit en beveiligingsupdates garanderen;
 - In het "QuickSet"-menu stelt u het volgende in: Kies uw land om landreguleringsinstellingen toe te passen;
 - Stel uw draadloze netwerkwachtwoord in het linker veld in;
@@ -931,8 +972,9 @@ Fabrikant: Mikrotikls SIA,Unijas 2,Riga, Letland, LV1039.
 :::warning
 To urządzenie musi zostać zaktualizowane do wersji RouterOS v7.10 lub najnowszej stabilnej wersji, aby zapewnić zgodność z lokalnymi przepisami!
 Użytkownicy końcowi są zobowiązani do przestrzegania lokalnych przepisów krajowych, w tym działania w ramach legalnych kanałów częstotliwości, mocy wyjściowej, wymagań dotyczących okablowania i wymagań dynamicznego wyboru częstotliwości (DFS). Wszystkie urządzenia radiowe MikroTik należy zainstalować zgodnie z instrukcjami.
-Niniejszy Krótki przewodnik obejmuje modele: RB4011iGS+5HacQ2HnD-IN
 :::
+
+Niniejszy Krótki przewodnik obejmuje modele: RB4011iGS+5HacQ2HnD-IN
 
 *To jest urządzenie sieci bezprzewodowej. Nazwę modelu produktu można znaleźć na etykiecie skrzynki (ID).*
 *Odwiedź stronę instrukcji użytkownika na [https://mt.lv/um-pl](https://mt.lv/um-pl), aby uzyskać pełną aktualną instrukcję obsługi. Lub zeskanuj kod QR za pomocą telefonu komórkowego.*
@@ -946,15 +988,16 @@ Niniejszy Krótki przewodnik obejmuje modele: RB4011iGS+5HacQ2HnD-IN
 **Pierwsze kroki:**
 
 - Upewnij się, że dostawca usług internetowych zezwala na zmiany sprzętu i automatycznie przypisuje adres IP;
+- Proszę podłączyć anteny do urządzenia, przed podłączeniem do źródła zasilania;
 - Podłącz kabel dostawcy usług internetowych do portu Ethernet1;
 - Podłącz urządzenie do źródła zasilania;
 - Połącz się z urządzeniem za pomocą jednego z portów, z wyłączeniem Ethernet1, lub z siecią bezprzewodową "MikroTik-..." (sprawdź hasła do sieci bezprzewodowej na naklejce);
-- Utwórz połączenie za pomocą aplikacji mobilnej. Alternatywnie użyj Webfig w przeglądarce internetowej lub narzędzia konfiguracyjnego "WinBox" pod adresem [https://mt.lv/winbox](https://mt.lv/winbox);
-- Rozpocznij konfigurację w wybranym narzędziu, używając domyślnego adresu IP 192.168.88.1. Jeśli adres IP nie jest dostępny, użyj Winboxa i wybierz zakładkę "Neighbors", aby odnaleźć urządzenie;
+- Utwórz połączenie za pomocą aplikacji mobilnej. Alternatywnie użyj WebFig w przeglądarce internetowej lub narzędzia konfiguracyjnego "WinBox" pod adresem [https://mt.lv/winbox](https://mt.lv/winbox); **dostępnych jest wiele metod konfiguracji w celu zapewnienia dostępności;**
+- Rozpocznij konfigurację w wybranym narzędziu, używając domyślnego adresu IP 192.168.88.1. Jeśli adres IP nie jest dostępny, użyj WinBoxa i wybierz zakładkę "Neighbors", aby odnaleźć urządzenie;
 - Przejdź do połączenia za pomocą adresu MAC. Nazwa użytkownika to "admin", a hasła brak (lub, dla niektórych modeli, sprawdź hasła użytkownika i do sieci bezprzewodowej na naklejce);
 - Kliknij przycisk "Check for updates" i zaktualizuj RouterOS do najnowszej wersji;
-- Dla ręcznej aktualizacji urządzenia odwiedź stronę produktów na [https://mikrotik.com/products](https://mikrotik.com/products), aby znaleźć swój produkt. Wymagane pakiety są dostępne w menu "Support&Downloads";
-- Wgraj pobrane pakiety do menu "Files" w WebFig lub Winbox i zrestartuj urządzenie;
+- Aby ręcznie zaktualizować urządzenie, odwiedź mikrotik.com, wybierz swój model i znajdź wymagane pakiety w sekcji "Downloads";
+- Wgraj pobrane pakiety do menu "Files" w WebFig lub WinBox i zrestartuj urządzenie;
 - Aktualizując oprogramowanie RouterOS do najnowszej wersji, zapewnisz optymalną wydajność, stabilność i aktualizacje zabezpieczeń;
 - W menu "QuickSet" skonfiguruj następujące: Wybierz swój kraj, aby zastosować ustawienia regulacji krajowej;
 - Skonfiguruj hasło do swojej sieci bezprzewodowej w lewym polu;
@@ -979,8 +1022,9 @@ Producent: Mikrotikls SIA,Unijas 2,Riga, Łotwa, LV1039.
 :::warning
 Este dispositivo precisa ser atualizado para o RouterOS v7.10 ou a versão estável mais recente, para garantir a conformidade com os regulamentos das autoridades locais!
 É responsabilidade do usuário final seguir as regulamentações locais do país, incluindo a operação dentro dos canais legais de frequência, potência de saída, requisitos de cabeamento e requisitos de Seleção Dinâmica de Frequência (DFS). Todos os dispositivos de rádio MikroTik devem ser instalados de acordo com as instruções.
-Este Guia Rápido abrange modelos: RB4011iGS+5HacQ2HnD-IN
 :::
+
+Este Guia Rápido abrange modelos: RB4011iGS+5HacQ2HnD-IN
 
 *Este é o dispositivo de rede sem fio. Você pode encontrar o nome do modelo do produto no rótulo da caixa (ID).*
 *Visite a página do manual do usuário em [https://mt.lv/um-pt](https://mt.lv/um-pt) para obter o manual do usuário completo e atualizado. Ou digitalize o código QR com seu telefone celular.*
@@ -994,15 +1038,16 @@ Este Guia Rápido abrange modelos: RB4011iGS+5HacQ2HnD-IN
 **Primeiros passos:**
 
 - Certifique-se de que o provedor de serviços de Internet permite alterações de hardware e atribui automaticamente um endereço IP;
+- Conecte antenas ao dispositivo antes de conectá-lo à fonte de alimentação;
 - Conecte o cabo do provedor de serviços de Internet à porta Ethernet1;
 - Conecte o dispositivo à fonte de alimentação;
 - Conecte-se ao dispositivo através de qualquer uma das portas, exceto Ethernet1, ou pela rede sem fio "MikroTik-..." (verifique as senhas da rede sem fio na etiqueta);
-- Estabelecer uma conexão usando um aplicativo móvel. Alternativamente, use o Webfig em um navegador da web ou a ferramenta de configuração "WinBox" em [https://mt.lv/winbox](https://mt.lv/winbox);
-- Inicie a configuração dentro da ferramenta escolhida, usando o endereço IP padrão 192.168.88.1. Se o endereço IP não estiver disponível, use o Winbox e escolha a guia "Neighbors" para encontrar o dispositivo;
+- Estabelecer uma conexão usando um aplicativo móvel. Alternativamente, use o WebFig em um navegador da web ou a ferramenta de configuração "WinBox" em [https://mt.lv/winbox](https://mt.lv/winbox); **estão disponíveis vários métodos de configuração para garantir a acessibilidade;**
+- Inicie a configuração dentro da ferramenta escolhida, usando o endereço IP padrão 192.168.88.1. Se o endereço IP não estiver disponível, use o WinBox e escolha a guia "Neighbors" para encontrar o dispositivo;
 - Prossiga para se conectar usando o endereço MAC. O nome de usuário é "admin", e não há senha (ou, para alguns modelos, verifique as senhas do usuário e sem fio no adesivo);
 - Clique no botão "Check for updates" e atualize o RouterOS para a versão mais recente;
-- Para uma atualização manual do dispositivo, visite a página de produtos em [https://mikrotik.com/products](https://mikrotik.com/products) para encontrar seu produto. Os pacotes necessários estão acessíveis no menu "Support&Downloads";
-- Carregue os pacotes baixados no menu "Files" do WebFig ou Winbox e reinicie o dispositivo;
+- Para atualizar manualmente o dispositivo, visite mikrotik.com, selecione o seu modelo e localize os pacotes necessários na seção "Downloads";
+- Carregue os pacotes baixados no menu "Files" do WebFig ou WinBox e reinicie o dispositivo;
 - Ao atualizar seu software RouterOS para a versão mais recente, você pode garantir desempenho, estabilidade e atualizações de segurança ideais;
 - No menu "QuickSet", configure o seguinte: Escolha o seu país para aplicar as configurações de regulamentação do país;
 - Configure a senha da sua rede sem fio no campo esquerdo;
@@ -1027,8 +1072,9 @@ Fabricante: Mikrotikls SIA,Unijas 2,Riga, Letônia, LV1039.
 :::warning
 Acest dispozitiv trebuie actualizat la RouterOS v7.10 sau la cea mai recentă versiune stabilă, pentru a asigura respectarea reglementărilor autorității locale!
 Este responsabilitatea utilizatorilor finali să urmeze reglementările locale ale țării, inclusiv operarea în cadrul canalelor de frecvență legale, puterea de ieșire, cerințele de cablare și cerințele de selecție a frecvenței dinamice (DFS). Toate dispozitivele radio MikroTik trebuie instalate conform instrucțiunilor.
-Acest Ghid rapid acoperă modele: RB4011iGS+5HacQ2HnD-IN
 :::
+
+Acest Ghid rapid acoperă modele: RB4011iGS+5HacQ2HnD-IN
 
 *Acesta este dispozitivul de rețea wireless. Puteți găsi numele modelului produsului pe eticheta carcasei (ID).*
 *Vă rugăm să vizitați pagina manualului utilizatorului de pe [https://mt.lv/um-ro](https://mt.lv/um-ro) pentru manualul complet actualizat. Sau scanează codul QR cu telefonul tău mobil.*
@@ -1042,15 +1088,16 @@ Acest Ghid rapid acoperă modele: RB4011iGS+5HacQ2HnD-IN
 **Primii pasi:**
 
 - Asigurați-vă că furnizorul dvs. de servicii internet permite modificările de hardware și atribuie automat o adresă IP;
+- Vă rugăm să atașați antenele la dispozitiv, înainte de a vă conecta la sursa de alimentare;
 - Conectați cablul furnizorului de servicii internet la portul Ethernet1;
 - Conectați dispozitivul la sursa de alimentare;
 - Conectați-vă la dispozitiv printr-unul dintre porturi, cu excepția Ethernet1, sau prin rețeaua wireless "MikroTik-..." (verificați parolele wireless pe autocolant);
-- Stabiliți o conexiune folosind o aplicație mobilă. Alternativ, utilizați Webfig într-un browser web sau instrumentul de configurare "WinBox" la [https://mt.lv/winbox](https://mt.lv/winbox);
-- Începeți configurarea în instrumentul ales, utilizând adresa IP implicită 192.168.88.1. Dacă adresa IP nu este disponibilă, utilizați Winbox și alegeți fila "Neighbors" pentru a găsi dispozitivul;
+- Stabiliți o conexiune folosind o aplicație mobilă. Alternativ, utilizați WebFig într-un browser web sau instrumentul de configurare "WinBox" la [https://mt.lv/winbox](https://mt.lv/winbox); **sunt disponibile mai multe metode de configurare pentru a asigura accesibilitatea;**
+- Începeți configurarea în instrumentul ales, utilizând adresa IP implicită 192.168.88.1. Dacă adresa IP nu este disponibilă, utilizați WinBox și alegeți fila "Neighbors" pentru a găsi dispozitivul;
 - Continuați să vă conectați utilizând adresa MAC. Numele de utilizator este "admin", și nu există nicio parolă (sau, pentru unele modele, verificați parolele de utilizator și wireless de pe autocolant);
 - Faceți clic pe butonul "Check for updates" și actualizați RouterOS la cea mai recentă versiune;
-- Pentru o actualizare manuală a dispozitivului, vizitați pagina de produse la [https://mikrotik.com/products](https://mikrotik.com/products) pentru a vă găsi produsul. Pachetele necesare sunt accesibile în meniul "Support&Downloads";
-- Încărcați pachetele descărcate în meniul "Files" al WebFig sau Winbox și reporniți dispozitivul;
+- Pentru actualizarea manuală a dispozitivului, accesați mikrotik.com, selectați modelul dvs. și găsiți pachetele necesare în secțiunea "Downloads";
+- Încărcați pachetele descărcate în meniul "Files" al WebFig sau WinBox și reporniți dispozitivul;
 - Prin actualizarea software-ului RouterOS la cea mai recentă versiune, puteți asigura performanțe, stabilitate și actualizări de securitate optime;
 - În meniul "QuickSet" configurați următoarele: Alegeți țara pentru a aplica setările de reglementare ale țării;
 - Configurați parola rețelei wireless în câmpul din stânga;
@@ -1075,8 +1122,9 @@ Producător: Mikrotikls SIA,Unijas 2,Riga, Letonia, LV1039.
 :::warning
 Toto zariadenie musí byť aktualizované na RouterOS v7.10 alebo na najnovšiu stabilnú verziu, aby sa zabezpečilo dodržiavanie predpisov miestnych úradov!
 Je na konečných užívateľoch, aby dodržiavali miestne predpisy, vrátane prevádzky v rámci legálnych frekvenčných kanálov, výstupného výkonu, požiadaviek na kabeláž a požiadaviek na dynamický výber frekvencie (DFS). Všetky rádiové zariadenia MikroTik musia byť nainštalované podľa pokynov.
-Tento Stručný sprievodca sa vzťahuje na modely: RB4011iGS+5HacQ2HnD-IN
 :::
+
+Tento Stručný sprievodca sa vzťahuje na modely: RB4011iGS+5HacQ2HnD-IN
 
 *Toto je bezdrôtové sieťové zariadenie. Názov modelu produktu nájdete na štítku prípadu (ID).*
 *Úplnú aktualizovanú používateľskú príručku nájdete na stránke používateľskej príručky na adrese [https://mt.lv/um-sk](https://mt.lv/um-sk). Alebo naskenujte QR kód pomocou mobilného telefónu.*
@@ -1090,15 +1138,16 @@ Tento Stručný sprievodca sa vzťahuje na modely: RB4011iGS+5HacQ2HnD-IN
 **Prvé kroky:**
 
 - Uistite sa, že váš poskytovateľ internetových služieb umožňuje zmeny v hardvéri a automaticky prideliť IP adresu;
+- Pred pripojením k zdroju napájania pripojte k zariadeniu antény;
 - Pripojte kábel poskytovateľa internetových služieb k portu Ethernet1;
 - Pripojte zariadenie k zdroju napájania;
 - Pripojte sa k zariadeniu prostredníctvom ktorehokoľvek z portov s výnimkou Ethernet1 alebo bezdrôtovej siete "MikroTik-..." (skontrolujte heslá k bezdrôtovej sieti na štítku);
-- Vytvorte pripojenie pomocou mobilnej aplikácie. Alternatívne použite Webfig v webovom prehliadači alebo nástroj na konfiguráciu "WinBox" na adrese [https://mt.lv/winbox](https://mt.lv/winbox);
-- Spustite konfiguráciu vo vybranom nástroji s predvolenou IP adresou 192.168.88.1. Ak adresa IP nie je k dispozícii, použite Winbox a vyberte kartu "Neighbors", aby ste zariadenie našli;
+- Vytvorte pripojenie pomocou mobilnej aplikácie. Alternatívne použite WebFig v webovom prehliadači alebo nástroj na konfiguráciu "WinBox" na adrese [https://mt.lv/winbox](https://mt.lv/winbox); **na zabezpečenie prístupnosti sú k dispozícii viaceré metódy konfigurácie;**
+- Spustite konfiguráciu vo vybranom nástroji s predvolenou IP adresou 192.168.88.1. Ak adresa IP nie je k dispozícii, použite WinBox a vyberte kartu "Neighbors", aby ste zariadenie našli;
 - Pokračujte v pripájaní pomocou MAC adresy. Užívateľské meno je "admin" a nie je žiadne heslo (alebo, pre niektoré modely, skontrolujte užívateľské a bezdrôtové heslá na štítku);
 - Kliknite na tlačidlo "Check for updates" a aktualizujte RouterOS na najnovšiu verziu;
-- Pre manuálne aktualizovanie zariadenia navštívte stránku produktov na [https://mikrotik.com/products](https://mikrotik.com/products), aby ste našli svoj produkt. Požadované balíky sú dostupné v ponuke "Support&Downloads";
-- Nahrajte stiahnuté balíky do menu "Files" v aplikácii WebFig alebo Winbox a reštartujte zariadenie;
+- Na manuálnu aktualizáciu zariadenia navštívte mikrotik.com, vyberte svoj model a nájdite požadované balíčky v sekcii "Downloads";
+- Nahrajte stiahnuté balíky do menu "Files" v aplikácii WebFig alebo WinBox a reštartujte zariadenie;
 - Aktualizáciou softvéru RouterOS na najnovšiu verziu môžete zabezpečiť optimálny výkon, stabilitu a bezpečnostné aktualizácie;
 - V menu "QuickSet" nastavte nasledujúce: Vyberte svoju krajinu, aby ste aplikovali nastavenia regulácie krajiny;
 - Nastavte heslo k vašej bezdrôtovej sieti v ľavom poli;
@@ -1123,8 +1172,9 @@ Výrobca: Mikrotikls SIA,Unijas 2,Riga, Lotyšsko, LV1039.
 :::warning
 To napravo je treba nadgraditi na RouterOS v7.10 ali najnovejšo stabilno različico, da se zagotovi skladnost z lokalnimi predpisi!
 Končni uporabniki so dolžni upoštevati lokalne predpise, vključno z delovanjem v zakonitih frekvenčnih kanalih, izhodno močjo, zahtevami za kabliranje in zahtevami dinamičnega izbiranja frekvenc (DFS). Vse radijske naprave MikroTik morajo biti nameščene v skladu z navodili.
-Ta kratek vodnik zajema modele: RB4011iGS+5HacQ2HnD-IN
 :::
+
+Ta kratek vodnik zajema modele: RB4011iGS+5HacQ2HnD-IN
 
 *To je brezžična omrežna naprava. Ime modela izdelka najdete na nalepki (ID).*
 *Za popoln posodobitev uporabniškega priročnika obiščite stran z navodili na strani [https://mt.lv/um-sl](https://mt.lv/um-sl). Ali pa skenirajte QR kodo s svojim mobilnim telefonom.*
@@ -1138,15 +1188,16 @@ Ta kratek vodnik zajema modele: RB4011iGS+5HacQ2HnD-IN
 **Prvi koraki:**
 
 - Prepričajte se, da vaš ponudnik internetnih storitev omogoča spremembe strojne opreme in samodejno dodeli IP naslov;
+- Priključite antene na napravo, preden jo priključite na vir napajanja;
 - Povežite kabel ponudnika internetnih storitev v vrata Ethernet1;
 - Povežite napravo z napajalnikom;
 - Povežite se z napravo prek katerega koli od vrat, razen Ethernet1, ali prek brezžičnega omrežja "MikroTik-..." (preverite gesla za brezžično omrežje na nalepki);
-- Ustvarite povezavo z uporabo mobilne aplikacije. Kot alternativo uporabite Webfig v spletnem brskalniku ali orodje za konfiguracijo "WinBox" na [https://mt.lv/winbox](https://mt.lv/winbox);
-- Začnite konfiguracijo znotraj izbranega orodja, uporabite privzeti IP naslov 192.168.88.1. Če IP naslov ni na voljo, uporabite Winbox in izberite zavihek "Neighbors", da najdete napravo;
+- Ustvarite povezavo z uporabo mobilne aplikacije. Kot alternativo uporabite WebFig v spletnem brskalniku ali orodje za konfiguracijo "WinBox" na [https://mt.lv/winbox](https://mt.lv/winbox); **na voljo je več metod konfiguracije za zagotovitev dostopnosti;**
+- Začnite konfiguracijo znotraj izbranega orodja, uporabite privzeti IP naslov 192.168.88.1. Če IP naslov ni na voljo, uporabite WinBox in izberite zavihek "Neighbors", da najdete napravo;
 - Nadaljujte s povezovanjem z uporabo MAC naslova. Uporabniško ime je "admin," in gesla ni (ali, za nekatere modele, preverite gesla za uporabnika in brezžična gesla na nalepki);
 - Kliknite gumb "Check for updates" in posodobite RouterOS na najnovejšo različico;
-- Za ročno posodobitev naprave obiščite stran izdelkov na [https://mikrotik.com/products](https://mikrotik.com/products), da najdete svoj izdelek. Potrebni paketi so dostopni v meniju "Support&Downloads";
-- Naložite prenesene pakete v meni "Files" v aplikaciji WebFig ali Winbox in znova zaženite napravo;
+- Za ročno posodobitev naprave obiščite mikrotik.com, izberite svoj model in poiščite potrebne pakete v razdelku "Downloads";
+- Naložite prenesene pakete v meni "Files" v aplikaciji WebFig ali WinBox in znova zaženite napravo;
 - Z nadgradnjo programske opreme RouterOS na najnovejšo različico lahko zagotovite optimalno delovanje, stabilnost in posodobitve varnosti;
 - V meniju "QuickSet" nastavite naslednje: Izberite svojo državo, da uporabite nastavitve regulacije države;
 - Nastavite geslo za svoje brezžično omrežje v levem polju;
@@ -1173,6 +1224,8 @@ Den här enheten måste uppgraderas till RouterOS v7.10 eller den senaste stabil
 Det är slutanvändarnas ansvar att följa lokala landsregler, inklusive drift inom lagliga frekvenskanaler, utgångseffekt, kablingskrav och DFS-krav (Dynamic Frequency Selection). Alla MikroTik-radioenheter måste installeras enligt instruktionerna.
 :::
 
+Den här snabbguiden täcker modellerna: RB4011iGS+5HacQ2HnD-IN.
+
 *Det här är trådlöst nätverksenhet. Du hittar produktmodellnamnet på etiketten (ID).*
 *Besök användarmanualsidan på [https://mt.lv/um-sv](https://mt.lv/um-sv) för en fullständig uppdaterad användarmanual. Eller skanna QR-koden med din mobiltelefon.*
 *De viktigaste tekniska specifikationerna för denna produkt finns på den sista sidan i denna snabbguide.*
@@ -1185,15 +1238,16 @@ Det är slutanvändarnas ansvar att följa lokala landsregler, inklusive drift i
 **Första stegen:**
 
 - Se till att din internetleverantör tillåter hårdvaruändringar och tilldelar en IP-adress automatiskt;
+- Vänligen anslut antenner till enheten innan du ansluter till strömkällan;
 - Anslut ISP-kabeln till Ethernet1-porten;
 - Anslut enheten till strömkällan;
 - Anslut till enheten genom någon av portarna, förutom Ethernet1, eller det trådlösa nätverket "MikroTik-..." (se till att kontrollera de trådlösa lösenorden på klistermärket);
-- Skapa en anslutning med hjälp av en mobilapplikation. Alternativt använd Webfig i en webbläsare eller konfigurationsverktyget "WinBox" på [https://mt.lv/winbox](https://mt.lv/winbox);
-- Påbörja konfigurationen inom det valda verktyget med standard IP-adress 192.168.88.1. Om IP-adressen inte är tillgänglig, använd Winbox och välj fliken "Neighbors" för att hitta enheten;
+- Skapa en anslutning med hjälp av en mobilapplikation. Alternativt använd WebFig i en webbläsare eller konfigurationsverktyget "WinBox" på [https://mt.lv/winbox](https://mt.lv/winbox); **flera konfigurationsmetoder är tillgängliga för att säkerställa tillgänglighet;**
+- Påbörja konfigurationen inom det valda verktyget med standard IP-adress 192.168.88.1. Om IP-adressen inte är tillgänglig, använd WinBox och välj fliken "Neighbors" för att hitta enheten;
 - Fortsätt att ansluta med hjälp av MAC-adressen. Användarnamnet är "admin" och det finns inget lösenord (eller, för vissa modeller, kontrollera användar- och trådlösa lösenord på klistermärket);
 - Klicka på knappen "Check for updates" och uppdatera RouterOS till den senaste versionen;
-- För en manuell uppdatering av enheten, besök produktsidan på [https://mikrotik.com/products](https://mikrotik.com/products) för att hitta din produkt. De nödvändiga paketen finns under menyn "Support&Downloads";
-- Ladda upp nedladdade paket till WebFig eller Winbox "Files" -menyn och starta om enheten;
+- För manuell uppdatering av enheten, gå till mikrotik.com, välj din modell och hitta de nödvändiga paketen i avsnittet "Downloads";
+- Ladda upp nedladdade paket till WebFig eller WinBox "Files" -menyn och starta om enheten;
 - Genom att uppgradera din RouterOS-programvara till den senaste versionen kan du säkerställa optimal prestanda, stabilitet och säkerhetsuppdateringar;
 - I menyn "QuickSet" konfigurerar du följande: Välj ditt land för att tillämpa landsregleringsinställningar;
 - Ställ in ditt trådlösa nätverkslösenord i det vänstra fältet;
@@ -1218,8 +1272,9 @@ Tillverkare: Mikrotikls SIA,Unijas 2,Riga, Lettland, LV1039.
 :::warning
 该设备需要升级到RouterOS v7.10 或最新的稳定版本，以确保符合地方法规！
 最终用户有责任遵守当地国家/地区的法规，包括在合法频道内运行，输出功率，电缆要求和动态频率选择（DFS）要求。必须按照说明安装所有MikroTik无线电设备。
-本快速指南介绍了以下型号：RB4011iGS+5HacQ2HnD-IN
 :::
+
+本快速指南介绍了以下型号：RB4011iGS+5HacQ2HnD-IN
 
 *这是无线网络设备。* *您可以在包装箱标签（ID）上找到产品型号名称。*
 *请访问[https://mt.lv/um-zh](https://mt.lv/um-zh) 上的用户手册页面，以获取最新的用户手册。 或使用手机扫描QR码。*
@@ -1233,15 +1288,16 @@ Tillverkare: Mikrotikls SIA,Unijas 2,Riga, Lettland, LV1039.
 **第一步：**
 
 - 确保您的互联网服务提供商允许硬件更改并将自动分配IP地址;
+- *在连接电源之前，请先将天线连接到设备上；*
 - 将ISP电缆连接到Ethernet1端口;
 - 将设备连接到电源;
 - 通过任何端口之一连接到设备，不包括Ethernet1，或连接到无线网络"MikroTik-..."（确保在贴纸上检查无线密码）;
-- 使用移动应用程序建立连接。或者，使用Webfig在Web浏览器中或在[https://mt.lv/winbox](https://mt.lv/winbox) 上的"WinBox"配置工具;
-- 在所选工具中使用默认IP地址192.168.88.1开始配置。如果IP地址不可用，请使用Winbox并选择“邻居”选项卡查找设备;
+- 使用移动应用程序建立连接。或者，使用WebFig在Web浏览器中或在[https://mt.lv/winbox](https://mt.lv/winbox) 上的"WinBox"配置工具; **提供多种配置方法以确保可访问性；**
+- 在所选工具中使用默认IP地址192.168.88.1开始配置。如果IP地址不可用，请使用WinBox并选择“邻居”选项卡查找设备;
 - 继续使用MAC地址进行连接。用户名为"admin"，没有密码（或者，对于某些型号，请检查贴纸上的用户和无线密码）;
 - 单击"Check for updates"按钮并将RouterOS更新到最新版本;
-- 对于设备的手动更新，请访问[https://mikrotik.com/products](https://mikrotik.com/products) 上的产品页面以找到您的产品。所需的软件包可在"Support&Downloads"菜单中找到;
-- 将下载的软件包上传到WebFig或Winbox的"Files"菜单，并重新启动设备;
+- 要手动更新设备，请访问 mikrotik.com，选择您的型号，并在"Downloads"部分找到所需的软件包；
+- 将下载的软件包上传到WebFig或WinBox的"Files"菜单，并重新启动设备;
 - 通过将RouterOS软件升级到最新版本，可以确保最佳性能、稳定性和安全更新;
 - 在"QuickSet"菜单中设置以下内容: 选择您的国家以应用国家法规设置;
 - 在左侧字段中设置您的无线网络密码;
@@ -1268,6 +1324,8 @@ Tillverkare: Mikrotikls SIA,Unijas 2,Riga, Lettland, LV1039.
 Конечные пользователи несут ответственность за соблюдение местных нормативных требований, включая работу в рамках допустимых частотных каналов, выходную мощность, требования к кабельным системам и требования к динамическому выбору частоты (DFS). Все радиоустройства MikroTik должны быть установлены в соответствии с инструкциями.
 :::
 
+Это краткое руководство охватывает модели: RB4011iGS+5HacQ2HnD-IN.
+
 *Это беспроводное сетевое устройство. Вы можете найти название модели продукта на ярлыке кейса (ID).*
 *Пожалуйста, посетите страницу руководства пользователя на [https://mt.lv/um-ru](https://mt.lv/um-ru), чтобы ознакомиться с полным актуальным руководством пользователя. Или отсканируйте QR-код с помощью мобильного телефона.*
 *Наиболее важные технические характеристики этого продукта можно найти на последней странице этого Краткого руководства.*
@@ -1280,15 +1338,16 @@ Tillverkare: Mikrotikls SIA,Unijas 2,Riga, Lettland, LV1039.
 **Первые шаги:**
 
 - Убедитесь, что ваш интернет-провайдер разрешает изменения в оборудовании и автоматически назначает IP-адрес;
+- Пожалуйста, прикрепите антенны к устройству перед подключением к источнику питания;
 - Подключите кабель провайдера к порту Ethernet1;
 - Подключите устройство к источнику питания;
 - Подключитесь к устройству через любой из портов, исключая Ethernet1, или беспроводную сеть "MikroTik-..." (обязательно проверьте пароли от беспроводной сети на наклейке);
-- Установите соединение с помощью мобильного приложения. В качестве альтернативы используйте Webfig в веб-браузере или инструмент конфигурации "WinBox" по адресу [https://mt.lv/winbox](https://mt.lv/winbox);
-- Начните настройку в выбранном инструменте, используя стандартный IP-адрес 192.168.88.1. Если IP-адрес недоступен, используйте Winbox и выберите вкладку "Neighbors", чтобы найти устройство;
+- Установите соединение с помощью мобильного приложения. В качестве альтернативы используйте WebFig в веб-браузере или инструмент конфигурации "WinBox" доступный по адресу [https://mt.lv/winbox](https://mt.lv/winbox); **существует несколько методов настройки для обеспечения доступности;**
+- Начните настройку в выбранном инструменте, используя стандартный IP-адрес 192.168.88.1. Если IP-адрес недоступен, используйте WinBox и выберите вкладку "Neighbors", чтобы найти устройство;
 - Продолжайте подключение, используя MAC-адрес. Имя пользователя - "admin", и пароля нет (или, для некоторых моделей, проверьте пользовательские и беспроводные пароли на наклейке);
 - Нажмите кнопку "Check for updates" и обновите RouterOS до последней версии;
-- Для ручного обновления устройства посетите страницу продуктов на [https://mikrotik.com/products](https://mikrotik.com/products), чтобы найти свой продукт. Необходимые пакеты доступны в меню "Support&Downloads";
-- Загрузите скачанные пакеты в меню "Files" в WebFig или Winbox и перезагрузите устройство;
+- Для ручного обновления устройства зайдите на mikrotik.com, выберите свою модель и найдите необходимые пакеты в разделе "Downloads";
+- Загрузите скачанные пакеты в меню "Files" в WebFig или WinBox и перезагрузите устройство;
 - Обновив программное обеспечение RouterOS до последней версии, вы можете обеспечить оптимальную производительность, стабильность и обновления безопасности;
 - В меню "QuickSet" настройте следующее: выберите свою страну, чтобы применить настройки регулирования страны;
 - Установите пароль для вашей беспроводной сети в левом поле;
@@ -1389,15 +1448,16 @@ Tillverkare: Mikrotikls SIA,Unijas 2,Riga, Lettland, LV1039.
 **Перші кроки:**
 
 - Переконайтеся, що ваш інтернет-провайдер дозволяє зміни в апаратурі та автоматично призначає IP-адресу;
+- Будь ласка, приєднайте антени до пристрою перед підключенням до джерела живлення;
 - Підключіть кабель провайдера до порту Ethernet1;
 - Підключіть пристрій до джерела живлення;
 - Підключіться до пристрою через будь-який з портів, за винятком Ethernet1, або бездротову мережу "MikroTik-..." (обов'язково перевірте паролі від бездротової мережі на наклейці);
-- Встановіть з'єднання за допомогою мобільного додатка. В іншому випадку використовуйте Webfig у веб-браузері, або інструмент конфігурації "WinBox" за адресою [https://mt.lv/winbox](https://mt.lv/winbox);
-- Розпочніть конфігурацію в обраному інструменті, використовуючи стандартну IP-адресу 192.168.88.1. Якщо IP-адреса недоступна, використовуйте Winbox і виберіть вкладку "Neighbors", щоб знайти пристрій.
+- Встановіть з'єднання за допомогою мобільного додатка. Альтернативно, використовуйте WebFig у веб-браузері, або інструмент конфігурації "WinBox", доступний за адресою [https://mt.lv/winbox](https://mt.lv/winbox); **існує декілька методів налаштування для забезпечення доступності;**
+- Розпочніть конфігурацію за допомогою обраного інструменту, використовуючи стандартну IP-адресу 192.168.88.1. Якщо IP-адреса недоступна, використовуйте WinBox і виберіть вкладку "Neighbors", щоб знайти пристрій;
 - Продовжуйте підключення, використовуючи MAC-адресу. Ім'я користувача - "admin", і немає пароля (або, для деяких моделей, перевірте паролі користувача та бездротові паролі на наклейці);
 - Клацніть кнопку "Check for updates" і оновіть RouterOS до останньої версії;
-- Для ручного оновлення пристрою відвідайте сторінку продуктів на [https://mikrotik.com/products](https://mikrotik.com/products), щоб знайти свій продукт. Потрібні пакети доступні в меню "Support&Downloads";
-- Завантажте завантажені пакети в меню "Files" у WebFig або Winbox та перезавантажте пристрій;
+- Щоб оновити пристрій вручну, відвідайте сторінку продуктів за адресою mikrotik.com, виберіть свою модель і знайдіть потрібні пакети в розділі "Downloads";
+- Завантажте завантажені пакети в меню "Files" у WebFig або WinBox та перезавантажте пристрій;
 - Оновивши програмне забезпечення RouterOS до останньої версії, ви можете забезпечити оптимальну продуктивність, стабільність та оновлення безпеки;
 - У меню "QuickSet" встановіть наступне: виберіть свою країну, щоб застосувати налаштування регулювання країни;
 - Налаштуйте пароль для вашої бездротової мережі в лівому полі;
@@ -1478,8 +1538,9 @@ Les dispositifs fonctionnant dans la bande de 5 150 à 5 250 MHz sont réservés
 
 ## CE Declaration of Conformity
 
-| *BG* | С настоящото Mikrotīkls SIA декларира, че този тип радиосъоръжение RB4011iGS+5HacQ2HnD-IN е в съответствие с Директива 2014/53/ЕС. Цялостният текст на ЕС декларацията за съответствие може да се намери на следния интернет адрес: [https://mikrotik.com/products](https://mikrotik.com/products) |
+|  |  |
 | --- | --- |
+| BG | С настоящото Mikrotīkls SIA декларира, че този тип радиосъоръжение RB4011iGS+5HacQ2HnD-IN е в съответствие с Директива 2014/53/ЕС. Цялостният текст на ЕС декларацията за съответствие може да се намери на следния интернет адрес: [https://mikrotik.com/products](https://mikrotik.com/products) |
 | CS | Tímto Mikrotīkls SIA prohlašuje, že typ rádiového zařízení RB4011iGS+5HacQ2HnD-IN je v souladu se směrnicí 2014/53/EU. Úplné znění EU prohlášení o shodě je k dispozici na této internetové adrese: [https://mikrotik.com/products](https://mikrotik.com/products) |
 | DA | Hermed erklærer Mikrotīkls SIA, at radioudstyrstypen RB4011iGS+5HacQ2HnD-IN er i overensstemmelse med direktiv 2014/53/EU. EU-overensstemmelseserklæringens fulde tekst kan findes på følgende internetadresse: [https://mikrotik.com/products](https://mikrotik.com/products) |
 | DE | Hiermit erklärt Mikrotīkls SIA, dass der Funkanlagentyp RB4011iGS+5HacQ2HnD-IN der Richtlinie 2014/53/EU entspricht. Der vollständige Text der EU-Konformitätserklärung ist unter der folgenden Internetadresse verfügbar: [https://mikrotik.com/products](https://mikrotik.com/products) |
@@ -1524,11 +1585,13 @@ Les dispositifs fonctionnant dans la bande de 5 150 à 5 250 MHz sont réservés
     5470-5725 MHz / 27 dBm
   
 
+:::warning
 This MikroTik device meets Maximum WLAN transmit power limits per ETSI regulations. For more detailed information see Declaration of Conformity above / Dieses MikroTik-Gerät erfüllt die maximalen WLAN- Sendeleistung Grenzwerte gemäß ETSI-Bestimmungen. Weitere Informationen finden Sie oben unter Konformitätserklärung / Cet appareil MikroTik respecte les limites maximales de puissance de transmission WLAN conformément aux réglementations ETSI. Pour plus d'informations, voir la déclaration de conformité ci-dessus / Questo dispositivo MikroTik è conforme ai limiti massimi di potenza di trasmissione WLAN in conformità con le normative ETSI. Per ulteriori informazioni, consultare la dichiarazione di conformità sopra / Este dispositivo MikroTik cumple con los límites máximos de potencia de transmisión WLAN de acuerdo con las regulaciones ETSI. Para obtener más información, consulte la declaración de conformidad anterior / Это устройство MikroTik соответствует максимальным пределам мощности передачи WLAN в соответствии с правилами ETSI. Для получения дополнительной информации см. Декларацию соответствия выше.
 
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.
 
 ![](./img/inkedpicto_li-3.jpg)
+:::
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:
 

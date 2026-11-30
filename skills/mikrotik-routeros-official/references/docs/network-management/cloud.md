@@ -46,7 +46,7 @@ The name stays the same for the device, and the router keeps it up to date by it
 /ip/cloud/force-update
 ```
 
-The name only makes the router easier to find. It does not open any access: the default firewall drops connections to the router from the internet. To reach the router remotely, use [Back To Home](./back-to-home), or [allow the services in the firewall](../../getting-started/securing-your-router#opening-management-access-from-wan-advanced). You can also get a [Let's Encrypt certificate](../../authentication-authorization-accounting/certificates#lets-encrypt-certificate) for the name.
+The name only makes the router easier to find. It does not open any access: the default firewall drops connections to the router from the internet. To reach the router remotely, use [Back To Home](./back-to-home), or [open remote access through a VPN](../../getting-started/securing-your-router#remote-access-from-the-internet-advanced). You can also get a [Let's Encrypt certificate](../../authentication-authorization-accounting/certificates#lets-encrypt-certificate) for the name.
 
 To make the name resolve to the router's own address instead of the public one, for example to reach the router by name inside your network:
 

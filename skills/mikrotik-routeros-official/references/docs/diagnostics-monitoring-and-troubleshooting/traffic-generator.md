@@ -8,7 +8,7 @@ Traffic Generator is a tool that allows evaluating the performance of a DUT (Dev
 
 The tool can generate and send raw packets over specific ports. It also collects latency and jitter values, TX/RX rates, counts lost packets, and detects Out-of-Order (OOO) packets.
 
-Traffic Generator can be used similarly to the [bandwidth test](./bandwidth-test.md) tool, as well as to generate packets that will be routed back to the packet generator for advanced status collection.
+Traffic Generator can be used similarly to the [bandwidth test](./bandwidth-test) tool, as well as to generate packets that will be routed back to the packet generator for advanced status collection.
 
 All properties and commands of the traffic generator are described in the [`/tool/traffic-generator` CLI reference](../cli-reference/tool/traffic-generator/).
 
@@ -32,7 +32,7 @@ This menu holds the overall traffic generator settings: the `test-id` of the cur
 | **start** | Starts the traffic generator in the background. Accepts the same override parameters as **quick**, except `entries-to-show` (there is no terminal output). |
 | **stop** | Stops the background traffic generator started with the **start** command. |
 | **inject** | Injects raw data into an interface. |
-| **inject-pcap** | Replays packets from a PCAP or PCAPNG file on an interface. The [sniffer tool](./packet-sniffer.md) saves captures in PCAPNG format, which the traffic generator supports. |
+| **inject-pcap** | Replays packets from a PCAP or PCAPNG file on an interface. The [sniffer tool](./packet-sniffer) saves captures in PCAPNG format, which the traffic generator supports. |
 
 ## Packet Template
 

@@ -4,7 +4,7 @@
 
 # Health
 
-Hardware that supports monitoring displays information about hardware status, such as temperature, voltage, current, fan speed, power supply state and power consumption. The same readings are also available in Winbox, on the **System → Health** tab. Devices without hardware sensors print nothing: this includes CHR and virtual machines, and boards that simply have no sensors (for example the hAP ax²).
+Hardware that supports monitoring displays information about hardware status, such as temperature, voltage, current, fan speed, power supply state and power consumption. The same readings are also available in Winbox, on the **System → Health** tab. Devices without hardware sensors show no readings. On x86 and CHR installations the menu has only the `state` and `state-after-reboot` settings, and boards without sensors, for example the hAP ax², print nothing.
 
 Example on the CCR1072-1G-8S+ device:
 

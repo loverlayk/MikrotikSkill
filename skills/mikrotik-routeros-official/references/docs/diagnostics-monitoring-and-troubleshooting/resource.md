@@ -41,10 +41,10 @@ The properties (uptime, version, build-time, memory, hdd space, write-sector and
                      0%
                      0%
                      0%
-        free-memory: 694948KiB
+        free-memory: 678.7MiB
 ```
 
-`free-memory` here is in KiB (694948 KiB ≈ 678.7 MiB shown by `print`).
+`free-memory` uses the same scaled unit as `print`, so both show MiB.
 
 ## Read per-core breakdown
 
@@ -106,7 +106,7 @@ To reset a misbehaving USB modem or drive without rebooting the router, power-cy
 
 ## Technical details
 
-- `cpu-load` sums the usage of all cores of the CPU; use `/system/resource/cpu` or `monitor` for the per-core breakdown.
+- `cpu-load` is the average usage across all cores, so one fully busy core of two shows as 50%; use `/system/resource/cpu` or `monitor` for the per-core breakdown.
 - `write-sect-since-reboot`/`write-sect-total` and `bad-blocks` help spot flash wear on NAND devices (together with the [Health](health) readings and `.65`-style early warnings).
 
 For all parameters and their defaults, see the [`/system/resource`](../cli-reference/system/resource), [`cpu`](../cli-reference/system/resource/cpu), [`irq`](../cli-reference/system/resource/irq), [`irq/rps`](../cli-reference/system/resource/irq/rps), [`hardware`](../cli-reference/system/resource/hardware), [`usb-settings`](../cli-reference/system/resource/hardware/usb-settings), [`authorize`](../cli-reference/system/resource/hardware/authorize) and [`usb-power-reset`](../cli-reference/system/resource/hardware/usb-power-reset) CLI reference pages.

@@ -95,7 +95,7 @@ For a community with `security=none`, the community name is the only protection,
 | :-- | :-- | :-- |
 | `none` | No authentication, no encryption (`noAuthNoPriv`) | community name only |
 | `authorized` | Authentication required (`authNoPriv`) | MD5, SHA1, SHA256, SHA384, SHA512 |
-| `private` | Authentication and encryption required (`authPriv`) | MD5, SHA1, SHA256, SHA384, SHA512 with DES or AES |
+| `private` | Authentication and encryption required (`authPriv`) | MD5, SHA1, SHA256, SHA384, SHA512 with DES, AES or AES256 |
 
 Passwords must be at least 8 characters. The router refuses a shorter one with `failure: authentication password minimum length is 8 symbols`.
 
@@ -160,7 +160,7 @@ SNMP traps let the router push events to a collector instead of waiting to be po
 - `trap-target` - IP address of the collector that should receive the traps.
 - `trap-community` - community used for the trap. It must exist under `/snmp/community`; its security level decides how the trap is protected (plain when `none`, authenticated or encrypted when `authorized` or `private`). The community's `addresses` restrict who can query the agent and do not affect where traps are sent, so the collector does not have to be in the list.
 - `trap-version` - protocol version for the trap: `1`, `2`, or `3`.
-- `trap-generators` - events that generate a trap. `interfaces` sends `linkDown`/`linkUp` for interface state changes, `temp-exception` sends a trap when the CPU temperature reaches the value from [`/system/health`](./health). By default `trap-generators` is `temp-exception`, so temperature traps are on as soon as `trap-target` is set.
+- `trap-generators` - events that generate a trap. `interfaces` sends `linkDown`/`linkUp` for interface state changes, `start-trap` sends a trap when the SNMP service starts, and `temp-exception` sends a trap when the CPU temperature reaches the value from [`/system/health`](./health). By default `trap-generators` is `temp-exception`, so temperature traps are on as soon as `trap-target` is set.
 
 Use `trap-interfaces` to narrow `interfaces` to the interfaces whose changes matter: traps are generated only for the listed interfaces, and other interfaces stay quiet. The `interfaces` notifications are the standard `linkDown`/`linkUp` traps and carry the index of the affected interface, so the collector learns which port went down.
 
@@ -216,7 +216,7 @@ A collector can run a script on the router, which is a way to let a monitoring s
     policy=read,write,test source=":put \"status ok\""
 ```
 
-Running a script needs a community with write access (like `monit-admin`), because it can change the router. The script is started with an SNMP GET to `1.3.6.1.4.1.14988.1.1.18.1.1.2.<N>`, where `<N>` is the script's position in `/system/script/print` (the first entry is 1, the second 2, and so on). The GET returns whatever the script prints:
+Running a script needs a community with write access (like `monit-admin`), because it can change the router. The script is started with an SNMP GET to `1.3.6.1.4.1.14988.1.1.18.1.1.2.<N>`, where `<N>` is the script's internal ID, not its position in `/system/script/print`, and it does not change when other scripts are added or removed. The GET returns whatever the script prints:
 
 ```bash
 snmpget -v2c -c monit-admin 192.0.2.1 1.3.6.1.4.1.14988.1.1.18.1.1.2.1
@@ -226,7 +226,7 @@ snmpget -v2c -c monit-admin 192.0.2.1 1.3.6.1.4.1.14988.1.1.18.1.1.2.1
 SNMPv2-SMI::enterprises.14988.1.1.18.1.1.2.1 = STRING: "status ok"
 ```
 
-The list of scripts and their numbers is available as an SNMP table at `1.3.6.1.4.1.14988.1.1.8`, so a collector can discover them with a walk instead of fixing the number.
+The list of scripts and their IDs is available as an SNMP table at `1.3.6.1.4.1.14988.1.1.8`, so a collector can discover the IDs with a walk instead of fixing the number. In the example below the script `status-report` has the ID 1.
 
 ```bash
 snmpwalk -v2c -c monit-admin 192.0.2.1 1.3.6.1.4.1.14988.1.1.8
@@ -237,7 +237,7 @@ iso.3.6.1.4.1.14988.1.1.8.1.1.2.1 = STRING: "status-report"
 iso.3.6.1.4.1.14988.1.1.8.1.1.3.1 = INTEGER: 0
 ```
 
-The same script can also be started with a SET to `1.3.6.1.4.1.14988.1.1.8.1.1.3.<N>`. The value written is irrelevant — a `0` runs it exactly as any other value does:
+The same script can also be started with a SET to `1.3.6.1.4.1.14988.1.1.8.1.1.3.<N>`. The value written is irrelevant â€” a `0` runs it exactly as any other value does:
 
 ```bash
 snmpset -v2c -c monit-admin 192.0.2.1 1.3.6.1.4.1.14988.1.1.8.1.1.3.1 s 1

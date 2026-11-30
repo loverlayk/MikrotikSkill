@@ -13,9 +13,9 @@
 </ArgTable>
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
-<ArgTableRow arg="mlo" typ="bool" unset="1"></ArgTableRow>
-<ArgTableRow arg="labels" typ="object" unset="1"></ArgTableRow>
-<ArgTableRow arg="ssid" typ="string" unset="1"></ArgTableRow>
+<ArgTableRow arg="mlo" typ="bool" unset="1">Whether the network uses Multi-Link Operation: its interfaces on the radios of one `ml-group` are joined in an MLD interface. Changing it disconnects the clients of the network. See [Multi-Link Operation](../../../../wireless/wifi/multi-link-operation). Default: yes.</ArgTableRow>
+<ArgTableRow arg="labels" typ="object" unset="1">Radios that run the network: a radio matches when it has one of the labels. Each radio has a label for its band (`2ghz`, `5ghz`, `6ghz`) and its MAC address; `-` before a label excludes radios with it. Default: all.</ArgTableRow>
+<ArgTableRow arg="ssid" typ="string" unset="1">Name of the Wi-Fi network.</ArgTableRow>
 <ArgTableRow arg="mode" typ="enum (ap | station | station-bridge | station-pseudobridge)" unset="1"></ArgTableRow>
 <ArgTableRow arg="hide-ssid" typ="bool" unset="1"></ArgTableRow>
 <ArgTableRow arg="beacon-interval" typ="time" unset="1"></ArgTableRow>

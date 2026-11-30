@@ -53,6 +53,7 @@ It is the end user's responsibility to follow local country regulations, includi
 **Exposure to Radio Frequency Radiation:** This MikroTik equipment complies with the European Union radiation exposure limits set forth for an uncontrolled environment. This MikroTik device should be installed and operated no closer than 20 centimeters from your body, occupational user, or the general public.
 
 Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
+
 ## BG - Български. Бързо ръководство
 
 :::warning
@@ -100,6 +101,7 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 **Излагане на радиочестотно излъчване:** Това оборудване MikroTik отговаря на ограниченията за радиация на радиационната радиация Европейския съюз, определени за неконтролирана среда. Това устройство MikroTik трябва да бъде инсталирано и експлоатирано на не по-малко от 20 сантиметра от вашето тяло, професионален потребител или широката общественост.
 
 Производител: Mikrotikls SIA, Unijas 2, Рига, Латвия, LV1039.
+
 ## CS - Česko. Rychlý průvodce
 
 :::warning
@@ -148,6 +150,7 @@ Je na konečném uživateli, aby dodržoval místní předpisy, včetně provozu
 **Vystavení vysokofrekvenčnímu záření:** Toto zařízení MikroTik splňuje limity pro ozáření Evropské unie stanovené pro nekontrolované prostředí. Toto zařízení MikroTik by mělo být instalováno a provozováno ne blíže než 20 centimetrů od těla, profesionálního uživatele nebo široké veřejnosti.
 
 Výrobce: Mikrotikls SIA, Unijas 2, Riga, Lotyšsko, LV1039.
+
 ## DA - Dansk. Hurtig guide
 
 :::warning
@@ -195,6 +198,7 @@ Det er slutbrugerens ansvar at følge lokale landets regler, herunder drift inde
 **Eksponering for radiofrekvensstråling:** Dette MikroTik-udstyr overholder EU's strålingseksponeringsgrænser, der er fastsat for et ukontrolleret miljø. Denne MikroTik-enhed skal installeres og betjenes ikke nærmere 20 centimeter fra din krop, erhvervsbruger eller offentligheden.
 
 Producent: Mikrotikls SIA, Unijas 2, Riga, Letland, LV1039.
+
 ## DE - Deutsche. Kurzanleitung
 
 :::warning
@@ -242,6 +246,7 @@ Es liegt in der Verantwortung des Endbenutzers, die örtlichen Vorschriften zu b
 **Exposition gegenüber hochfrequenter Strahlung:** Dieses MikroTik-Gerät entspricht den EU-Grenzwerten für die Strahlenexposition in unkontrollierten Umgebungen. Dieses MikroTik-Gerät sollte nicht näher als 20 Zentimeter von Ihrem Körper, berufsmäßigen Verwender oder der Öffentlichkeit entfernt installiert und betrieben werden.
 
 Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
+
 ## EL - Ελληνικά. Γρήγορος οδηγός
 
 :::warning
@@ -289,6 +294,7 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 **Έκθεση σε ακτινοβολία ραδιοσυχνοτήτων:** Αυτός ο εξοπλισμός MikroTik συμμορφώνεται με τα όρια έκθεσης ακτινοβολίας Ευρωπαϊκής Ένωσης που καθορίζονται για ανεξέλεγκτο περιβάλλον. Αυτή η συσκευή MikroTik πρέπει να εγκατασταθεί και να λειτουργήσει σε απόσταση μικρότερη από 20 εκατοστά από το σώμα σας, το επαγγελματικό χρήστη ή το ευρύ κοινό.
 
 Κατασκευαστής: Mikrotikls SIA, Unijas 2, Ρίγα, Λετονία, LV1039.
+
 ## ES - Español. Guía rápida
 
 :::warning
@@ -354,6 +360,7 @@ Fabricante: Mikrotikls SIA, Unijas 2, Riga, LV-1039, Latvia.
 País De Origen: Letonia; Lituania; China (Republica Popular); Estados Unidos De America; Mexico.
 
 Por favor contacte a su distribuidor local para preguntas regionales específicas. La lista de importadores se puede encontrar en nuestra página de inicio – https://mikrotik.com/buy/latinamerica/mexico.
+
 ## ET - Eestlane. Kiirjuhend
 
 :::warning
@@ -446,6 +453,7 @@ Loppukäyttäjien vastuulla on noudattaa paikallisia maakohtaisia ​​määrä
 **Radiotaajuussäteilyaltistus:** Tämä MikroTik-laite on Euroopan unionin säteilyaltistusrajojen mukainen, jotka on asetettu hallitsemattomalle ympäristölle. Tämä MikroTik-laite tulisi asentaa ja käyttää vain lähempänä kuin 20 senttimetriä kehosta, ammattilaisista käyttäjistä tai yleisöstä.
 
 Valmistaja: Mikrotikls SIA, Unijas 2, Riika, Latvia, LV1039.
+
 ## FR - Français. Guide rapide
 
 :::warning
@@ -493,6 +501,7 @@ Il est de la responsabilité de l'utilisateur final de suivre les réglementatio
 **Exposition aux rayonnements radiofréquences:** cet équipement MikroTik est conforme aux limites d'exposition aux rayonnements Union européenne établies pour un environnement non contrôlé. Cet appareil MikroTik doit être installé et utilisé à au moins 20 centimètres de votre corps, de l'utilisateur professionnel ou du grand public.
 
 Fabricant: Mikrotikls SIA, Unijas 2, Riga, Lettonie, LV1039.
+
 ## HR - Hrvatski. Brzi vodič
 
 :::warning
@@ -540,6 +549,7 @@ Krajnji su korisnici obvezni slijediti lokalne propise, uključujući rad unutar
 **Izloženost radiofrekvencijskom zračenju:** Ova oprema MikroTik udovoljava ograničenjima izloženosti zračenju Europske unije utvrđenim za nekontrolirano okruženje. Ovaj MikroTik uređaj treba instalirati i upravljati ne više od 20 centimetara od vašeg tijela, profesionalnog korisnika ili šire javnosti.
 
 Proizvođač: Mikrotikls SIA, Unijas 2, Riga, Latvija, LV1039.
+
 ## HU - Magyar. Gyors útmutató
 
 :::warning
@@ -587,6 +597,7 @@ A végfelhasználók felelőssége a helyi országos előírások betartása, id
 **Rádiófrekvencia-sugárzás:** Ez a MikroTik berendezés megfelel az Európai Unió sugárterhelési határértékeinek, amelyeket egy ellenőrizetlen környezetre vonatkoznak. Ezt a MikroTik készüléket a testétől, a munkahelyi használótól vagy a lakosságtól legfeljebb 20 centiméter távolságra kell telepíteni és működtetni.
 
 Gyártó: Mikrotikls SIA, Unijas 2, Riga, Lettország, LV1039.
+
 ## ID - Indonesian. Panduan Cepat
 
 :::warning
@@ -633,6 +644,7 @@ Pengguna akhir bertanggung jawab untuk mengikuti peraturan negara setempat, term
 **Paparan Radiasi Frekuensi Radio:** Peralatan MikroTik ini mematuhi batas paparan radiasi Uni Eropa yang ditetapkan untuk lingkungan yang tidak terkendali. Perangkat MikroTik ini sebaiknya dipasang dan dioperasikan tidak lebih dekat dari 20 sentimeter dari tubuh Anda, pengguna pekerjaan, atau masyarakat umum.
 
 Pabrikan: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
+
 ## IT - Italiano. Guida veloce
 
 :::warning
@@ -680,6 +692,7 @@ Questo dispositivo deve essere aggiornato a RouterOS v7.10 o all'ultima versione
 **Esposizione alle radiazioni di radiofrequenza:** questa apparecchiatura MikroTik è conforme ai limiti di esposizione alle radiazioni dell'Unione Europea stabiliti per un ambiente non controllato. Questo dispositivo MikroTik deve essere installato e utilizzato a una distanza non inferiore a 20 centimetri dal proprio corpo, utente professionale o pubblico.
 
 Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
+
 ## IS - Íslensku. Fljótur leiðarvísir
 
 :::warning
@@ -727,6 +740,7 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 **Útsetning fyrir útvarpsbylgjugeislun:** Þessi MikroTik búnaður er í samræmi við geislunarmörk Evrópusambandsins sem sett eru fyrir stjórnlaust umhverfi. Þetta MikroTik tæki ætti að vera sett upp og starfrækt ekki nær 20 sentímetrum frá líkama þínum, atvinnu notanda eða almenningi.
 
 Framleiðandi: Mikrotikls SIA, Unijas 2, Riga, Lettlandi, LV1039.
+
 ## NO - Norsk. Hurtiginnføring
 
 :::warning
@@ -774,6 +788,7 @@ Det er sluttbrukernes ansvar å følge lokale landsbestemmelser, inkludert drift
 **Eksponering for radiofrekvensstråling:** Dette MikroTik-utstyret er i samsvar med EUs strålingseksponeringsgrenser som er angitt for et ukontrollert miljø. Denne MikroTik-enheten skal installeres og betjenes ikke nærmere enn 20 centimeter fra kroppen din, yrkesbrukeren eller allmennheten.
 
 Produsent: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
+
 ## LT - Lietuvių. Trumpas vadovas
 
 :::warning
@@ -821,6 +836,7 @@ Galutiniai vartotojai privalo laikytis vietos įstatymų, įskaitant veikimą te
 **Radijo dažnio spinduliuotės poveikis:** Ši „MikroTik“ įranga atitinka Europos Sąjungos radiacijos poveikio ribas, nustatytas nekontroliuojamai aplinkai. Šis „MikroTik“ prietaisas turėtų būti įmontuotas ir valdomas ne arčiau kaip 20 centimetrų atstumu nuo jūsų kūno, profesinio vartotojo ar plačiosios visuomenės.
 
 Gamintojas: Mikrotikls SIA, Unijas 2, Ryga, Latvija, LV1039.
+
 ## LV - Latviešu. Īsa rokasgrāmata
 
 :::warning
@@ -868,6 +884,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 **Radiofrekvences starojuma iedarbība:** Šī MikroTik iekārta atbilst Eiropas Savienības radiācijas iedarbības ierobežojumiem, kas noteikti nekontrolētai videi. Šī MikroTik ierīce jāuzstāda un jādarbina ne tuvāk par 20 centimetriem no ķermeņa, profesionāla lietotāja vai plašas sabiedrības.
 
 Ražotājs: Mikrotikls SIA, Ūnijas 2, Rīga, Latvija, LV1039.
+
 ## MT - Malti. Gwida Quick
 
 :::warning
@@ -915,6 +932,7 @@ Hija r-responsabbiltà tal-utenti finali li jsegwu r-regolamenti lokali tal-pajj
 **Esponiment għal Radjazzjoni ta 'Frekwenza tar-Radju:** Dan it-tagħmir MikroTik jikkonforma mal-limiti ta' esponiment ta l-Unjoni Ewropea għar-radjazzjoni stabbiliti għal ambjent mhux kontrollat. Dan l-apparat MikroTik għandu jkun installat u jitħaddem mhux eqreb minn 20 ċentimetru minn ġismek, l-utent okkupazzjonali jew il-pubbliku ġenerali.
 
 Manifattur: Mikrotikls SIA, Ūnijas 2, Riga, il-Latvja, LV1039.
+
 ## NL - Nederlands. Snelgids
 
 :::warning
@@ -962,6 +980,7 @@ Het is de verantwoordelijkheid van de eindgebruiker om de lokale landregelgeving
 **Blootstelling aan radiofrequente straling:** deze MikroTik-apparatuur voldoet aan de EU-limieten voor blootstelling aan straling die zijn vastgelegd voor een ongecontroleerde omgeving. Dit MikroTik-apparaat moet worden geïnstalleerd en bediend op niet meer dan 20 centimeter van uw lichaam, beroepsgebruiker of het grote publiek.
 
 Fabrikant: Mikrotikls SIA, Unijas 2, Riga, Letland, LV1039.
+
 ## PL - Polskie. Szybka porada
 
 :::warning
@@ -1009,6 +1028,7 @@ Obowiązkiem użytkowników końcowych jest przestrzeganie lokalnych przepisów 
 **Ekspozycja na promieniowanie o częstotliwości radiowej:** To urządzenie MikroTik jest zgodne z limitami ekspozycji na promieniowanie Unii Europejskiej określonymi dla niekontrolowanego środowiska. To urządzenie MikroTik powinno być instalowane i obsługiwane nie bliżej niż 20 centymetrów od ciała, użytkownika zawodowego lub ogółu społeczeństwa.
 
 Producent: Mikrotikls SIA, Unijas 2, Riga, Łotwa, LV1039.
+
 ## PT - Português. Guia rápido
 
 :::warning
@@ -1056,6 +1076,7 @@ Este dispositivo precisa ser atualizado para o RouterOS v7.10 ou a versão está
 **Exposição à radiação de radiofrequência:** Este equipamento MikroTik está em conformidade com os limites de exposição à radiação da União Europeia estabelecidos para um ambiente não controlado. Este dispositivo MikroTik deve ser instalado e operado a menos de 20 centímetros de seu corpo, usuário ocupacional ou público em geral.
 
 Fabricante: Mikrotikls SIA, Unijas 2, Riga, Letônia, LV1039.
+
 ## RO - Română. Ghid rapid
 
 :::warning
@@ -1103,6 +1124,7 @@ Este responsabilitatea utilizatorilor finali să respecte reglementările locale
 **Expunerea la radiații de frecvență radio:** Acest echipament MikroTik respectă limitele de expunere la radiații Uniunea Europeană stabilite pentru un mediu necontrolat. Acest dispozitiv MikroTik ar trebui instalat și funcționat la cel mult 20 centimetri de corpul dvs., de utilizatorul ocupațional sau de publicul larg.
 
 Producător: Mikrotikls SIA, Unijas 2, Riga, Letonia, LV1039.
+
 ## SK - Slovenský. Stručný návod
 
 :::warning
@@ -1150,6 +1172,7 @@ Je na konečných užívateľoch, aby dodržiavali miestne predpisy, vrátane pr
 **Vystavenie vysokofrekvenčnému žiareniu:** Toto zariadenie MikroTik spĺňa limity vystavenia žiareniu Európskej únie stanovené pre nekontrolované prostredie. Toto zariadenie MikroTik by malo byť nainštalované a prevádzkované nie blížej ako 20 centimetrov od vášho tela, profesionálneho používateľa alebo širokej verejnosti.
 
 Výrobca: Mikrotikls SIA, Unijas 2, Riga, Lotyšsko, LV1039.
+
 ## SL - Slovenščina. Hitri vodnik
 
 :::warning
@@ -1242,6 +1265,7 @@ Det är slutanvändarnas ansvar att följa lokala landsregler, inklusive drift i
 **Exponering för radiofrekvensstrålning:** Denna MikroTik-utrustning överensstämmer med Europeiska unionens strålningsexponeringsgränser som anges för en okontrollerad miljö. Denna MikroTik-enhet ska installeras och användas högst 20 centimeter från din kropp, yrkesanvändare eller allmänheten.
 
 Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
+
 ## PRC - 中文. 快速指南
 
 :::warning
@@ -1289,6 +1313,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 **射频辐射暴露：** 该 MikroTik 设备符合针对不受控制的环境规定的欧盟辐射暴露限制。 此 MikroTik 设备的安装和使用距离您的身体、专业用户或公众不得超过 20 厘米。
 
 制造商：Mikrotikls SIA，拉脱维亚Unijas 2, Riga，LV1039。
+
 ## RU - Русский. Краткое пособие. Евразийский экономический союз информация
 
 :::warning
@@ -1390,6 +1415,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 ![](./img/image2020-1-24_7-55-5.badge-69.png)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
+
 ## UA - Українська. Короткий посібник
 
 :::warning
@@ -1437,6 +1463,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 **Вплив радіочастотного випромінювання:** Це обладнання MikroTik відповідає нормам радіаційного опромінення Європейського Союзу, встановленим для неконтрольованого середовища. Цей пристрій MikroTik слід встановлювати та експлуатувати не ближче 20 сантиметрів від вашого тіла, професіонала чи широкого загалу.
 
 Виробник: Mikrotikls SIA, Unijas 2, Рига, Латвія, LV1039.
+
 ## Federal Communication Commission Interference Statement
 
 | Model | FCC ID |
@@ -1527,10 +1554,16 @@ This device meets the Maximum TX power limit per ETSI regulations. The frequency
 
 ## WiGig
 
-| Operational channels / Maximum output power Betriebskanäle / maximale Ausgangsleistung Canaux opérationnels / puissance de sortie maximale Canali operativi / massima potenza di uscita Canales operacionales / potencia de salida máxima Операционные каналы / максимальная выходная мощность | 58.32 GHz / 40 dBm |
-| --- | --- |
-| 60.48 GHz / 40 dBm | |
-| 62.64 GHz / 40 dBm | |
+Operational channels / Maximum output power
+Betriebskanäle / maximale Ausgangsleistung
+Canaux opérationnels / puissance de sortie maximale
+Canali operativi / massima potenza di uscita
+Canales operacionales / potencia de salida máxima
+Операционные каналы / максимальная выходная мощность
+
+58.32 GHz / 40 dBm
+60.48 GHz / 40 dBm
+62.64 GHz / 40 dBm
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:
 

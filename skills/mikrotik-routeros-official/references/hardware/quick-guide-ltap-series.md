@@ -1,10 +1,8 @@
 # Quick Guide - LtAP series
 
-> Models: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit)
+> It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements....
 
-**Models: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit)**
-
-![](./img/image2020-2-5_9-24-15-11.png)
+![](./img/mt_logo_arrow_v2-02-16.png)
 
 ## EN - English - Quick Guide
 
@@ -29,21 +27,20 @@ This Device accepts input of 24V DC, 1.2 A power adapter, which is provided in t
 
 **First steps:**
 
-- Unscrew two screws and remove the cover;
-- Connect your Internet cable to the Ethernet port (this is optional if using LTE as the primary connection);
-- Insert the SIM card into the SIM 2 slot (middle);
+- Open the bottom lid;
+- Insert a SIM card into the slot as indicated on the device;
 - Connect GPS antenna (optional);
-- Connect to the power source;
-- Set your computer IP configuration to automatic (DHCP);
-- From your computer connect to the wireless network;
-- Open the https://192.168.88.1 in your web browser, for *LtAP model* Download the WinBox configuration tool [https://mt.lv/winbox](https://mt.lv/winbox), there is no default IP address set, use the Neighbors tab and connect through the MAC address;
-- User name: *admin*, and there is no password (or, for some models, check user and wireless passwords on the sticker);
-- Use the check for update option to upgrade the device to the latest version. You must have an active SIM card with available data;
-- The device will reboot;
-- Connect again and in the *QuickSet* menu set your country, to apply country regulation settings;
-- Secure your device and set a strong password;
-- The *LtAP* device comes without a modem, install it before inserting a SIM card.
-- The following RouterOS "npk" packages are required for the core functionality of the product: gps, system.
+- Connect the device to the power source;
+- Navigate to the network connections section on your computer and locate the wireless network named "MikroTik-...". Proceed to connect to it (check the wireless passwords on the sticker);
+- Establish a connection using a mobile application. Alternatively, use WebFig in a web browser or the "WinBox" configuration tool at [https://mt.lv/winbox](https://mt.lv/winbox); **multiple configuration methods are available to ensure accessibility;**
+- Download and open "Winbox", and choose the "Neighbors" tab to find the device;
+- Click on the MAC address. The username is "admin" and there is no password **(or, for some models, check user and wireless passwords on the sticker)**;
+- For a manual update of the device, visit mikrotik.com, select your model, and locate the required packages in the "Downloads" section;
+- Upload downloaded packages to the WebFig or WinBox "Files" menu and reboot the device;
+- By upgrading your RouterOS software to the latest version, you can ensure optimal performance, stability, and security updates;
+- In the "QuickSet" menu set up the following: Choose your country, to apply country regulation settings;
+- Set up your wireless network password in the left field;
+- Set up your router password in the bottom field;
 
 **Safety Information:**
 
@@ -65,6 +62,8 @@ Manufacturer: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvia, LV1039.
 Крайните потребители са отговорни да спазват местните разпоредби, включително работа в рамките на законни честотни канали, изходна мощност, изисквания за окабеляване и изисквания за динамичен избор на честота (DFS). Всички радиоустройства MikroTik трябва да бъдат инсталирани съгласно инструкциите.
 :::
 
+Това кратко ръководство обхваща модели: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
+
 *Това е устройство за безжична мрежа. Можете да намерите името на модела на продукта на етикета на регистъра (ID).*
 *Моля, посетете страницата с ръководството за потребителя на [https://mt.lv/um-bg](https://mt.lv/um-bg) за пълното актуализирано ръководство за употреба. Или сканирайте QR кода с мобилния си телефон.*
 *Технически спецификации, брошури и повече информация за продуктите на [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -78,21 +77,20 @@ Manufacturer: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvia, LV1039.
 
 **Първи стъпки:**
 
-- Развийте два винта и отстранете капака;
-- Свържете вашия интернет кабел към Ethernet порта (това не е задължително, ако използвате LTE като основна връзка);
-- Поставете SIM картата в слота за SIM 2 (в средата);
+- Отворете долния капак;
+- Поставете SIM картата в слота, както е указано на устройството;
 - Свържете GPS антена (по избор);
-- Свържете се към източника на захранване;
-- Задайте автоматична IP конфигурация на вашия компютър (DHCP);
-- От вашия компютър се свържете към безжичната мрежа;
-- Отворете https://192.168.88.1 във вашия уеб браузър, за LtAP модел Изтеглете инструмента за конфигуриране на WinBox [https://mt.lv/winbox](https://mt.lv/winbox), няма зададен IP адрес по подразбиране, използвайте раздела Съседи и се свържете през MAC адреса;
-- Потребителско име: *admin* и няма парола (или, за някои модели, проверете потребителските и безжичните пароли на стикера);
-- Използвайте опция за проверка за актуализация, за да надстроите устройството до най-новата версия. Трябва да имате активна SIM карта с налични данни;
-- Устройството ще се рестартира;
-- Свържете се отново и в менюто *QuickSet* задайте вашата страна, за да приложите настройките за регулиране на страната;
-- Осигурете устройството си и задайте силна парола;
-- *LtAP* без модем, инсталирайте го преди да поставите SIM карта.
-- Следните RouterOS "npk" пакети са необходими за основната функционалност на продукта: gps, system.
+- Свържете устройството към източника на захранване;
+- Отидете до секцията за мрежови връзки на вашия компютър и намерете безжичната мрежа с име "MikroTik-...". Продължете да се свързвате с него ( проверете безжичните пароли на стикера);
+- Установете връзка чрез мобилно приложение. Алтернативно, използвайте WebFig в уеб браузър или инструмента за конфигуриране "WinBox" на [https://mt.lv/winbox](https://mt.lv/winbox); **налични са множество методи за конфигуриране, за да се осигури достъпност;**
+- Изтеглете и отворете "Winbox" и изберете раздела "Neighbors", за да намерите устройството;
+- Кликнете върху MAC адреса. Потребителското име е "admin" и няма парола **(или, за някои модели, проверете потребителските и безжичните пароли на стикера)**;
+- За ръчно обновяване на устройството посетете mikrotik.com, изберете модела си и намерете необходимите пакети в секцията "Downloads";
+- Качете изтеглените пакети в менюто "Files" на WebFig или WinBox и рестартирайте устройството;
+- Чрез надграждане на софтуера на RouterOS до най-новата версия можете да осигурите оптимална производителност, стабилност и актуализации за сигурност;
+- В менюто " QuickSet " настройте следното: Изберете вашата страна, за да приложите настройките за регулиране на страната;
+- Настройте паролата за вашата безжична мрежа в лявото поле;
+- Задайте паролата на вашия рутер в долното поле;
 
 **Информация за безопасност:**
 
@@ -112,42 +110,37 @@ Manufacturer: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvia, LV1039.
 :::warning
 Aby bylo zajištěno dodržování předpisů místních úřadů, musí být toto zařízení upgradováno na RouterOS v6.49.7 nebo na nejnovější stabilní verzi!
 Je na koncových uživatelích, aby dodržovali místní předpisy, včetně provozu v rámci legálních frekvenčních kanálů, výstupního výkonu, požadavků na kabeláž a požadavků na dynamický výběr frekvence (DFS). Všechna rádiová zařízení MikroTik musí být nainstalována podle pokynů.
-Tento Stručný průvodce zahrnuje modely: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
 :::
 
+Tento Stručný průvodce zahrnuje modely: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
+
 *Toto je bezdrátové síťové zařízení. Název modelu produktu najdete na štítku případu (ID).*
+Úplnou aktuální uživatelskou příručku naleznete na stránce uživatelské příručky na adrese [https://mt.lv/um-cs](https://mt.lv/um-cs). Nebo naskenujte QR kód pomocí mobilního telefonu.
+Technické specifikace, brožury a další informace o produktech na adrese [https://mikrotik.com/products](https://mikrotik.com/products)
+*Nejdůležitější technické specifikace tohoto produktu najdete na poslední stránce tohoto rychlého průvodce.*
+Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)
+*Pokud potřebujete pomoc s konfigurací, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-16-42.badge-90.png)
-
-Úplnou aktuální uživatelskou příručku naleznete na stránce uživatelské příručky na adrese [https://mt.lv/um-cs](https://mt.lv/um-cs). Nebo naskenujte QR kód pomocí mobilního telefonu.
-
-Technické specifikace, brožury a další informace o produktech na adrese [https://mikrotik.com/products](https://mikrotik.com/products)
-
-*Nejdůležitější technické specifikace tohoto produktu najdete na poslední stránce tohoto rychlého průvodce.*
-
-Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)
-
-*Pokud potřebujete pomoc s konfigurací, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 Toto zařízení přijímá vstup 24 V DC, 1,2 A napájecí adaptér, který je dodáván v originálním balení tohoto zařízení. Alternativně je možné použít vstřikovač PoE společně se zdrojem energie v rozsahu 12-30 V (stejnosměrný proud) nebo automobilovým stejnosměrným portem společně se zdrojem energie 12-30 V (stejnosměrný proud).
 
 **První kroky:**
 
-- Odšroubujte dva šrouby a sejměte kryt;
-- Připojte svůj internetový kabel k ethernetovému portu (je to volitelné, pokud používáte LTE jako primární připojení);
-- Vložte SIM kartu do slotu SIM 2 (uprostřed);
+- Otevřete spodní víko;
+- Vložte SIM kartu do slotu podle označení na zařízení;
 - Připojte anténu GPS (volitelné);
-- Připojte se ke zdroji energie;
-- Nastavte IP adresu počítače na automatickou (DHCP);
-- Z počítače se připojte k bezdrátové síti;
-- Otevřete ve svém webovém prohlížeči https://192.168.88.1, pro model LtAP Stáhněte si konfigurační nástroj WinBox [https://mt.lv/winbox](https://mt.lv/winbox), není nastavena žádná výchozí IP adresa, použijte kartu Neighbors a připojte se přes MAC adresu;
-- Uživatelské jméno: *admin* a není zde žádné heslo (nebo u některých modelů zkontrolujte uživatelské a bezdrátové heslo na štítku);
-- Chcete-li upgradovat zařízení na nejnovější verzi, použijte možnost Zkontrolovat aktualizaci. Musíte mít aktivní SIM kartu s dostupnými daty;
-- Zařízení se restartuje;
-- Připojte se znovu a v nabídce *QuickSet* nastavte svou zemi, abyste použili nastavení regulace země;
-- Zabezpečte zařízení a nastavte silné heslo;
-- Zařízení *LtAP* jsou dodávána bez modemu, nainstalujte je před vložením SIM karty.
-- Pro základní funkčnost produktu jsou vyžadovány následující balíčky RouterOS "npk": gps, system.
+- Připojte zařízení ke zdroji napájení;
+- Přejděte na svém počítači do části síťová připojení a vyhledejte bezdrátovou síť s názvem "MikroTik-...". Pokračujte v připojení (zkontrolujte hesla bezdrátového připojení na štítku);
+- Vytvořte spojení pomocí mobilní aplikace. Alternativně můžete použít WebFig v webovém prohlížeči nebo nástroj pro konfiguraci "WinBox" na [https://mt.lv/winbox](https://mt.lv/winbox); **je k dispozici více konfiguračních metod k zajištění přístupnosti;**
+- Stáhněte a otevřete "Winbox" a vyberte kartu "Neighbors" k nalezení zařízení;
+- Klikněte na MAC adresu. Uživatelské jméno je "admin" a není zde žádné heslo (nebo u některých modelů zkontrolujte uživatelské a bezdrátové heslo na štítku);
+- Pro manuální aktualizaci zařízení navštivte mikrotik.com, vyberte svůj model a najděte požadované balíčky v sekci "Downloads";
+- Nahrajte stažené balíčky do nabídky "Files" na WebFig nebo WinBox a restartujte zařízení;
+- Upgradováním softwaru RouterOS na nejnovější verzi můžete zajistit optimální výkon, stabilitu a aktualizace zabezpečení;
+- V nabídce "QuickSet" nastavte následující: Vyberte svou zemi, chcete-li použít nastavení regulace země;
+- V levém poli nastavte heslo bezdrátové sítě;
+- Ve spodním poli nastavte heslo routeru;
 
 **Bezpečná informace:**
 
@@ -169,39 +162,35 @@ Denne enhed skal opgraderes til RouterOS v6.49.7 eller den seneste stabile versi
 Det er slutbrugerens ansvar at følge lokale landets regler, herunder drift inden for lovlige frekvenskanaler, udgangseffekt, kablingskrav og DFS-krav (Dynamic Frequency Selection). Alle MikroTik-radioenheder skal installeres i henhold til instruktionerne.
 :::
 
+Denne hurtigvejledning dækker modellerne: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
+
 *Dette er trådløs netværksenhed. Du kan finde produktmodelnavnet på sagetiketten (ID).*
+Besøg siden med brugermanualen på [https://mt.lv/um-da](https://mt.lv/um-da) for den fulde ajourførte brugermanual. Eller skan QR-koden med din mobiltelefon.
+Tekniske specifikationer, brochurer og mere info om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)
+*De vigtigste tekniske specifikationer for dette produkt findes på den sidste side i denne hurtigvejledning.*
+Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)
+*Hvis du har brug for hjælp til konfiguration, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-13-55.badge-90.png)
-
-Besøg siden med brugermanualen på [https://mt.lv/um-da](https://mt.lv/um-da) for den fulde ajourførte brugermanual. Eller skan QR-koden med din mobiltelefon.
-
-Tekniske specifikationer, brochurer og mere info om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)
-
-*De vigtigste tekniske specifikationer for dette produkt findes på den sidste side i denne hurtigvejledning.*
-
-Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)
-
-*Hvis du har brug for hjælp til konfiguration, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 Denne enhed accepterer indgang på 24V DC, 1,2 A strømadapter, der leveres i denne enheds originale emballage. Alternativt er det muligt at bruge PoE-injektor sammen med strømkilden i området 12-30 V (jævnstrøm) eller Automotive DC-port sammen med strømkilden 12-30 V (jævnstrøm).
 
 **Første trin:**
 
-- Skru af to skruer, og fjern dækslet;
-- Tilslut dit internetkabel til Ethernet-porten (dette er valgfrit, hvis du bruger LTE som den primære forbindelse);
-- Indsæt SIM-kortet i SIM 2-åbningen (i midten);
+- Åbn bundlåget;
+- Indsæt SIM-kortet i åbningen som angivet på enheden;
 - Tilslut GPS-antenne (valgfrit);
-- Tilslut til strømkilden;
-- Indstil din computers IP-konfiguration til automatisk (DHCP);
-- Fra din computer skal du oprette forbindelse til det trådløse netværk;
-- Åbn https://192.168.88.1 i din webbrowser, for LtAP-model Download WinBox-konfigurationsværktøjet [https://mt.lv/winbox](https://mt.lv/winbox), der er ingen standard IP-adresse, brug fanen Naboer og tilslut via MAC-adressen;
-- Brugernavn: *admin*, og der er ingen adgangskode (eller, for nogle modeller, tjek bruger- og trådløs adgangskoder på mærkaten);
-- Brug check for opdateringsindstilling for at opgradere enheden til den nyeste version. Du skal have et aktivt SIM-kort med tilgængelige data;
-- Enheden genstarter;
-- Opret forbindelse igen, og indstil dit land i *QuickSet* menuen for at anvende indstillinger for landegulering;
-- Sikker din enhed, og indstil en stærk adgangskode;
-- *LtAP* enheder leveres uden et modem, installer det, før du indsætter et SIM-kort.
-- Følgende RouterOS "npk"-pakker er nødvendige for produktets kernefunktionalitet: gps, system.
+- Tilslut enheden til strømkilden;
+- Naviger til afsnittet om netværksforbindelser på din computer, og find det trådløse netværk med navnet "MikroTik-...". Fortsæt med at oprette forbindelse til den (tjek de trådløse adgangskoder på mærkaten);
+- Opret forbindelse ved hjælp af en mobilapplikation. Alternativt kan du bruge WebFig i en webbrowser eller "WinBox" konfigurationsværktøjet på [https://mt.lv/winbox](https://mt.lv/winbox); **flere konfigurationsmetoder er tilgængelige for at sikre tilgængelighed;**
+- Download og åbn "Winbox", og vælg fanen "Neighbors" for at finde enheden;
+- Klik på MAC-adressen. Brugernavnet er "admin", og der er ingen adgangskode **(eller, for nogle modeller, tjek brugeradgangskoder og trådløse adgangskoder på mærkaten)**;
+- For manuel opdatering af enheden, besøg mikrotik.com, vælg din model og find de nødvendige pakker i sektionen "Downloads";
+- Upload de downloadede pakker til WebFig eller WinBox "Files" menuen og genstart enheden;
+- Ved at opgradere din RouterOS-software til den nyeste version kan du sikre optimal ydeevne, stabilitet og sikkerhedsopdateringer;
+- I menuen "QuickSet" indstilles følgende: Vælg dit land for at anvende landereguleringsindstillinger;
+- Indstil dit trådløse netværksadgangskode i venstre felt;
+- Indstil din router-adgangskode i det nederste felt;
 
 **Sikkerhedsoplysninger:**
 
@@ -221,42 +210,37 @@ Producent: Mikrotikls SIA, Brivibas gatve 214i Riga, Letland, LV1039.
 :::warning
 Dieses Gerät muss auf RouterOS v6.49.7 oder die neueste stabile Version aktualisiert werden, um die Einhaltung der örtlichen Vorschriften zu gewährleisten!
 Es liegt in der Verantwortung des Endbenutzers, die örtlichen Vorschriften einzuhalten, einschließlich des Betriebs innerhalb der gesetzlichen Frequenzkanäle, der Ausgangsleistung, der Verkabelungsanforderungen und der Anforderungen für die dynamische Frequenzauswahl (DFS). Alle MikroTik-Funkgeräte müssen gemäß den Anweisungen installiert werden.
-Diese Kurzanleitung behandelt Modelle: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
 :::
 
+Diese Kurzanleitung behandelt Modelle: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
+
 *Dies ist ein drahtloses Netzwerkgerät. Den Produktmodellnamen finden Sie auf dem Gehäuseaufkleber (ID).*
+Bitte besuchen Sie die Seite mit dem Benutzerhandbuch unter [https://mt.lv/um-de](https://mt.lv/um-de), um das vollständige und aktuelle Benutzerhandbuch zu erhalten. Oder scannen Sie den QR-Code mit Ihrem Handy.
+Technische Spezifikationen, Broschüren und weitere Informationen zu Produkten finden Sie unter [https://mikrotik.com/products](https://mikrotik.com/products)
+*Die wichtigsten technischen Daten für dieses Produkt finden Sie auf der letzten Seite dieser Kurzanleitung.*
+Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de)
+*Wenn Sie Hilfe bei der Konfiguration benötigen, wenden Sie sich an einen Berater unter [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-20-45.badge-90.png)
-
-Bitte besuchen Sie die Seite mit dem Benutzerhandbuch unter [https://mt.lv/um-de](https://mt.lv/um-de), um das vollständige und aktuelle Benutzerhandbuch zu erhalten. Oder scannen Sie den QR-Code mit Ihrem Handy.
-
-Technische Spezifikationen, Broschüren und weitere Informationen zu Produkten finden Sie unter [https://mikrotik.com/products](https://mikrotik.com/products)
-
-*Die wichtigsten technischen Daten für dieses Produkt finden Sie auf der letzten Seite dieser Kurzanleitung.*
-
-Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de)
-
-*Wenn Sie Hilfe bei der Konfiguration benötigen, wenden Sie sich an einen Berater unter [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 Dieses Gerät akzeptiert den Eingang von 24 V DC, 1,2 A Netzteil, das in der Originalverpackung dieses Geräts enthalten ist. Alternativ ist es möglich, den PoE-Injektor zusammen mit der Stromquelle im Bereich von 12 bis 30 V (Gleichstrom) oder den Kfz-Gleichstromanschluss zusammen mit der Stromquelle 12 bis 30 V (Gleichstrom) zu verwenden.
 
 **Erste Schritte:**
 
-- Lösen Sie zwei Schrauben und entfernen Sie die Abdeckung;
-- Schließen Sie Ihr Internetkabel an den Ethernet-Port an (dies ist optional, wenn Sie LTE als primäre Verbindung verwenden);
-- Legen Sie die SIM-Karte in den SIM 2-Steckplatz (Mitte) ein;
+- Öffne den unteren Deckel;
+- Setzen Sie die SIM-Karte in den Steckplatz ein, wie auf dem Gerät angegeben;
 - GPS-Antenne anschließen (optional);
-- An die Stromquelle anschließen;
-- Stellen Sie die IP-Konfiguration Ihres Computers auf automatisch (DHCP) ein;
-- Stellen Sie von Ihrem Computer aus eine Verbindung zum drahtlosen Netzwerk her;
-- Öffnen Sie https://192.168.88.1 in Ihrem Webbrowser, für das LtAP-Modell Laden Sie das WinBox-Konfigurationstool [https://mt.lv/winbox](https://mt.lv/winbox) herunter, es ist keine Standard-IP-Adresse festgelegt, verwenden Sie die Registerkarte „Nachbarn“ und stellen Sie eine Verbindung über die MAC-Adresse her;
-- Benutzername: *admin*, und es gibt kein Passwort (oder überprüfen Sie bei einigen Modellen die Benutzer- und WLAN-Passwörter auf dem Aufkleber);
-- Verwenden Sie die Option Nach Updates suchen, um das Gerät auf die neueste Version zu aktualisieren. Sie müssen über eine aktive SIM-Karte mit verfügbaren Daten verfügen;
-- Das Gerät wird neu gestartet;
-- *Stellen* Sie erneut eine Verbindung her und legen Sie im *QuickSet* Menü Ihr Land fest, um die Länderregulierungseinstellungen anzuwenden;
-- Sichern Sie Ihr Gerät und legen Sie ein sicheres Passwort fest;
-- Die *LtAP* Geräte werden ohne Modem geliefert. Installieren Sie es, bevor Sie eine SIM-Karte einlegen.
-- Die folgenden RouterOS „npk“-Pakete sind für die Kernfunktionalität des Produkts erforderlich: gps, system.
+- Schließen Sie das Gerät an die Stromquelle an;
+- Navigieren Sie zum Abschnitt "Netzwerkverbindungen" auf Ihrem Computer und suchen Sie das drahtlose Netzwerk mit dem Namen "MikroTik-...". Stellen Sie eine Verbindung her (überprüfen Sie die WLAN-Passwörter auf dem Aufkleber);
+- Stellen Sie eine Verbindung mit einer mobilen Anwendung her. Alternativ können Sie WebFig in einem Webbrowser oder das "WinBox" Konfigurationswerkzeug unter [https://mt.lv/winbox](https://mt.lv/winbox) verwenden; **mehrere Konfigurationsmethoden stehen zur Verfügung, um die Barrierefreiheit sicherzustellen;**
+- Laden Sie "Winbox" herunter, öffnen Sie es und wählen Sie die Registerkarte "Neighbors", um das Gerät zu finden;
+- Klicken Sie auf die MAC-Adresse. Der Benutzername lautet "admin" und es gibt kein Passwort **(oder überprüfen Sie bei einigen Modellen die Benutzer- und WLAN-Passwörter auf dem Aufkleber)**;
+- Für ein manuelles Update des Geräts besuchen Sie mikrotik.com, wählen Ihr Modell aus und finden die erforderlichen Pakete im Abschnitt "Downloads";
+- Laden Sie die heruntergeladenen Pakete in das WebFig- oder WinBox-Menü "Files" hoch und starten Sie das Gerät neu;
+- Durch ein Upgrade Ihrer RouterOS-Software auf die neueste Version können Sie optimale Leistung, Stabilität und Sicherheitsupdates gewährleisten;
+- Richten Sie im Menü "QuickSet" Folgendes ein: Wählen Sie Ihr Land aus, um die länderspezifischen Regulierungseinstellungen anzuwenden;
+- Richten Sie im linken Feld Ihr WLAN-Passwort ein;
+- Richten Sie im unteren Feld Ihr Router-Passwort ein;
 
 **Sicherheitsinformation:**
 
@@ -276,42 +260,37 @@ Hersteller: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 :::warning
 Αυτή η συσκευή πρέπει να αναβαθμιστεί σε RouterOS v6.49.7 ή την τελευταία σταθερή έκδοση, για να διασφαλιστεί η συμμόρφωση με τους κανονισμούς των τοπικών αρχών!
 Αποτελεί ευθύνη των τελικών χρηστών να ακολουθούν τους κανονισμούς της τοπικής χώρας, συμπεριλαμβανομένης της λειτουργίας εντός νόμιμων καναλιών συχνότητας, ισχύος εξόδου, απαιτήσεων καλωδίωσης και απαιτήσεων δυναμικής επιλογής συχνότητας (DFS). Όλες οι ραδιοφωνικές συσκευές MikroTik πρέπει να εγκατασταθούν σύμφωνα με τις οδηγίες.
-Αυτός ο γρήγορος οδηγός καλύπτει μοντέλα: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
 :::
 
+Αυτός ο γρήγορος οδηγός καλύπτει μοντέλα: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
+
 *Αυτή είναι η ασύρματη συσκευή δικτύου. Μπορείτε να βρείτε το όνομα του μοντέλου προϊόντος στην ετικέτα της θήκης (ID).*
+Επισκεφτείτε τη σελίδα του εγχειριδίου χρήστη στο [https://mt.lv/um-el](https://mt.lv/um-el) για το πλήρες ενημερωμένο εγχειρίδιο χρήσης. Ή να σαρώσετε τον κωδικό QR με το κινητό σας τηλέφωνο.
+Τεχνικές προδιαγραφές, φυλλάδια και περισσότερες πληροφορίες για τα προϊόντα στη διεύθυνση [https://mikrotik.com/products](https://mikrotik.com/products)
+*Οι πιο σημαντικές τεχνικές προδιαγραφές για αυτό το προϊόν βρίσκονται στην τελευταία σελίδα αυτού του γρήγορου οδηγού.*
+Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)
+*Εάν χρειάζεστε βοήθεια σχετικά με τη διαμόρφωση, αναζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-25-41.badge-90.png)
-
-Επισκεφτείτε τη σελίδα του εγχειριδίου χρήστη στο [https://mt.lv/um-el](https://mt.lv/um-el) για το πλήρες ενημερωμένο εγχειρίδιο χρήσης. Ή να σαρώσετε τον κωδικό QR με το κινητό σας τηλέφωνο.
-
-Τεχνικές προδιαγραφές, φυλλάδια και περισσότερες πληροφορίες για τα προϊόντα στη διεύθυνση [https://mikrotik.com/products](https://mikrotik.com/products)
-
-*Οι πιο σημαντικές τεχνικές προδιαγραφές για αυτό το προϊόν βρίσκονται στην τελευταία σελίδα αυτού του γρήγορου οδηγού.*
-
-Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)
-
-*Εάν χρειάζεστε βοήθεια σχετικά με τη διαμόρφωση, αναζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 Αυτή η συσκευή δέχεται είσοδο τροφοδοτικού 24V DC, 1.2 A, ο οποίος παρέχεται στην αρχική συσκευασία αυτής της συσκευής. Εναλλακτικά, είναι δυνατή η χρήση εγχυτήρα PoE μαζί με την πηγή ισχύος στην περιοχή 12-30 V (συνεχές ρεύμα) ή τη θύρα DC αυτοκινήτου μαζί με την πηγή ισχύος 12-30 V (συνεχές ρεύμα).
 
 **Πρώτα βήματα:**
 
-- Ξεβιδώστε δύο βίδες και αφαιρέστε το κάλυμμα.
-- Συνδέστε το καλώδιο Internet στη θύρα Ethernet (αυτό είναι προαιρετικό εάν χρησιμοποιείτε το LTE ως κύρια σύνδεση).
-- Τοποθετήστε την κάρτα SIM στην υποδοχή SIM 2 (μεσαία).
+- Ανοίξτε το κάτω καπάκι;
+- Τοποθετήστε την κάρτα SIM στην υποδοχή, όπως υποδεικνύεται στη συσκευή;
 - Συνδέστε την κεραία GPS (προαιρετικά).
-- Συνδεθείτε στην πηγή τροφοδοσίας.
-- Ρυθμίστε τη διαμόρφωση IP του υπολογιστή σας σε αυτόματη (DHCP).
-- Από τον υπολογιστή σας, συνδεθείτε στο ασύρματο δίκτυο.
-- Ανοίξτε το https://192.168.88.1 στο πρόγραμμα περιήγησής σας στον ιστό, για το μοντέλο LtAP Κατεβάστε το εργαλείο διαμόρφωσης WinBox [https://mt.lv/winbox](https://mt.lv/winbox), δεν έχει οριστεί προεπιλεγμένη διεύθυνση IP, χρησιμοποιήστε την καρτέλα Neighbors και συνδεθείτε μέσω της διεύθυνσης MAC;
-- Όνομα χρήστη: *admin* και δεν υπάρχει κωδικός πρόσβασης.
-- Χρησιμοποιήστε την επιλογή check for update για να αναβαθμίσετε τη συσκευή στην πιο πρόσφατη έκδοση. Πρέπει να έχετε μια ενεργή κάρτα SIM με διαθέσιμα δεδομένα.
-- Η συσκευή θα επανεκκινήσει.
-- Συνδεθείτε ξανά και στο μενού *QuickSet* ορίστε τη χώρα σας, για να εφαρμόσετε ρυθμίσεις κανονισμού χώρας.
-- Ασφαλίστε τη συσκευή σας και ορίστε έναν ισχυρό κωδικό πρόσβασης;
-- Οι συσκευές *LtAP* έρχονται χωρίς μόντεμ, τοποθετήστε το πριν τοποθετήσετε μια κάρτα SIM.
-- Τα ακόλουθα πακέτα RouterOS "npk" απαιτούνται για τη βασική λειτουργικότητα του προϊόντος: gps, system.
+- Συνδέστε τη συσκευή στην πηγή ρεύματος;
+- Μεταβείτε στην ενότητα συνδέσεις δικτύου στον υπολογιστή σας και εντοπίστε το ασύρματο δίκτυο με το όνομα "MikroTik-...". Συνεχίστε να συνδεθείτε σε αυτό (ελέγξτε τους κωδικούς πρόσβασης ασύρματου δικτύου στο αυτοκόλλητο);
+- Δημιουργήστε σύνδεση χρησιμοποιώντας μια κινητή εφαρμογή. Εναλλακτικά, μπορείτε να χρησιμοποιήσετε το WebFig σε έναν περιηγητή ή το εργαλείο διαμόρφωσης "WinBox" στη διεύθυνση [https://mt.lv/winbox](https://mt.lv/winbox); **διατίθενται πολλαπλές μέθοδοι ρύθμισης για να διασφαλιστεί η προσβασιμότητα;**
+- Κάντε λήψη και ανοίξτε το "Winbox" και επιλέξτε την καρτέλα "Neighbors" για να βρείτε τη συσκευή;
+- Κάντε κλικ στη διεύθυνση MAC. Το όνομα χρήστη είναι "admin" και δεν υπάρχει κωδικός πρόσβασης (ή, για ορισμένα μοντέλα, ελέγξτε τους κωδικούς πρόσβασης χρήστη και ασύρματης σύνδεσης στο αυτοκόλλητο);
+- Για χειροκίνητη ενημέρωση της συσκευής, επισκεφθείτε το mikrotik.com, επιλέξτε το μοντέλο σας και εντοπίστε τα απαιτούμενα πακέτα στην ενότητα "Downloads";
+- Μεταφορτώστε τα ληφθέντα πακέτα στο μενού "Files" του WebFig ή WinBox και επανεκκινήστε τη συσκευή;
+- Αναβαθμίζοντας το λογισμικό RouterOS στην πιο πρόσφατη έκδοση, μπορείτε να εξασφαλίσετε βέλτιστη απόδοση, σταθερότητα και ενημερώσεις ασφαλείας;
+- Στο μενού "QuickSet" ρυθμίστε τα εξής: Επιλέξτε τη χώρα σας, για να εφαρμόσετε ρυθμίσεις κανονισμού χώρας;
+- Ρυθμίστε τον κωδικό πρόσβασης του ασύρματου δικτύου σας στο αριστερό πεδίο;
+- Ρυθμίστε τον κωδικό πρόσβασης του δρομολογητή σας στο κάτω πεδίο;
 
 **Πληροφορίες για την ασφάλεια:**
 
@@ -331,42 +310,37 @@ Hersteller: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 :::warning
 ¡Este dispositivo debe actualizarse a RouterOS v6.49.7 o la última versión estable, para garantizar el cumplimiento de las regulaciones de las autoridades locales!
 Es responsabilidad del usuario final seguir las regulaciones locales del país, incluida la operación dentro de los canales de frecuencia legales, la potencia de salida, los requisitos de cableado y los requisitos de Selección de frecuencia dinámica (DFS). Todos los dispositivos de radio MikroTik deben instalarse de acuerdo con las instrucciones.
-Esta guía rápida cubre los modelos: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
 :::
 
+Esta guía rápida cubre los modelos: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
+
 *Este es un dispositivo de red inalámbrica. Puede encontrar el nombre del modelo del producto en la etiqueta del caso (ID).*
+Visite la página del manual del usuario en [https://mt.lv/um-es](https://mt.lv/um-es) para obtener el manual del usuario actualizado. O escanee el código QR con su teléfono móvil.
+Especificaciones técnicas, folletos y más información sobre productos en [https://mikrotik.com/products](https://mikrotik.com/products)
+*Las especificaciones técnicas más importantes de este producto se pueden encontrar en la última página de esta Guía rápida.*
+Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)
+*Si necesita ayuda con la configuración, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-27-25.badge-92.png)
-
-Visite la página del manual del usuario en [https://mt.lv/um-es](https://mt.lv/um-es) para obtener el manual del usuario actualizado. O escanee el código QR con su teléfono móvil.
-
-Especificaciones técnicas, folletos y más información sobre productos en [https://mikrotik.com/products](https://mikrotik.com/products)
-
-*Las especificaciones técnicas más importantes de este producto se pueden encontrar en la última página de esta Guía rápida.*
-
-Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)
-
-*Si necesita ayuda con la configuración, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 Este dispositivo acepta la entrada de 24 V CC, un adaptador de alimentación de 1,2 A, que se proporciona en el embalaje original de este dispositivo. Alternativamente, es posible usar el inyector PoE junto con la fuente de alimentación en el rango de 12-30 V (corriente continua) o el puerto DC automotriz junto con la fuente de alimentación de 12-30 V (corriente continua).
 
 **Primeros pasos:**
 
-- Desatornille dos tornillos y retire la cubierta;
-- Conecte su cable de Internet al puerto Ethernet (esto es opcional si usa LTE como conexión principal);
-- Inserte la tarjeta SIM en la ranura SIM 2 (centro);
+- Abra la tapa inferior;
+- Inserte la tarjeta SIM en la ranura según se indica en el dispositivo;
 - Conecte la antena GPS (opcional);
-- Conéctese a la fuente de alimentación;
-- Establezca la configuración de IP de su computadora en automática (DHCP);
-- Desde su computadora, conéctese a la red inalámbrica;
-- Abra https://192.168.88.1 en su navegador web, para el modelo LtAP Descargue la herramienta de configuración de WinBox [https://mt.lv/winbox](https://mt.lv/winbox), no hay una dirección IP predeterminada establecida, use la pestaña Vecinos y conéctese a través de la dirección MAC;
-- Nombre de usuario: *admin*, y no hay contraseña;
-- Use la opción Buscar actualización para actualizar el dispositivo a la última versión. Debe tener una tarjeta SIM activa con datos disponibles;
-- El dispositivo se reiniciará;
-- Conéctese nuevamente y en el menú *QuickSet* configure su país, para aplicar la configuración de la regulación del país;
-- Asegure su dispositivo y establezca una contraseña segura;
-- El dispositivo *LtAP* viene sin módem, instálelo antes de insertar una tarjeta SIM.
-- Se requieren los siguientes paquetes "npk" de RouterOS para la funcionalidad principal del producto: gps, system.
+- Conecte el dispositivo a la fuente de alimentación;
+- Navegue hasta la sección de conexiones de red en su computadora y ubique la red inalámbrica llamada "MikroTik-...". Proceda a conectarse (verifique las contraseñas inalámbricas en la etiqueta);
+- Establecer una conexión mediante una aplicación móvil. Alternativamente, puede utilizar WebFig en un navegador web o la herramienta de configuración "WinBox" en [https://mt.lv/winbox](https://mt.lv/winbox); **hay varios métodos de configuración disponibles para garantizar la accesibilidad;**
+- Descargue y abra "Winbox", y elija la pestaña "Neighbors" para encontrar el dispositivo;
+- Haga clic en la dirección MAC. El nombre de usuario es "admin" y no hay contraseña **(o, para algunos modelos, verifique las contraseñas de usuario y de conexión inalámbrica en la etiqueta)**;
+- Para actualizar manualmente el dispositivo, visite mikrotik.com, seleccione su modelo y localice los paquetes requeridos en la sección "Downloads";
+- Cargue los paquetes descargados en el menú "Files" de WebFig o WinBox y reinicie el dispositivo;
+- Al actualizar el software RouterOS a la última versión, puede garantizar un rendimiento óptimo, estabilidad y actualizaciones de seguridad;
+- En el menú "QuickSet", configure lo siguiente: Elija su país para aplicar la configuración de regulación del país;
+- Configure la contraseña de su red inalámbrica en el campo izquierdo;
+- Configure la contraseña de su enrutador en el campo inferior;
 
 **Información de seguridad:**
 
@@ -404,42 +378,37 @@ Por favor contacte a su distribuidor local para preguntas regionales específica
 :::warning
 Kohaliku omavalitsuse eeskirjade järgimise tagamiseks tuleb see seade uuendada versioonile RouterOS v6.49.7 või uusimale stabiilsele versioonile!
 Lõppkasutajate kohustus on järgida kohaliku riigi seadusi, sealhulgas seaduslikes sageduskanalites toimimist, väljundvõimsust, kaabeldusnõudeid ja dünaamilise sageduse valiku (DFS) nõudeid. Kõik MikroTiku raadioseadmed tuleb installida vastavalt juhistele.
-See kiirjuhend hõlmab mudeleid: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
 :::
 
+See kiirjuhend hõlmab mudeleid: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
+
 *See on traadita võrguseade. Toote mudeli nime leiate kohvri sildilt (ID).*
+Täieliku ja värske kasutusjuhendi saamiseks külastage kasutusjuhendit lehel [https://mt.lv/um-et](https://mt.lv/um-et). Või skannige oma mobiiltelefoniga QR-koodi.
+Tehnilised kirjeldused, brošüürid ja lisateave toodete kohta leiate aadressilt [https://mikrotik.com/products](https://mikrotik.com/products)
+*Selle toote kõige olulisemad tehnilised andmed leiate selle kiirjuhendi viimaselt lehelt.*
+Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)
+*Kui vajate konfigureerimisel abi, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-31-19.badge-90.png)
-
-Täieliku ja värske kasutusjuhendi saamiseks külastage kasutusjuhendit lehel [https://mt.lv/um-et](https://mt.lv/um-et). Või skannige oma mobiiltelefoniga QR-koodi.
-
-Tehnilised kirjeldused, brošüürid ja lisateave toodete kohta leiate aadressilt [https://mikrotik.com/products](https://mikrotik.com/products)
-
-*Selle toote kõige olulisemad tehnilised andmed leiate selle kiirjuhendi viimaselt lehelt.*
-
-Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)
-
-*Kui vajate konfigureerimisel abi, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 See seade võtab vastu 24 V alalisvoolu, 1,2 toiteadapterit, mis on selle seadme originaalpakendis. Teise võimalusena on võimalik kasutada PoE-injektorit koos toiteallikaga vahemikus 12-30 V (alalisvool) või autotööstuse alalisvoolu porti koos toiteallikaga 12-30 V (alalisvoolu).
 
 **Esimesed sammud:**
 
-- Keerake kaks kruvi lahti ja eemaldage kaas;
-- Ühendage oma Interneti-kaabel Etherneti pordiga (see on valikuline, kui primaarühendusena kasutatakse LTE);
-- Sisestage SIM-kaart SIM 2 pesasse (keskel);
+- Avage alumine kaas;
+- Sisestage SIM-kaart pesasse vastavalt seadmel märgitule;
 - Ühendage GPS-antenn (valikuline);
-- Ühendage toiteallikaga;
-- Seadke arvuti IP-konfiguratsioon automaatseks (DHCP);
-- Ühendage arvutist traadita võrguga;
-- Avage oma veebibrauseris https://192.168.88.1, LtAP mudeli jaoks Laadige alla WinBoxi konfiguratsioonitööriist [https://mt.lv/winbox](https://mt.lv/winbox), vaike IP-aadressi pole määratud, kasutage vahekaarti Naabrid ja ühendage MAC-aadressi kaudu;
-- Kasutajanimi: *admin* ja parool puudub;
-- Seadme värskendamiseks uusimale versioonile kasutage värskenduse kontrollimise võimalust. Teil peab olema aktiivne saadaolevate andmetega SIM-kaart;
-- Seade taaskäivitatakse;
-- Ühendage uuesti ja seadistage oma riigis riigi seadistuste seadistamiseks menüü *QuickSet*;
-- Turvaldage seade ja määrake kindel parool;
-- *LtAP* tulevad ilma modemita, installige see enne SIM-kaardi sisestamist.
-- Toote põhifunktsioonide jaoks on vajalikud järgmised RouterOS-i "npk" paketid: gps, system.
+- Ühendage seade toiteallikaga;
+- Liikuge arvutis võrguühenduste jaotisesse ja leidke traadita võrk nimega "MikroTik-...". Jätkake sellega ühenduse loomist (kontrollige kleebis olevaid juhtmevabasid paroole);
+- Looge ühendus mobiilirakenduse abil. Alternatiivselt saate kasutada WebFig'i veebibrauseris või "WinBox" konfiguratsioonitööriista aadressil [https://mt.lv/winbox](https://mt.lv/winbox); **ligipääsetavuse tagamiseks on saadaval mitu seadistamismeetodit;**
+- Laadige alla ja avage "Winbox" ning valige seadme leidmiseks vahekaart "Neighbors";
+- Klõpsake MAC-aadressil. Kasutajanimi on "admin" ja parool puudub **(või mõne mudeli puhul kontrollige kleebiselt kasutaja ja traadita ühenduse paroole)**;
+- Seadme käsitsi uuendamiseks külastage mikrotik.com, valige oma mudel ja leidke vajalikud paketid jaotises "Downloads";
+- Laadige allalaaditud paketid üles WebFig või WinBox "Files" menüüsse ja taaskäivitage seade;
+- Uuendades oma RouterOS-i tarkvara uusimale versioonile, saate tagada optimaalse jõudluse, stabiilsuse ja turvavärskendused;
+- Seadistage menüüs "QuickSet" järgmised: Valige riik, et rakendada riigi reguleerimise sätteid;
+- Seadistage vasakpoolsel väljal traadita võrgu parool;
+- Seadistage alumisel väljal ruuteri parool;
 
 **Ohutusteave:**
 
@@ -459,42 +428,37 @@ Tootja: Mikrotikls SIA, Brivibas gatve 214i Riia, Läti, LV1039.
 :::warning
 Tämä laite on päivitettävä RouterOS v6.49.7 tai uusin vakaa versio, jotta varmistetaan paikallisviranomaisten asetusten noudattaminen!
 Loppukäyttäjien vastuulla on noudattaa paikallisia maakohtaisia ​​määräyksiä, mukaan lukien toiminta laillisilla taajuuskanavilla, lähtöteho, kaapelointivaatimukset ja DFS (Dynamic Frequency Selection) vaatimukset. Kaikki MikroTik-radiolaitteet on asennettava ohjeiden mukaan.
-Tämä pikaopas kattaa mallit: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
 :::
 
+Tämä pikaopas kattaa mallit: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
+
 *Tämä on langaton verkkolaite. Tuotemallin nimi löytyy kotelon etiketistä (ID).*
+Katso täydelliset ja ajantasaiset käyttöohjeet sivulta [https://mt.lv/um-fi](https://mt.lv/um-fi). Tai skannaa QR-koodi matkapuhelimellasi.
+Tekniset tiedot, esitteet ja lisätietoja tuotteista osoitteessa [https://mikrotik.com/products](https://mikrotik.com/products)
+*Tämän tuotteen tärkeimmät tekniset tiedot ovat tämän pikaoppaan viimeisellä sivulla.*
+Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)
+*Jos tarvitset ohjeita konfiguroinnissa, kysy neuvoa- antajalta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-33-3.badge-90.png)
-
-Katso täydelliset ja ajantasaiset käyttöohjeet sivulta [https://mt.lv/um-fi](https://mt.lv/um-fi). Tai skannaa QR-koodi matkapuhelimellasi.
-
-Tekniset tiedot, esitteet ja lisätietoja tuotteista osoitteessa [https://mikrotik.com/products](https://mikrotik.com/products)
-
-*Tämän tuotteen tärkeimmät tekniset tiedot ovat tämän pikaoppaan viimeisellä sivulla.*
-
-Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)
-
-*Jos tarvitset ohjeita konfiguroinnissa, kysy neuvoa- antajalta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 Tämä laite hyväksyy 24 V DC: n, 1.2 A: n virtalähteen tulon, joka toimitetaan laitteen alkuperäispakkauksessa. Vaihtoehtoisesti on mahdollista käyttää PoE-injektoria yhdessä teholähteen kanssa alueella 12-30 V (tasavirta) tai Automotive DC-porttia yhdessä teholähteen 12-30 V (tasavirta) kanssa.
 
 **Ensiaskeleet:**
 
-- Kierrä kaksi ruuvia irti ja poista kansi;
-- Kytke Internet-kaapeli Ethernet-porttiin (tämä on valinnainen, jos ensisijaisena yhteytenä käytetään LTE);
-- Aseta SIM-kortti SIM 2 -korttipaikkaan (keskelle);
+- Avaa pohjakansi;
+- Aseta SIM-kortti paikkaan laitteen merkintöjen mukaisesti;
 - Liitä GPS-antenni (valinnainen);
-- Kytke virtalähteeseen;
-- Aseta tietokoneesi IP-määritykset automaattiseksi (DHCP);
-- Yhdistä tietokoneeltasi langattomaan verkkoon;
-- Avaa verkkoselaimessa https://192.168.88.1. LtAP-malli Lataa WinBox-määritystyökalu [https://mt.lv/winbox](https://mt.lv/winbox), oletus-IP-osoitetta ei ole asetettu, käytä Naapurit-välilehteä ja muodosta yhteys MAC-osoitteen kautta.;
-- Käyttäjätunnus: *admin*, eikä salasanaa ole;
-- Päivitä laite uusimpaan versioon käyttämällä päivitysvaihtoehtoa. Sinulla on oltava aktiivinen SIM-kortti, jossa on käytettävissä olevia tietoja;
-- Laite käynnistyy uudelleen;
-- Yhdistä uudelleen ja aseta maa *QuickSet* valikossa soveltaaksesi maan sääntelyasetuksia;
-- Suojaa laite ja aseta vahva salasana;
-- *LtAP* laitteet toimitetaan ilman modeemia, asenna se ennen SIM-kortin asettamista.
-- Tuotteen ydintoimintoihin tarvitaan seuraavat RouterOS "npk" -paketit: gps, system.
+- Liitä laite virtalähteeseen;
+- Siirry tietokoneesi verkkoyhteydet-osioon ja etsi langaton verkko nimeltä "MikroTik-...". Jatka yhteyden muodostamista siihen (tarkista tarrassa olevat langattomat salasanat);
+- Muodosta yhteys käyttämällä mobiilisovellusta. Vaihtoehtoisesti voit käyttää WebFigiä selaimessa tai "WinBox" konfiguraatiotyökalua osoitteessa [https://mt.lv/winbox](https://mt.lv/winbox); **useita määritysmenetelmiä on saatavilla saavutettavuuden varmistamiseksi;**
+- Lataa ja avaa "Winbox" ja etsi laite valitsemalla "Neighbors"-välilehti;
+- Napsauta MAC-osoitetta. Käyttäjätunnus on "admin", eikä salasanaa ole **(tai joissakin malleissa tarkista käyttäjän ja langattoman verkon salasanat tarrasta)**;
+- Laitteen manuaalista päivitystä varten siirry osoitteeseen mikrotik.com, valitse mallisi ja etsi tarvittavat paketit osiossa "Downloads";
+- Lataa ladatut paketit WebFig- tai WinBox-"Files"-valikkoon ja käynnistä laite uudelleen;
+- Päivittämällä RouterOS-ohjelmistosi uusimpaan versioon voit varmistaa optimaalisen suorituskyvyn, vakauden ja tietoturvapäivitykset;
+- Määritä "QuickSet"-valikossa seuraavat: Valitse maa, jos haluat käyttää maakohtaisia ​​asetuksia;
+- Aseta langattoman verkon salasana vasemmassa kentässä;
+- Aseta reitittimen salasana alakenttään;
 
 **Turvallisuustieto:**
 
@@ -516,39 +480,35 @@ Cet appareil doit être mis à niveau vers RouterOS v6.49.7 ou la dernière vers
 Il est de la responsabilité des utilisateurs finaux de suivre les réglementations locales du pays, y compris le fonctionnement dans les canaux de fréquence légaux, la puissance de sortie, les exigences de câblage et les exigences de sélection dynamique de fréquence (DFS). Tous les appareils radio MikroTik doivent être installés conformément aux instructions.
 :::
 
+Ce guide rapide couvre les modèles : RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
+
 *Il s'agit d'un périphérique réseau sans fil. Vous pouvez trouver le nom du modèle du produit sur l'étiquette du boîtier (ID).*
+Veuillez visiter la page du manuel d'utilisation sur [https://mt.lv/um-fr](https://mt.lv/um-fr) pour le manuel d'utilisation complet et à jour. Ou scannez le code QR avec votre téléphone portable.
+Spécifications techniques, brochures et plus d'informations sur les produits sur [https://mikrotik.com/products](https://mikrotik.com/products)
+*Les spécifications techniques les plus importantes de ce produit se trouvent sur la dernière page de ce guide rapide.*
+Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)
+*Si vous avez besoin d'aide pour la configuration, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-35-53.badge-90.png)
-
-Veuillez visiter la page du manuel d'utilisation sur [https://mt.lv/um-fr](https://mt.lv/um-fr) pour le manuel d'utilisation complet et à jour. Ou scannez le code QR avec votre téléphone portable.
-
-Spécifications techniques, brochures et plus d'informations sur les produits sur [https://mikrotik.com/products](https://mikrotik.com/products)
-
-*Les spécifications techniques les plus importantes de ce produit se trouvent sur la dernière page de ce guide rapide.*
-
-Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)
-
-*Si vous avez besoin d'aide pour la configuration, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 Cet appareil accepte l'entrée d'un adaptateur d'alimentation 24 V CC, 1,2 A, fourni dans l'emballage d'origine de cet appareil. Alternativement, il est possible d'utiliser l' injecteur PoE avec la source d'alimentation dans la plage 12-30 V (courant continu) ou le port DC automobile avec la source d'alimentation 12-30 V (courant continu).
 
 **Premiers pas:**
 
-- Dévissez les deux vis et retirez le couvercle;
-- Connectez votre câble Internet au port Ethernet (ceci est facultatif si vous utilisez LTE comme connexion principale);
-- Insérez la carte SIM dans la fente SIM 2 (au milieu);
+- Ouvrez le couvercle inférieur;
+- Insérez la carte SIM dans le logement comme indiqué sur l’appareil;
 - Connectez l'antenne GPS (en option);
-- Connectez-vous à la source d'alimentation;
-- Définissez la configuration IP de votre ordinateur sur automatique (DHCP);
-- De votre ordinateur, connectez-vous au réseau sans fil;
-- Ouvrez https://192.168.88.1 dans votre navigateur Web, pour le modèle LtAP Téléchargez l'outil de configuration WinBox [https://mt.lv/winbox](https://mt.lv/winbox), aucune adresse IP par défaut n'est définie, utilisez l'onglet Voisins et connectez-vous via l'adresse MAC;
-- Nom d'utilisateur: *admin*, et il n'y a pas de mot de passe;
-- Utilisez l'option Vérifier la mise à jour pour mettre à niveau l'appareil vers la dernière version. Vous devez avoir une carte SIM active avec les données disponibles;
-- L'appareil va redémarrer;
-- Connectez-vous à nouveau et définissez votre pays dans le menu *QuickSet* pour appliquer les paramètres de réglementation du pays;
-- Sécurisez votre appareil et définissez un mot de passe fort;
-- Les appareils *LtAP* sont livrés sans modem, installez-le avant d'insérer une carte SIM.
-- Les packages RouterOS "npk" suivants sont requis pour la fonctionnalité principale du produit: gps, system.
+- Connectez l'appareil à la source d'alimentation;
+- Accédez à la section des connexions réseau sur votre ordinateur et localisez le réseau sans fil nommé "MikroTik-...". Procédez à votre connexion (vérifiez les mots de passe sans fil sur l'autocollant);
+- Établir une connexion à l'aide d'une application mobile. Vous pouvez également utiliser WebFig dans un navigateur Web ou l'outil de configuration "WinBox" à l'adresse [https://mt.lv/winbox](https://mt.lv/winbox); **plusieurs méthodes de configuration sont disponibles pour garantir l’accessibilité;**
+- Téléchargez et ouvrez "Winbox", puis choisissez l' onglet "Neighbors" pour trouver l'appareil;
+- Cliquez sur l'adresse MAC. Le nom d'utilisateur est "admin" et il n'y a pas de mot de passe **(ou, pour certains modèles, vérifiez les mots de passe utilisateur et sans fil sur l'autocollant)**;
+- Pour une mise à jour manuelle de l'appareil, rendez-vous sur mikrotik.com, sélectionnez votre modèle et localisez les paquets requis dans la section "Downloads";
+- Téléchargez les paquets téléchargés dans le menu "Files" de WebFig ou WinBox et redémarrez l'appareil;
+- En mettant à niveau votre logiciel RouterOS vers la dernière version, vous pouvez garantir des performances, une stabilité et des mises à jour de sécurité optimales;
+- Dans le menu "QuickSet" configurez les éléments suivants: Choisissez votre pays, pour appliquer les paramètres de réglementation du pays;
+- Configurez le mot de passe de votre réseau sans fil dans le champ de gauche;
+- Configurez le mot de passe de votre routeur dans le champ du bas;
 
 **Information sur la sécurité:**
 
@@ -568,42 +528,37 @@ Fabricant: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettonie, LV1039.
 :::warning
 Ovaj uređaj treba nadograditi na RouterOS v6.49.7 ili najnoviju stabilnu verziju, kako bi se osigurala sukladnost s lokalnim propisima!
 Krajnji su korisnici dužni slijediti lokalne propise, uključujući rad unutar legalnih frekvencijskih kanala, izlaznu snagu, zahtjeve za kabliranje i zahtjeve za dinamičkim odabirom frekvencije (DFS). Svi MikroTik radio uređaji moraju biti instalirani prema uputama.
-Ovaj kratki vodič obuhvaća modele: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
 :::
 
+Ovaj kratki vodič obuhvaća modele: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
+
 *Ovo je bežični mrežni uređaj. Naziv modela proizvoda možete pronaći na naljepnici kućišta (ID).*
+Molimo posjetite stranicu s priručnikom na [https://mt.lv/um-hr](https://mt.lv/um-hr) za cjeloviti ažurirani korisnički priručnik. Ili skenirajte QR kod sa svojim mobilnim telefonom.
+Tehničke specifikacije, brošure i više informacija o proizvodima na [https://mikrotik.com/products](https://mikrotik.com/products)
+*Najvažnije tehničke specifikacije za ovaj proizvod mogu se naći na posljednjoj stranici ovog Kratkog vodiča.*
+Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)
+*Ako vam je potrebna pomoć u vezi s konfiguracijom, potražite konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-4_17-37-28.badge-90.png)
-
-Molimo posjetite stranicu s priručnikom na [https://mt.lv/um-hr](https://mt.lv/um-hr) za cjeloviti ažurirani korisnički priručnik. Ili skenirajte QR kod sa svojim mobilnim telefonom.
-
-Tehničke specifikacije, brošure i više informacija o proizvodima na [https://mikrotik.com/products](https://mikrotik.com/products)
-
-*Najvažnije tehničke specifikacije za ovaj proizvod mogu se naći na posljednjoj stranici ovog Kratkog vodiča.*
-
-Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)
-
-*Ako vam je potrebna pomoć u vezi s konfiguracijom, potražite konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 Ovaj uređaj prihvaća ulaz od 24 V DC, 1,2 A ispravljač struje, koji je isporučen u originalnom pakiranju ovog uređaja. Alternativno, moguće je koristiti PoE injektor zajedno sa izvorom napajanja u rasponu 12-30 V (istosmjerna struja) ili Automotive DC port zajedno s izvorom napajanja 12-30 V (istosmjerna struja).
 
 **Prvi koraci:**
 
-- Odvijte dva vijka i uklonite poklopac;
-- Povežite internetski kabel s Ethernet priključkom (to nije obavezno ako koristite LTE kao primarnu vezu);
-- Umetnite SIM karticu u utor za SIM 2 (u sredini);
+- Otvorite donji kapak;
+- Umetnite SIM karticu u utor kako je označeno na uređaju;
 - Spojite GPS antenu (opcija);
-- Spojite se na izvor napajanja;
-- Postavite IP konfiguraciju vašeg računala na automatsku (DHCP);
-- Povežite se s računalom s bežičnom mrežom;
-- Otvorite https://192.168.88.1 u svom web pregledniku, za LtAP model. Preuzmite WinBox konfiguracijski alat [https://mt.lv/winbox](https://mt.lv/winbox), nije postavljena zadana IP adresa, koristite karticu Susjedi i povežite se putem MAC adrese;
-- Korisničko ime: *admin*, a lozinka nema;
-- Upotrijebite mogućnost provjere ažuriranja za nadogradnju uređaja na najnoviju verziju. Morate imati aktivnu SIM karticu s dostupnim podacima;
-- Uređaj će se ponovno pokrenuti;
-- Ponovo se povežite i u izborniku *QuickSet* postavite svoju zemlju da biste primijenili postavke regulacije zemlje;
-- Osigurajte svoj uređaj i postavite jaku lozinku;
-- Uređaji *LtAP* dolaze bez modema, instalirajte ga prije nego što umetnete SIM karticu.
-- Sljedeći paketi RouterOS "npk" potrebni su za temeljnu funkcionalnost proizvoda: gps, system.
+- Spojite uređaj na izvor napajanja;
+- Dođite do odjeljka mrežnih veza na računalu i pronađite bežičnu mrežu pod nazivom "MikroTik-...". Nastavite s povezivanjem s njim ( provjerite bežične lozinke na naljepnici);
+- Uspostavite vezu pomoću mobilne aplikacije. Opcionalno, koristite WebFig u web pregledniku ili alat za konfiguraciju "WinBox" na [https://mt.lv/winbox](https://mt.lv/winbox); **dostupne su različite metode konfiguracije kako bi se osigurala pristupačnost;**
+- Preuzmite i otvorite "Winbox" i odaberite karticu "Neighbors" kako biste pronašli uređaj;
+- Kliknite na MAC adresu. Korisničko ime je "admin" i nema zaporke (ili, za neke modele, provjerite korisničku i bežičnu lozinku na naljepnici);
+- Za ručnu nadogradnju uređaja posjetite mikrotik.com, odaberite svoj model i pronađite potrebne pakete u odjeljku "Downloads";
+- Učitajte preuzete pakete u WebFig ili WinBox "Files" izbornik i ponovno pokrenite uređaj;
+- Nadogradnjom vašeg RouterOS softvera na najnoviju verziju, možete osigurati optimalne performanse, stabilnost i sigurnosna ažuriranja;
+- U izborniku " QuickSet " postavite sljedeće: Odaberite svoju državu kako biste primijenili postavke propisa zemlje;
+- U lijevom polju postavite lozinku bežične mreže;
+- Postavite lozinku usmjerivača u donjem polju;
 
 **Sigurnosne informacije:**
 
@@ -623,42 +578,37 @@ Proizvođač: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvija, LV1039.
 :::warning
 Ezt az eszközt frissíteni kell a RouterOS v6.49.7-ra vagy a legújabb stabil verzióra, hogy biztosítsák a helyi hatóságok előírásainak való megfelelést!
 A végfelhasználók felelőssége a helyi országos előírások betartása, ideértve a törvényes frekvenciacsatornákon történő működést, a kimeneti teljesítményt, a kábelezési követelményeket és a dinamikus frekvenciaválasztási (DFS) követelményeket. Az összes MikroTik rádiókészüléket az utasításoknak megfelelően kell telepíteni.
-Ez a Gyors útmutató a következő modellekre terjed ki: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
 :::
 
+Ez a Gyors útmutató a következő modellekre terjed ki: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
+
 *Ez a vezeték nélküli hálózati eszköz. A terméktípus nevét a tok címkéjén (ID) találhatja meg.*
+Kérjük, keresse fel a használati útmutatót a [https://mt.lv/um-hu](https://mt.lv/um-hu) oldalon a teljes, legfrissebb használati útmutatóért. Vagy beolvashatja a QR-kódot mobiltelefonjával.
+Műszaki leírások, brosúrák és további információk a termékekről a [https://mikrotik.com/products](https://mikrotik.com/products)
+*A termék legfontosabb műszaki specifikációi a Gyors útmutató utolsó oldalán találhatók.*
+Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)
+*Ha segítségre van szüksége a konfigurálás során, kérjen tanácsadót a [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-0-20.badge-90.png)
-
-Kérjük, keresse fel a használati útmutatót a [https://mt.lv/um-hu](https://mt.lv/um-hu) oldalon a teljes, legfrissebb használati útmutatóért. Vagy beolvashatja a QR-kódot mobiltelefonjával.
-
-Műszaki leírások, brosúrák és további információk a termékekről a [https://mikrotik.com/products](https://mikrotik.com/products)
-
-*A termék legfontosabb műszaki specifikációi a Gyors útmutató utolsó oldalán találhatók.*
-
-Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)
-
-*Ha segítségre van szüksége a konfigurálás során, kérjen tanácsadót a [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 Ez az eszköz 24 V DC, 1.2 A tápfeszültség adaptert fogad be, amelyet a készülék eredeti csomagolásában talál. Alternatív megoldásként a PoE befecskendező szelep is használható a 12-30 V (egyenáramú) áramforrással vagy az autóipari DC porttal együtt a 12-30 V (egyenáram) áramforrással.
 
 **Első lépések:**
 
-- Csavarja ki két csavart és vegye le a fedelet;
-- Csatlakoztassa internetkábelét az Ethernet porthoz (ez opcionális, ha az LTE-t használja elsődleges kapcsolatként);
-- Helyezze a SIM-kártyát a SIM 2 nyílásba (középen);
+- Nyissa ki az alsó fedelet;
+- Helyezze be a SIM-kártyát a foglalatba az eszközön jelzett módon;
 - Csatlakoztassa a GPS antennát (opcionális);
-- Csatlakoztassa az áramforrást;
-- Állítsa a számítógép IP-konfigurációját automatikusra (DHCP);
-- Csatlakoztassa a számítógépet a vezeték nélküli hálózathoz;
-- Nyissa meg a https://192.168.88.1 címet a webböngészőjében, LtAP modell esetén Töltse le a WinBox konfigurációs eszközt [https://mt.lv/winbox](https://mt.lv/winbox), nincs alapértelmezett IP-cím beállítva, használja a Neighbors lapot, és csatlakozzon a MAC-címen keresztül;
-- Felhasználónév: *admin*, és nincs jelszó;
-- Használja a frissítés ellenőrzése lehetőséget az eszköz frissítéséhez a legújabb verzióra. A rendelkezésre álló adatokkal rendelkező aktív SIM-kártyának kell lennie;
-- A készülék újraindul;
-- Csatlakozzon újra, és a *QuickSet* menüben állítsa be az országot, hogy alkalmazza az országszabályozási beállításokat;
-- Rögzítse a készüléket és állítson be egy erős jelszót;
-- A *LtAP* készülékek modem nélkül szállíthatók, telepítse a SIM-kártya behelyezése előtt.
-- A következő RouterOS "npk" csomagok szükségesek a termék alapvető funkcióihoz: gps, system.
+- Csatlakoztassa a készüléket az áramforráshoz;
+- Keresse meg számítógépén a hálózati kapcsolatok szakaszt, és keresse meg a "MikroTik-..." nevű vezeték nélküli hálózatot. Folytassa a csatlakozással (ellenőrizze a vezeték nélküli jelszavakat a matricán);
+- Kapcsolat létesítése mobilalkalmazás segítségével. Vagy használja a WebFig-et egy webböngészőben vagy a "WinBox" konfigurációs eszközt a [https://mt.lv/winbox](https://mt.lv/winbox) címen; **számos konfigurációs módszer áll rendelkezésre az akadálymentesség biztosításához;**
+- Töltse le és nyissa meg a "Winbox" számot, majd válassza ki a "Neighbors" lapot az eszköz megkereséséhez;
+- Kattintson a MAC-címre. A felhasználónév "admin", és nincs jelszó (vagy egyes modelleknél ellenőrizze a felhasználói és vezeték nélküli jelszavakat a matricán);
+- Az eszköz kézi frissítéséhez látogasson el a mikrotik.com oldalra, válassza ki a modelljét, és találja meg a szükséges csomagokat a "Downloads" részben;
+- Töltse fel a letöltött csomagokat a WebFig vagy WinBox "Files" menübe, majd indítsa újra az eszközt;
+- A RouterOS szoftverének a legújabb verzióra való frissítésével optimális teljesítményt, stabilitást és biztonsági frissítéseket biztosíthat;
+- A "QuickSet" menüben állítsa be a következőket: Válassza ki az országot az országszabályozási beállítások alkalmazásához;
+- Állítsa be vezeték nélküli hálózati jelszavát a bal oldali mezőben;
+- Állítsa be az útválasztó jelszavát az alsó mezőben;
 
 **Biztonsági információk:**
 
@@ -678,41 +628,37 @@ Gyártó: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettország, LV1039.
 :::warning
 Questo dispositivo deve essere aggiornato a RouterOS v6.49.7 o all'ultima versione stabile, per garantire la conformità alle normative delle autorità locali!
 È responsabilità dell'utente finale seguire le normative nazionali locali, incluso il funzionamento nei canali di frequenza legali, la potenza di uscita, i requisiti di cablaggio e i requisiti di selezione della frequenza dinamica (DFS). Tutti i dispositivi radio MikroTik devono essere installati secondo le istruzioni.
-Questa Guida rapida copre i modelli: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
 :::
 
+Questa Guida rapida copre i modelli: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
+
 *Questo è un dispositivo di rete wireless. È possibile trovare il nome del modello del prodotto sull'etichetta della custodia (ID).*
+Visitare la pagina del manuale dell'utente su [https://mt.lv/um-it](https://mt.lv/um-it) per il manuale utente completamente aggiornato. Oppure scansiona il codice QR con il tuo cellulare.
+Specifiche tecniche, brochure e maggiori informazioni sui prodotti su [https://mikrotik.com/products](https://mikrotik.com/products)
+*Le specifiche tecniche più importanti per questo prodotto si trovano nell'ultima pagina di questa Guida rapida.*
+Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)
+*Se hai bisogno di aiuto con la configurazione, cerca un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-11-13.badge-90.png)
-
-Visitare la pagina del manuale dell'utente su [https://mt.lv/um-it](https://mt.lv/um-it) per il manuale utente completamente aggiornato. Oppure scansiona il codice QR con il tuo cellulare.
-
-Specifiche tecniche, brochure e maggiori informazioni sui prodotti su [https://mikrotik.com/products](https://mikrotik.com/products)
-
-*Le specifiche tecniche più importanti per questo prodotto si trovano nell'ultima pagina di questa Guida rapida.*
-
-Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)
-
-*Se hai bisogno di aiuto con la configurazione, cerca un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 Questo dispositivo accetta l'ingresso di un alimentatore da 24 V CC, 1,2 A, fornito nella confezione originale di questo dispositivo. In alternativa, è possibile utilizzare l' iniettore PoE insieme alla fonte di alimentazione nel range 12-30 V (corrente continua) o la porta DC automobilistica insieme alla fonte di alimentazione 12-30 V (corrente continua).
 
 **Primi passi:**
 
-- Svitare le due viti e rimuovere il coperchio;
-- Connetti il ​​tuo cavo Internet alla porta Ethernet (questo è facoltativo se usi LTE come connessione primaria);
-- Inserire la carta SIM nello slot SIM 2 (al centro);
+- Aprire il coperchio inferiore;
+- Inserire la scheda SIM nello slot come indicato sul dispositivo;
 - Collegare l'antenna GPS (opzionale);
-- Collegare alla fonte di alimentazione;
-- Imposta la configurazione IP del tuo computer su automatica (DHCP);
-- Dal tuo computer connettiti alla rete wireless;
-- Apri https://192.168.88.1 nel tuo browser web, per il modello LtAP Scarica lo strumento di configurazione WinBox [https://mt.lv/winbox](https://mt.lv/winbox), non è impostato alcun indirizzo IP predefinito, utilizza la scheda Neighbors e connettiti tramite l'indirizzo MAC;
-- Nome utente: *admin*, e non c'è password;
-- Utilizzare l'opzione Controlla aggiornamento per aggiornare il dispositivo all'ultima versione. È necessario disporre di una scheda SIM attiva con i dati disponibili;
-- Il dispositivo si riavvierà;
-- Connetti di nuovo e nel menu *QuickSet* imposta il tuo Paese, per applicare le impostazioni relative al Paese;
-- Proteggi il tuo dispositivo e imposta una password complessa.
-- I seguenti pacchetti RouterOS "npk" sono richiesti per le funzionalità principali del prodotto: gps, system.
+- Collegare il dispositivo alla fonte di alimentazione;
+- Passare alla sezione delle connessioni di rete sul computer e individuare la rete wireless denominata "MikroTik-...". Procedere alla connessione (controllare le password wireless sull'adesivo);
+- Stabilire una connessione tramite un'applicazione mobile. In alternativa, utilizza WebFig in un browser web o lo strumento di configurazione "WinBox" all'indirizzo [https://mt.lv/winbox](https://mt.lv/winbox); **sono disponibili diversi metodi di configurazione per garantire l’accessibilità;**
+- Scarica e apri "Winbox" e scegli la scheda "Neighbors" per trovare il dispositivo;
+- Fare clic sull'indirizzo MAC. Il nome utente è "admin" e non è presente alcuna password **(o, per alcuni modelli, verificare utente e password wireless sull'adesivo)**;
+- Per aggiornare manualmente il dispositivo, visitare mikrotik.com, selezionare il modello e individuare i pacchetti necessari nella sezione "Downloads";
+- Carica i pacchetti scaricati nel menu "Files" di WebFig o WinBox e riavvia il dispositivo;
+- Aggiornando il software RouterOS alla versione più recente, puoi garantire prestazioni, stabilità e aggiornamenti di sicurezza ottimali;
+- Nel menu "QuickSet" imposta quanto segue: Scegli il tuo paese, per applicare le impostazioni della regolamentazione nazionale;
+- Imposta la password della tua rete wireless nel campo a sinistra;
+- Imposta la password del tuo router nel campo in basso;
 
 **Informazioni sulla sicurezza:**
 
@@ -732,42 +678,37 @@ Produttore: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettonia, LV1039.
 :::warning
 Það þarf að uppfæra þetta tæki í RouterOS v6.49.7 eða nýjustu stöðugu útgáfuna, til að tryggja að farið sé að reglugerðum sveitarfélaga!
 Það er endanleg notandi að fylgja reglugerðum á hverjum stað, þar með talin notkun innan löglegra tíðnisviða, afköst, kaðallkröfur og DFS (Dynamic Frequency Selection) kröfur. Öll MikroTik útvarpstæki verða að vera sett upp samkvæmt leiðbeiningum.
-Þessi fljótlega leiðarvísir nær yfir gerðir: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
 :::
 
+Þessi fljótlega leiðarvísir nær yfir gerðir: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
+
 *Þetta er þráðlaust net tæki. Þú getur fundið heiti vörulíkansins á merkimiðanum (ID).*
+Vinsamlegast farðu á notendahandbókarsíðuna á [https://mt.lv/um-is](https://mt.lv/um-is) fyrir allar uppfærðar notendahandbækur. Eða skannaðu QR kóða með farsímanum þínum.
+Tæknilýsingar, bæklingar og frekari upplýsingar um vörur á [https://mikrotik.com/products](https://mikrotik.com/products)
+*Mikilvægustu tækniforskriftirnar fyrir þessa vöru er að finna á síðustu síðu þessarar hraðhandbókar.*
+Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is)
+*Ef þú þarft hjálp við stillingar, vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-12-32.badge-90.png)
-
-Vinsamlegast farðu á notendahandbókarsíðuna á [https://mt.lv/um-is](https://mt.lv/um-is) fyrir allar uppfærðar notendahandbækur. Eða skannaðu QR kóða með farsímanum þínum.
-
-Tæknilýsingar, bæklingar og frekari upplýsingar um vörur á [https://mikrotik.com/products](https://mikrotik.com/products)
-
-*Mikilvægustu tækniforskriftirnar fyrir þessa vöru er að finna á síðustu síðu þessarar hraðhandbókar.*
-
-Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is)
-
-*Ef þú þarft hjálp við stillingar, vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 Þetta tæki tekur við inngangi 24V DC, 1,2 rafmagns millistykki, sem er að finna í upprunalegum umbúðum þessa tækis. Einnig er mögulegt að nota PoE inndælingartæki ásamt aflgjafa á bilinu 12-30 V (jafnstraumur) eða Automotive DC tengi ásamt aflgjafa 12-30 V (jafnstraumur).
 
 **Fyrstu skrefin:**
 
-- Skrúfaðu tvær skrúfur og fjarlægðu hlífina;
-- Tengdu netsnúruna þína við Ethernet tengið (þetta er valfrjálst ef þú notar LTE sem aðal tengingu);
-- Settu SIM-kortið í SIM 2 raufina (miðja);
+- Opnaðu botnlokið;
+- Settu SIM-kortið í raufina eins og sýnt er á tækinu;
 - Tengdu GPS loftnet (valfrjálst);
-- Tengdu við aflgjafann;
-- Stilltu IP stillingu tölvunnar þinnar á sjálfvirka (DHCP);
-- Í tölvunni þinni skaltu tengjast þráðlausa netinu;
-- Opnaðu https://192.168.88.1 í vafranum þínum, fyrir LtAP líkan Sæktu WinBox stillingartólið [https://mt.lv/winbox](https://mt.lv/winbox), það er ekkert sjálfgefið IP-tala sett, notaðu Nágranna-flipann og tengdu í gegnum MAC vistfangið;
-- Notandanafn: *admin*, og það er ekkert lykilorð;
-- Notaðu stöðva fyrir uppfærslumöguleika til að uppfæra tækið í nýjustu útgáfuna. Þú verður að hafa virkt SIM-kort með fyrirliggjandi gögnum;
-- Tækið mun endurræsa;
-- Tengdu aftur og stilltu land þitt í *QuickSet* valmyndinni til að beita stillingum landsreglugerðar;
-- Festu tækið þitt og stilltu sterkt lykilorð;
-- *LtAP* tækin eru án mótalds, settu það upp áður en SIM-kort er sett í.
-- Eftirfarandi RouterOS „npk“ pakkar eru nauðsynlegir fyrir kjarnavirkni vörunnar: gps, system.
+- Tengdu tækið við aflgjafa;
+- Farðu í nettengingarhlutann á tölvunni þinni og finndu þráðlausa netið sem heitir "MikroTik-...". Haltu áfram að tengjast því (athugaðu þráðlausu lykilorðin á límmiðanum);
+- Búið til tengingu með því að nota farsímaforrit. Eða notaðu WebFig í vafra eða stilliverkfærið "WinBox" á [https://mt.lv/winbox](https://mt.lv/winbox); **margar stillingaraðferðir eru í boði til að tryggja aðgengi;**
+- Sæktu og opnaðu "Winbox" og veldu "Neighbors" flipann til að finna tækið;
+- Smelltu á MAC vistfangið. Notandanafnið er "admin" og það er ekkert lykilorð (eða, fyrir sumar gerðir, athugaðu notanda og þráðlausa lykilorð á límmiðanum);
+- Til að uppfæra tækið handvirkt, farðu á mikrotik.com, veldu módelið þitt og finndu nauðsynlegu pakkana í kaflanum "Downloads";
+- Hlaða niður pökkum í WebFig eða WinBox "Files" valmynd og endurræsa tækið;
+- Með því að uppfæra RouterOS hugbúnaðinn þinn í nýjustu útgáfuna geturðu tryggt hámarksafköst, stöðugleika og öryggisuppfærslur;
+- Í "QuickSet" valmyndinni skaltu setja upp eftirfarandi: Veldu land þitt, til að beita landsreglustillingum;
+- Settu upp lykilorðið þitt fyrir þráðlausa netið í vinstri reitnum;
+- Settu upp lykilorðið þitt fyrir leiðina í neðsta reitnum;
 
 **Öryggisupplýsingar:**
 
@@ -789,39 +730,35 @@ Denne enheten må oppgraderes til RouterOS v6.49.7 eller den siste stabile versj
 Det er sluttbrukerens ansvar å følge lokale landsbestemmelser, inkludert drift innen lovlige frekvenskanaler, utgangseffekt, kablingskrav og DFS-krav (Dynamic Frequency Selection). Alle MikroTik radioenheter må installeres i henhold til instruksjonene.
 :::
 
+Denne hurtigveiledningen dekker modellene: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
+
 *Dette er trådløs nettverksenhet. Du kan finne produktmodellnavnet på etiketten (ID).*
+Vennligst besøk bruksanvisningen på [https://mt.lv/um-no](https://mt.lv/um-no) for den fulle oppdaterte bruksanvisningen. Eller skann QR-koden med mobiltelefonen din.
+Tekniske spesifikasjoner, brosjyrer og mer info om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)
+*De viktigste tekniske spesifikasjonene for dette produktet finner du på siste side i denne hurtigveiledningen.*
+Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)
+*Hvis du trenger hjelp med konfigurering, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-13-45.badge-90.png)
-
-Vennligst besøk bruksanvisningen på [https://mt.lv/um-no](https://mt.lv/um-no) for den fulle oppdaterte bruksanvisningen. Eller skann QR-koden med mobiltelefonen din.
-
-Tekniske spesifikasjoner, brosjyrer og mer info om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)
-
-*De viktigste tekniske spesifikasjonene for dette produktet finner du på siste side i denne hurtigveiledningen.*
-
-Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)
-
-*Hvis du trenger hjelp med konfigurering, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 Denne enheten godtar inngangen til 24V DC, 1,2 A strømadapter, som følger med originalemballasjen til denne enheten. Alternativt er det mulig å bruke PoE-injektor sammen med strømkilden i området 12-30 V (likestrøm) eller Automotive DC-port sammen med strømkilden 12-30 V (likestrøm).
 
 **Første steg:**
 
-- Skru ut to skruer og fjern dekselet;
-- Koble Internett-kabelen til Ethernet-porten (dette er valgfritt hvis du bruker LTE som den primære tilkoblingen);
-- Sett SIM-kortet inn i SIM 2-sporet (midten);
+- Åpne bunnlokket;
+- Sett SIM-kortet inn i sporet slik det er angitt på enheten;
 - Koble til GPS-antenne (valgfritt);
-- Koble til strømkilden;
-- Sett datamaskinens IP-konfigurasjon til automatisk (DHCP);
-- Fra datamaskinen din kobler du til det trådløse nettverket;
-- Åpne https://192.168.88.1 i nettleseren din, for LtAP-modell Last ned WinBox-konfigurasjonsverktøyet [https://mt.lv/winbox](https://mt.lv/winbox), det er ingen standard IP-adresse satt, bruk Naboer-fanen og koble til via MAC-adressen;
-- Brukernavn: *admin*, og det er ikke noe passord;
-- Bruk sjekk for oppdateringsalternativ for å oppgradere enheten til den nyeste versjonen. Du må ha et aktivt SIM-kort med tilgjengelige data;
-- Enheten vil starte på nytt;
-- Koble til igjen og sett inn ditt land i *QuickSet* menyen for å bruke innstillinger for landregulering;
-- Sikre enheten din og sett et sterkt passord;
-- *LtAP* enheter kommer uten modem, installer den før du setter inn et SIM-kort.
-- Følgende RouterOS "npk"-pakker kreves for kjernefunksjonaliteten til produktet: gps, system.
+- Koble enheten til strømkilden;
+- Naviger til delen for nettverkstilkoblinger på datamaskinen og finn det trådløse nettverket som heter "MikroTik-...". Fortsett å koble til den (sjekk de trådløse passordene på klistremerket);
+- Opprett forbindelse ved hjelp av en mobilapplikasjon. Alternativt kan du bruke WebFig i en nettleser eller konfigurasjonsverktøyet "WinBox" på [https://mt.lv/winbox](https://mt.lv/winbox); **flere konfigurasjonsmetoder er tilgjengelige for å sikre tilgjengelighet;**
+- Last ned og åpne "Winbox", og velg fanen "Neighbors" for å finne enheten;
+- Klikk på MAC-adressen. Brukernavnet er "admin" og det er ikke noe passord (eller, for noen modeller, sjekk bruker- og trådløst passord på klistremerket);
+- For manuell oppdatering av enheten, gå til mikrotik.com, velg modellen din og finn de nødvendige pakkene i seksjonen "Downloads";
+- Last opp nedlastede pakker til WebFig- eller WinBox-"Files" -menyen og start enheten på nytt;
+- Ved å oppgradere RouterOS-programvaren til den nyeste versjonen kan du sikre optimal ytelse, stabilitet og sikkerhetsoppdateringer;
+- I menyen "QuickSet" konfigurerer du følgende: Velg ditt land for å bruke landreguleringsinnstillinger;
+- Sett opp passordet for det trådløse nettverket i venstre felt;
+- Sett opp ruterpassordet ditt i det nederste feltet;
 
 **Sikkerhetsinformasjon:**
 
@@ -841,42 +778,37 @@ Produsent: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvia, LV1039.
 :::warning
 Šį įrenginį reikia atnaujinti į „RouterOS v6.49.7“ arba naujausią stabilią versiją, kad būtų užtikrinta, jog laikomasi vietos valdžios institucijų taisyklių!
 Galutiniai vartotojai privalo laikytis vietos įstatymų, įskaitant veikimą teisėtais dažnio kanalais, išėjimo galią, kabelių reikalavimus ir dinaminio dažnio pasirinkimo (DFS) reikalavimus. Visi „MikroTik“ radijo įrenginiai turi būti įdiegti pagal instrukcijas.
-Šis trumpasis vadovas apima modelius: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
 :::
 
+Šis trumpasis vadovas apima modelius: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
+
 *Tai yra belaidžio tinklo įrenginys. Produkto modelio pavadinimą galite rasti dėklo etiketėje (ID).*
+Norėdami gauti išsamesnį vartotojo vadovą, apsilankykite vartotojo vadovo puslapyje [https://mt.lv/um-lt](https://mt.lv/um-lt). Arba nuskaitykite QR kodą savo mobiliuoju telefonu.
+Techninės specifikacijos, brošiūros ir daugiau informacijos apie gaminius rasite [https://mikrotik.com/products](https://mikrotik.com/products)
+*Svarbiausias šio gaminio technines specifikacijas galite rasti paskutiniame šio greito vadovo puslapyje.*
+Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)
+*Jei jums reikia pagalbos dėl konfigūravimo, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-15-30.badge-89.png)
-
-Norėdami gauti išsamesnį vartotojo vadovą, apsilankykite vartotojo vadovo puslapyje [https://mt.lv/um-lt](https://mt.lv/um-lt). Arba nuskaitykite QR kodą savo mobiliuoju telefonu.
-
-Techninės specifikacijos, brošiūros ir daugiau informacijos apie gaminius rasite [https://mikrotik.com/products](https://mikrotik.com/products)
-
-*Svarbiausias šio gaminio technines specifikacijas galite rasti paskutiniame šio greito vadovo puslapyje.*
-
-Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)
-
-*Jei jums reikia pagalbos dėl konfigūravimo, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 Šis prietaisas priima 24 V DC, 1,2 A maitinimo adapterį, pateiktą originalioje šio prietaiso pakuotėje. Taip pat galima naudoti „ PoE“ purkštuvą kartu su energijos šaltiniu, kurio diapazonas yra 12–30 V (nuolatinė srovė), arba automobilinės nuolatinės srovės prievadą, kartu su 12–30 V (nuolatinės srovės) maitinimo šaltiniu.
 
 **Pirmieji žingsniai:**
 
-- Atsukite du varžtus ir nuimkite dangtį;
-- Prijunkite savo interneto kabelį prie Ethernet prievado (tai neprivaloma, jei pagrindiniu ryšiu naudojate LTE);
-- Įdėkite SIM kortelę į SIM 2 lizdą (vidurį);
+- Atidarykite apatinį dangtį;
+- Įdėkite SIM kortelę į lizdą taip, kaip nurodyta įrenginyje;
 - Prijunkite GPS anteną (pasirinktinai);
-- Prijunkite prie maitinimo šaltinio;
-- Nustatykite kompiuterio IP konfigūraciją į automatinę (DHCP);
-- Iš savo kompiuterio prisijunkite prie belaidžio tinklo;
-- Žiniatinklio naršyklėje atidarykite https://192.168.88.1, skirtą LtAP modeliui. Atsisiųskite „WinBox“ konfigūravimo įrankį [https://mt.lv/winbox](https://mt.lv/winbox), nenustatytas numatytasis IP adresas, naudokite skirtuką „Kaimynai“ ir prisijunkite naudodami MAC adresą;
-- Vartotojo vardas: *admin*, o slaptažodžio nėra;
-- Norėdami atnaujinti įrenginį į naujausią versiją, naudokite atnaujinimo tikrinimo parinktį. Turite turėti aktyvią SIM kortelę su turimais duomenimis;
-- Įrenginys bus paleistas iš naujo;
-- Vėl prisijunkite ir „ *QuickSet“* meniu nustatykite savo šalį, kad galėtumėte pritaikyti šalies reguliavimo parametrus;
-- Apsaugokite savo prietaisą ir nustatykite tvirtą slaptažodį;
-- Irenginiai *„LtAP“* pateikiami be modemo, prieš įdėdami SIM kortelę, įdiekite jį.
-- Pagrindiniam produkto funkcionalumui reikalingi šie RouterOS „npk“ paketai: gps, lora, sistema.
+- Prijunkite įrenginį prie maitinimo šaltinio;
+- Kompiuteryje eikite į tinklo ryšių skyrių ir suraskite belaidį tinklą, pavadintą "MikroTik-...". Prisijunkite prie jo (patikrinkite belaidžio ryšio slaptažodžius ant lipduko);
+- Sukurkite ryšį naudodami mobilųjį programėlę. Alternatyviai naudokite WebFig naršyklėje arba konfigūracijos įrankį "WinBox" adresu [https://mt.lv/winbox](https://mt.lv/winbox); **galimi keli konfigūravimo metodai prieinamumui užtikrinti;**
+- Atsisiųskite ir atidarykite "Winbox" ir pasirinkite skirtuką "Neighbors", kad surastumėte įrenginį;
+- Spustelėkite MAC adresą. Vartotojo vardas yra "admin" ir nėra slaptažodžio **(arba, kai kuriuose modeliuose, patikrinkite vartotojo ir belaidžio ryšio slaptažodžius ant lipduko)**;
+- Norėdami rankiniu būdu atnaujinti įrenginį, eikite į mikrotik.com, pasirinkite savo modelį ir raskite reikalingus paketus skiltyje "Downloads";
+- Įkraukite atsisiųstus paketus į WebFig arba WinBox "Files" meniu ir paleiskite prietaisą iš naujo;
+- Atnaujinę RouterOS programinę įrangą į naujausią versiją, galite užtikrinti optimalų našumą, stabilumą ir saugos naujinimus;
+- Meniu "QuickSet" nustatykite: Pasirinkite savo šalį, kad pritaikytumėte šalies reguliavimo nustatymus;
+- Kairiajame lauke nustatykite belaidžio tinklo slaptažodį;
+- Apatiniame lauke nustatykite maršrutizatoriaus slaptažodį;
 
 **Saugumo informacija:**
 
@@ -896,42 +828,37 @@ Gamintojas: Mikrotikls SIA, Brivibas gatve 214i Ryga, Latvija, LV1039.
 :::warning
 Šīs ierīces programmatūra ir jāatjaunina uz RouterOS v6.49.7 vai jaunāku stabilo versiju, lai nodrošinātu atbilstību vietējās valsts likumdošanai.
 Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot darbību likumīgos frekvences kanālos, jaudas izvadi, kabeļu prasības un dinamiskās frekvences izvēles (DFS) prasības. Visām MikroTik radio ierīcēm jābūt uzstādītām atbilstoši instrukcijām.
-Šī īsā rokasgrāmata aptver modeļus: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
 :::
 
+Šī īsā rokasgrāmata aptver modeļus: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
+
 *Šī ir bezvadu tīkla ierīce. Produkta modeļa nosaukumu varat atrast uz produkta iepakojuma (ID).*
+Lūdzu, apmeklējiet lietotāja rokasgrāmatas lapu [https://mt.lv/um-lv](https://mt.lv/um-lv), lai iegūtu pilnīgu un atjauninātu lietotāja rokasgrāmatu. Vai arī skenējiet QR kodu ar savu mobilo tālruni.
+Tehniskās specifikācijas, brošūras un vairāk informācijas par produktiem vietnē [https://mikrotik.com/products](https://mikrotik.com/products)
+*Vissvarīgākās šī produkta tehniskās specifikācijas ir atrodamas šīs rokasgrāmatas pēdējā lappusē.*
+Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv)
+*Ja jums nepieciešama palīdzība ar ierīces konfigurēšanu, lūdzu, konsultējieties ar konsultantiem, kontaktinformācija atrodama vietnē [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-18-11.badge-90.png)
-
-Lūdzu, apmeklējiet lietotāja rokasgrāmatas lapu [https://mt.lv/um-lv](https://mt.lv/um-lv), lai iegūtu pilnīgu un atjauninātu lietotāja rokasgrāmatu. Vai arī skenējiet QR kodu ar savu mobilo tālruni.
-
-Tehniskās specifikācijas, brošūras un vairāk informācijas par produktiem vietnē [https://mikrotik.com/products](https://mikrotik.com/products)
-
-*Vissvarīgākās šī produkta tehniskās specifikācijas ir atrodamas šīs rokasgrāmatas pēdējā lappusē.*
-
-Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv)
-
-*Ja jums nepieciešama palīdzība ar ierīces konfigurēšanu, lūdzu, konsultējieties ar konsultantiem, kontaktinformācija atrodama vietnē [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 Šī ierīce darbojas ar 24 V, 1.2 A, līdzstrāvas barošanas adapteri, kas ir pieejams šīs ierīces oriģinālajā iepakojumā. PoE inžektoru kas pievienots līdzstrāvas enerģijas avotam, diapazonā no 12 līdz 30 V, vai transportlīdzekļa līdzstrāvas elektriskajā ķēdē, 12-30 V diapazonā.
 
 **Pirmie soļi:**
 
-- Atskrūvējiet divas skrūves un noņemiet vāku;
-- Pievienojiet Interneta kabeli Ethernet portam (tas nav obligāti, ja par primāro savienojumu izmantojat LTE);
-- Ievietojiet SIM karti SIM 2 slotā (vidējais);
+- Atveriet iekārtas apakšējo vāku;
+- Ievietojiet SIM karti slotā, kā norādīts uz ierīces;
 - Pievienojiet GPS antenu (pēc izvēles);
 - Pievienojiet ierīci strāvas avotam;
-- Iestatiet datora IP konfigurāciju automātisku (DHCP);
-- No datora izveidojiet savienojumu ar bezvadu tīklu;
-- Tīmekļa pārlūkprogrammā atveriet https://192.168.88.1, LtAP modelim Lejupielādējiet WinBox konfigurācijas rīku [https://mt.lv/winbox](https://mt.lv/winbox), nav iestatīta noklusējuma IP adrese, izmantojiet cilni Kaimiņi un izveidojiet savienojumu, izmantojot MAC adresi.;
-- Lietotājvārds: *admin*, un parole nav uzstādīta;
-- Izmantojiet iespēju - pārbaudīt iekārtas programmatūras versiju, lai atjauninātu ierīces programmatūru uz jaunāko versiju. Jums jābūt aktīvai SIM kartei ar pieejamajiem datiem;
-- Ierīce tiks restartēta;
-- Pievienojieties vēlreiz un izvēlnē *QuickSet* iestatiet savu valsti, lai lietotu valsts regulēšanas iestatījumus;
-- Iestatiet drošu paroli, tā tiks izmantota, lai pieteiktos nākamreiz;
-- *LtAP* ierīces tiek piegādātas bez modema, pirms SIM kartes ievietošanas ieinstalējiet savu modemu.
-- Produkta pamatfunkcionalitātei ir nepieciešamas šādas RouterOS "npk" pakotnes: gps, system.
+- Datorā dodieties uz tīkla savienojumu sadaļu un atrodiet bezvadu tīklu ar nosaukumu "MikroTik-...". Turpiniet ar to izveidojot savienojumu (atrodiet paroles uz uzlīmes);
+- Izveidojiet savienojumu, izmantojot mobilās lietotnes. Kā alternatīvu varat izmantot WebFig pārlūkprogrammā vai konfigurācijas rīku "WinBox" vietnē [https://mt.lv/winbox](https://mt.lv/winbox); **vairāki konfigurēšanas veidi ir pieejami piekļūstamības nodrošināšanai;**
+- Lejupielādējiet un atveriet "Winbox" un izvēlieties cilni "Neighbors", lai atrastu ierīci;
+- Noklikšķiniet uz MAC adreses. Lietotājvārds ir "admin" un nav paroles **(vai dažiem modeļiem pārbaudiet lietotāja un bezvadu paroles uz uzlīmes)**;
+- Lai manuāli atjauninātu ierīci, apmeklējiet mikrotik.com, izvēlieties savu modeli un atrodiet nepieciešamās pakotnes sadaļā "Downloads";
+- Augšupielādējiet lejupielādētās pakotnes uz WebFig vai WinBox sadaļu "Files" un pārstartējiet ierīci;
+- Atjauninot savu RouterOS programmatūru uz jaunāko versiju, varat nodrošināt optimālu veiktspēju, stabilitāti un drošības atjauninājumus;
+- Izvēlnē "QuickSet" iestatiet sekojošo: Izvēlieties savu valsti, lai piemērotu valsts noteiktos iestatījumus;
+- Kreisajā laukā iestatiet bezvadu tīkla paroli;
+- Apakšējā laukā iestatiet maršrutētāja paroli;
 
 **Drošības informācija:**
 
@@ -951,42 +878,37 @@ Ražotājs: Mikrotikls SIA, Brīvības gatve 214i Rīga, Latvija, LV1039.
 :::warning
 Dan l-apparat jeħtieġ li jiġi aġġornat għal RouterOS v6.49.7 jew l-aħħar verżjoni stabbli, sabiex tkun assigurata l-konformità mar-regolamenti tal-awtorità lokali!
 Hija r-responsabbiltà tal-utenti finali li jsegwu r-regolamenti lokali tal-pajjiż, inkluż it-tħaddim fil-kanali tal-frekwenza legali, l-enerġija tal-ħruġ, ir-rekwiżiti tal-kejbils u r-rekwiżiti tal-Għażla Dinamika tal-Frekwenza (DFS). L-apparati kollha tar-radju MikroTik għandhom jiġu installati skond l-istruzzjonijiet.
-Din il-Gwida Quick tkopri mudelli: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
 :::
 
+Din il-Gwida Quick tkopri mudelli: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
+
 *Dan huwa Apparat tan-Netwerk Wireless. Tista 'ssib l-isem tal-mudell tal-prodott fuq it-tikketta tal-każ (ID).*
+Jekk jogħġbok żur il-paġna manwal tal-utent fuq [https://mt.lv/um-mt](https://mt.lv/um-mt) għall-manwal aġġornat tal-utent. Jew skennja l-kodiċi QR bit-telefon ċellulari tiegħek.
+Speċifikazzjonijiet tekniċi, fuljetti u aktar tagħrif dwar il-prodotti fuq [https://mikrotik.com/products](https://mikrotik.com/products)
+*L-iktar speċifikazzjonijiet tekniċi importanti għal dan il-prodott jistgħu jinstabu fl-aħħar paġna ta 'din il-Gwida ta' Ħeffa.*
+Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)
+*Jekk għandek bżonn għajnuna fil-konfigurazzjoni, jekk jogħġbok tfittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-20-59.badge-90.png)
-
-Jekk jogħġbok żur il-paġna manwal tal-utent fuq [https://mt.lv/um-mt](https://mt.lv/um-mt) għall-manwal aġġornat tal-utent. Jew skennja l-kodiċi QR bit-telefon ċellulari tiegħek.
-
-Speċifikazzjonijiet tekniċi, fuljetti u aktar tagħrif dwar il-prodotti fuq [https://mikrotik.com/products](https://mikrotik.com/products)
-
-*L-iktar speċifikazzjonijiet tekniċi importanti għal dan il-prodott jistgħu jinstabu fl-aħħar paġna ta 'din il-Gwida ta' Ħeffa.*
-
-Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)
-
-*Jekk għandek bżonn għajnuna fil-konfigurazzjoni, jekk jogħġbok tfittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 Dan l-Apparat jaċċetta input ta ’24V DC, 1.2 A adapter tal-enerġija, li huwa pprovdut fl-imballaġġ oriġinali ta’ dan l-apparat. Alternattivament, huwa possibbli li tuża injettur PoE flimkien mas-sors ta 'enerġija fil-firxa 12-30 V (kurrent dirett) jew il-port tal-Karozzi DC flimkien mas-sors ta' enerġija 12-30 V (kurrent dirett).
 
 **L-ewwel passi:**
 
-- Ħoll żewġ viti u neħħi l-għatu;
-- Qabbad il-kejbil tal-Internet tiegħek mal-port Ethernet (dan mhux obbligatorju jekk tuża LTE bħala l-konnessjoni primarja);
-- Daħħal il-biljett SIM fl-islott SIM 2 (fin-nofs);
+- Iftaħ l-għatu tal-qiegħ;
+- Daħħal is-SIM card fl-islott kif indikat fuq l-apparat;
 - Qabbad antenna GPS (mhux obbligatorja);
-- Qabbad mas-sors tal-enerġija;
-- Issettja l-konfigurazzjoni IP tal-kompjuter tiegħek għal awtomatika (DHCP);
-- Mill-kompjuter tiegħek qabbad man-netwerk bla fili;
-- Iftaħ https://192.168.88.1 fil-web browser tiegħek, għall-mudell LtAP Niżżel l-għodda ta’ konfigurazzjoni WinBox [https://mt.lv/winbox](https://mt.lv/winbox), m’hemm l-ebda indirizz IP default stabbilit, uża t-tab Neighbours u qabbad permezz tal-indirizz MAC;
-- Isem tal-utent: *admin*, u m'hemm l-ebda password;
-- Uża verifika għall-għażla ta 'aġġornament biex taġġorna l-apparat għall-aħħar verżjoni. Irid ikollok SIM card attiva bid-dejta disponibbli;
-- L-apparat se jerġa 'jibda;
-- Qabbad mill-ġdid u fil- menu *QuickSet* issettja pajjiżek, biex tapplika l-issettjar tar-regolamentazzjoni tal-pajjiż;
-- Sikura t-tagħmir tiegħek u stabbilixxa password qawwija:
-- L- apparat *LtAP* jiġi mingħajr modem, tinstallah qabel ma tiddaħħal SIM card.
-- Il-pakketti RouterOS "npk" li ġejjin huma meħtieġa għall-funzjonalità ewlenija tal-prodott: gps, system.
+- Qabbad l-apparat mas-sors tal-enerġija;
+- Innaviga lejn is-sezzjoni tal-konnessjonijiet tan-netwerk fuq il-kompjuter tiegħek u sib in-netwerk bla fili bl-isem "MikroTik-...". Ipproċedi biex tikkonnettja magħha (iċċekkja l-passwords mingħajr fili fuq l-istiker);
+- Ewlenija bl-użu ta 'applikazzjoni mobbli. Bħala alternattiva, uża l-WebFig f'browser jew l-għodda ta' konfigurazzjoni "WinBox" fuq [https://mt.lv/winbox](https://mt.lv/winbox); **metodi multipli ta’ konfigurazzjoni huma disponibbli biex tiġi żgurata l-aċċessibbiltà;**
+- Niżżel u iftaħ "Winbox", u agħżel it- tab "Neighbors" biex issib l-apparat;
+- Ikklikkja fuq l-indirizz MAC. L-isem tal-utent huwa "admin" u m'hemm l-ebda password (jew, għal xi mudelli, iċċekkja l-passwords tal-utent u mingħajr fili fuq l-istiker);
+- Għal aġġornament manwali tal-apparat, żur mikrotik.com, agħżel il-mudell tiegħek u sib il-pakketti meħtieġa fis-sezzjoni "Downloads";
+- Żid id-pakketti li dawn tniżżel fil-meni "Files" ta 'WebFig jew WinBox u rirreboot l-apparat;
+- Billi taġġorna s-softwer RouterOS tiegħek għall-aħħar verżjoni, tista 'tiżgura l-aħjar prestazzjoni, stabbiltà u aġġornamenti tas-sigurtà;
+- Fil-menu "QuickSet" waqqaf dan li ġej: Agħżel pajjiżek, biex tapplika s-settings tar-regolamentazzjoni tal-pajjiż;
+- Issettja l-password tan-netwerk bla fili tiegħek fil-qasam tax-xellug;
+- Issettja l-password tar-router tiegħek fil-qasam t'isfel;
 
 **Informazzjoni dwar is-Sikurezza:**
 
@@ -1006,42 +928,37 @@ Manifattur: Mikrotikls SIA, Brivibas Gve 214i Riga, il-Latvja, LV1039.
 :::warning
 Dit apparaat moet worden geüpgraded naar RouterOS v6.49.7 of de nieuwste stabiele versie, om te voldoen aan de lokale regelgeving!
 Het is de verantwoordelijkheid van de eindgebruiker om de lokale landelijke voorschriften te volgen, waaronder de werking binnen de wettelijke frequentiekanalen, uitgangsvermogen, bekabelingsvereisten en vereisten voor dynamische frequentiekeuze (DFS). Alle MikroTik-radioapparaten moeten volgens de instructies worden geïnstalleerd.
-Deze beknopte handleiding behandelt modellen: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
 :::
 
+Deze beknopte handleiding behandelt modellen: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
+
 *Dit is een draadloos netwerkapparaat. U kunt de naam van het productmodel vinden op het etiket van de behuizing (ID).*
+Ga naar de gebruikerspagina op [https://mt.lv/um-nl](https://mt.lv/um-nl) voor de volledige bijgewerkte gebruikershandleiding. Of scan de QR-code met uw mobiele telefoon.
+Technische specificaties, brochures en meer informatie over producten op [https://mikrotik.com/products](https://mikrotik.com/products)
+*De belangrijkste technische specificaties voor dit product vindt u op de laatste pagina van deze Quick Guide.*
+Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl)
+*Als je hulp nodig hebt bij het configureren, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-22-25.badge-90.png)
-
-Ga naar de gebruikerspagina op [https://mt.lv/um-nl](https://mt.lv/um-nl) voor de volledige bijgewerkte gebruikershandleiding. Of scan de QR-code met uw mobiele telefoon.
-
-Technische specificaties, brochures en meer informatie over producten op [https://mikrotik.com/products](https://mikrotik.com/products)
-
-*De belangrijkste technische specificaties voor dit product vindt u op de laatste pagina van deze Quick Guide.*
-
-Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl)
-
-*Als je hulp nodig hebt bij het configureren, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 Dit apparaat accepteert invoer van 24 V DC, 1,2 A voedingsadapter, die wordt geleverd in de originele verpakking van dit apparaat. Als alternatief is het mogelijk om de PoE-injector samen met de stroombron in het bereik van 12-30 V (gelijkstroom) of Automotive DC-poort samen met de stroombron 12-30 V (gelijkstroom) te gebruiken.
 
 **Eerste stappen:**
 
-- Draai de twee schroeven los en verwijder het deksel;
-- Sluit uw internetkabel aan op de Ethernet-poort (dit is optioneel als u LTE als primaire verbinding gebruikt);
-- Plaats de simkaart in de sim 2-sleuf (midden);
+- Open het onderste deksel;
+- Plaats de SIM-kaart in de sleuf zoals aangegeven op het apparaat;
 - Sluit GPS-antenne aan (optioneel);
-- Maak verbinding met de stroombron;
-- Stel de IP-configuratie van uw computer in op automatisch (DHCP);
-- Maak vanaf uw computer verbinding met het draadloze netwerk;
-- Open https://192.168.88.1 in uw webbrowser, voor LtAP-model Download de WinBox-configuratietool [https://mt.lv/winbox](https://mt.lv/winbox), er is geen standaard IP-adres ingesteld, gebruik het tabblad Buren en maak verbinding via het MAC-adres;
-- Gebruikersnaam: *admin*, en er is geen wachtwoord;
-- Gebruik de optie controleren op update om het apparaat te upgraden naar de nieuwste versie. U moet een actieve simkaart hebben met beschikbare gegevens;
-- Het apparaat start opnieuw op;
-- Maak opnieuw verbinding en stel in het *QuickSet* menu uw land in om de *landregelgevinginstellingen toe* te passen;
-- Beveilig uw apparaat en stel een sterk wachtwoord in;
-- De *LtAP* apparaten worden zonder modem geleverd, installeer deze voordat u een simkaart plaatst.
-- De volgende RouterOS "npk"-pakketten zijn vereist voor de kernfunctionaliteit van het product: gps, system.
+- Sluit het apparaat aan op de stroombron;
+- Navigeer naar het gedeelte Netwerkverbindingen op uw computer en zoek het draadloze netwerk met de naam "MikroTik-...". Ga verder met het verbinden (controleer de draadloze wachtwoorden op de sticker);
+- Maak verbinding met behulp van een mobiele applicatie. Als alternatief kunt u WebFig gebruiken in een webbrowser of het configuratiehulpmiddel "WinBox" op [https://mt.lv/winbox](https://mt.lv/winbox); **er zijn meerdere configuratiemethoden beschikbaar om toegankelijkheid te waarborgen;**
+- Download en open "Winbox", en kies het tabblad "Neighbors" om het apparaat te vinden;
+- Klik op het MAC-adres. De gebruikersnaam is "admin" en er is geen wachtwoord (of, voor sommige modellen, controleer de gebruikers- en draadloze wachtwoorden op de sticker);
+- Voor een handmatige update van het apparaat, ga naar mikrotik.com, selecteer uw model en vind de benodigde pakketten in de sectie "Downloads";
+- Upload gedownloade pakketten naar het WebFig- of WinBox-"Files"-menu en herstart het apparaat;
+- Door uw RouterOS-software te upgraden naar de nieuwste versie, kunt u optimale prestaties, stabiliteit en beveiligingsupdates garanderen;
+- In het menu "QuickSet" stelt u het volgende in: Kies uw land om de landregelgevingsinstellingen toe te passen;
+- Stel uw draadloze netwerkwachtwoord in het linkerveld in;
+- Stel uw routerwachtwoord in het onderste veld in;
 
 **Veiligheidsinformatie:**
 
@@ -1061,45 +978,40 @@ Fabrikant: Mikrotikls SIA, Brivibas gatve 214i Riga, Letland, LV1039.
 :::warning
 To urządzenie musi zostać zaktualizowane do wersji RouterOS v6.49.7 lub najnowszej stabilnej wersji, aby zapewnić zgodność z lokalnymi przepisami!
 Użytkownicy końcowi są zobowiązani do przestrzegania lokalnych przepisów krajowych, w tym działania w ramach legalnych kanałów częstotliwości, mocy wyjściowej, wymagań dotyczących okablowania i wymagań dynamicznego wyboru częstotliwości (DFS). Wszystkie urządzenia radiowe MikroTik należy zainstalować zgodnie z instrukcjami.
-Niniejszy Krótki przewodnik obejmuje modele: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
 
 :::
+
+Niniejszy Krótki przewodnik obejmuje modele: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
 
 -
 
 *To jest urządzenie sieci bezprzewodowej. Nazwę modelu produktu można znaleźć na etykiecie skrzynki (ID).*
+Odwiedź stronę instrukcji użytkownika na [https://mt.lv/um-pl](https://mt.lv/um-pl), aby uzyskać pełną aktualną instrukcję obsługi. Lub zeskanuj kod QR za pomocą telefonu komórkowego.
+Dane techniczne, broszury i więcej informacji o produktach na stronie [https://mikrotik.com/products](https://mikrotik.com/products)
+*Najważniejsze dane techniczne tego produktu można znaleźć na ostatniej stronie tego skróconego przewodnika.*
+Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)
+*Jeśli potrzebujesz pomocy w konfiguracji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-39-6.badge-90.png)
-
-Odwiedź stronę instrukcji użytkownika na [https://mt.lv/um-pl](https://mt.lv/um-pl), aby uzyskać pełną aktualną instrukcję obsługi. Lub zeskanuj kod QR za pomocą telefonu komórkowego.
-
-Dane techniczne, broszury i więcej informacji o produktach na stronie [https://mikrotik.com/products](https://mikrotik.com/products)
-
-*Najważniejsze dane techniczne tego produktu można znaleźć na ostatniej stronie tego skróconego przewodnika.*
-
-Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)
-
-*Jeśli potrzebujesz pomocy w konfiguracji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 To urządzenie akceptuje napięcie wejściowe zasilacza 24 V DC, 1,2 A, który znajduje się w oryginalnym opakowaniu tego urządzenia. Alternatywnie można zastosować wtryskiwacz PoE ze źródłem zasilania w zakresie 12–30 V (prąd stały) lub samochodowy port DC wraz ze źródłem zasilania 12–30 V (prąd stały).
 
 **Pierwsze kroki:**
 
-- Odkręć dwie śruby i zdejmij pokrywę;
-- Podłącz kabel internetowy do portu Ethernet (jest to opcjonalne, jeśli używasz LTE jako podstawowego połączenia);
-- Włóż kartę SIM do gniazda SIM 2 (środek);
+- Otwórz dolną pokrywę;
+- Włóż kartę SIM do gniazda zgodnie z oznaczeniami na urządzeniu;
 - Podłącz antenę GPS (opcjonalnie);
-- Podłącz do źródła zasilania;
-- Ustaw konfigurację IP komputera na automatyczną (DHCP);
-- Z komputera połącz się z siecią bezprzewodową;
-- Otwórz https://192.168.88.1 w przeglądarce internetowej, dla modelu LtAP Pobierz narzędzie konfiguracyjne WinBox [https://mt.lv/winbox](https://mt.lv/winbox), nie ma ustawionego domyślnego adresu IP, użyj zakładki Sąsiedzi i połącz się przez adres MAC;
-- Nazwa użytkownika: *admin* i nie ma hasła;
-- Użyj opcji Sprawdź dostępność aktualizacji, aby zaktualizować urządzenie do najnowszej wersji. Musisz mieć aktywną kartę SIM z dostępnymi danymi;
-- Urządzenie uruchomi się ponownie;
-- Połącz ponownie iw menu *QuickSet* ustaw swój kraj, aby zastosować ustawienia przepisów krajowych;
-- Zabezpiecz swoje urządzenie i ustaw silne hasło;
-- Product *LtAP* jest dostarczany bez modemu, zainstaluj go przed włożeniem karty SIM.
-- Następujące pakiety „npk” RouterOS są wymagane do podstawowej funkcjonalności produktu: gps, system.
+- Podłącz urządzenie do źródła zasilania;
+- Przejdź do sekcji połączeń sieciowych na swoim komputerze i zlokalizuj sieć bezprzewodową o nazwie "MikroTik-...". Kontynuuj połączenie z nim (sprawdź hasła sieci bezprzewodowej na naklejce);
+- Utwórz połączenie za pomocą aplikacji mobilnej. Alternatywnie użyj WebFig w przeglądarce internetowej lub narzędzia konfiguracyjnego "WinBox" pod adresem [https://mt.lv/winbox](https://mt.lv/winbox); **dostępnych jest wiele metod konfiguracji w celu zapewnienia dostępności;**
+- Pobierz i otwórz "Winbox" i wybierz zakładkę "Neighbors", aby znaleźć urządzenie;
+- Kliknij adres MAC. Nazwa użytkownika to "admin" i nie ma hasła (lub, w przypadku niektórych modeli, sprawdź hasło użytkownika i hasło sieci bezprzewodowej na naklejce);
+- Aby ręcznie zaktualizować urządzenie, odwiedź mikrotik.com, wybierz swój model i znajdź wymagane pakiety w sekcji "Downloads";
+- Wgraj pobrane pakiety do menu "Files" w WebFig lub WinBox i zrestartuj urządzenie;
+- Aktualizując oprogramowanie RouterOS do najnowszej wersji, możesz zapewnić optymalną wydajność, stabilność i aktualizacje zabezpieczeń;
+- W menu „ QuickSet ” skonfiguruj następujące opcje: Wybierz swój kraj, aby zastosować ustawienia przepisów krajowych;
+- Ustaw hasło do sieci bezprzewodowej w lewym polu;
+- Ustaw hasło routera w dolnym polu;
 
 **Informacje dotyczące bezpieczeństwa:**
 
@@ -1119,42 +1031,37 @@ Producent: Mikrotikls SIA, Brivibas gatve 214i Riga, Łotwa, LV1039.
 :::warning
 Este dispositivo precisa ser atualizado para o RouterOS v6.49.7 ou a versão estável mais recente, para garantir a conformidade com os regulamentos das autoridades locais!
 É responsabilidade do usuário final seguir as regulamentações locais do país, incluindo a operação dentro dos canais legais de frequência, potência de saída, requisitos de cabeamento e requisitos de Seleção Dinâmica de Frequência (DFS). Todos os dispositivos de rádio MikroTik devem ser instalados de acordo com as instruções.
-Este Guia rápido abrange os modelos: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
 :::
 
+Este Guia rápido abrange os modelos: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
+
 *Este é o dispositivo de rede sem fio. Você pode encontrar o nome do modelo do produto no rótulo da caixa (ID).*
+Visite a página do manual do usuário em [https://mt.lv/um-pt](https://mt.lv/um-pt) para obter o manual do usuário completo e atualizado. Ou digitalize o código QR com seu telefone celular.
+Especificações técnicas, brochuras e mais informações sobre produtos em [https://mikrotik.com/products](https://mikrotik.com/products)
+*As especificações técnicas mais importantes para este produto podem ser encontradas na última página deste Guia Rápido.*
+O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)
+*Se precisar de ajuda com a configuração, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-40-42.badge-90.png)
-
-Visite a página do manual do usuário em [https://mt.lv/um-pt](https://mt.lv/um-pt) para obter o manual do usuário completo e atualizado. Ou digitalize o código QR com seu telefone celular.
-
-Especificações técnicas, brochuras e mais informações sobre produtos em [https://mikrotik.com/products](https://mikrotik.com/products)
-
-*As especificações técnicas mais importantes para este produto podem ser encontradas na última página deste Guia Rápido.*
-
-O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)
-
-*Se precisar de ajuda com a configuração, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 Este dispositivo aceita a entrada de um adaptador de energia de 24 Vcc, 1,2 A, fornecido na embalagem original deste dispositivo. Como alternativa, é possível usar o injetor PoE em conjunto com a fonte de energia na faixa de 12 a 30 V (corrente contínua) ou a porta CC automotiva, juntamente com a fonte de energia de 12 a 30 V (corrente contínua).
 
 **Primeiros passos:**
 
-- Solte os dois parafusos e remova a tampa;
-- Conecte o cabo da Internet à porta Ethernet (isso é opcional se estiver usando LTE como a conexão principal);
-- Insira o cartão SIM no slot do SIM 2 (meio);
+- Abra a tampa inferior;
+- Insira o cartão SIM no slot conforme indicado no dispositivo;
 - Conecte a antena GPS (opcional);
-- Conecte-se à fonte de energia;
-- Defina a configuração IP do computador como automática (DHCP);
-- No seu computador, conecte-se à rede sem fio;
-- Abra o https://192.168.88.1 em seu navegador da web, para o modelo LtAP Baixe a ferramenta de configuração do WinBox [https://mt.lv/winbox](https://mt.lv/winbox), não há endereço IP padrão definido, use a guia Vizinhos e conecte-se através do endereço MAC;
-- Nome de usuário: *admin* e não há senha;
-- Use a opção verificar atualização para atualizar o dispositivo para a versão mais recente. Você deve ter um cartão SIM ativo com os dados disponíveis;
-- O dispositivo irá reiniciar;
-- Conecte-se novamente e, no menu *QuickSet,* defina seu país, para aplicar as configurações de regulamentação do país;
-- Proteja seu dispositivo e defina uma senha forte;
-- Os dispositivos *LtAP* vêm sem um modem, instale-o antes de inserir um cartão SIM.
-- Os seguintes pacotes "npk" do RouterOS são necessários para a funcionalidade principal do produto: gps, system.
+- Conecte o dispositivo à fonte de alimentação;
+- Navegue até a seção de conexões de rede em seu computador e localize a rede sem fio chamada "MikroTik-...". Prossiga para se conectar a ele (verifique as senhas wireless no adesivo);
+- Estabelecer uma conexão usando um aplicativo móvel. Alternativamente, use o WebFig em um navegador da web ou a ferramenta de configuração "WinBox" em [https://mt.lv/winbox](https://mt.lv/winbox); **estão disponíveis vários métodos de configuração para garantir a acessibilidade;**
+- Baixe e abra "Winbox", e escolha a aba "Neighbors" para encontrar o dispositivo;
+- Clique no endereço MAC. O nome de usuário é "admin" e não há senha (ou, para alguns modelos, verifique as senhas de usuário e wireless no adesivo);
+- Para atualizar manualmente o dispositivo, visite mikrotik.com, selecione o seu modelo e localize os pacotes necessários na seção "Downloads";
+- Carregue os pacotes baixados no menu "Files" do WebFig ou WinBox e reinicie o dispositivo;
+- Ao atualizar o software RouterOS para a versão mais recente, você pode garantir desempenho, estabilidade e atualizações de segurança ideais;
+- No menu "QuickSet" configure o seguinte: Escolha o seu país, para aplicar as configurações de regulamentação do país;
+- Configure a senha da sua rede wireless no campo esquerdo;
+- Configure a senha do seu roteador no campo inferior;
 
 **Informação de Segurança:**
 
@@ -1174,42 +1081,37 @@ Fabricante: Mikrotikls SIA, Brivibas gatve 214i Riga, Letônia, LV1039.
 :::warning
 Acest dispozitiv trebuie actualizat la RouterOS v6.49.7 sau la cea mai recentă versiune stabilă, pentru a asigura respectarea reglementărilor autorității locale!
 Este responsabilitatea utilizatorilor finali să urmeze reglementările locale ale țării, inclusiv operarea în cadrul canalelor de frecvență legale, puterea de ieșire, cerințele de cablare și cerințele de selecție a frecvenței dinamice (DFS). Toate dispozitivele radio MikroTik trebuie instalate conform instrucțiunilor.
-Acest Ghid rapid acoperă modele: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
 :::
 
+Acest Ghid rapid acoperă modele: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
+
 *Acesta este dispozitivul de rețea wireless. Puteți găsi numele modelului produsului pe eticheta carcasei (ID).*
+Vă rugăm să vizitați pagina manualului utilizatorului de pe [https://mt.lv/um-ro](https://mt.lv/um-ro) pentru manualul complet actualizat. Sau scanează codul QR cu telefonul tău mobil.
+Specificații tehnice, broșuri și mai multe informații despre produse la [https://mikrotik.com/products](https://mikrotik.com/products).
+*Cele mai importante specificații tehnice pentru acest produs pot fi găsite pe ultima pagină a acestui Ghid rapid.*
+Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro).
+*Dacă aveți nevoie de ajutor pentru configurare, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-42-33.badge-88.png)
-
-Vă rugăm să vizitați pagina manualului utilizatorului de pe [https://mt.lv/um-ro](https://mt.lv/um-ro) pentru manualul complet actualizat. Sau scanează codul QR cu telefonul tău mobil.
-
-Specificații tehnice, broșuri și mai multe informații despre produse la [https://mikrotik.com/products](https://mikrotik.com/products).
-
-*Cele mai importante specificații tehnice pentru acest produs pot fi găsite pe ultima pagină a acestui Ghid rapid.*
-
-Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro).
-
-*Dacă aveți nevoie de ajutor pentru configurare, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 Acest dispozitiv acceptă introducerea de 24V DC, 1.2 A adaptor de alimentare, care este prevăzut în ambalajul original al acestui dispozitiv. În mod alternativ, este posibil să utilizați injectorul PoE împreună cu sursa de alimentare în intervalul 12-30 V (curent continuu) sau portul CC automobilist împreună cu sursa de alimentare 12-30 V (curent continuu).
 
 **Primii pasi:**
 
-- Deșurubați două șuruburi și scoateți capacul;
-- Conectați cablul de internet la portul Ethernet (este opțional dacă utilizați LTE ca conexiune principală);
-- Introduceți cartela SIM în slotul SIM 2 (mijloc);
+- Deschideți capacul inferior;
+- Introduceți cartela SIM în slot conform indicațiilor de pe dispozitiv;
 - Conectați antena GPS (opțional);
-- Conectați-vă la sursa de alimentare;
-- Setați configurația IP a computerului la automată (DHCP);
-- De la computer conectați-vă la rețeaua wireless;
-- Deschideți https://192.168.88.1 în browserul dvs. web, pentru modelul LtAP Descărcați instrumentul de configurare WinBox [https://mt.lv/winbox](https://mt.lv/winbox), nu există o adresă IP implicită setată, utilizați fila Vecini și conectați-vă prin adresa MAC;
-- Nume utilizator: *admin* și nu există nicio parolă;
-- Utilizați opțiunea de verificare pentru actualizare pentru a actualiza dispozitivul la cea mai recentă versiune. Trebuie să aveți o cartelă SIM activă cu datele disponibile;
-- Dispozitivul se va reporni;
-- Conectați-vă din nou și în meniul *QuickSet* setați țara dvs., pentru a aplica setările de reglementare a țării;
-- Asigurați-vă dispozitivul și setați o parolă puternică;
-- Dispozitivele *LtAP* vin fără modem, instalează-l înainte de a introduce o cartelă SIM.
-- Următoarele pachete RouterOS „npk” sunt necesare pentru funcționalitatea de bază a produsului: gps, system.
+- Conectați dispozitivul la sursa de alimentare;
+- Navigați la secțiunea de conexiuni la rețea de pe computer și localizați rețeaua fără fir numită "MikroTik-...". Continuați să vă conectați la acesta ( verificați parolele wireless de pe autocolant);
+- Stabiliți o conexiune folosind o aplicație mobilă. Alternativ, utilizați WebFig într-un browser web sau instrumentul de configurare "WinBox" la [https://mt.lv/winbox](https://mt.lv/winbox); **sunt disponibile mai multe metode de configurare pentru a asigura accesibilitatea;**
+- Descărcați și deschideți „ Winbox ” și alegeți fila „ Neighbors ” pentru a găsi dispozitivul;
+- Faceți clic pe adresa MAC. Numele de utilizator este "admin" și nu există nicio parolă **(sau, pentru unele modele, verificați parolele de utilizator și wireless pe autocolant)**;
+- Pentru actualizarea manuală a dispozitivului, accesați mikrotik.com, selectați modelul dvs. și găsiți pachetele necesare în secțiunea "Downloads";
+- Încărcați pachetele descărcate în meniul "Files" al WebFig sau WinBox și reporniți dispozitivul;
+- Prin actualizarea software-ului RouterOS la cea mai recentă versiune, puteți asigura performanță optimă, stabilitate și actualizări de securitate;
+- În meniul „ QuickSet ” configurați următoarele: Alegeți țara, pentru a aplica setările de reglementare a țării;
+- Configurați parola rețelei wireless în câmpul din stânga;
+- Configurați parola routerului în câmpul de jos;
 
 **Informații de siguranță:**
 
@@ -1229,42 +1131,37 @@ Producător: Mikrotikls SIA, Brivibas gatve 214i Riga, Letonia, LV1039.
 :::warning
 Toto zariadenie musí byť aktualizované na RouterOS v6.49.7 alebo na najnovšiu stabilnú verziu, aby sa zabezpečilo dodržiavanie predpisov miestnych úradov!
 Je na konečných užívateľoch, aby dodržiavali miestne predpisy, vrátane prevádzky v rámci legálnych frekvenčných kanálov, výstupného výkonu, požiadaviek na kabeláž a požiadaviek na dynamický výber frekvencie (DFS). Všetky rádiové zariadenia MikroTik musia byť nainštalované podľa pokynov.
-Táto Stručná príručka sa týka modelov: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
 :::
 
+Táto Stručná príručka sa týka modelov: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
+
 *Toto je bezdrôtové sieťové zariadenie. Názov modelu produktu nájdete na štítku prípadu (ID).*
+Úplnú aktualizovanú používateľskú príručku nájdete na stránke používateľskej príručky na adrese [https://mt.lv/um-sk](https://mt.lv/um-sk). Alebo naskenujte QR kód pomocou mobilného telefónu.
+Technické špecifikácie, brožúry a ďalšie informácie o produktoch nájdete na adrese [https://mikrotik.com/products](https://mikrotik.com/products)
+*Najdôležitejšie technické špecifikácie tohto produktu nájdete na poslednej strane tohto stručného sprievodcu.*
+Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk).
+*Ak potrebujete pomoc s konfiguráciou, vyhľadajte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-44-55.badge-90.png)
-
-Úplnú aktualizovanú používateľskú príručku nájdete na stránke používateľskej príručky na adrese [https://mt.lv/um-sk](https://mt.lv/um-sk). Alebo naskenujte QR kód pomocou mobilného telefónu.
-
-Technické špecifikácie, brožúry a ďalšie informácie o produktoch nájdete na adrese [https://mikrotik.com/products](https://mikrotik.com/products)
-
-*Najdôležitejšie technické špecifikácie tohto produktu nájdete na poslednej strane tohto stručného sprievodcu.*
-
-Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk).
-
-*Ak potrebujete pomoc s konfiguráciou, vyhľadajte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 Toto zariadenie akceptuje vstup 24 V DC, 1,2 A napájací adaptér, ktorý sa dodáva v pôvodnom balení tohto zariadenia. Alternatívne je možné použiť vstrekovač PoE spolu so zdrojom energie v rozsahu 12-30 V (jednosmerný prúd) alebo automobilovým jednosmerným portom spolu so zdrojom energie 12-30 V (jednosmerný prúd).
 
 **Prvé kroky:**
 
-- Odskrutkujte dve skrutky a odstráňte kryt;
-- Pripojte svoj internetový kábel k ethernetovému portu (je to voliteľné, ak používate LTE ako primárne pripojenie);
-- Vložte SIM kartu do slotu SIM 2 (uprostred);
+- Otvorte spodné veko;
+- Vložte SIM kartu do slotu podľa označenia na zariadení;
 - Pripojte anténu GPS (voliteľné);
-- Pripojte sa k zdroju napájania;
-- Nastavte IP adresu počítača na automatickú (DHCP);
-- Z počítača sa pripojte k bezdrôtovej sieti;
-- Otvorte https://192.168.88.1 vo svojom webovom prehliadači, pre model LtAP Stiahnite si konfiguračný nástroj WinBox [https://mt.lv/winbox](https://mt.lv/winbox), nie je nastavená žiadna predvolená adresa IP, použite kartu Neighbors a pripojte sa cez MAC adresu;
-- Používateľské meno: *admin* a neexistuje žiadne heslo;
-- Pomocou možnosti Skontrolovať dostupnosť aktualizujte zariadenie na najnovšiu verziu. Musíte mať aktívnu SIM kartu s dostupnými údajmi;
-- Zariadenie sa reštartuje;
-- Pripojte sa znova av ponuke *QuickSet* nastavte svoju krajinu, aby ste použili nastavenia regulácie krajiny;
-- Zabezpečte svoje zariadenie a nastavte silné heslo;
-- *Z* ariadenia *LtAP* dodávajú bez modemu, pred vložením karty SIM ho nainštalujte.
-- Nasledujúce balíky RouterOS "npk" sú potrebné pre základnú funkčnosť produktu: gps, system.
+- Pripojte zariadenie k zdroju napájania;
+- V počítači prejdite do časti sieťové pripojenia a nájdite bezdrôtovú sieť s názvom "MikroTik-...". Pripojte sa k nemu (skontrolujte bezdrôtové heslá na nálepke);
+- Vytvorte pripojenie pomocou mobilnej aplikácie. Alternatívne použite WebFig v webovom prehliadači alebo nástroj na konfiguráciu "WinBox" na adrese [https://mt.lv/winbox](https://mt.lv/winbox); **na zabezpečenie prístupnosti sú k dispozícii viaceré metódy konfigurácie;**
+- Stiahnite si a otvorte "Winbox" a vyberte kartu "Neighbors", aby ste našli zariadenie;
+- Kliknite na MAC adresu. Používateľské meno je "admin" a neexistuje žiadne heslo **(alebo pri niektorých modeloch skontrolujte používateľské a bezdrôtové heslo na nálepke)**;
+- Na manuálnu aktualizáciu zariadenia navštívte mikrotik.com, vyberte svoj model a nájdite požadované balíčky v sekcii "Downloads";
+- Nahrajte stiahnuté balíky do menu "Files" v aplikácii WebFig alebo WinBox a reštartujte zariadenie;
+- Inováciou softvéru RouterOS na najnovšiu verziu môžete zaistiť optimálny výkon, stabilitu a aktualizácie zabezpečenia;
+- V menu "QuickSet" nastavte nasledovné: Vyberte svoju krajinu, ak chcete použiť nastavenia regulácie krajiny;
+- V ľavom poli nastavte heslo bezdrôtovej siete;
+- V spodnom poli nastavte heslo smerovača;
 
 **Bezpečnostné informácie:**
 
@@ -1284,42 +1181,37 @@ Výrobca: Mikrotikls SIA, Brivibas gatve 214i Riga, Lotyšsko, LV1039.
 :::warning
 To napravo je treba nadgraditi na RouterOS v6.49.7 ali najnovejšo stabilno različico, da se zagotovi skladnost z lokalnimi predpisi!
 Končni uporabniki so dolžni upoštevati lokalne predpise, vključno z delovanjem v zakonitih frekvenčnih kanalih, izhodno močjo, zahtevami za kabliranje in zahtevami dinamičnega izbiranja frekvenc (DFS). Vse radijske naprave MikroTik morajo biti nameščene v skladu z navodili.
-Ta hitri vodnik zajema modele: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
 :::
 
+Ta hitri vodnik zajema modele: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
+
 *To je brezžična omrežna naprava. Ime modela izdelka najdete na nalepki (ID).*
+Za popoln posodobitev uporabniškega priročnika obiščite stran z navodili na strani [https://mt.lv/um-sl](https://mt.lv/um-sl). Ali pa skenirajte QR kodo s svojim mobilnim telefonom.
+Tehnične specifikacije, brošure in več informacij o izdelkih na [https://mikrotik.com/products](https://mikrotik.com/products)
+*Najpomembnejše tehnične specifikacije za ta izdelek najdete na zadnji strani tega Hitrega vodnika.*
+Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)
+*Če potrebujete pomoč pri konfiguraciji, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-46-47.badge-90.png)
-
-Za popoln posodobitev uporabniškega priročnika obiščite stran z navodili na strani [https://mt.lv/um-sl](https://mt.lv/um-sl). Ali pa skenirajte QR kodo s svojim mobilnim telefonom.
-
-Tehnične specifikacije, brošure in več informacij o izdelkih na [https://mikrotik.com/products](https://mikrotik.com/products)
-
-*Najpomembnejše tehnične specifikacije za ta izdelek najdete na zadnji strani tega Hitrega vodnika.*
-
-Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)
-
-*Če potrebujete pomoč pri konfiguraciji, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 Ta naprava sprejme vhod 24V DC, 1,2 A napajalnika, ki je na voljo v originalni embalaži te naprave. Lahko pa uporabite PoE injektor skupaj z virom energije v območju 12-30 V (enosmerni tok) ali avtomobilskim enosmernim priključkom skupaj z virom napajanja 12-30 V (enosmerni tok).
 
 **Prvi koraki:**
 
-- Odvijte dva vijaka in odstranite pokrov;
-- Priključite internetni kabel na vrata Ethernet (to je izbirno, če kot primarno povezavo uporabljate LTE);
-- Vstavite kartico SIM v režo SIM 2 (na sredini);
+- Odprite spodnji pokrov;
+- Vstavite kartico SIM v režo, kot je označeno na napravi;
 - Povežite GPS anteno (neobvezno);
-- Priključite se na vir napajanja;
-- Nastavite konfiguracijo IP računalnika na samodejno (DHCP);
-- Iz računalnika se povežite z brezžičnim omrežjem;
-- Odprite https://192.168.88.1 v svojem spletnem brskalniku, za model LtAP Prenesite konfiguracijsko orodje WinBox [https://mt.lv/winbox](https://mt.lv/winbox), privzeti naslov IP ni nastavljen, uporabite zavihek Sosedje in se povežite prek naslova MAC;
-- Uporabniško ime: *admin* in ni gesla;
-- Uporabite možnost Preveri možnost posodobitve, da napravo nadgradite na najnovejšo različico. Imeti morate aktivno kartico SIM z razpoložljivimi podatki;
-- Naprava se bo znova zagnala;
-- Ponovno se povežite in v meniju *QuickSet* nastavite svojo državo in uporabite nastavitve ureditve države;
-- Zavarujte svojo napravo in nastavite močno geslo;
-- Naprave *LtAP* prihajajo brez modema, namestite ga pred vstavitvijo kartice SIM.
-- Za osnovno funkcionalnost izdelka so potrebni naslednji paketi RouterOS "npk": gps, system.
+- Priključite napravo na vir napajanja;
+- Pomaknite se do razdelka za omrežne povezave v računalniku in poiščite brezžično omrežje z imenom "MikroTik-...". Nadaljujte s povezavo (preverite brezžična gesla na nalepki);
+- Ustvarite povezavo z uporabo mobilne aplikacije. Kot alternativo uporabite WebFig v spletnem brskalniku ali orodje za konfiguracijo "WinBox" na [https://mt.lv/winbox](https://mt.lv/winbox); **na voljo je več metod konfiguracije za zagotovitev dostopnosti;**
+- Prenesite in odprite "Winbox" ter izberite zavihek "Neighbors", da poiščete napravo;
+- Kliknite naslov MAC. Uporabniško ime je "admin" in ni gesla **(ali pri nekaterih modelih preverite uporabniško in brezžično geslo na nalepki)**;
+- Za ročno posodobitev naprave obiščite mikrotik.com, izberite svoj model in poiščite potrebne pakete v razdelku "Downloads";
+- Naložite prenesene pakete v meni "Files" v aplikaciji WebFig ali WinBox in znova zaženite napravo;
+- Z nadgradnjo programske opreme RouterOS na najnovejšo različico lahko zagotovite optimalno zmogljivost, stabilnost in varnostne posodobitve;
+- V meniju "QuickSet" nastavite naslednje: Izberite svojo državo, da uporabite nastavitve državne ureditve;
+- V levem polju nastavite geslo za brezžično omrežje;
+- V spodnjem polju nastavite geslo usmerjevalnika;
 
 **Varnostne informacije:**
 
@@ -1341,39 +1233,35 @@ Den här enheten måste uppgraderas till RouterOS v6.49.7 eller den senaste stab
 Det är slutanvändarnas ansvar att följa lokala landsregler, inklusive drift inom lagliga frekvenskanaler, utgångseffekt, kablingskrav och DFS-krav (Dynamic Frequency Selection). Alla MikroTik-radioenheter måste installeras enligt instruktionerna.
 :::
 
+Den här snabbguiden täcker modellerna: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
+
 *Det här är trådlöst nätverksenhet. Du hittar produktmodellnamnet på etiketten (ID).*
+Besök användarmanualsidan på [https://mt.lv/um-sv](https://mt.lv/um-sv) för en fullständig uppdaterad användarmanual. Eller skanna QR-koden med din mobiltelefon.
+Tekniska specifikationer, broschyrer och mer information om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)
+*De viktigaste tekniska specifikationerna för denna produkt finns på den sista sidan i denna snabbguide.*
+Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)
+*Om du behöver hjälp med konfiguration, vänligen kontakta en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-47-44.badge-90.png)
-
-Besök användarmanualsidan på [https://mt.lv/um-sv](https://mt.lv/um-sv) för en fullständig uppdaterad användarmanual. Eller skanna QR-koden med din mobiltelefon.
-
-Tekniska specifikationer, broschyrer och mer information om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)
-
-*De viktigaste tekniska specifikationerna för denna produkt finns på den sista sidan i denna snabbguide.*
-
-Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)
-
-*Om du behöver hjälp med konfiguration, vänligen kontakta en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 Denna enhet accepterar ingång från 24V DC, 1,2 A strömadapter, som finns i originalförpackningen på denna enhet. Alternativt är det möjligt att använda PoE-injektor tillsammans med kraftkällan i området 12-30 V (likström) eller Automotive DC-port tillsammans med strömkällan 12-30 V (likström).
 
 **Första stegen:**
 
-- Skruva loss två skruvar och ta bort locket.
-- Anslut din Internet-kabel till Ethernet-porten (detta är valfritt om du använder LTE som den primära anslutningen);
-- Sätt i SIM-kortet i SIM 2-kortplatsen (mitt);
+- Öppna bottenlocket;
+- Sätt i SIM-kortet i facket enligt anvisningarna på enheten;
 - Anslut GPS-antenn (valfritt);
-- Anslut till strömkällan;
-- Ställ in din dators IP-konfiguration på automatisk (DHCP);
-- Anslut till det trådlösa nätverket från din dator;
-- Öppna https://192.168.88.1 i din webbläsare, för LtAP-modell Ladda ner WinBox-konfigurationsverktyget [https://mt.lv/winbox](https://mt.lv/winbox), det finns ingen standard-IP-adress, använd fliken Grannar och anslut via MAC-adressen;
-- Användarnamn: *admin*, och det finns inget lösenord;
-- Använd kontrollera för uppdateringsalternativ för att uppgradera enheten till den senaste versionen. Du måste ha ett aktivt SIM-kort med tillgänglig data;
-- Enheten startar om;
-- Anslut igen och *ställ* in ditt land i *QuickSet* menyn för att tillämpa landsregleringsinställningar;
-- Säkra din enhet och ställa in ett starkt lösenord;
-- *LtAP* enheter kommer utan modem, installera den innan du sätter i ett SIM-kort.
-- Följande RouterOS "npk"-paket krävs för produktens kärnfunktionalitet: gps, system.
+- Anslut enheten till strömkällan;
+- Navigera till avsnittet nätverksanslutningar på din dator och leta reda på det trådlösa nätverket som heter "MikroTik-...". Fortsätt att ansluta till den (kontrollera de trådlösa lösenorden på klistermärket);
+- Skapa en anslutning med hjälp av en mobilapplikation. Alternativt använd WebFig i en webbläsare eller konfigurationsverktyget "WinBox" på [https://mt.lv/winbox](https://mt.lv/winbox); **flera konfigurationsmetoder är tillgängliga för att säkerställa tillgänglighet;**
+- Ladda ner och öppna "Winbox" och välj fliken "Neighbors" för att hitta enheten;
+- Klicka på MAC-adressen. Användarnamnet är "admin" och det finns inget lösenord **(eller, för vissa modeller, kontrollera användar- och trådlösa lösenord på klistermärket)**;
+- För manuell uppdatering av enheten, gå till mikrotik.com, välj din modell och hitta de nödvändiga paketen i avsnittet "Downloads";
+- Ladda upp nedladdade paket till WebFig eller WinBox "Files" -menyn och starta om enheten;
+- Genom att uppgradera din RouterOS-programvara till den senaste versionen kan du säkerställa optimal prestanda, stabilitet och säkerhetsuppdateringar;
+- I menyn "QuickSet" ställer du in följande: Välj ditt land, för att tillämpa inställningar för landsbestämmelser;
+- Ställ in lösenordet för ditt trådlösa nätverk i det vänstra fältet;
+- Ställ in ditt routerlösenord i det nedre fältet;
 
 **Säkerhetsinformation:**
 
@@ -1393,42 +1281,37 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 :::warning
 该设备需要升级到RouterOS v6.49.7或最新的稳定版本，以确保符合地方法规！
 最终用户有责任遵守当地国家/地区的法规，包括在合法频道内运行，输出功率，电缆要求和动态频率选择（DFS）要求。必须按照说明安装所有MikroTik无线电设备。
-本快速指南涵盖以下型号: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
 :::
 
+本快速指南涵盖以下型号: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
+
 *这是无线网络设备。* *您可以在包装箱标签（ID）上找到产品型号名称。*
+请访问[https://mt.lv/um-zh](https://mt.lv/um-zh) 上的用户手册页面，以获取最新的用户手册。 或使用手机扫描QR码。
+有关产品的技术规格，手册和更多信息， 请访问[https://mikrotik.com/products](https://mikrotik.com/products)
+*该产品最重要的技术规格可在本快速指南的最后一页找到。*
+可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)
+*如果您需要配置方面的帮助，请寻求顾问 [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-49-44.badge-91.png)
-
-请访问[https://mt.lv/um-zh](https://mt.lv/um-zh) 上的用户手册页面，以获取最新的用户手册。 或使用手机扫描QR码。
-
-有关产品的技术规格，手册和更多信息， 请访问[https://mikrotik.com/products](https://mikrotik.com/products)
-
-*该产品最重要的技术规格可在本快速指南的最后一页找到。*
-
-可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)
-
-*如果您需要配置方面的帮助，请寻求顾问 [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 本设备接受24V DC，1.2 A电源适配器的输入，该输入在该设备的原始包装中提供。另外，也可以将 PoE注入器与12-30 V（直流）范围内的电源一起使用，或将汽车DC端口与12-30 V（直流电）之间的电源一起使用。
 
 **第一步：**
 
-- 松开两颗螺丝并拆下盖子；
-- 将您的Internet电缆连接到以太网端口（如果使用LTE作为主要连接，则这是可选的）；
-- 将SIM卡插入SIM 2插槽（中）；
+- 打开底盖；
+- 按照设备上的指示将 SIM 卡插入卡槽中；
 - 连接GPS天线（可选）；
-- 连接电源；
-- 将您的计算机IP配置设置为自动（DHCP）；
-- 从您的计算机连接到无线网络；
-- 在网络浏览器中打开 https://192.168.88.1，对于 LtAP 模型下载 WinBox 配置工具 [https://mt.lv/winbox](https://mt.lv/winbox)，没有设置默认 IP 地址，使用邻居选项卡并通过 MAC 地址连接;
-- 用户名：*admin*，没有密码；
-- 使用检查更新选项将设备升级到最新版本。您必须拥有一个具有可用数据的活动SIM卡；
-- 设备将重新启动；
-- 再次连接，然后在 *QuickSet* 菜单中设置您的国家/地区，以应用国家/地区法规设置；
-- 保护您的设备并设置安全密码;
-- *LtAP* 设备不带调制解调器，请在插入SIM卡之前进行安装。
-- 产品的核心功能需要以下 RouterOS“npk”包：gps, system。
+- 将设备连接至电源；
+- 导航到计算机上的网络连接部分，找到名为"MikroTik-..."的无线网络。继续连接（检查贴纸上的无线密码）；
+- 使用移动应用程序建立连接。或者，使用WebFig在Web浏览器中或在[https://mt.lv/winbox](https://mt.lv/winbox) 上的"WinBox"配置工具; **提供多种配置方法以确保可访问性；**
+- 下载并打开“ Winbox ”，选择 “ Neighbors ”选项卡 查找设备；
+- 单击 MAC 地址。 用户名是"admin" ，没有密码 **（或者，对于某些型号，请检查贴纸上的用户和无线密码）**；
+- 要手动更新设备，请访问 mikrotik.com，选择您的型号，并在"Downloads"部分找到所需的软件包；
+- 将下载的软件包上传到WebFig或WinBox的"Files"菜单，并重新启动设备;
+- 通过将 RouterOS 软件升级到最新版本，您可以确保最佳性能、稳定性和安全更新；
+- 在“ QuickSet ” 菜单中进行以下设置： 选择您所在的国家/地区，以应用国家/地区法规设置；
+- 在左侧字段中设置您的无线网络密码；
+- 在底部字段中设置您的路由器密码；
 
 **安全信息：**
 
@@ -1453,38 +1336,32 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 Это краткое руководство охватывает модели: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
 
 *Это беспроводное сетевое устройство. Вы можете найти название модели продукта на ярлыке кейса (ID).*
+Пожалуйста, посетите страницу руководства пользователя на [https://mt.lv/um-ru](https://mt.lv/um-ru), чтобы ознакомиться с полным актуальным руководством пользователя. Или отсканируйте QR-код с помощью мобильного телефона.
+Технические характеристики, брошюры и дополнительная информация о продуктах на [https://mikrotik.com/products](https://mikrotik.com/products)
+*Наиболее важные технические характеристики этого продукта можно найти на последней странице этого Краткого руководства.*
+Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)
+*Если вам нужна помощь с настройкой, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-51-14.badge-89.png)
-
-Пожалуйста, посетите страницу руководства пользователя на [https://mt.lv/um-ru](https://mt.lv/um-ru), чтобы ознакомиться с полным актуальным руководством пользователя. Или отсканируйте QR-код с помощью мобильного телефона.
-
-Технические характеристики, брошюры и дополнительная информация о продуктах на [https://mikrotik.com/products](https://mikrotik.com/products)
-
-*Наиболее важные технические характеристики этого продукта можно найти на последней странице этого Краткого руководства.*
-
-Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)
-
-*Если вам нужна помощь с настройкой, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 Это устройство принимает вход 24 В постоянного тока, адаптер питания 1,2 А, который входит в оригинальную упаковку этого устройства. В качестве альтернативы можно использовать инжектор PoE вместе с источником питания в диапазоне 12-30 В (постоянный ток) или автомобильный порт постоянного тока вместе с источником питания 12-30 В (постоянный ток).
 
 **Первые шаги:**
 
-- Откручиваем два винта и снимаем крышку;
-- Подключите интернет-кабель к порту Ethernet (это необязательно, если в качестве основного соединения используется LTE);
-- Вставьте SIM-карту в слот SIM 2 (посередине);
+- Откройте нижнюю крышку;
+- Вставьте SIM-карту в слот в соответствии с обозначениями на устройстве;
 - Подключить GPS антенну (опционально);
-- Подключиться к источнику питания;
-- Настройте IP-конфигурацию вашего компьютера на автоматическую (DHCP);
-- Со своего компьютера подключитесь к беспроводной сети;
-- Откройте https://192.168.88.1 в веб-браузере, для модели LtAP Загрузите инструмент настройки WinBox [https://mt.lv/winbox](https://mt.lv/winbox), IP-адрес по умолчанию не установлен, используйте вкладку «Соседи» и подключитесь через MAC-адрес;
-- Имя пользователя: *admin*, и нет пароля;
-- Используйте опцию проверки наличия обновлений, чтобы обновить устройство до последней версии. У вас должна быть активная SIM-карта с доступными данными;
-- Устройство перезагрузится;
-- Подключитесь снова и в меню *QuickSet* установите свою страну, чтобы применить настройки регулирования страны;
-- Защитите свое устройство и установите надежный пароль;
-- Устройства *LtAP* поставляются без модема, установите его перед установкой SIM-карты.
-- Следующие пакеты «npk» RouterOS необходимы для основных функций продукта: gps, system.
+- Подключите устройство к источнику питания;
+- Перейдите в раздел сетевых подключений на своем компьютере и найдите беспроводную сеть с именем "MikroTik-...". Подключитесь к сети (проверьте пароли беспроводной сети на наклейке);
+- Установите соединение с помощью мобильного приложения. В качестве альтернативы используйте WebFig в веб-браузере или инструмент конфигурации "WinBox" доступный по адресу [https://mt.lv/winbox](https://mt.lv/winbox); **существует несколько методов настройки для обеспечения доступности;**
+- Загрузите и откройте "Winbox" и выберите вкладку "Neighbors", чтобы найти устройство;
+- Нажмите на MAC-адрес. Имя пользователя - "admin", пароль отсутствует **(или, для некоторых моделей, проверьте пароль пользователя и пароль беспроводной сети на наклейке)**;
+- Для ручного обновления устройства зайдите на mikrotik.com, выберите свою модель и найдите необходимые пакеты в разделе "Downloads";
+- Загрузите скачанные пакеты в меню "Files" в WebFig или WinBox и перезагрузите устройство;
+- Обновив программное обеспечение RouterOS до последней версии, вы можете обеспечить оптимальную производительность, стабильность и обновления безопасности;
+- В меню "QuickSet" настройте следующее: Выберите свою страну, чтобы применить настройки регулирования страны;
+- Установите пароль беспроводной сети в левом поле;
+- Установите пароль маршрутизатора в нижнем поле;
 
 **Информация по технике безопасности:**
 
@@ -1559,47 +1436,42 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-## UA - Yкраїнська. Короткий посібник
+## UA - Українська. Короткий посібник
 
 :::warning
 Цей пристрій потрібно оновити до RouterOS v6.49.7 або останньої стабільної версії, щоб забезпечити відповідність місцевим нормам влади!
 Кінцеві користувачі несуть відповідальність за дотримання місцевих правил, включаючи функціонування в межах законних частотних каналів, вихідну потужність, вимоги до кабелів та вимоги щодо вибору динамічної частоти (DFS). Всі радіопристрої MikroTik повинні бути встановлені відповідно до інструкцій.
-Цей короткий посібник стосується моделей: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
 :::
 
+Цей короткий посібник стосується моделей: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP LTE kit), RBLtAP-2HnD&R11e-4G (LtAP 4G kit), RBLtAP-2HnD&R11e-LTE6 (LtAP LTE6 kit).
+
 *Це пристрій бездротової мережі. Ви можете знайти назву моделі продукту на етикетці корпусу (ID).*
+Будь ласка, відвідайте сторінку посібника користувача на [https://mt.lv/um-ua](https://mt.lv/um-ua) для повної оновленої посібника користувача. Або скануйте QR-код за допомогою мобільного телефону.
+Технічні характеристики, брошури та додаткова інформація про продукцію на [https://mikrotik.com/products](https://mikrotik.com/products)
+*Найважливіші технічні характеристики цього виробу можна знайти на останній сторінці цього короткого посібника.*
+Посібник з налаштування програмного забезпечення на вашій мові з додатковою інформацією можна знайти за посиланням [https://mt.lv/help](https://mt.lv/help)
+*Якщо вам потрібна допомога з налаштуванням, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-51-14.badge-89.png)
-
-Будь ласка, відвідайте сторінку посібника користувача на [https://mt.lv/um-ua](https://mt.lv/um-ua) для повної оновленої посібника користувача. Або скануйте QR-код за допомогою мобільного телефону.
-
-Технічні характеристики, брошури та додаткова інформація про продукцію на [https://mikrotik.com/products](https://mikrotik.com/products)
-
-*Найважливіші технічні характеристики цього виробу можна знайти на останній сторінці цього короткого посібника.*
-
-Посібник з налаштування програмного забезпечення на вашій мові з додатковою інформацією можна знайти за посиланням [https://mt.lv/help](https://mt.lv/help)
-
-*Якщо вам потрібна допомога з налаштуванням, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
 Цей пристрій приймає вхід 24 В постійного струму, 1,2 А адаптер живлення, який надається в оригінальній упаковці цього пристрою. Крім того, можливо використовувати інжектор PoE разом із джерелом живлення в діапазоні 12-30 В (постійний струм) або автомобільним порту постійного струму разом із джерелом живлення 12-30 В (постійний струм).
 
 **Перші кроки:**
 
-- Викрутіть два гвинта та зніміть кришку;
-- Підключіть свій Інтернет-кабель до порту Ethernet (це необов'язково, якщо ви використовуєте LTE в якості основного з'єднання);
-- Вставте SIM-карту в слот SIM 2 (посередині);
+- Відкрийте нижню кришку;
+- Вставте SIM-картку в слот відповідно до позначень на пристрої;
 - Підключіть GPS-антену (додатково);
-- Підключення до джерела живлення;
-- Встановіть конфігурацію IP вашого комп'ютера на автоматичну (DHCP);
-- З комп'ютера підключіться до бездротової мережі;
-- Відкрийте https://192.168.88.1 у своєму веб-браузері, для моделі LtAP. Завантажте інструмент конфігурації WinBox [https://mt.lv/winbox](https://mt.lv/winbox), IP-адреса за замовчуванням не встановлена, скористайтеся вкладкою Сусіди та підключіться через MAC-адресу;
-- Ім'я користувача: *admin*, і немає пароля;
-- Використовуйте опцію перевірки на оновлення, щоб оновити пристрій до останньої версії. Ви повинні мати активну SIM-карту з наявними даними;
-- Пристрій перезавантажиться;
-- Знову підключіться та в меню *QuickSet* встановіть свою країну, щоб застосувати настройки регулювання країни;
-- Захистіть свій пристрій і встановіть надійний пароль;
-- Пристрої *LtAP* поставляються без модему, встановіть його перед тим, як вставити SIM-карту.
-- Для основної функціональності продукту потрібні такі пакети RouterOS "npk": gps, system.
+- Підключіть пристрій до джерела живлення;
+- Перейдіть до розділу мережевих підключень на вашому комп’ютері та знайдіть бездротову мережу з назвою "MikroTik-...". Підключіться до мережі (перевірте бездротові паролі на наклейці);
+- Встановіть з'єднання за допомогою мобільного додатка. Альтернативно, використовуйте WebFig у веб-браузері, або інструмент конфігурації "WinBox", доступний за адресою [https://mt.lv/winbox](https://mt.lv/winbox); **існує декілька методів налаштування для забезпечення доступності;**
+- Завантажте та відкрийте "Winbox" і виберіть вкладку "Neighbors", щоб знайти пристрій;
+- Натисніть на MAC-адресу. Ім’я користувача - "admin" і немає пароля **(або, для деяких моделей, перевірте пароль користувача та пароль бездротового зв’язку на наклейці)**;
+- Щоб оновити пристрій вручну, відвідайте сторінку продуктів за адресою mikrotik.com, виберіть свою модель і знайдіть потрібні пакети в розділі "Downloads";
+- Завантажте завантажені пакети в меню "Files" у WebFig або WinBox та перезавантажте пристрій;
+- Оновивши програмне забезпечення RouterOS до останньої версії, ви зможете забезпечити оптимальну продуктивність, стабільність і оновлення безпеки;
+- У меню "QuickSet" налаштуйте наступне: Виберіть свою країну, щоб застосувати налаштування країни;
+- Налаштуйте пароль бездротової мережі в лівому полі;
+- В нижньому полі встановіть пароль маршрутизатора;
 
 **Інформація про безпеку:**
 
@@ -1707,7 +1579,9 @@ CAN ICES-003 (B) / NMB-003 (B)
     
   
 
+:::warning
 This MikroTik device meets Maximum WLAN and LTE transmit power limits per ETSI regulations. For more detailed information see Declaration of Conformity above / Dieses MikroTik-Gerät erfüllt die maximalen WLAN- und LTE-Sendeleistung Grenzwerte gemäß ETSI-Bestimmungen. Weitere Informationen finden Sie oben unter Konformitätserklärung / Cet appareil MikroTik respecte les limites maximales de puissance de transmission WLAN et LTE conformément aux réglementations ETSI. Pour plus d'informations, voir la déclaration de conformité ci-dessus / Questo dispositivo MikroTik è conforme ai limiti massimi di potenza di trasmissione WLAN e LTE in conformità con le normative ETSI. Per ulteriori informazioni, consultare la dichiarazione di conformità sopra / Este dispositivo MikroTik cumple con los límites máximos de potencia de transmisión WLAN y LTE de acuerdo con las regulaciones ETSI. Para obtener más información, consulte la declaración de conformidad anterior / Это устройство MikroTik соответствует максимальным пределам мощности передачи WLAN и LTE в соответствии с правилами ETSI. Для получения дополнительной информации см. Декларацию соответствия выше
+:::
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:
 

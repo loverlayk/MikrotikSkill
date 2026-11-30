@@ -11,8 +11,8 @@
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
 <ArgTableRow arg="ranges" typ="multi { array-id, range: string
  }"></ArgTableRow>
-<ArgTableRow arg="tx-chains" typ="ubit (0, 1, 2, 3)"></ArgTableRow>
-<ArgTableRow arg="rx-chains" typ="ubit (0, 1, 2, 3)"></ArgTableRow>
+<ArgTableRow arg="tx-chains" typ="ubit (0, 1, 2, 3)">Which antennas to use for transmitting. Default: 0.</ArgTableRow>
+<ArgTableRow arg="rx-chains" typ="ubit (0, 1, 2, 3)">Which antennas to use for receiving. Default: 0.</ArgTableRow>
 <ArgTableRow arg="antenna-gain" typ="num"></ArgTableRow>
 <ArgTableRow arg="locked-countries" typ="multi { array-id, country: enum
  }"></ArgTableRow>

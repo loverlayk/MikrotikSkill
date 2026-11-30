@@ -927,7 +927,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 *该设备需要升级到RouterOS v7.10.1或最新版本，以确保符合地方当局法规。*
 
-*最终用户有责任遵守当地的法规，包括在合法频道内操作，输出**电源，布线要求和动态频率选择（DFS）要求。* *所有MikroTik无线电设备必须**专业安装。*
+*最终用户有责任遵守当地的法规，包括在合法频道内操作，输出电源，布线要求和动态频率选择（DFS）要求。* *所有MikroTik无线电设备必须专业安装。*
 
 *本文档涵盖型号：D53G-5HacD2HnD-TC&FG621-EA (Chateau LTE6).*
 
@@ -1035,7 +1035,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 - Во избежание загрязнения окружающей среды необходимо отделить устройство от бытовых отходов и утилизировать его безопасным способом, например в специально отведенных местах. Ознакомьтесь с процедурами надлежащей транспортировки оборудования к специальным местам утилизации в вашем регионе.
 
-**Воздействие радиочастотного излучения****.*****Это устройство MikroTik должно устанавливаться и эксплуатироваться не ближе 20 сантиметров от человека.***
+**Воздействие радиочастотного излучения:** Это устройство MikroTik должно устанавливаться и эксплуатироваться не ближе 20 сантиметров от человека.
 
 | Частотный диапазон | Мощность передатчика |
 | --- | --- |
@@ -1163,11 +1163,13 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
     LTE Band 402300 MHz / 23dBm ± 2.7 dB
   
 
+:::warning
 This MikroTik device meets Maximum transmit power limits per ETSI regulations. For more detailed information see Declaration of Conformity above / Dieses MikroTik-Gerät erfüllt die maximalen Sendeleistung Grenzwerte gemäß ETSI-Vorschriften. Weitere Informationen finden Sie oben in der Konformitätserklärung / Cet appareil MikroTik respecte les limites de puissance de transmission maximale conformément aux réglementations ETSI. Pour plus d'informations, voir la déclaration de conformité ci-dessus / Questo dispositivo MikroTik è conforme ai limiti di potenza massima di trasmissione in conformità con le normative ETSI. Per ulteriori informazioni, consultare la dichiarazione di conformità sopra / Este dispositivo MikroTik cumple con los valores límite de potencia máxima de transmisión de acuerdo con la normativa ETSI. Para obtener información más detallada, consulte la Declaración de conformidad anterior / Это устройство MikroTik соответствует предельным значениям максимальной мощности передачи в соответствии с правилами ETSI. Для получения более подробной информации см. Декларацию соответствия выше.
 
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. Please see the table below! / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. Siehe Tabelle unten! / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. Veuillez consulter le tableau ci-dessous ! / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. Si prega di consultare la tabella qui sotto! / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. ¡Consulte la tabla a continuación! / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц. Пожалуйста, смотрите таблицу ниже!
 
 ![](./img/picto.png)
+:::
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:
 

@@ -2,7 +2,7 @@
 
 > The professional all-in-one platform for routing, services, containers, and modern network workloads. This is a powerful Wi-Fi 7 hybrid router and media hub combining triple-band wireless, five 2.5G Ethernet ports,...
 
-![](./img/hap_be3_media.webp)
+![hAP be³ Media](./img/hap_be3_media.webp)
 
 ## [hAP be³ Media](https://mikrotik.com/product/hap_be3_media) (MA53UG+HbeH)
 
@@ -76,6 +76,8 @@ As always, the full feature set of hAP be³ Media is available to you without an
 Full RouterOS documentation is located here: https://mt.lv/help The device comes pre‑configured as a router: the WAN port (Ethernet1) is protected by a firewall and runs DHCP, while all other Ethernet ports and the wireless interface are part of the LAN bridge.
 To set up the device, connect the ISP cable to the Ethernet1 port and plug the unit into a power source. Then access the device using any Ethernet port except Ethernet1, or join the default Wi‑Fi network named “MikroTik‑…”. The Wi‑Fi password is printed on the sticker attached to the device.
 You can connect via the mobile app, WebFig in a web browser, or the WinBox tool (download from https://mt.lv/winbox). Configuration with the default IP address 192.168.88.1; if that address is unreachable, open WinBox, go to the “Neighbors” tab, and discover the device.
+
+For a step-by-step guide to the default configuration and setting up your own Wi-Fi network, see [First steps with the hAP be³ Media](/docs/wireless/wifi/first-steps-hap-be3-media).
 For recovery, the firmware can be reinstalled over the network using the Reset button.
 
 ## Extension slots and ports

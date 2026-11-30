@@ -41,7 +41,7 @@ Script to run when a binding is bound and when it ends. It runs separately for e
 <ArgTableRow arg="dhcp-option" typ="multi { array-id, option: alt { option: enum
 , option-set: enum
  }
- }">Options (`/ipv6/dhcp-server/option`) to send to clients, for example DNS servers (option 23).</ArgTableRow>
+ }">Options (`/ipv6/dhcp-server/option`) or option sets to send to clients, for example DNS servers (option 23). The server sends a configured option only when the client asks for it in its Option Request option (option 6). An option in a binding's `dhcp-option` replaces the server option with the same code for that client.</ArgTableRow>
 <ArgTableRow arg="insert-queue-before" typ="enum (first | bottom) { first:0, bottom:0xffffffff }">Where to place the dynamic simple queues created for bindings with a `rate-limit`: `first` (default) at the top of `/queue/simple`, `bottom` at the end, or before the named queue.</ArgTableRow>
 <ArgTableRow arg="parent-queue" typ="enum (none) { none:0 }">Parent of the dynamic simple queues created for bindings with a `rate-limit`. Default: none.</ArgTableRow>
 <ArgTableRow arg="route-distance" typ="num">Distance of the routes the server adds to each delegated prefix and assigned address, through the client's link-local address. Default: 1.</ArgTableRow>

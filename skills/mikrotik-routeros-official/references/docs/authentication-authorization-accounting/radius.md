@@ -507,7 +507,7 @@ The attributes that the server sends override the settings of the service: the P
 - **Framed-Protocol** - `PPP` (PPP only).
 - **NAS-Identifier** - Identity of the router.
 - **NAS-IP-Address** - Address of the router: the source address of the request. With an IPv6 server, NAS-IPv6-Address is sent.
-- **NAS-Port** - Port number of the session on the router.
+- **NAS-Port** - Port number of the session on the router. Dot1X server - index of the interface on which the server runs, the same value as IF-MIB::ifIndex.
 - **Acct-Session-Id** - Session ID, eight hexadecimal digits. The first two digits depend on the service. The next digit is incremented on each reboot, and the last digits on each new session, so an ID is not repeated for 1 million connections of one service after a boot. If the server gets a Start message for a new session while it still keeps an older session open, the Stop message of the older session was lost: the server must close the old session and start the new one.
 - **NAS-Port-Type** - Async PPP and SSTP - `Async`; PPTP, L2TP and IPsec - `Virtual`; PPPoE, DHCP and Dot1X - `Ethernet`; ISDN - `ISDN Sync`; HotSpot - `Ethernet`, `Cable` or `Wireless-802.11`, as set in `nas-port-type` of the HotSpot server profile.
 - **Calling-Station-Id** - PPPoE and HotSpot - MAC address of the client in capital letters; PPTP, L2TP, SSTP and IPsec - public IP address of the client; router login - IP address of the client; DHCP - client ID of the device; Dot1X - MAC address of the device, written with dashes.

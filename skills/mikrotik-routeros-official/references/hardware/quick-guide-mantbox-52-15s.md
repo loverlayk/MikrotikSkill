@@ -1,10 +1,8 @@
 # Quick Guide - mANTBox 52 15s
 
-> Models: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s)
+> It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements....
 
-**Models: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s)**
-
-![](./img/image2020-2-5_9-24-15-12.png)
+![](./img/mt_logo_arrow_v2-02-16.png)
 
 ## EN - English - Quick Guide
 
@@ -14,11 +12,11 @@ This device needs to be upgraded to RouterOS v7.3.1 or the latest stable version
 It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements. All MikroTik radio devices must be installed according to instructions.
 :::
 
-*This "mANTBox 52 15s" series Quick Guide covers models:RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).*
+This "mANTBox 52 15s" series Quick Guide covers models:RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 
 *This is a wireless network device. You can find the product model name on the case label (ID).*
 *Please visit the user manual page on [[https://mt.lv/um](https://mt.lv/um)](https://mt.lv/um) for the full up-to-date user manual. Or scan the QR code with your mobile phone.*
-*Technical specifications, brochures, and more info about products at [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Technical specifications, brochures, and more info about products at [https://mikrotik.com/products](https://mikrotik.com/products)*
 *The most important technical specifications for this product can be found on the last page of this Quick Guide.*
 *Configuration manual for software in your language with additional information can be found at [[https://mt.lv/help](https://mt.lv/help)](https://mt.lv/help)*
 *If you need help with configuration, please seek a consultant [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
@@ -28,18 +26,18 @@ It is the end users' responsibility to follow local country regulations, includi
 
 **First steps:**
 
-- Open the cover;
-- Connect Ethernet cable from your computer to the Ethernet port;
-- Plug the device into the power source;
-- Download WinBox configuration tool [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
-- Default IP: 192.168.88.1, user name: *admin* and there is no password, or use Neighbors tab and connect through MAC address (or, for some models, check user and wireless passwords on the sticker);
-- Once connected configure the device, so it has an active Internet connection https://mt.lv/configuration;
-- Upgrade the RouterOS software to the latest version https://mt.lv/upgrade;
-- Connect again and in the QuickSet menu choose your country, to apply country regulation settings;
-- Set the antenna gain, depending on the antenna used;
-- set the installation setting to 'Outdoor';
-- Set up your wireless network password, the password must be at least eight symbols;
-- Set up your router password in the bottom field to the right and repeat it, it will be used to log in next time.
+- Open the bottom cover and connect the device to the power source;
+- Connect the device to the included PoE injector with an Ethernet cable to the data+power end;
+- Connect the data end of the PoE injector to the computer;
+- Connect the power adapter to the PoE injector;
+- Configure your device using a web browser through *WebFig* or the *WinBox* tool at [https://mt.lv/winbox](https://mt.lv/winbox); **multiple configuration methods are available to ensure accessibility;**
+- Access *WebFig* by opening http://192.168.88.1, and for *WinBox*, download the tool, navigate to the *Neighbors* tab, and click on the MAC address. The username is *"admin"* with no password (or, for some models, check user and wireless passwords on the sticker);
+- For a manual update of the device, visit mikrotik.com, select your model, and locate the required packages in the "Downloads" section;
+- Upload downloaded packages to the WebFig or WinBox "Files" menu and reboot the device;
+- Updating your RouterOS software to the latest version will ensure the best performance, stability, and security updates;
+- In the *"Quick Set"* menu set up the following: Choose your country, to apply country regulation settings;
+- Set up your wireless network password in the left field;
+- Set up your router password in the bottom field.
 
 **Safety Information:**
 
@@ -64,9 +62,11 @@ Manufacturer: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvia, LV1039.
 Крайните потребители са задължени да следват местните разпоредби, включително работа в рамките на законни честотни канали, изходна мощност, изисквания за окабеляване и изисквания за динамичен избор на честота (DFS). Всички радиоустройства MikroTik трябва да бъдат инсталирани съгласно инструкциите.
 :::
 
+Това кратко ръководство от серията "mANTBox 52 15s" обхваща модел: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
+
 *Това е устройство за безжична мрежа. Можете да намерите името на модела на продукта на етикета на регистъра (ID).*
 *Моля, посетете страницата с ръководството за потребителя на [[https://mt.lv/um-bg](https://mt.lv/um-bg)](https://mt.lv/um-bg) за пълното актуализирано ръководство за употреба. Или сканирайте QR кода с мобилния си телефон.*
-*Технически спецификации, брошури и повече информация за продуктите на [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Технически спецификации, брошури и повече информация за продуктите на [https://mikrotik.com/products](https://mikrotik.com/products)*
 *Най-важните технически спецификации за този продукт могат да бъдат намерени на последната страница на това Кратко ръководство.*
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [[https://mt.lv/help-bg](https://mt.lv/help-bg)](https://mt.lv/help-bg)*
 *Ако имате нужда от помощ при конфигуриране, моля, потърсете консултант [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
@@ -77,17 +77,18 @@ Manufacturer: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvia, LV1039.
 
 **Първи стъпки:**
 
-- Отворете капака;
-- Свържете Ethernet кабел от вашия компютър към Ethernet порта;
-- Включете устройството към източника на захранване;
-- Изтеглете инструмент за конфигуриране на WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
-- IP по подразбиране: 192.168.88.1, потребителско име: *admin* и няма парола или използвайте раздела Neighbors и се свържете чрез MAC адрес (или, за някои модели, проверете потребителските и безжичните пароли на стикера);
-- Веднъж свързан конфигурира устройството, така че то има активна интернет връзка https://mt.lv/configuration-bg;
-- Надстройте софтуера на RouterOS до най-новата версия https://mt.lv/upgrade-bg;
-- Свържете се отново и в менюто QuickSet изберете вашата страна, за да приложите настройките за регулиране на държавата;
-- Задайте усилването на антената в зависимост от използваната антена;
-- Настройте вашата парола за безжична мрежа, паролата трябва да е най-малко осем символа;
-- Задайте паролата на рутера в долното поле вдясно и я повторете, тя ще бъде използвана за влизане следващия път.
+- Отворете долния капак и свържете устройството към източника на захранване;
+- Свържете устройството към включения PoE инжектор с Ethernet кабел към края data+power;
+- Свържете края за данни на PoE инжектора към компютъра;
+- Свържете захранващия адаптер към PoE инжектора;
+- Конфигурирайте вашето устройство с помощта на уеб браузър чрез *WebFig* или инструмента *WinBox* на [https://mt.lv/winbox](https://mt.lv/winbox); **налични са множество методи за конфигуриране, за да се осигури достъпност;**
+- Достъп до *WebFig,* като отворите http://192.168.88.1, а за *WinBox* изтеглете инструмента, отидете до раздела *Neighbors* и щракнете върху MAC адреса. Потребителското име е *"admin"* без парола (или, за някои модели, проверете потребителските и безжичните пароли на стикера);
+- За ръчно обновяване на устройството посетете mikrotik.com, изберете модела си и намерете необходимите пакети в секцията "Downloads";
+- Качете изтеглените пакети в менюто *WebFig* или *WinBox"Files"* и рестартирайте устройството;
+- Актуализирането на вашия софтуер RouterOS до най-новата версия ще гарантира най-добра производителност, стабилност и актуализации за сигурност;
+- В менюто *"Quick Set"* настройте следното: Изберете вашата страна, за да приложите настройките за регулиране на страната;
+- Настройте паролата за вашата безжична мрежа в лявото поле;
+- Задайте паролата на вашия рутер в долното поле.
 
 **Информация за безопасност:**
 
@@ -110,12 +111,13 @@ Manufacturer: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvia, LV1039.
 :::warning
 Aby bylo zajištěno dodržování předpisů místních úřadů, musí být toto zařízení upgradováno na RouterOS v7.3.1 nebo na nejnovější stabilní verzi!
 Je na konečném uživateli, aby dodržoval místní předpisy, včetně provozu v rámci legálních frekvenčních kanálů, výstupního výkonu, požadavků na kabeláž a požadavků na dynamický výběr frekvence (DFS). Všechna rádiová zařízení MikroTik musí být nainstalována podle pokynů.
-Tato rychlá příručka „mANTBox 52 15s“ zahrnuje modely:RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 :::
+
+Tato rychlá příručka „mANTBox 52 15s“ zahrnuje modely:RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 
 *Toto je bezdrátové síťové zařízení. Název modelu produktu najdete na štítku případu (ID).*
 *Úplnou aktuální uživatelskou příručku naleznete na stránce uživatelské příručky na adrese [[https://mt.lv/um-cs](https://mt.lv/um-cs)](https://mt.lv/um-cs). Nebo naskenujte QR kód pomocí mobilního telefonu.*
-*Technické specifikace, brožury a další informace o produktech na adrese [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Technické specifikace, brožury a další informace o produktech na adrese [https://mikrotik.com/products](https://mikrotik.com/products)*
 *Nejdůležitější technické specifikace tohoto produktu najdete na poslední stránce tohoto rychlého průvodce.*
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [[https://mt.lv/help-cs](https://mt.lv/help-cs)](https://mt.lv/help-cs)*
 *Pokud potřebujete pomoc s konfigurací, vyhledejte konzultanta [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
@@ -126,17 +128,18 @@ V závislosti na použité anténě musíte nastavit její zisk a nastavit insta
 
 **První kroky:**
 
-- Otevřete kryt;
-- Připojte kabel Ethernet z počítače k ​​portu Ethernet;
-- Připojte zařízení ke zdroji napájení;
-- Stáhněte si konfigurační nástroj WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
-- Výchozí IP: 192.168.88.1, uživatelské jméno: *admin* a neexistuje žádné heslo, nebo použijte kartu Neighbors a připojte se pomocí MAC adresy (nebo u některých modelů zkontrolujte uživatelské a bezdrátové heslo na štítku);
-- Po připojení nakonfigurujte zařízení tak, aby mělo aktivní připojení k internetu https://mt.lv/configuration-cs;
-- Upgradujte software RouterOS na nejnovější verzi https://mt.lv/upgrade-cs;
-- Připojte se znovu a v nabídce QuickSet vyberte svou zemi, chcete-li použít nastavení regulace země;
-- Nastavte zisk antény v závislosti na použité anténě;
-- Nastavte heslo bezdrátové sítě, heslo musí obsahovat alespoň osm symbolů;
-- Nastavte heslo routeru ve spodním poli vpravo a opakujte jej, při příštím přihlášení bude použito.
+- Otevřete spodní kryt a připojte zařízení ke zdroji napájení;
+- Připojte zařízení k přiloženému PoE injektoru pomocí ethernetového kabelu do konce data+power;
+- Připojte datový konec PoE injektoru k počítači;
+- Připojte napájecí adaptér k PoE injektoru;
+- Nakonfigurujte své zařízení pomocí webového prohlížeče prostřednictvím *WebFig* nebo nástroje *WinBox* na [https://mt.lv/winbox](https://mt.lv/winbox); **je k dispozici více konfiguračních metod k zajištění přístupnosti;**
+- Otevřete *WebFig* otevřením http://192.168.88.1 a pro *WinBox* si stáhněte nástroj, přejděte na kartu *Neighbors* a klikněte na MAC adresu. Uživatelské jméno je *"admin"* bez hesla (nebo u některých modelů zkontrolujte uživatelské a bezdrátové heslo na štítku);
+- Pro manuální aktualizaci zařízení navštivte mikrotik.com, vyberte svůj model a najděte požadované balíčky v sekci "Downloads";
+- Nahrajte stažené balíčky do nabídky *WebFig* nebo *WinBox"Files"* a restartujte zařízení;
+- Aktualizace softwaru RouterOS na nejnovější verzi zajistí nejlepší výkon, stabilitu a aktualizace zabezpečení;
+- V nabídce *"Quick Set"* nastavte následující: Vyberte svou zemi, chcete-li použít nastavení regulace země;
+- V levém poli nastavte heslo bezdrátové sítě;
+- Ve spodním poli nastavte heslo routeru.
 
 **Bezpečná informace:**
 
@@ -161,9 +164,11 @@ Denne enhed skal opgraderes til RouterOS v7.3.1 eller den seneste stabile versio
 Det er slutbrugerens ansvar at følge lokale landes regler, herunder drift inden for lovlige frekvenskanaler, udgangseffekt, kablingskrav og DFS-krav (Dynamic Frequency Selection). Alle MikroTik-radioenheder skal installeres i henhold til instruktionerne.
 :::
 
+Denne "mANTBox 52 15s" serie hurtigvejledning dækker modellen: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
+
 *Dette er trådløs netværksenhed. Du kan finde produktmodelnavnet på sagetiketten (ID).*
 *Besøg siden med brugermanualen på [[https://mt.lv/um-da](https://mt.lv/um-da)](https://mt.lv/um-da) for den fulde ajourførte brugermanual. Eller skan QR-koden med din mobiltelefon.*
-*Tekniske specifikationer, brochurer og mere info om produkter på [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Tekniske specifikationer, brochurer og mere info om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)*
 *De vigtigste tekniske specifikationer for dette produkt findes på den sidste side i denne hurtigvejledning.*
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [[https://mt.lv/help-da](https://mt.lv/help-da)](https://mt.lv/help-da)*
 *Hvis du har brug for hjælp til konfiguration, bedes du kontakte en konsulent [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
@@ -174,17 +179,18 @@ Afhængigt af den anvendte antenne skal du indstille dens forstærkning og indst
 
 **Første trin:**
 
-- Åbn dækslet;
-- Tilslut Ethernet-kabel fra din computer til Ethernet-porten;
-- Sæt enheden i strømkilden;
-- Download WinBox-konfigurationsværktøj [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
-- Standard IP: 192.168.88.1, brugernavn: *admin,* og der er ingen adgangskode, eller brug fanen Neighbors og opret forbindelse via MAC-adresse; (eller, for nogle modeller, tjek bruger- og trådløs adgangskoder på mærkaten);
-- Når først enheden er tilsluttet, konfigureres enheden, så den har en aktiv internetforbindelse https://mt.lv/configuration-da;
-- Opgrader RouterOS-softwaren til den nyeste version https://mt.lv/upgrade-da;
-- Forbind igen, og vælg dit land i QuickSet menuen for at anvende indstillinger for landegulering;
-- Indstil antenneforstærkning, afhængigt af den anvendte antenne;
-- Indstil dit trådløse netværksadgangskode. Adgangskoden skal være mindst otte symboler;
-- Opsæt din router-adgangskode i det nederste felt til højre, og gentag det. Det bruges til at logge ind næste gang.
+- Åbn bunddækslet og tilslut enheden til strømkilden;
+- Tilslut enheden til den medfølgende PoE-injektor med et Ethernet-kabel til data+power -enden;
+- Tilslut dataenden af ​​PoE-injektoren til computeren;
+- Tilslut strømadapteren til PoE-injektoren;
+- Konfigurer din enhed ved hjælp af en webbrowser gennem *WebFig* eller *WinBox* -værktøjet på [https://mt.lv/winbox](https://mt.lv/winbox); **flere konfigurationsmetoder er tilgængelige for at sikre tilgængelighed;**
+- Få adgang til *WebFig* ved at åbne http://192.168.88.1, og for *WinBox*, download værktøjet, naviger til fanen *Neighbors*, og klik på MAC-adressen. Brugernavnet er *"admin"* uden adgangskode (eller, for nogle modeller, tjek brugeradgangskoder og trådløse adgangskoder på mærkaten);
+- For manuel opdatering af enheden, besøg mikrotik.com, vælg din model og find de nødvendige pakker i sektionen "Downloads";
+- Upload downloadede pakker til menuen *WebFig* eller *WinBox"Files"* og genstart enheden;
+- Opdatering af din RouterOS-software til den nyeste version vil sikre den bedste ydeevne, stabilitet og sikkerhedsopdateringer;
+- I menuen *"Quick Set"* skal du indstille følgende: Vælg dit land for at anvende landereguleringsindstillinger;
+- Indstil dit trådløse netværksadgangskode i venstre felt;
+- Indstil din router-adgangskode i det nederste felt.
 
 **Sikkerhedsoplysninger:**
 
@@ -209,9 +215,11 @@ Dieses Gerät muss auf RouterOS v7.3.1 oder die neueste stabile Version aktualis
 Es liegt in der Verantwortung des Endbenutzers, die örtlichen Vorschriften zu befolgen, einschließlich des Betriebs innerhalb der gesetzlichen Frequenzkanäle, der Ausgangsleistung, der Verkabelungsanforderungen und der Anforderungen für die dynamische Frequenzauswahl (DFS). Alle MikroTik-Funkgeräte müssen gemäß den Anweisungen installiert werden.
 :::
 
+Diese "mANTBox 52 15s"-Serie Kurzanleitung behandelt das Modell: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
+
 *Dies ist ein drahtloses Netzwerkgerät. Den Produktmodellnamen finden Sie auf dem Gehäuseaufkleber (ID).*
 *Bitte besuchen Sie die Seite mit dem Benutzerhandbuch unter [[https://mt.lv/um-de](https://mt.lv/um-de)](https://mt.lv/um-de), um das vollständige und aktuelle Benutzerhandbuch zu erhalten. Oder scannen Sie den QR-Code mit Ihrem Handy.*
-*Technische Spezifikationen, Broschüren und weitere Informationen zu Produkten finden Sie unter [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Technische Spezifikationen, Broschüren und weitere Informationen zu Produkten finden Sie unter [https://mikrotik.com/products](https://mikrotik.com/products)*
 *Die wichtigsten technischen Daten für dieses Produkt finden Sie auf der letzten Seite dieser Kurzanleitung.*
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [[https://mt.lv/help-de](https://mt.lv/help-de)](https://mt.lv/help-de)*
 *Wenn Sie Hilfe bei der Konfiguration benötigen, wenden Sie sich an einen Berater unter [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
@@ -222,17 +230,18 @@ Je nach verwendeter Antenne müssen Sie deren Verstärkung einstellen und die In
 
 **Erste Schritte:**
 
-- Öffnen Sie die Abdeckung.
-- Schließen Sie das Ethernet-Kabel Ihres Computers an den Ethernet-Anschluss an.
-- Schließen Sie das Gerät an die Stromquelle an.
-- Laden Sie das WinBox-Konfigurationstool [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox) herunter.
-- Standard-IP: 192.168.88.1, Benutzername: *admin* und es gibt kein Passwort, oder verwenden Sie die Registerkarte Neighbors und stellen Sie eine Verbindung über die MAC-Adresse her (oder überprüfen Sie bei einigen Modellen die Benutzer- und WLAN-Passwörter auf dem Aufkleber);
-- Sobald die Verbindung hergestellt ist, konfigurieren Sie das Gerät so, dass eine aktive Internetverbindung besteht. Https://mt.lv/configuration-de.
-- Aktualisieren Sie die RouterOS-Software auf die neueste Version https://mt.lv/upgrade-de.
-- Stellen Sie erneut eine Verbindung her und wählen Sie im QuickSet Menü Ihr Land aus, um die Länderregulierungseinstellungen anzuwenden.
-- Stellen Sie den Antennengewinn abhängig von der verwendeten Antenne ein.
-- Richten Sie Ihr WLAN-Passwort ein. Das Passwort muss aus mindestens acht Symbolen bestehen.
-- Richten Sie Ihr Router-Passwort im unteren Feld rechts ein und wiederholen Sie es. Es wird beim nächsten Anmelden verwendet.
+- Öffnen Sie die untere Abdeckung und schließen Sie das Gerät an die Stromquelle an;
+- Verbinden Sie das Gerät über ein Ethernet-Kabel mit dem data+power -Ende mit dem mitgelieferten PoE-Injektor;
+- Verbinden Sie das Datenende des PoE-Injektors mit dem Computer;
+- Schließen Sie das Netzteil an den PoE-Injektor an;
+- Konfigurieren Sie Ihr Gerät mit einem Webbrowser über *WebFig* oder das *WinBox*-Tool unter [https://mt.lv/winbox](https://mt.lv/winbox); **mehrere Konfigurationsmethoden stehen zur Verfügung, um die Barrierefreiheit sicherzustellen;**
+- Greifen Sie auf *WebFig zu, indem Sie* http://192.168.88.1 öffnen. Laden Sie für *WinBox* das Tool herunter, navigieren Sie zur Registerkarte *Neighbors* und klicken Sie auf die MAC-Adresse. Der Benutzername lautet *"admin"* ohne Passwort (oder überprüfen Sie bei einigen Modellen die Benutzer- und WLAN-Passwörter auf dem Aufkleber);
+- Für ein manuelles Update des Geräts besuchen Sie mikrotik.com, wählen Ihr Modell aus und finden die erforderlichen Pakete im Abschnitt "Downloads";
+- Laden Sie heruntergeladene Pakete in das Menü *WebFig* oder *WinBox"Files"* hoch und starten Sie das Gerät neu;
+- Durch die Aktualisierung Ihrer RouterOS-Software auf die neueste Version werden die besten Leistungs-, Stabilitäts- und Sicherheitsupdates gewährleistet.
+- Richten Sie im Menü *"Quick Set"* Folgendes ein: Wählen Sie Ihr Land aus, um die länderspezifischen Regulierungseinstellungen anzuwenden.
+- Richten Sie im linken Feld Ihr WLAN-Passwort ein;
+- Richten Sie im unteren Feld Ihr Router-Passwort ein.
 
 **Sicherheitsinformation:**
 
@@ -255,12 +264,13 @@ Hersteller: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 :::warning
 Αυτή η συσκευή πρέπει να αναβαθμιστεί σε RouterOS v7.3.1 ή την τελευταία σταθερή έκδοση, για να διασφαλιστεί η συμμόρφωση με τους κανονισμούς των τοπικών αρχών!
 Αποτελεί ευθύνη των τελικών χρηστών να ακολουθούν τους κανονισμούς της τοπικής χώρας, συμπεριλαμβανομένης της λειτουργίας εντός νόμιμων καναλιών συχνότητας, ισχύος εξόδου, απαιτήσεων καλωδίωσης και απαιτήσεων δυναμικής επιλογής συχνότητας (DFS). Όλες οι ραδιοφωνικές συσκευές MikroTik πρέπει να εγκατασταθούν σύμφωνα με τις οδηγίες.
-Αυτός ο γρήγορος οδηγός σειράς "mANTBox 52 15s" καλύπτει μοντέλα: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 :::
+
+Αυτός ο γρήγορος οδηγός σειράς "mANTBox 52 15s" καλύπτει μοντέλα: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 
 *Αυτή είναι η ασύρματη συσκευή δικτύου. Μπορείτε να βρείτε το όνομα του μοντέλου προϊόντος στην ετικέτα της θήκης (ID).*
 *Επισκεφτείτε τη σελίδα του εγχειριδίου χρήστη στο [[https://mt.lv/um-el](https://mt.lv/um-el)](https://mt.lv/um-el) για το πλήρες ενημερωμένο εγχειρίδιο χρήσης. Ή να σαρώσετε τον κωδικό QR με το κινητό σας τηλέφωνο.*
-*Τεχνικές προδιαγραφές, φυλλάδια και περισσότερες πληροφορίες για τα προϊόντα στη διεύθυνση [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Τεχνικές προδιαγραφές, φυλλάδια και περισσότερες πληροφορίες για τα προϊόντα στη διεύθυνση [https://mikrotik.com/products](https://mikrotik.com/products)*
 *Οι πιο σημαντικές τεχνικές προδιαγραφές για αυτό το προϊόν βρίσκονται στην τελευταία σελίδα αυτού του γρήγορου οδηγού.*
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [[https://mt.lv/help-el](https://mt.lv/help-el)](https://mt.lv/help-el)*
 *Εάν χρειάζεστε βοήθεια με τη διαμόρφωση, ζητήστε έναν σύμβουλο [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
@@ -271,17 +281,18 @@ Hersteller: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 
 **Πρώτα βήματα:**
 
-- Ανοίξτε το κάλυμμα.
-- Συνδέστε το καλώδιο Ethernet από τον υπολογιστή σας στη θύρα Ethernet.
-- Συνδέστε τη συσκευή στην πηγή τροφοδοσίας.
-- Κατεβάστε το εργαλείο διαμόρφωσης WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
-- Προεπιλεγμένη διεύθυνση IP: 192.168.88.1, όνομα χρήστη: *admin* και δεν υπάρχει κωδικός πρόσβασης ή χρησιμοποιήστε την καρτέλα Neighbors και συνδεθείτε μέσω διεύθυνσης MAC.
-- Μόλις συνδεθεί, διαμορφώστε τη συσκευή, έτσι ώστε να έχει ενεργή σύνδεση στο Διαδίκτυο https://mt.lv/configuration-el;
-- Αναβαθμίστε το λογισμικό RouterOS στην πιο πρόσφατη έκδοση https://mt.lv/upgrade-el;
-- Συνδεθείτε ξανά και στο μενού QuickSet επιλέξτε τη χώρα σας, για να εφαρμόσετε τις ρυθμίσεις κανονισμού χώρας.
-- Ρυθμίστε το κέρδος της κεραίας, ανάλογα με την χρησιμοποιούμενη κεραία.
-- Ρυθμίστε τον κωδικό πρόσβασης ασύρματου δικτύου, ο κωδικός πρόσβασης πρέπει να είναι τουλάχιστον οκτώ σύμβολα.
-- Ρυθμίστε τον κωδικό πρόσβασης του δρομολογητή σας στο κάτω πεδίο προς τα δεξιά και επαναλάβετε τον, θα χρησιμοποιηθεί για σύνδεση την επόμενη φορά.
+- Ανοίξτε το κάτω κάλυμμα και συνδέστε τη συσκευή στην πηγή τροφοδοσίας;
+- Συνδέστε τη συσκευή στον παρεχόμενο εγχυτήρα PoE με ένα καλώδιο Ethernet στο άκρο data+power;
+- Συνδέστε το άκρο δεδομένων του εγχυτήρα PoE στον υπολογιστή;
+- Συνδέστε το τροφοδοτικό στον εγχυτήρα PoE;
+- Διαμορφώστε τη συσκευή σας χρησιμοποιώντας ένα πρόγραμμα περιήγησης ιστού μέσω *του WebFig* ή του εργαλείου *WinBox* στη διεύθυνση [https://mt.lv/winbox](https://mt.lv/winbox); **διατίθενται πολλαπλές μέθοδοι ρύθμισης για να διασφαλιστεί η προσβασιμότητα;**
+- Αποκτήστε πρόσβαση *στο WebFig* ανοίγοντας το http://192.168.88.1 και για το *WinBox*, κατεβάστε το εργαλείο, μεταβείτε στην καρτέλα *Neighbors* και κάντε κλικ στη διεύθυνση MAC. Το όνομα χρήστη είναι *"admin"* χωρίς κωδικό πρόσβασης (ή, για ορισμένα μοντέλα, ελέγξτε τους κωδικούς πρόσβασης χρήστη και ασύρματου δικτύου στο αυτοκόλλητο);
+- Για χειροκίνητη ενημέρωση της συσκευής, επισκεφθείτε το mikrotik.com, επιλέξτε το μοντέλο σας και εντοπίστε τα απαιτούμενα πακέτα στην ενότητα "Downloads";
+- Μεταφορτώστε τα ληφθέντα πακέτα στο μενού *WebFig* ή *WinBox"Files"* και επανεκκινήστε τη συσκευή;
+- Η ενημέρωση του λογισμικού RouterOS στην πιο πρόσφατη έκδοση θα εξασφαλίσει την καλύτερη απόδοση, σταθερότητα και ενημερώσεις ασφαλείας;
+- Στο μενού *"Quick Set"* ρυθμίστε τα εξής: Επιλέξτε τη χώρα σας, για να εφαρμόσετε ρυθμίσεις κανονισμού χώρας;
+- Ρυθμίστε τον κωδικό πρόσβασης του ασύρματου δικτύου σας στο αριστερό πεδίο;
+- Ρυθμίστε τον κωδικό πρόσβασης του δρομολογητή σας στο κάτω πεδίο.
 
 **Οδηγίες ασφαλείας:**
 
@@ -306,9 +317,11 @@ Hersteller: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 Es responsabilidad del usuario final seguir las regulaciones locales del país, incluida la operación dentro de los canales de frecuencia legales, la potencia de salida, los requisitos de cableado y los requisitos de Selección de frecuencia dinámica (DFS). Todos los dispositivos de radio MikroTik deben instalarse de acuerdo con las instrucciones.
 :::
 
+Esta serie de guías rápidas "mANTBox 52 15s" cubre el modelo: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
+
 *Este es un dispositivo de red inalámbrica. Puede encontrar el nombre del modelo del producto en la etiqueta del caso (ID).*
 *Visite la página del manual del usuario en [[https://mt.lv/um-es](https://mt.lv/um-es)](https://mt.lv/um-es) para obtener el manual del usuario actualizado. O escanee el código QR con su teléfono móvil.*
-*Especificaciones técnicas, folletos y más información sobre productos en [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Especificaciones técnicas, folletos y más información sobre productos en [https://mikrotik.com/products](https://mikrotik.com/products)*
 *Las especificaciones técnicas más importantes de este producto se pueden encontrar en la última página de esta Guía rápida.*
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en [[https://mt.lv/help-es](https://mt.lv/help-es)](https://mt.lv/help-es)*
 *Si necesita ayuda con la configuración, busque un consultor [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
@@ -319,17 +332,18 @@ Dependiendo de la antena utilizada, debe configurar su ganancia y establecer la 
 
 **Primeros pasos:**
 
-- Abre la tapa;
-- Conecte el cable Ethernet de su computadora al puerto Ethernet;
-- Conecte el dispositivo a la fuente de alimentación;
-- Descargue la herramienta de configuración de WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
-- IP predeterminada: 192.168.88.1, nombre de usuario: *admin* y no hay contraseña, o use la pestaña Neighbors y conéctese a través de la dirección MAC;
-- Una vez conectado, configure el dispositivo para que tenga una conexión a Internet activa https://mt.lv/configuration-es;
-- Actualice el software RouterOS a la última versión https://mt.lv/upgrade-es;
-- Conéctese nuevamente y en el menú QuickSet elija su país, para aplicar la configuración de la regulación del país;
-- Establezca la ganancia de la antena, dependiendo de la antena utilizada;
-- Configure su contraseña de red inalámbrica, la contraseña debe tener al menos ocho símbolos;
-- Configure la contraseña de su enrutador en el campo inferior a la derecha y repítala, se usará para iniciar sesión la próxima vez.
+- Abra la cubierta inferior y conecte el dispositivo a la fuente de alimentación;
+- Conecte el dispositivo al inyector PoE incluido con un cable Ethernet hasta el extremo data+power;
+- Conecte el extremo de datos del inyector PoE a la computadora;
+- Conecte el adaptador de corriente al inyector PoE;
+- Configure su dispositivo usando un navegador web a través de *WebFig* o la herramienta *WinBox* en [https://mt.lv/winbox](https://mt.lv/winbox); **hay varios métodos de configuración disponibles para garantizar la accesibilidad;**
+- Acceda *a WebFig* abriendo http://192.168.88.1 y, para *WinBox*, descargue la herramienta, navegue hasta la pestaña *Neighbors* y haga clic en la dirección MAC. El nombre de usuario es *"admin"* sin contraseña (o, para algunos modelos, verifique las contraseñas de usuario y de conexión inalámbrica en la etiqueta);
+- Para actualizar manualmente el dispositivo, visite mikrotik.com, seleccione su modelo y localice los paquetes requeridos en la sección "Downloads";
+- Cargue los paquetes descargados en el menú *WebFig* o *WinBox"Files"* y reinicie el dispositivo;
+- Actualizar su software RouterOS a la última versión garantizará el mejor rendimiento, estabilidad y actualizaciones de seguridad;
+- En el menú *"Quick Set"* configure lo siguiente: Elija su país para aplicar la configuración de regulación del país;
+- Configure la contraseña de su red inalámbrica en el campo izquierdo;
+- Configure la contraseña de su enrutador en el campo inferior.
 
 **Información de seguridad:**
 
@@ -371,12 +385,13 @@ Por favor contacte a su distribuidor local para preguntas regionales específica
 :::warning
 Kohaliku omavalitsuse eeskirjade järgimise tagamiseks tuleb see seade uuendada versioonile RouterOS v7.3.1 või uusimale stabiilsele versioonile!
 Lõppkasutajate kohustus on järgida kohaliku riigi seadusi, sealhulgas seaduslikes sageduskanalites toimimist, väljundvõimsust, kaabeldusnõudeid ja dünaamilise sageduse valiku (DFS) nõudeid. Kõik MikroTiku raadioseadmed tuleb installida vastavalt juhistele.
-See "mANTBox 52 15s" seeria lühijuhend hõlmab mudeleid: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 :::
+
+See "mANTBox 52 15s" seeria lühijuhend hõlmab mudeleid: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 
 *See on traadita võrguseade. Toote mudeli nime leiate kohvri sildilt (ID).*
 *Täieliku ja värske kasutusjuhendi saamiseks külastage kasutusjuhendit lehel [[https://mt.lv/um-et](https://mt.lv/um-et)](https://mt.lv/um-et). Või skannige oma mobiiltelefoniga QR-koodi.*
-*Tehnilised kirjeldused, brošüürid ja lisateave toodete kohta leiate aadressilt [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Tehnilised kirjeldused, brošüürid ja lisateave toodete kohta leiate aadressilt [https://mikrotik.com/products](https://mikrotik.com/products)*
 *Selle toote kõige olulisemad tehnilised andmed leiate selle kiirjuhendi viimaselt lehelt.*
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [[https://mt.lv/help-et](https://mt.lv/help-et)](https://mt.lv/help-et)*
 *Kui vajate konfigureerimisel abi, pöörduge konsultandi poole [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
@@ -387,17 +402,18 @@ Olenevalt kasutatavast antennist peate määrama selle võimenduse ja seadma pai
 
 **Esimesed sammud:**
 
-- Avage kaas;
-- Ühendage Etherneti kaabel arvutist Etherneti pordiga;
-- Ühendage seade toiteallikaga;
-- Laadige alla WinBoxi seadistusriist [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
-- Vaikimisi IP: 192.168.88.1, kasutajanimi: *admin* ja parool puudub ning kasutage vahekaarti Neighbors ja looge ühendus MAC-aadressi kaudu;
-- Pärast ühenduse loomist seadistage seade, nii et sellel on aktiivne Interneti-ühendus https://mt.lv/configuration-et;
-- Uuendage tarkvara RouterOS uusimale versioonile https://mt.lv/upgrade-et;
-- Loo uuesti ühendus ja vali QuickSet menüüst oma riik, et rakendada riigi regulatsiooni sätteid;
-- Seadke antenni võimendus sõltuvalt kasutatavast antennist;
-- Seadke traadita võrgu parool, parool peab olema vähemalt kaheksa sümbolit;
-- Seadke ruuteri parool alumises väljal paremal ja korrake seda, seda kasutatakse järgmisel korral sisselogimiseks.
+- Avage alumine kaas ja ühendage seade toiteallikaga;
+- Ühendage seade kaasasoleva PoE-pihustiga Etherneti kaabli abil data+power otsaga;
+- Ühendage PoE-pihusti andmeots arvutiga;
+- Ühendage toiteadapter PoE-pihustiga;
+- Seadistage oma seade veebibrauseri abil *WebFig* või *WinBox* tööriista kaudu aadressil [https://mt.lv/winbox](https://mt.lv/winbox); **ligipääsetavuse tagamiseks on saadaval mitu seadistamismeetodit;**
+- Juurdepääs *numbrile WebFig*, avades numbri http://192.168.88.1, ja *WinBox* jaoks laadige tööriist alla, navigeerige vahekaardile *Neighbors* ja klõpsake MAC-aadressil. Kasutajanimi on *"admin"* ilma paroolita (või mõne mudeli puhul kontrollige kasutaja ja traadita ühenduse paroole kleebiselt);
+- Seadme käsitsi uuendamiseks külastage mikrotik.com, valige oma mudel ja leidke vajalikud paketid jaotises "Downloads";
+- Laadige allalaaditud paketid üles menüüsse *WebFig* või *WinBox"Files"* ja taaskäivitage seade;
+- RouterOS-i tarkvara värskendamine uusimale versioonile tagab parima jõudluse, stabiilsuse ja turvavärskendused;
+- Menüüs *"Quick Set"* seadistage järgmine: Valige riik, et rakendada riigi reguleerimise sätteid;
+- Seadistage vasakpoolsel väljal traadita võrgu parool;
+- Seadistage alumisel väljal ruuteri parool.
 
 **Ohutusteave:**
 
@@ -420,12 +436,13 @@ Tootja: Mikrotikls SIA, Brivibas gatve 214i Riia, Läti, LV1039.
 :::warning
 Tämä laite on päivitettävä RouterOS v7.3.1 tai uusin vakaa versio, jotta varmistetaan paikallisviranomaisten asetusten noudattaminen!
 Loppukäyttäjien vastuulla on noudattaa paikallisia maakohtaisia ​​määräyksiä, mukaan lukien toiminta laillisilla taajuuskanavilla, lähtöteho, kaapelointivaatimukset ja DFS (Dynamic Frequency Selection) vaatimukset. Kaikki MikroTik-radiolaitteet on asennettava ohjeiden mukaan.
-Tämä "mANTBox 52 15s" -sarjan pikaopas kattaa mallit: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 :::
+
+Tämä "mANTBox 52 15s" -sarjan pikaopas kattaa mallit: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 
 *Tämä on langaton verkkolaite. Tuotemallin nimi löytyy kotelon etiketistä (ID).*
 *Katso täydelliset ja ajantasaiset käyttöohjeet sivulta [[https://mt.lv/um-fi](https://mt.lv/um-fi)](https://mt.lv/um-fi). Tai skannaa QR-koodi matkapuhelimellasi.*
-*Tekniset tiedot, esitteet ja lisätietoja tuotteista osoitteessa [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Tekniset tiedot, esitteet ja lisätietoja tuotteista osoitteessa [https://mikrotik.com/products](https://mikrotik.com/products)*
 *Tämän tuotteen tärkeimmät tekniset tiedot ovat tämän pikaoppaan viimeisellä sivulla.*
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [[https://mt.lv/help-fi](https://mt.lv/help-fi)](https://mt.lv/help-fi)*
 *Jos tarvitset ohjeita konfiguroinnissa, ota yhteys konsulttiin [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
@@ -436,17 +453,18 @@ Käytetystä antennista riippuen sinun on asetettava sen vahvistus ja asetettava
 
 **Ensiaskeleet:**
 
-- Avaa kansi;
-- Kytke tietokoneesi Ethernet-kaapeli Ethernet-porttiin;
-- Kytke laite virtalähteeseen;
-- Lataa WinBox-määritystyökalu [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
-- Oletus-IP: 192.168.88.1, käyttäjänimi: *admin* ja salasanaa ei ole, tai käytä Neighbors välilehteä ja muodosta yhteys MAC-osoitteen kautta;
-- Kun yhteys on muodostettu, määritä laite, joten sillä on aktiivinen Internet-yhteys https://mt.lv/configuration-fi;
-- Päivitä RouterOS-ohjelmisto uusimpaan versioon https://mt.lv/upgrade-fi;
-- Yhdistä uudelleen ja valitse QuickSet valikossa maa, jotta voit käyttää maan säätelyasetuksia;
-- Aseta antennin vahvistus käytetyn antennin mukaan;
-- Määritä langattoman verkon salasana, salasanan on oltava vähintään kahdeksan symbolia;
-- Aseta reitittimen salasana alareunassa oikealle ja toista se, sitä käytetään kirjautumiseen seuraavan kerran.
+- Avaa pohjakansi ja liitä laite virtalähteeseen;
+- Liitä laite mukana toimitettuun PoE-injektoriin Ethernet-kaapelilla data+power - päähän;
+- Liitä PoE-injektorin datapää tietokoneeseen;
+- Liitä virtalähde PoE-suuttimeen;
+- Määritä laitteesi verkkoselaimella *WebFig-* tai *WinBox-* työkalulla osoitteessa [https://mt.lv/winbox](https://mt.lv/winbox); **useita määritysmenetelmiä on saatavilla saavutettavuuden varmistamiseksi;**
+- Käytä *numeroa WebFig* avaamalla http://192.168.88.1 ja lataa työkalu *WinBox:a varten, siirry Neighbors-* välilehdelle ja napsauta MAC-osoitetta. Käyttäjätunnus on *"admin"* ilman salasanaa (tai joissakin malleissa tarkista käyttäjän ja langattoman verkon salasanat tarrasta);
+- Laitteen manuaalista päivitystä varten siirry osoitteeseen mikrotik.com, valitse mallisi ja etsi tarvittavat paketit osiossa "Downloads";
+- Lataa ladatut paketit valikkoon *WebFig* tai *WinBox"Files"* ja käynnistä laite uudelleen;
+- RouterOS-ohjelmiston päivittäminen uusimpaan versioon varmistaa parhaan suorituskyvyn, vakauden ja tietoturvapäivitykset;
+- *"Quick Set"-* valikossa määritä seuraavat: Valitse maasi ottaaksesi käyttöön maakohtaiset asetukset;
+- Aseta langattoman verkon salasana vasemmassa kentässä;
+- Aseta reitittimen salasana alakenttään.
 
 **Turvallisuustieto:**
 
@@ -471,9 +489,11 @@ Cet appareil doit être mis à niveau vers RouterOS v7.3.1 ou la dernière versi
 Il incombe aux utilisateurs finaux de suivre les réglementations locales du pays, y compris le fonctionnement dans les canaux de fréquence légaux, la puissance de sortie, les exigences de câblage et les exigences de sélection dynamique de fréquence (DFS). Tous les appareils radio MikroTik doivent être installés conformément aux instructions.
 :::
 
+Cette série de guides rapides "mANTBox 52 15s" couvre le modèle : RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
+
 *Il s'agit d'un périphérique réseau sans fil. Vous pouvez trouver le nom du modèle du produit sur l'étiquette du boîtier (ID).*
 *Veuillez visiter la page du manuel d'utilisation sur [[https://mt.lv/um-fr](https://mt.lv/um-fr)](https://mt.lv/um-fr) pour le manuel d'utilisation complet et à jour. Ou scannez le code QR avec votre téléphone portable.*
-*Spécifications techniques, brochures et plus d'informations sur les produits sur [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Spécifications techniques, brochures et plus d'informations sur les produits sur [https://mikrotik.com/products](https://mikrotik.com/products)*
 *Les spécifications techniques les plus importantes de ce produit se trouvent sur la dernière page de ce guide rapide.*
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [[https://mt.lv/help-fr](https://mt.lv/help-fr)](https://mt.lv/help-fr)*
 *Si vous avez besoin d'aide pour la configuration, veuillez consulter un consultant [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
@@ -484,17 +504,18 @@ En fonction de l'antenne utilisée, vous devez régler son gain et régler le pa
 
 **Premiers pas:**
 
-- Ouvrez le couvercle.
-- Connectez le câble Ethernet de votre ordinateur au port Ethernet;
-- Branchez l'appareil sur la source d'alimentation;
-- Téléchargez l'outil de configuration WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
-- IP par défaut: 192.168.88.1, nom d'utilisateur: *admin* et il n'y a pas de mot de passe, ou utilisez l' onglet Neighbors et connectez-vous via l'adresse MAC;
-- Une fois connecté, configurez l'appareil pour qu'il dispose d'une connexion Internet active https://mt.lv/configuration-fr;
-- Mettez à niveau le logiciel RouterOS vers la dernière version https://mt.lv/upgrade-fr;
-- Connectez-vous à nouveau et dans le menu QuickSet, choisissez votre pays pour appliquer les paramètres de réglementation du pays;
-- Réglez le gain d'antenne, en fonction de l'antenne utilisée;
-- Configurez votre mot de passe de réseau sans fil, le mot de passe doit être composé d'au moins huit symboles;
-- Configurez le mot de passe de votre routeur dans le champ en bas à droite et répétez-le, il sera utilisé pour vous connecter la prochaine fois.
+- Ouvrez le capot inférieur et connectez l'appareil à la source d'alimentation;
+- Connectez l'appareil à l'injecteur PoE inclus avec un câble Ethernet à l' extrémité data+power;
+- Connectez l'extrémité des données de l'injecteur PoE à l'ordinateur;
+- Connectez l'adaptateur secteur à l'injecteur PoE;
+- Configurez votre appareil à l'aide d'un navigateur Web via *WebFig* ou l' outil *WinBox* sur [https://mt.lv/winbox](https://mt.lv/winbox); **plusieurs méthodes de configuration sont disponibles pour garantir l’accessibilité;**
+- Accédez *à WebFig* en ouvrant http://192.168.88.1 et pour *WinBox*, téléchargez l'outil, accédez à l' onglet *Neighbors* et cliquez sur l'adresse MAC. Le nom d'utilisateur est *"admin"* sans mot de passe (ou, pour certains modèles, vérifiez les mots de passe utilisateur et sans fil sur l'autocollant);
+- Pour une mise à jour manuelle de l'appareil, rendez-vous sur mikrotik.com, sélectionnez votre modèle et localisez les paquets requis dans la section "Downloads";
+- Téléchargez les packages téléchargés dans le menu *WebFig* ou *WinBox"Files"* et redémarrez l'appareil;
+- La mise à jour de votre logiciel RouterOS vers la dernière version garantira les meilleures mises à jour en termes de performances, de stabilité et de sécurité;
+- Dans le menu *"Quick Set"*, configurez les éléments suivants: Choisissez votre pays pour appliquer les paramètres de réglementation du pays;
+- Configurez le mot de passe de votre réseau sans fil dans le champ de gauche;
+- Configurez le mot de passe de votre routeur dans le champ du bas.
 
 **Information sur la sécurité:**
 
@@ -517,12 +538,13 @@ Fabricant: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettonie, LV1039.
 :::warning
 Ovaj uređaj treba nadograditi na RouterOS v7.3.1 ili najnoviju stabilnu verziju kako bi se osigurala sukladnost s lokalnim propisima!
 Krajnji su korisnici obvezni slijediti lokalne propise, uključujući rad unutar legalnih frekvencijskih kanala, izlaznu snagu, zahtjeve za kabliranje i zahtjeve za dinamičkim odabirom frekvencije (DFS). Svi MikroTik radio uređaji moraju biti instalirani prema uputama.
-Ovaj kratki vodič "mANTBox 52 15s" obuhvaća modele: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 :::
+
+Ovaj kratki vodič "mANTBox 52 15s" obuhvaća modele: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 
 *Ovo je bežični mrežni uređaj. Naziv modela proizvoda možete pronaći na naljepnici kućišta (ID).*
 *Molimo posjetite stranicu s priručnikom na [[https://mt.lv/um-hr](https://mt.lv/um-hr)](https://mt.lv/um-hr) za cjeloviti ažurirani korisnički priručnik. Ili skenirajte QR kod sa svojim mobilnim telefonom.*
-*Tehničke specifikacije, brošure i više informacija o proizvodima na [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Tehničke specifikacije, brošure i više informacija o proizvodima na [https://mikrotik.com/products](https://mikrotik.com/products)*
 *Najvažnije tehničke specifikacije za ovaj proizvod mogu se naći na posljednjoj stranici ovog Kratkog vodiča.*
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [[https://mt.lv/help-hr](https://mt.lv/help-hr)](https://mt.lv/help-hr)*
 *Ako vam je potrebna pomoć u vezi s konfiguracijom, potražite konzultanta [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
@@ -533,17 +555,18 @@ Ovisno o korištenoj anteni, morate postaviti njezino pojačanje i postaviti pos
 
 **Prvi koraci:**
 
-- Otvorite poklopac;
-- Spojite Ethernet kabel s računala na Ethernet priključak;
-- Uključite uređaj u izvor napajanja;
-- Preuzmite alat za konfiguraciju WinBox-a [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
-- Zadani IP: 192.168.88.1, korisničko ime: *admin* i nema lozinke ili koristite karticu Neighbors i povežite se preko MAC adrese;
-- Nakon spajanja konfigurirajte uređaj tako da ima aktivnu internetsku vezu https://mt.lv/configuration-hr;
-- Nadogradite softver RouterOS na najnoviju verziju https://mt.lv/upgrade-hr;
-- Ponovo se povežite i u izborniku QuickSet odaberite svoju zemlju da biste primijenili postavke regulacije zemlje;
-- Podesite pojačanje antene, ovisno o korišćenoj anteni;
-- Postavljanje lozinke za bežičnu mrežu, lozinka mora biti najmanje osam simbola;
-- Postavite lozinku usmjerivača u donje polje s desne strane i ponovite je, bit će korištena za prijavu sljedeći put.
+- Otvorite donji poklopac i spojite uređaj na izvor napajanja;
+- Spojite uređaj na priloženi PoE injektor pomoću Ethernet kabela na kraju data+power;
+- Spojite podatkovni kraj PoE injektora na računalo;
+- Spojite strujni adapter na PoE injektor;
+- Konfigurirajte svoj uređaj pomoću web preglednika putem *WebFig* ili alata *WinBox* na [https://mt.lv/winbox](https://mt.lv/winbox); **dostupne su različite metode konfiguracije kako bi se osigurala pristupačnost;**
+- Pristupite *WebFig* otvaranjem http://192.168.88.1, a za *WinBox* preuzmite alat, idite na karticu *Neighbors* i kliknite na MAC adresu. Korisničko ime je *"admin"* bez lozinke (ili, za neke modele, provjerite korisničku i bežičnu lozinku na naljepnici);
+- Za ručnu nadogradnju uređaja posjetite mikrotik.com, odaberite svoj model i pronađite potrebne pakete u odjeljku "Downloads";
+- Učitajte preuzete pakete u izbornik *WebFig* ili *WinBox"Files"* i ponovno pokrenite uređaj;
+- Ažuriranje vašeg RouterOS softvera na najnoviju verziju osigurat će najbolju izvedbu, stabilnost i sigurnosna ažuriranja;
+- U izborniku *"Quick Set"* postavite sljedeće: Odaberite svoju zemlju za primjenu postavki propisa zemlje;
+- U lijevom polju postavite lozinku bežične mreže;
+- U donjem polju postavite lozinku za usmjerivač.
 
 **Sigurnosne informacije:**
 
@@ -566,12 +589,13 @@ Proizvođač: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvija, LV1039.
 :::warning
 Ezt az eszközt frissíteni kell a RouterOS v7.3.1 vagy a legfrissebb stabil verzióra, hogy biztosítsák a helyi hatóságok előírásainak való megfelelést!
 A végfelhasználók felelőssége a helyi országos előírások betartása, ideértve a törvényes frekvenciacsatornákon történő működést, a kimeneti teljesítményt, a kábelezési követelményeket és a dinamikus frekvenciaválasztási (DFS) követelményeket. Az összes MikroTik rádiókészüléket az utasításoknak megfelelően kell telepíteni.
-Ez a "mANTBox 52 15s" sorozat Gyors útmutató a következő modellekre terjed ki: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 :::
+
+Ez a "mANTBox 52 15s" sorozat Gyors útmutató a következő modellekre terjed ki: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 
 *Ez a vezeték nélküli hálózati eszköz. A terméktípus nevét a tok címkéjén (ID) találhatja meg.*
 *Kérjük, keresse fel a használati útmutatót a [[https://mt.lv/um-hu](https://mt.lv/um-hu)](https://mt.lv/um-hu) oldalon a teljes, legfrissebb használati útmutatóért. Vagy beolvashatja a QR-kódot mobiltelefonjával.*
-*Műszaki leírások, brosúrák és további információk a termékekről a [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Műszaki leírások, brosúrák és további információk a termékekről a [https://mikrotik.com/products](https://mikrotik.com/products)*
 *A termék legfontosabb műszaki specifikációi a Gyors útmutató utolsó oldalán találhatók.*
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [[https://mt.lv/help-hu](https://mt.lv/help-hu)](https://mt.lv/help-hu)*
 *Ha segítségre van szüksége a konfigurálás során, kérjen tanácsadót a [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
@@ -582,17 +606,18 @@ A használt antennától függően be kell állítania az erősítést, és a te
 
 **Első lépések:**
 
-- Nyissa fel a fedelet;
-- Csatlakoztassa az Ethernet kábelt a számítógépből az Ethernet porthoz;
-- Csatlakoztassa a készüléket az áramforráshoz;
-- Töltse le a WinBox konfigurációs eszközt: [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
-- Alapértelmezett IP: 192.168.88.1, felhasználói név: *admin* és nincs jelszó, vagy használja a Neighbors fület, és csatlakozzon MAC-címen keresztül;
-- A csatlakoztatás után konfigurálja az eszközt, tehát aktív internetkapcsolattal rendelkezik: https://mt.lv/configuration-hu;
-- Frissítse a RouterOS szoftvert a legújabb verzióra: https://mt.lv/upgrade-hu;
-- Csatlakozzon újra, és a QuickSet menüben válassza ki az országát, hogy alkalmazza az országszabályozási beállításokat;
-- Állítsa be az antenna erősítését, az alkalmazott antennától függően;
-- Állítsa be a vezeték nélküli hálózat jelszavát; a jelszónak legalább nyolc szimbólumnak kell lennie;
-- Állítsa be az útválasztó jelszavát a jobb alsó mezőbe, és ismételje meg, a következő alkalommal bejelentkezni fog.
+- Nyissa ki az alsó fedelet, és csatlakoztassa a készüléket az áramforráshoz;
+- Csatlakoztassa az eszközt a mellékelt PoE befecskendezőhöz egy Ethernet-kábellel az data+power-es végéhez;
+- Csatlakoztassa a PoE injektor adatvégét a számítógéphez;
+- Csatlakoztassa a hálózati adaptert a PoE befecskendezőhöz;
+- Konfigurálja készülékét webböngészővel a *WebFig* vagy a *WinBox* eszköz segítségével a [https://mt.lv/winbox](https://mt.lv/winbox) oldalon; **számos konfigurációs módszer áll rendelkezésre az akadálymentesség biztosításához;**
+- *A WebFig* eléréséhez nyissa meg a http://192.168.88.1 számot, és *WinBox* esetén töltse le az eszközt, lépjen a *Neighbors* lapra, és kattintson a MAC-címre. A felhasználónév *"admin"*, jelszó nélkül (vagy egyes modelleknél ellenőrizze a felhasználói és vezeték nélküli jelszavakat a matricán);
+- Az eszköz kézi frissítéséhez látogasson el a mikrotik.com oldalra, válassza ki a modelljét, és találja meg a szükséges csomagokat a "Downloads" részben;
+- Töltse fel a letöltött csomagokat a *WebFig* vagy *WinBox"Files"* menübe, és indítsa újra az eszközt;
+- A RouterOS szoftverének a legújabb verzióra való frissítése biztosítja a legjobb teljesítményt, stabilitást és biztonsági frissítéseket;
+- A *"Quick Set"* menüben állítsa be a következőket: Válassza ki az országot az országszabályozási beállítások alkalmazásához;
+- Állítsa be vezeték nélküli hálózati jelszavát a bal oldali mezőben;
+- Állítsa be az útválasztó jelszavát az alsó mezőben.
 
 **Biztonsági információk:**
 
@@ -617,11 +642,11 @@ Questo dispositivo deve essere aggiornato a RouterOS v7.3.1 o all'ultima version
 È responsabilità dell'utente finale seguire le normative nazionali locali, incluso il funzionamento all'interno dei canali di frequenza legali, la potenza di uscita, i requisiti di cablaggio e i requisiti di selezione della frequenza dinamica (DFS). Tutti i dispositivi radio MikroTik devono essere installati secondo le istruzioni.
 :::
 
-*Questa guida rapida della serie "mANTBox 52 15s" copre i modelli:* RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
+Questa guida rapida della serie "mANTBox 52 15s" copre i modelli:* RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 
 *Questo è un dispositivo di rete wireless. È possibile trovare il nome del modello del prodotto sull'etichetta della custodia (ID).*
 *Visitare la pagina del manuale dell'utente su [[https://mt.lv/um-it](https://mt.lv/um-it)](https://mt.lv/um-it) per il manuale utente completamente aggiornato. Oppure scansiona il codice QR con il tuo cellulare.*
-*Specifiche tecniche, brochure e maggiori informazioni sui prodotti su [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Specifiche tecniche, brochure e maggiori informazioni sui prodotti su [https://mikrotik.com/products](https://mikrotik.com/products)*
 *Le specifiche tecniche più importanti per questo prodotto si trovano nell'ultima pagina di questa Guida rapida.*
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [[https://mt.lv/help-it](https://mt.lv/help-it)](https://mt.lv/help-it)*
 *Se hai bisogno di aiuto con la configurazione, cerca un consulente [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
@@ -632,17 +657,18 @@ A seconda dell'antenna utilizzata, è necessario impostarne il guadagno e impost
 
 **Primi passi:**
 
-- Aprire il coperchio;
-- Collegare il cavo Ethernet dal computer alla porta Ethernet;
-- Collegare il dispositivo alla fonte di alimentazione;
-- Scarica lo strumento di configurazione WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
-- IP predefinito: 192.168.88.1, nome utente: *admin* e non c'è password, oppure usa la scheda Neighbors e connettiti tramite l'indirizzo MAC;
-- Una volta connesso, configura il dispositivo, quindi ha una connessione Internet attiva https://mt.lv/configuration-it;
-- Aggiorna il software RouterOS all'ultima versione https://mt.lv/upgrade-it;
-- Connettiti di nuovo e nel menu QuickSet scegli il tuo paese, per applicare le impostazioni delle normative nazionali;
-- Impostare il guadagno dell'antenna, a seconda dell'antenna utilizzata;
-- Imposta la password della tua rete wireless, la password deve contenere almeno otto simboli;
-- Imposta la password del router nel campo in basso a destra e ripeterla, verrà utilizzata per accedere la prossima volta.
+- Aprire il coperchio inferiore e collegare il dispositivo alla fonte di alimentazione;
+- Collega il dispositivo all'iniettore PoE incluso con un cavo Ethernet all'estremità data+power;
+- Collegare l'estremità dati dell'iniettore PoE al computer;
+- Collegare l'adattatore di alimentazione all'iniettore PoE;
+- Configura il tuo dispositivo utilizzando un browser web tramite *WebFig* o lo strumento *WinBox* su [https://mt.lv/winbox](https://mt.lv/winbox); **sono disponibili diversi metodi di configurazione per garantire l’accessibilità;**
+- Accedi *a WebFig* aprendo http://192.168.88.1 e, per *WinBox*, scarica lo strumento, vai alla scheda *Neighbors* e fai clic sull'indirizzo MAC. Il nome utente è *"admin"* senza password (o, per alcuni modelli, verificare utente e password wireless sull'adesivo);
+- Per aggiornare manualmente il dispositivo, visitare mikrotik.com, selezionare il modello e individuare i pacchetti necessari nella sezione "Downloads";
+- Carica i pacchetti scaricati nel menu *WebFig* o *WinBox"Files"* e riavvia il dispositivo;
+- L'aggiornamento del software RouterOS alla versione più recente garantirà le migliori prestazioni, stabilità e aggiornamenti di sicurezza;
+- Nel menu *"Quick Set"* imposta quanto segue: Scegli il tuo paese, per applicare le impostazioni della regolamentazione nazionale;
+- Imposta la password della tua rete wireless nel campo a sinistra;
+- Imposta la password del router nel campo in basso.
 
 **Informazioni sulla sicurezza:**
 
@@ -665,12 +691,13 @@ Produttore: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettonia, LV1039.
 :::warning
 Það þarf að uppfæra þetta tæki í RouterOS v7.3.1 eða nýjustu stöðugu útgáfuna til að tryggja að farið sé að reglugerðum sveitarfélaga!
 Það er ábyrgð notenda að fylgja reglugerðum á hverjum stað, þar með talin notkun innan löglegra tíðnisviða, afköst, kaðallkröfur og DFS (Dynamic Frequency Selection) kröfur. Öll MikroTik útvarpstæki verða að vera sett upp samkvæmt leiðbeiningum.
-Þessi „mANTBox 52 15s“ röð **skyndihandbók** nær yfir gerðir: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 :::
+
+Þessi „mANTBox 52 15s“ röð **skyndihandbók** nær yfir gerðir: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 
 *Þetta er þráðlaust net tæki. Þú getur fundið heiti vörulíkansins á merkimiðanum (ID).*
 *Vinsamlegast farðu á notendahandbókarsíðuna á [[https://mt.lv/um-is](https://mt.lv/um-is)](https://mt.lv/um-is) fyrir allar uppfærðar notendahandbækur. Eða skannaðu QR kóða með farsímanum þínum.*
-*Tæknilýsingar, bæklingar og frekari upplýsingar um vörur á [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Tæknilýsingar, bæklingar og frekari upplýsingar um vörur á [https://mikrotik.com/products](https://mikrotik.com/products)*
 *Mikilvægustu tækniforskriftirnar fyrir þessa vöru er að finna á síðustu síðu þessarar hraðhandbókar.*
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [[https://mt.lv/help-is](https://mt.lv/help-is)](https://mt.lv/help-is)*
 *Ef þú þarft hjálp við stillingar skaltu leita til ráðgjafa [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
@@ -681,17 +708,18 @@ Produttore: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettonia, LV1039.
 
 **Fyrstu skrefin:**
 
-- Opnaðu hlífina;
-- Tengdu Ethernet snúru frá tölvunni þinni við Ethernet tengið;
-- Tengdu tækið við aflgjafann;
-- Sæktu WinBox stillitól [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
-- Sjálfgefið IP: 192.168.88.1, notandanafn: *admin* og það er ekkert lykilorð, eða notaðu flipann Neighbors og tengdu í gegnum MAC-tölu;
-- Þegar tækið er tengt er það stillt þannig að það er með virka internettengingu https://mt.lv/configuration-is;
-- Uppfærðu RouterOS hugbúnaðinn í nýjustu útgáfuna https://mt.lv/upgrade-is;
-- Tengdu aftur og í QuickSet valmyndinni veldu land þitt, til að beita stillingum landsreglugerðar;
-- Stilltu loftnetstyrkinn, eftir því hvaða loftnet er notað;
-- Settu upp lykilorðið fyrir þráðlaust net, lykilorðið verður að vera að minnsta kosti átta tákn;
-- Settu upp lykilorð routerans neðst í reitinn til hægri og endurtaktu það, það verður notað til að skrá þig inn næst.
+- Opnaðu botnlokið og tengdu tækið við aflgjafa;
+- Tengdu tækið við meðfylgjandi PoE inndælingartæki með Ethernet snúru við enda data+power;
+- Tengdu gagnaenda PoE inndælingartækisins við tölvuna;
+- Tengdu straumbreytinn við PoE inndælingartækið;
+- Stilltu tækið þitt með því að nota vafra í gegnum *WebFig* eða *WinBox* tólið á [https://mt.lv/winbox](https://mt.lv/winbox); **margar stillingaraðferðir eru í boði til að tryggja aðgengi;**
+- Fáðu aðgang að *WebFig* með því að opna http://192.168.88.1 og fyrir *WinBox* skaltu hlaða niður tólinu, fara á *Neighbors* flipann og smella á MAC vistfangið. Notandanafnið er *"admin"* án lykilorðs (eða, fyrir sumar gerðir, athugaðu notanda og þráðlausa lykilorð á límmiðanum);
+- Til að uppfæra tækið handvirkt, farðu á mikrotik.com, veldu módelið þitt og finndu nauðsynlegu pakkana í kaflanum "Downloads";
+- Hladdu niður niðurhaluðum pakka í *WebFig* eða *WinBox"Files"* valmyndina og endurræstu tækið;
+- Að uppfæra RouterOS hugbúnaðinn þinn í nýjustu útgáfuna mun tryggja bestu frammistöðu, stöðugleika og öryggisuppfærslur;
+- Í *"Quick Set"* valmyndinni skaltu setja upp eftirfarandi: Veldu land þitt, til að beita landsreglustillingum;
+- Settu upp lykilorðið þitt fyrir þráðlausa netið í vinstri reitnum;
+- Settu upp lykilorðið þitt fyrir leiðina í neðsta reitnum.
 
 **Öryggisupplýsingar:**
 
@@ -716,9 +744,11 @@ Denne enheten må oppgraderes til RouterOS v7.3.1 eller den siste stabile versjo
 Det er sluttbrukerens ansvar å følge lokale lands forskrifter, inkludert drift innen lovlige frekvenskanaler, utgangseffekt, kablingskrav og DFS-krav (Dynamic Frequency Selection). Alle MikroTik radioenheter må installeres i henhold til instruksjonene.
 :::
 
+Denne "mANTBox 52 15s" hurtigveiledningsserien dekker modellen: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
+
 *Dette er trådløs nettverksenhet. Du kan finne produktmodellnavnet på etiketten (ID).*
 *Vennligst besøk bruksanvisningen på [[https://mt.lv/um-no](https://mt.lv/um-no)](https://mt.lv/um-no) for den fulle oppdaterte bruksanvisningen. Eller skann QR-koden med mobiltelefonen din.*
-*Tekniske spesifikasjoner, brosjyrer og mer info om produkter på [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Tekniske spesifikasjoner, brosjyrer og mer info om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)*
 *De viktigste tekniske spesifikasjonene for dette produktet finner du på siste side i denne hurtigveiledningen.*
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [[https://mt.lv/help-no](https://mt.lv/help-no)](https://mt.lv/help-no)*
 *Hvis du trenger hjelp med konfigurering, kan du søke en konsulent [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
@@ -729,17 +759,18 @@ Avhengig av antennen som brukes, må du stille inn forsterkningen og sette insta
 
 **Første steg:**
 
-- Åpne dekselet;
-- Koble Ethernet-kabelen fra datamaskinen til Ethernet-porten;
-- Koble enheten til strømkilden;
-- Last ned konfigurasjonsverktøyet WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
-- Standard IP: 192.168.88.1, brukernavn: *admin,* og det er ikke noe passord, eller bruk Neighbors fanen og koble til via MAC-adresse;
-- Når du er tilkoblet, konfigurer enheten, så den har en aktiv Internett-tilkobling https://mt.lv/configuration-no;
-- Oppgrader RouterOS-programvaren til den nyeste versjonen https://mt.lv/upgrade-no;
-- Koble til igjen og velg landet ditt i QuickSet menyen for å bruke innstillinger for landregulering;
-- Still antenneforsterkningen, avhengig av hvilken antenne du bruker;
-- Sett opp ditt passord for det trådløse nettverket. Passordet må være minst åtte symboler;
-- Sett opp rutepassordet ditt i nederste felt til høyre og gjenta det, det vil bli brukt til å logge inn neste gang.
+- Åpne bunndekselet og koble enheten til strømkilden;
+- Koble enheten til den medfølgende PoE-injektoren med en Ethernet-kabel til data+power -enden;
+- Koble dataenden av PoE-injektoren til datamaskinen;
+- Koble strømadapteren til PoE-injektoren;
+- Konfigurer enheten din ved å bruke en nettleser via *WebFig* eller *WinBox-* verktøyet på [https://mt.lv/winbox](https://mt.lv/winbox); **flere konfigurasjonsmetoder er tilgjengelige for å sikre tilgjengelighet;**
+- Få tilgang til *WebFig* ved å åpne http://192.168.88.1, og for *WinBox*, last ned verktøyet, naviger til *Neighbors-* fanen og klikk på MAC-adressen. Brukernavnet er *"admin"* uten passord (eller, for noen modeller, sjekk bruker- og trådløst passord på klistremerket);
+- For manuell oppdatering av enheten, gå til mikrotik.com, velg modellen din og finn de nødvendige pakkene i seksjonen "Downloads";
+- Last ned nedlastede pakker til *WebFig* eller *WinBox"Files"-* menyen og start enheten på nytt;
+- Oppdatering av RouterOS-programvaren til den nyeste versjonen vil sikre den beste ytelsen, stabiliteten og sikkerhetsoppdateringene;
+- I *"Quick Set"-* menyen konfigurerer du følgende: Velg ditt land for å bruke landreguleringsinnstillinger;
+- Sett opp passordet for det trådløse nettverket i venstre felt;
+- Sett opp ruterpassordet ditt i det nederste feltet.
 
 **Sikkerhetsinformasjon:**
 
@@ -762,12 +793,13 @@ Produsent: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvia, LV1039.
 :::warning
 Šį įrenginį reikia atnaujinti į „RouterOS v7.3.1“ arba naujausią stabilią versiją, kad būtų užtikrinta, jog laikomasi vietos valdžios institucijų taisyklių!
 Galutiniai vartotojai privalo laikytis vietos įstatymų, įskaitant veikimą teisėtais dažnio kanalais, išėjimo galią, kabelių reikalavimus ir dinaminio dažnio pasirinkimo (DFS) reikalavimus. Visi „MikroTik“ radijo įrenginiai turi būti įdiegti pagal instrukcijas.
-Šis „mANTBox 52 15s“ serijos trumpasis vadovas apima modelius: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 :::
+
+Šis „mANTBox 52 15s“ serijos trumpasis vadovas apima modelius: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 
 *Tai yra belaidžio tinklo įrenginys. Produkto modelio pavadinimą galite rasti dėklo etiketėje (ID).*
 *Norėdami gauti išsamesnį vartotojo vadovą, apsilankykite vartotojo vadovo puslapyje [[https://mt.lv/um-lt](https://mt.lv/um-lt)](https://mt.lv/um-lt). Arba nuskaitykite QR kodą savo mobiliuoju telefonu.*
-*Techninės specifikacijos, brošiūros ir daugiau informacijos apie gaminius rasite [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Techninės specifikacijos, brošiūros ir daugiau informacijos apie gaminius rasite [https://mikrotik.com/products](https://mikrotik.com/products)*
 *Svarbiausias šio gaminio technines specifikacijas galite rasti paskutiniame šio greito vadovo puslapyje.*
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [[https://mt.lv/help-lt](https://mt.lv/help-lt)](https://mt.lv/help-lt)*
 *Jei jums reikia pagalbos dėl konfigūravimo, kreipkitės į konsultantą [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
@@ -778,17 +810,18 @@ Priklausomai nuo naudojamos antenos, turite nustatyti jos stiprinimą ir nustaty
 
 **Pirmieji žingsniai:**
 
-- Atidarykite dangtį;
-- Prijunkite Ethernet laidą iš savo kompiuterio prie Ethernet prievado;
-- Prijunkite įrenginį prie maitinimo šaltinio;
-- Atsisiųskite „WinBox“ konfigūravimo įrankį [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
-- Numatytasis IP: 192.168.88.1, vartotojo vardas: *admin* ir nėra slaptažodžio, arba naudokite skirtuką Neighbors ir prisijunkite per MAC adresą;
-- Prijungę sukonfigūruokite įrenginį, taigi jis turi aktyvų interneto ryšį https://mt.lv/configuration-lt;
-- Atnaujinkite „RouterOS“ programinę įrangą į naujausią versiją https://mt.lv/upgrade-lt;
-- Prisijunkite dar kartą ir „ QuickSet“ meniu pasirinkite savo šalį, kad pritaikytumėte šalies reguliavimo parametrus;
-- Nustatykite antenos stiprinimą, atsižvelgiant į naudojamą anteną;
-- Nustatykite belaidžio tinklo slaptažodį, slaptažodį turi sudaryti ne mažiau kaip aštuoni simboliai;
-- Nustatykite savo maršrutizatoriaus slaptažodį apatiniame lauke dešinėje ir pakartokite jį, jis bus naudojamas prisijungiant kitą kartą.
+- Atidarykite apatinį dangtelį ir prijunkite įrenginį prie maitinimo šaltinio;
+- Prijunkite įrenginį prie pridedamo PoE purkštuko Ethernet kabeliu iki data+power galo;
+- Prijunkite PoE purkštuko duomenų galą prie kompiuterio;
+- Prijunkite maitinimo adapterį prie PoE purkštuko;
+- Sukonfigūruokite įrenginį naudodami žiniatinklio naršyklę naudodami *WebFig* arba *WinBox* įrankį adresu [https://mt.lv/winbox](https://mt.lv/winbox); **galimi keli konfigūravimo metodai prieinamumui užtikrinti;**
+- Pasiekite *WebFig* atidarę http://192.168.88.1 ir *WinBox* atsisiųskite įrankį, eikite į skirtuką *Neighbors* ir spustelėkite MAC adresą. Vartotojo vardas yra *"admin"* be slaptažodžio (arba, kai kuriuose modeliuose, patikrinkite vartotojo ir belaidžio ryšio slaptažodžius ant lipduko);
+- Norėdami rankiniu būdu atnaujinti įrenginį, eikite į mikrotik.com, pasirinkite savo modelį ir raskite reikalingus paketus skiltyje "Downloads";
+- Įkelkite atsisiųstus paketus į *WebFig* arba *WinBox"Files"* meniu ir perkraukite įrenginį;
+- RouterOS programinės įrangos atnaujinimas į naujausią versiją užtikrins geriausią našumą, stabilumą ir saugos naujinimus;
+- *"Quick Set"* meniu nustatykite šiuos veiksmus: Pasirinkite šalį, kad būtų taikomi šalies reguliavimo nustatymai;
+- Kairiajame lauke nustatykite belaidžio tinklo slaptažodį;
+- Apatiniame lauke nustatykite maršrutizatoriaus slaptažodį.
 
 **Saugumo informacija:**
 
@@ -811,12 +844,13 @@ Gamintojas: Mikrotikls SIA, Brivibas gatve 214i Ryga, Latvija, LV1039.
 :::warning
 Šīs ierīces programmatūra ir jāatjaunina uz RouterOS v7.3.1 stabilo vai jaunāku versiju, lai nodrošinātu atbilstību vietējās varas noteikumiem.
 Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot darbību likumīgos frekvences kanālos, jaudas izvadi, kabeļu prasības un dinamiskās frekvences izvēles (DFS) prasības. Visām MikroTik radio ierīcēm jābūt uzstādītām atbilstoši instrukcijai.
-Šī "mANTBox 52 15s" sērijas rokasgrāmata paredzēta modeļiem: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 :::
+
+Šī "mANTBox 52 15s" sērijas rokasgrāmata paredzēta modeļiem: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 
 *Šī ir bezvadu tīkla ierīce. Produkta modeļa nosaukumu varat atrast uz produkta iepakojuma (ID).*
 *Lūdzu, apmeklējiet lietotāja rokasgrāmatas lapu [[https://mt.lv/um-lv](https://mt.lv/um-lv)](https://mt.lv/um-lv), lai iegūtu pilnu lietotāja rokasgrāmatu. Vai arī skenējiet QR kodu ar savu mobilo tālruni.*
-*Tehniskās specifikācijas, brošūras un vairāk informācijas par produktiem meklējiet vietnē [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Tehniskās specifikācijas, brošūras un vairāk informācijas par produktiem meklējiet vietnē [https://mikrotik.com/products](https://mikrotik.com/products)*
 *Vissvarīgākās šī produkta tehniskās specifikācijas ir atrodamas šīs rokasgrāmatas pēdējā lappusē.*
 *Ja, jums nepieciešama palīdzība ar konfigurēšanu, lūdzu, konsultējieties vietnē [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
@@ -826,17 +860,18 @@ Atkarībā no izmantotās antenas ir jāiestata tās pastiprinājums un instalā
 
 **Pirmie soļi:**
 
-- Atveriet iekārtas vāku;
-- Savienojiet Ethernet kabeli ar savu datoru un iekārtas Ethernet portu;
-- Pievienojiet ierīci strāvas avotam;
-- Lejupielādējiet WinBox konfigurācijas rīku [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
-- Noklusējuma IP: 192.168.88.1, lietotāja vārds: *admin* un parole nav uzstādīta, vai izmantojiet cilni Neighbors un izveidojiet savienojumu caur MAC adresi;
-- Pēc savienojuma konfigurējiet ierīci, lai tai būtu aktīvs Interneta savienojums https://mt.lv/configuration-lv;
-- Atjauniniet programmatūru RouterOS uz jaunāko versiju https://mt.lv/upgrade-lv;
-- Pievienojieties vēlreiz un izvēlnē QuickSet izvēlieties savu valsti, lai lietotu valsts noteikumiem atbilstošus iestatījumus;
-- Iestatiet antenas pastiprinājumu, atkarībā no izmantotās antenas;
-- Iestatiet bezvadu tīkla paroli; tai jābūt vismaz astoņiem simboliem;
-- Iestatiet maršrutētāja paroli, apakšējā laukā pa labi un atkārtojiet to, tā tiks izmantota, lai pieteiktos nākamreiz.
+- Atveriet apakšējo vāku un pievienojiet ierīci strāvas avotam;
+- Pievienojiet ierīci komplektā iekļautajam PoE inžektoram, izmantojot Ethernet kabeli un pieslēdzot to pie data+power izvades;
+- Pievienojiet PoE inžektora datu galu datoram;
+- Pievienojiet strāvas adapteri PoE inžektoram;
+- Konfigurējiet savu ierīci, izmantojot tīmekļa pārlūkprogrammu, izmantojot *WebFig* vai *WinBox* rīku vietnē [https://mt.lv/winbox](https://mt.lv/winbox); **vairāki konfigurēšanas veidi ir pieejami piekļūstamības nodrošināšanai;**
+- Pieslēdzieties ierīcei izmantojot *WebFig*, atverot savā pārlūkā http://192.168.88.1, vai lejupielādējiet rīku *WinBox* un dodieties uz cilni *Neighbors* un noklikšķiniet uz MAC adreses. Lietotājvārds ir *"admin"* bez paroles (vai dažiem modeļiem atrodiet lietotāja un bezvadu paroles uz uzlīmes);
+- Lai manuāli atjauninātu ierīci, apmeklējiet mikrotik.com, izvēlieties savu modeli un atrodiet nepieciešamās pakotnes sadaļā "Downloads";
+- Augšupielādējiet lejupielādētās pakotnes izvēlnē "Files" un restartējiet ierīci;
+- Izmantojiet jaunāko versiju, lai nodrošināt optimālu veiktspēju, stabilitāti un drošības atjauninājumus;
+- Izvēlnē *"Quick Set"* iestatiet sekojošo: Izvēlieties savu valsti, lai piemērotu valsts regulējuma iestatījumus;
+- Kreisajā laukā iestatiet bezvadu tīkla paroli;
+- Apakšējā laukā iestatiet maršrutētāja paroli.
 
 **Drošības informācija:**
 
@@ -859,12 +894,13 @@ Ražotājs: Mikrotikls SIA, Brīvības gatve 214i Rīga, Latvija, LV1039.
 :::warning
 Dan l-apparat jeħtieġ li jiġi aġġornat għal RouterOS v7.3.1 jew l-aħħar verżjoni stabbli, sabiex tkun assigurata l-konformità mar-regolamenti tal-awtorità lokali!
 Hija r-responsabbiltà tal-utenti finali li jsegwu r-regolamenti lokali tal-pajjiż, inkluż operazzjoni fi ħdan kanali tal-frekwenza legali, qawwa tal-ħruġ, rekwiżiti tal-kejbils u rekwiżiti tal-Għażla Dinamika tal-Frekwenza (DFS). L-apparati kollha tar-radju MikroTik għandhom jiġu installati skond l-istruzzjonijiet.
-Din is-serje "mANTBox 52 15s" Gwida ta 'malajr tkopri mudelli: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 :::
+
+Din is-serje "mANTBox 52 15s" Gwida ta 'malajr tkopri mudelli: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 
 *Dan huwa Apparat tan-Netwerk Wireless. Tista 'ssib l-isem tal-mudell tal-prodott fuq it-tikketta tal-każ (ID).*
 *Jekk jogħġbok żur il-paġna manwal tal-utent fuq [[https://mt.lv/um-mt](https://mt.lv/um-mt)](https://mt.lv/um-mt) għall-manwal aġġornat tal-utent. Jew skennja l-kodiċi QR bit-telefon ċellulari tiegħek.*
-*Speċifikazzjonijiet tekniċi, fuljetti u aktar tagħrif dwar il-prodotti fuq [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Speċifikazzjonijiet tekniċi, fuljetti u aktar tagħrif dwar il-prodotti fuq [https://mikrotik.com/products](https://mikrotik.com/products)*
 *L-iktar speċifikazzjonijiet tekniċi importanti għal dan il-prodott jistgħu jinstabu fl-aħħar paġna ta 'din il-Gwida ta' Ħeffa.*
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [[https://mt.lv/help-mt](https://mt.lv/help-mt)](https://mt.lv/help-mt)*
 *Jekk għandek bżonn għajnuna fil-konfigurazzjoni, jekk jogħġbok tfittex konsulent [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
@@ -875,17 +911,18 @@ Skont l-antenna użata, trid issettja l-gwadann tagħha u ssettja l-issettjar ta
 
 **L-ewwel passi:**
 
-- Iftaħ il-qoxra;
-- Qabbad il-kejbil Ethernet mill-kompjuter tiegħek mal-port Ethernet;
-- Ipplaggja l-apparat fis-sors tal-enerġija;
-- Niżżel l-għodda ta 'konfigurazzjoni WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
-- IP Default: 192.168.88.1, isem tal-utent: *admin* u m'hemm l-ebda password, jew uża l Neighbors tab u waħħal permezz tal-indirizz MAC;
-- Ladarba jkun ikkonfigurat it-tagħmir, huwa għandu konnessjoni tal-internet attiva https://mt.lv/configuration-mt;
-- Aġġorna s-softwer RouterOS għall-aħħar verżjoni https://mt.lv/upgrade-mt;
-- Qabbad mill-ġdid u fil- menu QuickSet agħżel pajjiżek, biex tapplika l-issettjar tar-regolamentazzjoni tal-pajjiż;
-- Issettja l-gwadann ta 'l-antenna, skond l-antenna użata;
-- Twaqqaf il-password tan-netwerk bla fili tiegħek, il-password għandu jkun mill-inqas tmien simboli;
-- Twaqqaf il-password tar-router tiegħek fil-qiegħ tal-qiegħ fuq il-lemin u rrepetiha, se tintuża biex tidħol il-ħin li jmiss.
+- Iftaħ il-qoxra tal-qiegħ u qabbad l-apparat mas-sors tal-enerġija;
+- Qabbad l-apparat mal-injettur PoE inkluż b'kejbil Ethernet mat-tarf data+power;
+- Qabbad it-tarf tad-dejta tal-injettur PoE mal-kompjuter;
+- Qabbad l-adapter tal-enerġija mal-injettur PoE;
+- Ikkonfigura t-tagħmir tiegħek billi tuża web browser permezz ta' *WebFig* jew l -għodda *WinBox* fuq [https://mt.lv/winbox](https://mt.lv/winbox); **metodi multipli ta’ konfigurazzjoni huma disponibbli biex tiġi żgurata l-aċċessibbiltà;**
+- Aċċessa *WebFig* billi tiftaħ http://192.168.88.1, u għal *WinBox*, niżżel l-għodda, innaviga fit- tab *Neighbors*, u kklikkja fuq l-indirizz MAC. L-isem tal-utent huwa *"admin"* mingħajr password (jew, għal xi mudelli, iċċekkja l-passwords tal-utent u mingħajr fili fuq l-istiker);
+- Għal aġġornament manwali tal-apparat, żur mikrotik.com, agħżel il-mudell tiegħek u sib il-pakketti meħtieġa fis-sezzjoni "Downloads";
+- Tella' pakketti mniżżla fil- menu *WebFig* jew *WinBox"Files"* u reboot l-apparat;
+- L-aġġornament tas-software RouterOS tiegħek għall-aħħar verżjoni jiżgura l-aħjar prestazzjoni, stabbiltà u aġġornamenti tas-sigurtà;
+- Fil- menu *"Quick Set"* waqqaf dan li ġej: Agħżel pajjiżek, biex tapplika s-settings tar-regolamentazzjoni tal-pajjiż;
+- Issettja l-password tan-netwerk bla fili tiegħek fil-qasam tax-xellug;
+- Issettja l-password tar-router tiegħek fil-qasam t'isfel.
 
 **Informazzjoni dwar is-Sikurezza:**
 
@@ -910,9 +947,11 @@ Dit apparaat moet worden geüpgraded naar RouterOS v7.3.1 of de nieuwste stabiel
 Het is de verantwoordelijkheid van de eindgebruiker om de lokale landregelgeving te volgen, inclusief bediening binnen de wettelijke frequentiekanalen, uitgangsvermogen, bekabelingsvereisten en Dynamic Frequency Selection (DFS) vereisten. Alle MikroTik-radioapparaten moeten volgens de instructies worden geïnstalleerd.
 :::
 
+Deze "mANTBox 52 15s" serie snelgidsen behandelt het model: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
+
 *Dit is een draadloos netwerkapparaat. U kunt de naam van het productmodel vinden op het etiket van de behuizing (ID).*
 *Ga naar de gebruikerspagina op [[https://mt.lv/um-nl](https://mt.lv/um-nl)](https://mt.lv/um-nl) voor de volledige bijgewerkte gebruikershandleiding. Of scan de QR-code met uw mobiele telefoon.*
-*Technische specificaties, brochures en meer informatie over producten op [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Technische specificaties, brochures en meer informatie over producten op [https://mikrotik.com/products](https://mikrotik.com/products)*
 *De belangrijkste technische specificaties voor dit product vindt u op de laatste pagina van deze Quick Guide.*
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [[https://mt.lv/help-nl](https://mt.lv/help-nl)](https://mt.lv/help-nl)*
 *Als u hulp nodig heeft bij de configuratie, zoek dan een adviseur [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
@@ -923,17 +962,18 @@ Afhankelijk van de gebruikte antenne, moet u de versterking instellen en de inst
 
 **Eerste stappen:**
 
-- Open het deksel;
-- Sluit de Ethernet-kabel van uw computer aan op de Ethernet-poort;
-- Sluit het apparaat aan op de stroombron;
-- Configuratietool WinBox downloaden [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
-- Standaard IP: 192.168.88.1, gebruikersnaam: *admin* en er is geen wachtwoord, of gebruik het tabblad Neighbors en maak verbinding via het MAC-adres;
-- Eenmaal verbonden, configureert u het apparaat, zodat het een actieve internetverbinding heeft https://mt.lv/configuration-nl;
-- Upgrade de RouterOS-software naar de nieuwste versie https://mt.lv/upgrade-nl;
-- Maak opnieuw verbinding en kies in het QuickSet menu uw land om de landregelgevinginstellingen toe te passen;
-- Stel de antenneversterking in, afhankelijk van de gebruikte antenne;
-- Stel uw wachtwoord voor het draadloze netwerk in, het wachtwoord moet uit minimaal acht symbolen bestaan;
-- Stel uw routerwachtwoord in het onderste veld aan de rechterkant in en herhaal het, het zal worden gebruikt om de volgende keer in te loggen.
+- Open de onderklep en sluit het apparaat aan op de stroombron;
+- Sluit het apparaat aan op de meegeleverde PoE-injector met een Ethernet-kabel aan het data+power- uiteinde;
+- Sluit het data-uiteinde van de PoE-injector aan op de computer;
+- Sluit de voedingsadapter aan op de PoE-injector;
+- Configureer uw apparaat met behulp van een webbrowser via *WebFig* of de *WinBox* -tool op [https://mt.lv/winbox](https://mt.lv/winbox); **er zijn meerdere configuratiemethoden beschikbaar om toegankelijkheid te waarborgen;**
+- U krijgt toegang tot *WebFig* door http://192.168.88.1 te openen. Voor *WinBox* downloadt u de tool, navigeert u naar het tabblad *Neighbors* en klikt u op het MAC-adres. De gebruikersnaam is *"admin"* zonder wachtwoord (of, voor sommige modellen, controleer de gebruikers- en draadloze wachtwoorden op de sticker);
+- Voor een handmatige update van het apparaat, ga naar mikrotik.com, selecteer uw model en vind de benodigde pakketten in de sectie "Downloads";
+- Upload gedownloade pakketten naar het menu *WebFig* of *WinBox"Files"* en start het apparaat opnieuw op;
+- Het updaten van uw RouterOS-software naar de nieuwste versie zorgt voor de beste prestaties, stabiliteit en beveiligingsupdates;
+- In het *"Quick Set"-* menu stelt u het volgende in: Kies uw land om de landregelgevingsinstellingen toe te passen;
+- Stel uw draadloze netwerkwachtwoord in het linkerveld in;
+- Stel uw routerwachtwoord in het onderste veld in.
 
 **Veiligheidsinformatie:**
 
@@ -956,12 +996,13 @@ Fabrikant: Mikrotikls SIA, Brivibas gatve 214i Riga, Letland, LV1039.
 :::warning
 To urządzenie musi zostać zaktualizowane do wersji RouterOS v7.3.1 lub najnowszej stabilnej wersji, aby zapewnić zgodność z lokalnymi przepisami!
 Użytkownicy końcowi są zobowiązani do przestrzegania lokalnych przepisów krajowych, w tym działania w ramach legalnych kanałów częstotliwości, mocy wyjściowej, wymagań dotyczących okablowania i wymagań dynamicznego wyboru częstotliwości (DFS). Wszystkie urządzenia radiowe MikroTik należy zainstalować zgodnie z instrukcjami.
-Niniejsza krótka instrukcja „mANTBox 52 15s” obejmuje modele: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 :::
+
+Niniejsza krótka instrukcja „mANTBox 52 15s” obejmuje modele: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 
 *To jest urządzenie sieci bezprzewodowej. Nazwę modelu produktu można znaleźć na etykiecie skrzynki (ID).*
 *Odwiedź stronę instrukcji użytkownika na [[https://mt.lv/um-pl](https://mt.lv/um-pl)](https://mt.lv/um-pl), aby uzyskać pełną aktualną instrukcję obsługi. Lub zeskanuj kod QR za pomocą telefonu komórkowego.*
-*Dane techniczne, broszury i więcej informacji o produktach na stronie [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Dane techniczne, broszury i więcej informacji o produktach na stronie [https://mikrotik.com/products](https://mikrotik.com/products)*
 *Najważniejsze dane techniczne tego produktu można znaleźć na ostatniej stronie tego skróconego przewodnika.*
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [[https://mt.lv/help-pl](https://mt.lv/help-pl)](https://mt.lv/help-pl)*
 *Jeśli potrzebujesz pomocy w konfiguracji, poszukaj konsultanta [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
@@ -972,17 +1013,18 @@ W zależności od używanej anteny należy ustawić jej wzmocnienie i ustawić u
 
 **Pierwsze kroki:**
 
-- Otwórz pokrywę;
-- Podłącz kabel Ethernet z komputera do portu Ethernet;
-- Podłącz urządzenie do źródła zasilania;
-- Pobierz narzędzie do konfiguracji WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
-- Domyślny adres IP: 192.168.88.1, nazwa użytkownika: *admin* i nie ma hasła, lub użyj karty Neighbors i połącz przez adres MAC;
-- Po podłączeniu skonfiguruj urządzenie, aby miało aktywne połączenie z Internetem https://mt.lv/configuration-pl;
-- Zaktualizuj oprogramowanie RouterOS do najnowszej wersji https://mt.lv/upgrade-pl;
-- Połącz ponownie iw menu QuickSet wybierz kraj, aby zastosować ustawienia przepisów krajowych;
-- Ustaw wzmocnienie anteny, w zależności od użytej anteny;
-- Ustaw hasło do sieci bezprzewodowej, hasło musi składać się z co najmniej ośmiu symboli;
-- Ustaw hasło routera w dolnym polu po prawej stronie i powtórz je, będzie użyte do następnego logowania.
+- Otwórz dolną pokrywę i podłącz urządzenie do źródła zasilania;
+- Podłącz urządzenie do dołączonego wtryskiwacza PoE za pomocą kabla Ethernet do końca data+power;
+- Podłącz końcówkę danych wtryskiwacza PoE do komputera;
+- Podłącz zasilacz do wtryskiwacza PoE;
+- Skonfiguruj swoje urządzenie za pomocą przeglądarki internetowej za pomocą narzędzia *WebFig* lub *WinBox* pod adresem [https://mt.lv/winbox](https://mt.lv/winbox); **dostępnych jest wiele metod konfiguracji w celu zapewnienia dostępności;**
+- Uzyskaj dostęp do *WebFig,* otwierając http://192.168.88.1, a w przypadku *WinBox* pobierz narzędzie, przejdź do karty *Neighbors* i kliknij adres MAC. Nazwa użytkownika to *"admin"* bez hasła (lub, w przypadku niektórych modeli, sprawdź hasło użytkownika i hasło sieci bezprzewodowej na naklejce);
+- Aby ręcznie zaktualizować urządzenie, odwiedź mikrotik.com, wybierz swój model i znajdź wymagane pakiety w sekcji "Downloads";
+- Prześlij pobrane pakiety do menu *WebFig* lub *WinBox"Files"* i zrestartuj urządzenie;
+- Aktualizacja oprogramowania RouterOS do najnowszej wersji zapewni najlepszą wydajność, stabilność i aktualizacje zabezpieczeń;
+- W menu *"Quick Set"* skonfiguruj następujące opcje: Wybierz swój kraj, aby zastosować ustawienia przepisów krajowych;
+- Ustaw hasło do sieci bezprzewodowej w lewym polu;
+- Skonfiguruj hasło routera w dolnym polu.
 
 **Informacje dotyczące bezpieczeństwa:**
 
@@ -1005,12 +1047,13 @@ Producent: Mikrotikls SIA, Brivibas gatve 214i Riga, Łotwa, LV1039.
 :::warning
 Este dispositivo precisa ser atualizado para o RouterOS v7.3.1 ou a versão estável mais recente, para garantir a conformidade com os regulamentos das autoridades locais!
 É responsabilidade do usuário final seguir as regulamentações locais do país, incluindo a operação dentro dos canais legais de frequência, potência de saída, requisitos de cabeamento e requisitos de Seleção Dinâmica de Frequência (DFS). Todos os dispositivos de rádio MikroTik devem ser instalados de acordo com as instruções.
-Este guia rápido da série "mANTBox 52 15s" abrange modelos: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 :::
+
+Este guia rápido da série "mANTBox 52 15s" abrange modelos: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 
 *Este é o dispositivo de rede sem fio. Você pode encontrar o nome do modelo do produto no rótulo da caixa (ID).*
 *Visite a página do manual do usuário em [[https://mt.lv/um-pt](https://mt.lv/um-pt)](https://mt.lv/um-pt) para obter o manual do usuário completo e atualizado. Ou digitalize o código QR com seu telefone celular.*
-*Especificações técnicas, brochuras e mais informações sobre produtos em [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Especificações técnicas, brochuras e mais informações sobre produtos em [https://mikrotik.com/products](https://mikrotik.com/products)*
 *As especificações técnicas mais importantes para este produto podem ser encontradas na última página deste Guia Rápido.*
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [[https://mt.lv/help-pt](https://mt.lv/help-pt)](https://mt.lv/help-pt)*
 *Se precisar de ajuda com a configuração, procure um consultor [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
@@ -1021,17 +1064,18 @@ Dependendo da antena usada, você deve definir seu ganho e definir a configuraç
 
 **Primeiros passos:**
 
-- Abra a tampa;
-- Conecte o cabo Ethernet do seu computador à porta Ethernet;
-- Conecte o dispositivo à fonte de energia;
-- Faça o download da ferramenta de configuração WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
-- IP padrão: 192.168.88.1, nome de usuário: *admin* e não há senha, ou use a guia Neighbors e conecte-se através do endereço MAC;
-- Uma vez conectado, configure o dispositivo, para que ele tenha uma conexão ativa com a Internet https://mt.lv/configuration-pt;
-- Atualize o software RouterOS para a versão mais recente https://mt.lv/upgrade-pt;
-- Conecte-se novamente e, no menu QuickSet, escolha seu país para aplicar as configurações de regulamentação do país;
-- Defina o ganho da antena, dependendo da antena usada;
-- Configure sua senha de rede sem fio, a senha deve ter pelo menos oito símbolos;
-- Configure a senha do seu roteador no campo inferior à direita e repita-a; ela será usada para fazer login na próxima vez.
+- Abra a tampa inferior e conecte o dispositivo à fonte de alimentação;
+- Conecte o dispositivo ao injetor PoE incluído com um cabo Ethernet na extremidade data+power;
+- Conecte a extremidade de dados do injetor PoE ao computador;
+- Conecte o adaptador de energia ao injetor PoE;
+- Configure seu dispositivo usando um navegador da web através do *WebFig* ou da ferramenta *WinBox* em [https://mt.lv/winbox](https://mt.lv/winbox); **estão disponíveis vários métodos de configuração para garantir a acessibilidade;**
+- Acesse *WebFig* abrindo http://192.168.88.1, e para *WinBox*, baixe a ferramenta, navegue até a aba *Neighbors* e clique no endereço MAC. O nome de usuário é *"admin"* sem senha (ou, para alguns modelos, verifique as senhas de usuário e wireless no adesivo);
+- Para atualizar manualmente o dispositivo, visite mikrotik.com, selecione o seu modelo e localize os pacotes necessários na seção "Downloads";
+- Carregue os pacotes baixados no menu *WebFig* ou *WinBox"Files"* e reinicie o dispositivo;
+- Atualizar o software RouterOS para a versão mais recente garantirá o melhor desempenho, estabilidade e atualizações de segurança;
+- No menu *"Quick Set"* configure o seguinte: Escolha o seu país, para aplicar as configurações de regulamentação do país;
+- Configure a senha da sua rede wireless no campo esquerdo;
+- Configure a senha do seu roteador no campo inferior.
 
 **Informação de Segurança:**
 
@@ -1056,11 +1100,11 @@ Acest dispozitiv trebuie actualizat la RouterOS v7.3.1 sau la cea mai recentă v
 Este responsabilitatea utilizatorilor finali să respecte reglementările locale ale țării, inclusiv operarea în cadrul canalelor de frecvență legale, puterea de ieșire, cerințele de cablare și cerințele de selecție a frecvenței dinamice (DFS). Toate dispozitivele radio MikroTik trebuie instalate conform instrucțiunilor.
 :::
 
-*Această serie „mANTBox 52 15s” Ghid rapid acoperă modele:* RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
+Această serie „mANTBox 52 15s” Ghid rapid acoperă modele:* RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 
 *Acesta este dispozitivul de rețea wireless. Puteți găsi numele modelului produsului pe eticheta carcasei (ID).*
 *Vă rugăm să vizitați pagina manualului utilizatorului de pe [[https://mt.lv/um-ro](https://mt.lv/um-ro)](https://mt.lv/um-ro) pentru manualul complet actualizat. Sau scanează codul QR cu telefonul tău mobil.*
-*Specificații tehnice, broșuri și mai multe informații despre produse la [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Specificații tehnice, broșuri și mai multe informații despre produse la [https://mikrotik.com/products](https://mikrotik.com/products)*
 *Cele mai importante specificații tehnice pentru acest produs pot fi găsite pe ultima pagină a acestui Ghid rapid.*
 *Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [[https://mt.lv/help-ro](https://mt.lv/help-ro)](https://mt.lv/help-ro)*
 *Dacă aveți nevoie de ajutor pentru configurare, vă rugăm să căutați un consultant [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
@@ -1071,17 +1115,18 @@ Este responsabilitatea utilizatorilor finali să respecte reglementările locale
 
 **Primii pasi:**
 
-- Deschideți capacul;
-- Conectați cablul Ethernet de la computer la portul Ethernet;
-- Conectați dispozitivul la sursa de alimentare;
-- Descărcați instrumentul de configurare WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
-- IP implicit: 192.168.88.1, nume de utilizator: *admin* și nu există nicio parolă sau utilizați fila Neighbors și conectați-vă prin adresa MAC;
-- Odată conectat configurați dispozitivul, deci are o conexiune la Internet activă https://mt.lv/configuration-ro;
-- Actualizați software-ul RouterOS la cea mai recentă versiune https://mt.lv/upgrade-ro;
-- Conectați-vă din nou, iar în meniul QuickSet alegeți țara dvs., pentru a aplica setările de reglementare a țării;
-- Setați câștigul antenei, în funcție de antena folosită;
-- Configurați parola pentru rețeaua wireless, parola trebuie să fie cel puțin opt simboluri;
-- Configurați parola routerului în câmpul de jos în dreapta și repetați-o, va fi folosită pentru a vă autentifica data viitoare.
+- Deschideți capacul inferior și conectați dispozitivul la sursa de alimentare;
+- Conectați dispozitivul la injectorul PoE inclus cu un cablu Ethernet la capătul data+power;
+- Conectați capătul de date al injectorului PoE la computer;
+- Conectați adaptorul de alimentare la injectorul PoE;
+- Configurați dispozitivul folosind un browser web prin *WebFig* sau instrumentul *WinBox* la [https://mt.lv/winbox](https://mt.lv/winbox); **sunt disponibile mai multe metode de configurare pentru a asigura accesibilitatea;**
+- Accesați *WebFig* deschizând http://192.168.88.1, iar pentru *WinBox*, descărcați instrumentul, navigați la fila *Neighbors* și faceți clic pe adresa MAC. Numele de utilizator este *"admin"* fără parolă (sau, pentru unele modele, verificați parolele de utilizator și wireless pe autocolant);
+- Pentru actualizarea manuală a dispozitivului, accesați mikrotik.com, selectați modelul dvs. și găsiți pachetele necesare în secțiunea "Downloads";
+- Încărcați pachetele descărcate în meniul *WebFig* sau *WinBox"Files"* și reporniți dispozitivul;
+- Actualizarea software-ului RouterOS la cea mai recentă versiune va asigura cea mai bună performanță, stabilitate și actualizări de securitate;
+- În meniul *"Quick Set"* configurați următoarele: Alegeți țara, pentru a aplica setările de reglementare a țării;
+- Configurați parola rețelei wireless în câmpul din stânga;
+- Configurați parola routerului în câmpul de jos.
 
 **Informații de siguranță:**
 
@@ -1104,14 +1149,13 @@ Producător: Mikrotikls SIA, Brivibas gatve 214i Riga, Letonia, LV1039.
 :::warning
 Toto zariadenie musí byť aktualizované na RouterOS v7.3.1 alebo na najnovšiu stabilnú verziu, aby sa zabezpečilo dodržiavanie predpisov miestnych úradov!
 Je na konečných užívateľoch, aby dodržiavali miestne predpisy, vrátane prevádzky v rámci legálnych frekvenčných kanálov, výstupného výkonu, požiadaviek na kabeláž a požiadaviek na dynamický výber frekvencie (DFS). Všetky rádiové zariadenia MikroTik musia byť nainštalované podľa pokynov.
-Táto stručná príručka „mANTBox 52 15s“ zahŕňa modely: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 :::
 
-*Táto stručná príručka „mANTBox 52 15s“ zahŕňa modely:* RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
+Táto stručná príručka „mANTBox 52 15s“ zahŕňa modely: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 
 *Toto je bezdrôtové sieťové zariadenie. Názov modelu produktu nájdete na štítku prípadu (ID).*
 *Úplnú aktualizovanú používateľskú príručku nájdete na stránke používateľskej príručky na adrese [[https://mt.lv/um-sk](https://mt.lv/um-sk)](https://mt.lv/um-sk). Alebo naskenujte QR kód pomocou mobilného telefónu.*
-*Technické špecifikácie, brožúry a ďalšie informácie o produktoch nájdete na adrese [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Technické špecifikácie, brožúry a ďalšie informácie o produktoch nájdete na adrese [https://mikrotik.com/products](https://mikrotik.com/products)*
 *Najdôležitejšie technické špecifikácie tohto produktu nájdete na poslednej strane tohto stručného sprievodcu.*
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [[https://mt.lv/help-sk](https://mt.lv/help-sk)](https://mt.lv/help-sk)*
 *Ak potrebujete pomoc s konfiguráciou, vyhľadajte konzultanta [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
@@ -1122,17 +1166,18 @@ V závislosti od použitej antény musíte nastaviť jej zisk a nastaviť inšta
 
 **Prvé kroky:**
 
-- Otvorte kryt;
-- Pripojte kábel Ethernet z počítača do portu Ethernet;
-- Pripojte zariadenie k zdroju napájania;
-- Stiahnite si konfiguračný nástroj WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
-- Predvolená IP: 192.168.88.1, užívateľské meno: *admin* a nie je tam žiadne heslo, alebo použite záložku Neighbors a pripojte sa cez MAC adresu;
-- Po pripojení nakonfigurujte zariadenie tak, aby malo aktívne internetové pripojenie https://mt.lv/configuration-sk;
-- Inovujte softvér RouterOS na najnovšiu verziu https://mt.lv/upgrade-sk;
-- Pripojte sa znova av ponuke QuickSet vyberte svoju krajinu, aby ste použili nastavenia regulácie krajiny;
-- Nastavte zisk antény v závislosti od použitej antény;
-- Nastavte heslo bezdrôtovej siete, heslo musí mať najmenej osem symbolov;
-- Nastavte heslo routeru v dolnom poli vpravo a opakujte ho, pri ďalšom prihlásení sa použije.
+- Otvorte spodný kryt a pripojte zariadenie k zdroju napájania;
+- Pripojte zariadenie k priloženému PoE injektoru pomocou ethernetového kábla ku koncu data+power;
+- Pripojte dátový koniec PoE injektora k počítaču;
+- Pripojte napájací adaptér k PoE injektoru;
+- Nakonfigurujte svoje zariadenie pomocou webového prehliadača cez *WebFig* alebo nástroj *WinBox* na [https://mt.lv/winbox](https://mt.lv/winbox); **na zabezpečenie prístupnosti sú k dispozícii viaceré metódy konfigurácie;**
+- Prejdite na *číslo WebFig* otvorením http://192.168.88.1 a pre *číslo WinBox* si stiahnite nástroj, prejdite na kartu *Neighbors* a kliknite na adresu MAC. Používateľské meno je *"admin"* bez hesla (alebo pri niektorých modeloch skontrolujte používateľské a bezdrôtové heslo na nálepke);
+- Na manuálnu aktualizáciu zariadenia navštívte mikrotik.com, vyberte svoj model a nájdite požadované balíčky v sekcii "Downloads";
+- Nahrajte stiahnuté balíčky do ponuky *WebFig* alebo *WinBox"Files"* a reštartujte zariadenie;
+- Aktualizácia softvéru RouterOS na najnovšiu verziu zabezpečí najlepší výkon, stabilitu a aktualizácie zabezpečenia;
+- V ponuke *"Quick Set"* nastavte nasledovné: Vyberte svoju krajinu, ak chcete použiť nastavenia regulácie krajiny;
+- V ľavom poli nastavte heslo bezdrôtovej siete;
+- V spodnom poli nastavte heslo smerovača.
 
 **Bezpečnostné informácie:**
 
@@ -1155,14 +1200,13 @@ Výrobca: Mikrotikls SIA, Brivibas gatve 214i Riga, Lotyšsko, LV1039.
 :::warning
 To napravo je treba nadgraditi na RouterOS v7.3.1 ali najnovejšo stabilno različico, da se zagotovi skladnost z lokalnimi predpisi!
 Končni uporabniki so dolžni upoštevati lokalne predpise, vključno z delovanjem v legalnih frekvenčnih kanalih, izhodno močjo, zahtevami za kabliranje in zahtevami dinamičnega izbiranja frekvenc (DFS). Vse radijske naprave MikroTik morajo biti nameščene v skladu z navodili.
-Ta hitri vodnik serije "mANTBox 52 15s" zajema modele: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 :::
 
-*Ta hitri vodnik serije "mANTBox 52 15s" zajema modele:* RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
+Ta hitri vodnik serije "mANTBox 52 15s" zajema modele: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 
 *To je brezžična omrežna naprava. Ime modela izdelka najdete na nalepki (ID).*
 *Za popoln posodobitev uporabniškega priročnika obiščite stran z navodili na strani [[https://mt.lv/um-sl](https://mt.lv/um-sl)](https://mt.lv/um-sl). Ali pa skenirajte QR kodo s svojim mobilnim telefonom.*
-*Tehnične specifikacije, brošure in več informacij o izdelkih na [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Tehnične specifikacije, brošure in več informacij o izdelkih na [https://mikrotik.com/products](https://mikrotik.com/products)*
 *Najpomembnejše tehnične specifikacije za ta izdelek najdete na zadnji strani tega Hitrega vodnika.*
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [[https://mt.lv/help-sl](https://mt.lv/help-sl)](https://mt.lv/help-sl)*
 *Če potrebujete pomoč pri konfiguraciji, poiščite svetovalca [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
@@ -1173,17 +1217,18 @@ Glede na uporabljeno anteno morate nastaviti njeno ojačenje in nastavitev names
 
 **Prvi koraki:**
 
-- Odprite pokrov;
-- Priključite kabel Ethernet iz računalnika v vrata Ethernet;
-- Napravo priključite v vir napajanja;
-- Prenesite orodje za konfiguracijo WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
-- Privzeti IP: 192.168.88.1, uporabniško ime: *admin* in ni gesla ali uporabite zavihek Neighbors in se povežite prek naslova MAC;
-- Ko je povezava konfigurirana, tako da ima aktivno internetno povezavo https://mt.lv/configuration-sl;
-- Nadgradite programsko opremo RouterOS na najnovejšo različico https://mt.lv/upgrade-sl;
-- Ponovno se povežite in v meniju QuickSet izberite svojo državo in uporabite nastavitve ureditve države;
-- Nastavite ojačanje antene, odvisno od uporabljene antene;
-- Nastavite geslo za brezžično omrežje, geslo mora biti najmanj osem simbolov;
-- Nastavite geslo za usmerjevalnik v spodnjem polju na desni in ga ponovite, uporabljeno bo za naslednjo prijavo.
+- Odprite spodnji pokrov in priključite napravo na vir napajanja;
+- Povežite napravo s priloženim injektorjem PoE z ethernetnim kablom na koncu data+power;
+- Priključite podatkovni konec injektorja PoE na računalnik;
+- Priključite napajalnik na injektor PoE;
+- Konfigurirajte svojo napravo s spletnim brskalnikom prek *WebFig* ali orodja *WinBox* na [https://mt.lv/winbox](https://mt.lv/winbox); **na voljo je več metod konfiguracije za zagotovitev dostopnosti;**
+- Dostopite do *WebFig* tako, da odprete http://192.168.88.1, za *WinBox* pa prenesite orodje, pojdite na zavihek *Neighbors* in kliknite naslov MAC. Uporabniško ime je *"admin"* brez gesla (ali pri nekaterih modelih preverite uporabniško in brezžično geslo na nalepki);
+- Za ročno posodobitev naprave obiščite mikrotik.com, izberite svoj model in poiščite potrebne pakete v razdelku "Downloads";
+- Prenesene pakete naložite v meni *WebFig* ali *WinBox"Files"* in znova zaženite napravo;
+- Posodobitev programske opreme RouterOS na najnovejšo različico bo zagotovila najboljše delovanje, stabilnost in varnostne posodobitve;
+- V meniju *"Quick Set"* nastavite naslednje: Izberite svojo državo, da uporabite nastavitve državnih predpisov;
+- V levem polju nastavite geslo za brezžično omrežje;
+- V spodnjem polju nastavite geslo usmerjevalnika.
 
 **Varnostne informacije:**
 
@@ -1208,11 +1253,11 @@ Den här enheten måste uppgraderas till RouterOS v7.3.1 eller den senaste stabi
 Det är slutanvändarnas ansvar att följa lokala landsregler, inklusive drift inom lagliga frekvenskanaler, utgångseffekt, kablingskrav och DFS-krav (Dynamic Frequency Selection). Alla MikroTik-radioenheter måste installeras enligt instruktionerna.
 :::
 
-*Denna "mANTBox 52 15s" -serie snabbguide täcker modeller:* RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
+Denna "mANTBox 52 15s" -serie snabbguide täcker modeller:* RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 
 *Det här är trådlöst nätverksenhet. Du hittar produktmodellnamnet på etiketten (ID).*
 *Besök användarmanualsidan på [[https://mt.lv/um-sv](https://mt.lv/um-sv)](https://mt.lv/um-sv) för en fullständig uppdaterad användarmanual. Eller skanna QR-koden med din mobiltelefon.*
-*Tekniska specifikationer, broschyrer och mer information om produkter på [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Tekniska specifikationer, broschyrer och mer information om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)*
 *De viktigaste tekniska specifikationerna för denna produkt finns på den sista sidan i denna snabbguide.*
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [[https://mt.lv/help-sv](https://mt.lv/help-sv)](https://mt.lv/help-sv)*
 *Om du behöver hjälp med konfiguration, vänligen kontakta en konsult [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
@@ -1223,17 +1268,18 @@ Beroende på vilken antenn som används måste du ställa in dess förstärkning
 
 **Första stegen:**
 
-- Öppna locket;
-- Anslut Ethernet-kabeln från din dator till Ethernet-porten;
-- Anslut enheten till strömkällan;
-- Ladda ner WinBox konfigurationsverktyg [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
-- Standard IP: 192.168.88.1, användarnamn: *admin* och det finns inget lösenord, eller använd fliken Neighbors och anslut via MAC-adress;
-- När du är ansluten konfigurerar du enheten så att den har en aktiv internetanslutning https://mt.lv/configuration-sv;
-- Uppgradera RouterOS-programvaran till den senaste versionen https://mt.lv/upgrade-sv;
-- Anslut igen och välj ditt land i QuickSet menyn för att tillämpa landets regleringsinställningar;
-- Ställ in antennförstärkningen, beroende på vilken antenn som används;
-- Ställ in ditt lösenord för trådlöst nätverk, lösenordet måste vara minst åtta symboler;
-- Ställ in ditt routerlösenord i det nedre fältet till höger och upprepa det, det kommer att användas för att logga in nästa gång.
+- Öppna bottenluckan och anslut enheten till strömkällan;
+- Anslut enheten till den medföljande PoE-injektorn med en Ethernet-kabel till data+power -änden;
+- Anslut dataänden på PoE-injektorn till datorn;
+- Anslut strömadaptern till PoE-injektorn;
+- Konfigurera din enhet med en webbläsare via *WebFig* eller verktyget *WinBox* på [https://mt.lv/winbox](https://mt.lv/winbox); **flera konfigurationsmetoder är tillgängliga för att säkerställa tillgänglighet;**
+- Gå till *WebFig* genom att öppna http://192.168.88.1 och för *WinBox* ladda ner verktyget, navigera till fliken *Neighbors* och klicka på MAC-adressen. Användarnamnet är *"admin"* utan lösenord (eller, för vissa modeller, kontrollera användar- och trådlösa lösenord på klistermärket);
+- För manuell uppdatering av enheten, gå till mikrotik.com, välj din modell och hitta de nödvändiga paketen i avsnittet "Downloads";
+- Ladda ner nedladdade paket till menyn *WebFig* eller *WinBox"Files"* och starta om enheten;
+- Om du uppdaterar din RouterOS-programvara till den senaste versionen garanteras bästa prestanda, stabilitet och säkerhetsuppdateringar;
+- I *"Quick Set"* -menyn ställer du in följande: Välj ditt land, för att tillämpa inställningar för landsbestämmelser;
+- Ställ in lösenordet för ditt trådlösa nätverk i det vänstra fältet;
+- Ställ in ditt routerlösenord i det nedre fältet.
 
 **Säkerhetsinformation:**
 
@@ -1256,19 +1302,22 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 :::warning
 该设备需要升级到RouterOS v7.3.1或最新的稳定版本，以确保符合地方法规！
 最终用户有责任遵守当地国家/地区的法规，包括在合法频道内运行，输出功率，电缆要求和动态频率选择（DFS）要求。必须按照说明安装所有MikroTik无线电设备。
-此“ mANTBox 52 15s”系列快速指南介绍了以下型号：RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 :::
+
+此“ mANTBox 52 15s”系列快速指南介绍了以下型号：RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 
 *这是无线网络设备。* *您可以在包装箱标签（ID）上找到产品型号名称。*
 *请访问[[https://mt.lv/um-zh](https://mt.lv/um-zh)](https://mt.lv/um-zh) 上的用户手册页面，以获取最新的用户手册。 或使用手机扫描QR码。*
-*有关产品的技术规格，手册和更多信息， 请访问[[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*有关产品的技术规格，手册和更多信息， 请访问[https://mikrotik.com/products](https://mikrotik.com/products)*
 *该产品最重要的技术规格可在本快速指南的最后一页找到。*
 *可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [[https://mt.lv/help-zh](https://mt.lv/help-zh)](https://mt.lv/help-zh)*
 *如果您需要配置方面的帮助，请寻求顾问 [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
 ![](./img/image2020-2-5_9-49-44.badge-93.png)
 
-根據使用的天線，您必須設置其增益並將安裝設置設置為“Outdoor”。這是為了確保 EIRP 滿足地方當局設定的限制。這是在 Quickset、CPE 菜單中完成的。**第一步：**
+根據使用的天線，您必須設置其增益並將安裝設置設置為“Outdoor”。這是為了確保 EIRP 滿足地方當局設定的限制。這是在 Quickset、CPE 菜單中完成的。
+
+**第一步：**
 
 - 打开盖子；
 - 将以太网电缆从您的计算机连接到以太网端口；
@@ -1282,15 +1331,20 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 - 设置您的无线网络密码，密码必须至少包含八个符号；
 - 在右侧底部的字段中设置您的路由器密码，然后重复输入一次，该密码将在下一次登录时使用。
 
-**安全信息：**
+**第一步：**
 
-- 在使用任何MikroTik设备之前，请注意电路所涉及的危险，并熟悉防止事故的标准做法。 安装程序应熟悉网络结构，术语和概念。
-- 仅使用制造商认可的电源和附件，这些电源和附件可在该产品的原始包装中找到。
-- 根据这些安装说明，应由经过培训的合格人员来安装本设备。 安装程序负责确保设备的安装符合当地和国家的电气法规。 请勿尝试拆卸，修理或改装设备。
-- 该产品旨在安装 胜过 极点。 在开始安装之前， 请仔细阅读结构说明 。 未能使用 正确的硬件和配置或未遵循正确的程序将 导致 人员伤亡和系统损坏 。
-- 由于设备使用不当，我们不能保证不会发生任何事故或损坏。 请谨慎使用本产品，风险自负！
-- 如果设备发生故障，请断开电源。 最快的方法是从电源插座上拔下电源适配器。
-- 这是A类产品。 在家庭环境中，此产品可能会造成无线电干扰，在这种情况下，可能要求用户采取适当的措施！
+- 打开底盖，连接设备电源；
+- 用以太网线将设备连接到附带的 PoE 注入器的data+power端；
+- 将PoE供电器的数据端连接至电脑；
+- 将电源适配器连接至 PoE 供电器；
+- 使用网络浏览器通过 *WebFig* 或 *WinBox* 工具（[https://mt.lv/winbox](https://mt.lv/winbox) ）配置您的设备；**提供多种配置方法以确保可访问性；**
+- 通过打开http://192.168.88.1 访问 *WebFig*，对于 *WinBox*，下载该工具，导航到 *Neighbors* 选项卡，然后单击 MAC 地址。用户名是 *"admin"* ，没有密码（或者，对于某些型号，请检查贴纸上的用户和无线密码）；
+- 要手动更新设备，请访问 mikrotik.com，选择您的型号，并在"Downloads"部分找到所需的软件包；
+- 将下载的包上传到 WebFig 或 WinBox 的“Files”菜单并重启设备；
+- 将您的 RouterOS 软件更新到最新版本将确保最佳性能、稳定性和安全更新；
+- 在 *"Quick Set"* 菜单中进行以下设置： 选择您所在的国家/地区，以应用国家/地区法规设置；
+- 在左侧字段中设置您的无线网络密码；
+- 在底部字段中设置您的路由器密码。
 
 **射频辐射暴露：** 此MikroTik设备符合针对不受控制的环境所设定的FCC，IC和欧盟辐射暴露限制。 此MikroTik设备的安装和操作距离您的身体，职业用户或公众的距离不得超过25厘米。
 
@@ -1305,11 +1359,11 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 Конечные пользователи несут ответственность за соблюдение местных нормативов, в том числе за работу в пределах допустимых частотных каналов, выходной мощности, требований к кабельным системам и требований к динамическому выбору частоты (DFS). Все радиоустройства MikroTik должны быть установлены в соответствии с инструкциями.
 :::
 
-*Краткое руководство серии "mANTBox 52 15s" охватывает модели:* RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
+Краткое руководство серии "mANTBox 52 15s" охватывает модели:* RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 
 *Это беспроводное сетевое устройство. Вы можете найти название модели продукта на ярлыке кейса (ID).*
 *Пожалуйста, посетите страницу руководства пользователя на [[https://mt.lv/um-ru](https://mt.lv/um-ru)](https://mt.lv/um-ru), чтобы ознакомиться с полным актуальным руководством пользователя. Или отсканируйте QR-код с помощью мобильного телефона.*
-*Технические характеристики, брошюры и дополнительная информация о продуктах на [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Технические характеристики, брошюры и дополнительная информация о продуктах на [https://mikrotik.com/products](https://mikrotik.com/products)*
 *Наиболее важные технические характеристики этого продукта можно найти на последней странице этого Краткого руководства.*
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [[https://mt.lv/help-ru](https://mt.lv/help-ru)](https://mt.lv/help-ru)*
 *Если вам нужна помощь с настройкой, обратитесь к консультанту [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
@@ -1320,17 +1374,18 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 
 **Первые шаги:**
 
-- Откройте крышку;
-- Подключите кабель Ethernet от вашего компьютера к порту Ethernet;
-- Подключите устройство к источнику питания;
-- Загрузите средство настройки WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
-- IP-адрес по умолчанию: 192.168.88.1, имя пользователя: *admin* и пароль отсутствует, или используйте вкладку Neighbors и подключитесь через MAC-адрес;
-- После подключения настройте устройство, чтобы у него было активное подключение к Интернету https://mt.lv/configuration-ru;
-- Обновите программное обеспечение RouterOS до последней версии https://mt.lv/upgrade-ru;
-- Подключитесь снова и в меню QuickSet выберите свою страну, чтобы применить настройки регулирования страны;
-- Установите усиление антенны в зависимости от используемой антенны;
-- Установите пароль вашей беспроводной сети, пароль должен содержать не менее восьми символов;
-- Установите пароль маршрутизатора в нижнем поле справа и повторите его, он будет использоваться для входа в следующий раз.
+- Откройте нижнюю крышку и подключите устройство к источнику питания;
+- Подключите устройство к входящему в комплект PoE-инжектору с помощью кабеля Ethernet к концу data+power;
+- Подключите конец данных PoE-инжектора к компьютеру;
+- Подключите адаптер питания к PoE-инжектору;
+- Настройте свое устройство при помощи веб-браузера и *WebFig* или утилиты *WinBox*[https://mt.lv/winbox](https://mt.lv/winbox); **существует несколько методов настройки для обеспечения доступности;**
+- Откройте адрес в веб-браузере http://192.168.88.1, или, используя *WinBox* перейдите на вкладку *Neighbors* и нажмите на MAC-адрес. Имя пользователя - *"admin"* без пароля (или, для некоторых моделей, проверьте пароль пользователя и пароль беспроводной сети на наклейке);
+- Для ручного обновления устройства зайдите на mikrotik.com, выберите свою модель и найдите необходимые пакеты в разделе "Downloads";
+- Загрузите скачанные пакеты в *WebFig* или *WinBox"Files"* меню и перезагрузите устройство;
+- Обновление программного обеспечения RouterOS до последней версии обеспечит максимальную производительность, стабильность и обновления безопасности;
+- В меню *"Quick Set"* настройте следующее: Выберите свою страну, чтобы применить настройки регулирования страны;
+- Установите пароль беспроводной сети в левом поле;
+- Установите пароль маршрутизатора в нижнем поле.
 
 **Информация по технике безопасности:**
 
@@ -1407,17 +1462,18 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 
 **Примечание**: Для некоторых моделей проверьте пользовательские и беспроводные пароли на наклейке.
 
-## UA - Yкраїнська. Короткий посібник
+## UA - Українська. Короткий посібник
 
 :::warning
 Цей пристрій потрібно оновити до RouterOS v7.3.1 або останньої стабільної версії, щоб забезпечити відповідність місцевим нормам влади!
 Кінцеві користувачі несуть відповідальність за дотримання місцевих норм, включаючи роботу в межах законних частотних каналів, вихідну потужність, вимоги до кабелів та вимоги щодо вибору динамічної частоти (DFS). Всі радіопристрої MikroTik повинні бути встановлені відповідно до інструкцій.
-Цей короткий посібник серії "mANTBox 52 15s" охоплює моделі: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 :::
+
+Цей короткий посібник серії "mANTBox 52 15s" охоплює моделі: RBD22UGS-5HPacD2HnD-15S (mANTBox 52 15s).
 
 *Це пристрій бездротової мережі. Ви можете знайти назву моделі продукту на етикетці корпусу (ID).*
 *Будь ласка, відвідайте сторінку посібника користувача на [[https://mt.lv/um-ua](https://mt.lv/um-ua)](https://mt.lv/um-ua) для повної оновленої посібника користувача. Або скануйте QR-код за допомогою мобільного телефону.*
-*Технічні характеристики, брошури та додаткова інформація про продукцію на [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products)*
+*Технічні характеристики, брошури та додаткова інформація про продукцію на [https://mikrotik.com/products](https://mikrotik.com/products)*
 *Найважливіші технічні характеристики цього виробу можна знайти на останній сторінці цього короткого посібника.*
 *Посібник з налаштування програмного забезпечення на вашій мові з додатковою інформацією можна знайти за посиланням [[https://mt.lv/help](https://mt.lv/help)](https://mt.lv/help)*
 *Якщо вам потрібна допомога з налаштуванням, зверніться до консультанта [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
@@ -1428,17 +1484,18 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 
 **Перші кроки:**
 
-- Відкрийте кришку;
-- Підключіть кабель Ethernet від комп'ютера до порту Ethernet;
-- Підключіть пристрій до джерела живлення;
-- Завантажте інструмент налаштування WinBox [[[https://mt.lv/winbox](https://mt.lv/winbox)](https://mt.lv/winbox)](https://mt.lv/winbox);
-- IP за замовчуванням: 192.168.88.1, ім'я користувача: *admin* і немає пароля, або скористайтеся вкладкою " Neighbors" та підключіться через MAC-адресу;
-- Після підключення налаштуйте пристрій, щоб він мав активне підключення до Інтернету https://mt.lv/configuration-ua;
-- Оновіть програмне забезпечення RouterOS до останньої версії https://mt.lv/upgrade-ua;
-- Знову підключіться та в меню QuickSet виберіть вашу країну, щоб застосувати налаштування регулювання країни;
-- Встановіть коефіцієнт посилення антени в залежності від використовуваної антени;
-- Встановіть пароль бездротової мережі, пароль повинен бути не менше восьми символів;
-- Встановіть свій пароль маршрутизатора в нижньому полі праворуч і повторіть його, він буде використаний для входу в наступний раз.
+- Відкрийте нижню кришку і підключіть пристрій до джерела живлення;
+- Під’єднайте пристрій до PoE-інжектора, що входить до комплекту, за допомогою кабелю Ethernet до кінця передачі даних+живлення *"data+power"*;
+- Підключіть кінець даних PoE-інжектора до комп’ютера;
+- Підключіть адаптер живлення до PoE-інжектора;
+- Налаштуйте свій пристрій за допомогою веб-браузера через *WebFig,* або інструменту *WinBox* [https://mt.lv/winbox](https://mt.lv/winbox); **існує декілька методів налаштування для забезпечення доступності;**
+- Відкритйе адресу http://192.168.88.1 у *WebFig,* або перейдіть на вкладку *Neighbors* у *WinBox*, і натисніть на MAC-адресу. Ім’я користувача *"admin"* без пароля (або, для деяких моделей, перевірте пароль користувача та пароль бездротового зв’язку на наклейці);
+- Щоб оновити пристрій вручну, відвідайте сторінку продуктів за адресою mikrotik.com, виберіть свою модель і знайдіть потрібні пакети в розділі "Downloads";
+- Завантажте пакети в меню *"Files"* *WebFig* або *WinBox та* перезавантажте пристрій;
+- Оновивши програмне забезпечення RouterOS до останньої версії, ви зможете забезпечити оптимальну продуктивність, стабільність і оновлення безпеки;
+- В меню *"Quick Set"* налаштуйте наступне: Виберіть свою країну, щоб застосувати налаштування, регулювані у вашій країні;
+- Налаштуйте пароль бездротової мережі в лівому полі;
+- У нижньому полі встановіть пароль маршрутизатора.
 
 **Інформація про безпеку:**
 
@@ -1534,32 +1591,33 @@ The same type of antenna and lower antenna gain than those listed above may also
 
 ## CE Declaration of Conformity
 
-| *BG* | С настоящото Mikrotīkls SIA декларира, че този тип радиосъоръжение RBD22UGS-5HPacD2HnD-15S е в съответствие с Директива 2014/53/ЕС. Цялостният текст на ЕС декларацията за съответствие може да се намери на следния интернет адрес: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
+|  |  |
 | --- | --- |
-| CS | Tímto Mikrotīkls SIA prohlašuje, že typ rádiového zařízení RBD22UGS-5HPacD2HnD-15S je v souladu se směrnicí 2014/53/EU. Úplné znění EU prohlášení o shodě je k dispozici na této internetové adrese: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| DA | Hermed erklærer Mikrotīkls SIA, at radioudstyrstypen RBD22UGS-5HPacD2HnD-15S er i overensstemmelse med direktiv 2014/53/EU. EU-overensstemmelseserklæringens fulde tekst kan findes på følgende internetadresse: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| DE | Hiermit erklärt Mikrotīkls SIA, dass der Funkanlagentyp RBD22UGS-5HPacD2HnD-15S der Richtlinie 2014/53/EU entspricht. Der vollständige Text der EU-Konformitätserklärung ist unter der folgenden Internetadresse verfügbar: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| EL | Με την παρούσα ο/η Mikrotīkls SIA, δηλώνει ότι ο ραδιοεξοπλισμός RBD22UGS-5HPacD2HnD-15S πληροί την οδηγία 2014/53/ΕΕ. Το πλήρες κείμενο της δήλωσης συμμόρφωσης ΕΕ διατίθεται στην ακόλουθη ιστοσελίδα στο διαδίκτυο: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| EN | Hereby, Mikrotīkls SIA declares that the radio equipment type RBD22UGS-5HPacD2HnD-15S is in compliance with Directive 2014/53/EU. The full text of the EU declaration of conformity is available at the following internet address: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| ES | Por la presente, Mikrotīkls SIA declara que el tipo de equipo radioeléctrico RBD22UGS-5HPacD2HnD-15S es conforme con la Directiva 2014/53/UE. El texto completo de la declaración UE de conformidad está disponible en la dirección Internet siguiente: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| ET | Käesolevaga deklareerib Mikrotīkls SIA, et käesolev raadioseadme tüüp RBD22UGS-5HPacD2HnD-15S vastab direktiivi 2014/53/EL nõuetele. ELi vastavusdeklaratsiooni täielik tekst on kättesaadav järgmisel internetiaadressil: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| FI | Mikrotīkls SIA vakuuttaa, että radiolaitetyyppi RBD22UGS-5HPacD2HnD-15S on direktiivin 2014/53/EU mukainen. EU-vaatimustenmukaisuusvakuutuksen täysimittainen teksti on saatavilla seuraavassa internetosoitteessa: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| FR | Le soussigné, Mikrotīkls SIA, déclare que l'équipement radioélectrique du type RBD22UGS-5HPacD2HnD-15S est conforme à la directive 2014/53/UE. Le texte complet de la déclaration UE de conformité est disponible à l'adresse internet suivante: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| HR | Mikrotīkls SIA ovime izjavljuje da je radijska oprema tipa RBD22UGS-5HPacD2HnD-15S u skladu s Direktivom 2014/53/EU. Cjeloviti tekst EU izjave o sukladnosti dostupan je na sljedećoj internetskoj adresi: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| HU | Mikrotīkls SIA igazolja, hogy a RBD22UGS-5HPacD2HnD-15S típusú rádióberendezés megfelel a 2014/53/EU irányelvnek. Az EU-megfelelőségi nyilatkozat teljes szövege elérhető a következő internetes címen: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| IT | Il fabbricante, Mikrotīkls SIA, dichiara che il tipo di apparecchiatura radio RBD22UGS-5HPacD2HnD-15S è conforme alla direttiva 2014/53/UE. Il testo completo della dichiarazione di conformità UE è disponibile al seguente indirizzo Internet: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| IS | Hér með lýsir Mikrotīkls SIA því yfir að RBD22UGS-5HPacD2HnD-15S er í samræmi við grunnkröfur og aðrar kröfur, sem gerðar eru í tilskipun 2014/53/EU. Fullur texti ESB samræmisyfirlýsingar er að finna á eftirfarandi veffangi: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| LT | Aš, Mikrotīkls SIA, patvirtinu, kad radijo įrenginių tipas RBD22UGS-5HPacD2HnD-15S atitinka Direktyvą 2014/53/ES. Visas ES atitikties deklaracijos tekstas prieinamas šiuo interneto adresu: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| LV | Ar šo Mikrotīkls SIA deklarē, ka radioiekārta RBD22UGS-5HPacD2HnD-15S atbilst Direktīvai 2014/53/ES. Pilns ES atbilstības deklarācijas teksts ir pieejams šādā interneta vietnē: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| MT | B'dan, Mikrotīkls SIA, niddikjara li dan it-tip ta' tagħmir tar-radju RBD22UGS-5HPacD2HnD-15S huwa konformi mad-Direttiva 2014/53/UE. It-test kollu tad-dikjarazzjoni ta' konformità tal-UE huwa disponibbli f'dan l-indirizz tal-Internet li ġej: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| NL | Hierbij verklaar ik, Mikrotīkls SIA, dat het type radioapparatuur RBD22UGS-5HPacD2HnD-15S conform is met Richtlijn 2014/53/EU. De volledige tekst van de EU-conformiteitsverklaring kan worden geraadpleegd op het volgende internetadres: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| NO | Mikrotīkls SIA erklærer herved at utstyret RBD22UGS-5HPacD2HnD-15S er i samsvar med de grunnleggende krav og øvrige relevante krav i direktiv 2014/53/EU. Den fulle teksten til EU-samsvarserklæringen er tilgjengelig på følgende internettadresse: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| PL | Mikrotīkls SIA niniejszym oświadcza, że typ urządzenia radiowego RBD22UGS-5HPacD2HnD-15S jest zgodny z dyrektywą 2014/53/UE. Pełny tekst deklaracji zgodności UE jest dostępny pod następującym adresem internetowym: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| PT | O(a) abaixo assinado(a) Mikrotīkls SIA declara que o presente tipo de equipamento de rádio RBD22UGS-5HPacD2HnD-15S está em conformidade com a Diretiva 2014/53/UE. O texto integral da declaração de conformidade está disponível no seguinte endereço de Internet: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| RO | Prin prezenta, Mikrotīkls SIA declară că tipul de echipamente radio RBD22UGS-5HPacD2HnD-15S este în conformitate cu Directiva 2014/53/UE. Textul integral al declarației UE de conformitate este disponibil la următoarea adresă internet: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| SK | Mikrotīkls SIA týmto vyhlasuje, že rádiové zariadenie typu RBD22UGS-5HPacD2HnD-15S je v súlade so smernicou 2014/53/EÚ. Úplné EÚ vyhlásenie o zhode je k dispozícii na tejto internetovej adrese: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| SL | Mikrotīkls SIA potrjuje, da je tip radijske opreme RBD22UGS-5HPacD2HnD-15S skladen z Direktivo 2014/53/EU. Celotno besedilo izjave EU o skladnosti je na voljo na naslednjem spletnem naslovu: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
-| SV | Härmed försäkrar Mikrotīkls SIA att denna typ av radioutrustning RBD22UGS-5HPacD2HnD-15S överensstämmer med direktiv 2014/53/EU. Den fullständiga texten till EU-försäkran om överensstämmelse finns på följande webbadress: [[https://mikrotik.com/products](https://mikrotik.com/products)](https://mikrotik.com/products) |
+| BG | С настоящото Mikrotīkls SIA декларира, че този тип радиосъоръжение RBD22UGS-5HPacD2HnD-15S е в съответствие с Директива 2014/53/ЕС. Цялостният текст на ЕС декларацията за съответствие може да се намери на следния интернет адрес: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| CS | Tímto Mikrotīkls SIA prohlašuje, že typ rádiového zařízení RBD22UGS-5HPacD2HnD-15S je v souladu se směrnicí 2014/53/EU. Úplné znění EU prohlášení o shodě je k dispozici na této internetové adrese: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| DA | Hermed erklærer Mikrotīkls SIA, at radioudstyrstypen RBD22UGS-5HPacD2HnD-15S er i overensstemmelse med direktiv 2014/53/EU. EU-overensstemmelseserklæringens fulde tekst kan findes på følgende internetadresse: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| DE | Hiermit erklärt Mikrotīkls SIA, dass der Funkanlagentyp RBD22UGS-5HPacD2HnD-15S der Richtlinie 2014/53/EU entspricht. Der vollständige Text der EU-Konformitätserklärung ist unter der folgenden Internetadresse verfügbar: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| EL | Με την παρούσα ο/η Mikrotīkls SIA, δηλώνει ότι ο ραδιοεξοπλισμός RBD22UGS-5HPacD2HnD-15S πληροί την οδηγία 2014/53/ΕΕ. Το πλήρες κείμενο της δήλωσης συμμόρφωσης ΕΕ διατίθεται στην ακόλουθη ιστοσελίδα στο διαδίκτυο: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| EN | Hereby, Mikrotīkls SIA declares that the radio equipment type RBD22UGS-5HPacD2HnD-15S is in compliance with Directive 2014/53/EU. The full text of the EU declaration of conformity is available at the following internet address: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| ES | Por la presente, Mikrotīkls SIA declara que el tipo de equipo radioeléctrico RBD22UGS-5HPacD2HnD-15S es conforme con la Directiva 2014/53/UE. El texto completo de la declaración UE de conformidad está disponible en la dirección Internet siguiente: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| ET | Käesolevaga deklareerib Mikrotīkls SIA, et käesolev raadioseadme tüüp RBD22UGS-5HPacD2HnD-15S vastab direktiivi 2014/53/EL nõuetele. ELi vastavusdeklaratsiooni täielik tekst on kättesaadav järgmisel internetiaadressil: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| FI | Mikrotīkls SIA vakuuttaa, että radiolaitetyyppi RBD22UGS-5HPacD2HnD-15S on direktiivin 2014/53/EU mukainen. EU-vaatimustenmukaisuusvakuutuksen täysimittainen teksti on saatavilla seuraavassa internetosoitteessa: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| FR | Le soussigné, Mikrotīkls SIA, déclare que l'équipement radioélectrique du type RBD22UGS-5HPacD2HnD-15S est conforme à la directive 2014/53/UE. Le texte complet de la déclaration UE de conformité est disponible à l'adresse internet suivante: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| HR | Mikrotīkls SIA ovime izjavljuje da je radijska oprema tipa RBD22UGS-5HPacD2HnD-15S u skladu s Direktivom 2014/53/EU. Cjeloviti tekst EU izjave o sukladnosti dostupan je na sljedećoj internetskoj adresi: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| HU | Mikrotīkls SIA igazolja, hogy a RBD22UGS-5HPacD2HnD-15S típusú rádióberendezés megfelel a 2014/53/EU irányelvnek. Az EU-megfelelőségi nyilatkozat teljes szövege elérhető a következő internetes címen: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| IT | Il fabbricante, Mikrotīkls SIA, dichiara che il tipo di apparecchiatura radio RBD22UGS-5HPacD2HnD-15S è conforme alla direttiva 2014/53/UE. Il testo completo della dichiarazione di conformità UE è disponibile al seguente indirizzo Internet: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| IS | Hér með lýsir Mikrotīkls SIA því yfir að RBD22UGS-5HPacD2HnD-15S er í samræmi við grunnkröfur og aðrar kröfur, sem gerðar eru í tilskipun 2014/53/EU. Fullur texti ESB samræmisyfirlýsingar er að finna á eftirfarandi veffangi: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| LT | Aš, Mikrotīkls SIA, patvirtinu, kad radijo įrenginių tipas RBD22UGS-5HPacD2HnD-15S atitinka Direktyvą 2014/53/ES. Visas ES atitikties deklaracijos tekstas prieinamas šiuo interneto adresu: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| LV | Ar šo Mikrotīkls SIA deklarē, ka radioiekārta RBD22UGS-5HPacD2HnD-15S atbilst Direktīvai 2014/53/ES. Pilns ES atbilstības deklarācijas teksts ir pieejams šādā interneta vietnē: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| MT | B'dan, Mikrotīkls SIA, niddikjara li dan it-tip ta' tagħmir tar-radju RBD22UGS-5HPacD2HnD-15S huwa konformi mad-Direttiva 2014/53/UE. It-test kollu tad-dikjarazzjoni ta' konformità tal-UE huwa disponibbli f'dan l-indirizz tal-Internet li ġej: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| NL | Hierbij verklaar ik, Mikrotīkls SIA, dat het type radioapparatuur RBD22UGS-5HPacD2HnD-15S conform is met Richtlijn 2014/53/EU. De volledige tekst van de EU-conformiteitsverklaring kan worden geraadpleegd op het volgende internetadres: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| NO | Mikrotīkls SIA erklærer herved at utstyret RBD22UGS-5HPacD2HnD-15S er i samsvar med de grunnleggende krav og øvrige relevante krav i direktiv 2014/53/EU. Den fulle teksten til EU-samsvarserklæringen er tilgjengelig på følgende internettadresse: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| PL | Mikrotīkls SIA niniejszym oświadcza, że typ urządzenia radiowego RBD22UGS-5HPacD2HnD-15S jest zgodny z dyrektywą 2014/53/UE. Pełny tekst deklaracji zgodności UE jest dostępny pod następującym adresem internetowym: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| PT | O(a) abaixo assinado(a) Mikrotīkls SIA declara que o presente tipo de equipamento de rádio RBD22UGS-5HPacD2HnD-15S está em conformidade com a Diretiva 2014/53/UE. O texto integral da declaração de conformidade está disponível no seguinte endereço de Internet: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| RO | Prin prezenta, Mikrotīkls SIA declară că tipul de echipamente radio RBD22UGS-5HPacD2HnD-15S este în conformitate cu Directiva 2014/53/UE. Textul integral al declarației UE de conformitate este disponibil la următoarea adresă internet: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| SK | Mikrotīkls SIA týmto vyhlasuje, že rádiové zariadenie typu RBD22UGS-5HPacD2HnD-15S je v súlade so smernicou 2014/53/EÚ. Úplné EÚ vyhlásenie o zhode je k dispozícii na tejto internetovej adrese: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| SL | Mikrotīkls SIA potrjuje, da je tip radijske opreme RBD22UGS-5HPacD2HnD-15S skladen z Direktivo 2014/53/EU. Celotno besedilo izjave EU o skladnosti je na voljo na naslednjem spletnem naslovu: [https://mikrotik.com/products](https://mikrotik.com/products) |
+| SV | Härmed försäkrar Mikrotīkls SIA att denna typ av radioutrustning RBD22UGS-5HPacD2HnD-15S överensstämmer med direktiv 2014/53/EU. Den fullständiga texten till EU-försäkran om överensstämmelse finns på följande webbadress: [https://mikrotik.com/products](https://mikrotik.com/products) |
 
 ## WLAN
 
@@ -1580,11 +1638,13 @@ The same type of antenna and lower antenna gain than those listed above may also
     5470-5725 MHz / 27 dBm
   
 
+:::warning
 This MikroTik device meets Maximum WLAN and LTE transmit power limits per ETSI regulations. For more detailed information see Declaration of Conformity above / Dieses MikroTik-Gerät erfüllt die maximalen WLAN- und LTE-Sendeleistung Grenzwerte gemäß ETSI-Bestimmungen. Weitere Informationen finden Sie oben unter Konformitätserklärung / Cet appareil MikroTik respecte les limites maximales de puissance de transmission WLAN et LTE conformément aux réglementations ETSI. Pour plus d'informations, voir la déclaration de conformité ci-dessus / Questo dispositivo MikroTik è conforme ai limiti massimi di potenza di trasmissione WLAN e LTE in conformità con le normative ETSI. Per ulteriori informazioni, consultare la dichiarazione di conformità sopra / Este dispositivo MikroTik cumple con los límites máximos de potencia de transmisión WLAN y LTE de acuerdo con las regulaciones ETSI. Para obtener más información, consulte la declaración de conformidad anterior / Это устройство MikroTik соответствует максимальным пределам мощности передачи WLAN и LTE в соответствии с правилами ETSI. Для получения дополнительной информации см. Декларацию соответствия выше.
 
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.
 
 ![](./img/picto-20.png)
+:::
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:
 

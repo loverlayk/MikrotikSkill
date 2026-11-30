@@ -28,7 +28,7 @@ On the router that runs the server:
          allowed-addresses6:
   ```
 
-- [Device mode](../system-information-and-utilities/device-mode) allows the bandwidth test, on the server and on the client: `/system/device-mode/print` shows `bandwidth-test: yes`. Most routers delivered with RouterOS 7.17 or later come in the `home` or `basic` mode, which turn it off (CCR and 1100 series routers come in `advanced`). Turning it on needs physical access to the router, so check it before you install a router at a remote site.
+- [Device mode](../system-information-and-utilities/device-mode) allows the bandwidth test, on the server and on the client: `/system/device-mode/print` shows `bandwidth-test: yes`. Most routers that come with a factory device mode use the `home` or `basic` mode, which turn it off (CCR and 1100 series routers come in `advanced`). Turning it on needs physical access to the router, so check it before you install a router at a remote site.
 - A user on the server for the client to log in with, in a group with both the `test` and the `winbox` policy; the server checks both. The default `read` and `full` groups have both, so an existing administrator works too. A group with only these two policies is enough:
 
   ```ros

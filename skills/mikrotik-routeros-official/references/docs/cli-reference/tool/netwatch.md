@@ -26,7 +26,7 @@ Type of the probe (default value: **"simple"**) :
 - dns - do a specified DNS query for the domain name
 </ArgTableRow>
 <ArgTableRow arg="src-address" typ="address (flags=46)" unset="1">Source IP address which the Netwatch will try to use in order to reach the host. If the address is not configured on the router or was lost, then the host will be considered as "down". See [address flags](../../cli-reference/#address-flags)</ArgTableRow>
-<ArgTableRow arg="interval" typ="time" unset="1">The time interval between probe tests. (default value: **10s**, except `simple` probes: **60s**)</ArgTableRow>
+<ArgTableRow arg="interval" typ="time" unset="1">The time interval between probe tests. (default value: **10s**)</ArgTableRow>
 <ArgTableRow arg="timeout" typ="time" unset="1">Max time limit to wait for a response. (default value: **3s**)</ArgTableRow>
 <ArgTableRow arg="start-delay" typ="time" unset="1">Time to wait before starting the probe. (default value: **3s**) (on add, enable, or system startup in cases when "startup-delay" value is smaller then "start-delay" value)</ArgTableRow>
 <ArgTableRow arg="startup-delay" typ="time" unset="1">Time to wait until starting the Netwatch probe after system startup. (default value: **5m**)</ArgTableRow>

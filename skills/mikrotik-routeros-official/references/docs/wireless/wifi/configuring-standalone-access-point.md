@@ -33,7 +33,7 @@ With that in mind, it is not always possible to cover the required range with a 
 :::warning
 **This guide is meant for** a "basic" or a so-called **"standalone" AP setup**. You can use it, if you have a 3rd-party vendor Wi-Fi router (non-MikroTik), if you have a legacy Wi-Fi 5 (AC) MikroTik router, or if your previous setup did not have any Wi-Fi APs at all.
 
-**For setups that consist of `wifi-qcom` package/driver APs, use [CAPSMAN management](./capsman.md)**, as it enables 802.11 r/k/v roaming standards, which smooth the client's transition.
+**For setups that consist of `wifi-qcom` package/driver APs, use [CAPSMAN management](./capsman/)**, as it enables 802.11 r/k/v roaming standards, which smooth the client's transition.
 :::
 
 :::note

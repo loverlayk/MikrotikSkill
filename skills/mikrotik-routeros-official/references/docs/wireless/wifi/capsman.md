@@ -1,398 +1,193 @@
 # WiFi CAPsMAN
 
-> WiFi CAPsMAN (Controlled Access Point system Manager) for the wifi-qcom / wifi-qcom-ac packages centralizes management of multiple WiFi access points. Covers CAP discovery, radio provisioning, datapath/forwarding...
+> WiFi CAPsMAN manages the access points (CAPs) of the wifi-qcom and wifi-qcom-ac packages from one router: how a CAP finds CAPsMAN and which ports it uses, how provisioning rules give each radio its configuration,...
 
 # WiFi CAPsMAN
 
-:::info
-This section describes the operation of the CAPsMAN feature in the wifi-qcom and wifi-qcom-ac packages. For devices with the older "wireless" package, see [the respective manual here](../abgn/capsman/index.md). Here and further below, when talking about "WiFi", we mean the new WiFi menu, not the technology.
-:::
+**Package:** `wifi-qcom`, `wifi-qcom-ac`
 
-Controlled Access Point system Manager (CAPsMAN) allows applying wireless settings to multiple MikroTik WiFi AP devices from a central configuration interface, i.e. allows the centralization of wireless network management. When using CAPsMAN, the network will consist of a number of 'Controlled Access Points' (CAP) that provide wireless connectivity and a 'system Manager' (CAPsMAN) that manages the configuration of the APs, and it also takes care of client authentication.
+CAPsMAN (Controlled Access Point system Manager) manages many access points from one router. The access points are CAPs (controlled access points): they connect to CAPsMAN, get their Wi-Fi settings from it, and serve the clients. The settings are kept on the CAPsMAN router only, so a change there reaches all access points.
 
-Requirements:
+This page covers CAPsMAN in the WiFi menu, for access points with the `wifi-qcom` and `wifi-qcom-ac` packages. Access points with the older `wireless` package use a different CAPsMAN: see [CAPsMAN for the wireless package](../../abgn/capsman/). A WiFi CAP connects only to WiFi CAPsMAN, and a `wireless` CAP only to the CAPsMAN of the `wireless` package.
 
-- Any RouterOS device, that supports the WiFi package, can be a controlled wireless access point (CAP) as long as it has at least a Level 4 RouterOS license.
-- WiFi CAPsMAN server can be installed on any RouterOS device that supports the WiFi package, even if the device itself does not have a wireless interface.
-- Unlimited CAPs (access points) are supported by CAPsMAN.
+To set up a network step by step, start with [Wi-Fi for an office with CAPsMAN](./office-network).
 
-:::info
-WiFi CAPsMAN can only control WiFi interfaces, and WiFi CAPs can join only WiFi CAPsMAN. Similarly, regular CAPsMAN only supports non-WiFi caps.
+## What runs where
 
-The CAPs don't send traffic usage information to CAPsMAN.
-:::
+| | CAPsMAN router | CAP (access point) |
+| :-- | :-- | :-- |
+| Service | `/interface/wifi/capsman` with `enabled=yes` | `/interface/wifi/cap` with `enabled=yes` |
+| Wi-Fi settings | Configuration, channel, security and datapath profiles; provisioning rules | Each radio has `configuration.manager=capsman` and gets its settings from CAPsMAN; the CAP keeps its bridge, its datapath and, for `wifi-qcom-ac`, its VLAN settings |
+| Wi-Fi interfaces | One interface for each radio and SSID of every CAP, in `/interface/wifi` | Its own radios, set by CAPsMAN |
+| Client traffic | Only when the CAPs send it to CAPsMAN | Forwarded by the CAP itself, unless sent to CAPsMAN |
 
-### CAPsMAN Discovery by CAP
+The CAPsMAN router does not need a Wi-Fi radio of its own. The CAP settings for `wifi-qcom` access points also apply to access points with the `wifi-mediatek` package. To put a CAP's radios under CAPsMAN, set `configuration.manager` on the CAP itself, in `/interface/wifi`; do not send it from CAPsMAN in a provisioning rule or a configuration profile. The CAP mode of an access point (`/system/reset-configuration caps-mode=yes`) sets it on all radios.
 
-CAP discovers CAPsMAN address/hostname via:
+### Set up a CAP by hand
 
-- Layer 2 discovery.
-- DHCP option 138 (CAPsMAN address).
-- DHCP option 15 (custom domain): `resolves _capsman._tcp.<domain>.`
-- Default MikroTik 'lan' domain: `resolves _capsman._tcp.lan.`
-
-### Radio Provisioning
-
-Once configuration templates have been created, you can select which devices should be provisioned with each of the templates. Of course, in simple setups it is enough to have only one provisioning rule, but if you wish to send one configuration to 2.4GHz interfaces and a different one to 5GHz interfaces, you can create two provisioning rules and define which template is sent where, using the `supported-bands` parameter.
-
-CAPsMAN distinguishes between actual wireless interfaces (radios) based on their built-in MAC address (radio-mac). This implies that it is impossible to manage two radios with the same MAC address on one CAPsMAN. Radios currently managed by CAPsMAN (provided by connected CAPs) are listed in `/interface/wifi/radio` menu. This list will also include the built-in wifi interfaces that are present on CAPsMAN itself if there are any:
+On an access point that is not in CAP mode, start without its default configuration, which has its own LAN, addresses and firewall (`/system/reset-configuration no-defaults=yes`), and create a bridge `bridgeLocal` with its Ethernet ports. Then create the datapath for the bridge, hand the radios to CAPsMAN, and turn on the CAP service. Here the bridge is `bridgeLocal` and CAPsMAN is at `192.168.99.1`:
 
 ```ros
-[admin@c52i] > /interface/wifi/radio/print 
-Flags: L - LOCAL
-Columns: CAP, RADIO-MAC, INTERFACE
-#   CAP                  RADIO-MAC          INTERFACE 
-0 L                      18:FD:74:AF:F4:28  wifi1     
-1 L                      18:FD:74:AF:F4:29  wifi2     
-2   hapAX3@192.168.88.30  48:A9:8A:0B:F7:4B  cap1
-```
-
-When CAP connects, CAPsMAN at first tries to bind each CAP radio to CAPsMAN master interface based on radio-mac. If an appropriate interface is found, the radio gets set up using master interface configuration and configuration of slave interfaces that refer to a particular master interface. At this moment interfaces (both master and slaves) are considered bound to radio and radio is considered provisioned. This happens only if there were matching static entries already present under `/interface/wifi` , typically if the entry was made previously either manually, or with provisioning rules that contain action "create-enabled" or "create-disabled".
-
-If no matching master interface for radio is found, CAPsMAN executes 'provisioning rules', which are defined under `/interface/wifi/provisioning/`. Provisioning rules is an ordered list of rules that contain settings that specify which radio to match and settings that determine what action to take if a radio matches.
-
-When CAP joins CAPsMAN, and there is no matching interface for it present under`/interface/wifi` , provisioning rules will automatically be checked, once a match is found, the CAP's wireless interface will appear under `/interface/wifi`. Such an interface is "provisioned", provisioned in this context means that there is a wifi interface present for the radio, and it has a configuration profile assigned to it.
-
-There is also an option to manually provision interfaces, which will make CAPsMAN start evaluating provisioning rules against the specific interface, and a new interface will be created upon match. If there was already an entry present for the radio under `/interface/wifi/`, that entry will be deleted and re-created. Manual provisioning re-creates the interface and is **generally not needed**, since provisioning rules are evaluated automatically, and if you change the configuration profile associated with the provisioning rule, the changes will be applied to all wifi interfaces that use that configuration. If you manually provision interfaces, the interface ID or name can change, resulting in broken references to other objects, for example, bridge ports.
-
-Manual provision can be done under `/interface/wifi/capsman/remote-cap/provision` to provision all radios associated with specific CAPs, it can also be done under `/interface/wifi/radio/provision`, to provision specific radios.
-
-CAPsMAN cannot manage it's own wifi interfaces using `configuration.manager=capsman`, it is enough to just set the same configuration profile on local interfaces manually as you would with provisioning rules, and the end result will be the same as if they were CAPs. That being said, it is also possible to provision local interfaces via `/interface/wifi/radio` menu, it should be noted that to regain control of local interfaces after provisioning, you will need to disable the matching provisioning rules and press "provision" again, which will return local interfaces to an unconfigured state.
-
-:::info
-Provision must be done only initially, and is done automatically upon CAP joining if there are matching provisioning rules that are enabled.  
-If you adjust any configuration profile that is linked to the provisioned interface, all changes will be "pushed" as soon as you apply changes to the profile, with no need to re-create the already existing interface.  
-Provisioning itself is not for sending configuration, it is for essentially creating a new interface. In most cases, there is no reason to perform manual provisioning once you already have CAP interfaces running.
-:::
-
-### CAPSMAN Datapath
-
-Datapath settings control data forwarding related aspects. On CAPsMAN datapath settings are configured in the datapath profile menu **/interface/wifi/datapath/** or directly in a configuration profile or interface menu as settings with **datapath.** prefix.
-
-There are 2 major forwarding/traffic-processing modes:
-
-- local forwarding mode (`traffic-processing=on-cap`), where CAP is locally forwarding data to and from wireless interface;
-- CAPsMAN forwarding mode (`traffic-processing=on-capsman`), where CAP sends to CAPsMAN all data received over wireless and only sends out the wireless data received from CAPsMAN.
-
-:::info
-CAPsMAN forwarding is only possible starting with **7.21beta2** version. **On older versions, only CAP forwarding is supported.**
-
-CAPsMAN forwarding is not supported by **wifi-qcom-ac** devices (wifi-qcom-ac drivers only **support** **local forwarding**).
-:::
-
-:::note
-MLO does not support CAPsMAN forwarding (`traffic-processing=on-capsman`) at this time.
-:::
-
-### CAPsMAN - CAP simple configuration example
-
-CAPsMAN in WiFi uses the same menu as a regular WiFi interface, meaning when you pass configuration to CAPs, you have to use the same configuration, security, channel configuration, etc. as you would for regular WiFi interfaces.
-
-:::info
-You can configure sub-configuration menus, directly under `/interface/wifi/configuration` or reference previously created profiles in the main configuration profile
-:::
-
-#### CAPsMAN
-
-```ros
-#create a security profile
-/interface/wifi/security
-add authentication-types=wpa3-psk name=sec1 passphrase=HaveAg00dDay
-
-#create configuration profiles to use for provisioning
-/interface/wifi/configuration
-add country=Latvia name=5ghz security=sec1 ssid=CAPsMAN_5
-add name=2ghz security=sec1 ssid=CAPsMAN2
-add country=Latvia name=5ghz_v security=sec1 ssid=CAPsMAN5_v
-
-#configure provisioning rules, configure band matching as needed
-/interface/wifi/provisioning
-add action=create-dynamic-enabled master-configuration=5ghz slave-configurations=5ghz_v supported-bands=\
-    5ghz-n
-add action=create-dynamic-enabled master-configuration=2ghz supported-bands=2ghz-n
-
-#enable CAPsMAN service
-/interface/wifi/capsman
-set ca-certificate=auto enabled=yes
-```
-
-If you want to utilize MLO (supported by WiFi 7 BE CAPs), all interfaces that form the MLD must use the same SSID:
-
-```ros
-#create configuration profiles for the main and IoT SSIDs
-/interface/wifi/configuration
-add country=Latvia disabled=no mode=ap name=cfg-main security.authentication-types=wpa3-psk security.passphrase=HaveAg00dDay ssid=main
-add country=Latvia disabled=no mode=ap name=cfg-iot security.authentication-types=wpa3-psk security.passphrase=HaveAg00dDay ssid=IoT
-
-#provision all radios and make both master and virtual interfaces MLO
-/interface/wifi/provisioning
-add action=create-dynamic-enabled disabled=no master-configuration=cfg-main multi-link-mode=auto slave-configurations=cfg-iot
-
-#enable CAPsMAN and generate the CA certificate
-/interface/wifi/capsman
-set ca-certificate=auto enabled=yes
-```
-
-:::note
-If you want virtual interfaces to be basic interfaces (non-MLO), use `multi-link-mode=master` instead.
-:::
-
-#### CAP
-
-```ros
-#enable CAP service, in this case CAPsMAN is on the same LAN, but you can also specify "caps-man-addresses=x.x.x.x" here
-/interface/wifi/cap/set enabled=yes
-
-#set configuration.manager= on the WiFi interface that should act as CAP
-/interface/wifi/set wifi1,wifi2 configuration.manager=capsman-or-local
-```
-
-:::note
-The only difference between the non-MLO and MLO CAP scenarios is that an MLO CAP gets MLD interfaces added automatically and should have `mld-datapath=capdp` configured under `/interface/wifi/cap`.
-:::
-
-:::info
-
-- If the CAP is hAP ax<sup>2</sup> or hAP ax<sup>3</sup>, it is strongly recommended to enable RSTP in the bridge configuration, on the CAP.
-- On the CAP device, configure `configuration.manager` under `/interface/wifi` for the WiFi interfaces that CAPsMAN should manage. Do not pass it from CAPsMAN through a provisioning rule or a configuration profile.
-
-:::
-
-To help clients move between the access points of a CAPsMAN network, add a steering profile: see [Steering clients between access points](./configuring-steering).
-
-### CAPsMAN - CAP VLAN configuration example
-
-In this example, we will assign VLAN10 to our main SSID, and will add VLAN20 for the guest network, ether5 from CAPsMAN is connected to CAP.
-
-:::info
-CAPs using `wifi-qcom` package can get "vlan-id" via Datapath from CAPsMAN, CAPs using `wifi-qcom-ac` package will need to use the configuration provided at the end of this example.
-:::
-
-#### CAPsMAN
-
-```ros
-/interface/bridge
-add name=br vlan-filtering=yes
-/interface/vlan
-add interface=br name=MAIN vlan-id=10
-add interface=br name=GUEST vlan-id=20
 /interface/wifi/datapath
-add bridge=br name=MAIN vlan-id=10
-add bridge=br name=GUEST vlan-id=20
-/interface/wifi/security
-add authentication-types=wpa2-psk,wpa3-psk ft=yes ft-over-ds=yes name=Security_MAIN passphrase=HaveAg00dDay
-add authentication-types=wpa2-psk,wpa3-psk ft=yes ft-over-ds=yes name=Security_GUEST passphrase=HaveAg00dDay
-/interface/wifi/configuration
-add datapath=MAIN name=MAIN security=Security_MAIN ssid=MAIN_Network
-add datapath=GUEST name=GUEST security=Security_GUEST ssid=GUEST_Network
-/ip/pool
-add name=dhcp_pool0 ranges=192.168.1.2-192.168.1.254
-add name=dhcp_pool1 ranges=192.168.10.2-192.168.10.254
-add name=dhcp_pool2 ranges=192.168.20.2-192.168.20.254
-/ip/dhcp-server
-add address-pool=dhcp_pool0 disabled=yes interface=br name=dhcp1
-add address-pool=dhcp_pool1 interface=MAIN name=dhcp2
-add address-pool=dhcp_pool2 interface=GUEST name=dhcp3
-/interface/bridge/port
-add bridge=br interface=ether5 
-add bridge=br interface=ether4 
-add bridge=br interface=ether3 
-add bridge=br interface=ether2 
-/interface/bridge/vlan
-add bridge=br tagged=br,ether5,ether4,ether3,ether2 vlan-ids=20
-add bridge=br tagged=br,ether5,ether4,ether3,ether2 vlan-ids=10
-/interface/wifi/capsman
-set enabled=yes interfaces=br
-/interface/wifi/provisioning
-add action=create-dynamic-enabled master-configuration=MAIN slave-configurations=GUEST supported-bands=5ghz-ax
-add action=create-dynamic-enabled master-configuration=MAIN slave-configurations=GUEST supported-bands=2ghz-ax
-/ip/address
-add address=192.168.1.1/24 interface=br network=192.168.1.0
-add address=192.168.10.1/24 interface=MAIN network=192.168.10.0
-add address=192.168.20.1/24 interface=GUEST network=192.168.20.0
-/ip/dhcp-server/network
-add address=192.168.1.0/24 gateway=192.168.1.1
-add address=192.168.10.0/24 gateway=192.168.10.1
-add address=192.168.20.0/24 gateway=192.168.20.1
-/system/identity
-set name=cAP_Controller
-```
-
-:::note
-When you use MLO with VLANs:
-
-- Enable only `wpa3-psk` in the security profile (MLO does not support `wpa2-psk`).
-- Match the Wi-Fi 7 radio's supported bands in the provisioning rules, for example `supported-bands=5ghz-be,2ghz-be`, or omit `supported-bands` and keep a single provisioning rule for the same master and slave configurations so it applies to all bands.
-- Set `multi-link-mode=master` (or `all`/`auto`) in the provisioning rule. See [Provisioning](#provisioning).
-
-:::
-
-#### CAP using "wifi-qcom" and "wifi-mediatek" packages
-
-```ros
-/interface/bridge
-add name=bridgeLocal
-/interface/wifi/datapath
-add bridge=bridgeLocal comment=defconf disabled=no name=capdp
+add name=capdp bridge=bridgeLocal
 /interface/wifi
-set [ find default-name=wifi1 ] configuration.manager=capsman datapath=capdp disabled=no
-set [ find default-name=wifi2 ] configuration.manager=capsman datapath=capdp disabled=no
-/interface/bridge/port
-add bridge=bridgeLocal comment=defconf interface=ether1
-add bridge=bridgeLocal comment=defconf interface=ether2
-add bridge=bridgeLocal comment=defconf interface=ether3
-add bridge=bridgeLocal comment=defconf interface=ether4
-add bridge=bridgeLocal comment=defconf interface=ether5
+set [find default-name=wifi1] configuration.manager=capsman \
+    datapath=capdp
+set [find default-name=wifi2] configuration.manager=capsman \
+    datapath=capdp
 /interface/wifi/cap
-set discovery-interfaces=bridgeLocal enabled=yes slaves-datapath=capdp
-/ip/dhcp-client
-add interface=bridgeLocal disabled=no
+set enabled=yes caps-man-addresses=192.168.99.1 \
+    discovery-interfaces="" slaves-datapath=capdp
 ```
 
-:::note
-When using MLO supported CAPs, make sure `mld-datapath` under `/interface/wifi/cap` is pointing at a datapath profile that adds the MLD interfaces to the correct bridge, for example `mld-datapath=capdp`.
-:::
+## How a CAP finds CAPsMAN
 
-#### CAP using "wifi-qcom-ac" package
+A CAP finds CAPsMAN in one of these ways:
+
+- **Address:** `caps-man-addresses` in `/interface/wifi/cap` lists the IP addresses or host names of CAPsMAN.
+- **Layer 2 discovery:** the CAP looks for CAPsMAN on the interfaces in `discovery-interfaces`. CAPsMAN answers on the interfaces in its `interfaces` setting. The CAP connects to any CAPsMAN it finds: in a LAN with more than one CAPsMAN, a CAP can connect to the wrong one. Set `caps-man-addresses` and `discovery-interfaces=""` to connect to one CAPsMAN only.
+- **DHCP option 138:** the CAPsMAN address from the DHCP server, as a hexadecimal IPv4 address (each of the four numbers as two hexadecimal digits: `192.168.88.1` is `0xC0A85801`). It is not needed when the CAPs have `caps-man-addresses`. For CAPsMAN at `192.168.99.1`, create the option with `/ip/dhcp-server/option/add name=capsman code=138 value=0xC0A86301` and add it to the DHCP network of the CAPs with `dhcp-option=capsman`.
+- **DNS:** the CAP resolves `_capsman._tcp.<domain>`, where `<domain>` comes from DHCP option 15, or `_capsman._tcp.lan` by default. An A record with the CAPsMAN address is enough, for example a static entry in `/ip/dns/static` on the router that is the DNS server of the CAPs.
+- **Neighbors:** a CAP also connects to a CAPsMAN in its neighbor list (`/ip/neighbor`), even with `discovery-interfaces=none`: when it has no `caps-man-addresses`, and when it cannot reach the CAPsMAN in `caps-man-addresses`. Certificates with `lock-to-caps-man` keep a CAP away from other CAPsMAN.
+
+The CAP opens a TCP connection to port 5246 of CAPsMAN for control. When client traffic is processed on CAPsMAN, the CAP also sends UDP to port 5248. With the default firewall, CAPs in the LAN are accepted. For CAPs behind another router interface, accept these ports in the input chain of the CAPsMAN router.
+
+`/interface/wifi/capsman/remote-cap/print` lists the connected CAPs, with their address, identity, model, version and state.
+
+## Provisioning
+
+Provisioning gives each radio of a CAP its Wi-Fi interfaces. When a CAP connects, CAPsMAN handles each of its radios in this order:
+
+1. If `/interface/wifi` already has a static interface for the radio's MAC address, CAPsMAN uses it.
+2. Otherwise, CAPsMAN goes through the rules in `/interface/wifi/provisioning` in order and uses the first rule that matches the radio.
+3. If no rule matches, a network in `/interface/wifi/network` whose `labels` match the radio provisions it. See [Network](../#network).
+4. If nothing matches, CAPsMAN creates a disabled static interface for the radio, named `cap-wifi1`, `cap-wifi2` and so on.
+
+CAPsMAN tells radios apart by their MAC address, so it cannot manage two radios with the same MAC address. A matching rule with `action=none` leaves the radio unprovisioned.
+
+A rule matches radios by `radio-mac`, `supported-bands`, `supported-hw-caps`, `identity-regexp`, `common-name-regexp` or `address-ranges`. With several bands in `supported-bands`, a radio has to support all of them. A radio supports more bands than its newest standard: an `ax` radio also supports the `ac` and `n` bands of its frequency, so put the rules for `ax` radios before the rules for older radios. `/interface/wifi/radio/print detail` shows the `bands` of each radio.
+
+The rule's `action` decides what happens:
+
+- `create-dynamic-enabled`: CAPsMAN creates enabled dynamic interfaces. They cannot be edited by hand or referenced in other menus, because they are created again when the CAP reconnects.
+- `create-enabled`, `create-disabled`: CAPsMAN creates static interfaces, enabled or disabled. They stay in `/interface/wifi` and keep their settings.
+- `use-network-config`: the radio takes its settings from `/interface/wifi/network`.
+- `none`: the radio stays unprovisioned.
+
+The rule creates a master interface with `master-configuration`, and a slave interface (another SSID on the same radio) for each entry in `slave-configurations`. `name-format` names the master interface: `%I` is the CAP's identity, `%C` the common name of its certificate, `%R` or `%r` the radio MAC address. A slave interface gets the master's name with a number added, for example `ap-meeting-5g2`. Without `name-format`, the interfaces are called `cap-wifi1`, `cap-wifi1-virtual1` and so on.
+
+### Changes and provisioning again
+
+A change to a configuration, channel, security or datapath profile reaches all CAP interfaces that use it, without provisioning. A radio on a DFS channel repeats the radar check after a change, and its clients reconnect.
+
+A new or changed provisioning rule does not change radios that are already provisioned. To apply it, provision the CAP again:
 
 ```ros
-/interface/bridge
-add name=bridgeLocal vlan-filtering=yes
-/interface/wifi
-set [ find default-name=wifi1 ] configuration.manager=capsman disabled=no
-set [ find default-name=wifi2 ] configuration.manager=capsman disabled=no
-/interface/bridge/port
-add bridge=bridgeLocal comment=defconf interface=ether1
-add bridge=bridgeLocal comment=defconf interface=ether2
-add bridge=bridgeLocal comment=defconf interface=ether3
-add bridge=bridgeLocal comment=defconf interface=ether4
-add bridge=bridgeLocal comment=defconf interface=ether5
-add bridge=bridgeLocal interface=wifi1 pvid=10
-add bridge=bridgeLocal interface=wifi21 pvid=20
-add bridge=bridgeLocal interface=wifi2 pvid=10
-add bridge=bridgeLocal interface=wifi22 pvid=20
-/interface/bridge/vlan
-add bridge=bridgeLocal tagged=ether1 untagged=wifi1,wifi2 vlan-ids=10
-add bridge=bridgeLocal tagged=ether1 untagged=wifi21,wifi22 vlan-ids=20
-/interface/wifi/cap
-set discovery-interfaces=bridgeLocal enabled=yes slaves-static=yes
+/interface/wifi/capsman/remote-cap/provision [find identity=ap-meeting]
 ```
 
-:::info
-Check the dynamically created interface and assign the PVID to the appropriate one. Make sure not to use `/interface/bridge/port/add bridge=bridgeLocal interface=all`, as this will prevent you from applying PVIDs to wifi interfaces.
-:::
+`/interface/wifi/radio/provision` provisions single radios. Provisioning deletes the interfaces of the radio and creates them again: the clients reconnect, and the interfaces can get new names and internal IDs, which breaks references to them, for example in bridge ports. A disabled static interface from step 4 is also replaced, once a rule matches.
 
-Additionally, the configuration below has to be added to the **CAPsMAN configuration**:
+### Local radios of the CAPsMAN router
+
+CAPsMAN does not manage the radios of its own router through `configuration.manager=capsman`. Set the configuration profile on those interfaces by hand; the result is the same as for a CAP. They can also be provisioned in `/interface/wifi/radio`. To configure them by hand again after that, disable the matching provisioning rules and provision them again; this returns the local interfaces to an unconfigured state.
+
+## Where client traffic is forwarded
+
+`traffic-processing` in the datapath decides where the client traffic leaves the Wi-Fi interface:
+
+- `on-cap` (the default): the CAP forwards the traffic itself. The CAP adds its interfaces to its own bridge: the master interfaces with the datapath of each radio, the slave interfaces with `slaves-datapath` in `/interface/wifi/cap`. CAP mode sets both to the datapath `capdp`, which uses the bridge `bridgeLocal`. With `vlan-id` in the datapath from CAPsMAN, a `wifi-qcom` CAP sends the client traffic tagged with that VLAN, without VLAN settings on the CAP; the tagged traffic reaches every port of the CAP's bridge.
+- `on-capsman-secure`: the CAP sends all client traffic to CAPsMAN, encrypted. CAPsMAN adds the CAP interfaces as dynamic ports to the bridge in `datapath.bridge`, with `vlan-id` as their PVID. The switches between the CAPs and CAPsMAN then do not need to carry VLANs.
+- `on-capsman`: the same, unencrypted.
+
+With traffic processing on CAPsMAN, the CAPsMAN router carries the client traffic of all its CAPs, which adds to its load.
+
+The comment of each interface in `/interface/wifi/print` shows the mode, for example `traffic processing on CAPsMAN (no encryption)`.
+
+Access points with the `wifi-qcom-ac` package do not take `vlan-id` from CAPsMAN (`vlan-id configured, but interface does not support assigning vlans`) and cannot send client traffic to CAPsMAN (`data channel not supported`). Put their interfaces in VLANs on their own bridge, as in [the office guide](./office-network). Multi-Link Operation (MLO) does not support traffic processing on CAPsMAN.
+
+## Certificates
+
+CAPsMAN can use certificates to make sure that only known CAPs connect, and that CAPs connect only to known CAPsMAN:
+
+- `ca-certificate=auto certificate=auto` in `/interface/wifi/capsman` makes CAPsMAN create its certificate authority `WiFi-CAPsMAN-CA-<MAC>` and its certificate `WiFi-CAPsMAN-<MAC>`.
+- `certificate=request` in `/interface/wifi/cap` makes a CAP request a certificate, `CAP-<MAC>`, from that authority. `/interface/wifi/capsman/remote-cap/print detail` shows it as the CAP's `common-name`.
+- `lock-to-caps-man=yes` on a CAP locks it to the certificate of the CAPsMAN it connected to; `locked-caps-man-common-name` shows that certificate.
+- `require-peer-certificate=yes` on CAPsMAN refuses CAPs without a certificate (`ssl: empty certificate chain received`). While it is on, a new CAP cannot request its first certificate. Turn it on after all CAPs have their certificates. Changing it reconnects all CAPs.
+
+If CAPsMAN loses its certificate authority (for example after a reset), the CAPs are refused with `ssl: unknown CA certificate` until each of them removes its certificates and requests a new one. The steps are in [the office guide](./office-network).
+
+## Upgrade the CAPs
+
+CAPsMAN can upgrade the RouterOS of the CAPs to its own version when they connect. `upgrade-policy` in `/interface/wifi/capsman` decides when:
+
+- `none`: CAPsMAN does not upgrade the CAPs.
+- `suggest-same-version`: CAPsMAN offers the upgrade; if it fails, the CAP is still provisioned.
+- `require-same-version`: CAPsMAN offers the upgrade; if it fails, the CAP is not provisioned (manual provisioning still works).
+
+CAPsMAN takes the packages from the folder in `package-path`, for example `/upgrade` in the router's files: put the `routeros` package and the Wi-Fi package (for example `wifi-qcom`) of the CAPsMAN version, for the architecture of the CAPs, there. With `suggest-same-version`, a CAP on another version installs them, reboots and connects again, so its clients are offline for a few minutes; turn the upgrade on outside office hours. Changing the CAPsMAN settings reconnects all CAPs. With an empty `package-path`, CAPsMAN uses its own packages and can upgrade only CAPs with the same architecture. `/interface/wifi/capsman/remote-cap/upgrade` starts the upgrade of the selected CAPs.
+
+## Monitor the network
+
+On the CAPsMAN router:
+
+- `/interface/wifi/capsman/remote-cap/print`: the connected CAPs and their state.
+- `/interface/wifi/radio/print`: the radios of all CAPs, with their MAC address and interface. Local radios of the CAPsMAN router are flagged `L`.
+- `/interface/wifi/print`: the interfaces; the comment shows the CAP, the traffic processing mode, and problems such as a running DFS check.
+- `/interface/wifi/registration-table/print`: the clients, with the interface (and so the CAP and the SSID) and their DHCP address.
+
+`/interface/wifi/capsman/remote-cap/set-identity` changes the identity of a CAP from CAPsMAN. The interface names keep the old identity until the CAP is provisioned again.
+
+## Example: Multi-Link Operation
+
+Wi-Fi 7 CAPs can join the interfaces of several bands in one MLD interface (Multi-Link Operation, MLO). All interfaces of an MLD use the same SSID. This example provisions all radios and makes both the master and the slave interfaces MLO:
 
 ```ros
-/interface/wifi/datapath
-add bridge=br name=DP_AC
 /interface/wifi/configuration
-add datapath=DP_AC name=MAIN_AC security=Security_MAIN ssid=MAIN_Network
-add datapath=DP_AC name=GUEST_AC security=Security_GUEST ssid=GUEST_Network
+add country=Latvia mode=ap name=cfg-main \
+    security.authentication-types=wpa3-psk \
+    security.passphrase=HaveAg00dDay ssid=main
+add country=Latvia mode=ap name=cfg-iot \
+    security.authentication-types=wpa3-psk \
+    security.passphrase=HaveAg00dDay ssid=IoT
 /interface/wifi/provisioning
-add action=create-dynamic-enabled master-configuration=MAIN_AC slave-configurations=GUEST_AC supported-bands=5ghz-ac
-add action=create-dynamic-enabled master-configuration=MAIN_AC slave-configurations=GUEST_AC supported-bands=2ghz-n
-```
-
-:::info
-Passing datapaths "MAIN/GUEST" from the start of the example to "wifi-qcom-ac" CAP would be a misconfiguration, make sure to use datapath without "vlan-id" specified to such devices.
-
-With wifi-qcom-ac drivers, datapath setting on the CAPSMAN is not needed. The example, simply, showcases that "vlan-id" must be omitted.
-:::
-
-### CAPsMAN - OWE configuration example
-
-#### CAPsMAN
-
-```ros
-/interface/wifi/configuration
-add country=Latvia disabled=no hide-ssid=yes name=OWE security.authentication-types=owe .owe-transition-interface=auto ssid=MikroTik_OWE
-add country=Latvia disabled=no name=open security.owe-transition-interface=auto ssid=Mikrotik_open
-
-/interface/wifi/provisioning
-add action=create-dynamic-enabled disabled=no master-configuration=open slave-configurations=OWE
-
+add action=create-dynamic-enabled master-configuration=cfg-main \
+    multi-link-mode=auto slave-configurations=cfg-iot
 /interface/wifi/capsman
 set ca-certificate=auto enabled=yes
 ```
 
-#### CAP
+- With `multi-link-mode=master`, only the master interfaces are MLO, and the slave interfaces are ordinary interfaces.
+- MLO does not support `wpa2-psk`: use only `wpa3-psk` in the configuration.
+- With VLANs, match the Wi-Fi 7 bands in the provisioning rules (for example `supported-bands=5ghz-be,2ghz-be`), or leave out `supported-bands` and keep one rule for all bands.
+- On the CAP, `mld-datapath` in `/interface/wifi/cap` has to point at a datapath that adds the MLD interfaces to the right bridge, for example `mld-datapath=capdp`. CAP mode sets it.
+
+## Example: OWE transition mode
+
+Opportunistic Wireless Encryption (OWE) encrypts the traffic of an open network. In transition mode, older clients use an open SSID and OWE clients a hidden OWE SSID on the same radio. See [Open AP with OWE transition mode](../#open-ap-with-owe-transition-mode):
 
 ```ros
-/interface/wifi/cap/set enabled=yes
-/interface/wifi/set wifi1,wifi2 configuration.manager=capsman-or-local
+/interface/wifi/configuration
+add country=Latvia hide-ssid=yes name=OWE \
+    security.authentication-types=owe \
+    security.owe-transition-interface=auto ssid=MikroTik_OWE
+add country=Latvia name=open security.owe-transition-interface=auto \
+    ssid=Mikrotik_open
+/interface/wifi/provisioning
+add action=create-dynamic-enabled master-configuration=open \
+    slave-configurations=OWE
+/interface/wifi/capsman
+set ca-certificate=auto enabled=yes
 ```
 
-## Property reference
+## Notes for some access points
 
-### CAPsMAN Global Configuration
+- On hAP ax² and hAP ax³ CAPs, enable RSTP on the bridge of the CAP.
 
-Menu: `/interface/wifi/capsman`
+## In this section
 
-| Property | Description |
-| :-- | :-- |
-| **ca-certificate** (*auto* \| *certificate name*; default: **auto**) | Device CA certificate, CAPsMAN server requires a certificate, certificate on CAP is optional. |
-| **certificate** (*auto* \| *certificate name* \| *none*; default: **none**) | Device certificate |
-| **enabled** (*no* \| *yes*) | Disable or enable CAPsMAN functionality |
-| **package-path** (*string*) | Folder location for the RouterOS packages. For example, use "/upgrade" to specify the upgrade folder from the files section. If an empty string is set, CAPsMAN can use built-in RouterOS packages. Note that in this case only CAPs with the same architecture as CAPsMAN will be upgraded. |
-| **require-peer-certificate** (*yes* \| *no*; default: **no**) | Require all connecting CAPs to have a valid certificate |
-| **upgrade-policy** (*none* \| *require-same-version* \| *suggest-same-upgrade*; default: **none**) | Upgrade policy options none - do not perform upgraderequire-same-version - CAPsMAN suggests upgrading the CAP RouterOS version and, if it fails, it will not provision the CAP. (Manual provision is still possible)suggest-same-version - CAPsMAN suggests upgrading the CAP RouterOS version and if it fails, it will still be provisioned |
-| **interfaces** (*all* \| *interface name* \| *none*; default: **all**) | Interfaces on which CAPsMAN will listen for layer 2 CAP connections |
-
-### Provisioning
-
-Provisioning rules for matching radios are configured in `/interface/wifi/provisioning/` menu:
-
-| Property | Description |
-| :-- | :-- |
-| **action** (*create-disabled* \| *create-enabled* \| *create-dynamic-enabled* \| none; default: **none**) | Action to take if rule matches are specified by the following settings:create-disabled - create disabled static interfaces for radio. I.e., the interfaces will be bound to the radio, but the radio will not be operational until the interface is manually enabled;create-enabled - create enabled static interfaces. I.e., the interfaces will be bound to the radio and the radio will be operational;create-dynamic-enabled - create enabled dynamic interfaces. I.e., the interfaces will be bound to the radio, and the radio will be operational;none - do nothing, leaves radio in the non-provisioned state; The basic difference between enabled and dynamic-enabled, is that dynamic interfaces can't be manually edited to override settings and can't be referenced in firewall or other menus, since they will be recreated. In both cases any `/interface/wifi/configuration` changes will be pushed to CAP automatically. |
-| **comment** (*string*) | Short description of the Provisioning rule |
-| **common-name-regexp** (*string*) | Regular expression to match radios by common name. Each CAP's common name identifier can be found under `/interface/wifi/radio` as value "REMOTE-CAP-NAME" |
-| **supported-bands** (*2ghz-ax* \| *2ghz-be* \| *2ghz-g* \| *2ghz-n* \| *5ghz-a* \| *5ghz-ac* \| *5ghz-ax* \| *5ghz-be* \| *5ghz-n* \| *60ghz-ad* \| *6ghz-ax* \| *6ghz-be*) | Match radios by supported wireless modes. This parameter accepts one or more bands as a comma-separated list (for example, *supported-bands=5ghz-ac,5ghz-ax*). When multiple bands are specified, the device must support all listed bands for the match to succeed and for the defined configuration to be applied. |
-| **supported-hw-caps** (*beacon-protection* \| *channel-switch* \| *hw-protection-mode* \| *mlo* \| *qos-qualifier* \| *sniffer* \| *spectral*) | Matches radios by their supported additional features, as reported in the *hw-caps* field under `/interface/wifi/radio`. Accepts one or more comma-separated values. A radio must support all listed capabilities to match this provisioning rule. |
-| **identity-regexp** (*string*) | Regular expression to match radios by router identity |
-| **address-ranges** (*IpAddressRange[,IpAddressRanges] max 100x*;) | Match CAPs with IPs within the configured address range. Will only work for CAPs that joined CAPsMAN using IP, not MAC address. |
-| **master-configuration** (*string*) | If **action** specifies to create interfaces, then a new master interface with its configuration set to this configuration profile will be created |
-| **multi-link-mode** (*all* \| *auto* \| *disabled* \| *master*; default: **disabled**) | Controls MLO (Multi-Link Operation) behavior during provisioning.all  or auto - CAPsMAN will automatically assign the provisioned WiFi interfaces as affiliated links of an MLD interface. If a matching MLD interface does not already exist, one will be created using the corresponding configuration. This applies to both master and slave interfaces;disabled - no MLD interface is created or assigned during provisioning;master - same behavior as **all** or **auto**, but only the master interface is added as an affiliated MLD link; |
-| **name-format** (*string*) | Base string to use when constructing names of provisioned interfaces. Each new interface will be created by taking the base string and appending a number to the end of it. A number will only be appended if the string is not unique.  If included in the string, the character sequence **%I** will be replaced by the system identity of the cAP, **%C** will be replaced with the cAP's TLS certificate's Common Name, **%R**, or **%r** for lowercase, will be replaced with the CAP's radio MAC  Default: "cap-wifi" |
-| **slave-name-format** (*string*) | Base string to use when constructing names of virtual interfaces. Each new interface will be created by taking the base string and appending a number to the end of it. A number will only be appended if the string is not unique.  If included in the string, the character sequence  **%v** will be replaced with "virtual", the character sequence  **%m** will be replaced with the name of the master interface, if included in the string, the character sequence **%I** will be replaced by the system identity of the cAP, **%C** will be replaced with the cAP's TLS certificate's Common Name, **%R**, or **%r** for lowercase, will be replaced with the CAP's radio MAC  Default: "*master-interface-name*-virtual" |
-| **radio-mac** (*MAC address*) | MAC address of radio to be matched. No default value. |
-| **slave-configurations** (*string*) | If the **action** specifies to create interfaces, then a new slave interface for each configuration profile in this list is created. |
-| **disabled** (*yes* \| *no*) | Specifies if the provision rule is disabled. |
-
-### CAP configuration
-
-Menu: `/interface/wifi/cap`
-
-| Property | Description |
-| :-- | :-- |
-| **caps-man-addresses** (*list of IP addresses or host names* ; default: **_capsman._tcp.lan**) | List of comma-separated Manager IP addresses or host names that CAP will attempt to contact during discovery |
-| **caps-man-names** () | An ordered list of CAPs Manager names that the CAP will connect to, if empty - CAP does not check manager name |
-| **discovery-interfaces** (*list of interfaces*) | List of interfaces over which CAP should attempt to discover the Manager |
-| **lock-to-caps-man** (*yes* \| no; default: **no**) | Sets if CAP should lock to the first CAPsMAN it connects to. |
-| **slaves-static** (*yes* \| *no*; default: **no**) | Creates Static Virtual Interfaces and allows the possibility to assign IP configuration to those interfaces. MAC address is used to remember each static-interface when applying the configuration from the CAPsMAN. |
-| **mld-static** (*yes* \| *no*; default: **no**) | When set to yes, MLD interfaces created on cAP by CAPsMAN ar static; otherwise, they are dynamic. Static interfaces have persistent internal IDs and can be manually manipulated, added to bridges, referenced in firewall rules etc. Dynamic interfaces do not persist between reboots. They should be assigned an appopriate datapath profile. |
-| **caps-man-certificate-common-names** () | List of Manager certificate CommonNames that CAP will connect to, if empty - CAP does not check Manager certificate CommonName |
-| **certificate** () | Certificate to use for authenticating |
-| **enabled** (*yes* \| *no*; default: **no**) | Disable or enable the CAP feature |
-| **current-caps-man-address** () | Shows currently used CAPsMAN address |
-| **current-caps-man-identity** () | Shows currently used CAPsMAN identity |
-| **slaves-datapath** (*datapath profile*) | Datapath profile to apply to the slave interfaces. Primarily used to designate a bridge that slave interfaces are automatically added to on the CAP. Required when using local forwarding (*traffic-processing=on-cap*), since in that mode all routing and forwarding decisions are made by the CAP itself — CAPsMAN does not include those interfaces in its own bridge, so a datapath must be set either here or manually on the CAP. |
-| **mld-datapath** (*datapath profile*) | Datapath profile to apply to the MLD interfaces created by CAPsMAN. Determines how traffic is forwarded on the MLD interface, including which bridge it is added to and whether forwarding is handled locally on the CAP or centrally by CAPsMAN. Has effect only when MLD is in use. |
-
-### Remote CAP
-
-Information about the remote CAPs can be seen by running the `/interface/wifi/capsman/remote-cap/print detail` command.
-
-| Property | Description |
-| :-- | :-- |
-| **address**(*IP address/MAC address%interface*) | IP address of CAP or MAC address used to connect to CAPsMAN |
-| **identity** (*list of integers*) | Configured system identity of CAP |
-| **board-name** (*string*) | Describes the model name |
-| **serial** (*string*) | The serial number of CAP |
-| **version** (*string*) | RouterOS version of CAP |
-| **base-mac** (*MAC address*) | Base-MAC provided by CAP in the form: '[XX:XX:XX:XX:XX:XX]' |
-| **common-name** (*string*) | Common name of the CAP |
-| **connected-time** (*time*) | Time interval passed since the CAP connected to CAPsMAN |
-| **uptime** (*time*) | Time interval passed since boot-up |
+- [Wi-Fi for an office with CAPsMAN](./office-network): staff and guest SSIDs in VLANs, a per-access-point exception, `wifi-qcom-ac` access points, traffic processing on CAPsMAN, certificates.
+- [Steering clients between access points](../configuring-steering)
+- [Per-device passphrases and VLANs on one SSID](../configuring-ppsk)
+- [Enterprise Wi-Fi and MAC authentication with User Manager](../configuring-enterprise-and-mac-authentication)
+- CLI reference: [`/interface/wifi/capsman`](../../../cli-reference/interface/wifi/capsman/), [`/interface/wifi/capsman/remote-cap`](../../../cli-reference/interface/wifi/capsman/remote-cap/), [`/interface/wifi/provisioning`](../../../cli-reference/interface/wifi/provisioning), [`/interface/wifi/cap`](../../../cli-reference/interface/wifi/cap), [`/interface/wifi/datapath`](../../../cli-reference/interface/wifi/datapath).

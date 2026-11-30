@@ -27,14 +27,21 @@ Depending on the antenna used, you must set its gain and set the installation se
 
 **First steps:**
 
-- Connect the device to the included PoE injector with Ethernet cable;
-- Connect the PoE injector to your Network device with an enabled DHCP server;
+- Open the upper cover and connect an external antenna (mandatory);
+- Open the bottom cover and connect the device to the power source;
+- Connect the device to the included PoE injector with an Ethernet cable to the *"data+power"* end;
+- Connect the data end of the PoE injector to the computer;
 - Connect the power adapter to the PoE injector;
-- Default IP: 0.0.0.0, user name: admin and there is no password, use a Web browser and the IP address you have received from your DHCP server and connect to WebFig;
-- Once connected configure the device, so it has an active Internet connection https://mt.lv/configuration;
-- Upgrade the RouterOS software to the latest version https://mt.lv/upgrade;
-- In the "QuickSet, PTP Bridge AP" menu set up the following: Choose your country, to apply country regulation settings;
-- Set the antenna gain, depending on the antenna used;
+- Navigate to the network connections section on your computer and locate the wireless network named "*MikroTik-...*". Proceed to connect to it (check the wireless passwords on the sticker);
+- Establish a connection using a mobile application. Alternatively, use WebFig in a web browser or the "WinBox" configuration tool at [https://mt.lv/WinBox](https://mt.lv/WinBox); **multiple configuration methods are available to ensure accessibility;**
+- Start configuration within the chosen tool, using the default IP address 192.168.88.1. If the IP address is unavailable, use WinBox and choose the "Neighbors" tab to find the device;
+- Proceed to connect using the MAC address. The username is "admin", and there is no password (or, for some models, check user and wireless passwords on the sticker);
+- Click the "Check for updates" button and update RouterOS to the latest version;
+- For a manual update of the device, visit mikrotik.com, select your model, and locate the required packages in the "Downloads" section;
+- Upload downloaded packages to the WebFig or WinBox "Files" menu and reboot the device;
+- By upgrading your RouterOS software to the latest version, you can ensure optimal performance, stability, and security updates;
+- In the "QuickSet" menu set up the following: Choose your country, to apply country regulation settings;
+- Set up your wireless network password in the left field;
 - Set up your router password in the bottom field.
 
 **Safety Information:**
@@ -74,15 +81,22 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 
 **Първи стъпки:**
 
-- Свържете устройството към включения PoE инжектор с Ethernet кабел;
-- Свържете PoE инжектора към вашето мрежово устройство с активиран DHCP сървър;
+- Отворете горния капак и свържете външна антена (задължително);
+- Отворете долния капак и свържете устройството към източника на захранване;
+- Свържете устройството към включения PoE инжектор с Ethernet кабел към края *"data+power"*;
+- Свържете края за данни на PoE инжектора към компютъра;
 - Свържете захранващия адаптер към PoE инжектора;
-- IP по подразбиране: 0.0.0.0, потребителско име: администратор и няма парола, използвайте уеб браузър и IP адреса, които сте получили от вашия DHCP сървър и се свържете с WebFig;
-- Веднъж свързан конфигурира устройството, така че то има активна интернет връзка https://mt.lv/configuration-bg;
-- Надстройте софтуера на RouterOS до най-новата версия https://mt.lv/upgrade-bg;
-- В менюто "QuickSet, PTP Bridge AP" настройте следното: Изберете вашата страна, за да приложите настройките за регулиране на страната;
-- Задайте усилването на антената в зависимост от използваната антена;
-- Задайте паролата си на рутера в долното поле.
+- Отидете до секцията за мрежови връзки на вашия компютър и намерете безжичната мрежа с име "*MikroTik-...*". Продължете да се свързвате с него(проверете безжичните пароли на стикера);
+- Установете връзка чрез мобилно приложение. Алтернативно, използвайте WebFig в уеб браузър или инструмента за конфигуриране "WinBox" на [https://mt.lv/WinBox](https://mt.lv/WinBox); **налични са множество методи за конфигуриране, за да се осигури достъпност;**
+- Начнете конфигурацията с избран инструмент, използвайки стандартния IP адрес 192.168.88.1. Ако IP адресът не е достъпен, използвайте WinBox и изберете раздела "Neighbors", за да намерите устройството;
+- Продължете да се свързвате чрез MAC адреса. Потребителското име е "admin", и няма парола (или, за някои модели, проверете потребителските и безжичните пароли на стикера);
+- Натиснете бутона "Check for updates" и актуализирайте RouterOS до последната версия;
+- За ръчно обновяване на устройството посетете mikrotik.com, изберете модела си и намерете необходимите пакети в секцията "Downloads";
+- Качете изтеглените пакети в менюто "Files" на WebFig или WinBox и рестартирайте устройството;
+- Чрез актуализиране на софтуера на вашия RouterOS до последната версия, можете да гарантирате оптимална производителност, стабилност и актуализации за сигурност;
+- В менюто "QuickSet" настройте следното: Изберете вашата държава, за да приложите настройките за страната;
+- Настройте паролата на вашата безжична мрежа в лявото поле;
+- Настройте паролата на вашия рутер в долното поле.
 
 **Информация за безопасност:**
 
@@ -121,15 +135,22 @@ V závislosti na použité anténě musíte nastavit její zisk a nastavit insta
 
 **První kroky:**
 
-- Připojte zařízení k dodávanému PoE injektoru pomocí ethernetového kabelu;
-- Připojte injektor PoE k síťovému zařízení pomocí povoleného serveru DHCP;
+- Otevřete horní kryt a připojte externí anténu (povinné);
+- Otevřete spodní kryt a připojte zařízení ke zdroji napájení;
+- Připojte zařízení k přiloženému PoE injektoru pomocí ethernetového kabelu do konce *"data+power"*;
+- Připojte datový konec PoE injektoru k počítači;
 - Připojte napájecí adaptér k PoE injektoru;
-- Výchozí IP: 0.0.0.0, uživatelské jméno: admin a neexistuje žádné heslo, použijte webový prohlížeč a IP adresu, kterou jste obdrželi od serveru DHCP, a připojte se k WebFig;
-- Po připojení nakonfigurujte zařízení tak, aby mělo aktivní připojení k internetu https://mt.lv/configuration-cs;
-- Upgradujte software RouterOS na nejnovější verzi https://mt.lv/upgrade-cs;
-- V nabídce "QuickSet, PTP Bridge AP" nastavte následující nastavení: Zvolte svou zemi, chcete-li použít nastavení regulace země;
-- Nastavte zisk antény v závislosti na použité anténě;
-- Ve spodním poli nastavte heslo routeru.
+- Přejděte na vašem počítači do sekce síťových připojení a vyhledejte bezdrátovou síť s názvem „*MikroTik-...*“. Pokračujte v připojení (zkontrolujte hesla bezdrátového připojení na štítku);
+- Vytvořte spojení pomocí mobilní aplikace. Alternativně můžete použít WebFig v webovém prohlížeči nebo nástroj pro konfiguraci "WinBox" na [https://mt.lv/WinBox](https://mt.lv/WinBox); **je k dispozici více konfiguračních metod k zajištění přístupnosti;**
+- Zahajte konfiguraci ve zvoleném nástroji s výchozí IP adresou 192.168.88.1. Pokud není IP adresa k dispozici, použijte WinBox a vyberte kartu "Neighbors", abyste zařízení našli;
+- Pokračujte v připojení pomocí MAC adresy. Uživatelské jméno je "admin", a není žádné heslo (nebo, pro některé modely, zkontrolujte uživatelská a bezdrátová hesla na štítku);
+- Klikněte na tlačítko "Check for updates" a aktualizujte RouterOS na nejnovější verzi;
+- Pro manuální aktualizaci zařízení navštivte mikrotik.com, vyberte svůj model a najděte požadované balíčky v sekci "Downloads";
+- Nahrajte stažené balíčky do menu "Files" ve WebFig nebo WinBox a restartujte zařízení;
+- Aktualizací softwaru RouterOS na nejnovější verzi zajistíte optimální výkon, stabilitu a aktualizace zabezpečení;
+- V nabídce "QuickSet" proveďte následující nastavení: Vyberte svou zemi, abyste aplikovali nastavení pro regulaci země;
+- Nastavte heslo k bezdrátové síti v levém poli;
+- Nastavte heslo k vašemu routeru v dolním poli.
 
 **Bezpečná informace:**
 
@@ -168,15 +189,22 @@ Afhængigt af den anvendte antenne skal du indstille dens forstærkning og indst
 
 **Første trin:**
 
-- Tilslut enheden til den inkluderede PoE-injektor med Ethernet-kabel;
-- Tilslut PoE-injektoren til din netværksenhed med en aktiveret DHCP-server;
+- Åbn det øvre låg og tilslut en ekstern antenne (obligatorisk);
+- Åbn bunddækslet og tilslut enheden til strømkilden;
+- Tilslut enheden til den medfølgende PoE-injektor med et Ethernet-kabel til *"data+power"* -enden;
+- Tilslut dataenden af ​​PoE-injektoren til computeren;
 - Tilslut strømadapteren til PoE-injektoren;
-- Standard-IP: 0.0.0.0, brugernavn: admin og der er ingen adgangskode. Brug en webbrowser og den IP-adresse, du har modtaget fra din DHCP-server, og opret forbindelse til WebFig;
-- Når først enheden er tilsluttet, konfigureres enheden, så den har en aktiv internetforbindelse https://mt.lv/configuration-da;
-- Opgrader RouterOS-softwaren til den nyeste version https://mt.lv/upgrade-da;
-- Opret følgende i menuen "QuickSet, PTP Bridge AP": Vælg dit land for at anvende indstillinger for landegulering;
-- Indstil antenneforstærkning, afhængigt af den anvendte antenne;
-- Konfigurer din routeradgangskode i det nederste felt.
+- Naviger til afsnittet om netværksforbindelser på din computer, og find det trådløse netværk med navnet "*MikroTik-...*". Fortsæt med at oprette forbindelse til den (tjek de trådløse adgangskoder på mærkaten);
+- Opret forbindelse ved hjælp af en mobilapplikation. Alternativt kan du bruge WebFig i en webbrowser eller "WinBox" konfigurationsværktøjet på [https://mt.lv/WinBox](https://mt.lv/WinBox); **flere konfigurationsmetoder er tilgængelige for at sikre tilgængelighed;**
+- Start konfigurationen inden for det valgte værktøj ved hjælp af standard IP-adressen 192.168.88.1. Hvis IP-adressen ikke er tilgængelig, skal du bruge WinBox og vælge fanen "Neighbors" for at finde enheden;
+- Fortsæt med at oprette forbindelse ved at bruge MAC-adressen. Brugernavnet er "admin", og der er ingen adgangskode (eller, for nogle modeller, tjek bruger- og trådløse adgangskoder på klistermærket);
+- Klik på knappen "Check for updates" og opdater RouterOS til den nyeste version;
+- For manuel opdatering af enheden, besøg mikrotik.com, vælg din model og find de nødvendige pakker i sektionen "Downloads";
+- Upload downloadede pakker til WebFig eller WinBox "Files" menu og genstart enheden;
+- Ved at opgradere din RouterOS-software til den nyeste version sikrer du optimal ydeevne, stabilitet og sikkerhedsopdateringer;
+- I menuen "QuickSet" konfigurer følgende: Vælg dit land for at anvende landsreguleringsindstillinger;
+- Indstil dit trådløse netværkspassword i det venstre felt;
+- Indstil dit routerpassword i bundfeltet.
 
 **Sikkerhedsoplysninger:**
 
@@ -215,15 +243,22 @@ Je nach verwendeter Antenne müssen Sie deren Verstärkung einstellen und die In
 
 **Erste Schritte:**
 
-- Schließen Sie das Gerät mit einem Ethernet-Kabel an den mitgelieferten PoE-Injektor an;
-- Verbinden Sie den PoE-Injektor mit einem aktivierten DHCP-Server mit Ihrem Netzwerkgerät;
+- Öffnen Sie die obere Abdeckung und schließen Sie eine externe Antenne an (obligatorisch);
+- Öffnen Sie die untere Abdeckung und schließen Sie das Gerät an die Stromquelle an;
+- Verbinden Sie das Gerät über ein Ethernet-Kabel mit dem *"data+power"* - Ende mit dem mitgelieferten PoE-Injektor;
+- Verbinden Sie das Datenende des PoE-Injektors mit dem Computer;
 - Schließen Sie das Netzteil an den PoE-Injektor an;
-- Standard-IP: 0.0.0.0, Benutzername: admin und es gibt kein Kennwort. Verwenden Sie einen Webbrowser und die IP-Adresse, die Sie von Ihrem DHCP-Server erhalten haben, und stellen Sie eine Verbindung zu WebFig her;
-- Sobald die Verbindung hergestellt ist, konfigurieren Sie das Gerät so, dass eine aktive Internetverbindung besteht. Https://mt.lv/configuration-de;
-- Aktualisieren Sie die RouterOS-Software auf die neueste Version https://mt.lv/upgrade-de;
-- Richten Sie im Menü "QuickSet, PTP Bridge AP" Folgendes ein: Wählen Sie Ihr Land aus, um die Länderregulierungseinstellungen anzuwenden;
-- Stellen Sie den Antennengewinn abhängig von der verwendeten Antenne ein;
-- Richten Sie Ihr Router-Passwort im unteren Feld ein.
+- Navigieren Sie zum Abschnitt „Netzwerkverbindungen“ auf Ihrem Computer und suchen Sie das drahtlose Netzwerk mit dem Namen „*MikroTik-...*“. Stellen Sie eine Verbindung her (überprüfen Sie die WLAN-Passwörter auf dem Aufkleber);
+- Stellen Sie eine Verbindung mit einer mobilen Anwendung her. Alternativ können Sie WebFig in einem Webbrowser oder das "WinBox" Konfigurationswerkzeug unter [https://mt.lv/WinBox](https://mt.lv/WinBox) verwenden; **mehrere Konfigurationsmethoden stehen zur Verfügung, um die Barrierefreiheit sicherzustellen;**
+- Starten Sie die Konfiguration im gewählten Tool mit der Standard-IP-Adresse 192.168.88.1. Wenn die IP-Adresse nicht verfügbar ist, verwenden Sie WinBox und wählen Sie die Registerkarte "Neighbors", um das Gerät zu finden;
+- Fahren Sie fort, sich über die MAC-Adresse zu verbinden. Der Benutzername lautet "admin", und es gibt kein Passwort (oder, für einige Modelle, überprüfen Sie Benutzer- und drahtlose Passwörter auf dem Aufkleber);
+- Klicken Sie auf die Schaltfläche "Check for updates" und aktualisieren Sie RouterOS auf die neueste Version;
+- Für ein manuelles Update des Geräts besuchen Sie mikrotik.com, wählen Ihr Modell aus und finden die erforderlichen Pakete im Abschnitt "Downloads";
+- Laden Sie die heruntergeladenen Pakete in das WebFig- oder WinBox-Menü "Files" hoch und starten Sie das Gerät neu;
+- Durch das Aktualisieren Ihrer RouterOS-Software auf die neueste Version können Sie eine optimale Leistung, Stabilität und Sicherheitsupdates gewährleisten;
+- Konfigurieren Sie im Menü "QuickSet" folgendes: Wählen Sie Ihr Land aus, um länderspezifische Einstellungen anzuwenden;
+- Legen Sie Ihr drahtloses Netzwerkkennwort im linken Feld fest;
+- Legen Sie Ihr Routerkennwort im unteren Feld fest.
 
 **Sicherheitsinformation:**
 
@@ -262,15 +297,22 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 **Πρώτα βήματα:**
 
-- Συνδέστε τη συσκευή με το παρεχόμενο μπεκ PoE με καλώδιο Ethernet;
-- Συνδέστε το PoE injector στη συσκευή δικτύου σας με έναν ενεργοποιημένο διακομιστή DHCP;
+- Ανοίξτε το επάνω κάλυμμα και συνδέστε μια εξωτερική κεραία (υποχρεωτικό);
+- Ανοίξτε το κάτω κάλυμμα και συνδέστε τη συσκευή στην πηγή τροφοδοσίας;
+- Συνδέστε τη συσκευή στον παρεχόμενο εγχυτήρα PoE με ένα καλώδιο Ethernet στο άκρο *"data+power";*
+- Συνδέστε το άκρο δεδομένων του εγχυτήρα PoE στον υπολογιστή;
 - Συνδέστε το τροφοδοτικό στον εγχυτήρα PoE;
-- Προεπιλεγμένη διεύθυνση IP: 0.0.0.0, όνομα χρήστη: διαχειριστής και δεν υπάρχει κωδικός πρόσβασης, χρησιμοποιήστε ένα πρόγραμμα περιήγησης Web και τη διεύθυνση IP που έχετε λάβει από τον διακομιστή DHCP και συνδεθείτε στο WebFig;
-- Μόλις συνδεθεί, διαμορφώστε τη συσκευή, έτσι ώστε να έχει ενεργή σύνδεση στο Διαδίκτυο https://mt.lv/configuration-el;
-- Αναβαθμίστε το λογισμικό RouterOS στην πιο πρόσφατη έκδοση https://mt.lv/upgrade-el;
-- Στο μενού "QuickSet, PTP Bridge AP" ρυθμίστε τα εξής: Επιλέξτε τη χώρα σας, για να εφαρμόσετε ρυθμίσεις ρύθμισης χώρας;
-- Ρυθμίστε το κέρδος της κεραίας, ανάλογα με την χρησιμοποιούμενη κεραία;
-- Ρυθμίστε τον κωδικό πρόσβασης του δρομολογητή στο κάτω πεδίο.
+- Μεταβείτε στην ενότητα συνδέσεις δικτύου στον υπολογιστή σας και εντοπίστε το ασύρματο δίκτυο με το όνομα "*MikroTik-...*". Συνεχίστε να συνδεθείτε σε αυτό(ελέγξτε τους κωδικούς πρόσβασης ασύρματου δικτύου στο αυτοκόλλητο);
+- Δημιουργήστε σύνδεση χρησιμοποιώντας μια κινητή εφαρμογή. Εναλλακτικά, μπορείτε να χρησιμοποιήσετε το WebFig σε έναν περιηγητή ή το εργαλείο διαμόρφωσης "WinBox" στη διεύθυνση [https://mt.lv/WinBox](https://mt.lv/WinBox); **διατίθενται πολλαπλές μέθοδοι ρύθμισης για να διασφαλιστεί η προσβασιμότητα;**
+- Ξεκινήστε τη διαμόρφωση μέσα από το επιλεγμένο εργαλείο, χρησιμοποιώντας την προεπιλεγμένη διεύθυνση IP 192.168.88.1. Αν η διεύθυνση IP δεν είναι διαθέσιμη, χρησιμοποιήστε το WinBox και επιλέξτε την καρτέλα "Neighbors" για να βρείτε τη συσκευή;
+- Συνεχίστε να συνδέεστε χρησιμοποιώντας τη διεύθυνση MAC. Το όνομα χρήστη είναι "admin", και δεν υπάρχει κωδικός (ή, για κάποια μοντέλα, ελέγξτε τους κωδικούς χρήστη και ασύρματους στο αυτοκόλλητο);
+- Κάντε κλικ στο κουμπί "Check for updates" και ενημερώστε το RouterOS στην πιο πρόσφατη έκδοση;
+- Για χειροκίνητη ενημέρωση της συσκευής, επισκεφθείτε το mikrotik.com, επιλέξτε το μοντέλο σας και εντοπίστε τα απαιτούμενα πακέτα στην ενότητα "Downloads";
+- Μεταφορτώστε τα κατεβασμένα πακέτα στο μενού "Files" του WebFig ή του WinBox και επανεκκινήστε τη συσκευή;
+- Αναβαθμίζοντας το λογισμικό του RouterOS στην πιο πρόσφατη έκδοση, μπορείτε να εξασφαλίσετε βέλτιστη απόδοση, σταθερότητα και ενημερώσεις ασφαλείας;
+- Στο μενού "QuickSet" ρυθμίστε τα εξής: Επιλέξτε τη χώρα σας, για να εφαρμόσετε ρυθμίσεις κανονισμού για τη χώρα;
+- Ρυθμίστε τον κωδικό πρόσβασης του ασύρματου δικτύου σας στο αριστερό πεδίο;
+- Ρυθμίστε τον κωδικό πρόσβασης του δρομολογητή σας στο κάτω πεδίο.
 
 **Οδηγίες ασφαλείας:**
 
@@ -309,15 +351,22 @@ Dependiendo de la antena utilizada, debe configurar su ganancia y establecer la 
 
 **Primeros pasos:**
 
-- Conecte el dispositivo al inyector PoE incluido con el cable Ethernet;
-- Conecte el inyector PoE a su dispositivo de red con un servidor DHCP habilitado;
+- Abra la tapa superior y conecte una antena externa (obligatorio);
+- Abra la cubierta inferior y conecte el dispositivo a la fuente de alimentación;
+- Conecte el dispositivo al inyector PoE incluido con un cable Ethernet al extremo *"data+power"*;
+- Conecte el extremo de datos del inyector PoE a la computadora;
 - Conecte el adaptador de corriente al inyector PoE;
-- IP predeterminada: 0.0.0.0, nombre de usuario: admin y no hay contraseña, use un navegador web y la dirección IP que ha recibido de su servidor DHCP y conéctese a WebFig;
-- Una vez conectado, configure el dispositivo para que tenga una conexión a Internet activa https://mt.lv/configuration-es;
-- Actualice el software RouterOS a la última versión https://mt.lv/upgrade-es;
-- En el menú "QuickSet, PTP Bridge AP" configure lo siguiente: Elija su país, para aplicar la configuración de la regulación del país;
-- Establezca la ganancia de la antena, dependiendo de la antena utilizada;
-- Configure la contraseña de su enrutador en el campo inferior.
+- Navegue a la sección de conexiones de red en su computadora y localice la red inalámbrica llamada "*MikroTik-...*". Proceda a conectarse a él (verifique las contraseñas inalámbricas en la etiqueta);
+- Establecer una conexión mediante una aplicación móvil. Alternativamente, puede utilizar WebFig en un navegador web o la herramienta de configuración "WinBox" en [https://mt.lv/WinBox](https://mt.lv/WinBox); **hay varios métodos de configuración disponibles para garantizar la accesibilidad;**
+- Inicie la configuración dentro de la herramienta seleccionada, utilizando la dirección IP predeterminada 192.168.88.1. Si la dirección IP no está disponible, utilice WinBox y elija la pestaña "Neighbors" para encontrar el dispositivo;
+- Proceda a conectarse utilizando la dirección MAC. El nombre de usuario es "admin", y no hay contraseña (o, para algunos modelos, verifique las contraseñas de usuario e inalámbricas en la etiqueta);
+- Haga clic en el botón "Check for updates" y actualice RouterOS a la última versión;
+- Para actualizar manualmente el dispositivo, visite mikrotik.com, seleccione su modelo y localice los paquetes requeridos en la sección "Downloads";
+- Sube los paquetes descargados al menú "Files" de WebFig o WinBox y reinicia el dispositivo;
+- Al actualizar el software RouterOS a la última versión, puede garantizar un rendimiento, estabilidad y actualizaciones de seguridad óptimos;
+- En el menú "QuickSet" configure lo siguiente: Elija su país para aplicar configuraciones de regulación del país;
+- Configure la contraseña de su red inalámbrica en el campo izquierdo;
+- Configure la contraseña de su router en el campo inferior.
 
 **Información de seguridad:**
 
@@ -372,15 +421,22 @@ Olenevalt kasutatavast antennist peate määrama selle võimenduse ja seadma pai
 
 **Esimesed sammud:**
 
-- Ühendage seade kaasasoleva PoE-injektoriga Etherneti kaabli abil;
-- Ühendage PoE injektor oma võrguseadmega lubatud DHCP-serveriga;
-- Ühendage toiteadapter PoE pihustiga;
-- Vaikimisi IP: 0.0.0.0, kasutajanimi: admin ja parooli pole, kasutage veebibrauserit ja oma DHCP-serverilt saadud IP-aadressi ning looge ühendus WebFig;
-- Pärast ühenduse loomist seadistage seade, nii et sellel on aktiivne Interneti-ühendus https://mt.lv/configuration-et;
-- Uuendage tarkvara RouterOS uusimale versioonile https://mt.lv/upgrade-et;
-- Seadistage menüüs "QuickSet, PTP Bridge AP" järgmised toimingud: Riigi reguleerimise sätete rakendamiseks valige oma riik;
-- Seadke antenni võimendus sõltuvalt kasutatavast antennist;
-- Seadistage ruuteri parool alumisel väljal.
+- Avage ülemine kaas ja ühendage väline antenn (kohustuslik);
+- Avage alumine kaas ja ühendage seade toiteallikaga;
+- Ühendage seade kaasasoleva PoE-pihustiga Etherneti kaabli abil *"data+power"* otsaga;
+- Ühendage PoE-pihusti andmeots arvutiga;
+- Ühendage toiteadapter PoE-pihustiga;
+- Liikuge oma arvutis võrguühenduste jaotisse ja leidke traadita võrk nimega "*MikroTik-...*". Jätkake sellega ühenduse loomist (kontrollige kleebis olevaid juhtmevabasid paroole);
+- Looge ühendus mobiilirakenduse abil. Alternatiivselt saate kasutada WebFig'i veebibrauseris või "WinBox" konfiguratsioonitööriista aadressil [https://mt.lv/WinBox](https://mt.lv/WinBox); **ligipääsetavuse tagamiseks on saadaval mitu seadistamismeetodit;**
+- Alustage konfiguratsiooni valitud tööriista abil, kasutades vaikimisi IP-aadressi 192.168.88.1. Kui IP-aadress pole saadaval, kasutage WinBoxi ja valige seade leidmiseks vahekaart "Neighbors";
+- Jätkake ühendumist MAC-aadressi kasutades. Kasutajanimi on "admin" ja parooli pole (või mõne mudeli puhul kontrollige kasutaja ja traadita paroole kleebisel);
+- Klõpsake nupul "Check for updates" ja värskendage RouterOS-i viimasele versioonile;
+- Seadme käsitsi uuendamiseks külastage mikrotik.com, valige oma mudel ja leidke vajalikud paketid jaotises "Downloads";
+- Lae allalaaditud paketid üles veebibrauseri WebFig või WinBox "Files" menüüsse ja taaskäivita seade;
+- Uuendades RouterOS tarkvara viimasele versioonile, saate tagada optimaalse jõudluse, stabiilsuse ja turvavärskendused;
+- Menüüs "QuickSet" konfigureerige järgmist: Valige oma riik, et rakendada riigipõhiseid seadeid;
+- Seadke traadita võrgu parool vasakusse välja;
+- Seadke ruuteri parool alumisse välja.
 
 **Ohutusteave:**
 
@@ -419,15 +475,22 @@ Käytetystä antennista riippuen sinun on asetettava sen vahvistus ja asetettava
 
 **Ensiaskeleet:**
 
-- Kytke laite mukana toimitettuun PoE-injektoriin Ethernet-kaapelilla;
-- Yhdistä PoE-injektori verkkolaitteeseesi käytössä olevalla DHCP-palvelimella;
+- Avaa yläkansi ja kytke ulkoinen antenni (pakollinen);
+- Avaa pohjakansi ja liitä laite virtalähteeseen;
+- Liitä laite mukana toimitettuun PoE-injektoriin Ethernet-kaapelilla *"data+power"* - päähän;
+- Liitä PoE-injektorin datapää tietokoneeseen;
 - Liitä virtalähde PoE-suuttimeen;
-- Oletus-IP: 0.0.0.0, käyttäjänimi: admin ja salasanaa ei ole, käytä verkkoselainta ja DHCP-palvelimelta saamaasi IP-osoitetta ja muodosta yhteys WebFig;
-- Kun yhteys on muodostettu, määritä laite, joten sillä on aktiivinen Internet-yhteys https://mt.lv/configuration-fi;
-- Päivitä RouterOS-ohjelmisto uusimpaan versioon https://mt.lv/upgrade-fi;
-- Määritä "QuickSet, PTP Bridge AP" -valikossa seuraava: Valitse maa, jos haluat käyttää maa-asetusasetuksia;
-- Aseta antennin vahvistus käytetyn antennin mukaan;
-- Aseta reitittimen salasana alakenttään.
+- Siirry tietokoneesi verkkoyhteydet-osioon ja etsi langaton verkko nimeltä "*MikroTik-...*". Jatka yhteyden muodostamista siihen (tarkista tarrassa olevat langattomat salasanat);
+- Muodosta yhteys käyttämällä mobiilisovellusta. Vaihtoehtoisesti voit käyttää WebFigiä selaimessa tai "WinBox" konfiguraatiotyökalua osoitteessa [https://mt.lv/WinBox](https://mt.lv/WinBox); **useita määritysmenetelmiä on saatavilla saavutettavuuden varmistamiseksi;**
+- Aloita konfigurointi valitussa työkalussa käyttäen oletus-IP-osoitetta 192.168.88.1. Jos IP-osoite ei ole saatavilla, käytä WinBoxia ja valitse "Neighbors"-välilehti laitteen löytämiseksi;
+- Jatka yhteyden muodostamista MAC-osoitteen avulla. Käyttäjänimi on "admin", eikä salasanaa ole (tai joissakin malleissa tarkista käyttäjä- ja langattomat salasanat tarraan);
+- Klikkaa "Check for updates" -painiketta ja päivitä RouterOS uusimpaan versioon;
+- Laitteen manuaalista päivitystä varten siirry osoitteeseen mikrotik.com, valitse mallisi ja etsi tarvittavat paketit osiossa "Downloads";
+- Lataa ladatut paketit WebFigin tai WinBoxin "Files" -valikkoon ja käynnistä laite uudelleen;
+- Päivittämällä RouterOS-ohjelmiston uusimpaan versioon voit varmistaa optimaalisen suorituskyvyn, vakauden ja turvapäivitykset;
+- "QuickSet"-valikossa aseta seuraavat: Valitse maasi, jotta voit soveltaa maasääntelyasetuksia;
+- Aseta langattoman verkkosi salasana vasempaan kenttään;
+- Aseta reitittimesi salasana alaosaan.
 
 **Turvallisuustieto:**
 
@@ -466,14 +529,21 @@ En fonction de l'antenne utilisée, vous devez régler son gain et régler le pa
 
 **Premiers pas:**
 
-- Connectez l'appareil à l'injecteur PoE fourni avec un câble Ethernet;
-- Connectez l'injecteur PoE à votre périphérique réseau avec un serveur DHCP activé;
+- Ouvrez le capot supérieur et connectez une antenne externe (obligatoire);
+- Ouvrez le capot inférieur et connectez l'appareil à la source d'alimentation;
+- Connectez l'appareil à l'injecteur PoE inclus avec un câble Ethernet à l' extrémité *"data+power"*;
+- Connectez l'extrémité de données de l'injecteur PoE à l'ordinateur;
 - Connectez l'adaptateur secteur à l'injecteur PoE;
-- IP par défaut: 0.0.0.0, nom d'utilisateur: admin et il n'y a pas de mot de passe, utilisez un navigateur Web et l'adresse IP que vous avez reçue de votre serveur DHCP et connectez-vous à WebFig;
-- Une fois connecté, configurez l'appareil pour qu'il dispose d'une connexion Internet active https://mt.lv/configuration-fr;
-- Mettez à niveau le logiciel RouterOS vers la dernière version https://mt.lv/upgrade-fr;
-- Dans le menu "QuickSet, PTP Bridge AP", configurez les éléments suivants: Choisissez votre pays pour appliquer les paramètres de réglementation du pays;
-- Réglez le gain d'antenne, en fonction de l'antenne utilisée;
+- Accédez à la section des connexions réseau sur votre ordinateur et localisez le réseau sans fil nommé "*MikroTik-...*". Procédez à la connexion (vérifiez les mots de passe sans fil sur l'autocollant);
+- Établir une connexion à l'aide d'une application mobile. Vous pouvez également utiliser WebFig dans un navigateur Web ou l'outil de configuration "WinBox" à l'adresse [https://mt.lv/WinBox](https://mt.lv/WinBox); **plusieurs méthodes de configuration sont disponibles pour garantir l’accessibilité;**
+- Démarrez la configuration dans l'outil choisi en utilisant l'adresse IP par défaut 192.168.88.1. Si l'adresse IP n'est pas disponible, utilisez WinBox et choisissez l'onglet "Neighbors" pour trouver le périphérique;
+- Procédez à la connexion en utilisant l'adresse MAC. Le nom d'utilisateur est "admin", et il n'y a pas de mot de passe (ou, pour certains modèles, vérifiez les mots de passe utilisateur et sans fil sur l'autocollant);
+- Cliquez sur le bouton "Check for updates" et mettez à jour RouterOS vers la dernière version;
+- Pour une mise à jour manuelle de l'appareil, rendez-vous sur mikrotik.com, sélectionnez votre modèle et localisez les paquets requis dans la section "Downloads";
+- Téléchargez les packages téléchargés dans le menu "Files" de WebFig ou WinBox et redémarrez l'appareil;
+- En mettant à jour votre logiciel RouterOS vers la dernière version, vous pouvez garantir des performances optimales, une stabilité et des mises à jour de sécurité;
+- Dans le menu "QuickSet", configurez ce qui suit: Choisissez votre pays pour appliquer les paramètres de régulation du pays;
+- Configurez le mot de passe de votre réseau sans fil dans le champ de gauche;
 - Configurez le mot de passe de votre routeur dans le champ inférieur.
 
 **Information sur la sécurité:**
@@ -513,15 +583,22 @@ Ovisno o korištenoj anteni, morate postaviti njezino pojačanje i postaviti pos
 
 **Prvi koraci:**
 
-- Spojite uređaj na uključeni PoE injektor pomoću Ethernet kabela;
-- Povežite PoE injektor s mrežnim uređajem s omogućenim DHCP poslužiteljem;
-- Spojite adapter za napajanje na PoE injektor;
-- Zadani IP: 0.0.0.0, korisničko ime: admin i nema lozinke, koristite web preglednik i IP adresu koju ste dobili od DHCP poslužitelja i povežite se s WebFig;
-- Nakon spajanja konfigurirajte uređaj tako da ima aktivnu internetsku vezu https://mt.lv/configuration-hr;
-- Nadogradite softver RouterOS na najnoviju verziju https://mt.lv/upgrade-hr;
-- U izborniku "QuickSet, PTP Bridge AP" postavite sljedeće: Odaberite svoju zemlju da biste primijenili postavke regulacije zemlje;
-- Podesite pojačanje antene, ovisno o korišćenoj anteni;
-- U donjem polju postavite lozinku za usmjerivač.
+- Otvorite gornji poklopac i spojite vanjsku antenu (obavezno);
+- Otvorite donji poklopac i spojite uređaj na izvor napajanja;
+- Spojite uređaj na priloženi PoE injektor pomoću Ethernet kabela na kraju *"data+power"*;
+- Spojite podatkovni kraj PoE injektora na računalo;
+- Spojite strujni adapter na PoE injektor;
+- Idite do odjeljka mrežnih veza na računalu i pronađite bežičnu mrežu pod nazivom "*MikroTik-...*". Nastavite s povezivanjem s njim (provjerite bežične lozinke na naljepnici);
+- Uspostavite vezu pomoću mobilne aplikacije. Opcionalno, koristite WebFig u web pregledniku ili alat za konfiguraciju "WinBox" na [https://mt.lv/WinBox](https://mt.lv/WinBox); **dostupne su različite metode konfiguracije kako bi se osigurala pristupačnost;**
+- Pokrenite konfiguraciju unutar odabranog alata, koristeći zadanu IP adresu 192.168.88.1. Ako IP adresa nije dostupna, koristite WinBox i odaberite karticu "Neighbors" da biste pronašli uređaj;
+- Nastavite s povezivanjem putem MAC adrese. Korisničko ime je "admin", a nema lozinke (ili, za neke modele, provjerite korisničke i bežične lozinke na naljepnici);
+- Kliknite gumb "Check for updates" i ažurirajte RouterOS na najnoviju verziju;
+- Za ručnu nadogradnju uređaja posjetite mikrotik.com, odaberite svoj model i pronađite potrebne pakete u odjeljku "Downloads";
+- Prenesite preuzete pakete u WebFig ili WinBox "Files" izbornik i ponovno pokrenite uređaj;
+- Ažuriranjem RouterOS softvera na najnoviju verziju možete osigurati optimalne performanse, stabilnost i sigurnosna ažuriranja;
+- U "QuickSet" izborniku postavite sljedeće: Odaberite svoju zemlju da biste primijenili postavke regulacije za tu zemlju;
+- Postavite lozinku za svoju bežičnu mrežu u lijevo polje;
+- Postavite lozinku za svoj usmjerivač u donje polje.
 
 **Sigurnosne informacije:**
 
@@ -560,15 +637,22 @@ A használt antennától függően be kell állítania az erősítést, és a te
 
 **Első lépések:**
 
-- Csatlakoztassa a készüléket a mellékelt PoE injektorhoz Ethernet kábellel;
-- Csatlakoztassa a PoE injektort hálózati eszközéhez egy engedélyezett DHCP-kiszolgálóval;
-- Csatlakoztassa a hálózati adaptert a PoE injektorhoz;
-- Alapértelmezett IP: 0.0.0.0, felhasználónév: admin és nincs jelszó, használja a webböngészőt és a DHCP-kiszolgálótól kapott IP-címet, és csatlakozzon a WebFig;
-- A csatlakoztatás után konfigurálja az eszközt, tehát aktív internetkapcsolattal rendelkezik: https://mt.lv/configuration-hu;
-- Frissítse a RouterOS szoftvert a legújabb verzióra: https://mt.lv/upgrade-hu;
-- A "QuickSet, PTP Bridge AP" menüben állítsa be az alábbiakat: Válassza ki országát, hogy alkalmazza az országszabályozási beállításokat;
-- Állítsa be az antenna erősítését, az alkalmazott antennától függően;
-- Állítsa be az útválasztó jelszavát az alsó mezőben.
+- Nyissa ki a felső fedelet, és csatlakoztasson egy külső antennát (kötelező);
+- Nyissa ki az alsó fedelet, és csatlakoztassa a készüléket az áramforráshoz;
+- Csatlakoztassa az eszközt a mellékelt PoE befecskendezőhöz egy Ethernet-kábellel az *"data+power" - es* végéhez;
+- Csatlakoztassa a PoE injektor adatvégét a számítógéphez;
+- Csatlakoztassa a hálózati adaptert a PoE befecskendezőhöz;
+- Keresse meg számítógépén a hálózati kapcsolatok szakaszt, és keresse meg a „*MikroTik-...*” nevű vezeték nélküli hálózatot. Folytassa a csatlakozással (ellenőrizze a vezeték nélküli jelszavakat a matricán);
+- Kapcsolat létesítése mobilalkalmazás segítségével. Vagy használja a WebFig-et egy webböngészőben vagy a "WinBox" konfigurációs eszközt a [https://mt.lv/WinBox](https://mt.lv/WinBox) címen; **számos konfigurációs módszer áll rendelkezésre az akadálymentesség biztosításához;**
+- Indítsa el a konfigurációt az választott eszközön, az alapértelmezett 192.168.88.1 IP-cím használatával. Ha az IP-cím nem érhető el, használja a WinBoxot, és válassza ki a "Neighbors" lapot az eszköz megtalálásához;
+- Folytassa a kapcsolatot a MAC cím használatával. A felhasználónév "admin", és nincs jelszó (vagy néhány modell esetén ellenőrizze a felhasználói és vezeték nélküli jelszavakat a matricán);
+- Kattintson a "Check for updates" gombra, és frissítse a RouterOS-t a legújabb verzióra;
+- Az eszköz kézi frissítéséhez látogasson el a mikrotik.com oldalra, válassza ki a modelljét, és találja meg a szükséges csomagokat a "Downloads" részben;
+- Töltse fel a letöltött csomagokat a WebFig vagy WinBox "Files" menübe, majd indítsa újra az eszközt;
+- A RouterOS szoftver frissítésével a legújabb verzióra optimális teljesítményt, stabilitást és biztonsági frissítéseket biztosíthat;
+- A "QuickSet" menüben állítsa be a következőket: Válassza ki az országát a szabályozási beállítások alkalmazásához;
+- Állítsa be a vezeték nélküli hálózati jelszavát a bal oldali mezőben;
+- Állítsa be a router jelszavát az alsó mezőben.
 
 **Biztonsági információk:**
 
@@ -587,55 +671,42 @@ Gyártó: Mikrotikls SIA, Unijas 2, Riga, Lettország, LV1039.
 
 **Jegyzet:** Egyes modelleknél ellenőrizze a felhasználói és vezeték nélküli jelszavakat a matricán.
 
-**IT - Italiano. Guida veloce**:
+## IT - Italiano. Guida veloce
 
-*Questo dispositivo deve essere aggiornato a RouterOS v7.10.1 o alla versione più recente per garantire la conformità alle normative delle autorità locali.*
+:::warning
+Questo dispositivo deve essere aggiornato a RouterOS v7.10.1 o alla versione più recente per garantire la conformità alle normative delle autorità locali.
+È responsabilità dell'utente finale seguire le normative locali locali, incluso il funzionamento nei canali di frequenza legali, in uscita requisiti di alimentazione, cablaggio e selezione della frequenza dinamica (DFS). Tutti i dispositivi radio MikroTik devono essere installato professionalmente.
+:::
 
-*È responsabilità dell'utente finale seguire le normative locali locali, incluso il funzionamento nei canali di frequenza legali, in uscita requisiti di alimentazione, cablaggio e selezione della frequenza dinamica (DFS). Tutti i dispositivi radio MikroTik devono essere installato professionalmente.*
-
-Questo è un dispositivo di rete wireless. È possibile trovare il nome del modello del prodotto sull'etichetta della custodia (ID) - RB911G-5HPacD-NB (NetBox 5).
-![](./img/image2020-2-5_9-11-13.badge-94.png)
-
+*Questo è un dispositivo di rete wireless. È possibile trovare il nome del modello del prodotto sull'etichetta della custodia (ID) - RB911G-5HPacD-NB (NetBox 5).*
 *Visitare la pagina del manuale dell'utente su [https://mt.lv/um-it](https://mt.lv/um-it) per il manuale utente completamente aggiornato. Oppure scansiona il codice QR con il tuo cellulare.*
-
 *Specifiche tecniche, brochure e maggiori informazioni sui prodotti su [https://mikrotik.com/products](https://mikrotik.com/products)*
-
 *Le specifiche tecniche più importanti per questo prodotto si trovano nell'ultima pagina di questa Guida rapida.*
-
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)*
-
 *I dispositivi MikroTik sono per uso professionale. Se non si dispone di qualifiche, consultare un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
+
+![](./img/image2020-2-5_9-11-13.badge-94.png)
 
 A seconda dell'antenna utilizzata, è necessario impostarne il guadagno e impostare l'impostazione di installazione su '*Outdoor*'. Questo per garantire che l'EIRP soddisfi il limite fissato dalle autorità locali. Questo viene fatto nel menu Webfig Quickset.
 
 **Primi passi:**
 
-- Collegare il dispositivo all'iniettore PoE incluso con cavo Ethernet;
-- Collega l'iniettore PoE al tuo dispositivo di rete con un server DHCP abilitato;
-- Collegare l'adattatore di alimentazione all'iniettore PoE;
-- IP predefinito: 0.0.0.0, nome utente: admin e non c'è una password, usa un browser Web e l'indirizzo IP che hai ricevuto dal tuo server DHCP e connettiti a WebFig;
-- Una volta connesso, configura il dispositivo, quindi ha una connessione Internet attiva https://mt.lv/configuration-it;
-- Aggiorna il software RouterOS all'ultima versione https://mt.lv/upgrade-it;
-- Nel menu "QuickSet, PTP Bridge AP" impostare quanto segue: Scegliere il proprio paese per applicare le impostazioni relative alle normative nazionali;
-- Impostare il guadagno dell'antenna, a seconda dell'antenna utilizzata;
-- Imposta la password del router nel campo inferiore.
-
-**Informazioni sulla sicurezza:**
-
-- Prima di lavorare su qualsiasi apparecchiatura MikroTik, prestare attenzione ai pericoli connessi con i circuiti elettrici e conoscere le pratiche standard per la prevenzione degli incidenti. Il programma di installazione dovrebbe avere familiarità con le strutture, i termini e i concetti della rete.
-- Utilizzare solo l' alimentatore e accessori approvati dal produttore e quali possono essere trovato nella confezione originale di questo prodotto.
-- Questa apparecchiatura deve essere installata da personale addestrato e qualificato, secondo queste istruzioni di installazione. L'installatore è responsabile di assicurarsi che l'installazione dell'apparecchiatura sia conforme ai codici elettrici locali e nazionali. Non tentare di smontare, riparare o modificare il dispositivo.
-- Questo prodotto è progettato per essere montato all'esterno su un'asta. Leggere attentamente le istruzioni di montaggio prima di iniziare l'installazione. Il mancato utilizzo dell'hardware e della configurazione corretti o il rispetto delle procedure corrette potrebbe comportare una situazione pericolosa per le persone e danni al sistema.
-- Non possiamo garantire che non si verifichino incidenti o danni dovuti all'uso improprio del dispositivo. Utilizzare questo prodotto con cura e operare a proprio rischio!
-- Questo è un prodotto di classe A. In un ambiente domestico, questo prodotto potrebbe causare interferenze radio, nel qual caso all'utente potrebbe essere richiesto di adottare misure adeguate.
-- In caso di guasto del dispositivo, scollegarlo dall'alimentazione. Il modo più rapido per farlo è scollegare l'alimentatore dalla presa di corrente.
-- Per evitare la contaminazione dell'ambiente, separare il dispositivo dai rifiuti domestici e smaltirlo in modo sicuro, ad esempio, in aree designate. Acquisire familiarità con le procedure per trasportare correttamente l'attrezzatura ai punti di raccolta designati nella propria zona.
-
-**Esposizione alle radiazioni di radiofrequenza:** questa apparecchiatura MikroTik è conforme ai limiti di esposizione alle radiazioni FCC, IC e dell'Unione Europea stabiliti per un ambiente non controllato. Questo dispositivo MikroTik deve essere installato e utilizzato a una distanza non inferiore a 20 centimetri dal proprio corpo, utente professionale o pubblico.
-
-Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
-
-**Nota:** Per alcuni modelli, controlla le password utente e wireless sull'adesivo.
+- Aprire il coperchio superiore e collegare un'antenna esterna (obbligatoria);
+- Aprire il coperchio inferiore e collegare il dispositivo alla fonte di alimentazione;
+- Collegare il dispositivo all'iniettore PoE incluso con un cavo Ethernet all'estremità *"data+power"*;
+- Collegare l'estremità dati dell'iniettore PoE al computer;
+- Collegare l'alimentatore all'iniettore PoE;
+- Passare alla sezione delle connessioni di rete sul computer e individuare la rete wireless denominata "*MikroTik-...*". Procedi alla connessione ( controlla le password wireless sull'adesivo);
+- Stabilire una connessione tramite un'applicazione mobile. In alternativa, utilizza WebFig in un browser web o lo strumento di configurazione "WinBox" all'indirizzo [https://mt.lv/WinBox](https://mt.lv/WinBox); **sono disponibili diversi metodi di configurazione per garantire l’accessibilità;**
+- Inizia la configurazione all'interno dello strumento scelto, utilizzando l'indirizzo IP predefinito 192.168.88.1. Se l'indirizzo IP non è disponibile, utilizza WinBox e scegli la scheda "Neighbors" per trovare il dispositivo;
+- Prosegui per connetterti utilizzando l'indirizzo MAC. Il nome utente è "admin," e non c'è alcuna password (o, per alcuni modelli, controlla le password dell'utente e wireless sull'etichetta);
+- Fai clic sul pulsante "Check for updates" e aggiorna RouterOS all'ultima versione;
+- Per aggiornare manualmente il dispositivo, visitare mikrotik.com, selezionare il modello e individuare i pacchetti necessari nella sezione "Downloads";
+- Carica i pacchetti scaricati nel menu "Files" di WebFig o WinBox e riavvia il dispositivo;
+- Aggiornando il software RouterOS alla versione più recente, puoi garantire prestazioni ottimali, stabilità e aggiornamenti di sicurezza;
+- Nel menu "QuickSet" imposta quanto segue: Scegli il tuo paese per applicare le impostazioni di regolamentazione nazionale;
+- Imposta la password della tua rete wireless nel campo sinistro;
+- Imposta la password del tuo router nel campo inferiore.
 
 ## IS - Íslensku. Fljótur leiðarvísir
 
@@ -657,15 +728,22 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 
 **Fyrstu skrefin:**
 
-- Tengdu tækið við meðfylgjandi inndælingartæki með PoE með Ethernet snúru;
-- Tengdu PoE sprautuna við netbúnaðinn þinn með virkum DHCP netþjóni;
-- Tengdu rafmagnstengilinn við PoE inndælingartækið;
-- Sjálfgefið IP: 0.0.0.0, notandanafn: admin og það er ekkert lykilorð, notaðu vafra og IP-tölu sem þú hefur fengið frá DHCP netþjóninum þínum og tengdu WebFig;
-- Þegar tækið er tengt er það stillt þannig að það er með virka internettengingu https://mt.lv/configuration-is;
-- Uppfærðu RouterOS hugbúnaðinn í nýjustu útgáfuna https://mt.lv/upgrade-is;
-- Setjið upp eftirfarandi í valmyndinni "QuickSet, PTP Bridge AP": Veldu landið þitt til að beita stillingum landsreglugerðar;
-- Stilltu loftnetstyrkinn, eftir því hvaða loftnet er notað;
-- Settu upp lykilorð routersins í neðsta reitnum.
+- Opnaðu efri hlífina og tengdu ytra loftnet (skylda);
+- Opnaðu botnlokið og tengdu tækið við aflgjafa;
+- Tengdu tækið við meðfylgjandi PoE inndælingartæki með Ethernet snúru við enda *"data+power"*;
+- Tengdu gagnaenda PoE inndælingartækisins við tölvuna;
+- Tengdu straumbreytinn við PoE inndælingartækið;
+- Farðu í nettengingarhlutann á tölvunni þinni og finndu þráðlausa netið sem heitir "*MikroTik-...*". Haltu áfram að tengjast því (athugaðu þráðlausu lykilorðin á límmiðanum);
+- Búið til tengingu með því að nota farsímaforrit. Eða notaðu WebFig í vafra eða stilliverkfærið "WinBox" á [https://mt.lv/WinBox](https://mt.lv/WinBox); **margar stillingaraðferðir eru í boði til að tryggja aðgengi;**
+- Start konfigurasjonen innenfor det valgte verktøyet ved hjelp av standard IP-adresse 192.168.88.1. Hvis IP-adressen ikke er tilgjengelig, bruk WinBox og velg fanen "Neighbors" for å finne enheten;
+- Fortsett å koble til ved å bruke MAC-adressen. Brukernavnet er "admin", og det er ingen passord (eller, for noen modeller, sjekk bruker- og trådløse passord på etiketten);
+- Klikk på "Check for updates" -knappen og oppdater RouterOS til den nyeste versjonen;
+- Til að uppfæra tækið handvirkt, farðu á mikrotik.com, veldu módelið þitt og finndu nauðsynlegu pakkana í kaflanum "Downloads";
+- Hlaða niður pökkum á WebFig eða WinBox "Files" valmynd og endurræsa tækið;
+- Ved å oppgradere RouterOS-programvaren til den nyeste versjonen, kan du sikre optimal ytelse, stabilitet og sikkerhetsoppdateringer;
+- I "QuickSet" -menyen setter du opp følgende: Velg landet ditt for å bruke landsreguleringsinnstillinger;
+- Sett opp passordet for det trådløse nettverket ditt i det venstre feltet;
+- Sett opp passordet for ruteren din i det nedre feltet.
 
 **Öryggisupplýsingar:**
 
@@ -704,15 +782,22 @@ Avhengig av antennen som brukes, må du stille inn forsterkningen og sette insta
 
 **Første steg:**
 
-- Koble enheten til den medfølgende PoE-injektoren med Ethernet-kabel;
-- Koble PoE-injektoren til nettverksenheten din med en aktivert DHCP-server;
+- Åpne det øvre dekselet og koble til en ekstern antenne (obligatorisk);
+- Åpne bunndekselet og koble enheten til strømkilden;
+- Koble enheten til den medfølgende PoE-injektoren med en Ethernet-kabel til *"data+power"* -enden;
+- Koble dataenden av PoE-injektoren til datamaskinen;
 - Koble strømadapteren til PoE-injektoren;
-- Standard IP: 0.0.0.0, brukernavn: admin og det er ikke noe passord. Bruk en nettleser og IP-adressen du har mottatt fra DHCP-serveren og koble til WebFig;
-- Når du er tilkoblet, konfigurer enheten, så den har en aktiv Internett-tilkobling https://mt.lv/configuration-no;
-- Oppgrader RouterOS-programvaren til den nyeste versjonen https://mt.lv/upgrade-no;
-- Sett opp følgende i "QuickSet, PTP Bridge AP" -menyen: Velg ditt land, for å bruke innstillinger for landsregulering;
-- Still antenneforsterkningen, avhengig av hvilken antenne du bruker;
-- Sett opp rutepassordet ditt i nederste felt.
+- Naviger til delen for nettverkstilkoblinger på datamaskinen og finn det trådløse nettverket kalt "*MikroTik-...*". Fortsett å koble til den (sjekk de trådløse passordene på klistremerket);
+- Opprett forbindelse ved hjelp av en mobilapplikasjon. Alternativt kan du bruke WebFig i en nettleser eller konfigurasjonsverktøyet "WinBox" på [https://mt.lv/WinBox](https://mt.lv/WinBox); **flere konfigurasjonsmetoder er tilgjengelige for å sikre tilgjengelighet;**
+- Start konfigurasjonen innenfor det valgte verktøyet ved hjelp av standard IP-adresse 192.168.88.1. Hvis IP-adressen ikke er tilgjengelig, bruk WinBox og velg fanen "Neighbors" for å finne enheten;
+- Fortsett å koble til ved å bruke MAC-adressen. Brukernavnet er "admin", og det er ingen passord (eller, for noen modeller, sjekk bruker- og trådløse passord på etiketten);
+- Klikk på "Check for updates" -knappen og oppdater RouterOS til den nyeste versjonen;
+- For manuell oppdatering av enheten, gå til mikrotik.com, velg modellen din og finn de nødvendige pakkene i seksjonen "Downloads";
+- Last opp nedlastede pakker til WebFig eller WinBox "Files"-menyen og start enheten på nytt;
+- Ved å oppgradere RouterOS-programvaren til den nyeste versjonen, kan du sikre optimal ytelse, stabilitet og sikkerhetsoppdateringer;
+- I "QuickSet" -menyen setter du opp følgende: Velg landet ditt for å bruke landsreguleringsinnstillinger;
+- Sett opp passordet for det trådløse nettverket ditt i det venstre feltet;
+- Sett opp passordet for ruteren din i det nedre feltet.
 
 **Sikkerhetsinformasjon:**
 
@@ -751,15 +836,22 @@ Priklausomai nuo naudojamos antenos, turite nustatyti jos stiprinimą ir nustaty
 
 **Pirmieji žingsniai:**
 
-- Prijunkite įrenginį prie pridedamo „PoE“ purkštuvo Ethernet laidu;
-- Prijunkite „PoE“ purkštuvą prie savo tinklo įrenginio naudodami įgalintą DHCP serverį;
+- Atidarykite viršutinį dangtelį ir prijunkite išorinę anteną (privaloma);
+- Atidarykite apatinį dangtelį ir prijunkite įrenginį prie maitinimo šaltinio;
+- Prijunkite įrenginį prie pridedamo PoE purkštuko Ethernet kabeliu iki *"data+power"* galo;
+- Prijunkite PoE purkštuko duomenų galą prie kompiuterio;
 - Prijunkite maitinimo adapterį prie PoE purkštuko;
-- Numatytasis IP: 0.0.0.0, vartotojo vardas: admin ir slaptažodžio nėra, naudokite žiniatinklio naršyklę ir IP adresą, kurį gavote iš savo DHCP serverio, ir prisijunkite prie „WebFig“;
-- Prijungę sukonfigūruokite įrenginį, taigi jis turi aktyvų interneto ryšį https://mt.lv/configuration-lt;
-- Atnaujinkite „RouterOS“ programinę įrangą į naujausią versiją https://mt.lv/upgrade-lt;
-- "QuickSet, PTP Bridge AP" meniu nustatykite: Pasirinkite savo šalį, kad galėtumėte pritaikyti šalies reguliavimo parametrus;
-- Nustatykite antenos stiprinimą, atsižvelgiant į naudojamą anteną;
-- Apatiniame lauke nustatykite maršrutizatoriaus slaptažodį.
+- Kompiuteryje eikite į tinklo jungčių skyrių ir suraskite belaidį tinklą pavadinimu „*MikroTik-...*“. Prisijunkite prie jo (patikrinkite belaidžio ryšio slaptažodžius ant lipduko);
+- Sukurkite ryšį naudodami mobilųjį programėlę. Alternatyviai naudokite WebFig naršyklėje arba konfigūracijos įrankį "WinBox" adresu [https://mt.lv/WinBox](https://mt.lv/WinBox); **galimi keli konfigūravimo metodai prieinamumui užtikrinti;**
+- Pradėkite konfigūraciją pasirinktame įrankyje, naudodami numatytąją IP adresą 192.168.88.1. Jei IP adresas nepasiekiamas, naudokite WinBox ir pasirinkite skirtuką "Neighbors", kad rastumėte įrenginį;
+- Tęskite prisijungdami naudodami MAC adresą. Vartotojo vardas yra "admin", ir nėra slaptažodžio (arba, kai kuriems modeliams, patikrinkite vartotojo ir belaidžio slaptažodžius ant lipduko);
+- Paspauskite mygtuką "Check for updates" ir atnaujinkite RouterOS iki naujausios versijos;
+- Norėdami rankiniu būdu atnaujinti įrenginį, eikite į mikrotik.com, pasirinkite savo modelį ir raskite reikalingus paketus skiltyje "Downloads";
+- Įkraukite atsisiųstus paketus į WebFig arba WinBox "Files" meniu ir paleiskite įrenginį iš naujo;
+- Atnaujindami RouterOS programinę įrangą iki naujausios versijos, galite užtikrinti optimalų našumą, stabilumą ir saugumo atnaujinimus;
+- Meniu "QuickSet" nustatykite šiuos parametrus: Pasirinkite savo šalį, kad galėtumėte taikyti šalies reguliavimo nustatymus;
+- Nustatykite belaidžio tinklo slaptažodį kairėje srityje;
+- Nustatykite maršruto slaptažodį apačioje esančioje srityje.
 
 **Saugumo informacija:**
 
@@ -798,15 +890,22 @@ Atkarībā no izmantotās antenas jums jāiestata tās pastiprinājums un instal
 
 **Pirmie soļi:**
 
-- Pievienojiet ierīci PoE inžektoram ar Ethernet kabeli;
-- Pievienojiet PoE inžektoru savai tīkla ierīcei ar ieslēgtu DHCP serveri;
+- Atveriet augšējo vāku un pievienojiet ārējo antenu (obligāti);
+- Atveriet apakšējo vāku un pievienojiet ierīci strāvas avotam;
+- Pievienojiet ierīci komplektā iekļautajam PoE inžektoram ar Ethernet kabeli līdz *"data+power"* galam;
+- Pievienojiet PoE inžektora datu galu datoram;
 - Pievienojiet strāvas adapteri PoE inžektoram;
-- Noklusējuma IP: 0.0.0.0, lietotājvārds: admin un nav paroles, izmantojiet Web pārlūku un IP adresi, kuru esat saņēmis no sava DHCP servera, un izveidojiet savienojumu ar WebFig;
-- Pēc savienojuma konfigurējiet ierīci, lai tai būtu aktīvs Interneta savienojums https://mt.lv/configuration-lv;
-- Atjauniniet programmatūru RouterOS uz jaunāko versiju https://mt.lv/upgrade-lv;
-- Izvēlnē "QuickSet, PTP Bridge AP" veiciet tālāk minētās darbības: Izvēlieties valsti, lai lietotu valsts normatīvos iestatījumus;
-- Iestatiet antenas pastiprinājumu atkarībā no izmantotās antenas;
-- Apakšējā laukā iestatiet maršrutētāja paroli.
+- Datorā dodieties uz tīkla savienojumu sadaļu un atrodiet bezvadu tīklu ar nosaukumu "*MikroTik-...*". Turpiniet ar to izveidot savienojumu (pārbaudiet bezvadu paroles uz uzlīmes);
+- Izveidojiet savienojumu, izmantojot mobilās lietotnes. Kā alternatīvu varat izmantot WebFig pārlūkprogrammā vai konfigurācijas rīku "WinBox" vietnē [https://mt.lv/WinBox](https://mt.lv/WinBox); **vairāki konfigurēšanas veidi ir pieejami piekļūstamības nodrošināšanai;**
+- Sāciet konfigurēt izvēlētajā rīkā, izmantojot noklusēto IP adresi 192.168.88.1. Ja IP adrese nav pieejama, izmantojiet WinBox un izvēlieties cilni "Neighbors", lai atrastu ierīci;
+- Turpiniet savienojumu, izmantojot MAC adresi. Lietotājvārds ir "admin", un nav paroles (vai dažiem modeļiem pārbaudiet lietotāja un bezvadu paroles uz uzlīmes);
+- Noklikšķiniet uz pogas "Check for updates" un atjauniniet RouterOS līdz jaunākajai versijai;
+- Lai manuāli atjauninātu ierīci, apmeklējiet mikrotik.com, izvēlieties savu modeli un atrodiet nepieciešamās pakotnes sadaļā "Downloads";
+- Augšupielādējiet lejupielādētās pakotnes uz WebFig vai WinBox "Files" izvēlni un pārstartējiet ierīci;
+- Atjauninot savu RouterOS programmatūru līdz jaunākajai versijai, varat nodrošināt optimālu veiktspēju, stabilitāti un drošības atjauninājumus;
+- Sadaļā "QuickSet" iestatiet šādi: Izvēlieties savu valsti, lai piemērotu valsts regulējuma iestatījumus;
+- Iestatiet savu bezvadu tīkla paroli kreisajā laukumā;
+- Iestatiet savas maršruta paroli apakšējā laukumā.
 
 **Drošības informācija:**
 
@@ -845,15 +944,22 @@ Skont l-antenna użata, trid issettja l-gwadann tagħha u ssettja l-issettjar ta
 
 **L-ewwel passi:**
 
-- Qabbad it-tagħmir mal-injettur PoE inkluż mal-kejbil Ethernet;
-- Qabbad l-injettur PoE mat-tagħmir tan-Netwerk tiegħek ma 'server DHCP attivat;
+- Iftaħ il-qoxra ta 'fuq u qabbad antenna esterna (obbligatorju);
+- Iftaħ il-qoxra tal-qiegħ u qabbad l-apparat mas-sors tal-enerġija;
+- Qabbad l-apparat mal-injettur PoE inkluż b'kejbil Ethernet mat-tarf *"data+power"*;
+- Qabbad it-tarf tad-dejta tal-injettur PoE mal-kompjuter;
 - Qabbad l-adapter tal-enerġija mal-injettur PoE;
-- Default IP: 0.0.0.0, isem l-utent: admin u m'hemm l-ebda password, uża Web browser u l-indirizz IP li rċevejt mis-server DHCP tiegħek u qabbad mal WebFig;
-- Ladarba jkun ikkonfigurat it-tagħmir, huwa għandu konnessjoni tal-internet attiva https://mt.lv/configuration-mt;
-- Aġġorna s-softwer RouterOS għall-aħħar verżjoni https://mt.lv/upgrade-mt;
-- Fil-menu "QuickSet, PTP Bridge AP" waqqaf dan li ġej: Agħżel il-pajjiż tiegħek, biex tapplika l-issettjar tar-regolamentazzjoni tal-pajjiż;
-- Issettja l-gwadann ta 'l-antenna, skond l-antenna użata;
-- Twaqqaf il-password tar-router tiegħek fil-qasam tal-qiegħ.
+- Innaviga lejn is-sezzjoni tal-konnessjonijiet tan-netwerk fuq il-kompjuter tiegħek u sib in-netwerk bla fili bl-isem "*MikroTik-...*". Ipproċedi biex tikkonnettja magħha (iċċekkja l-passwords mingħajr fili fuq l-istiker);
+- Ewlenija bl-użu ta 'applikazzjoni mobbli. Bħala alternattiva, uża l-WebFig f'browser jew l-għodda ta' konfigurazzjoni "WinBox" fuq [https://mt.lv/WinBox](https://mt.lv/WinBox); **metodi multipli ta’ konfigurazzjoni huma disponibbli biex tiġi żgurata l-aċċessibbiltà;**
+- Ibda l-konfigurazzjoni fi ħdan l-għażla tal-għodda, bl-użu tal-indirizz IP predefinit 192.168.88.1. Jekk l-indirizz IP mhux disponibbli, uża l-WinBox u għażel it-tab "Neighbors" biex issib id-dispożitt;
+- Żomm mill-quddiem biex tikkolet b'indirizz MAC. L-username huwa "admin," u m'hemm l-ebda password (jew, għal xi mudelli, iċċekkja l-kodiċijiet tal-utent u t-tal-wi-fi fuq l-isticker);
+- Ikklikkja fuq il-buttuna "Check for updates" u agħġorna l-RouterOS għall-aħħar verżjoni;
+- Għal aġġornament manwali tal-apparat, żur mikrotik.com, agħżel il-mudell tiegħek u sib il-pakketti meħtieġa fis-sezzjoni "Downloads";
+- Uploadja tal-pakketti miżjuda fil-menu "Files" ta' WebFig jew WinBox u rerew boot l-apparat;
+- Billi taġġorna l-software RouterOS għall-aħħar verżjoni, tista 'tiżgura prestazzjoni, stabbiltà u aġġornamenti ta' sikurezza ottimali;
+- Fl-menù "QuickSet" iwaqqaf l-iskont segwenti: Agħżel pajjiżek biex tapplika settings tar-regolazzjoni tal-pajjiż;
+- Isetta il-password tal-netwerk tal-wi-fi tiegħek fis-suq;
+- Isetta il-password tar-router tiegħek fis-suq.
 
 **Informazzjoni dwar is-Sikurezza:**
 
@@ -892,14 +998,21 @@ Afhankelijk van de gebruikte antenne, moet u de versterking instellen en de inst
 
 **Eerste stappen:**
 
-- Sluit het apparaat aan op de meegeleverde PoE-injector met Ethernet-kabel;
-- Verbind de PoE-injector met uw netwerkapparaat met een ingeschakelde DHCP-server;
+- Open de bovenklep en sluit een externe antenne aan (verplicht);
+- Open de onderklep en sluit het apparaat aan op de stroombron;
+- Sluit het apparaat aan op de meegeleverde PoE-injector met een Ethernet-kabel aan het *"data+power" -* uiteinde;
+- Sluit het gegevensuiteinde van de PoE-injector aan op de computer;
 - Sluit de voedingsadapter aan op de PoE-injector;
-- Standaard IP: 0.0.0.0, gebruikersnaam: admin en er is geen wachtwoord, gebruik een webbrowser en het IP-adres dat u van uw DHCP-server hebt ontvangen en maak verbinding met WebFig;
-- Eenmaal verbonden, configureert u het apparaat, zodat het een actieve internetverbinding heeft https://mt.lv/configuration-nl;
-- Upgrade de RouterOS-software naar de nieuwste versie https://mt.lv/upgrade-nl;
-- Stel in het "QuickSet, PTP Bridge AP" -menu het volgende in: Kies uw land om de landregelgevingsinstellingen toe te passen;
-- Stel de antenneversterking in, afhankelijk van de gebruikte antenne;
+- Navigeer naar het gedeelte met netwerkverbindingen op uw computer en zoek het draadloze netwerk met de naam "*MikroTik-...*". Ga verder om er verbinding mee te maken (controleer de draadloze wachtwoorden op de sticker);
+- Maak verbinding met behulp van een mobiele applicatie. Als alternatief kunt u WebFig gebruiken in een webbrowser of het configuratiehulpmiddel "WinBox" op [https://mt.lv/WinBox](https://mt.lv/WinBox); **er zijn meerdere configuratiemethoden beschikbaar om toegankelijkheid te waarborgen;**
+- Start de configuratie binnen het gekozen gereedschap met het standaard IP-adres 192.168.88.1. Als het IP-adres niet beschikbaar is, gebruik WinBox en kies het tabblad "Neighbors" om het apparaat te vinden;
+- Ga verder met verbinden met behulp van het MAC-adres. De gebruikersnaam is "admin" en er is geen wachtwoord (of, voor sommige modellen, controleer de gebruikers- en draadloze wachtwoorden op de sticker);
+- Klik op de knop "Check for updates" en update RouterOS naar de nieuwste versie;
+- Voor een handmatige update van het apparaat, ga naar mikrotik.com, selecteer uw model en vind de benodigde pakketten in de sectie "Downloads";
+- Upload gedownloade pakketten naar het WebFig- of WinBox-"Files"-menu en herstart het apparaat;
+- Door uw RouterOS-software bij te werken naar de nieuwste versie, kunt u optimale prestaties, stabiliteit en beveiligingsupdates garanderen;
+- In het "QuickSet"-menu stelt u het volgende in: Kies uw land om landreguleringsinstellingen toe te passen;
+- Stel uw draadloze netwerkwachtwoord in het linker veld in;
 - Stel uw routerwachtwoord in het onderste veld in.
 
 **Veiligheidsinformatie:**
@@ -939,15 +1052,22 @@ W zależności od używanej anteny należy ustawić jej wzmocnienie i ustawić u
 
 **Pierwsze kroki:**
 
-- Podłącz urządzenie do dołączonego wtryskiwacza PoE za pomocą kabla Ethernet;
-- Podłącz wtryskiwacz PoE do urządzenia sieciowego z włączonym serwerem DHCP;
+- Otwórz górną pokrywę i podłącz antenę zewnętrzną (obowiązkowo);
+- Otwórz dolną pokrywę i podłącz urządzenie do źródła zasilania;
+- Podłącz urządzenie do dołączonego wtryskiwacza PoE za pomocą kabla Ethernet do końca *"data+power"*;
+- Podłącz końcówkę danych wtryskiwacza PoE do komputera;
 - Podłącz zasilacz do iniektora PoE;
-- Domyślny adres IP: 0.0.0.0, nazwa użytkownika: admin i nie ma hasła, użyj przeglądarki internetowej i adresu IP otrzymanego z serwera DHCP i połącz się z WebFig;
-- Po podłączeniu skonfiguruj urządzenie, aby miało aktywne połączenie z Internetem https://mt.lv/configuration-pl;
-- Zaktualizuj oprogramowanie RouterOS do najnowszej wersji https://mt.lv/upgrade-pl;
-- W menu "QuickSet, PTP Bridge AP" skonfiguruj: Wybierz swój kraj, aby zastosować ustawienia przepisów krajowych;
-- Ustaw wzmocnienie anteny, w zależności od użytej anteny;
-- Ustaw hasło routera w dolnym polu.
+- Przejdź do sekcji połączeń sieciowych na swoim komputerze i zlokalizuj sieć bezprzewodową o nazwie „*MikroTik-...*”. Kontynuuj, aby się z nim połączyć (sprawdź hasła sieci bezprzewodowej na naklejce);
+- Utwórz połączenie za pomocą aplikacji mobilnej. Alternatywnie użyj WebFig w przeglądarce internetowej lub narzędzia konfiguracyjnego "WinBox" pod adresem [https://mt.lv/WinBox](https://mt.lv/WinBox); **dostępnych jest wiele metod konfiguracji w celu zapewnienia dostępności;**
+- Rozpocznij konfigurację w wybranym narzędziu, używając domyślnego adresu IP 192.168.88.1. Jeśli adres IP nie jest dostępny, użyj WinBoxa i wybierz zakładkę "Neighbors", aby odnaleźć urządzenie;
+- Przejdź do połączenia za pomocą adresu MAC. Nazwa użytkownika to "admin", a hasła brak (lub, dla niektórych modeli, sprawdź hasła użytkownika i do sieci bezprzewodowej na naklejce);
+- Kliknij przycisk "Check for updates" i zaktualizuj RouterOS do najnowszej wersji;
+- Aby ręcznie zaktualizować urządzenie, odwiedź mikrotik.com, wybierz swój model i znajdź wymagane pakiety w sekcji "Downloads";
+- Prześlij pobrane paczki do menu "Files" WebFig lub WinBox i zrestartuj urządzenie;
+- Aktualizując oprogramowanie RouterOS do najnowszej wersji, zapewnisz optymalną wydajność, stabilność i aktualizacje zabezpieczeń;
+- W menu "QuickSet" skonfiguruj następujące: Wybierz swój kraj, aby zastosować ustawienia regulacji krajowej;
+- Skonfiguruj hasło do swojej sieci bezprzewodowej w lewym polu;
+- Skonfiguruj hasło do routera w dolnym polu.
 
 **Informacje dotyczące bezpieczeństwa:**
 
@@ -986,14 +1106,21 @@ Dependendo da antena usada, você deve definir seu ganho e definir a configuraç
 
 **Primeiros passos:**
 
-- Conecte o dispositivo ao injetor PoE incluído com o cabo Ethernet;
-- Conecte o injetor PoE ao seu dispositivo de rede com um servidor DHCP habilitado;
+- Abra a tampa superior e conecte uma antena externa (obrigatório);
+- Abra a tampa inferior e conecte o dispositivo à fonte de alimentação;
+- Conecte o dispositivo ao injetor PoE incluído com um cabo Ethernet na extremidade *"data+power"*;
+- Conecte a extremidade de dados do injetor PoE ao computador;
 - Conecte o adaptador de energia ao injetor PoE;
-- IP padrão: 0.0.0.0, nome de usuário: admin e não há senha, use um navegador da Web e o endereço IP que você recebeu do seu servidor DHCP e conecte-se ao WebFig;
-- Uma vez conectado, configure o dispositivo, para que ele tenha uma conexão ativa com a Internet https://mt.lv/configuration-pt;
-- Atualize o software RouterOS para a versão mais recente https://mt.lv/upgrade-pt;
-- No menu "QuickSet, PTP Bridge AP", configure o seguinte: Escolha o seu país para aplicar as configurações de regulamentação do país;
-- Defina o ganho da antena, dependendo da antena usada;
+- Navegue até a seção de conexões de rede em seu computador e localize a rede sem fio chamada "*MikroTik-...*". Prossiga para conectar-se a ele (verifique as senhas wireless no adesivo);
+- Estabelecer uma conexão usando um aplicativo móvel. Alternativamente, use o WebFig em um navegador da web ou a ferramenta de configuração "WinBox" em [https://mt.lv/WinBox](https://mt.lv/WinBox); **estão disponíveis vários métodos de configuração para garantir a acessibilidade;**
+- Inicie a configuração dentro da ferramenta escolhida, usando o endereço IP padrão 192.168.88.1. Se o endereço IP não estiver disponível, use o WinBox e escolha a guia "Neighbors" para encontrar o dispositivo;
+- Prossiga para se conectar usando o endereço MAC. O nome de usuário é "admin", e não há senha (ou, para alguns modelos, verifique as senhas do usuário e sem fio no adesivo);
+- Clique no botão "Check for updates" e atualize o RouterOS para a versão mais recente;
+- Para atualizar manualmente o dispositivo, visite mikrotik.com, selecione o seu modelo e localize os pacotes necessários na seção "Downloads";
+- Faça o upload dos pacotes baixados para o menu "Files" do WebFig ou WinBox e reinicie o dispositivo;
+- Ao atualizar seu software RouterOS para a versão mais recente, você pode garantir desempenho, estabilidade e atualizações de segurança ideais;
+- No menu "QuickSet", configure o seguinte: Escolha o seu país para aplicar as configurações de regulamentação do país;
+- Configure a senha da sua rede sem fio no campo esquerdo;
 - Configure a senha do seu roteador no campo inferior.
 
 **Informação de Segurança:**
@@ -1033,14 +1160,21 @@ Este responsabilitatea utilizatorilor finali să urmeze reglementările locale a
 
 **Primii pasi:**
 
-- Conectați dispozitivul la injectorul PoE inclus cu cablu Ethernet;
-- Conectați injectorul PoE la dispozitivul dvs. de rețea cu un server DHCP activat;
+- Deschideți capacul superior și conectați o antenă externă (obligatoriu);
+- Deschideți capacul inferior și conectați dispozitivul la sursa de alimentare;
+- Conectați dispozitivul la injectorul PoE inclus cu un cablu Ethernet la capătul *"data+power"*;
+- Conectați capătul de date al injectorului PoE la computer;
 - Conectați adaptorul de alimentare la injectorul PoE;
-- IP implicit: 0.0.0.0, nume utilizator: admin și nu există parolă, utilizați un browser Web și adresa IP pe care ați primit-o de la serverul dvs. DHCP și conectați-vă la WebFig;
-- Odată conectat configurați dispozitivul, deci are o conexiune la Internet activă https://mt.lv/configuration-ro;
-- Actualizați software-ul RouterOS la cea mai recentă versiune https://mt.lv/upgrade-ro;
-- În meniul "QuickSet, PTP Bridge AP" configurați următoarele: Alegeți-vă țara, pentru a aplica setările de reglementare a țării;
-- Setați câștigul antenei, în funcție de antena folosită;
+- Navigați la secțiunea de conexiuni la rețea de pe computer și localizați rețeaua fără fir numită „*MikroTik-...*”. Continuați să vă conectați la acesta (verificați parolele wireless de pe autocolant);
+- Stabiliți o conexiune folosind o aplicație mobilă. Alternativ, utilizați WebFig într-un browser web sau instrumentul de configurare "WinBox" la [https://mt.lv/WinBox](https://mt.lv/WinBox); **sunt disponibile mai multe metode de configurare pentru a asigura accesibilitatea;**
+- Începeți configurarea în instrumentul ales, utilizând adresa IP implicită 192.168.88.1. Dacă adresa IP nu este disponibilă, utilizați WinBox și alegeți fila "Neighbors" pentru a găsi dispozitivul;
+- Continuați să vă conectați utilizând adresa MAC. Numele de utilizator este "admin", și nu există nicio parolă (sau, pentru unele modele, verificați parolele de utilizator și wireless de pe autocolant);
+- Faceți clic pe butonul "Check for updates" și actualizați RouterOS la cea mai recentă versiune;
+- Pentru actualizarea manuală a dispozitivului, accesați mikrotik.com, selectați modelul dvs. și găsiți pachetele necesare în secțiunea "Downloads";
+- Încărcați pachetele descărcate în meniul "Files" al WebFig sau WinBox și reporniți dispozitivul;
+- Prin actualizarea software-ului RouterOS la cea mai recentă versiune, puteți asigura performanțe, stabilitate și actualizări de securitate optime;
+- În meniul "QuickSet" configurați următoarele: Alegeți țara pentru a aplica setările de reglementare ale țării;
+- Configurați parola rețelei wireless în câmpul din stânga;
 - Configurați parola routerului în câmpul de jos.
 
 **Informații de siguranță:**
@@ -1080,15 +1214,22 @@ V závislosti od použitej antény musíte nastaviť jej zisk a nastaviť inšta
 
 **Prvé kroky:**
 
-- Pripojte zariadenie k dodávanému injektoru PoE pomocou kábla Ethernet;
-- Pripojte PoE injektor k vášmu sieťovému zariadeniu pomocou povoleného servera DHCP;
+- Otvorte horný kryt a pripojte externú anténu (povinné);
+- Otvorte spodný kryt a pripojte zariadenie k zdroju napájania;
+- Pripojte zariadenie k priloženému PoE injektoru pomocou ethernetového kábla ku koncu *"data+power"*;
+- Pripojte dátový koniec PoE injektora k počítaču;
 - Pripojte napájací adaptér k PoE injektoru;
-- Predvolená adresa IP: 0.0.0.0, meno používateľa: admin a nie je zadané heslo, použite webový prehliadač a adresu IP, ktorú ste dostali od servera DHCP, a pripojte sa k WebFig;
-- Po pripojení nakonfigurujte zariadenie tak, aby malo aktívne internetové pripojenie https://mt.lv/configuration-sk;
-- Inovujte softvér RouterOS na najnovšiu verziu https://mt.lv/upgrade-sk;
-- V ponuke "QuickSet, PTP Bridge AP" nastavte nasledujúce možnosti: Vyberte svoju krajinu, ak chcete použiť nastavenia krajiny;
-- Nastavte zisk antény v závislosti od použitej antény;
-- V spodnom poli nastavte heslo smerovača.
+- Prejdite do sekcie sieťových pripojení na vašom počítači a nájdite bezdrôtovú sieť s názvom „*MikroTik-...*“. Pripojte sa k nemu (skontrolujte bezdrôtové heslá na nálepke);
+- Vytvorte pripojenie pomocou mobilnej aplikácie. Alternatívne použite WebFig v webovom prehliadači alebo nástroj na konfiguráciu "WinBox" na adrese [https://mt.lv/WinBox](https://mt.lv/WinBox); **na zabezpečenie prístupnosti sú k dispozícii viaceré metódy konfigurácie;**
+- Spustite konfiguráciu vo vybranom nástroji s predvolenou IP adresou 192.168.88.1. Ak adresa IP nie je k dispozícii, použite WinBox a vyberte kartu "Neighbors", aby ste zariadenie našli;
+- Pokračujte v pripájaní pomocou MAC adresy. Užívateľské meno je "admin" a nie je žiadne heslo (alebo, pre niektoré modely, skontrolujte užívateľské a bezdrôtové heslá na štítku);
+- Kliknite na tlačidlo "Check for updates" a aktualizujte RouterOS na najnovšiu verziu;
+- Na manuálnu aktualizáciu zariadenia navštívte mikrotik.com, vyberte svoj model a nájdite požadované balíčky v sekcii "Downloads";
+- Nahrajte stiahnuté balíky do menu "Files" vo WebFig alebo WinBox a reštartujte zariadenie;
+- Aktualizáciou softvéru RouterOS na najnovšiu verziu môžete zabezpečiť optimálny výkon, stabilitu a bezpečnostné aktualizácie;
+- V menu "QuickSet" nastavte nasledujúce: Vyberte svoju krajinu, aby ste aplikovali nastavenia regulácie krajiny;
+- Nastavte heslo k vašej bezdrôtovej sieti v ľavom poli;
+- Nastavte heslo k vášmu routeru v dolnom poli.
 
 **Bezpečnostné informácie:**
 
@@ -1127,15 +1268,22 @@ Glede na uporabljeno anteno morate nastaviti njeno ojačenje in nastavitev names
 
 **Prvi koraki:**
 
-- Napravo priključite na priložen PoE injektor s kablom Ethernet;
-- Priključite brizgalno PoE na omrežno napravo z omogočenim strežnikom DHCP;
-- Napajalnik priključite na injektor PoE;
-- Privzeti IP: 0.0.0.0, uporabniško ime: admin in ni gesla, uporabite spletni brskalnik in naslov IP, ki ste ga prejeli od strežnika DHCP, in se povežite z WebFig;
-- Ko je povezava konfigurirana, tako da ima aktivno internetno povezavo https://mt.lv/configuration-sl;
-- Nadgradite programsko opremo RouterOS na najnovejšo različico https://mt.lv/upgrade-sl;
-- V meniju "QuickSet, PTP Bridge AP" nastavite naslednje: Izberite državo in uporabite nastavitve države;
-- Nastavite ojačanje antene, odvisno od uporabljene antene;
-- V spodnjem polju nastavite geslo usmerjevalnika.
+- Odprite zgornji pokrov in priključite zunanjo anteno (obvezno);
+- Odprite spodnji pokrov in priključite napravo na vir napajanja;
+- Povežite napravo s priloženim injektorjem PoE z ethernetnim kablom na koncu *"data+power"*;
+- Priključite podatkovni konec injektorja PoE na računalnik;
+- Priključite napajalnik na injektor PoE;
+- Pomaknite se do razdelka za omrežne povezave na vašem računalniku in poiščite brezžično omrežje z imenom "*MikroTik-...*". Nadaljujte s povezavo (preverite brezžična gesla na nalepki);
+- Ustvarite povezavo z uporabo mobilne aplikacije. Kot alternativo uporabite WebFig v spletnem brskalniku ali orodje za konfiguracijo "WinBox" na [https://mt.lv/WinBox](https://mt.lv/WinBox); **na voljo je več metod konfiguracije za zagotovitev dostopnosti;**
+- Začnite konfiguracijo znotraj izbranega orodja, uporabite privzeti IP naslov 192.168.88.1. Če IP naslov ni na voljo, uporabite WinBox in izberite zavihek "Neighbors", da najdete napravo;
+- Nadaljujte s povezovanjem z uporabo MAC naslova. Uporabniško ime je "admin," in gesla ni (ali, za nekatere modele, preverite gesla za uporabnika in brezžična gesla na nalepki);
+- Kliknite gumb "Check for updates" in posodobite RouterOS na najnovejšo različico;
+- Za ročno posodobitev naprave obiščite mikrotik.com, izberite svoj model in poiščite potrebne pakete v razdelku "Downloads";
+- Naložite prenesene pakete v meni "Files" WebFig ali WinBox in znova zaženite napravo;
+- Z nadgradnjo programske opreme RouterOS na najnovejšo različico lahko zagotovite optimalno delovanje, stabilnost in posodobitve varnosti;
+- V meniju "QuickSet" nastavite naslednje: Izberite svojo državo, da uporabite nastavitve regulacije države;
+- Nastavite geslo za svoje brezžično omrežje v levem polju;
+- Nastavite geslo za svoj usmerjevalnik v spodnjem polju.
 
 **Varnostne informacije:**
 
@@ -1174,14 +1322,21 @@ Beroende på vilken antenn som används måste du ställa in dess förstärkning
 
 **Första stegen:**
 
-- Anslut enheten till den medföljande PoE-injektorn med Ethernet-kabel;
-- Anslut PoE-injektorn till din nätverksenhet med en aktiverad DHCP-server;
-- Anslut nätadaptern till PoE-injektorn;
-- Standard-IP: 0.0.0.0, användarnamn: admin och det finns inget lösenord, använd en webbläsare och IP-adressen du har fått från din DHCP-server och anslut till WebFig;
-- När du är ansluten konfigurerar du enheten så att den har en aktiv internetanslutning https://mt.lv/configuration-sv;
-- Uppgradera RouterOS-programvaran till den senaste versionen https://mt.lv/upgrade-sv;
-- I "QuickSet, PTP Bridge AP" -menyn ställer du in följande: Välj ditt land, för att tillämpa landets regleringsinställningar;
-- Ställ in antennförstärkningen, beroende på vilken antenn som används;
+- Öppna den övre luckan och anslut en extern antenn (obligatoriskt);
+- Öppna bottenluckan och anslut enheten till strömkällan;
+- Anslut enheten till den medföljande PoE-injektorn med en Ethernet-kabel till *"data+power"* - änden;
+- Anslut dataänden på PoE-injektorn till datorn;
+- Anslut strömadaptern till PoE-injektorn;
+- Navigera till avsnittet för nätverksanslutningar på din dator och leta reda på det trådlösa nätverket som heter "*MikroTik-...*". Fortsätt att ansluta till den (kontrollera de trådlösa lösenorden på klistermärket);
+- Skapa en anslutning med hjälp av en mobilapplikation. Alternativt använd WebFig i en webbläsare eller konfigurationsverktyget "WinBox" på [https://mt.lv/WinBox](https://mt.lv/WinBox); **flera konfigurationsmetoder är tillgängliga för att säkerställa tillgänglighet;**
+- Påbörja konfigurationen inom det valda verktyget med standard IP-adress 192.168.88.1. Om IP-adressen inte är tillgänglig, använd WinBox och välj fliken "Neighbors" för att hitta enheten;
+- Fortsätt att ansluta med hjälp av MAC-adressen. Användarnamnet är "admin" och det finns inget lösenord (eller, för vissa modeller, kontrollera användar- och trådlösa lösenord på klistermärket);
+- Klicka på knappen "Check for updates" och uppdatera RouterOS till den senaste versionen;
+- För manuell uppdatering av enheten, gå till mikrotik.com, välj din modell och hitta de nödvändiga paketen i avsnittet "Downloads";
+- Ladda upp nedladdade paket till WebFig eller WinBox "Files" -menyn och starta om enheten;
+- Genom att uppgradera din RouterOS-programvara till den senaste versionen kan du säkerställa optimal prestanda, stabilitet och säkerhetsuppdateringar;
+- I menyn "QuickSet" konfigurerar du följande: Välj ditt land för att tillämpa landsregleringsinställningar;
+- Ställ in ditt trådlösa nätverkslösenord i det vänstra fältet;
 - Ställ in ditt routerlösenord i det nedre fältet.
 
 **Säkerhetsinformation:**
@@ -1221,15 +1376,22 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 **第一步：**
 
-- 用以太网电缆将设备连接到随附的PoE注入器；
-- 使用启用的DHCP服务器将PoE注入器连接到网络设备；
-- 将电源适配器连接到PoE注入器；
-- 默认IP：0.0.0.0，用户名：admin，没有密码，使用Web浏览器和从DHCP服务器收到的IP地址并连接到WebFig。
-- 连接后，配置设备，使其具有活动的Internet连接https://mt.lv/configuration-zh
-- 将RouterOS软件升级到最新版本https://mt.lv/upgrade-zh
-- 在"QuickSet, PTP Bridge AP"菜单中设置以下内容：选择您的国家/地区，以应用国家/地区法规设置。
-- 根据使用的天线设置天线增益。
-- 在底部字段中设置路由器密码。
+- 打开上盖，外接天线（必备）；
+- 打开底盖，连接设备电源；
+- *使用连接到"data+power"* 端的以太网电缆将设备连接到随附的 PoE 注入器 ；
+- 将PoE供电器的数据端连接到电脑；
+- 将电源适配器连接到 PoE 供电器；
+- 导航到计算机上的网络连接部分，找到名为“ *MikroTik-...*”的无线网络。继续连接（检查标签上的无线密码）；
+- 使用移动应用程序建立连接。或者，使用WebFig在Web浏览器中或在[https://mt.lv/WinBox](https://mt.lv/WinBox) 上的"WinBox"配置工具; **提供多种配置方法以确保可访问性；**
+- 在所选工具中使用默认IP地址192.168.88.1开始配置。如果IP地址不可用，请使用WinBox并选择“邻居”选项卡查找设备;
+- 继续使用MAC地址进行连接。用户名为"admin"，没有密码（或者，对于某些型号，请检查贴纸上的用户和无线密码）;
+- 单击"Check for updates"按钮并将RouterOS更新到最新版本;
+- 要手动更新设备，请访问 mikrotik.com，选择您的型号，并在"Downloads"部分找到所需的软件包；
+- 将下载的软件包上传到WebFig或WinBox的“Files”菜单，并重新启动设备;
+- 通过将RouterOS软件升级到最新版本，可以确保最佳性能、稳定性和安全更新;
+- 在"QuickSet"菜单中设置以下内容: 选择您的国家以应用国家法规设置;
+- 在左侧字段中设置您的无线网络密码;
+- 在底部字段中设置您的路由器密码。
 
 **安全信息：**
 
@@ -1268,15 +1430,22 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 **Первые шаги:**
 
-- Подключите устройство к входящему в комплект инжектору PoE с помощью кабеля Ethernet;
-- Подключите инжектор PoE к сетевому устройству с включенным DHCP-сервером;
-- Подключите адаптер питания к инжектору PoE;
-- IP по умолчанию: 0.0.0.0, имя пользователя: admin и пароль отсутствует, используйте веб-браузер и IP-адрес, полученный от вашего DHCP-сервера, и подключитесь к WebFig;
-- После подключения настройте устройство, чтобы у него было активное подключение к Интернету https://mt.lv/configuration-ru;
-- Обновите программное обеспечение RouterOS до последней версии https://mt.lv/upgrade-ru;
-- В меню "QuickSet, PTP Bridge AP" настройте следующее: Выберите свою страну, чтобы применить настройки регулирования нормативов;
-- Установите усиление антенны в зависимости от используемой антенны;
-- Установите пароль маршрутизатора в нижнем поле.
+- Откройте верхнюю крышку и подключите внешнюю антенну (обязательно);
+- Откройте нижнюю крышку и подключите устройство к источнику питания;
+- Подключите устройство к PoE-инжектору, который входит в комплект при помощью кабеля Ethernet к *"data+power"*;
+- Подключите конец данных инжектора PoE к компьютеру;
+- Подключите адаптер питания к PoE инжектору;
+- Перейдите в раздел сетевых подключений на вашем компьютере и найдите беспроводную сеть с именем "*MikroTik-...*" Подключитесь к ней (проверьте пароль беспроводной сети на наклейке);
+- Установите соединение с помощью мобильного приложения. В качестве альтернативы используйте WebFig в веб-браузере или инструмент конфигурации "WinBox" по адресу [https://mt.lv/WinBox](https://mt.lv/WinBox); **существует несколько методов настройки для обеспечения доступности;**
+- Начните настройку в выбранном инструменте, используя стандартный IP-адрес 192.168.88.1. Если IP-адрес недоступен, используйте WinBox и выберите вкладку "Neighbors", чтобы найти устройство;
+- Продолжайте подключение, используя MAC-адрес. Имя пользователя - "admin", и пароля нет (или, для некоторых моделей, проверьте пользовательские и беспроводные пароли на наклейке);
+- Нажмите кнопку "Check for updates" и обновите RouterOS до последней версии;
+- Для ручного обновления устройства зайдите на mikrotik.com, выберите свою модель и найдите необходимые пакеты в разделе "Downloads";
+- Загрузите скачанные пакеты в меню "Files" WebFig или WinBox и перезагрузите устройство;
+- Обновив программное обеспечение RouterOS до последней версии, вы можете обеспечить оптимальную производительность, стабильность и обновления безопасности;
+- В меню "QuickSet" настройте следующее: выберите свою страну, чтобы применить настройки регулирования страны;
+- Установите пароль для вашей беспроводной сети в левом поле;
+- Установите пароль для вашего роутера в нижнем поле.
 
 **Информация по технике безопасности:**
 
@@ -1372,15 +1541,22 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 **Перші кроки:**
 
-- Підключіть пристрій до включеного інжектора PoE за допомогою кабелю Ethernet;
-- Підключіть інжектор PoE до мережевого пристрою за допомогою увімкненого сервера DHCP;
-- Підключіть адаптер живлення до інжектора PoE;
-- IP за замовчуванням: 0.0.0.0, ім’я користувача: адміністратор, а пароля немає, використовуйте веб-браузер та IP-адресу, отриману від сервера DHCP, та під’єднайтеся до WebFig;
-- Після підключення налаштуйте пристрій, щоб він мав активне підключення до Інтернету https://mt.lv/configuration-ua;
-- Оновіть програмне забезпечення RouterOS до останньої версії https://mt.lv/upgrade-ua;
-- У меню "QuickSet, PTP Bridge AP" встановіть наступне: Виберіть свою країну, щоб застосувати настройки регулювання країни;
-- Встановіть коефіцієнт посилення антени в залежності від використовуваної антени;
-- Встановіть свій пароль маршрутизатора в нижньому полі.
+- Відкрийте верхню кришку і підключіть зовнішню антену (обов'язково);
+- Відкрийте нижню кришку і підключіть пристрій до джерела живлення;
+- Під’єднайте пристрій до PoE-інжектора, що входить до комплекту, за допомогою кабелю Ethernet до кінця передачі даних+живлення *"data+power"*;
+- Підключіть кінець даних PoE-інжектора до комп’ютера;
+- Підключіть адаптер живлення до PoE-інжектора;
+- Перейдіть до розділу мережевих підключень на вашому комп’ютері та знайдіть бездротову мережу назвою "*MikroTik-...*". Підключіться до цієї мережі (перевірте пароль бездротової мережі на наклейці);
+- Встановіть з'єднання за допомогою мобільного додатка. В іншому випадку використовуйте WebFig у веб-браузері, або інструмент конфігурації "WinBox" за адресою [https://mt.lv/WinBox](https://mt.lv/WinBox); **існує декілька методів налаштування для забезпечення доступності;**
+- Розпочніть конфігурацію за допомогою обраного інструменту, використовуючи стандартну IP-адресу 192.168.88.1. Якщо IP-адреса недоступна, використовуйте WinBox і виберіть вкладку "Neighbors", щоб знайти пристрій;
+- Продовжуйте підключення, використовуючи MAC-адресу. Ім'я користувача - "admin", і немає пароля (або, для деяких моделей, перевірте паролі користувача та бездротові паролі на наклейці);
+- Клацніть кнопку "Check for updates" і оновіть RouterOS до останньої версії;
+- Щоб оновити пристрій вручну, відвідайте сторінку продуктів за адресою mikrotik.com, виберіть свою модель і знайдіть потрібні пакети в розділі "Downloads";
+- Завантажте завантажені пакети в меню "Files" WebFig або WinBox та перезавантажте пристрій;
+- Оновивши програмне забезпечення RouterOS до останньої версії, ви можете забезпечити оптимальну продуктивність, стабільність та оновлення безпеки;
+- У меню "QuickSet" встановіть наступне: виберіть свою країну, щоб застосувати налаштування регулювання країни;
+- Налаштуйте пароль для вашої бездротової мережі в лівому полі;
+- Налаштуйте пароль для вашого маршрутизатора.
 
 **Інформація про безпеку:**
 
@@ -1469,8 +1645,9 @@ The same type of antenna and lower antenna gain as those listed above may also b
 
 ## CE Declaration of Conformity
 
-| *BG* | С настоящото Mikrotīkls SIA декларира, че този тип радиосъоръжение RouterBOARD е в съответствие с Директива 2014/53/ЕС. Цялостният текст на ЕС декларацията за съответствие може да се намери на следния интернет адрес: [https://mikrotik.com/products](https://mikrotik.com/products) |
+|  |  |
 | --- | --- |
+| BG | С настоящото Mikrotīkls SIA декларира, че този тип радиосъоръжение RouterBOARD е в съответствие с Директива 2014/53/ЕС. Цялостният текст на ЕС декларацията за съответствие може да се намери на следния интернет адрес: [https://mikrotik.com/products](https://mikrotik.com/products) |
 | CS | Tímto Mikrotīkls SIA prohlašuje, že typ rádiového zařízení RouterBOARD je v souladu se směrnicí 2014/53/EU. Úplné znění EU prohlášení o shodě je k dispozici na této internetové adrese: [https://mikrotik.com/products](https://mikrotik.com/products) |
 | DA | Hermed erklærer Mikrotīkls SIA, at radioudstyrstypen RouterBOARD er i overensstemmelse med direktiv 2014/53/EU. EU-overensstemmelseserklæringens fulde tekst kan findes på følgende internetadresse: [https://mikrotik.com/products](https://mikrotik.com/products) |
 | DE | Hiermit erklärt Mikrotīkls SIA, dass der Funkanlagentyp RouterBOARD der Richtlinie 2014/53/EU entspricht. Der vollständige Text der EU-Konformitätserklärung ist unter der folgenden Internetadresse verfügbar: [https://mikrotik.com/products](https://mikrotik.com/products) |
@@ -1512,7 +1689,9 @@ The same type of antenna and lower antenna gain as those listed above may also b
     
   
 
+:::warning
 This MikroTik device meets Maximum TX power limits per ETSI regulations. For more detailed information see Declaration of Conformity above / Dieses MikroTik-Gerät erfüllt die maximalen Sendeleistungsgrenzwerte gemäß ETSI-Bestimmungen. Weitere Informationen finden Sie oben in der Konformitätserklärung. Nähere Informationen finden Sie oben in der Konformitätserklärung / Cet appareil MikroTik respecte les limites de puissance TX maximale via les réglementations ETSI. Pour plus d'informations, voir la déclaration de conformité ci-dessus / Questo dispositivo MikroTik soddisfa i limiti di potenza massima TX tramite le normative ETSI. Per informazioni più dettagliate consultare la Dichiarazione di conformità sopra / Este dispositivo MikroTik cumple con los límites máximos de potencia TX a través de las normas ETSI. Para obtener información más detallada, consulte la Declaración de conformidad anterior / Это устройство MikroTik соответствует ограничениям максимальной мощности передачи согласно правилам ETSI. Для получения более подробной информации см. Декларацию соответствия выше.
+:::
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:
 

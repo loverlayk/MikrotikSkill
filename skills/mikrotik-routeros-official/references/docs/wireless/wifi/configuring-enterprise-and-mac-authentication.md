@@ -109,7 +109,7 @@ What the settings do:
 - `username-format=aaaaaaaaaaaa` sends the MAC address of the client as 12 lowercase hexadecimal digits, for example `48a98ae02ca8`. The default format is `AA:AA:AA:AA:AA:AA`. The device users in User Manager have to use the same format.
 - `action=query-radius` asks RADIUS about each client of `IoT`. A client whose MAC address User Manager does not know cannot connect, even with the right passphrase. Phones and laptops often use a private MAC address for each network; a device on the list has to use its own address.
 - `slave-name-format=%m-iot` names the `IoT` interface after the `Staff` interface of the same radio, for example `ap-meeting-5g-iot`.
-- `IoT` clients are in the same LAN as `Staff` clients. To put them in a network of their own, use a VLAN as in [CAPsMAN](./capsman).
+- `IoT` clients are in the same LAN as `Staff` clients. To put them in a network of their own, use a VLAN as in [Wi-Fi for an office with CAPsMAN](./capsman/office-network).
 - `Staff` has no steering profile. The access points do not build a neighbor group for an SSID with EAP; see [Steering properties](./#steering-properties).
 
 The format characters of `username-format` are described in [AAA properties](./#aaa-properties).

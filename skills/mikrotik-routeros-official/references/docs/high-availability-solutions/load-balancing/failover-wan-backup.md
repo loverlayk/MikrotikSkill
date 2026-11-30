@@ -44,7 +44,7 @@ add distance=2 gateway=10.112.0.1 check-gateway=ping
 
 With `check-gateway=ping`, the router pings the gateway of the route. When the gateway does not answer, the route becomes inactive, and the route with the next distance takes over. When the gateway answers again, the first route becomes active again. [Routing decision](../../user-guides/routing-and-networking-protocols/routing-decision) describes the timing of the check.
 
-In `/ip/route/print`, the route of ISP1 has the flag `A` (active). After the gateway of ISP1 stops answering, this route gets the flag `I` (inactive) and the route of ISP2 becomes active. This takes about 20 seconds with the default timing of the check.
+In `/ip/route/print`, the route of ISP1 has the flag `A` (active). After the gateway of ISP1 stops answering, this route gets the flag `I` (inactive) and the route of ISP2 becomes active. The router pings the gateway every 10 seconds and needs three failed checks in a row, so this takes about 20 seconds with the default timing.
 
 An answer from the gateway shows only that the link between the router and the gateway works. The gateway can answer while the provider has no connection to the internet, and then the router keeps using a link that does not work.
 
@@ -62,7 +62,7 @@ add distance=1 gateway=8.8.8.8 target-scope=11 check-gateway=ping
 add distance=2 gateway=8.8.4.4 target-scope=11 check-gateway=ping
 ```
 
-These are recursive routes: the gateway of a default route is not directly connected, and the router finds the way to it through another route. `scope` and `target-scope` control which routes can be used for this: a route can resolve its gateway through routes whose `scope` is not greater than its `target-scope`. The host routes have `scope=10`, and the default routes have `target-scope=11`.
+These are recursive routes: the gateway of a default route is not directly connected, and the router finds the way to it through another route. `scope` and `target-scope` decide which routes may be used for this: a route resolves its gateway through routes whose `scope` is not greater than its `target-scope`. The host routes have `scope=10`, and the default routes have `target-scope=11`.
 
 The `scope=10` counts. A static route has the default scope of 30, and a host route that kept the default could not resolve the gateway of the route with `target-scope=11`: the default route would then have no valid next hop and stays inactive. [Routing decision](../../user-guides/routing-and-networking-protocols/routing-decision) lists the default `scope` and `target-scope` of connected, IGP, static and BGP routes.
 
@@ -71,36 +71,42 @@ The detail output shows the real next hop of each default route in `immediate-gw
 ```ros
 [admin@Router] > /ip/route/print detail where dst-address=0.0.0.0/0
 Flags: A - ACTIVE; s - STATIC
-2 As dst-address=0.0.0.0/0 routing-table=main gateway=198.51.100.1
-     immediate-gw=10.111.0.1%ether2 check-gateway=ping distance=1 scope=30
+0 As dst-address=0.0.0.0/0 routing-table=main gateway=8.8.8.8
+     immediate-gw=10.111.0.1%ether1 check-gateway=ping distance=1 scope=30
      target-scope=11
- 
-3  s dst-address=0.0.0.0/0 routing-table=main gateway=198.51.100.2
-     immediate-gw=10.112.0.1%ether3 check-gateway=ping distance=2 scope=30
+1  s dst-address=0.0.0.0/0 routing-table=main gateway=8.8.4.4
+     immediate-gw=10.112.0.1%ether2 check-gateway=ping distance=2 scope=30
      target-scope=11
 ```
 
-This output is from a test network, where the hosts are 198.51.100.1 and 198.51.100.2 and the WAN interfaces are `ether2` and `ether3`.
-
-- When the host of ISP1 stops answering, the first default route becomes inactive within about half a minute and the traffic uses ISP2, also when the gateway of ISP1 still answers. When the host answers again, the route becomes active again.
+- When the host of ISP1 stops answering, the first default route becomes inactive in about 20 seconds, the same timing as the gateway check, and the traffic uses ISP2, also when the gateway of ISP1 still answers. When the host answers again, the route becomes active again.
 - The host routes are necessary. Without them, both default routes are inactive.
 - Each host is reachable only through its own link. Do not use an address that your network needs through the other link, for example the DNS server that the LAN uses.
 
 ## Check two hosts for each link
 
-With one host for each link, a failure of that host alone switches the traffic to the backup link. To avoid this, add a second host for each link, here 208.67.222.222 and 208.67.220.220:
+With one host for each link, losing that host alone switches the traffic to the backup link. To keep the main link while at least one of its hosts answers, give each link two hosts: 8.8.8.8 and 208.67.222.222 for ISP1, 8.8.4.4 and 208.67.220.220 for ISP2. The host routes of the first pair already exist. Add the second pair:
 
 ```ros
 /ip/route
 add dst-address=208.67.222.222 scope=10 gateway=10.111.0.1
 add dst-address=208.67.220.220 scope=10 gateway=10.112.0.1
+```
+
+Replace the two default routes of the previous section with four, two for each link:
+
+```ros
+/ip/route
+remove [find dst-address=0.0.0.0/0]
+add distance=1 gateway=8.8.8.8 target-scope=11 check-gateway=ping
 add distance=1 gateway=208.67.222.222 target-scope=11 \
     check-gateway=ping
+add distance=2 gateway=8.8.4.4 target-scope=11 check-gateway=ping
 add distance=2 gateway=208.67.220.220 target-scope=11 \
     check-gateway=ping
 ```
 
-ISP1 now has two default routes with the distance 1. While both hosts answer, the two routes are one ECMP route (flag `+`). When one host stops answering, the other route of ISP1 stays active. The traffic moves to ISP2 only when both hosts of ISP1 do not answer.
+The two routes with the distance 1 are one ECMP route (flag `+`) while both hosts of ISP1 answer. When one host stops answering, the other route of ISP1 stays active and the traffic keeps using ISP1. The traffic moves to ISP2 only when both hosts of ISP1 do not answer, through the active route with the distance 2.
 
 ## What happens to open connections
 

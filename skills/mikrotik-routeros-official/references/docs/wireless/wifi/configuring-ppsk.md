@@ -21,7 +21,7 @@ The router lets the IoT devices and the guests reach the router itself, but not 
 - The CAPsMAN router has the LAN bridge `bridge` with the address `192.168.99.1`, and it is the router of the LAN.
 - Each access point has its LAN port in a bridge named `bridge` and an address in the LAN. The access points become CAPs of the CAPsMAN router in this guide. For CAPsMAN in general, see [CAPsMAN](./capsman).
 - The access points use the `wifi-qcom` package. They take the VLAN of a passphrase from CAPsMAN and need no VLAN configuration of their own. Access points with the `wifi-qcom-ac` package do not accept clients of a passphrase with a VLAN; see the caution at `vlan-id` in [Security multi-passphrase properties](./#security-multi-passphrase-properties).
-- VLAN filtering is off on the bridges of the router and the access points, and the switches between them pass tagged frames. With VLAN filtering on, add the VLANs to the bridge VLAN table as in the VLAN example of [CAPsMAN](./capsman).
+- VLAN filtering is off on the bridges of the router and the access points, and the switches between them pass tagged frames. With VLAN filtering on, add the VLANs to the bridge VLAN table as in [Wi-Fi for an office with CAPsMAN](./capsman/office-network).
 
 ## Create the SSID and the passphrases
 

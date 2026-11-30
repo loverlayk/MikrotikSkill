@@ -1,8 +1,6 @@
 # Quick Guide - TG-BT5-IN
 
-> Models: TG-BT5-IN
-
-**Models: TG-BT5-IN**
+> This series Quick Guide covers models: TG-BT5-IN.
 
 ![](./img/mt_logo_arrow_v2-02-102.png)
 
@@ -13,8 +11,9 @@
 :::warning
 It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements. All MikroTik radio devices must be installed according to instructions.
 
-This series Quick Guide covers models: TG-BT5-IN.
 :::
+
+This series Quick Guide covers models: TG-BT5-IN.
 
 *This is a wireless network device. You can find the product model name on the case label (ID).*
 *Please visit the user manual page on [https://mt.lv/um](https://mt.lv/um) for the full up-to-date user manual. Or scan the QR code with your mobile phone.*
@@ -28,7 +27,7 @@ This series Quick Guide covers models: TG-BT5-IN.
 **First steps:**
 
 - Use a mobile application https://mikrotik.com/mobile_app
-- Follow the configuration guide https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- Follow the configuration guide https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **Safety Information:**
 
@@ -49,6 +48,8 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 Крайните потребители са отговорни да спазват местните разпоредби, включително работа в рамките на законни честотни канали, изходна мощност, изисквания за окабеляване и изисквания за динамичен избор на честота (DFS). Всички радиоустройства MikroTik трябва да бъдат инсталирани съгласно инструкциите.
 :::
 
+This series Quick Guide covers models: TG-BT5-IN.
+
 *Това е безжично мрежово устройство. Името на модела на продукта можете да намерите на етикета на калъфа (ID).*
 *Моля, посетете страницата с ръководството за потребителя на [https://mt.lv/um-bg](https://mt.lv/um-bg) за пълното актуално ръководство за потребителя. Или сканирайте QR кода с мобилния си телефон.*
 *Пълни технически спецификации, брошури и повече информация за продуктите на [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -62,7 +63,7 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 **Първи стъпки:**
 
 - Използвайте мобилно приложение https://mikrotik.com/mobile_app
-- Следвайте ръководството за конфигуриране https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- Следвайте ръководството за конфигуриране https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **Информация за безопасност:**
 
@@ -84,6 +85,8 @@ Je na koncových uživatelích, aby dodržovali místní předpisy, včetně pro
 Tato série Stručný průvodce zahrnuje modely: TG-BT5-IN.
 :::
 
+This series Quick Guide covers models: TG-BT5-IN.
+
 *Toto je zařízení bezdrátové sítě. Název modelu produktu najdete na štítku pouzdra (ID).*
 *Úplnou aktuální uživatelskou příručku naleznete na stránce uživatelské příručky na adrese [https://mt.lv/um-cs](https://mt.lv/um-cs). Nebo naskenujte QR kód pomocí mobilního telefonu.*
 *Kompletní technické specifikace, brožury a další informace o produktech na [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -97,7 +100,7 @@ Tato série Stručný průvodce zahrnuje modely: TG-BT5-IN.
 **První kroky:**
 
 - Použijte mobilní aplikaci https://mikrotik.com/mobile_app
-- Postupujte podle průvodce konfigurací https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- Postupujte podle průvodce konfigurací https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **Bezpečná informace:**
 
@@ -118,6 +121,8 @@ Výrobce: Mikrotikls SIA, Unijas 2, Riga, Lotyšsko, LV1039.
 Det er slutbrugerens ansvar at følge lokale landets regler, herunder drift inden for lovlige frekvenskanaler, udgangseffekt, kablingskrav og DFS-krav (Dynamic Frequency Selection). Alle MikroTik-radioenheder skal installeres i henhold til instruktionerne.
 :::
 
+This series Quick Guide covers models: TG-BT5-IN.
+
 *Dette er en trådløs netværksenhed. Du kan finde produktmodelnavnet på sagsetiketten (ID).*
 *Besøg brugervejledningssiden på [https://mt.lv/um-da](https://mt.lv/um-da) for den fulde opdaterede brugervejledning. Eller scan QR-koden med din mobiltelefon.*
 *Fuld tekniske specifikationer, brochurer og mere info om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -131,7 +136,7 @@ Det er slutbrugerens ansvar at følge lokale landets regler, herunder drift inde
 **Første trin:**
 
 - Brug en mobilapplikation https://mikrotik.com/mobile_app
-- Følg konfigurationsvejledningen https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- Følg konfigurationsvejledningen https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **Sikkerhedsoplysninger:**
 
@@ -152,6 +157,8 @@ Producent: Mikrotikls SIA, Unijas 2, Riga, Letland, LV1039.
 Es liegt in der Verantwortung des Endbenutzers, die örtlichen Vorschriften einzuhalten, einschließlich des Betriebs innerhalb der gesetzlichen Frequenzkanäle, der Ausgangsleistung, der Verkabelungsanforderungen und der Anforderungen für die dynamische Frequenzauswahl (DFS). Alle MikroTik-Funkgeräte müssen gemäß den Anweisungen installiert werden.
 :::
 
+This series Quick Guide covers models: TG-BT5-IN.
+
 *Dies ist ein drahtloses Netzwerkgerät. Den Namen des Produktmodells finden Sie auf dem Etikett (ID).*
 *Bitte besuchen Sie die Benutzerhandbuchseite unter [https://mt.lv/um-de](https://mt.lv/um-de) um das vollständige aktuelle Benutzerhandbuch zu erhalten. Oder scannen Sie den QR-Code mit Ihrem Handy.*
 *Vollständige technische Spezifikationen, Broschüren und weitere Informationen zu Produkten finden Sie unter [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -165,7 +172,7 @@ Es liegt in der Verantwortung des Endbenutzers, die örtlichen Vorschriften einz
 **Erste Schritte:**
 
 - Verwenden Sie eine mobile Anwendung https://mikrotik.com/mobile_app
-- Folgen Sie der Konfigurationsanleitung https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- Folgen Sie der Konfigurationsanleitung https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **Sicherheitsinformation:**
 
@@ -187,6 +194,8 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 Αυτός ο γρήγορος οδηγός σειράς καλύπτει μοντέλα: TG-BT5-IN.
 :::
 
+This series Quick Guide covers models: TG-BT5-IN.
+
 *Πρόκειται για μια ασύρματη συσκευή δικτύου. Μπορείτε να βρείτε το όνομα του μοντέλου προϊόντος στην ετικέτα περίπτωσης (ID).*
 *Επισκεφθείτε τη σελίδα εγχειριδίων χρήστη στη διεύθυνση [https://mt.lv/um-el](https://mt.lv/um-el) για το πλήρες ενημερωμένο εγχειρίδιο χρήστη. Ή σαρώστε τον κωδικό QR με το κινητό σας τηλέφωνο.*
 *Πλήρεις τεχνικές προδιαγραφές, φυλλάδια και περισσότερες πληροφορίες σχετικά με προϊόντα στη διεύθυνση [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -200,7 +209,7 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 **Πρώτα βήματα:**
 
 - Χρησιμοποιήστε μια εφαρμογή για κινητά https://mikrotik.com/mobile_app
-- Ακολουθήστε τον οδηγό διαμόρφωσης https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- Ακολουθήστε τον οδηγό διαμόρφωσης https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **Οδηγίες ασφαλείας:**
 
@@ -221,6 +230,8 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 Es responsabilidad del usuario final seguir las regulaciones locales del país, incluida la operación dentro de los canales de frecuencia legales, la potencia de salida, los requisitos de cableado y los requisitos de Selección de frecuencia dinámica (DFS). Todos los dispositivos de radio MikroTik deben instalarse de acuerdo con las instrucciones.
 :::
 
+This series Quick Guide covers models: TG-BT5-IN.
+
 *Este es un dispositivo de red inalámbrica. Puede encontrar el nombre del modelo del producto en la etiqueta de la caja (ID).*
 *Visite la página del manual de usuario en [https://mt.lv/um-es](https://mt.lv/um-es) para obtener el manual de usuario completo y actualizado. O escanee el código QR con su teléfono móvil.*
 *Las especificaciones técnicas más importantes de este producto se pueden encontrar en la última página de esta Guía rápida.*
@@ -234,7 +245,7 @@ Es responsabilidad del usuario final seguir las regulaciones locales del país, 
 **Primeros pasos:**
 
 - Utilice una aplicación móvil https://mikrotik.com/mobile_app
-- Siga la guía de configuración https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- Siga la guía de configuración https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **Información de seguridad:**
 
@@ -270,6 +281,8 @@ Lõppkasutajate kohustus on järgida kohaliku riigi seadusi, sealhulgas seadusli
 Selle seeria lühijuhend hõlmab mudeleid: TG-BT5-IN.
 :::
 
+This series Quick Guide covers models: TG-BT5-IN.
+
 *See on traadita võrguseade. Toote mudeli nime leiate ümbrise sildilt (ID).*
 *Täielikult ajakohastatud kasutusjuhendi leiate aadressilt [https://mt.lv/um-et](https://mt.lv/um-et). Või skannige QR-kood oma mobiiltelefoniga.*
 *Täielikud tehnilised kirjeldused, brošüürid ja lisateave toodete kohta leiate aadressilt [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -283,7 +296,7 @@ Selle seeria lühijuhend hõlmab mudeleid: TG-BT5-IN.
 **Esimesed sammud:**
 
 - Kasutage mobiilirakendust https://mikrotik.com/mobile_app
-- Järgige seadistamisjuhendit https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- Järgige seadistamisjuhendit https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **Ohutusteave:**
 
@@ -305,6 +318,8 @@ Loppukäyttäjien vastuulla on noudattaa paikallisia maakohtaisia ​​määrä
 Tämän sarjan pikaopas kattaa mallit: TG-BT5-IN.
 :::
 
+This series Quick Guide covers models: TG-BT5-IN.
+
 *Tämä on langaton verkkolaite. Tuotemallin nimi löytyy kotelotarrasta (ID).*
 *Vieraile osoitteessa [https://mt.lv/um-fi](https://mt.lv/um-fi) olevalla käyttöohjesivulla saadaksesi täydellisen ajantasaisen käyttöoppaan. Tai skannaa QR-koodi matkapuhelimellasi.*
 *Täydelliset tekniset tiedot, esitteet ja lisätietoja tuotteista osoitteessa [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -318,7 +333,7 @@ Tämän sarjan pikaopas kattaa mallit: TG-BT5-IN.
 **Ensiaskeleet:**
 
 - Käytä mobiilisovellusta https://mikrotik.com/mobile_app
-- Seuraa määritysopasta https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- Seuraa määritysopasta https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **Turvallisuustieto:**
 
@@ -339,6 +354,8 @@ Valmistaja: Mikrotikls SIA, Unijas 2, Riika, Latvia, LV1039.
 Il est de la responsabilité des utilisateurs finaux de suivre les réglementations locales du pays, y compris le fonctionnement dans les canaux de fréquence légaux, la puissance de sortie, les exigences de câblage et les exigences de sélection dynamique de fréquence (DFS). Tous les appareils radio MikroTik doivent être installés conformément aux instructions.
 :::
 
+This series Quick Guide covers models: TG-BT5-IN.
+
 *Ceci est un périphérique réseau sans fil. Vous pouvez trouver le nom du modèle de produit sur l'étiquette du boîtier (ID).*
 *Veuillez visiter la page du manuel d'utilisation sur [https://mt.lv/um-fr](https://mt.lv/um-fr) pour obtenir le manuel d'utilisation complet à jour. Ou scannez le code QR avec votre téléphone portable.*
 *Spécifications techniques complètes, brochures et plus d'informations sur les produits sur [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -352,7 +369,7 @@ Il est de la responsabilité des utilisateurs finaux de suivre les réglementati
 **Premiers pas:**
 
 - Utilisez une application mobile https://mikrotik.com/mobile_app
-- Suivez le guide de configuration https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- Suivez le guide de configuration https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **Information sur la sécurité:**
 
@@ -374,6 +391,8 @@ Krajnji su korisnici dužni slijediti lokalne propise, uključujući rad unutar 
 Ova serija kratkih vodiča pokriva modele: TG-BT5-IN.
 :::
 
+This series Quick Guide covers models: TG-BT5-IN.
+
 *Ovo je bežični mrežni uređaj. Naziv modela proizvoda možete pronaći na naljepnici kućišta (ID).*
 *Posjetite stranicu korisničkog priručnika na [https://mt.lv/um-hr](https://mt.lv/um-hr) za cjelovit i ažuriran korisnički priručnik. Ili skenirajte QR kôd mobitelom.*
 *Potpune tehničke specifikacije, brošure i više informacija o proizvodima potražite na [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -387,7 +406,7 @@ Ova serija kratkih vodiča pokriva modele: TG-BT5-IN.
 **Prvi koraci:**
 
 - Koristite mobilnu aplikaciju https://mikrotik.com/mobile_app
-- Slijedite vodič za konfiguraciju https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- Slijedite vodič za konfiguraciju https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **Sigurnosne informacije:**
 
@@ -409,6 +428,8 @@ A végfelhasználók felelőssége a helyi országos előírások betartása, id
 Ez a sorozat Gyors útmutató a következő modellekre terjed ki: TG-BT5-IN.
 :::
 
+This series Quick Guide covers models: TG-BT5-IN.
+
 *Ez egy vezeték nélküli hálózati eszköz. A termékmodell nevét megtalálhatja a tok címkéjén (ID).*
 *Kérjük, látogasson el a [https://mt.lv/um-hu](https://mt.lv/um-hu) felhasználói kézikönyv oldalára a teljes naprakész felhasználói kézikönyvért. Vagy beolvassa a QR-kódot mobiltelefonjával.*
 *A termék legfontosabb műszaki specifikációi a Gyors útmutató utolsó oldalán találhatók.*
@@ -422,7 +443,7 @@ Ez a sorozat Gyors útmutató a következő modellekre terjed ki: TG-BT5-IN.
 **Első lépések:**
 
 - Használjon mobilalkalmazást: https://mikrotik.com/mobile_app
-- Kövesse a konfigurációs útmutatót: https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- Kövesse a konfigurációs útmutatót: https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **Biztonsági információk:**
 
@@ -443,6 +464,8 @@ Gyártó: Mikrotikls SIA, Unijas 2, Riga, Lettország, LV1039.
 È responsabilità dell'utente finale seguire le normative nazionali locali, incluso il funzionamento nei canali di frequenza legali, la potenza di uscita, i requisiti di cablaggio e i requisiti di selezione della frequenza dinamica (DFS). Tutti i dispositivi radio MikroTik devono essere installati secondo le istruzioni.
 :::
 
+This series Quick Guide covers models: TG-BT5-IN.
+
 *Questo è un dispositivo di rete wireless. È possibile trovare il nome del modello del prodotto sull'etichetta della custodia (ID).*
 *Visitare la pagina del manuale utente su [https://mt.lv/um-it](https://mt.lv/um-it) per il manuale utente completo e aggiornato. Oppure scansiona il codice QR con il tuo telefono cellulare.*
 *Specifiche tecniche complete, brochure e ulteriori informazioni sui prodotti su [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -456,7 +479,7 @@ Gyártó: Mikrotikls SIA, Unijas 2, Riga, Lettország, LV1039.
 **Primi passi:**
 
 - Utilizza un'applicazione mobile https://mikrotik.com/mobile_app
-- Segui la guida alla configurazione https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- Segui la guida alla configurazione https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **Informazioni sulla sicurezza:**
 
@@ -477,6 +500,8 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 Það er endanleg notandi að fylgja reglugerðum á hverjum stað, þar með talin notkun innan löglegra tíðnisviða, afköst, kaðallkröfur og DFS (Dynamic Frequency Selection) kröfur. Öll MikroTik útvarpstæki verða að vera sett upp samkvæmt leiðbeiningum.
 :::
 
+This series Quick Guide covers models: TG-BT5-IN.
+
 *Þetta er þráðlaust netkerfi. Þú getur fundið vörulíkanheitið á merkimiðanum (ID).*
 *Vinsamlegast farðu á notendahandbókarsíðuna á [https://mt.lv/um-is](https://mt.lv/um-is) til að fá alla uppfærðu notendahandbókina. Eða skannaðu QR kóðann með farsímanum þínum.*
 *Allar tækniforskriftir, bæklingar og frekari upplýsingar um vörur á [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -490,7 +515,7 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 **Fyrstu skrefin:**
 
 - Notaðu farsímaforrit https://mikrotik.com/mobile_app
-- Fylgdu stillingarleiðbeiningunni https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- Fylgdu stillingarleiðbeiningunni https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **Öryggisupplýsingar:**
 
@@ -511,6 +536,8 @@ Framleiðandi: Mikrotikls SIA, Unijas 2, Riga, Lettlandi, LV1039.
 Det er sluttbrukerens ansvar å følge lokale landsbestemmelser, inkludert drift innen lovlige frekvenskanaler, utgangseffekt, kablingskrav og DFS-krav (Dynamic Frequency Selection). Alle MikroTik radioenheter må installeres i henhold til instruksjonene.
 :::
 
+This series Quick Guide covers models: TG-BT5-IN.
+
 *Dette er en trådløs nettverksenhet. Du finner produktmodellnavnet på saksetiketten (ID).*
 *Vennligst besøk bruksanvisningssiden på [https://mt.lv/um-no](https://mt.lv/um-no) for den oppdaterte brukerhåndboken. Eller skann QR-koden med mobiltelefonen din.*
 *Fullstendige tekniske spesifikasjoner, brosjyrer og mer informasjon om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -524,7 +551,7 @@ Det er sluttbrukerens ansvar å følge lokale landsbestemmelser, inkludert drift
 **Første steg:**
 
 - Bruk en mobilapplikasjon https://mikrotik.com/mobile_app
-- Følg konfigurasjonsveiledningen https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- Følg konfigurasjonsveiledningen https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **Sikkerhetsinformasjon:**
 
@@ -546,6 +573,8 @@ Galutiniai vartotojai privalo laikytis vietos įstatymų, įskaitant veikimą te
 Šios serijos trumpasis vadovas apima modelius: TG-BT5-IN.
 :::
 
+This series Quick Guide covers models: TG-BT5-IN.
+
 *Tai yra belaidžio tinklo įrenginys. Produkto modelio pavadinimą rasite dėklo etiketėje (ID).*
 *Prašome apsilankyti vartotojo vadovo puslapyje [https://mt.lv/um-lt](https://mt.lv/um-lt), kad gautumėte visą naujausią vartotojo vadovą. Arba nuskaitykite QR kodą mobiliuoju telefonu.*
 *Visas technines specifikacijas, brošiūras ir daugiau informacijos apie produktus rasite [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -559,7 +588,7 @@ Galutiniai vartotojai privalo laikytis vietos įstatymų, įskaitant veikimą te
 **Pirmieji žingsniai:**
 
 - Naudokitės mobiliąja programa https://mikrotik.com/mobile_app
-- Vykdykite konfigūravimo vadovą https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- Vykdykite konfigūravimo vadovą https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **Saugumo informacija:**
 
@@ -581,6 +610,8 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 Šīs sērijas īsā rokasgrāmata attiecas uz modeļiem: TG-BT5-IN.
 :::
 
+This series Quick Guide covers models: TG-BT5-IN.
+
 *Šī ir bezvadu tīkla ierīce. Produkta modeļa nosaukumu varat atrast uz produkta iepakojuma (ID).*
 *Lūdzu, apmeklējiet lietotāja rokasgrāmatas lapu vietnē [https://mt.lv/um-lv](https://mt.lv/um-lv), lai iegūtu pilnībā atjauninātu lietotāja rokasgrāmatu. Vai arī skenējiet QR kodu ar savu mobilo tālruni.*
 *Pilnas tehniskās specifikācijas, brošūras un vairāk informācijas par produktiem vietnē [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -594,7 +625,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 **Pirmie soļi:**
 
 - Izmantojiet aplikāciju, lai konfigurētu ierīci https://mikrotik.com/mobile_app
-- Informācija par ierīces konfigurēšanu https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- Informācija par ierīces konfigurēšanu https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **Drošības informācija:**
 
@@ -615,6 +646,8 @@ Ražotājs: Mikrotikls SIA, Ūnijas 2, Rīga, Latvija, LV1039.
 Hija r-responsabbiltà tal-utenti finali li jsegwu r-regolamenti lokali tal-pajjiż, inkluż it-tħaddim fil-kanali tal-frekwenza legali, l-enerġija tal-ħruġ, ir-rekwiżiti tal-kejbils u r-rekwiżiti tal-Għażla Dinamika tal-Frekwenza (DFS). L-apparati kollha tar-radju MikroTik għandhom jiġu installati skond l-istruzzjonijiet.
 :::
 
+This series Quick Guide covers models: TG-BT5-IN.
+
 *Dan huwa apparat tan-netwerk mingħajr fili. Tista 'ssib l-isem tal-mudell tal-prodott fuq it-tikketta tal-każ (ID).*
 *Jekk jogħġbok żur il-paġna tal-manwal tal-utent fuq [https://mt.lv/um-mt](https://mt.lv/um-mt) għall-manwal tal-utent aġġornat sħiħ. Jew skannja l-kodiċi QR bit-telefon ċellulari tiegħek.*
 *Speċifikazzjonijiet tekniċi sħaħ, fuljetti, u aktar tagħrif dwar il-prodotti fuq [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -628,7 +661,7 @@ Hija r-responsabbiltà tal-utenti finali li jsegwu r-regolamenti lokali tal-pajj
 **L-ewwel passi:**
 
 - Uża applikazzjoni mobbli https://mikrotik.com/mobile_app
-- Segwi l-gwida tal-konfigurazzjoni https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- Segwi l-gwida tal-konfigurazzjoni https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **Informazzjoni dwar is-Sikurezza:**
 
@@ -649,6 +682,8 @@ Manifattur: Mikrotikls SIA, Unijas 2, Riga, il-Latvja, LV1039.
 Het is de verantwoordelijkheid van de eindgebruiker om de lokale landelijke voorschriften te volgen, waaronder de werking binnen de wettelijke frequentiekanalen, uitgangsvermogen, bekabelingsvereisten en vereisten voor dynamische frequentiekeuze (DFS). Alle MikroTik-radioapparaten moeten volgens de instructies worden geïnstalleerd.
 :::
 
+This series Quick Guide covers models: TG-BT5-IN.
+
 *Dit is een draadloos netwerkapparaat. U kunt de modelnaam van het product vinden op het dooslabel (ID).*
 *Bezoek de gebruikershandleiding op [https://mt.lv/um-nl](https://mt.lv/um-nl) voor de volledige bijgewerkte gebruikershandleiding. Of scan de QR-code met uw mobiele telefoon.*
 *Volledige technische specificaties, brochures en meer informatie over producten op [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -662,7 +697,7 @@ Het is de verantwoordelijkheid van de eindgebruiker om de lokale landelijke voor
 **Eerste stappen:**
 
 - Gebruik een mobiele applicatie https://mikrotik.com/mobile_app
-- Volg de configuratiegids https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- Volg de configuratiegids https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **Veiligheidsinformatie:**
 
@@ -684,6 +719,8 @@ Użytkownicy końcowi są zobowiązani do przestrzegania lokalnych przepisów kr
 Krótki przewodnik po tej serii obejmuje modele: TG-BT5-IN.
 :::
 
+This series Quick Guide covers models: TG-BT5-IN.
+
 *To jest urządzenie sieci bezprzewodowej. Nazwę modelu produktu można znaleźć na etykiecie opakowania (ID).*
 *Odwiedź stronę podręcznika użytkownika pod adresem [https://mt.lv/um-pl](https://mt.lv/um-pl), aby uzyskać pełną, aktualną instrukcję obsługi. Lub zeskanuj kod QR telefonem komórkowym.*
 *Pełne specyfikacje techniczne, broszury i więcej informacji o produktach na [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -697,7 +734,7 @@ Krótki przewodnik po tej serii obejmuje modele: TG-BT5-IN.
 **Pierwsze kroki:**
 
 - Skorzystaj z aplikacji mobilnej https://mikrotik.com/mobile_app
-- Postępuj zgodnie z instrukcją konfiguracji https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- Postępuj zgodnie z instrukcją konfiguracji https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **Informacje dotyczące bezpieczeństwa:**
 
@@ -719,6 +756,8 @@ Producent: Mikrotikls SIA, Unijas 2, Riga, Łotwa, LV1039.
 O Guia rápido desta série cobre os modelos: TG-BT5-IN.
 :::
 
+This series Quick Guide covers models: TG-BT5-IN.
+
 *Este é um dispositivo de rede sem fio. Você pode encontrar o nome do modelo do produto na etiqueta da caixa (ID).*
 *Visite a página do manual do usuário em [https://mt.lv/um-pt](https://mt.lv/um-pt) para obter o manual do usuário atualizado. Ou escaneie o código QR com seu telefone celular.*
 *Especificações técnicas completas, brochuras e mais informações sobre produtos em [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -732,7 +771,7 @@ O Guia rápido desta série cobre os modelos: TG-BT5-IN.
 **Primeiros passos:**
 
 - Use um aplicativo móvel https://mikrotik.com/mobile_app
-- Siga o guia de configuração https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- Siga o guia de configuração https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **Informação de Segurança:**
 
@@ -753,6 +792,8 @@ Fabricante: Mikrotikls SIA, Unijas 2, Riga, Letônia, LV1039.
 Este responsabilitatea utilizatorilor finali să urmeze reglementările locale ale țării, inclusiv operarea în cadrul canalelor de frecvență legale, puterea de ieșire, cerințele de cablare și cerințele de selecție a frecvenței dinamice (DFS). Toate dispozitivele radio MikroTik trebuie instalate conform instrucțiunilor.
 :::
 
+This series Quick Guide covers models: TG-BT5-IN.
+
 *Acesta este un dispozitiv de rețea fără fir. Puteți găsi numele modelului produsului pe eticheta carcasei (ID).*
 *Vă rugăm să vizitați pagina manualului de utilizare de pe [https://mt.lv/um-ro](https://mt.lv/um-ro) pentru manualul de utilizare complet actualizat. Sau scanați codul QR cu telefonul mobil.*
 *Specificații tehnice complete, broșuri și mai multe informații despre produse la [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -766,7 +807,7 @@ Este responsabilitatea utilizatorilor finali să urmeze reglementările locale a
 **Primii pasi:**
 
 - Utilizați o aplicație mobilă https://mikrotik.com/mobile_app
-- Urmați ghidul de configurare https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- Urmați ghidul de configurare https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **Informații de siguranță:**
 
@@ -788,6 +829,8 @@ Je na konečných užívateľoch, aby dodržiavali miestne predpisy, vrátane pr
 Táto séria Stručný sprievodca sa týka modelov: TG-BT5-IN.
 :::
 
+This series Quick Guide covers models: TG-BT5-IN.
+
 *Toto je bezdrôtové sieťové zariadenie. Názov modelu produktu nájdete na štítku puzdra (ID).*
 *Úplnú aktualizovanú používateľskú príručku nájdete na stránke používateľskej príručky na adrese [https://mt.lv/um-sk](https://mt.lv/um-sk). Alebo naskenujte QR kód pomocou mobilného telefónu.*
 *Kompletné technické špecifikácie, brožúry a ďalšie informácie o produktoch na [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -801,7 +844,7 @@ Táto séria Stručný sprievodca sa týka modelov: TG-BT5-IN.
 **Prvé kroky:**
 
 - Použite mobilnú aplikáciu https://mikrotik.com/mobile_app
-- Postupujte podľa sprievodcu konfiguráciou https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- Postupujte podľa sprievodcu konfiguráciou https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **Bezpečnostné informácie:**
 
@@ -823,6 +866,8 @@ Končni uporabniki so dolžni upoštevati lokalne predpise, vključno z delovanj
 Ta serija hitrih navodil zajema modele: TG-BT5-IN.
 :::
 
+This series Quick Guide covers models: TG-BT5-IN.
+
 *To je brezžična omrežna naprava. Ime modela izdelka najdete na nalepki ohišja (ID).*
 *Obiščite stran z navodili za uporabo na [https://mt.lv/um-sl](https://mt.lv/um-sl) kjer najdete popoln in posodobljen uporabniški priročnik. Ali skenirajte kodo QR z mobilnim telefonom.*
 *Popolne tehnične specifikacije, brošure in več informacij o izdelkih najdete na [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -836,7 +881,7 @@ Ta serija hitrih navodil zajema modele: TG-BT5-IN.
 **Prvi koraki:**
 
 - Uporabite mobilno aplikacijo https://mikrotik.com/mobile_app
-- Sledite navodilom za konfiguracijo https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- Sledite navodilom za konfiguracijo https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **Varnostne informacije:**
 
@@ -857,6 +902,8 @@ Proizvajalec: Mikrotikls SIA, Unijas 2, Riga, Latvija, LV1039.
 Det är slutanvändarnas ansvar att följa lokala landsregler, inklusive drift inom lagliga frekvenskanaler, utgångseffekt, kablingskrav och DFS-krav (Dynamic Frequency Selection). Alla MikroTik-radioenheter måste installeras enligt instruktionerna.
 :::
 
+This series Quick Guide covers models: TG-BT5-IN.
+
 *Detta är en trådlös nätverksenhet. Du hittar produktmodellnamnet på fodraletiketten (ID).*
 *Besök användarmanualsidan på [https://mt.lv/um-sv](https://mt.lv/um-sv) för en fullständig uppdaterad användarmanual. Eller skanna QR-koden med din mobiltelefon.*
 *Fullständiga tekniska specifikationer, broschyrer och mer info om produkter på [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -870,7 +917,7 @@ Det är slutanvändarnas ansvar att följa lokala landsregler, inklusive drift i
 **Första stegen:**
 
 - Använd en mobilapp https://mikrotik.com/mobile_app
-- Följ konfigurationsguiden https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- Följ konfigurationsguiden https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **Säkerhetsinformation:**
 
@@ -892,6 +939,8 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 本系列快速指南涵盖以下型号：TG-BT5-IN.
 :::
 
+This series Quick Guide covers models: TG-BT5-IN.
+
 *这是一个无线网络设备。您可以在包装箱标签（ID）上找到产品型号名称。*
 *请访问[https://mt.lv/um-zh](https://mt.lv/um-zh) 上的用户手册页面， 以获取最新的用户手册。或使用手机扫描QR码。*
 *完整的技术规格，手册以及有关产品的更多信息，请访问[https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -905,7 +954,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 **第一步：**
 
 - 使用移动应用程序https://mikrotik.com/mobile_app
-- 遵循配置指南https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- 遵循配置指南https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **安全信息：**
 
@@ -926,6 +975,8 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 Конечные пользователи несут ответственность за соблюдение местных нормативных требований, включая работу в рамках допустимых частотных каналов, выходную мощность, требования к кабельным системам и требования к динамическому выбору частоты (DFS). Все радиоустройства MikroTik должны быть установлены в соответствии с инструкциями.
 :::
 
+This series Quick Guide covers models: TG-BT5-IN.
+
 *Это беспроводное сетевое устройство. Вы можете найти название модели продукта на этикетке (ID) корпуса.*
 *Пожалуйста, посетите страницу руководства пользователя по адресу [https://mt.lv/um-ru](https://mt.lv/um-ru), чтобы получить полное актуальное руководство пользователя. Или отсканируйте QR-код своим мобильным телефоном.*
 *Полные технические характеристики, брошюры и дополнительная информация о продуктах на [https://mikrotik.com/products](https://mikrotik.com/products)*
@@ -939,7 +990,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 **Первые шаги:**
 
 - Воспользуйтесь мобильным приложением https://mikrotik.com/mobile_app
-- Следуйте руководству по настройке https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- Следуйте руководству по настройке https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **Информация по технике безопасности:**
 
@@ -1014,6 +1065,8 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 Цей короткий посібник охоплює моделі: TG-BT5-IN.
 :::
 
+This series Quick Guide covers models: TG-BT5-IN.
+
 *Це пристрій бездротової мережі. Ви можете знайти назву моделі товару на етикетці футляра (ID).*
 *Будь ласка, відвідайте сторінку керівництва користувача на [https://mt.lv/um-ua](https://mt.lv/um-ua) щоб отримати повне оновлене керівництво користувача. Або відскануйте QR-код за допомогою мобільного телефону*
 
@@ -1034,7 +1087,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 **Перші кроки:**
 
 - Використовуйте мобільний додаток https://mikrotik.com/mobile_app
-- Дотримуйтесь інструкції з налаштування https://help.mikrotik.com/docs/display/UM/TG-BT5-IN
+- Дотримуйтесь інструкції з налаштування https://manual.mikrotik.com/hardware/tg-bt5-in/
 
 **Інформація про безпеку:**
 
@@ -1127,7 +1180,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 | SL | Mikrotīkls SIA potrjuje, da je tip radijske opreme TG-BT5-IN skladen z Direktivo 2014/53/EU. Celotno besedilo izjave EU o skladnosti je na voljo na naslednjem spletnem naslovu: [https://mikrotik.com/products](https://mikrotik.com/products) |
 | SV | Härmed försäkrar Mikrotīkls SIA att denna typ av radioutrustning TG-BT5-IN överensstämmer med direktiv 2014/53/EU. Den fullständiga texten till EU-försäkran om överensstämmelse finns på följande webbadress: [https://mikrotik.com/products](https://mikrotik.com/products) |
 
-### Bluetooth
+## Bluetooth
 
   
     
@@ -1144,11 +1197,15 @@ CAN ICES-003 (B) / NMB-003 (B)
     
   
 
+:::warning
 (EN) This MikroTik device meets Maximum transmit power limits per ETSI regulations. For more detailed information see Declaration of Conformity above / (DE) Dieses MikroTik-Gerät erfüllt die maximalen Sendeleistungsgrenzen gemäß den ETSI-Vorschriften. Weitere Informationen finden Sie oben unter Konformitätserklärung / (FR) Cet appareil MikroTik respecte les limites maximales de puissance de transmission conformément aux réglementations ETSI. Pour plus d'informations, voir la déclaration de conformité ci-dessus / (IT) Questo dispositivo MikroTik è conforme ai limiti massimi di potenza di trasmissione in conformità con le normative ETSI. Per ulteriori informazioni, consultare la dichiarazione di conformità sopra / (ES) Este dispositivo MikroTik cumple con los límites máximos de potencia de transmisiónde acuerdo con las regulaciones ETSI. Para obtener más información, consulte la declaración de conformidad anterior / (RU) Это устройство MikroTik соответствует максимальным пределам мощности передачи в соответствии с правилами ETSI. Для получения дополнительной информации см. Декларацию соответствия выше.
+:::
 
-**Bluetooth Qualified Product**
+:::note
+Bluetooth Qualified Product
 
 This product has successfully completed Bluetooth Qualification Process. For more information on Bluetooth Qualified products please use the following link: https://launchstudio.bluetooth.com/Listings/Search
+:::
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:
 

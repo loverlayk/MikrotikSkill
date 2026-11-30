@@ -32,7 +32,7 @@ Type of the binding:
 <ArgTableRow arg="dhcp-option" typ="multi { array-id, option: alt { option: enum
 , option-set: enum
  }
- }">Options (`/ipv6/dhcp-server/option`) to send to this client.</ArgTableRow>
+ }">Options (`/ipv6/dhcp-server/option`) to send to this client. An option here replaces the server's option with the same code; the client still gets the server's other options.</ArgTableRow>
 <ArgTableRow arg="rate-limit" typ="string">Bandwidth limit for the client, in the same format as the `rate-limit` of a DHCP server lease. The server creates a dynamic simple queue for the prefix or address of the binding.</ArgTableRow>
 <ArgTableRow arg="allow-dual-stack-queue" typ="bool">Whether this binding and a DHCP lease of the same client share one dynamic simple queue. Default: yes.</ArgTableRow>
 <ArgTableRow arg="address-lists" typ="multi { array-id, address-list: string
