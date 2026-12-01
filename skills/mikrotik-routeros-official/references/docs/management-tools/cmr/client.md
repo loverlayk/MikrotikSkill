@@ -14,7 +14,7 @@ The [`CMR-Client CLI Reference`](../../cli-reference/cmr/client) provides detail
 
 ## Enable the CMR client
 
-The client must be able to reach the CMR server on TCP port `54321`. Allow connections to this port in the server's firewall and through any firewalls between the client and the server.
+The client must be able to reach the CMR server on TCP port `54321`. Allow connections to this port in the server's firewall and through any firewalls between the client and the server. The connection is encrypted with TLS, see [After pairing](./#after-pairing).
 
 Enable the client and specify the CMR server it should connect to:
 
@@ -53,13 +53,15 @@ The client pairs with the server at `controller-addresses`. A username and passw
 
 The client also has its own `pairing-requirement` in the `/cmr/client` menu, which defines what the server must do before the client accepts the pairing. The client supports `none`, `password`, and `confirm`, like the CMR server, and the default is `password`. With `confirm`, the pairing completes only after `/cmr/client/pair` is run on the client. The [Pairing](./#pairing) section explains how the requirements on both devices combine.
 
-## Disconnect the client
+## Forget or disable the client
 
-To forget the pairing and disconnect the client from the server:
+To forget the pairing on the client:
 
 ```ros
 [admin@MikroTik] > /cmr/client/forget
 ```
+
+The client stays connected to the server and waits for a new pairing. The server keeps its approval of the device. To revoke the device, also remove it from `/cmr/device` on the server, see [After pairing](./#after-pairing).
 
 Disabling the client (`/cmr/client set enabled=no`) removes the configuration that CMR provisioned on the device. Enabling it again reconnects the client with its existing pairing.
 

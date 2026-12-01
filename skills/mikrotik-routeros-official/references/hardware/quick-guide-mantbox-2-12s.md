@@ -2,7 +2,7 @@
 
 > It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements....
 
-![](./img/mt_logo_arrow_v2-02-85.png)
+![](./img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -21,7 +21,7 @@ This "mANTBox 2 12S" series Quick Guide covers models: RB911G-2HPnD-12S.
 *Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
 *MikroTik devices are for professional use. If you do not have qualifications please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-1-31_12-4-32.badge-96.png)
+![](./img/qr/en.badge.png)
 
 Depending on the antenna used, you must set its gain. This is to ensure that EIRP meets the limit set by the local authorities. This is done in the WebFig Quickset menu.
 
@@ -72,7 +72,7 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [https://mt.lv/help-bg](https://mt.lv/help-bg)*
 *Устройствата MikroTik са за професионална употреба. Ако нямате квалификация, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-15-57.badge-91.png)
+![](./img/qr/bg.badge.png)
 
 В зависимост от използваната антена, трябва да зададете нейното усилване. Това е за да се гарантира, че EIRP отговаря на ограничението, определено от местните власти. Това се прави в менюто за бърз набор Webfig.
 
@@ -123,7 +123,7 @@ Tento "mANTBox 2 12S" Stručný průvodce zahrnuje modely: RB911G-2HPnD-12S.
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)*
 *Zařízení MikroTik jsou určena pro profesionální použití. Pokud nemáte kvalifikaci, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-16-42.badge-91.png)
+![](./img/qr/cs.badge.png)
 
 V závislosti na použité anténě musíte nastavit její zisk. Tím je zajištěno, že EIRP splňuje limit stanovený místními úřady. To se provádí v nabídce Webfig Quickset.
 
@@ -174,7 +174,7 @@ Denne "mANTBox 2 12S" serie hurtigvejledning dækker modeller: RB911G-2HPnD-12S.
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)*
 *MikroTik-enheder er til professionel brug. Hvis du ikke har kvalifikationer, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-13-55.badge-91.png)
+![](./img/qr/da.badge.png)
 
 Afhængigt af den anvendte antenne skal du indstille dens forstærkning. Dette er for at sikre, at EIRP overholder den grænse, der er fastsat af de lokale myndigheder. Dette gøres i Webfig Quickset-menuen.
 
@@ -225,7 +225,7 @@ Diese Kurzanleitung der "mANTBox 2 12S" -Serie behandelt die folgenden Modelle: 
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de)*
 *MikroTik-Geräte sind für den professionellen Einsatz bestimmt. Wenn Sie keine Qualifikationen haben, suchen Sie bitte einen Berater [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-20-45.badge-91.png)
+![](./img/qr/de.badge.png)
 
 Abhängig von der verwendeten Antenne müssen Sie die Verstärkung einstellen. Dies soll sicherstellen, dass EIRP die von den lokalen Behörden festgelegten Grenzwerte einhält. Dies erfolgt im Webfig-Quickset-Menü.
 
@@ -276,7 +276,7 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)*
 *Οι συσκευές MikroTik προορίζονται για επαγγελματική χρήση. Εάν δεν έχετε τα προσόντα παρακαλώ ζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-25-41.badge-91.png)
+![](./img/qr/el.badge.png)
 
 Ανάλογα με την κεραία που χρησιμοποιείται, πρέπει να ρυθμίσετε το κέρδος. Με τον τρόπο αυτό διασφαλίζεται ότι το EIRP πληροί το όριο που έχουν οριστεί από τις τοπικές αρχές. Αυτό γίνεται στο μενού Webfig Quickset.
 
@@ -327,7 +327,7 @@ Esta guía rápida de la serie "mANTBox 2 12S" cubre los modelos: RB911G-2HPnD-1
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)*
 *Los dispositivos MikroTik son para uso profesional. Si no tiene calificaciones, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-27-25.badge-93.png)
+![](./img/qr/es.badge.png)
 
 Dependiendo de la antena utilizada, debe establecer su ganancia. Esto es para garantizar que el PIRE cumpla con el límite establecido por las autoridades locales. Esto se hace en el menú Webfig Quickset.
 
@@ -395,7 +395,7 @@ See "mANTBox 2 12S" kiirjuhend hõlmab mudeleid: RB911G-2HPnD-12S.
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)*
 *MikroTik seadmed on mõeldud professionaalseks kasutamiseks. Kui teil pole kvalifikatsiooni, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-31-19.badge-91.png)
+![](./img/qr/et.badge.png)
 
 Sõltuvalt kasutatavast antennist peate määrama selle võimenduse. Selle eesmärk on tagada, et EIRP vastaks kohalike omavalitsuste seatud piirmääradele. Seda tehakse menüüs Webfig Quickset.
 
@@ -447,7 +447,7 @@ Tämä "mANTBox 2 12S" pikaopas kattaa mallit: RB911G-2HPnD-12S.
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)*
 *MikroTik-laitteet on tarkoitettu ammattikäyttöön. Jos sinulla ei ole pätevyyttä, ota yhteys konsulttiin [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-33-3.badge-91.png)
+![](./img/qr/fi.badge.png)
 
 Käytettävän antennin mukaan sinun on asetettava sen vahvistus. Tällä varmistetaan, että EIRP noudattaa paikallisten viranomaisten asettamia rajoituksia. Tämä tehdään Webfig Quickset -valikossa.
 
@@ -498,7 +498,7 @@ Ce guide rapide de la série "mANTBox 2 12S" couvre les modèles: RB911G-2HPnD-1
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)*
 *Les appareils MikroTik sont destinés à un usage professionnel. Si vous n'avez pas de qualifications, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-35-53.badge-91.png)
+![](./img/qr/fr.badge.png)
 
 Selon l'antenne utilisée, vous devez régler son gain. Il s'agit de garantir que l'EIRP respecte la limite fixée par les autorités locales. Cela se fait dans le menu Webfig Quickset.
 
@@ -550,7 +550,7 @@ Ovaj "mANTBox 2 12S" kratki vodič pokriva modele: RB911G-2HPnD-12S.
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)*
 *MikroTik uređaji su za profesionalnu upotrebu. Ako nemate kvalifikacije, potražite savjetnika [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-37-28.badge-91.png)
+![](./img/qr/hr.badge.png)
 
 Ovisno o anteni koja se koristi, morate postaviti njezino pojačanje. Time se osigurava da EIRP ispunjava ograničenje koje su postavile lokalne vlasti. To se događa u izborniku Webfig Quickset.
 
@@ -602,7 +602,7 @@ Ez a "mANTBox 2 12S" Gyors útmutató a következő modellekre vonatkozik: RB911
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)*
 *A MikroTik eszközök professzionális használatra készültek. Ha nem rendelkezik képesítéssel, kérjen tanácsadót [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-0-20.badge-91.png)
+![](./img/qr/hu.badge.png)
 
 A használt antennától függően be kell állítania annak erősítését. Ennek célja annak biztosítása, hogy az EIRP megfeleljen a helyi hatóságok által meghatározott határértéknek. Ez a Webfig Quickset menüben történik.
 
@@ -653,7 +653,7 @@ Panduan Cepat "mANTBox 2 12S" ini mencakup model: RB911G-2HPnD-12S.
 *Manual konfigurasi perangkat lunak dalam bahasa Anda dengan informasi tambahan dapat ditemukan di [https://mt.lv/help](https://mt.lv/help)*
 *Perangkat MikroTik ditujukan untuk penggunaan profesional. Jika Anda tidak memiliki kualifikasi, silakan berkonsultasi dengan konsultan di [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/indonesian_1.badge-3.png)
+![](./img/qr/id.badge.png)
 
 Tergantung pada antena yang digunakan, Anda harus mengatur penguatannya. Hal ini untuk memastikan bahwa EIRP memenuhi batas yang ditetapkan oleh otoritas setempat. Hal ini dilakukan di menu WebFig Quickset.
 
@@ -704,7 +704,7 @@ Questa guida rapida della serie "mANTBox 2 12S" copre i modelli: RB911G-2HPnD-12
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)*
 *I dispositivi MikroTik sono per uso professionale. Se non si dispone di qualifiche, consultare un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-11-13.badge-91.png)
+![](./img/qr/it.badge.png)
 
 A seconda dell'antenna utilizzata, è necessario impostare il suo guadagno. Questo per garantire che l'EIRP soddisfi il limite fissato dalle autorità locali. Questo viene fatto nel menu Webfig Quickset.
 
@@ -756,7 +756,7 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is)*
 *MikroTik tæki eru til atvinnu notkunar. Ef þú ert ekki með hæfi vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-12-32.badge-91.png)
+![](./img/qr/is.badge.png)
 
 Þú verður að stilla ávinning þess eftir því hvaða loftnet er notað. Þetta er til að tryggja að EIRP uppfylli þau mörk sem sveitarfélögin hafa sett. Þetta er gert í Webfig Quickset valmyndinni.
 
@@ -807,7 +807,7 @@ Denne "mANTBox 2 12S" serien Hurtigguide dekker modeller: RB911G-2HPnD-12S.
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)*
 *MikroTik-enheter er til profesjonell bruk. Hvis du ikke har kvalifikasjoner, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-13-45.badge-91.png)
+![](./img/qr/no.badge.png)
 
 Avhengig av hvilken antenne du bruker, må du stille inn dens forsterkning. Dette for å sikre at EIRP oppfyller grensen satt av lokale myndigheter. Dette gjøres i Webfig Quickset-menyen.
 
@@ -860,7 +860,7 @@ Galutiniai vartotojai yra atsakingi už vietinių šalies įstatymų laikymąsi,
 *„MikroTik“ prietaisai yra skirti profesionaliam naudojimui. Jei neturite kvalifikacijos, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Priklausomai nuo naudojamos antenos, turite nustatyti jos stiprinimą. Tuo siekiama užtikrinti, kad EIRP atitiktų vietos valdžios nustatytą ribą. Tai atliekama „Webfig Quickset“ meniu.*
 
-![](./img/image2020-2-5_9-15-30.badge-90.png)
+![](./img/qr/lt.badge.png)
 
 **Pirmieji žingsniai:**
 
@@ -910,7 +910,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 *Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv)*
 *MikroTik ierīces ir paredzētas profesionālai lietošanai. Ja jums nav kvalifikācijas, lūdzu, meklējiet konsultanta palīdzību [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-18-11.badge-91.png)
+![](./img/qr/lv.badge.png)
 
 Atkarībā no izmantotās antenas jums jāiestata tās pastiprinājums. Tas ir paredzēts, lai EIRP atbilstu vietējo iestāžu noteiktajiem ierobežojumiem. Tas tiek veikts Webfig Quickset izvēlnē.
 
@@ -962,7 +962,7 @@ Din il-Gwida Quick "mANTBox 2 12S" tkopri l-mudell: RB911G-2HPnD-12S.
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)*
 *L-apparat MikroTik huwa għal użu professjonali. Jekk m'għandekx kwalifiki jekk jogħġbok fittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-20-59.badge-91.png)
+![](./img/qr/mt.badge.png)
 
 Jiddependi fuq l-antenna użata, trid tissettja l-gwadann tagħha. Dan biex jiżgura li l-EIRP jilħaq il-limitu stabbilit mill-awtoritajiet lokali. Dan isir fil-menu tal-Webfig Quickset.
 
@@ -1013,7 +1013,7 @@ Deze beknopte handleiding uit de "mANTBox 2 12S" -serie omvat de modellen: RB911
 *De belangrijkste technische specificaties voor dit product vindt u op de laatste pagina van deze Quick Guide.*
 *MikroTik-apparaten zijn voor professioneel gebruik. Als u geen kwalificaties hebt, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-22-25.badge-91.png)
+![](./img/qr/nl.badge.png)
 
 Afhankelijk van de gebruikte antenne, moet u de versterking instellen. Dit is om ervoor te zorgen dat EIRP voldoet aan de limiet die door de lokale autoriteiten is vastgesteld. Dit gebeurt in het Webfig Quickset-menu.
 
@@ -1065,7 +1065,7 @@ Niniejszy "mANTBox 2 12S" Krótki przewodnik obejmuje model: RB911G-2HPnD-12S.
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)*
 *Urządzenia MikroTik są przeznaczone do użytku profesjonalnego. Jeśli nie masz kwalifikacji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-39-6.badge-91.png)
+![](./img/qr/pl.badge.png)
 
 W zależności od zastosowanej anteny należy ustawić jej wzmocnienie. Ma to na celu zapewnienie, że EIRP spełnia limit określony przez władze lokalne. Odbywa się to w menu szybkiego zestawu Webfig.
 
@@ -1117,7 +1117,7 @@ Este Guia Rápido "mANTBox 2 12S" abrange o modelo: RB911G-2HPnD-12S.
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)*
 *Os dispositivos MikroTik são para uso profissional. Se você não possui qualificações, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-40-42.badge-91.png)
+![](./img/qr/pt.badge.png)
 
 Dependendo da antena usada, você deve definir seu ganho. Isso é para garantir que o PIRP atenda ao limite estabelecido pelas autoridades locais. Isso é feito no menu Webfig Quickset.
 
@@ -1169,7 +1169,7 @@ Acest Ghid rapid "mANTBox 2 12S" acoperă modelul: RB911G-2HPnD-12S.
 *Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro)*
 *Dispozitivele MikroTik sunt destinate utilizării profesionale. Dacă nu aveți calificări, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-42-33.badge-89.png)
+![](./img/qr/ro.badge.png)
 
 În funcție de antena folosită, trebuie să setați câștigul acesteia. Acest lucru se asigură că EIRP respectă limita stabilită de autoritățile locale. Acest lucru se face în meniul Webfig Quickset.
 
@@ -1221,7 +1221,7 @@ Táto "mANTBox 2 12S" Stručná príručka sa týka modelu: RB911G-2HPnD-12S.
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk)*
 *Zariadenia MikroTik sú určené pre profesionálne použitie. Ak nemáte kvalifikáciu, obráťte sa na konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-44-55.badge-91.png)
+![](./img/qr/sk.badge.png)
 
 V závislosti od použitej antény musíte nastaviť jej zisk. Tým sa zabezpečí, aby EIRP spĺňal limit stanovený miestnymi orgánmi. Toto sa vykonáva v ponuke Webfig Quickset.
 
@@ -1273,7 +1273,7 @@ Ta "mANTBox 2 12S" hitri vodnik zajema model: RB911G-2HPnD-12S.
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)*
 *Naprave MikroTik so namenjene profesionalni uporabi. Če nimate kvalifikacij, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-46-47.badge-91.png)
+![](./img/qr/sl.badge.png)
 
 Glede na uporabljeno anteno morate nastaviti njeno ojačanje. Tako bi zagotovili, da bo EIRP izpolnjeval omejitev, ki so jo postavile lokalne oblasti. To se naredi v meniju Quickfset Webfig.
 
@@ -1324,7 +1324,7 @@ Denna snabbbasguide "mANTBox 2 12S" -serien täcker modeller: RB911G-2HPnD-12S.
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)*
 *MikroTik-enheter är för professionellt bruk. Om du inte har behörighet, sök en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-47-44.badge-91.png)
+![](./img/qr/sv.badge.png)
 
 Beroende på vilken antenn som används måste du ställa in förstärkningen. Detta för att säkerställa att EIRP uppfyller gränsen som fastställts av de lokala myndigheterna. Detta görs i Webfig Quickset-menyn.
 
@@ -1375,7 +1375,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)*
 *MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-49-44.badge-92.png)
+![](./img/qr/prc.badge.png)
 
 根据所使用的天线，必须设置其增益。 这是为了确保EIRP符合地方当局设定的限制。 这是在Webfig Quickset菜单中完成的。
 
@@ -1426,7 +1426,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)*
 *Устройства MikroTik предназначены для профессионального использования. Если у вас нет квалификации, пожалуйста, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-51-14.badge-90.png)
+![](./img/qr/ru.badge.png)
 
 В зависимости от используемой антенны, вы должны установить ее усиление. Это должно гарантировать соответствие EIRP пределу, установленному местными властями. Это делается в меню быстрой настройки Webfig.
 
@@ -1513,7 +1513,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу.
 
-![](./img/image2020-1-24_7-55-5.badge-94.png)
+![](./img/eac-mark.badge.png)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
@@ -1536,7 +1536,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Посібник з налаштування програмного забезпечення вашою мовою з додатковою інформацією можна знайти за посиланням [https://mt.lv/help](https://mt.lv/help)*
 *Якщо вам потрібна допомога з налаштуванням, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image-2022-12-9_12-48-16.badge-38.png)
+![](./img/qr/ua.badge.png)
 
 Залежно від використовуваної антени, потрібно встановити її посилення. Це потрібно для того, щоб EIRP відповідав межі, встановленій місцевою владою. Це робиться в меню швидкого набору Webfig.
 
@@ -1567,7 +1567,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 - Це продукт класу А. У побутових умовах цей продукт може спричинити радіоперешкоди, і в цьому випадку від користувача може знадобитися вжити належних заходів.
 
 **Вплив радіочастотного випромінювання:** Це обладнання MikroTik відповідає нормам радіаційного опромінення Європейського Союзу, встановленим для неконтрольованого середовища. Цей пристрій MikroTik слід встановлювати та експлуатувати не ближче 20 сантиметрів від вашого тіла, професіонала чи широкого загалу.
-![](./img/ua.badge-31.jpg)
+![](./img/ua-conformity-mark.badge.jpg)
 
 Виробник: Mikrotikls SIA, Unijas 2, Рига, Латвія, LV1039.
 
@@ -1583,7 +1583,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 FCC ID: TV7RB911G2HPND
 
-![](./img/fcc_logo_ez.badge-81.jpg)
+![](./img/fcc-logo-ez.badge.jpg)
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
@@ -1615,7 +1615,7 @@ Antenna Installation WARNING: It is the installer's responsibility to ensure tha
 
 ## UKCA marking
 
-![](./img/ukca_black_fill.badge-90.gif)
+![](./img/ukca-mark.badge.png)
 
 ## CE Declaration of Conformity
 

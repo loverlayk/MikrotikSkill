@@ -2,7 +2,7 @@
 
 > It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements....
 
-![](./img/mt_logo_arrow_v2-02-16.png)
+![](./img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -21,7 +21,7 @@ This "PWR-LINE AP" series Quick Guide covers models: PL7411-2nD (EU Plug), PL641
 *Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
 *MikroTik devices are for professional use. If you do not have qualifications please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-1-31_12-4-32.badge-104.png)
+![](./img/qr/en.badge.png)
 
 The device accepts powering directly from the 100-240 V ~50/60Hz wall socket it is plugged into. The power consumption under maximum load can reach 7 W.
 
@@ -46,7 +46,7 @@ The device accepts powering directly from the 100-240 V ~50/60Hz wall socket it 
 - We cannot guarantee that no accidents or damage will occur due to the improper use of the device. Please use this product with care and operate at your own risk!
 - In the case of device failure, please disconnect it from power. The fastest way to do so is by unplugging the device from the power outlet.
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/electric-shock.badge.png)
  Electric shock hazard. This equipment is to be serviced by trained personnel only.
 
 **Exposure to Radio Frequency Radiation:** This MikroTik equipment complies with the FCC, IC, and European Union radiation exposure limits set forth for an uncontrolled environment. This MikroTik device should be installed and operated no closer than 20 centimeters from your body, occupational user, or the general public.
@@ -100,7 +100,7 @@ Ukrainian, Для деяких моделей перевірте пароль к
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [https://mt.lv/help-bg](https://mt.lv/help-bg)*
 *Устройствата MikroTik са за професионална употреба. Ако нямате квалификация, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-15-57.badge-99.png)
+![](./img/qr/bg.badge.png)
 
 Устройството приема захранване директно от 100-240 V ~ 50 / 60Hz стенен контакт, в който е включен. Консумацията на енергия при максимално натоварване може да достигне 7 W.
 
@@ -124,7 +124,7 @@ Ukrainian, Для деяких моделей перевірте пароль к
 - Не можем да гарантираме, че няма злополуки или щети поради неправилна употреба на устройството. Моля, използвайте този продукт внимателно и работете на свой риск!
 - В случай на повреда на устройството, моля, изключете го от захранването. Най-бързият начин да направите това е като изключите устройството от контакта.
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/electric-shock.badge.png)
  Опасност от токов удар. Това оборудване трябва да се обслужва само от обучен персонал.
 
 **Излагане на радиочестотно излъчване:** Това оборудване MikroTik отговаря на ограниченията за радиация на радиационната радиация FCC, IC и Европейския съюз, определени за неконтролирана среда. Това устройство MikroTik трябва да бъде инсталирано и експлоатирано на не по-малко от 20 сантиметра от вашето тяло, професионален потребител или широката общественост.
@@ -147,7 +147,7 @@ Tato stručná příručka k sérii „PWR-LINE AP“ zahrnuje modely: PL7411-2n
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)*
 *Zařízení MikroTik jsou určena pro profesionální použití. Pokud nemáte kvalifikaci, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-16-42.badge-99.png)
+![](./img/qr/cs.badge.png)
 
 Zařízení přijímá napájení přímo ze zásuvky 100-240 V ~ 50/60 Hz, do které je zapojeno. Spotřeba energie při maximálním zatížení může dosáhnout 7 W.
 
@@ -171,7 +171,7 @@ Zařízení přijímá napájení přímo ze zásuvky 100-240 V ~ 50/60 Hz, do k
 - Nemůžeme zaručit, že v důsledku nesprávného použití zařízení nedojde k žádným nehodám nebo škodám. Používejte tento výrobek opatrně a pracujte na své vlastní riziko!
 - V případě poruchy zařízení odpojte od napájení. Nejrychlejším způsobem je odpojení zařízení ze zásuvky.
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/electric-shock.badge.png)
  Nebezpečí úrazu elektrickým proudem. Údržbu tohoto zařízení smí provádět pouze vyškolený personál.
 
 **Vystavení vysokofrekvenčnímu záření:** Toto zařízení MikroTik splňuje limity pro ozáření FCC, IC a Evropské unie stanovené pro nekontrolované prostředí. Toto zařízení MikroTik by mělo být instalováno a provozováno ne dále než 20 centimetrů od těla, profesionálního uživatele nebo široké veřejnosti.
@@ -194,7 +194,7 @@ Denne "PWR-LINE AP" serie hurtigvejledning dækker modeller: PL7411-2nD (EU Plug
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)*
 *MikroTik-enheder er til professionel brug. Hvis du ikke har kvalifikationer, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-13-55.badge-99.png)
+![](./img/qr/da.badge.png)
 
 Enheden accepterer strøm fra 100-240 V ~ 50 / 60Hz stikkontakt, den er tilsluttet. Strømforbruget under maksimal belastning kan nå op på 7 W.
 
@@ -218,7 +218,7 @@ Enheden accepterer strøm fra 100-240 V ~ 50 / 60Hz stikkontakt, den er tilslutt
 - Vi kan ikke garantere, at der ikke opstår ulykker eller skader på grund af forkert brug af enheden. Brug dette produkt med omhu og betjen på egen risiko!
 - I tilfælde af enhedsfejl skal du afbryde den fra strømmen. Den hurtigste måde at gøre det på er ved at tage enheden ud af stikkontakten.
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/electric-shock.badge.png)
  Fare for elektrisk stød. Dette udstyr skal kun serviceres af uddannet personale.
 
 **Eksponering for radiofrekvensstråling:** Dette MikroTik-udstyr overholder FCC, IC og EU's strålingseksponeringsgrænser, der er fastsat for et ukontrolleret miljø. Denne MikroTik-enhed skal installeres og betjenes ikke nærmere 20 centimeter fra din krop, erhvervsbruger eller offentligheden.
@@ -241,7 +241,7 @@ Diese "PWR-LINE AP"-Serie Kurzanleitung behandelt Modelle: PL7411-2nD (EU Plug),
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de).*
 *MikroTik-Geräte sind für den professionellen Einsatz bestimmt. Wenn Sie keine Qualifikationen haben, suchen Sie bitte einen Berater [https://mikrotik.com/consultants](https://mikrotik.com/consultants).*
 
-![](./img/image2020-2-4_17-20-45.badge-99.png)
+![](./img/qr/de.badge.png)
 
 Das Gerät kann direkt über eine Steckdose mit 100-240 V ~ 50/60 Hz mit Strom versorgt werden. Der Stromverbrauch unter maximaler Last kann 7 W erreichen.
 
@@ -265,7 +265,7 @@ Das Gerät kann direkt über eine Steckdose mit 100-240 V ~ 50/60 Hz mit Strom v
 - Wir können nicht garantieren, dass durch unsachgemäße Verwendung des Geräts keine Unfälle oder Schäden auftreten. Bitte verwenden Sie dieses Produkt mit Vorsicht und arbeiten Sie auf eigenes Risiko!
 - Trennen Sie das Gerät bei einem Stromausfall vom Stromnetz. Der schnellste Weg, dies zu tun, besteht darin, das Gerät aus der Steckdose zu ziehen.
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/electric-shock.badge.png)
  Stromschlaggefahr. Dieses Gerät darf nur von geschultem Personal gewartet werden.
 
 **Exposition gegenüber hochfrequenter Strahlung:** Dieses MikroTik-Gerät entspricht den FCC-, IC- und EU-Grenzwerten für die Strahlenexposition in unkontrollierten Umgebungen. Dieses MikroTik-Gerät sollte nicht näher als 20 Zentimeter von Ihrem Körper, berufsmäßigen Verwender oder der Öffentlichkeit entfernt installiert und betrieben werden.
@@ -288,7 +288,7 @@ Hersteller: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)*
 *Οι συσκευές MikroTik προορίζονται για επαγγελματική χρήση. Εάν δεν έχετε τα προσόντα παρακαλώ ζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-25-41.badge-99.png)
+![](./img/qr/el.badge.png)
 
 Η συσκευή δέχεται τροφοδοσία απευθείας από την πρίζα 100-240 V ~ 50 / 60Hz στην οποία είναι συνδεδεμένη. Η κατανάλωση ισχύος με μέγιστο φορτίο μπορεί να φτάσει τα 7 W.
 
@@ -312,7 +312,7 @@ Hersteller: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 - Δεν μπορούμε να εγγυηθούμε ότι δεν θα προκύψουν ατυχήματα ή ζημιές λόγω της ακατάλληλης χρήσης της συσκευής. Χρησιμοποιήστε αυτό το προϊόν με προσοχή και λειτουργήστε με δική σας ευθύνη!
 - Σε περίπτωση βλάβης της συσκευής, αποσυνδέστε την από την τροφοδοσία. Ο γρηγορότερος τρόπος για να το κάνετε αυτό είναι αποσυνδέοντας τη συσκευή από την πρίζα.
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/electric-shock.badge.png)
  Κίνδυνος ηλεκτροπληξίας. Αυτός ο εξοπλισμός πρέπει να συντηρείται μόνο από εκπαιδευμένο προσωπικό.
 
 **Έκθεση σε ακτινοβολία ραδιοσυχνοτήτων:** Αυτός ο εξοπλισμός MikroTik συμμορφώνεται με τα όρια έκθεσης ακτινοβολίας FCC, IC και Ευρωπαϊκής Ένωσης που καθορίζονται για ανεξέλεγκτο περιβάλλον. Αυτή η συσκευή MikroTik πρέπει να εγκατασταθεί και να λειτουργήσει σε απόσταση μικρότερη από 20 εκατοστά από το σώμα σας, το επαγγελματικό χρήστη ή το ευρύ κοινό.
@@ -335,7 +335,7 @@ Esta serie de guías rápidas "PWR-LINE AP" cubre los modelos: PL7411-2nD (EU Pl
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)*
 *Los dispositivos MikroTik son para uso profesional. Si no tiene calificaciones, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-27-25.badge-101.png)
+![](./img/qr/es.badge.png)
 
 El dispositivo acepta la alimentación directamente desde el enchufe de pared de 100-240 V ~ 50 / 60Hz al que está conectado. El consumo de energía bajo carga máxima puede alcanzar los 7 W.
 
@@ -359,7 +359,7 @@ El dispositivo acepta la alimentación directamente desde el enchufe de pared de
 - No podemos garantizar que no se produzcan accidentes o daños debido al uso inadecuado del dispositivo. ¡Utilice este producto con cuidado y opere bajo su propio riesgo!
 - En caso de falla del dispositivo, desconéctelo de la alimentación. La forma más rápida de hacerlo es desconectando el dispositivo de la toma de corriente.
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/electric-shock.badge.png)
  Peligro de descarga eléctrica. Este equipo debe ser reparado únicamente por personal capacitado.
 
 **Exposición a la radiación de radiofrecuencia:** este equipo MikroTik cumple con los límites de exposición a la radiación de la FCC, IC y la Unión Europea establecidos para un entorno no controlado. Este dispositivo MikroTik debe instalarse y operarse a no menos de 20 centímetros de su cuerpo, usuario profesional o público en general.
@@ -400,7 +400,7 @@ See "PWR-LINE AP" seeria kiirjuhend hõlmab mudeleid: PL7411-2nD (EU Plug), PL64
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)*
 *MikroTik seadmed on mõeldud professionaalseks kasutamiseks. Kui teil pole kvalifikatsiooni, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-31-19.badge-99.png)
+![](./img/qr/et.badge.png)
 
 Seade aktsepteerib toite otse pistikupesast 100–240 V ~ 50 / 60Hz. Energiakulu maksimaalse koormuse korral võib ulatuda 7 W-ni.
 
@@ -424,7 +424,7 @@ Seade aktsepteerib toite otse pistikupesast 100–240 V ~ 50 / 60Hz. Energiakulu
 - Me ei saa garanteerida, et seadme ebaõige kasutamise tõttu ei toimu õnnetusi ega kahjustusi. Kasutage seda toodet ettevaatlikult ja töötage omal vastutusel!
 - Seadme rikke korral lahutage see vooluvõrgust. Kiireim viis on seadme eemaldamine vooluvõrgust.
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/electric-shock.badge.png)
  Elektrilöögi oht. Seda seadet tohib hooldada ainult väljaõppinud personal.
 
 **Raadiosagedusliku kiirgusega kokkupuude:** see MikroTik seade vastab FCC, IC ja Euroopa Liidu kiirguskontrolli piirnormidele, mis on kehtestatud kontrollimatu keskkonna jaoks. Seda MikroTiku seadet tuleks paigaldada ja kasutada mitte kaugemal kui 20 sentimeetrit kehast, tööga seotud kasutajast või üldsusest.
@@ -447,7 +447,7 @@ Tämä "PWR-LINE AP" -sarjan pikaopas kattaa mallit: PL7411-2nD (EU Plug), PL641
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)*
 *MikroTik-laitteet on tarkoitettu ammattikäyttöön. Jos sinulla ei ole pätevyyttä, ota yhteys konsulttiin [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-33-3.badge-99.png)
+![](./img/qr/fi.badge.png)
 
 Laite hyväksyy virran suoraan 100–240 V ~ 50/60 Hz: n seinäpistorasiasta, johon se on kytketty. Virrankulutus suurimmalla kuormituksella voi nousta 7 W.
 
@@ -471,7 +471,7 @@ Laite hyväksyy virran suoraan 100–240 V ~ 50/60 Hz: n seinäpistorasiasta, jo
 - Emme voi taata, että laitteen väärästä käytöstä ei aiheudu onnettomuuksia tai vahinkoja. Käytä tätä tuotetta varoen ja käytä omalla vastuullasi!
 - Jos laite vioittuu, irrota se virtalähteestä. Nopein tapa tehdä se on irrottamalla laite pistorasiasta.
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/electric-shock.badge.png)
  Sähköiskuvaara. Tätä laitetta saa huoltaa vain koulutettu henkilöstö.
 
 **Radiotaajuussäteilyaltistus:** Tämä MikroTik-laite on FCC: n, IC: n ja Euroopan unionin säteilyaltistusrajojen mukainen, jotka on asetettu hallitsemattomalle ympäristölle. Tämä MikroTik-laite tulisi asentaa ja käyttää vain lähempänä kuin 20 senttimetriä kehosta, ammattilaisista käyttäjistä tai yleisöstä.
@@ -494,7 +494,7 @@ Cette série de guides rapides "PWR-LINE AP" couvre les modèles : PL7411-2nD (E
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)*
 *Les appareils MikroTik sont destinés à un usage professionnel. Si vous n'avez pas de qualifications, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-35-53.badge-99.png)
+![](./img/qr/fr.badge.png)
 
 L'appareil accepte une alimentation directe à partir d'une prise murale 100-240 V ~ 50 / 60Hz dans laquelle il est branché. La consommation d'énergie sous charge maximale peut atteindre 7 W.
 
@@ -518,7 +518,7 @@ L'appareil accepte une alimentation directe à partir d'une prise murale 100-240
 - Nous ne pouvons garantir qu'aucun accident ou dommage ne se produira en raison d'une mauvaise utilisation de l'appareil. Veuillez utiliser ce produit avec précaution et le faire fonctionner à vos propres risques!
 - En cas de panne de l'appareil, veuillez le débrancher de l'alimentation. Le moyen le plus rapide de le faire est de débrancher l'appareil de la prise de courant.
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/electric-shock.badge.png)
  Risque d'électrocution. Cet équipement doit être réparé uniquement par un personnel qualifié.
 
 **Exposition aux rayonnements radiofréquences:** cet équipement MikroTik est conforme aux limites d'exposition aux rayonnements FCC, IC et Union européenne établies pour un environnement non contrôlé. Cet appareil MikroTik doit être installé et utilisé à au moins 20 centimètres de votre corps, de l'utilisateur professionnel ou du grand public.
@@ -541,7 +541,7 @@ Ovaj kratki vodič iz serije "PWR-LINE AP" obuhvaća modele: PL7411-2nD (EU Plug
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)*
 *MikroTik uređaji su za profesionalnu upotrebu. Ako nemate kvalifikacije, potražite savjetnika [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-37-28.badge-99.png)
+![](./img/qr/hr.badge.png)
 
 Uređaj prihvaća napajanje izravno iz zidne utičnice od 100-240 V ~ 50 / 60Hz u koju je priključen. Potrošnja energije pod maksimalnim opterećenjem može doseći 7 W.
 
@@ -565,7 +565,7 @@ Uređaj prihvaća napajanje izravno iz zidne utičnice od 100-240 V ~ 50 / 60Hz 
 - Ne možemo jamčiti da se neće dogoditi nesreće ili oštećenja uslijed nepravilne uporabe uređaja. Molimo pažljivo koristite ovaj proizvod i radite na vlastiti rizik!
 - U slučaju kvara uređaja, isključite ga iz napajanja. Najbrži način za to je isključivanjem uređaja iz električne utičnice.
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/electric-shock.badge.png)
  Opasnost od strujnog udara. Ovu opremu smije servisirati samo obučeno osoblje.
 
 **Izloženost radiofrekvencijskom zračenju:** Ova oprema MikroTik udovoljava ograničenjima izloženosti zračenju FCC, IC i Europske unije utvrđenim za nekontrolirano okruženje. Ovaj MikroTik uređaj treba instalirati i upravljati ne više od 20 centimetara od vašeg tijela, profesionalnog korisnika ili šire javnosti.
@@ -588,7 +588,7 @@ Ez a "PWR-LINE AP" sorozat Gyors útmutatója a következő modellekre terjed ki
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu).*
 *A MikroTik eszközök professzionális használatra készültek. Ha nem rendelkezik képesítéssel, kérjen tanácsadót [https://mikrotik.com/consultants](https://mikrotik.com/consultants).*
 
-![](./img/image2020-2-5_9-0-20.badge-99.png)
+![](./img/qr/hu.badge.png)
 
 A készülék közvetlenül a 100-240 V ~ 50 / 60Hz-es fali aljzattól fogadja az áramellátást. Az energiafogyasztás maximális terhelés mellett elérheti a 7 W-ot.
 
@@ -612,7 +612,7 @@ A készülék közvetlenül a 100-240 V ~ 50 / 60Hz-es fali aljzattól fogadja a
 - Nem tudjuk garantálni, hogy a készülék nem megfelelő használata miatt nem történnek balesetek vagy károk. Kérjük, óvatosan használja ezt a terméket, és csak saját felelősségére használja!
 - A készülék meghibásodása esetén válassza le az áramellátást. A leggyorsabb módja az, ha kihúzza a készüléket a konnektorból.
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/electric-shock.badge.png)
  Áramütés veszélye. Ezt a berendezést csak képzett személyzet javíthatja.
 
 **Rádiófrekvencia-sugárzás:** Ez a MikroTik berendezés megfelel az FCC, IC és az Európai Unió sugárterhelési határértékeinek, amelyeket egy ellenőrizetlen környezetre vonatkoznak. Ezt a MikroTik készüléket a testétől, a munkahelyi használótól vagy a lakosságtól legfeljebb 20 centiméter távolságra kell telepíteni és működtetni.
@@ -635,7 +635,7 @@ Questa serie di guide rapide "PWR-LINE AP" copre i modelli: PL7411-2nD (EU Plug)
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it).*
 *I dispositivi MikroTik sono per uso professionale. Se non si dispone di qualifiche, consultare un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants).*
 
-![](./img/image2020-2-5_9-11-13.badge-99.png)
+![](./img/qr/it.badge.png)
 
 Il dispositivo accetta l'alimentazione direttamente dalla presa a muro 100-240 V ~ 50 / 60Hz a cui è collegato. Il consumo energetico sotto carico massimo può raggiungere i 7 W.
 
@@ -659,7 +659,7 @@ Il dispositivo accetta l'alimentazione direttamente dalla presa a muro 100-240 V
 - Non possiamo garantire che non si verificheranno incidenti o danni a causa dell'uso improprio del dispositivo. Utilizzare questo prodotto con cura e operare a proprio rischio!
 - In caso di guasto del dispositivo, scollegarlo dall'alimentazione. Il modo più veloce per farlo è scollegare il dispositivo dalla presa di corrente.
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/electric-shock.badge.png)
  Pericolo di scosse elettriche. Questa apparecchiatura deve essere riparata solo da personale addestrato.
 
 **Esposizione alle radiazioni di radiofrequenza:** questa apparecchiatura MikroTik è conforme ai limiti di esposizione alle radiazioni FCC, IC e dell'Unione Europea stabiliti per un ambiente non controllato. Questo dispositivo MikroTik deve essere installato e utilizzato a una distanza non inferiore a 20 centimetri dal proprio corpo, utente professionale o pubblico.
@@ -682,7 +682,7 @@ Produttore: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettonia, LV1039.
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is).*
 *MikroTik tæki eru til atvinnu notkunar. Ef þú ert ekki með hæfi vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants).*
 
-![](./img/image2020-2-5_9-12-32.badge-99.png)
+![](./img/qr/is.badge.png)
 
 Tækið tekur rafmagn beint frá 100-240 V ~ 50 / 60Hz innstungu sem það er tengt í. Orkunotkunin við hámarksálag getur náð 7 W.
 
@@ -706,7 +706,7 @@ Tækið tekur rafmagn beint frá 100-240 V ~ 50 / 60Hz innstungu sem það er te
 - Við getum ekki ábyrgst að engin slys eða skemmdir verði vegna rangrar notkunar tækisins. Vinsamlegast notaðu þessa vöru með varúð og notaðu á eigin ábyrgð!
 - Ef tækið bilar skaltu aftengja það frá rafmagni. Hraðasta leiðin til þess er með því að taka tækið úr sambandi við rafmagnið.
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/electric-shock.badge.png)
  Hætta á raflosti. Þessi búnaður á aðeins að þjónusta af þjálfuðu starfsfólki.
 
 **Útsetning fyrir útvarpsbylgjugeislun:** Þessi MikroTik búnaður er í samræmi við FCC, IC og geislunarmörk Evrópusambandsins sem sett eru fyrir stjórnlaust umhverfi. Þetta MikroTik tæki ætti að vera sett upp og starfrækt ekki nær 20 sentímetrum frá líkama þínum, atvinnu notanda eða almenningi.
@@ -729,7 +729,7 @@ Denne "PWR-LINE AP" hurtigveiledningsserien dekker modellene: PL7411-2nD (EU Plu
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no).*
 *MikroTik-enheter er til profesjonell bruk. Hvis du ikke har kvalifikasjoner, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants).*
 
-![](./img/image2020-2-5_9-13-45.badge-99.png)
+![](./img/qr/no.badge.png)
 
 Enheten godtar strøm direkte fra 100-240 V ~ 50 / 60Hz stikkontakt den er koblet til. Strømforbruket under maksimal belastning kan nå 7 W.
 
@@ -753,7 +753,7 @@ Enheten godtar strøm direkte fra 100-240 V ~ 50 / 60Hz stikkontakt den er koble
 - Vi kan ikke garantere at ingen ulykker eller skader vil oppstå på grunn av feil bruk av enheten. Bruk dette produktet med forsiktighet og bruk på egen risiko!
 - I tilfelle enhetsfeil, koble den fra strømmen. Den raskeste måten å gjøre det på er å koble enheten fra strømuttaket.
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/electric-shock.badge.png)
  Fare for elektrisk støt. Dette utstyret skal kun betjenes av opplært personell.
 
 **Eksponering for radiofrekvensstråling:** Dette MikroTik-utstyret er i samsvar med FCC, IC og EUs strålingseksponeringsgrenser som er angitt for et ukontrollert miljø. Denne MikroTik-enheten skal installeres og betjenes ikke nærmere enn 20 centimeter fra kroppen din, yrkesbrukeren eller allmennheten.
@@ -776,7 +776,7 @@ Galutiniai vartotojai yra atsakingi už vietinių šalies įstatymų laikymąsi,
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)*
 *„MikroTik“ prietaisai yra skirti profesionaliam naudojimui. Jei neturite kvalifikacijos, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-15-30.badge-98.png)
+![](./img/qr/lt.badge.png)
 
 Prietaisas priima maitinimą tiesiai iš 100-240 V ~ 50 / 60Hz sieninio lizdo, į kurį jis yra įjungtas. Energijos suvartojimas esant maksimaliai apkrovai gali siekti 7 W.
 
@@ -800,7 +800,7 @@ Prietaisas priima maitinimą tiesiai iš 100-240 V ~ 50 / 60Hz sieninio lizdo, �
 - Mes negalime garantuoti, kad dėl netinkamo prietaiso naudojimo neatsiras avarijų ar žalos. Prašome naudoti šį gaminį atsargiai ir naudoti savo rizika!
 - Sugedus įrenginiui, atjunkite jį nuo maitinimo šaltinio. Greičiausias būdas tai padaryti yra atjungus įrenginį nuo maitinimo lizdo.
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/electric-shock.badge.png)
  Elektros smūgio pavojus. Šią įrangą gali prižiūrėti tik apmokytas personalas.
 
 **Radijo dažnio spinduliuotės poveikis:** Ši „MikroTik“ įranga atitinka FCC, IC ir Europos Sąjungos radiacijos poveikio ribas, nustatytas nekontroliuojamai aplinkai. Šis „MikroTik“ prietaisas turėtų būti įmontuotas ir valdomas ne arčiau kaip 20 centimetrų atstumu nuo jūsų kūno, profesinio vartotojo ar plačiosios visuomenės.
@@ -823,7 +823,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 *Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv).*
 *MikroTik ierīces ir paredzētas profesionālai lietošanai. Ja jums nav kvalifikācijas, lūdzu, meklējiet konsultanta palīdzību [https://mikrotik.com/consultants](https://mikrotik.com/consultants).*
 
-![](./img/image2020-2-5_9-18-11.badge-99.png)
+![](./img/qr/lv.badge.png)
 
 Ierīce darbojas ar strāvu no 100-240 V ~ 50 / 60Hz sienas kontaktligzdas. Enerģijas patēriņš pie maksimālās slodzes var sasniegt 7 W.
 
@@ -847,7 +847,7 @@ Ierīce darbojas ar strāvu no 100-240 V ~ 50 / 60Hz sienas kontaktligzdas. Ener
 - Mēs nevaram garantēt, ka ierīces nepareizas lietošanas dēļ negadījumi vai bojājumi nenotiks. Lūdzu, izmantojiet šo produktu uzmanīgi un darbojieties uz savu risku!
 - Ierīces atteices gadījumā, lūdzu, atvienojiet to no strāvas. Ātrākais veids, kā to izdarīt, ir atvienot ierīci no kontaktligzdas.
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/electric-shock.badge.png)
  Elektriskās strāvas trieciena risks. Šo aprīkojumu drīkst apkalpot tikai apmācīts personāls.
 
 **Radiofrekvences starojuma iedarbība:** Šī MikroTik iekārta atbilst FCC, IC un Eiropas Savienības radiācijas iedarbības ierobežojumiem, kas noteikti nekontrolētai videi. Šī MikroTik ierīce jāuzstāda un jādarbina ne tuvāk par 20 centimetriem no ķermeņa, profesionāla lietotāja vai plašas sabiedrības.
@@ -870,7 +870,7 @@ Din is-serje "PWR-LINE AP" Gwida Quick tkopri mudelli: PL7411-2nD (EU Plug), PL6
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt).*
 *L-apparat MikroTik huwa għal użu professjonali. Jekk m'għandekx kwalifiki jekk jogħġbok fittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants).*
 
-![](./img/image2020-2-5_9-20-59.badge-99.png)
+![](./img/qr/mt.badge.png)
 
 L-apparat jaċċetta li jixgħel direttament minn 100-240 V ~ 50 / 60Hz sokit tal-ħajt li jkun imdaħħal fih. Il-konsum tal-enerġija taħt tagħbija massima jista 'jilħaq 7 W.
 
@@ -894,7 +894,7 @@ L-apparat jaċċetta li jixgħel direttament minn 100-240 V ~ 50 / 60Hz sokit ta
 - Ma nistgħux niggarantixxu li ma jiġru l-ebda inċidenti jew ħsara minħabba l-użu mhux xieraq tal-apparat. Jekk jogħġbok uża dan il-prodott b'attenzjoni u topera għar-riskju tiegħek!
 - Fil-każ ta 'ħsara fl-apparat, jekk jogħġbok skonnettjaha mill-enerġija. L-iktar mod mgħaġġel biex tagħmel dan huwa billi tiskonnettja l-apparat mill-iżbokk tad-dawl.
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/electric-shock.badge.png)
  Periklu ta 'xokk elettriku. Dan it-tagħmir għandu jkun isservisjat minn persunal imħarreġ biss.
 
 **Esponiment għal Radjazzjoni ta 'Frekwenza tar-Radju:** Dan it-tagħmir MikroTik jikkonforma mal-limiti ta' esponiment ta 'FCC, IC u l-Unjoni Ewropea għar-radjazzjoni stabbiliti għal ambjent mhux kontrollat. Dan l-apparat MikroTik għandu jkun installat u jitħaddem mhux eqreb minn 20 ċentimetru minn ġismek, l-utent okkupazzjonali jew il-pubbliku ġenerali.
@@ -917,7 +917,7 @@ Deze "PWR-LINE AP" serie snelgidsen behandelt modellen: PL7411-2nD (EU Plug), PL
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl).*
 *MikroTik-apparaten zijn voor professioneel gebruik. Als u geen kwalificaties hebt, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants).*
 
-![](./img/image2020-2-5_9-22-25.badge-99.png)
+![](./img/qr/nl.badge.png)
 
 Het apparaat kan rechtstreeks worden gevoed vanaf een 100-240 V ~ 50 / 60Hz stopcontact waarop het is aangesloten. Het stroomverbruik onder maximale belasting kan oplopen tot 7 W.
 
@@ -941,7 +941,7 @@ Het apparaat kan rechtstreeks worden gevoed vanaf een 100-240 V ~ 50 / 60Hz stop
 - We kunnen niet garanderen dat er geen ongelukken of schade zullen optreden als gevolg van onjuist gebruik van het apparaat. Gebruik dit product met zorg en bedien het op eigen risico!
 - Koppel het apparaat los van de stroom in het geval van een storing. De snelste manier om dit te doen, is door de stekker van het apparaat uit het stopcontact te halen.
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/electric-shock.badge.png)
  Gevaar voor elektrische schokken. Deze apparatuur mag alleen worden onderhouden door getraind personeel.
 
 **Blootstelling aan radiofrequente straling:** deze MikroTik-apparatuur voldoet aan de FCC-, IC- en EU-limieten voor blootstelling aan straling die zijn vastgelegd voor een ongecontroleerde omgeving. Dit MikroTik-apparaat moet worden geïnstalleerd en bediend op niet meer dan 20 centimeter van uw lichaam, beroepsgebruiker of het grote publiek.
@@ -964,7 +964,7 @@ Niniejsza skrócona instrukcja serii „PWR-LINE AP” obejmuje modele: PL7411-2
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl).*
 *Urządzenia MikroTik są przeznaczone do użytku profesjonalnego. Jeśli nie masz kwalifikacji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants).*
 
-![](./img/image2020-2-5_9-39-6.badge-99.png)
+![](./img/qr/pl.badge.png)
 
 Urządzenie przyjmuje zasilanie bezpośrednio z gniazdka ściennego 100-240 V ~ 50 / 60Hz, do którego jest podłączone. Pobór mocy przy maksymalnym obciążeniu może osiągnąć 7 W.
 
@@ -988,7 +988,7 @@ Urządzenie przyjmuje zasilanie bezpośrednio z gniazdka ściennego 100-240 V ~ 
 - Nie możemy zagwarantować, że w wyniku niewłaściwego użytkowania urządzenia nie dojdzie do wypadków ani szkód. Używaj tego produktu ostrożnie i działaj na własne ryzyko!
 - W przypadku awarii urządzenia należy odłączyć je od zasilania. Najszybciej można to zrobić, odłączając urządzenie od gniazdka elektrycznego.
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/electric-shock.badge.png)
  Ryzyko porażenia prądem. To urządzenie może być serwisowane wyłącznie przez przeszkolony personel.
 
 **Ekspozycja na promieniowanie o częstotliwości radiowej:** To urządzenie MikroTik jest zgodne z limitami ekspozycji na promieniowanie FCC, IC i Unii Europejskiej określonymi dla niekontrolowanego środowiska. To urządzenie MikroTik powinno być instalowane i obsługiwane nie bliżej niż 20 centymetrów od ciała, użytkownika zawodowego lub ogółu społeczeństwa.
@@ -1011,7 +1011,7 @@ Este Guia Rápido da série "PWR-LINE AP" cobre os modelos: PL7411-2nD (EU Plug)
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt).*
 *Os dispositivos MikroTik são para uso profissional. Se você não possui qualificações, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants).*
 
-![](./img/image2020-2-5_9-40-42.badge-99.png)
+![](./img/qr/pt.badge.png)
 
 O dispositivo aceita alimentação diretamente de uma tomada de parede de 100-240 V ~ 50/60 Hz ao qual está conectado. O consumo de energia sob carga máxima pode chegar a 7 W.
 
@@ -1035,7 +1035,7 @@ O dispositivo aceita alimentação diretamente de uma tomada de parede de 100-24
 - Não podemos garantir que nenhum acidente ou dano ocorrerá devido ao uso impróprio do dispositivo. Use este produto com cuidado e opere por sua própria conta e risco!
 - No caso de falha do dispositivo, desconecte-o da energia. A maneira mais rápida de fazer isso é desconectando o dispositivo da tomada.
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/electric-shock.badge.png)
  Risco de choque elétrico. Este equipamento deve ser reparado apenas por pessoal treinado.
 
 **Exposição à radiação de radiofrequência:** Este equipamento MikroTik está em conformidade com os limites de exposição à radiação da FCC, IC e União Europeia estabelecidos para um ambiente não controlado. Este dispositivo MikroTik deve ser instalado e operado a menos de 20 centímetros de seu corpo, usuário ocupacional ou público em geral.
@@ -1058,7 +1058,7 @@ Acest ghid rapid din seria "PWR-LINE AP" acoperă modelele: PL7411-2nD (EU Plug)
 *Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro).*
 *Dispozitivele MikroTik sunt destinate utilizării profesionale. Dacă nu aveți calificări, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-42-33.badge-97.png)
+![](./img/qr/ro.badge.png)
 
 Dispozitivul acceptă alimentarea direct de la priza de perete 100-240 V ~ 50 / 60Hz la care este conectat. Consumul de energie sub sarcină maximă poate ajunge la 7 W.
 
@@ -1082,7 +1082,7 @@ Dispozitivul acceptă alimentarea direct de la priza de perete 100-240 V ~ 50 / 
 - Nu putem garanta că nu vor apărea accidente sau daune din cauza utilizării necorespunzătoare a dispozitivului. Vă rugăm să utilizați acest produs cu grijă și să operați pe propriul risc!
 - În cazul unei defecțiuni a dispozitivului, vă rugăm să îl deconectați de la alimentare. Cel mai rapid mod de a face acest lucru este deconectând dispozitivul de la priza de curent.
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/electric-shock.badge.png)
  Pericol de electrocutare. Acest echipament trebuie deservit numai de personal instruit.
 
 **Expunerea la radiații de frecvență radio:** Acest echipament MikroTik respectă limitele de expunere la radiații FCC, IC și Uniunea Europeană stabilite pentru un mediu necontrolat. Acest dispozitiv MikroTik ar trebui instalat și funcționat la cel mult 20 centimetri de corpul dvs., de utilizatorul ocupațional sau de publicul larg.
@@ -1105,7 +1105,7 @@ Táto rýchla príručka série „PWR-LINE AP“ sa týka modelov: PL7411-2nD (
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk).*
 *Zariadenia MikroTik sú určené pre profesionálne použitie. Ak nemáte kvalifikáciu, obráťte sa na konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants).*
 
-![](./img/image2020-2-5_9-44-55.badge-99.png)
+![](./img/qr/sk.badge.png)
 
 Zariadenie prijíma napájanie priamo z elektrickej zásuvky 100 - 240 V ~ 50/60 Hz, do ktorej je zapojené. Spotreba energie pri maximálnom zaťažení môže dosiahnuť 7 W.
 
@@ -1129,7 +1129,7 @@ Zariadenie prijíma napájanie priamo z elektrickej zásuvky 100 - 240 V ~ 50/60
 - Nemôžeme zaručiť, že v dôsledku nesprávneho použitia prístroja nedôjde k žiadnym nehodám alebo škodám. Používajte tento výrobok opatrne a pracujte na svoje vlastné riziko!
 - V prípade poruchy zariadenia ho odpojte od napájania. Najrýchlejším spôsobom je odpojenie zariadenia od elektrickej zásuvky.
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/electric-shock.badge.png)
  Nebezpečenstvo úrazu elektrickým prúdom. Toto zariadenie smie opravovať iba vyškolený personál.
 
 **Vystavenie vysokofrekvenčnému žiareniu:** Toto zariadenie MikroTik spĺňa limity vystavenia žiareniu FCC, IC a Európskej únie stanovené pre nekontrolované prostredie. Toto zariadenie MikroTik by malo byť nainštalované a prevádzkované nie ďalej ako 20 centimetrov od vášho tela, profesionálneho používateľa alebo širokej verejnosti.
@@ -1152,7 +1152,7 @@ Ta hitri vodnik iz serije "PWR-LINE AP" zajema modele: PL7411-2nD (EU Plug), PL6
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl).*
 *Naprave MikroTik so namenjene profesionalni uporabi. Če nimate kvalifikacij, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants).*
 
-![](./img/image2020-2-5_9-46-47.badge-99.png)
+![](./img/qr/sl.badge.png)
 
 Naprava sprejme napajanje neposredno iz stenske vtičnice 100-240 V ~ 50 / 60Hz, v katero je priključena. Poraba energije pri največji obremenitvi lahko doseže 7 W.
 
@@ -1176,7 +1176,7 @@ Naprava sprejme napajanje neposredno iz stenske vtičnice 100-240 V ~ 50 / 60Hz,
 - Ne moremo jamčiti, da zaradi nepravilne uporabe naprave ne bo prišlo do nesreč ali škode. Prosimo, da ta izdelek uporabljate previdno in uporabljate na lastno odgovornost!
 - V primeru okvare naprave jo izključite iz napajanja. Najhitreje to storite tako, da napravo izključite iz električne vtičnice.
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/electric-shock.badge.png)
  Nevarnost električnega udara. To opremo naj servisira samo usposobljeno osebje.
 
 **Izpostavljenost radiofrekvenčnim sevanjem:** Ta oprema MikroTik ustreza mejam izpostavljenosti sevanju FCC, IC in Evropske unije, določenim za nenadzorovano okolje. To napravo MikroTik je treba namestiti in uporabljati največ 20 centimetrov od vašega telesa, poklicnega uporabnika ali splošne javnosti.
@@ -1199,7 +1199,7 @@ Den här "PWR-LINE AP" snabbguideserien täcker modellerna: PL7411-2nD (EU Plug)
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv).*
 *MikroTik-enheter är för professionellt bruk. Om du inte har behörighet, sök en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants).*
 
-![](./img/image2020-2-5_9-47-44.badge-99.png)
+![](./img/qr/sv.badge.png)
 
 Enheten accepterar strömförsörjning direkt från 100-240 V ~ 50 / 60Hz vägguttag som den är ansluten till. Effektförbrukningen vid maximal belastning kan nå 7 W.
 
@@ -1223,7 +1223,7 @@ Enheten accepterar strömförsörjning direkt från 100-240 V ~ 50 / 60Hz väggu
 - Vi kan inte garantera att inga olyckor eller skador kommer att uppstå på grund av felaktig användning av enheten. Använd denna produkt med försiktighet och arbeta på egen risk!
 - Vid enhetsfel ska du koppla bort den från strömmen. Det snabbaste sättet att göra det är att koppla ur enheten från eluttaget.
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/electric-shock.badge.png)
  Fara för elektriska stötar. Denna utrustning får endast service av utbildad personal.
 
 **Exponering för radiofrekvensstrålning:** Denna MikroTik-utrustning överensstämmer med FCC, IC och Europeiska unionens strålningsexponeringsgränser som anges för en okontrollerad miljö. Denna MikroTik-enhet ska installeras och användas högst 20 centimeter från din kropp, yrkesanvändare eller allmänheten.
@@ -1246,7 +1246,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 *可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)。*
 *MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https://mikrotik.com/consultants](https://mikrotik.com/consultants) 。*
 
-![](./img/image2020-2-5_9-49-44.badge-100.png)
+![](./img/qr/prc.badge.png)
 
 该设备直接从其插入的100-240 V〜50 / 60Hz壁式插座接受电源。最大负载下的功耗可达到7W。
 
@@ -1270,7 +1270,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 - 由于设备使用不当，我们不能保证不会发生任何事故或损坏。请谨慎使用本产品，并自行承担风险！
 - 如果设备发生故障，请断开电源。最快的方法是从电源插座上拔下设备的电源。
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/electric-shock.badge.png)
  触电危险。本设备只能由经过培训的人员进行维修。
 
 **射频辐射暴露：** 此MikroTik设备符合针对不受控制的环境所设定的FCC，IC和欧盟辐射暴露限制。 此MikroTik设备的安装和操作距离您的身体，职业用户或公众的距离不得超过20厘米。
@@ -1293,7 +1293,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru).*
 *Устройства MikroTik предназначены для профессионального использования. Если у вас нет квалификации, пожалуйста, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants).*
 
-![](./img/image2020-2-5_9-51-14.badge-98.png)
+![](./img/qr/ru.badge.png)
 
 Устройство принимает питание напрямую от розетки 100-240 В ~ 50/60 Гц, к которой оно подключено. Потребляемая мощность при максимальной нагрузке может достигать 7 Вт.
 
@@ -1362,7 +1362,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 
 - Во избежание загрязнения окружающей среды необходимо отделить устройство от бытовых отходов и утилизировать его безопасным способом, например в специально отведенных местах. Ознакомьтесь с процедурами надлежащей транспортировки оборудования к специальным местам утилизации в вашем регионе.
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/electric-shock.badge.png)
  Опасность поражения электрическим током. Это оборудование должно обслуживаться только обученным персоналом.
 
 Воздействие радиочастотного излучения. *Это устройство MikroTik должно устанавливаться и эксплуатироваться не ближе 20 сантиметров от человека.*
@@ -1382,7 +1382,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу. Информация об импортерах продукции MikroTik в Российскую Федерацию: https://mikrotik.com/buy/europe/russia
 
-![](./img/image2020-1-24_7-55-5.badge-102.png)
+![](./img/eac-mark.badge.png)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
@@ -1403,7 +1403,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 *Пристрої MikroTik призначені для професійного використання. Якщо у вас немає кваліфікації, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 Пристрій приймає живлення безпосередньо від розетки 100-240 В ~ 50/60 Гц, до якої він підключений. Споживання енергії при максимальному навантаженні може досягати 7 Вт.
 
-![](./img/image2020-2-5_14-43-45.badge-18.png)
+![](./img/qr/ua.badge.png)
 
 **Перші кроки:**
 
@@ -1427,7 +1427,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 
 ## Federal Communication Commission Interference Statement
 
-![](./img/fcc_logo_ez.badge-89.jpg)
+![](./img/fcc-logo-ez.badge.jpg)
 
 FCC ID (PL6411-2nD): TV7PL64112ND
 
@@ -1461,7 +1461,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](./img/ukca_black_fill.badge-98.gif)
+![](./img/ukca-mark.badge.png)
 
 ## CE Declaration of Conformity
 

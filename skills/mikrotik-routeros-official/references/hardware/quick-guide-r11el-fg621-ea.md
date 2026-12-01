@@ -2,7 +2,7 @@
 
 > It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements....
 
-![](./img/image-2023-3-16_13-17-25.png)
+![](./img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -20,7 +20,7 @@ This Quick Guide covers model: R11eL-FG621-EA.
 *Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
 *MikroTik devices are for professional use. If you do not have qualifications please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-1-31_12-4-32.badge-106.png)
+![](./img/qr/en.badge.png)
 
 **First Use:**
 
@@ -56,7 +56,7 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [https://mt.lv/help-bg](https://mt.lv/help-bg)*
 *Устройствата MikroTik са за професионална употреба. Ако нямате квалификация, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-15-57.badge-101.png)
+![](./img/qr/bg.badge.png)
 
 **Първи стъпки:**
 
@@ -91,7 +91,7 @@ Tato rychlá příručka zahrnuje model: R11eL-FG621-EA.
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)*
 *Zařízení MikroTik jsou určena pro profesionální použití. Pokud nemáte kvalifikaci, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-16-42.badge-101.png)
+![](./img/qr/cs.badge.png)
 
 **První kroky:**
 
@@ -126,7 +126,7 @@ Denne "FG621 mini PCIe card" serie hurtigvejledning dækker modellen: R11eL-FG62
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)*
 *MikroTik-enheder er til professionel brug. Hvis du ikke har kvalifikationer, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-13-55.badge-101.png)
+![](./img/qr/da.badge.png)
 
 **Første trin:**
 
@@ -161,7 +161,7 @@ Diese Kurzanleitung gilt für das Modell: R11eL-FG621-EA.
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de).*
 *MikroTik-Geräte sind für den professionellen Einsatz bestimmt. Wenn Sie keine Qualifikationen haben, suchen Sie bitte einen Berater [https://mikrotik.com/consultants](https://mikrotik.com/consultants).*
 
-![](./img/image2020-2-4_17-20-45.badge-101.png)
+![](./img/qr/de.badge.png)
 
 **Erste Schritte:**
 
@@ -196,7 +196,7 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)*
 *Οι συσκευές MikroTik προορίζονται για επαγγελματική χρήση. Εάν δεν έχετε τα προσόντα παρακαλώ ζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-25-41.badge-101.png)
+![](./img/qr/el.badge.png)
 
 **Πρώτα βήματα:**
 
@@ -231,7 +231,7 @@ Esta guía rápida cubre el modelo: R11eL-FG621-EA.
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)*
 *Los dispositivos MikroTik son para uso profesional. Si no tiene calificaciones, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-27-25.badge-103.png)
+![](./img/qr/es.badge.png)
 
 **Primeros pasos:**
 
@@ -282,7 +282,7 @@ See lühijuhend hõlmab mudelit: R11eL-FG621-EA.
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)*
 *MikroTik seadmed on mõeldud professionaalseks kasutamiseks. Kui teil pole kvalifikatsiooni, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-31-19.badge-101.png)
+![](./img/qr/et.badge.png)
 
 **Esimesed sammud:**
 
@@ -317,7 +317,7 @@ Tämä pikaopas kattaa mallin: R11eL-FG621-EA.
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)*
 *MikroTik-laitteet on tarkoitettu ammattikäyttöön. Jos sinulla ei ole pätevyyttä, ota yhteys konsulttiin [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-33-3.badge-101.png)
+![](./img/qr/fi.badge.png)
 
 **Ensiaskeleet:**
 
@@ -352,7 +352,7 @@ Cette série de guides rapides "FG621 mini PCIe card" couvre le modèle : R11eL-
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)*
 *Les appareils MikroTik sont destinés à un usage professionnel. Si vous n'avez pas de qualifications, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-35-53.badge-101.png)
+![](./img/qr/fr.badge.png)
 
 **Premiers pas:**
 
@@ -387,7 +387,7 @@ Ovaj brzi vodič pokriva model: R11eL-FG621-EA.
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)*
 *MikroTik uređaji su za profesionalnu upotrebu. Ako nemate kvalifikacije, potražite savjetnika [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-37-28.badge-101.png)
+![](./img/qr/hr.badge.png)
 
 **Prvi koraci:**
 
@@ -422,7 +422,7 @@ Ez a rövid útmutató a következő modellre vonatkozik: R11eL-FG621-EA.
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)*
 *A MikroTik eszközök professzionális használatra készültek. Ha nem rendelkezik képesítéssel, kérjen tanácsadót [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-0-20.badge-101.png)
+![](./img/qr/hu.badge.png)
 
 **Első lépések:**
 
@@ -457,7 +457,7 @@ Panduan Cepat kartu mini PCIe "R11eL-FG621-EA" ini mencakup model: R11eL-FG621-E
 *Panduan konfigurasi untuk perangkat lunak dalam bahasa Anda dengan informasi tambahan dapat ditemukan di [https://mt.lv/help-id](https://mt.lv/help-id)*
 *Perangkat MikroTik adalah untuk penggunaan profesional. Jika Anda tidak memiliki kualifikasi, silakan cari konsultan [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image-2023-4-4_11-32-32.badge-3.png)
+![](./img/qr/id.badge.png)
 
 **Penggunaan Pertama:**
 
@@ -491,7 +491,7 @@ Questa guida rapida riguarda il modello: R11eL-FG621-EA.
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)*
 *I dispositivi MikroTik sono per uso professionale. Se non si dispone di qualifiche, consultare un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-11-13.badge-101.png)
+![](./img/qr/it.badge.png)
 
 **Primi passi:**
 
@@ -526,7 +526,7 @@ Uppfæra þarf MikroTik hýsitæki fyrir þetta litla PCIe kort í RouterOS v7.1
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is)*
 *MikroTik tæki eru til atvinnu notkunar. Ef þú ert ekki með hæfi vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-12-32.badge-101.png)
+![](./img/qr/is.badge.png)
 
 **Fyrstu skrefin:**
 
@@ -561,7 +561,7 @@ Denne hurtigveiledningen dekker modell: R11eL-FG621-EA.
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)*
 *MikroTik-enheter er til profesjonell bruk. Hvis du ikke har kvalifikasjoner, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-13-45.badge-101.png)
+![](./img/qr/no.badge.png)
 
 **Første steg:**
 
@@ -596,7 +596,7 @@ Galutiniai vartotojai privalo laikytis vietos įstatymų, įskaitant veikimą te
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)*
 *„MikroTik“ prietaisai yra skirti profesionaliam naudojimui. Jei neturite kvalifikacijos, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-15-30.badge-100.png)
+![](./img/qr/lt.badge.png)
 
 **Pirmieji žingsniai:**
 
@@ -631,7 +631,7 @@ Galalietotāju pienākums ir ievērot vietējos valsts noteikumus, ieskaitot dar
 *Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv)*
 *MikroTik ierīces ir paredzētas profesionālai lietošanai. Ja jums nav kvalifikācijas, lūdzu, meklējiet konsultanta palīdzību [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-18-11.badge-101.png)
+![](./img/qr/lv.badge.png)
 
 **Pirmie soļi:**
 
@@ -666,7 +666,7 @@ Din il-Gwida Quick tkopri l-mudell: R11eL-FG621-EA.
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)*
 *L-apparat MikroTik huwa għal użu professjonali. Jekk m'għandekx kwalifiki jekk jogħġbok fittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-20-59.badge-101.png)
+![](./img/qr/mt.badge.png)
 
 **L-ewwel passi:**
 
@@ -701,7 +701,7 @@ Deze beknopte handleiding heeft betrekking op model: R11eL-FG621-EA.
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl)*
 *MikroTik-apparaten zijn voor professioneel gebruik. Als u geen kwalificaties hebt, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-22-25.badge-101.png)
+![](./img/qr/nl.badge.png)
 
 **Eerste stappen:**
 
@@ -736,7 +736,7 @@ Ten skrócony przewodnik dotyczy modelu: R11eL-FG621-EA.
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)*
 *Urządzenia MikroTik są przeznaczone do użytku profesjonalnego. Jeśli nie masz kwalifikacji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-39-6.badge-101.png)
+![](./img/qr/pl.badge.png)
 
 **Pierwsze kroki:**
 
@@ -771,7 +771,7 @@ Este Guia rápido abrange o modelo: R11eL-FG621-EA.
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)*
 *Os dispositivos MikroTik são para uso profissional. Se você não possui qualificações, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-40-42.badge-101.png)
+![](./img/qr/pt.badge.png)
 
 **Primeiros passos:**
 
@@ -806,7 +806,7 @@ Acest Ghid rapid acoperă modelul: R11eL-FG621-EA.
 *Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro)*
 *Dispozitivele MikroTik sunt destinate utilizării profesionale. Dacă nu aveți calificări, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-42-33.badge-99.png)
+![](./img/qr/ro.badge.png)
 
 **Primii pasi:**
 
@@ -841,7 +841,7 @@ Táto rýchla príručka sa týka modelu: R11eL-FG621-EA.
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk)*
 *Zariadenia MikroTik sú určené pre profesionálne použitie. Ak nemáte kvalifikáciu, obráťte sa na konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-44-55.badge-101.png)
+![](./img/qr/sk.badge.png)
 
 **Prvé kroky:**
 
@@ -876,7 +876,7 @@ Ta hitri vodnik zajema model: R11eL-FG621-EA.
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)*
 *Naprave MikroTik so namenjene profesionalni uporabi.Če nimate kvalifikacij, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-46-47.badge-101.png)
+![](./img/qr/sl.badge.png)
 
 **Prvi koraki:**
 
@@ -911,7 +911,7 @@ Den här "FG621 mini PCIe card" snabbguideserien täcker modellen: R11eL-FG621-E
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)*
 *MikroTik-enheter är för professionellt bruk. Om du inte har behörighet, sök en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-47-44.badge-101.png)
+![](./img/qr/sv.badge.png)
 
 **Första stegen:**
 
@@ -946,7 +946,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)*
 *MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-49-44.badge-102.png)
+![](./img/qr/prc.badge.png)
 
 **第一步：**
 
@@ -981,7 +981,7 @@ This "FG621 mini PCIe card" series Quick Guide covers models: R11eL-FG621-EA.
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)*
 *Устройства MikroTik предназначены для профессионального использования. Если у вас нет квалификации, пожалуйста, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-51-14.badge-100.png)
+![](./img/qr/ru.badge.png)
 
 **Первые шаги:**
 
@@ -1050,7 +1050,7 @@ This "FG621 mini PCIe card" series Quick Guide covers models: R11eL-FG621-EA.
 
 Информация о дате изготовления устройства указана в конце серийного номера на его наклейке через дробь. Первая цифра означает номер года (последняя цифра года), две последующие означают номер недели.
 
-![](./img/image2020-1-24_7-55-5.badge-104.png)
+![](./img/eac-mark.badge.png)
 
 Во избежание загрязнения окружающей среды необходимо отделить устройство от бытовых отходов и утилизировать его безопасным способом, например в специально отведенных местах. Ознакомьтесь с процедурами надлежащей транспортировки оборудования к специальным местам утилизации в вашем регионе.
 
@@ -1073,7 +1073,7 @@ This "FG621 mini PCIe card" series Quick Guide covers models: R11eL-FG621-EA.
 *Посібник з налаштування програмного забезпечення на вашій мові з додатковою інформацією можна знайти за посиланням [https://mt.lv/help](https://mt.lv/help)*
 *Пристрої MikroTik призначені для професійного використання. Якщо у вас немає кваліфікації, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-51-14.badge-100.png)
+![](./img/qr/ua.badge.png)
 
 **Перші кроки:**
 
@@ -1096,7 +1096,7 @@ This "FG621 mini PCIe card" series Quick Guide covers models: R11eL-FG621-EA.
 
 ## UKCA marking
 
-![](./img/ukca_black_fill.badge-100.gif)
+![](./img/ukca-mark.badge.png)
 
 ## CE Declaration of Conformity
 

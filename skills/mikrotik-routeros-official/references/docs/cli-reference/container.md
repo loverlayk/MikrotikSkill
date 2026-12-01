@@ -16,7 +16,7 @@ Containers run Linux container images (OCI) on the router. The `container` packa
 <ArgTableRow arg="R" typ="running">The container is running.</ArgTableRow>
 <ArgTableRow arg="T" typ="stopping">The container is stopping.</ArgTableRow>
 <ArgTableRow arg="E" typ="downloading/extracting">The image is being downloaded and extracted.</ArgTableRow>
-<ArgTableRow arg="D" typ="deleting">The container is being deleted.</ArgTableRow>
+<ArgTableRow arg="D" typ="dynamic">The container is being deleted.</ArgTableRow>
 <ArgTableRow arg="F" typ="download/extract failed">Downloading or extracting the image failed.</ArgTableRow>
 <ArgTableRow arg="C" typ="starting-with-healthcheck">The container is starting and its healthcheck has not passed yet.</ArgTableRow>
 <ArgTableRow arg="H" typ="healthy">The healthcheck passes.</ArgTableRow>

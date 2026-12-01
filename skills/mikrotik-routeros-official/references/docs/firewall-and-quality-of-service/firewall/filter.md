@@ -75,6 +75,66 @@ Columns: CHAIN, ACTION, BYTES, PACKETS
 0 input  accept     60        1
 ```
 
+### Allow routing protocols
+
+The default firewall drops the packets of routing protocols that arrive on an interface outside the `LAN` interface list. A routing protocol that runs on such an interface, for example OSPF on a link to another router, gets no neighbor. Accept the protocol before the rule that drops the rest, and match the interface or the address of the neighbor, so that the rule does not open the protocol to the whole internet. A port of the `bridge` needs no rule: its packets arrive on the bridge, which is in the `LAN` list.
+
+| Protocol | Rule matcher |
+| :-- | :-- |
+| OSPF | `protocol=ospf` (IP protocol 89), in `/ip/firewall/filter` and, for OSPFv3, in `/ipv6/firewall/filter` |
+| BFD (single hop) | `protocol=udp dst-port=3784` |
+| RIP | `protocol=udp dst-port=520` |
+| BGP | `protocol=tcp dst-port=179` |
+
+To run OSPF and BFD on ether2, a link to another router that is not a bridge port:
+
+```ros
+/ip/firewall/filter
+add chain=input action=accept protocol=ospf in-interface=ether2 \
+    comment="OSPF on ether2" \
+    place-before=[find comment="defconf: drop all not coming from LAN"]
+add chain=input action=accept protocol=udp dst-port=3784 \
+    in-interface=ether2 comment="BFD on ether2" \
+    place-before=[find comment="defconf: drop all not coming from LAN"]
+```
+
+For OSPFv3, add the same OSPF rule to the IPv6 firewall:
+
+```ros
+/ipv6/firewall/filter
+add chain=input action=accept protocol=ospf in-interface=ether2 \
+    comment="OSPF on ether2" \
+    place-before=[find comment="defconf: drop everything else not coming from LAN"]
+```
+
+BGP uses a TCP connection. When the router itself opens the connection to its neighbor, the replies pass as an established connection. When the neighbor opens it, the router needs a rule for TCP port 179. Match the address of the neighbor:
+
+```ros
+/ip/firewall/filter
+add chain=input action=accept protocol=tcp dst-port=179 \
+    src-address=198.51.100.1 in-interface-list=WAN \
+    comment="BGP from 198.51.100.1" \
+    place-before=[find comment="defconf: drop all not coming from LAN"]
+```
+
+The rule accepts the neighbor's address only on the `WAN` interfaces, so a packet with that source address on
+another interface does not match.
+
+The rules accept the protocol from every device on that link. Protect OSPF with
+[authentication](../../user-guides/routing-and-networking-protocols/unicast/ospf/) when other devices
+can reach the link.
+
+To check the rules, look at their counters and at the neighbors of each protocol:
+
+```ros
+/ip/firewall/filter/print stats where comment~"on ether2|BGP from"
+/routing/ospf/neighbor/print
+/routing/bfd/session/print
+/routing/bgp/session/print
+```
+
+The protocol pages describe the rest of the setup: [OSPF](../../user-guides/routing-and-networking-protocols/unicast/ospf/), [BFD](../../user-guides/routing-and-networking-protocols/unicast/bfd), [RIP](../../user-guides/routing-and-networking-protocols/unicast/rip) and [BGP](../../user-guides/routing-and-networking-protocols/unicast/bgp/peering-sessions).
+
 ### Block a device from the internet
 
 To stop one device of the local network from reaching the internet, drop its packets in the forward chain. In this example an IP camera has the address 192.168.88.50. Give such a device a static lease in `/ip/dhcp-server/lease`, so that its address does not change.

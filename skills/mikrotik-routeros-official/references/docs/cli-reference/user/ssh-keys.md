@@ -16,7 +16,7 @@ Public SSH keys assigned to users; the keys authenticate those users' incoming S
 </ArgTable>
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
-<ArgTableRow arg="key-type" typ="enum (rsa | ed25519 | ed25519-sk)">Type of the key: `rsa`, `ed25519` or `ed25519-sk`.</ArgTableRow>
+<ArgTableRow arg="key-type" typ="enum (rsa | ed25519 | secp256r1 | secp384r1 | secp521r1 | ed25519-sk)">Type of the key: `rsa`, `ed25519` or `ed25519-sk`.</ArgTableRow>
 <ArgTableRow arg="bits" typ="num">Key length in bits.</ArgTableRow>
 <ArgTableRow arg="fingerprint" typ="string">SHA256 fingerprint of the key in base64 (for example `SHA256:...`).</ArgTableRow>
 </ArgTable>

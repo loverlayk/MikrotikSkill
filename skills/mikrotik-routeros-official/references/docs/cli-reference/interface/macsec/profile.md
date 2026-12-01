@@ -16,7 +16,7 @@ Configure MACsec profiles with an ordered cipher-suite list and a key-server ele
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="name" typ="string" mandatory="1">Name of the MACsec profile.</ArgTableRow>
-<ArgTableRow arg="ciphers" typ="multi { cipher: enum (aes-gcm-128 | aes-gcm-xpn-128)
+<ArgTableRow arg="ciphers" typ="multi { cipher: enum (aes-gcm-128 | aes-gcm-256 | aes-gcm-xpn-128 | aes-gcm-xpn-256)
  }" mandatory="1">
 Ordered list of cipher suites permitted for MACsec negotiation. Custom profiles must specify this list; the built-in default profile uses `aes-gcm-128`. The key server selects the first common suite in its own profile order. If the peers have no common suite, forwarding does not start; inspect both peers because their status values can differ.
 

@@ -19,7 +19,7 @@
 <ArgTableRow arg="link-recovery-timer" typ="num">in seconds</ArgTableRow>
 <ArgTableRow arg="sim-slot" typ="enum" syscap="sim-slot"></ArgTableRow>
 <ArgTableRow arg="sim-link" typ="enum" syscap="sim-link"></ArgTableRow>
-<ArgTableRow arg="external-antenna" typ="enum (auto | main | div | both | none)" syscap="modem-antenna-switch"></ArgTableRow>
+<ArgTableRow arg="external-antenna" typ="enum (main | div | both | none)" syscap="modem-antenna-switch"></ArgTableRow>
 </ArgTable>
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">

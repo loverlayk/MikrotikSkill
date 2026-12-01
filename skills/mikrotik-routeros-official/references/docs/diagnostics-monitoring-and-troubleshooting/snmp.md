@@ -144,7 +144,7 @@ Flags: S - SLAVE
     errors-out=.1.3.6.1.2.1.2.2.1.20.4
 ```
 
-The same command on any other menu enumerates that menu's OIDs. The complete definition of those OIDs and the list of tables lives in the [MIKROTIK-MIB file](https://mikrotik.com/download/tools), published with every RouterOS release. Most monitoring tools expect the standard MIBs (MIB-2, IF-MIB, HOST-RESOURCES-MIB, IP-MIB, IP-FORWARD-MIB, IPv6-MIB, BRIDGE-MIB), which the agent implements together with MIKROTIK-MIB; the exact list is in [Technical details](#technical-details).
+The same command on any other menu enumerates that menu's OIDs. The [MIKROTIK-MIB file](https://mikrotik.com/download/tools), published with every RouterOS release, defines the RouterOS-specific OIDs under `1.3.6.1.4.1.14988`. The standard MIBs that most monitoring tools expect (MIB-2, IF-MIB, HOST-RESOURCES-MIB, IP-MIB, IP-FORWARD-MIB, IPv6-MIB, BRIDGE-MIB) are defined by their IETF documents and answered by the agent alongside MIKROTIK-MIB; the exact list is in [Technical details](#technical-details).
 
 ## Receive traps
 
@@ -237,7 +237,7 @@ iso.3.6.1.4.1.14988.1.1.8.1.1.2.1 = STRING: "status-report"
 iso.3.6.1.4.1.14988.1.1.8.1.1.3.1 = INTEGER: 0
 ```
 
-The same script can also be started with a SET to `1.3.6.1.4.1.14988.1.1.8.1.1.3.<N>`. The value written is irrelevant â€” a `0` runs it exactly as any other value does:
+The same script can also be started with a SET to `1.3.6.1.4.1.14988.1.1.8.1.1.3.<N>`. The value written is irrelevant — a `0` runs it exactly as any other value does:
 
 ```bash
 snmpset -v2c -c monit-admin 192.0.2.1 1.3.6.1.4.1.14988.1.1.8.1.1.3.1 s 1
@@ -289,5 +289,27 @@ Write access covers a fixed set of OIDs: the system identity (`1.3.6.1.2.1.1.5.0
 The agent answers the standard MIB-2 groups (system, interfaces, IP, IP forwarding, IPv6, ICMP, TCP, UDP) and the [HOST-RESOURCES-MIB](https://datatracker.ietf.org/doc/html/rfc2790), [IF-MIB](https://datatracker.ietf.org/doc/html/rfc2863), [IP-MIB](https://datatracker.ietf.org/doc/html/rfc4293), [IP-FORWARD-MIB](https://datatracker.ietf.org/doc/html/rfc4292), [IPV6-MIB](https://datatracker.ietf.org/doc/html/rfc4293), [BRIDGE-MIB](https://datatracker.ietf.org/doc/html/rfc4188), plus [UPS-MIB](https://datatracker.ietf.org/doc/html/rfc1628) and the SQUID-MIB used by the [web proxy](../network-management/proxy/web-proxy). The proprietary [MIKROTIK-MIB](https://mikrotik.com/download/tools) carries the RouterOS values that fit no standard MIB, such as the software ID, the health values, and the script table.
 
 The LLDP-MIB remote table (`lldpRemTable`) contains the same LLDP-discovered neighbors as [`/ip/neighbor/lldp`](../cli-reference/ip/neighbor/lldp). Neighbors discovered only by CDP or MNDP are not included.
+
+#### BRIDGE-MIB
+
+The agent implements these groups:
+
+- `dot1dBase` — bridge address, port count and type, and the base port table that maps each bridge port number to its interface index.
+- `dot1dStp` — the complete scalar group: protocol specification, priority, designated root, root cost and root port, the topology change counter and the time since the last topology change, the timers, and the bridge timers.
+- `dot1dStpPortTable` — one row per bridge port with its priority, state, path cost, designated root, bridge and port, and forward transitions.
+- `dot1dTp` — the ageing time and the forwarding database table.
+- Q-BRIDGE-MIB — the forwarding database and port VLAN tables.
+
+`dot1dStatic` and the `dot1dTpPortTable` are not implemented.
+
+With more than one bridge, BRIDGE-MIB reports a single bridge interface, and the scalars and the port table describe the same bridge.
+
+The following objects report the same values as [`/interface/bridge/monitor`](../cli-reference/interface/bridge/monitor):
+
+- `dot1dStpMaxAge`, `dot1dStpHelloTime` and `dot1dStpForwardDelay` — the `max-age`, `hello-time` and `forward-delay` timers in use, which are the ones learned from the root bridge, or the locally configured ones when this bridge is the root.
+- `dot1dStpTopChanges` — the `topology-changes` counter.
+- `dot1dStpTimeSinceTopologyChange` — the `last-topology-change` age.
+
+The timers are reported in hundredths of a second, so the default `max-message-age=20s` reads as `2000`. The in-use timers differ from the settable `dot1dStpBridgeMaxAge`, `dot1dStpBridgeHelloTime` and `dot1dStpBridgeForwardDelay` objects, which reflect the local configuration.
 
 All parameters of `/snmp` and `/snmp/community`, and the `/snmp/send-trap` command, are documented in the [SNMP CLI reference](../cli-reference/snmp/).

@@ -115,6 +115,16 @@ Pairing by password also finds the device for you: the server presents the `user
 
 To start the pairing, run the `pair` command on one of the devices: [`/cmr/device/pair`](../../cli-reference/cmr/device/pair) on the CMR server or [`/cmr/client/pair`](../../cli-reference/cmr/client/pair) on the client. Pairing can also be performed by using the physical reset button: [`/cmr/push-button`](../../cli-reference/cmr/push-button) on the server or [`/cmr/client/push-button`](../../cli-reference/cmr/client/push-button) on the client.
 
+### After pairing
+
+The connection on TCP port `54321` is encrypted with TLS from the start, so the username and password given for pairing are sent inside it. Both devices present a TLS certificate. After pairing, the server and the client recognize each other by their CMR identities, the server's `local-id` and the client's `ids` in `/cmr/device`, and the username and password are not used again. The device stays paired when you change the password of the user whose credentials approved the pairing, disable that user, or remove it. It reconnects without the credentials.
+
+To revoke a device, remove it from `/cmr/device` on the server. A connected client changes to `waiting-for-pairing,connected` and removes the configuration that CMR provisioned on it, for example the CMR WiFi networks with their passphrases, or `cmr-bridge` and its ports. A client that cannot reach the server at that moment keeps this configuration, also after a reboot. It removes the configuration when it connects to the server again. Then the device is listed again with the **P** flag and without its labels, and it is managed only after it is paired again. When both the server and the client use `pairing-requirement=none`, the device pairs again at once, so removing it does not block it.
+
+A device that does not connect again, for example a stolen access point, keeps the passphrases of the CMR WiFi networks that it had. Before you remove such a device, note its labels and the `/cmr/wifi` networks that select them, because removing the device also removes its labels. After you remove it, change the `security.passphrase` of these networks.
+
+Running `/cmr/client/forget` on the client does not revoke the device on the server: the server keeps its approval, and a new pairing only has to meet the client's `pairing-requirement`.
+
 ## Managing devices
 
 The [`/cmr/device`](../../cli-reference/cmr/device) menu lists the devices managed by the server. A device appears in the list as soon as it connects to the server; until the pairing is approved it is marked with the **P** (pending) flag. The server itself is shown as the device with the **L** flag. Each entry shows the device identity, board, RouterOS version, labels, and uptime. For connected devices, the list also shows the connection address. A narrow console leaves out the columns that do not fit, so the address can be missing there, and `print detail` shows every value:
@@ -638,6 +648,33 @@ A link connects two nodes of a layout. Links created by [`rebuild-links`](../../
 Here `ether2` on `CRS354` is linked to `ether1` on `RB5009UPr`, and `ether6` hands PoE power to `ether1` on `hAP`. A `*` before a port name marks a direct, physical link between the two ports; `poe=powered-on` and `poe=waiting-for-load` show the PoE state of each side, and `tx`/`rx` show the traffic counters. A link that only connects two layouts, such as the link between `CRS354` and `To_Floor_1`, carries no ports.
 
 Node coordinates are relative to the layout center, so `x=0, y=0` marks the center and negative values are allowed. `x` increases to the right and `y` increases downward, so a smaller `y` places a node higher on the map: in the screenshot above, the node with `y=-113` is near the top and the node with `y=227` is at the bottom. The `print` output shows the coordinates as signed numbers, for example `y=-113`.
+
+### WiFi links
+
+A link between an access point and a device connected to it over WiFi, for example a CMR client in station mode, is built from [neighbor discovery](../../system-information-and-utilities/neighbor-discovery) between the two devices. On the access point, discovery must run on the interface where the traffic of the device arrives. This interface depends on the `vlan-id` of the CMR WiFi network, which `/cmr/wifi/print` on the server shows. On the access point, `/ip/neighbor/discovery-settings/print` shows the interface list that discovery uses in `discover-interface-list`.
+
+A CMR WiFi network without `vlan-id` makes the WiFi interfaces of the access point dynamic. A discovery list with only static interfaces, such as `LAN` of the default configuration or the built-in `static` list, does not contain them. The clients of such a network have no network access (see the Bridge and VLAN section of WiFi configuration), but the access point and a CMR client in station mode still discover each other when the list contains the right interfaces:
+
+- On a WiFi 7 access point, the WiFi link runs over the MLD interface that CMR creates, not over the `wifi` interfaces. CMR creates this interface again, for example when the CMR WiFi network is disabled and enabled, and a list entry for the old interface then no longer matches. Use a discovery list that includes the built-in `dynamic` list, which holds the dynamic interfaces of the device.
+- On other access points, add the `wifi` interfaces to the discovery list or to a separate list for discovery.
+
+For example, on a WiFi 7 access point with the default configuration, run discovery on the `LAN` interfaces and on the dynamic interfaces:
+
+```ros
+[admin@MikroTik] > /interface/list/add name=discovery include=LAN,dynamic
+[admin@MikroTik] > /ip/neighbor/discovery-settings/set discover-interface-list=discovery
+```
+
+The static WAN port `ether1` stays out of discovery. Check which other dynamic interfaces the device has with `/interface/print where dynamic`, because discovery now runs on them too.
+
+A CMR WiFi network with `vlan-id` adds the WiFi interfaces to a bridge with the `vlan-id` as their PVID, so the traffic of the device is in that VLAN. Discovery on the bridge and on the WiFi interfaces does not see the device, because the bridge interface is not in that VLAN. On an access point whose bridge has no VLAN filtering, for example the `bridge` of the default configuration, create a VLAN interface for the VLAN on that bridge and add it to the discovery list. `/interface/bridge/port/print` on the access point shows the bridge and the PVID of the WiFi interfaces. For example, for a network with `vlan-id=10`:
+
+```ros
+[admin@MikroTik] > /interface/vlan/add name=vlan10 vlan-id=10 interface=bridge
+[admin@MikroTik] > /interface/list/member/add list=LAN interface=vlan10
+```
+
+After a discovery interval, 30 seconds by default, `/ip/neighbor/print` on the access point lists the connected device, and `rebuild-links` on the server creates the WiFi link.
 
 ## Application traffic
 

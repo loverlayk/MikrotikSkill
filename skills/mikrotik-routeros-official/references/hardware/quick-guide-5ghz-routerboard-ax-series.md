@@ -2,7 +2,7 @@
 
 > This Quick Guide covers the model: L11UG-5HaxD.
 
-![](./img/mt_logo_arrow_v2-02.png)
+![](./img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -21,7 +21,7 @@ This Quick Guide covers the model: L11UG-5HaxD.
 *MikroTik devices are for professional use. If you do not have qualifications please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *It is the responsibility of the installer to ensure the use of authorized antennas; only those antennas certified with the product should be used. The installer must configure the antenna output power level in accordance with national regulations and each antenna type. Professional installation of connector equipment is required to ensure compliance with health and safety.*
 
-![](./img/image2020-1-31_12-4-32.badge.png)
+![](./img/qr/en.badge.png)
 
 **First steps:**
 
@@ -75,7 +75,7 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 *Устройствата MikroTik са за професионална употреба. Ако нямате квалификация, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Отговорност на монтажника е да осигури използването на оторизирани антени; трябва да се използват само тези антени, сертифицирани с продукта. Инсталаторът трябва да конфигурира нивото на изходна мощност на антената в съответствие с националните разпоредби и всеки тип антена. Необходима е професионална инсталация на съединителното оборудване, за да се гарантира съответствие със здравето и безопасността.*
 
-![](./img/image2020-2-4_17-15-57.badge.png)
+![](./img/qr/bg.badge.png)
 
 **Първи стъпки:**
 
@@ -129,7 +129,7 @@ Tento dokument se týká modelu: L11UG-5HaxD.
 *Zařízení MikroTik jsou určena pro profesionální použití. Pokud nemáte kvalifikaci, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Je na odpovědnosti instalačního technika, aby zajistil použití autorizovaných antén; měly by být používány pouze antény certifikované s výrobkem. Instalační technik musí nakonfigurovat výstupní výkon antény v souladu s národními předpisy a každým typem antény. Pro zajištění dodržování BOZP je nutná odborná montáž konektorového zařízení.*
 
-![](./img/image2020-2-4_17-16-42.badge.png)
+![](./img/qr/cs.badge.png)
 
 **První kroky:**
 
@@ -183,7 +183,7 @@ Dette dokument dækker modellen: L11UG-5HaxD.
 *MikroTik-enheder er til professionel brug. Hvis du ikke har kvalifikationer, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Det er installatørens ansvar at sikre brugen af ​​autoriserede antenner; kun de antenner, der er certificeret med produktet, bør bruges. Installatøren skal konfigurere antennens udgangseffektniveau i overensstemmelse med nationale bestemmelser og hver antennetype. Professionel installation af konnektorudstyr er påkrævet for at sikre overholdelse af sundhed og sikkerhed.*
 
-![](./img/image2020-2-4_17-13-55.badge.png)
+![](./img/qr/da.badge.png)
 
 **Første skridt:**
 
@@ -237,7 +237,7 @@ Dieses Dokument behandelt das Modell: L11UG-5HaxD.
 *MikroTik-Geräte sind für den professionellen Einsatz bestimmt. Wenn Sie keine Qualifikationen haben, suchen Sie bitte einen Berater [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Es liegt in der Verantwortung des Installateurs sicherzustellen, dass zugelassene Antennen verwendet werden; Es sollten nur die mit dem Produkt zertifizierten Antennen verwendet werden. Der Installateur muss den Antennenausgangsleistungspegel gemäß den nationalen Vorschriften und jedem Antennentyp konfigurieren. Die fachgerechte Installation von Anschlussgeräten ist erforderlich, um die Einhaltung von Gesundheit und Sicherheit zu gewährleisten.*
 
-![](./img/image2020-2-4_17-20-45.badge.png)
+![](./img/qr/de.badge.png)
 
 **Erste Schritte:**
 
@@ -291,7 +291,7 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Οι συσκευές MikroTik προορίζονται για επαγγελματική χρήση. Εάν δεν έχετε τα προσόντα παρακαλώ ζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Είναι ευθύνη του εγκαταστάτη να διασφαλίσει τη χρήση εξουσιοδοτημένων κεραιών. θα πρέπει να χρησιμοποιούνται μόνο οι κεραίες που είναι πιστοποιημένες με το προϊόν. Ο τεχνικός εγκατάστασης πρέπει να διαμορφώσει το επίπεδο ισχύος εξόδου της κεραίας σύμφωνα με τους εθνικούς κανονισμούς και κάθε τύπο κεραίας. Απαιτείται επαγγελματική εγκατάσταση του εξοπλισμού σύνδεσης για τη διασφάλιση της συμμόρφωσης με την υγεία και την ασφάλεια.*
 
-![](./img/image2020-2-4_17-25-41.badge.png)
+![](./img/qr/el.badge.png)
 
 **Πρώτα βήματα:**
 
@@ -345,7 +345,7 @@ Este documento cubre el modelo: L11UG-5HaxD.
 *Los dispositivos MikroTik son para uso profesional. Si no tiene calificaciones, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Es responsabilidad del instalador asegurar el uso de antenas autorizadas; solo se deben utilizar aquellas antenas certificadas con el producto. El instalador debe configurar el nivel de potencia de salida de la antena de acuerdo con la normativa nacional y cada tipo de antena. Se requiere la instalación profesional de equipos de conectores para garantizar el cumplimiento de las normas de salud y seguridad.*
 
-![](./img/image2020-2-4_17-27-25.badge.png)
+![](./img/qr/es.badge.png)
 
 **Primeros pasos:**
 
@@ -415,7 +415,7 @@ See dokument hõlmab mudelit: L11UG-5HaxD.
 *MikroTik seadmed on mõeldud professionaalseks kasutamiseks. Kui teil pole kvalifikatsiooni, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Paigaldaja kohustus on tagada volitatud antennide kasutamine; kasutada tuleks ainult neid antenne, mis on tootega sertifitseeritud. Paigaldaja peab konfigureerima antenni väljundvõimsuse vastavalt riiklikele eeskirjadele ja igale antennitüübile. Pistikuseadmete professionaalne paigaldamine on vajalik tervise ja ohutuse tagamiseks.*
 
-![](./img/image2020-2-4_17-31-19.badge.png)
+![](./img/qr/et.badge.png)
 
 **Esimesed sammud:**
 
@@ -469,7 +469,7 @@ Tämä asiakirja kattaa mallin: L11UG-5HaxD.
 *MikroTik-laitteet on tarkoitettu ammattikäyttöön. Jos sinulla ei ole pätevyyttä, ota yhteys konsulttiin [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Asentajan vastuulla on varmistaa valtuutettujen antennien käyttö; tulee käyttää vain tuotteen kanssa sertifioituja antenneja. Asentajan on määritettävä antennin lähtötehotaso kansallisten määräysten ja kunkin antennityypin mukaisesti. Liitinlaitteiden ammattimainen asennus vaaditaan terveyden ja turvallisuuden varmistamiseksi.*
 
-![](./img/image2020-2-4_17-33-3.badge.png)
+![](./img/qr/fi.badge.png)
 
 **Ensiaskeleet:**
 
@@ -523,7 +523,7 @@ Ce document couvre le modèle: L11UG-5HaxD.
 *Les appareils MikroTik sont destinés à un usage professionnel. Si vous n'avez pas de qualifications, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Il est de la responsabilité de l'installateur de s'assurer de l'utilisation d'antennes autorisées; seules les antennes certifiées avec le produit doivent être utilisées. L'installateur doit configurer le niveau de puissance de sortie de l'antenne conformément aux réglementations nationales et à chaque type d'antenne. L'installation professionnelle de l'équipement de connexion est nécessaire pour assurer le respect de la santé et de la sécurité.*
 
-![](./img/image2020-2-4_17-35-53.badge.png)
+![](./img/qr/fr.badge.png)
 
 **Premiers pas:**
 
@@ -577,7 +577,7 @@ Ovaj dokument pokriva model: L11UG-5HaxD.
 *MikroTik uređaji su za profesionalnu upotrebu. Ako nemate kvalifikacije, potražite savjetnika [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Odgovornost je instalatera osigurati korištenje ovlaštenih antena; smiju se koristiti samo one antene certificirane s proizvodom. Instalater mora konfigurirati razinu izlazne snage antene u skladu s nacionalnim propisima i svakim tipom antene. Potrebna je profesionalna instalacija priključne opreme kako bi se osigurala usklađenost sa zdravljem i sigurnošću.*
 
-![](./img/image2020-2-4_17-37-28.badge.png)
+![](./img/qr/hr.badge.png)
 
 **Prvi koraci:**
 
@@ -631,7 +631,7 @@ Ez a dokumentum a következő modellre vonatkozik: L11UG-5HaxD.
 *A MikroTik eszközök professzionális használatra készültek. Ha nem rendelkezik képesítéssel, kérjen tanácsadót [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *A telepítő felelőssége az engedélyezett antennák használatának biztosítása; csak a termékhez tanúsított antennákat szabad használni. A telepítőnek az antenna kimeneti teljesítményszintjét a nemzeti előírásoknak és az egyes antennatípusoknak megfelelően kell konfigurálnia. Az egészségügyi és biztonsági előírások betartása érdekében a csatlakozóberendezések szakszerű telepítése szükséges.*
 
-![](./img/image2020-2-5_9-0-20.badge.png)
+![](./img/qr/hu.badge.png)
 
 **Első lépések:**
 
@@ -684,7 +684,7 @@ Merupakan tanggung jawab pengguna akhir untuk mengikuti peraturan negara setempa
 *Perangkat MikroTik untuk penggunaan profesional. Jika Anda tidak memiliki kualifikasi silahkan mencari konsultan [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Pemasang bertanggung jawab untuk memastikan penggunaan antena yang disetujui; hanya antena bersertifikat untuk produk ini yang boleh digunakan. Pemasang harus mengonfigurasi tingkat daya keluaran antena sesuai dengan peraturan nasional dan setiap jenis antena. Untuk mematuhi peraturan kesehatan dan keselamatan, peralatan sambungan harus dipasang secara profesional.*
 
-![](./img/image2020-1-31_12-4-32.badge.png)
+![](./img/qr/id.badge.png)
 
 **Langkah pertama:**
 
@@ -739,7 +739,7 @@ Questo documento riguarda il modello: L11UG-5HaxD.
 *I dispositivi MikroTik sono per uso professionale. Se non si dispone di qualifiche, consultare un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *È responsabilità dell'installatore garantire l'uso delle antenne autorizzate; devono essere utilizzate solo le antenne certificate con il prodotto. L'installatore deve configurare il livello di potenza di uscita dell'antenna in conformità con le normative nazionali e ogni tipo di antenna. L'installazione professionale dell'attrezzatura del connettore è necessaria per garantire il rispetto della salute e della sicurezza.*
 
-![](./img/image2020-2-5_9-11-13.badge.png)
+![](./img/qr/it.badge.png)
 
 **Primi passi:**
 
@@ -793,7 +793,7 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 *MikroTik tæki eru til atvinnu notkunar. Ef þú ert ekki með hæfi vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Asentajan vastuulla on varmistaa valtuutettujen antennien käyttö; tulee käyttää vain tuotteen kanssa sertifioituja antenneja. Asentajan on määritettävä antennin lähtötehotaso kansallisten määräysten ja kunkin antennityypin mukaisesti. Liitinlaitteiden ammattimainen asennus vaaditaan terveyden ja turvallisuuden varmistamiseksi.*
 
-![](./img/image2020-2-5_9-12-32.badge.png)
+![](./img/qr/is.badge.png)
 
 **Fyrstu skrefin:**
 
@@ -847,7 +847,7 @@ Dette dokumentet dekker modellen: L11UG-5HaxD.
 *MikroTik-enheter er til profesjonell bruk. Hvis du ikke har kvalifikasjoner, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Det er installatørens ansvar å sørge for bruk av autoriserte antenner; kun de antennene som er sertifisert med produktet skal brukes. Installatøren må konfigurere antennens utgangseffektnivå i samsvar med nasjonale forskrifter og hver antennetype. Profesjonell installasjon av koblingsutstyr er nødvendig for å sikre samsvar med helse og sikkerhet.*
 
-![](./img/image2020-2-5_9-13-45.badge.png)
+![](./img/qr/no.badge.png)
 
 **Første steg:**
 
@@ -901,7 +901,7 @@ Galutiniai vartotojai yra atsakingi už vietinių šalies įstatymų laikymąsi,
 *„MikroTik“ prietaisai yra skirti profesionaliam naudojimui. Jei neturite kvalifikacijos, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Montuotojas yra atsakingas už leistinų antenų naudojimą; turėtų būti naudojamos tik su gaminiu sertifikuotos antenos. Montuotojas turi sukonfigūruoti antenos išėjimo galios lygį pagal nacionalinius reglamentus ir kiekvieno antenos tipą. Norint užtikrinti atitiktį sveikatai ir saugai, reikalingas profesionalus jungčių įrangos montavimas.*
 
-![](./img/image2020-2-5_9-15-30.badge.png)
+![](./img/qr/lt.badge.png)
 
 **Pirmieji žingsniai:**
 
@@ -957,7 +957,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 *MikroTik ierīces ir paredzētas profesionālai lietošanai. Ja jums nav kvalifikācijas, lūdzu, meklējiet konsultanta palīdzību [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Uzstādītāja pienākums ir nodrošināt autorizētu antenu izmantošanu; jāizmanto tikai tās antenas, kas ir sertificētas kopā ar produktu. Uzstādītājam jākonfigurē antenas izejas jaudas līmenis saskaņā ar valsts noteikumiem un katru antenas veidu. Lai nodrošinātu atbilstību veselības un drošības prasībām, ir nepieciešama savienotāju aprīkojuma profesionāla uzstādīšana.*
 
-![](./img/image2020-2-5_9-18-11.badge.png)
+![](./img/qr/lv.badge.png)
 
 **Pirmie soļi:**
 
@@ -1011,7 +1011,7 @@ Dan id-dokument ikopri l-mudell: L11UG-5HaxD.
 *L-apparat MikroTik huwa għal użu professjonali. Jekk m'għandekx kwalifiki jekk jogħġbok fittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Hija r-responsabbiltà ta 'l-installatur li jiżgura l-użu ta' antenni awtorizzati; għandhom jintużaw biss dawk l-antenni ċċertifikati mal-prodott. L-installatur għandu jikkonfigura l-livell tal-qawwa tal-ħruġ tal-antenna skont ir-regolamenti nazzjonali u kull tip ta 'antenna. L-installazzjoni professjonali tat-tagħmir tal-konnettur hija meħtieġa biex tiżgura l-konformità mas-saħħa u s-sigurtà.*
 
-![](./img/image2020-2-5_9-20-59.badge.png)
+![](./img/qr/mt.badge.png)
 
 **L-ewwel passi:**
 
@@ -1065,7 +1065,7 @@ Dit document heeft betrekking op het model: L11UG-5HaxD.
 *MikroTik-apparaten zijn voor professioneel gebruik. Als u geen kwalificaties hebt, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Odgovornost je instalatera osigurati korištenje ovlaštenih antena; smiju se koristiti samo one antene certificirane s proizvodom. Instalater mora konfigurirati razinu izlazne snage antene u skladu s nacionalnim propisima i svakim tipom antene. Potrebna je profesionalna instalacija priključne opreme kako bi se osigurala usklađenost sa zdravljem i sigurnošću.*
 
-![](./img/image2020-2-5_9-22-25.badge.png)
+![](./img/qr/nl.badge.png)
 
 **Eerste stappen:**
 
@@ -1119,7 +1119,7 @@ Ten dokument dotyczy modelu: L11UG-5HaxD.
 *Urządzenia MikroTik są przeznaczone do użytku profesjonalnego. Jeśli nie masz kwalifikacji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Instalator jest odpowiedzialny za zapewnienie użycia autoryzowanych anten; należy używać wyłącznie anten certyfikowanych wraz z produktem. Instalator musi skonfigurować poziom mocy wyjściowej anteny zgodnie z przepisami krajowymi i każdym typem anteny. Aby zapewnić przestrzeganie zasad BHP, wymagana jest profesjonalna instalacja sprzętu połączeniowego.*
 
-![](./img/image2020-2-5_9-39-6.badge.png)
+![](./img/qr/pl.badge.png)
 
 **Pierwsze kroki:**
 
@@ -1173,7 +1173,7 @@ Este documento abrange o modelo: L11UG-5HaxD.
 *Os dispositivos MikroTik são para uso profissional. Se você não possui qualificações, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *É responsabilidade do instalador garantir o uso de antenas autorizadas; somente as antenas certificadas com o produto devem ser usadas. O instalador deve configurar o nível de potência de saída da antena de acordo com os regulamentos nacionais e cada tipo de antena. A instalação profissional do equipamento conector é necessária para garantir a conformidade com a saúde e a segurança.*
 
-![](./img/image2020-2-5_9-40-42.badge.png)
+![](./img/qr/pt.badge.png)
 
 **Primii pasi:**
 
@@ -1227,7 +1227,7 @@ Acest document acoperă modelul: L11UG-5HaxD.
 *Dispozitivele MikroTik sunt destinate utilizării profesionale. Dacă nu aveți calificări, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Este responsabilitatea instalatorului să asigure utilizarea antenelor autorizate; trebuie folosite doar acele antene certificate cu produsul. Instalatorul trebuie să configureze nivelul puterii de ieșire a antenei în conformitate cu reglementările naționale și cu fiecare tip de antenă. Instalarea profesională a echipamentelor de conectare este necesară pentru a asigura conformitatea cu sănătatea și securitatea.*
 
-![](./img/image2020-2-5_9-42-33.badge.png)
+![](./img/qr/ro.badge.png)
 
 **Primii pasi:**
 
@@ -1281,7 +1281,7 @@ Tento dokument sa vzťahuje na model: L11UG-5HaxD.
 *Zariadenia MikroTik sú určené pre profesionálne použitie. Ak nemáte kvalifikáciu, obráťte sa na konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Je zodpovednosťou inštalatéra zabezpečiť používanie autorizovaných antén; mali by sa používať iba antény certifikované s produktom. Inštalačný technik musí nakonfigurovať výstupný výkon antény v súlade s národnými predpismi a každým typom antény. Na zabezpečenie súladu so BOZP je potrebná odborná montáž konektorového zariadenia.*
 
-![](./img/image2020-2-5_9-44-55.badge.png)
+![](./img/qr/sk.badge.png)
 
 **Prvé kroky:**
 
@@ -1335,7 +1335,7 @@ Ta dokument zajema model: L11UG-5HaxD.
 *Naprave MikroTik so namenjene profesionalni uporabi. Če nimate kvalifikacij, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Za zagotovitev uporabe pooblaščenih anten je odgovoren monter; uporabljajte samo tiste antene, ki so certificirane z izdelkom. Monter mora konfigurirati izhodno moč antene v skladu z nacionalnimi predpisi in vsako vrsto antene. Za zagotovitev skladnosti z zdravjem in varnostjo je potrebna profesionalna namestitev priključne opreme.*
 
-![](./img/image2020-2-5_9-46-47.badge.png)
+![](./img/qr/sl.badge.png)
 
 **Prvi koraki:**
 
@@ -1389,7 +1389,7 @@ Detta dokument täcker modellen: L11UG-5HaxD.
 *MikroTik-enheter är för professionellt bruk. Om du inte har behörighet, sök en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Det är installatörens ansvar att säkerställa användningen av auktoriserade antenner; endast de antenner som är certifierade med produkten ska användas. Installatören måste konfigurera antennens uteffektnivå i enlighet med nationella bestämmelser och varje antenntyp. Professionell installation av anslutningsutrustning krävs för att säkerställa överensstämmelse med hälsa och säkerhet.*
 
-![](./img/image2020-2-5_9-47-44.badge.png)
+![](./img/qr/sv.badge.png)
 
 **Första stegen:**
 
@@ -1443,7 +1443,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *安裝人員有責任確保使用授權的天線；只能使用經產品認證的天線。安裝人員必鬚根據國家法規和每種天線類型配置天線輸出功率電平。需要專業安裝連接器設備以確保符合健康和安全要求。*
 
-![](./img/image2020-2-5_9-49-44.badge.png)
+![](./img/qr/prc.badge.png)
 
 **第一步：**
 
@@ -1497,7 +1497,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Устройства MikroTik предназначены для профессионального использования. Если у вас нет квалификации, пожалуйста, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Ответственность за использование авторизованных антенн лежит на установщике; следует использовать только те антенны, которые сертифицированы для данного продукта. Установщик должен настроить уровень выходной мощности антенны в соответствии с национальным законодательством и каждым типом антенны. Профессиональная установка соединительного оборудования необходима для обеспечения соблюдения требований охраны здоровья и безопасности.*
 
-![](./img/image-2022-12-9_12-38-55.badge.png)
+![](./img/qr/ru.badge.png)
 
 **Первые шаги:**
 
@@ -1586,7 +1586,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу.
 
-![](./img/image2020-1-24_7-55-5.badge.png)
+![](./img/eac-mark.badge.png)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
@@ -1607,7 +1607,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Якщо вам потрібна допомога з налаштуванням, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Відповідальність за використання авторизованих антен несе установник; слід використовувати лише ті антени, які сертифіковані разом із продуктом. Установник повинен налаштувати рівень вихідної потужності антени відповідно до національних правил і кожного типу антени. Для забезпечення відповідності вимогам безпеки та здоров’я необхідний професійний монтаж з’єднувального обладнання.*
 
-![](./img/image-2022-12-9_12-48-16.badge.png)
+![](./img/qr/ua.badge.png)
 
 **Перші кроки:**
 
@@ -1658,7 +1658,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 Експлуатація цього радіообладнання у зазначеному складі та технічними характеристиками здійснюється за дозволом на експлуатацію (Рішення НКРЗІ No844 від 23.12.2014 р. зареєстровано у Міністерстві юстиції України 19.02.2015 р. за No 201/26646), з урахуванням змін до положення про порядок і форму ведення реєстру радіоелектронних засобів та випромінювальних пристроїв, що можуть застосовуватися на території України в смугах радіочастот загального користування, затвердженого рішенням НКРЗІ 03.04.2018 р. за No 188, зареєстрованого Міністерстві Юстиції України 07.06.2018 р. за No 688/32140. Надання виробником радіообладнання інформації для споживачів (користувачів) щодо наявності вимог отримання дозволу на експлуатацію згідно рішення НКРЗІ No77 від 13.02.2018 р., зареєстроване Міністерстві Юстиції України 12.03.2018р. за No 284/31736.
 
-![](./img/5b0555ad40518a25f1ceeda790bc115c.badge.jpg)
+![](./img/ua-conformity-mark.badge.jpg)
 
 ## Federal Communication Commission Interference Statement
 
@@ -1667,7 +1667,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 | L11UG-5HaxD-US | TV7L11AX5 |
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
-![](./img/fcc_logo_ez.badge.jpg)
+![](./img/fcc-logo-ez.badge.jpg)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications. Operation of this equipment in a residential area is likely to cause harmful interference in which case the user will be required to correct the interference at his own expense
 
@@ -1751,7 +1751,7 @@ The same type of antenna and lower antenna gain than those listed above in the t
 
 ## UKCA marking
 
-![](./img/ukca_black_fill.badge.gif)
+![](./img/ukca-mark.badge.png)
 
 ## CE Declaration of Conformity
 

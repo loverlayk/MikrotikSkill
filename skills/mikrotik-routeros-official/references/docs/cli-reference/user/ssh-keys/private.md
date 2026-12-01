@@ -11,7 +11,7 @@ Private SSH keys that identify the router in outgoing SSH connections to other d
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
 <ArgTableRow arg="user" typ="enum">System user that owns the key.</ArgTableRow>
-<ArgTableRow arg="key-type" typ="enum (rsa | ed25519)">Type of the key: `rsa` or `ed25519`.</ArgTableRow>
+<ArgTableRow arg="key-type" typ="enum (rsa | ed25519 | secp256r1 | secp384r1 | secp521r1)">Type of the key: `rsa` or `ed25519`.</ArgTableRow>
 <ArgTableRow arg="bits" typ="num">Key length in bits.</ArgTableRow>
 <ArgTableRow arg="info" typ="string">Free-text label for the key.</ArgTableRow>
 </ArgTable>

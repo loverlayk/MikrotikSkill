@@ -4,7 +4,7 @@
 
 **Models: R11e-5HnD, R11e-5HacD, R11e-5HacT**
 
-![](./img/mt_logo_arrow_v2-02-32.png)
+![](./img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -20,7 +20,7 @@ It is the end users' responsibility to follow local country regulations, includi
 *Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
 *If you need help with configuration, please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-1-31_12-4-32.badge-55.png)
+![](./img/qr/en.badge.png)
 
 It is the responsibility of the installer to ensure the use of authorized antennas; only those antennas certified with the product should be used. The installer must configure the antenna output power level in accordance with national regulations and each antenna type. Professional installation of connector equipment is required to ensure compliance with health and safety.
 
@@ -61,7 +61,7 @@ Manufacturer: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [https://mt.lv/help-bg](https://mt.lv/help-bg)*
 *Ако имате нужда от помощ при конфигуриране, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-15-57.badge-53.png)
+![](./img/qr/bg.badge.png)
 
 Отговорност на монтажника е да осигури използването на оторизирани антени; трябва да се използват само тези антени, сертифицирани с продукта. Инсталаторът трябва да конфигурира нивото на изходна мощност на антената в съответствие с националните разпоредби и всеки тип антена. Необходима е професионална инсталация на съединителното оборудване, за да се гарантира съответствие със здравето и безопасността.
 
@@ -103,7 +103,7 @@ Tato řada Stručná příručka zahrnuje modely: R11e-5HnD, R11e-5HacD, R11e-5H
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)*
 *Pokud potřebujete pomoc s konfigurací, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-16-42.badge-53.png)
+![](./img/qr/cs.badge.png)
 
 Je na odpovědnosti instalačního technika, aby zajistil použití autorizovaných antén; měly by být používány pouze antény certifikované s výrobkem. Instalační technik musí nakonfigurovat výstupní výkon antény v souladu s národními předpisy a každým typem antény. Pro zajištění dodržování BOZP je nutná odborná montáž konektorového zařízení.
 
@@ -144,7 +144,7 @@ Det er slutbrugerens ansvar at følge lokale landets regler, herunder drift inde
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)*
 *Hvis du har brug for hjælp til konfiguration, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-13-55.badge-53.png)
+![](./img/qr/da.badge.png)
 
 Det er installatørens ansvar at sikre brugen af ​​autoriserede antenner; kun de antenner, der er certificeret med produktet, bør bruges. Installatøren skal konfigurere antennens udgangseffektniveau i overensstemmelse med nationale bestemmelser og hver antennetype. Professionel installation af konnektorudstyr er påkrævet for at sikre overholdelse af sundhed og sikkerhed.
 
@@ -185,7 +185,7 @@ Es liegt in der Verantwortung des Endbenutzers, die örtlichen Vorschriften einz
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de)*
 *Wenn Sie Hilfe bei der Konfiguration benötigen, wenden Sie sich an einen Berater unter [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-20-45.badge-53.png)
+![](./img/qr/de.badge.png)
 
 Es liegt in der Verantwortung des Installateurs sicherzustellen, dass zugelassene Antennen verwendet werden; Es sollten nur die mit dem Produkt zertifizierten Antennen verwendet werden. Der Installateur muss den Antennenausgangsleistungspegel gemäß den nationalen Vorschriften und jedem Antennentyp konfigurieren. Die fachgerechte Installation von Anschlussgeräten ist erforderlich, um die Einhaltung von Gesundheit und Sicherheit zu gewährleisten.
 
@@ -226,7 +226,7 @@ Hersteller: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)*
 *Εάν χρειάζεστε βοήθεια σχετικά με τη διαμόρφωση, αναζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-25-41.badge-53.png)
+![](./img/qr/el.badge.png)
 
 Είναι ευθύνη του εγκαταστάτη να διασφαλίσει τη χρήση εξουσιοδοτημένων κεραιών. θα πρέπει να χρησιμοποιούνται μόνο οι κεραίες που είναι πιστοποιημένες με το προϊόν. Ο τεχνικός εγκατάστασης πρέπει να διαμορφώσει το επίπεδο ισχύος εξόδου της κεραίας σύμφωνα με τους εθνικούς κανονισμούς και κάθε τύπο κεραίας. Απαιτείται επαγγελματική εγκατάσταση του εξοπλισμού σύνδεσης για τη διασφάλιση της συμμόρφωσης με την υγεία και την ασφάλεια.
 
@@ -267,7 +267,7 @@ Es responsabilidad del usuario final seguir las regulaciones locales del país, 
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)*
 *Si necesita ayuda con la configuración, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-27-25.badge-54.png)
+![](./img/qr/es.badge.png)
 
 Es responsabilidad del instalador asegurar el uso de antenas autorizadas; solo se deben utilizar aquellas antenas certificadas con el producto. El instalador debe configurar el nivel de potencia de salida de la antena de acuerdo con la normativa nacional y cada tipo de antena. Se requiere la instalación profesional de equipos de conectores para garantizar el cumplimiento de las normas de salud y seguridad.
 
@@ -325,7 +325,7 @@ Selle seeria lühijuhend hõlmab mudeleid: R11e-5HnD, R11e-5HacD, R11e-5HacT.
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)*
 *Kui vajate konfigureerimisel abi, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-31-19.badge-53.png)
+![](./img/qr/et.badge.png)
 
 Paigaldaja kohustus on tagada volitatud antennide kasutamine; kasutada tuleks ainult neid antenne, mis on tootega sertifitseeritud. Paigaldaja peab konfigureerima antenni väljundvõimsuse vastavalt riiklikele eeskirjadele ja igale antennitüübile. Pistikuseadmete professionaalne paigaldamine on vajalik tervise ja ohutuse tagamiseks.
 
@@ -367,7 +367,7 @@ Tämä sarjan pikaopas kattaa mallit: R11e-5HnD, R11e-5HacD, R11e-5HacT.
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)*
 *Jos tarvitset ohjeita konfiguroinnissa, kysy neuvoa- antajalta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-33-3.badge-53.png)
+![](./img/qr/fi.badge.png)
 
 Asentajan vastuulla on varmistaa valtuutettujen antennien käyttö; tulee käyttää vain tuotteen kanssa sertifioituja antenneja. Asentajan on määritettävä antennin lähtötehotaso kansallisten määräysten ja kunkin antennityypin mukaisesti. Liitinlaitteiden ammattimainen asennus vaaditaan terveyden ja turvallisuuden varmistamiseksi.
 
@@ -408,7 +408,7 @@ Il est de la responsabilité des utilisateurs finaux de suivre les réglementati
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)*
 *Si vous avez besoin d'aide pour la configuration, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-35-53.badge-53.png)
+![](./img/qr/fr.badge.png)
 
 Il est de la responsabilité de l'installateur de s'assurer de l'utilisation d'antennes autorisées; seules les antennes certifiées avec le produit doivent être utilisées. L'installateur doit configurer le niveau de puissance de sortie de l'antenne conformément aux réglementations nationales et à chaque type d'antenne. L'installation professionnelle de l'équipement de connexion est nécessaire pour assurer le respect de la santé et de la sécurité.
 
@@ -450,7 +450,7 @@ Ova serija Brzi vodič obuhvaća modele: R11e-5HnD, R11e-5HacD, R11e-5HacT.
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)*
 *Ako vam je potrebna pomoć u vezi s konfiguracijom, potražite konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-37-28.badge-53.png)
+![](./img/qr/hr.badge.png)
 
 Odgovornost je instalatera osigurati korištenje ovlaštenih antena; smiju se koristiti samo one antene certificirane s proizvodom. Instalater mora konfigurirati razinu izlazne snage antene u skladu s nacionalnim propisima i svakim tipom antene. Potrebna je profesionalna instalacija priključne opreme kako bi se osigurala usklađenost sa zdravljem i sigurnošću.
 
@@ -492,7 +492,7 @@ Ez a sorozat Gyors útmutató a következő modellekre terjed ki: R11e-5HnD, R11
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)*
 *Ha segítségre van szüksége a konfigurálás során, kérjen tanácsadót a [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-0-20.badge-53.png)
+![](./img/qr/hu.badge.png)
 
 A telepítő felelőssége az engedélyezett antennák használatának biztosítása; csak a termékhez tanúsított antennákat szabad használni. A telepítőnek az antenna kimeneti teljesítményszintjét a nemzeti előírásoknak és az egyes antennatípusoknak megfelelően kell konfigurálnia. Az egészségügyi és biztonsági előírások betartása érdekében a csatlakozóberendezések szakszerű telepítése szükséges.
 
@@ -533,7 +533,7 @@ Il dispositivo host MikroTik scelto per questa mini scheda PCIe deve essere aggi
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)*
 *Se hai bisogno di aiuto con la configurazione, cerca un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-11-13.badge-53.png)
+![](./img/qr/it.badge.png)
 
 È responsabilità dell'installatore garantire l'uso delle antenne autorizzate; devono essere utilizzate solo le antenne certificate con il prodotto. L'installatore deve configurare il livello di potenza di uscita dell'antenna in conformità con le normative nazionali e ogni tipo di antenna. L'installazione professionale dell'attrezzatura del connettore è necessaria per garantire il rispetto della salute e della sicurezza.
 
@@ -575,7 +575,7 @@ Uppfæra þarf MikroTik hýsitæki fyrir þetta litla PCIe kort í RouterOS v7.2
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is)*
 *Ef þú þarft hjálp við stillingar, vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-12-32.badge-53.png)
+![](./img/qr/is.badge.png)
 
 Asentajan vastuulla on varmistaa valtuutettujen antennien käyttö; tulee käyttää vain tuotteen kanssa sertifioituja antenneja. Asentajan on määritettävä antennin lähtötehotaso kansallisten määräysten ja kunkin antennityypin mukaisesti. Liitinlaitteiden ammattimainen asennus vaaditaan terveyden ja turvallisuuden varmistamiseksi.
 
@@ -616,7 +616,7 @@ Det er sluttbrukerens ansvar å følge lokale landsbestemmelser, inkludert drift
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)*
 *Hvis du trenger hjelp med konfigurering, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-13-45.badge-53.png)
+![](./img/qr/no.badge.png)
 
 Det er installatørens ansvar å sørge for bruk av autoriserte antenner; kun de antennene som er sertifisert med produktet skal brukes. Installatøren må konfigurere antennens utgangseffektnivå i samsvar med nasjonale forskrifter og hver antennetype. Profesjonell installasjon av koblingsutstyr er nødvendig for å sikre samsvar med helse og sikkerhet.
 
@@ -658,7 +658,7 @@ Galutiniai vartotojai privalo laikytis vietos įstatymų, įskaitant veikimą te
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)*
 *Jei jums reikia pagalbos dėl konfigūravimo, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-15-30.badge-53.png)
+![](./img/qr/lt.badge.png)
 
 Montuotojas yra atsakingas už leistinų antenų naudojimą; turėtų būti naudojamos tik su gaminiu sertifikuotos antenos. Montuotojas turi sukonfigūruoti antenos išėjimo galios lygį pagal nacionalinius reglamentus ir kiekvieno antenos tipą. Norint užtikrinti atitiktį sveikatai ir saugai, reikalingas profesionalus jungčių įrangos montavimas.
 
@@ -701,7 +701,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 *Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv)*
 *Ja jums nepieciešama palīdzība ar konfigurēšanu, lūdzu, konsultējieties vietnē [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-18-11.badge-53.png)
+![](./img/qr/lv.badge.png)
 
 Uzstādītāja pienākums ir nodrošināt autorizētu antenu izmantošanu; jāizmanto tikai tās antenas, kas ir sertificētas kopā ar produktu. Uzstādītājam jākonfigurē antenas izejas jaudas līmenis saskaņā ar valsts noteikumiem un katru antenas veidu. Lai nodrošinātu atbilstību veselības un drošības prasībām, ir nepieciešama savienotāju aprīkojuma profesionāla uzstādīšana.
 
@@ -743,7 +743,7 @@ Din is-serje ta 'Gwida Mgħaġġla tkopri mudelli: R11e-5HnD, R11e-5HacD, R11e-5
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)*
 *Jekk għandek bżonn għajnuna fil-konfigurazzjoni, jekk jogħġbok tfittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-20-59.badge-53.png)
+![](./img/qr/mt.badge.png)
 
 Hija r-responsabbiltà ta 'l-installatur li jiżgura l-użu ta' antenni awtorizzati; għandhom jintużaw biss dawk l-antenni ċċertifikati mal-prodott. L-installatur għandu jikkonfigura l-livell tal-qawwa tal-ħruġ tal-antenna skont ir-regolamenti nazzjonali u kull tip ta 'antenna. L-installazzjoni professjonali tat-tagħmir tal-konnettur hija meħtieġa biex tiżgura l-konformità mas-saħħa u s-sigurtà.
 
@@ -784,7 +784,7 @@ Het is de verantwoordelijkheid van de eindgebruiker om de lokale landelijke voor
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl)*
 *Als je hulp nodig hebt bij het configureren, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-22-25.badge-53.png)
+![](./img/qr/nl.badge.png)
 
 Odgovornost je instalatera osigurati korištenje ovlaštenih antena; smiju se koristiti samo one antene certificirane s proizvodom. Instalater mora konfigurirati razinu izlazne snage antene u skladu s nacionalnim propisima i svakim tipom antene. Potrebna je profesionalna instalacija priključne opreme kako bi se osigurala usklađenost sa zdravljem i sigurnošću.
 
@@ -826,7 +826,7 @@ Niniejsza skrócona instrukcja obejmuje modele: R11e-5HnD, R11e-5HacD, R11e-5Hac
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)*
 *Jeśli potrzebujesz pomocy w konfiguracji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-39-6.badge-53.png)
+![](./img/qr/pl.badge.png)
 
 Instalator jest odpowiedzialny za zapewnienie użycia autoryzowanych anten; należy używać wyłącznie anten certyfikowanych wraz z produktem. Instalator musi skonfigurować poziom mocy wyjściowej anteny zgodnie z przepisami krajowymi i każdym typem anteny. Aby zapewnić przestrzeganie zasad BHP, wymagana jest profesjonalna instalacja sprzętu połączeniowego.
 
@@ -868,7 +868,7 @@ O Guia Rápido desta série abrange os modelos: R11e-5HnD, R11e-5HacD, R11e-5Hac
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)*
 *Se precisar de ajuda com a configuração, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-40-42.badge-53.png)
+![](./img/qr/pt.badge.png)
 
 É responsabilidade do instalador garantir o uso de antenas autorizadas; somente as antenas certificadas com o produto devem ser usadas. O instalador deve configurar o nível de potência de saída da antena de acordo com os regulamentos nacionais e cada tipo de antena. A instalação profissional do equipamento conector é necessária para garantir a conformidade com a saúde e a segurança.
 
@@ -909,7 +909,7 @@ Este responsabilitatea utilizatorilor finali să urmeze reglementările locale a
 *Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro)*
 *Dacă aveți nevoie de ajutor pentru configurare, căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-42-33.badge-53.png)
+![](./img/qr/ro.badge.png)
 
 Este responsabilitatea instalatorului să asigure utilizarea antenelor autorizate; trebuie folosite doar acele antene certificate cu produsul. Instalatorul trebuie să configureze nivelul puterii de ieșire a antenei în conformitate cu reglementările naționale și cu fiecare tip de antenă. Instalarea profesională a echipamentelor de conectare este necesară pentru a asigura conformitatea cu sănătatea și securitatea.
 
@@ -951,7 +951,7 @@ Táto séria Rýchly sprievodca sa týka modelov: R11e-5HnD, R11e-5HacD, R11e-5H
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk)*
 *Ak potrebujete pomoc s konfiguráciou, vyhľadajte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-44-55.badge-53.png)
+![](./img/qr/sk.badge.png)
 
 Je zodpovednosťou inštalatéra zabezpečiť používanie autorizovaných antén; mali by sa používať iba antény certifikované s produktom. Inštalačný technik musí nakonfigurovať výstupný výkon antény v súlade s národnými predpismi a každým typom antény. Na zabezpečenie súladu so BOZP je potrebná odborná montáž konektorového zariadenia.
 
@@ -993,7 +993,7 @@ Ta serija Vodič zajema modele: R11e-5HnD, R11e-5HacD, R11e-5HacT.
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)*
 *Če potrebujete pomoč pri konfiguraciji, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-46-47.badge-53.png)
+![](./img/qr/sl.badge.png)
 
 Za zagotovitev uporabe pooblaščenih anten je odgovoren monter; uporabljajte samo tiste antene, ki so certificirane z izdelkom. Monter mora konfigurirati izhodno moč antene v skladu z nacionalnimi predpisi in vsako vrsto antene. Za zagotovitev skladnosti z zdravjem in varnostjo je potrebna profesionalna namestitev priključne opreme.
 
@@ -1034,7 +1034,7 @@ Det är slutanvändarnas ansvar att följa lokala landsregler, inklusive drift i
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)*
 *Om du behöver hjälp med konfiguration, vänligen kontakta en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-47-44.badge-53.png)
+![](./img/qr/sv.badge.png)
 
 Det är installatörens ansvar att säkerställa användningen av auktoriserade antenner; endast de antenner som är certifierade med produkten ska användas. Installatören måste konfigurera antennens uteffektnivå i enlighet med nationella bestämmelser och varje antenntyp. Professionell installation av anslutningsutrustning krävs för att säkerställa överensstämmelse med hälsa och säkerhet.
 
@@ -1079,7 +1079,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 *可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)*
 *如果您需要配置方面的帮助，请寻求顾问 [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-49-44.badge-53.png)
+![](./img/qr/prc.badge.png)
 
 安裝人員有責任確保使用授權的天線；只能使用經產品認證的天線。安裝人員必鬚根據國家法規和每種天線類型配置天線輸出功率電平。需要專業安裝連接器設備以確保符合健康和安全要求。
 
@@ -1121,7 +1121,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)*
 *Если вам нужна помощь с настройкой, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-51-14.badge-52.png)
+![](./img/qr/ru.badge.png)
 
 Ответственность за использование авторизованных антенн лежит на установщике; следует использовать только те антенны, которые сертифицированы для данного продукта. Установщик должен настроить уровень выходной мощности антенны в соответствии с национальным законодательством и каждым типом антенны. Профессиональная установка соединительного оборудования необходима для обеспечения соблюдения требований охраны здоровья и безопасности.
 
@@ -1206,7 +1206,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 
 Информация об импортерах продукции MikroTik в Российскую Федерацию: https://mikrotik.com/buy/europe/russia
 
-![](./img/image2020-1-24_7-55-5.badge-53.png)
+![](./img/eac-mark.badge.png)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
@@ -1225,7 +1225,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 *Посібник з налаштування програмного забезпечення на вашій мові з додатковою інформацією можна знайти за посиланням [https://mt.lv/help](https://mt.lv/help)*
 *Якщо вам потрібна допомога з налаштуванням, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-51-14.badge-52.png)
+![](./img/qr/ua.badge.png)
 
 Відповідальність за використання авторизованих антен несе установник; слід використовувати лише ті антени, які сертифіковані разом із продуктом. Установник повинен налаштувати рівень вихідної потужності антени відповідно до національних правил і кожного типу антени. Для забезпечення відповідності вимогам безпеки та здоров’я необхідний професійний монтаж з’єднувального обладнання.
 
@@ -1258,7 +1258,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 
 ## Federal Communication Commission Interference Statement
 
-![](./img/fcc_logo_ez.badge-46.jpg)
+![](./img/fcc-logo-ez.badge.jpg)
 
 | Model | FCC ID |
 | --- | --- |
@@ -1334,7 +1334,7 @@ The same type of antenna and lower antenna gain than those listed above may also
 
 ## UKCA marking
 
-![](./img/ukca_black_fill.badge-51.gif)
+![](./img/ukca-mark.badge.png)
 
 ## CE Declaration of Conformity
 
@@ -1389,4 +1389,4 @@ This MikroTik device meets Maximum transmit power limits per ETSI regulations. F
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.
 :::
 
-![Indoor use restriction](./img/picto-13.png)
+![Indoor use restriction](./img/picto.png)

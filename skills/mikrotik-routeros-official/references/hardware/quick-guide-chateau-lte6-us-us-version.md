@@ -2,7 +2,7 @@
 
 > This Quick Guide covers model: D53G-5HacD2HnD-TC&EG06-A (Chateau LTE6-US).
 
-![MikroTik](./img/mt_logo_arrow_v2-02-17.png)
+![MikroTik](./img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -20,7 +20,7 @@ This Quick Guide covers model: D53G-5HacD2HnD-TC&EG06-A (Chateau LTE6-US).
 *Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
 *MikroTik devices are for professional use. If you do not have qualifications please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-1-31_12-4-32.badge-17.png)
+![](./img/qr/en.badge.png)
 
 **First steps:**
 
@@ -57,7 +57,7 @@ Manufacturer: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
 | --- | --- | --- |
 | D53G-5HacD2HnD-TC-US&EG06-A | TV7D53G-5ACD2ND | XMR201807EG06A |
 
-![](./img/fcc_logo_ez.badge-11.jpg)
+![](./img/fcc-logo-ez.badge.jpg)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 

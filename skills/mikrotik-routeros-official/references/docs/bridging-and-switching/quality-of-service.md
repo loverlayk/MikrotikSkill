@@ -415,6 +415,8 @@ Hardware queues have variable sizes configured by the [Transmission Manager](../
 
 RouterOS enables enabling or disabling the shared pool for each queue individually. This capability helps prevent low-priority traffic from consuming all available hardware memory. Additionally, port buffer limits can restrict a single low-speed port from occupying the entire shared pool. For more details, see [QoS Settings](../cli-reference/interface/ethernet/switch/qos/settings.md) and [Transmission Manager](../cli-reference/interface/ethernet/switch/qos/tx-manager/tx-manager.md).
 
+Switch chips with a lossless pool divide the shared buffers into a lossy and a lossless pool. A traffic class uses the lossless pool when PFC is enabled for it or `lossless-traffic-class` lists it, and the lossy pool otherwise. With `lossless-buffers=auto`, the shared buffers are split evenly between the two pools, so the lossless pool holds half of the memory set by `shared-buffers`. Set `lossless-buffers` explicitly to change the share, for example `lossless-buffers=100%` to give the whole shared pool to lossless traffic. The QoS Monitor shows only the pools that an active traffic class is assigned to.
+
 :::info
 The default best-effort traffic class (PCP=0, DSCP=0) is traffic class 1, while the lowest priority traffic (PCP=1) uses traffic class 0.
 :::
@@ -530,6 +532,8 @@ Do not configure the "offline" tx-manager on the **switch-cpu** port.
 :::
 :::warning
 When configuring the `tx-manager` setting for a QSFP+ or QSFP28 interface, you must apply the same configuration to all four sub-interfaces of that port. For example, if interface qsfp28-1-1 is active and linked at 100Gbps, while sub-interfaces (qsfp28-1-2, qsfp28-1-3, qsfp28-1-4) show a non-running flag, **do not assign the "offline" tx-manager to those non-running sub-interfaces**. Doing so will affect the 100Gbps link as well. However, if none of the four sub-interfaces are running, it is safe to assign the "offline" tx-manager setting.
+
+The four sub-interfaces share one hardware port, so the port `usage` values are the same for all of them. The port `stats` counters are kept per sub-interface.
 :::
 
 ## Traffic Prioritization

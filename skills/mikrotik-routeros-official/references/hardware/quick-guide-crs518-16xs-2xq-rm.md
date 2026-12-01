@@ -2,7 +2,7 @@
 
 > This Quick Guide covers the model: CRS518-16XS-2XQ-RM.
 
-![](./img/mt_logo_arrow_v2-02-31.png)
+![](./img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -20,7 +20,7 @@ This Quick Guide covers the model: CRS518-16XS-2XQ-RM.
 *Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
 *MikroTik devices are for professional use. If you do not have qualifications please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-1-31_12-4-32.badge-31.png)
+![](./img/qr/en.badge.png)
 
 **First steps:**
 
@@ -44,7 +44,7 @@ This Quick Guide covers the model: CRS518-16XS-2XQ-RM.
 - We cannot guarantee that no accidents or damage will occur due to the improper use of the device. Please use this product with care and operate at your own risk!
 - In the case of device failure, please disconnect it from power. The fastest way to do so is by unplugging the power plug from the power outlet.
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  Electric shock hazard. This equipment is to be serviced by trained personnel only
 
 Manufacturer: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
@@ -65,7 +65,7 @@ Manufacturer: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [https://mt.lv/help-bg](https://mt.lv/help-bg)*
 *Устройствата MikroTik са за професионална употреба. Ако нямате квалификация, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-15-57.badge-30.png)
+![](./img/qr/bg.badge.png)
 
 **Първи стъпки:**
 
@@ -89,7 +89,7 @@ Manufacturer: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
 - Не можем да гарантираме, че няма злополуки или повреди поради неправилна употреба на устройството. Моля, използвайте внимателно този продукт и работете на свой риск!
 - В случай на повреда на устройството, моля, изключете го от захранването. Най-бързият начин да направите това е като извадите щепсела на захранването от контакта.
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  Опасност от токов удар Това оборудване трябва да се обслужва само от обучен персонал
 
 Производител: Mikrotikls SIA, Unijas iela 2, Рига, Латвия, LV1039.
@@ -110,7 +110,7 @@ Tento Stručný průvodce se týká modelu: CRS518-16XS-2XQ-RM.
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)*
 *Zařízení MikroTik jsou určena pro profesionální použití. Pokud nemáte kvalifikaci, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-16-42.badge-30.png)
+![](./img/qr/cs.badge.png)
 
 **První kroky:**
 
@@ -134,7 +134,7 @@ Tento Stručný průvodce se týká modelu: CRS518-16XS-2XQ-RM.
 - Nemůžeme zaručit, že v důsledku nesprávného používání zařízení nedojde k nehodám nebo poškození. Tento produkt používejte opatrně a používejte jej na vlastní nebezpečí!
 - V případě poruchy zařízení jej prosím odpojte od napájení. Nejrychlejším způsobem je odpojení napájecí zástrčky ze zásuvky.
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  Nebezpečí úrazu elektrickým proudem. Servis tohoto zařízení smí provádět pouze vyškolený personál
 
 Výrobce: Mikrotikls SIA, Unijas iela 2, Riga, Lotyšsko, LV1039.
@@ -155,7 +155,7 @@ Dette dokument dækker modellen: CRS518-16XS-2XQ-RM.
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)*
 *MikroTik-enheder er til professionel brug. Hvis du ikke har kvalifikationer, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-13-55.badge-30.png)
+![](./img/qr/da.badge.png)
 
 **Første trin:**
 
@@ -179,7 +179,7 @@ Dette dokument dækker modellen: CRS518-16XS-2XQ-RM.
 - Vi kan ikke garantere, at der ikke vil ske ulykker eller skader på grund af forkert brug af enheden. Brug dette produkt med omhu og betjen det på egen risiko!
 - I tilfælde af fejl på enheden skal du frakoble det fra strømmen. Den hurtigste måde at gøre det er ved at tage stikket ud af stikkontakten.
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  Risiko for elektrisk stød. Dette udstyr må kun serviceres af uddannet personale
 
 Producent: Mikrotikls SIA, Unijas iela 2, Riga, Letland, LV1039.
@@ -200,7 +200,7 @@ Diese Kurzanleitung behandelt das Modell: CRS518-16XS-2XQ-RM.
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de)*
 *MikroTik-Geräte sind für den professionellen Einsatz bestimmt. Wenn Sie keine Qualifikationen haben, suchen Sie bitte einen Berater [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-20-45.badge-30.png)
+![](./img/qr/de.badge.png)
 
 **Erste Schritte:**
 
@@ -224,7 +224,7 @@ Diese Kurzanleitung behandelt das Modell: CRS518-16XS-2XQ-RM.
 - Wir können nicht garantieren, dass durch unsachgemäße Verwendung des Geräts keine Unfälle oder Schäden auftreten. Bitte verwenden Sie dieses Produkt mit Vorsicht und arbeiten Sie auf eigenes Risiko!
 - Trennen Sie das Gerät bei einem Stromausfall vom Stromnetz. Der schnellste Weg, dies zu tun, besteht darin, den Netzstecker aus der Steckdose zu ziehen.
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  Stromschlaggefahr. Dieses Gerät darf nur von geschultem Personal gewartet werden
 
 Hersteller: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
@@ -245,7 +245,7 @@ Hersteller: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)*
 *Οι συσκευές MikroTik προορίζονται για επαγγελματική χρήση. Εάν δεν έχετε τα προσόντα παρακαλώ ζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-25-41.badge-30.png)
+![](./img/qr/el.badge.png)
 
 **Πρώτα βήματα:**
 
@@ -269,7 +269,7 @@ Hersteller: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 - Δεν μπορούμε να εγγυηθούμε ότι δεν θα προκύψουν ατυχήματα ή ζημιές εξαιτίας της ακατάλληλης χρήσης της συσκευής. Χρησιμοποιείτε αυτό το προϊόν με προσοχή και λειτουργείτε με δική σας ευθύνη!
 - Σε περίπτωση βλάβης της συσκευής, αποσυνδέστε την από την τροφοδοσία. Ο ταχύτερος τρόπος είναι να αποσυνδέσετε το φις από την πρίζα.
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  Κίνδυνος ηλεκτροπληξίας. Αυτός ο εξοπλισμός πρέπει να συντηρείται μόνο από εκπαιδευμένο προσωπικό
 
 Κατασκευαστής: Mikrotikls SIA, Unijas iela 2, Ρίγα, Λετονία, LV1039.
@@ -290,7 +290,7 @@ Esta guía rápida cubre el modelo: CRS518-16XS-2XQ-RM.
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)*
 *Los dispositivos MikroTik son para uso profesional. Si no tiene calificaciones, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-27-25.badge-30.png)
+![](./img/qr/es.badge.png)
 
 **Primeros pasos:**
 
@@ -314,7 +314,7 @@ Esta guía rápida cubre el modelo: CRS518-16XS-2XQ-RM.
 - No podemos garantizar que no ocurran accidentes o daños debido al uso incorrecto del dispositivo. ¡Utilice este producto con cuidado y opere bajo su propio riesgo!
 - En caso de falla del dispositivo, desconéctelo de la alimentación. La forma más rápida de hacerlo es desconectando el enchufe de la toma de corriente.
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  Peligro de descarga eléctrica. Este equipo debe ser reparado solo por personal capacitado
 
 Fabricante: Mikrotikls SIA, Unijas iela 2, Riga, Letonia, LV1039.
@@ -347,7 +347,7 @@ See kiirjuhend hõlmab mudelit: CRS518-16XS-2XQ-RM.
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)*
 *MikroTik seadmed on mõeldud professionaalseks kasutamiseks. Kui teil pole kvalifikatsiooni, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-31-19.badge-30.png)
+![](./img/qr/et.badge.png)
 
 **Esimesed sammud:**
 
@@ -371,7 +371,7 @@ See kiirjuhend hõlmab mudelit: CRS518-16XS-2XQ-RM.
 - Me ei saa garanteerida, et seadme ebaõige kasutamise tõttu ei juhtu õnnetusi ega kahjustusi. Kasutage seda toodet ettevaatlikult ja tegutsege omal vastutusel!
 - Seadme rikke korral eraldage see vooluvõrgust. Kiireim viis selleks on pistiku pistikupesast lahti ühendamine.
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  Elektrilöögi oht. Seda seadet tohivad hooldada ainult koolitatud töötajad
 
 Tootja: Mikrotikls SIA, Unijas iela 2, Riia, Läti, LV1039.
@@ -392,7 +392,7 @@ Tämä pikaopas kattaa mallin: CRS518-16XS-2XQ-RM.
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)*
 *MikroTik-laitteet on tarkoitettu ammattikäyttöön. Jos sinulla ei ole pätevyyttä, ota yhteys konsulttiin [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-33-3.badge-30.png)
+![](./img/qr/fi.badge.png)
 
 **Ensiaskeleet:**
 
@@ -416,7 +416,7 @@ Tämä pikaopas kattaa mallin: CRS518-16XS-2XQ-RM.
 - Emme voi taata, että laitteen väärinkäytöstä ei aiheudu onnettomuuksia tai vaurioita. Käytä tätä tuotetta huolellisesti ja käytä omalla vastuulla!
 - Irrota laite sähkövirrasta, jos laite vioittuu. Nopein tapa tehdä tämä on irrottaa virtajohto pistorasiasta.
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  Sähköiskun vaara. Laitteita saa huoltaa vain koulutettu henkilöstö
 
 Valmistaja: Mikrotikls SIA, Unijas iela 2, Riika, Latvia, LV1039.
@@ -437,7 +437,7 @@ Ce document couvre le modèle: CRS518-16XS-2XQ-RM.
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)*
 *Les appareils MikroTik sont destinés à un usage professionnel. Si vous n'avez pas de qualifications, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-35-53.badge-30.png)
+![](./img/qr/fr.badge.png)
 
 **Premiers pas:**
 
@@ -461,7 +461,7 @@ Ce document couvre le modèle: CRS518-16XS-2XQ-RM.
 - Nous ne pouvons garantir qu'aucun accident ou dommage ne se produira en raison d'une mauvaise utilisation de l'appareil. Veuillez utiliser ce produit avec soin et l'utiliser à vos propres risques!
 - En cas de panne de l'appareil, veuillez le déconnecter de l'alimentation. La façon la plus rapide de le faire est de débrancher la fiche d'alimentation de la prise de courant.
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  Risque de choc électrique. Cet équipement doit être entretenu uniquement par du personnel qualifié
 
 Fabricant: Mikrotikls SIA, Unijas iela 2, Riga, Lettonie, LV1039.
@@ -482,7 +482,7 @@ Ovaj brzi vodič pokriva model: CRS518-16XS-2XQ-RM.
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)*
 *MikroTik uređaji su za profesionalnu upotrebu. Ako nemate kvalifikacije, potražite savjetnika [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-37-28.badge-30.png)
+![](./img/qr/hr.badge.png)
 
 **Prvi koraci:**
 
@@ -506,7 +506,7 @@ Ovaj brzi vodič pokriva model: CRS518-16XS-2XQ-RM.
 - Ne možemo jamčiti da neće doći do nezgoda ili oštećenja uslijed nepravilne uporabe uređaja. Molimo koristite ovaj proizvod s pažnjom i radite na vlastiti rizik!
 - U slučaju kvara uređaja, isključite ga iz napajanja. Najbrži način za to je isključivanje utikača iz utičnice.
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  Opasnost od strujnog udara. Ovu opremu smije servisirati samo obučeno osoblje
 
 Proizvođač: Mikrotikls SIA, Unijas iela 2, Riga, Latvija, LV1039.
@@ -527,7 +527,7 @@ Ez a gyors útmutató a következőre vonatkozik: CRS518-16XS-2XQ-RM.
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)*
 *A MikroTik eszközök professzionális használatra készültek. Ha nem rendelkezik képesítéssel, kérjen tanácsadót [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-0-20.badge-30.png)
+![](./img/qr/hu.badge.png)
 
 **Első lépések:**
 
@@ -551,7 +551,7 @@ Ez a gyors útmutató a következőre vonatkozik: CRS518-16XS-2XQ-RM.
 - Nem garantálhatjuk, hogy a készülék nem megfelelő használata miatt balesetek vagy károk nem következhetnek be. Kérjük, használja ezt a terméket körültekintően és működtesse a saját felelősségét!
 - Eszköz meghibásodása esetén kérjük, húzza ki a tápkábelt. A leggyorsabb módszer erre az, ha a hálózati csatlakozót kihúzza a konnektorból.
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  Áramütés veszélye. Ezt a berendezést csak képzett személyzet javíthatja
 
 Gyártó: Mikrotikls SIA, Unijas iela 2, Riga, Lettország, LV1039.
@@ -572,7 +572,7 @@ Panduan Cepat ini mencakup model: CRS518-16XS-2XQ-RM.
 *Panduan konfigurasi untuk software dalam bahasa Anda dan informasi tambahan dapat ditemukan di [https://mt.lv/help-id](https://mt.lv/help-id)*
 *Perangkat MikroTik ditujukan untuk penggunaan profesional. Jika Anda tidak memiliki kualifikasi silakan mencari konsultan [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/id.badge-4.png)
+![](./img/qr/id.badge.png)
 
 **Langkah pertama:**
 
@@ -596,7 +596,7 @@ Panduan Cepat ini mencakup model: CRS518-16XS-2XQ-RM.
 - Kami tidak dapat menjamin bahwa tidak akan terjadi kecelakaan atau kerusakan akibat penggunaan perangkat yang tidak tepat. Harap gunakan produk ini dengan hati-hati dan pengoperasian dengan risiko Anda sendiri!
 - Jika terjadi kegagalan perangkat, harap putuskan sambungannya dari listrik. Cara tercepat untuk melakukannya adalah dengan mencabut steker listrik dari stopkontak.
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
 Bahaya sengatan listrik. Peralatan ini hanya boleh diservis oleh personel terlatih
 
 Pabrikan: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
@@ -617,7 +617,7 @@ Questa guida rapida copre il modello: CRS518-16XS-2XQ-RM.
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)*
 *I dispositivi MikroTik sono per uso professionale. Se non si dispone di qualifiche, consultare un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-11-13.badge-30.png)
+![](./img/qr/it.badge.png)
 
 **Primi passi:**
 
@@ -641,7 +641,7 @@ Questa guida rapida copre il modello: CRS518-16XS-2XQ-RM.
 - Non possiamo garantire che non si verifichino incidenti o danni dovuti all'uso improprio del dispositivo. Utilizzare questo prodotto con cura e operare a proprio rischio!
 - In caso di guasto del dispositivo, scollegarlo dall'alimentazione. Il modo più rapido per farlo è scollegare la spina di alimentazione dalla presa di corrente.
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  Rischio di scosse elettriche. Questa apparecchiatura deve essere riparata solo da personale qualificato
 
 Produttore: Mikrotikls SIA, Unijas iela 2, Riga, Lettonia, LV1039.
@@ -662,7 +662,7 @@ Produttore: Mikrotikls SIA, Unijas iela 2, Riga, Lettonia, LV1039.
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is)*
 *MikroTik tæki eru til atvinnu notkunar. Ef þú ert ekki með hæfi vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-12-32.badge-30.png)
+![](./img/qr/is.badge.png)
 
 **Fyrstu skrefin:**
 
@@ -686,7 +686,7 @@ Produttore: Mikrotikls SIA, Unijas iela 2, Riga, Lettonia, LV1039.
 - Við getum ekki ábyrgst að engin slys eða skemmdir muni verða vegna óviðeigandi notkunar tækisins. Vinsamlegast notaðu þessa vöru með varúð og starfaðu á eigin ábyrgð!
 - Ef bilun í tæki, vinsamlegast aftengdu það frá rafmagni. Skjótasta leiðin til þess er með því að taka rafmagnstengið úr sambandi.
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  Hætta á raflosti. Þessum búnaði er einungis heimilt að nota af þjálfuðum starfsmönnum
 
 Framleiðandi: Mikrotikls SIA, Unijas iela 2, Riga, Lettlandi, LV1039.
@@ -707,7 +707,7 @@ Denne hurtigveiledningen dekker modellen: CRS518-16XS-2XQ-RM.
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)*
 *MikroTik-enheter er til profesjonell bruk. Hvis du ikke har kvalifikasjoner, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-13-45.badge-30.png)
+![](./img/qr/no.badge.png)
 
 **Første steg:**
 
@@ -731,7 +731,7 @@ Denne hurtigveiledningen dekker modellen: CRS518-16XS-2XQ-RM.
 - Vi kan ikke garantere at ingen ulykker eller skader vil oppstå på grunn av feil bruk av enheten. Bruk dette produktet med forsiktighet og bruk det på egen risiko!
 - Ved feil på enheten må du koble den fra strømmen. Den raskeste måten å gjøre det på er ved å trekke støpselet ut av stikkontakten.
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  Fare for elektrisk støt. Dette utstyret skal kun repareres av trent personell
 
 Produsent: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
@@ -752,7 +752,7 @@ Galutiniai vartotojai yra atsakingi už vietinių šalies taisyklių laikymąsi.
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)*
 *„MikroTik“ prietaisai yra skirti profesionaliam naudojimui. Jei neturite kvalifikacijos, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-15-30.badge-30.png)
+![](./img/qr/lt.badge.png)
 
 **Pirmieji žingsniai:**
 
@@ -776,7 +776,7 @@ Galutiniai vartotojai yra atsakingi už vietinių šalies taisyklių laikymąsi.
 - Mes negalime garantuoti, kad dėl netinkamo prietaiso naudojimo nebus jokių avarijų ar žalos. Naudokite šį gaminį atsargiai ir dirbkite savo rizika!
 - Sugedus įrenginiui, atjunkite jį nuo maitinimo. Greičiausias būdas tai padaryti yra atjungus maitinimo kištuką nuo maitinimo lizdo.
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  Elektros šoko pavojus. Šią įrangą turi prižiūrėti tik apmokytas personalas
 
 Gamintojas: Mikrotikls SIA, Unijas iela 2, Ryga, Latvija, LV1039.
@@ -797,7 +797,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus. Visām Mikr
 *Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv)*
 *MikroTik ierīces ir paredzētas profesionālai lietošanai. Ja jums nav kvalifikācijas, lūdzu, meklējiet konsultanta palīdzību [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-18-11.badge-30.png)
+![](./img/qr/lv.badge.png)
 
 **Pirmie soļi:**
 
@@ -821,7 +821,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus. Visām Mikr
 - Mēs nevaram garantēt, ka ierīces nepareizas lietošanas dēļ negadījumi vai bojājumi nenotiks. Lūdzu, izmantojiet šo produktu uzmanīgi un rīkojieties uz savu risku!
 - Ierīces kļūmes gadījumā, lūdzu, atvienojiet to no strāvas. Ātrākais veids, kā to izdarīt, ir, atvienojot strāvas spraudni no kontaktligzdas.
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  Elektriskās strāvas trieciena risks. Šo aprīkojumu drīkst apkalpot tikai apmācīts personāls.
 
 Ražotājs: Mikrotikls SIA, Ūnijas iela 2, Rīga, Latvija, LV1039.
@@ -842,7 +842,7 @@ Din il-Gwida Quick tkopri l-mudell: CRS518-16XS-2XQ-RM.
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)*
 *L-apparat MikroTik huwa għal użu professjonali. Jekk m'għandekx kwalifiki jekk jogħġbok fittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-20-59.badge-30.png)
+![](./img/qr/mt.badge.png)
 
 **L-ewwel passi:**
 
@@ -866,7 +866,7 @@ Din il-Gwida Quick tkopri l-mudell: CRS518-16XS-2XQ-RM.
 - Ma nistgħux niggarantixxu li ma jseħħ l-ebda inċident jew ħsara minħabba l-użu mhux xieraq tal-apparat. Jekk jogħġbok uża dan il-prodott b'attenzjoni u tħaddem għar-riskju tiegħek!
 - Fil-każ ta 'ħsara fl-apparat, jekk jogħġbok aqla' mill-enerġija. L-iktar mod mgħaġġel biex tagħmel dan huwa billi tiftaħ il-plagg tal-qawwa mill-iżbokk tad-dawl.
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  Periklu ta 'xokk elettriku. Dan it-tagħmir għandu jkun innotifikat minn persunal imħarreġ biss
 
 Manifattur: Mikrotikls SIA, Unijas iela 2, Riga, il-Latvja, LV1039.
@@ -887,7 +887,7 @@ Deze beknopte handleiding behandelt het model: CRS518-16XS-2XQ-RM.
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl)*
 *MikroTik-apparaten zijn voor professioneel gebruik. Als u geen kwalificaties hebt, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-22-25.badge-30.png)
+![](./img/qr/nl.badge.png)
 
 **Eerste stappen:**
 
@@ -911,7 +911,7 @@ Deze beknopte handleiding behandelt het model: CRS518-16XS-2XQ-RM.
 - We kunnen niet garanderen dat er geen ongelukken of schade zullen optreden als gevolg van oneigenlijk gebruik van het apparaat. Gebruik dit product met zorg en werk op eigen risico!
 - Koppel het apparaat los van de stroom in het geval van een apparaatstoring. De snelste manier om dit te doen, is door de stekker uit het stopcontact te halen.
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  Gevaar voor elektrische schokken. Deze apparatuur mag alleen worden onderhouden door opgeleid personeel
 
 Fabrikant: Mikrotikls SIA, Unijas iela 2, Riga, Letland, LV1039.
@@ -932,7 +932,7 @@ Niniejszy Krótki przewodnik obejmuje model: CRS518-16XS-2XQ-RM.
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)*
 *Urządzenia MikroTik są przeznaczone do użytku profesjonalnego. Jeśli nie masz kwalifikacji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-39-6.badge-30.png)
+![](./img/qr/pl.badge.png)
 
 **Pierwsze kroki:**
 
@@ -956,7 +956,7 @@ Niniejszy Krótki przewodnik obejmuje model: CRS518-16XS-2XQ-RM.
 - Nie możemy zagwarantować, że nie dojdzie do wypadków ani szkód spowodowanych niewłaściwym użytkowaniem urządzenia. Proszę używać tego produktu ostrożnie i działać na własne ryzyko!
 - W przypadku awarii urządzenia odłącz je od zasilania. Najszybszym sposobem na to jest wyciągnięcie wtyczki z gniazdka.
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  Zagrożenie porażeniem prądem elektrycznym. Sprzęt ten może być serwisowany wyłącznie przez przeszkolony personel
 
 Producent: Mikrotikls SIA, Unijas iela 2, Riga, Łotwa, LV1039.
@@ -977,7 +977,7 @@ Este Guia Rápido cobre o modelo: CRS518-16XS-2XQ-RM.
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)*
 *Os dispositivos MikroTik são para uso profissional. Se você não possui qualificações, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-40-42.badge-30.png)
+![](./img/qr/pt.badge.png)
 
 **Primeiros passos:**
 
@@ -1001,7 +1001,7 @@ Este Guia Rápido cobre o modelo: CRS518-16XS-2XQ-RM.
 - Não podemos garantir que nenhum acidente ou dano ocorra devido ao uso inadequado do dispositivo. Por favor, use este produto com cuidado e opere por sua conta e risco!
 - No caso de falha do dispositivo, desconecte-o da energia. A maneira mais rápida de fazer isso é desconectando o plugue da tomada.
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  Perigo de choque elétrico. Este equipamento deve ser reparado apenas por pessoal treinado
 
 Fabricante: Mikrotikls SIA, Unijas iela 2, Riga, Letônia, LV1039.
@@ -1022,7 +1022,7 @@ Acest Ghid rapid acoperă modelul: CRS518-16XS-2XQ-RM.
 *Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro)*
 *Dispozitivele MikroTik sunt destinate utilizării profesionale. Dacă nu aveți calificări, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-42-33.badge-30.png)
+![](./img/qr/ro.badge.png)
 
 **Primii pasi:**
 
@@ -1046,7 +1046,7 @@ Acest Ghid rapid acoperă modelul: CRS518-16XS-2XQ-RM.
 - Nu putem garanta că nu se vor produce accidente sau daune din cauza utilizării necorespunzătoare a dispozitivului. Vă rugăm să utilizați acest produs cu grijă și să operați pe riscul dvs.!
 - În cazul unei defecțiuni a dispozitivului, vă rugăm să îl deconectați de la alimentare. Cel mai rapid mod de a face acest lucru este prin a deconecta mufa de la priză.
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  Pericol de electrocutare. Acest echipament va fi deservit doar de personal instruit
 
 Producător: Mikrotikls SIA, Unijas iela 2, Riga, Letonia, LV1039.
@@ -1067,7 +1067,7 @@ Táto Stručná príručka sa týka modelu: CRS518-16XS-2XQ-RM.
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk)*
 *Zariadenia MikroTik sú určené pre profesionálne použitie. Ak nemáte kvalifikáciu, obráťte sa na konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-44-55.badge-30.png)
+![](./img/qr/sk.badge.png)
 
 **Prvé kroky:**
 
@@ -1091,7 +1091,7 @@ Táto Stručná príručka sa týka modelu: CRS518-16XS-2XQ-RM.
 - Nemôžeme zaručiť, že v dôsledku nesprávneho použitia zariadenia nedôjde k žiadnym nehodám alebo škodám. Tento výrobok používajte opatrne a pracujte na svoje vlastné riziko!
 - V prípade poruchy zariadenia ho prosím odpojte od napájania. Najrýchlejším spôsobom je odpojenie sieťovej zástrčky zo zásuvky.
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  Nebezpečenstvo úrazu elektrickým prúdom. Servis tohto zariadenia smie vykonávať iba vyškolený personál
 
 Výrobca: Mikrotikls SIA, Unijas iela 2, Riga, Lotyšsko, LV1039.
@@ -1112,7 +1112,7 @@ Ta hitri vodnik zajema model: CRS518-16XS-2XQ-RM.
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)*
 *Naprave MikroTik so namenjene profesionalni uporabi. Če nimate kvalifikacij, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-46-47.badge-30.png)
+![](./img/qr/sl.badge.png)
 
 **Prvi koraki:**
 
@@ -1136,7 +1136,7 @@ Ta hitri vodnik zajema model: CRS518-16XS-2XQ-RM.
 - Ne moremo zagotoviti, da se zaradi nepravilne uporabe naprave ne bo zgodilo nobena nesreča ali škoda. Uporabljajte ta izdelek previdno in delujte na lastno odgovornost!
 - V primeru okvare naprave jo izklopite iz napajanja. Najhitreje to storite tako, da iztaknete napajalni kabel iz vtičnice.
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  Nevarnost električnega udara To opremo lahko servisira samo usposobljeno osebje
 
 Proizvajalec: Mikrotikls SIA, Unijas iela 2, Riga, Latvija, LV1039.
@@ -1157,7 +1157,7 @@ Detta dokument täcker modellen: CRS518-16XS-2XQ-RM.
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)*
 *MikroTik-enheter är för professionellt bruk. Om du inte har behörighet, sök en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-47-44.badge-30.png)
+![](./img/qr/sv.badge.png)
 
 **Första stegen:**
 
@@ -1181,7 +1181,7 @@ Detta dokument täcker modellen: CRS518-16XS-2XQ-RM.
 - Vi kan inte garantera att inga olyckor eller skador kommer att inträffa på grund av felaktig användning av enheten. Använd denna produkt med försiktighet och använd den på egen risk!
 - Vid fel på enheten, koppla bort den från strömmen. Det snabbaste sättet är att koppla ur stickkontakten från eluttaget.
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  Risk för elektrisk chock. Denna utrustning ska endast utföras av utbildad personal
 
 Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
@@ -1202,7 +1202,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)*
 *MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-49-44.badge-30.png)
+![](./img/qr/prc.badge.png)
 
 **第一步：**
 
@@ -1226,7 +1226,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 - 由于设备使用不当，我们不能保证不会发生任何事故或损坏。 请谨慎使用本产品，风险自负！
 - 如果设备发生故障，请断开电源。 最快的方法是从电源插座上拔下电源插头。
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  触电危险。 本设备只能由经过培训的人员进行维修
 
 制造商：Mikrotikls SIA，拉脱维亚Unijas iela 2, Riga，LV1039。
@@ -1247,7 +1247,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)*
 *Устройства MikroTik предназначены для профессионального использования. Если у вас нет квалификации, пожалуйста, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-51-14.badge-29.png)
+![](./img/qr/ru.badge.png)
 
 **Первые шаги:**
 
@@ -1314,7 +1314,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 
 - Во избежание загрязнения окружающей среды необходимо отделить устройство от бытовых отходов и утилизировать его безопасным способом, например в специально отведенных местах. Ознакомьтесь с процедурами надлежащей транспортировки оборудования к специальным местам утилизации в вашем регионе.
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  Опасность поражения электрическим током. Это оборудование должно обслуживаться только обученным персоналом.
 
 Производитель: Mikrotikls SIA, улица Унияс 2, Рига, Латвия, LV1039.
@@ -1327,7 +1327,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](./img/image2020-1-24_7-55-5.badge-30.png)
+![](./img/eac-mark.badge.png)
 
 ## UA - Українська. Короткий посібник
 
@@ -1345,7 +1345,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *Посібник з налаштування програмного забезпечення вашою мовою з додатковою інформацією можна знайти за посиланням [https://mt.lv/help-ua](https://mt.lv/help-ua)*
 *Пристрої MikroTik призначені для професійного використання. Якщо у вас немає кваліфікації, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image-2022-12-9_14-4-59.badge-10.png)
+![](./img/qr/ua.badge.png)
 
 **Перші кроки:**
 
@@ -1369,16 +1369,16 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 - Ми не можемо гарантувати відсутність нещасних випадків або пошкоджень через неправильне використання пристрою. Використовуйте цей продукт обережно та на свій страх і ризик.
 - У разі несправності пристрою відключіть його від електроживлення. Найшвидший спосіб це зробити — від’єднати адаптер електроживлення від розетки.
 
-![](./img/5b0555ad40518a25f1ceeda790bc115c.badge-5.jpg)
+![](./img/ua-conformity-mark.badge.jpg)
 
-![](./img/image2020-2-5_14-43-45.badge-13.png)
+![](./img/electric-shock.badge.png)
  Небезпека ураження електричним струмом Це обладнання має обслуговуватися тільки навченим персоналом
 
 Виробник: Mikrotikls SIA, Unijas iela 2, Рига, Латвія, LV1039.
 
 ## Federal Communication Commission Interference Statement
 
-![](./img/fcc_logo_ez.badge-25.jpg)
+![](./img/fcc-logo-ez.badge.jpg)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
@@ -1408,7 +1408,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](./img/ukca_black_fill.badge-29.gif)
+![](./img/ukca-mark.badge.png)
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:
 

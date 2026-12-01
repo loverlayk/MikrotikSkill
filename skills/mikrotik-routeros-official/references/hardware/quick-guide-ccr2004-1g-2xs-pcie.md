@@ -2,7 +2,7 @@
 
 > This Quick Guide covers the model: CCR2004-1G-2XS-PCIe.
 
-![](./img/mt_logo_arrow_v2-02-9.png)
+![](./img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -20,7 +20,7 @@ This Quick Guide covers the model: CCR2004-1G-2XS-PCIe.
 *Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
 *MikroTik devices are for professional use. If you do not have qualifications please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-1-31_12-4-32.badge-9.png)
+![](./img/qr/en.badge.png)
 
 **First steps:**
 
@@ -45,7 +45,7 @@ This Quick Guide covers the model: CCR2004-1G-2XS-PCIe.
 - In the case of device failure, please disconnect it from power. The fastest way to do so is by unplugging the power plug from the power outlet.
 - This is a Class A product. In a domestic environment, this product might cause radio interference in which case the user might be required to take adequate measures
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  Electric shock hazard. This equipment is to be serviced by trained personnel only
 
 Manufacturer: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
@@ -66,7 +66,7 @@ Manufacturer: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [https://mt.lv/help-bg](https://mt.lv/help-bg)*
 *Устройствата MikroTik са за професионална употреба. Ако нямате квалификация, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-15-57.badge-9.png)
+![](./img/qr/bg.badge.png)
 
 **Първи стъпки:**
 
@@ -91,7 +91,7 @@ Manufacturer: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
 - В случай на повреда на устройството, моля, изключете го от захранването. Най -бързият начин да направите това е като извадите щепсела от контакта.
 - Това е продукт от клас А. В домашна среда този продукт може да причини радиосмущения, в този случай от потребителя може да се наложи да предприеме адекватни мерки.
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  Опасност от токов удар Това оборудване трябва да се обслужва само от обучен персонал
 
 Производител: Mikrotikls SIA, Unijas iela 2, Рига, Латвия, LV1039.
@@ -112,7 +112,7 @@ Tento Stručný průvodce se týká modelu: CCR2004-1G-2XS-PCIe.
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)*
 *Zařízení MikroTik jsou určena pro profesionální použití. Pokud nemáte kvalifikaci, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-16-42.badge-9.png)
+![](./img/qr/cs.badge.png)
 
 **První kroky:**
 
@@ -137,7 +137,7 @@ Tento Stručný průvodce se týká modelu: CCR2004-1G-2XS-PCIe.
 - V případě poruchy zařízení jej odpojte od napájení. Nejrychlejším způsobem je vytáhnout zástrčku ze zásuvky.
 - Toto je výrobek třídy A. V domácím prostředí může tento výrobek způsobovat rušení rádiových vln. V takovém případě může být uživatel povinen přijmout odpovídající opatření.
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  Nebezpečí úrazu elektrickým proudem. Servis tohoto zařízení smí provádět pouze vyškolený personál
 
 Výrobce: Mikrotikls SIA, Unijas iela 2, Riga, Lotyšsko, LV1039.
@@ -158,7 +158,7 @@ Dette dokument dækker modellen: CCR2004-1G-2XS-PCIe.
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)*
 *MikroTik-enheder er til professionel brug. Hvis du ikke har kvalifikationer, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-13-55.badge-9.png)
+![](./img/qr/da.badge.png)
 
 **Første trin:**
 
@@ -183,7 +183,7 @@ Dette dokument dækker modellen: CCR2004-1G-2XS-PCIe.
 - I tilfælde af fejl på enheden skal du frakoble det fra strømmen. Den hurtigste måde at gøre det er ved at tage stikket ud af stikkontakten.
 - Dette er et klasse A-produkt. I et hjemligt miljø kan dette produkt forårsage radiointerferens, i hvilket tilfælde brugeren muligvis skal træffe passende foranstaltninger
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  Risiko for elektrisk stød. Dette udstyr må kun serviceres af uddannet personale
 
 Producent: Mikrotikls SIA, Unijas iela 2, Riga, Letland, LV1039
@@ -204,7 +204,7 @@ Diese Kurzanleitung behandelt das Modell: CCR2004-1G-2XS-PCIe.
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de)*
 *MikroTik-Geräte sind für den professionellen Einsatz bestimmt. Wenn Sie keine Qualifikationen haben, suchen Sie bitte einen Berater [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-20-45.badge-9.png)
+![](./img/qr/de.badge.png)
 
 **Erste Schritte:**
 
@@ -229,7 +229,7 @@ Diese Kurzanleitung behandelt das Modell: CCR2004-1G-2XS-PCIe.
 - Bei einem Geräteausfall trennen Sie es bitte vom Strom. Am schnellsten geht das, indem Sie den Netzstecker aus der Steckdose ziehen.
 - Dies ist ein Produkt der Klasse A. In einer häuslichen Umgebung kann dieses Produkt Funkstörungen verursachen. In diesem Fall muss der Benutzer möglicherweise angemessene Maßnahmen ergreifen.
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  Stromschlaggefahr. Dieses Gerät darf nur von geschultem Personal gewartet werden
 
 Hersteller: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
@@ -250,7 +250,7 @@ Hersteller: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)*
 *Οι συσκευές MikroTik προορίζονται για επαγγελματική χρήση. Εάν δεν έχετε τα προσόντα παρακαλώ ζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-25-41.badge-9.png)
+![](./img/qr/el.badge.png)
 
 **Πρώτα βήματα:**
 
@@ -275,7 +275,7 @@ Hersteller: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 - Σε περίπτωση βλάβης της συσκευής, αποσυνδέστε την από το ρεύμα. Ο γρηγορότερος τρόπος για να γίνει αυτό είναι να αποσυνδέσετε το φις από την πρίζα.
 - Αυτό είναι ένα προϊόν κατηγορίας Α. Σε οικιακό περιβάλλον, αυτό το προϊόν ενδέχεται να προκαλέσει ραδιοφωνικές παρεμβολές, οπότε ενδέχεται να απαιτείται από τον χρήστη να λάβει τα κατάλληλα μέτρα.
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  Κίνδυνος ηλεκτροπληξίας. Αυτός ο εξοπλισμός πρέπει να συντηρείται μόνο από εκπαιδευμένο προσωπικό
 
 Κατασκευαστής: Mikrotikls SIA, Unijas iela 2, Ρίγα, Λετονία, LV1039.
@@ -296,7 +296,7 @@ Esta guía rápida cubre el modelo: CCR2004-1G-2XS-PCIe.
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)*
 *Los dispositivos MikroTik son para uso profesional. Si no tiene calificaciones, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-27-25.badge-9.png)
+![](./img/qr/es.badge.png)
 
 **Primeros pasos:**
 
@@ -321,7 +321,7 @@ Esta guía rápida cubre el modelo: CCR2004-1G-2XS-PCIe.
 - En caso de falla del dispositivo, desconéctelo de la alimentación. La forma más rápida de hacerlo es desconectando el enchufe de la toma de corriente.
 - Este es un producto de Clase A. En un entorno doméstico, este producto puede causar interferencias de radio, en cuyo caso es posible que el usuario deba tomar las medidas adecuadas.
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  Peligro de descarga eléctrica. Este equipo debe ser reparado solo por personal capacitado
 
 Fabricante: Mikrotikls SIA, Unijas iela 2, Riga, Letonia, LV1039.
@@ -354,7 +354,7 @@ See kiirjuhend hõlmab mudelit: CCR2004-1G-2XS-PCIe.
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)*
 *MikroTik seadmed on mõeldud professionaalseks kasutamiseks. Kui teil pole kvalifikatsiooni, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-31-19.badge-9.png)
+![](./img/qr/et.badge.png)
 
 **Esimesed sammud:**
 
@@ -379,7 +379,7 @@ See kiirjuhend hõlmab mudelit: CCR2004-1G-2XS-PCIe.
 - Seadme rikke korral ühendage see vooluvõrgust lahti. Kiireim viis selleks on toitepistik pistikupesast välja tõmmata.
 - See on A -klassi toode. Koduses keskkonnas võib see toode põhjustada raadiohäireid, mille korral võib kasutaja nõuda piisavate meetmete võtmist.
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  Elektrilöögi oht. Seda seadet tohivad hooldada ainult koolitatud töötajad
 
 Tootja: Mikrotikls SIA, Unijas iela 2, Riia, Läti, LV1039.
@@ -400,7 +400,7 @@ Tämä pikaopas kattaa mallin: CCR2004-1G-2XS-PCIe.
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)*
 *MikroTik-laitteet on tarkoitettu ammattikäyttöön. Jos sinulla ei ole pätevyyttä, ota yhteys konsulttiin [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-33-3.badge-9.png)
+![](./img/qr/fi.badge.png)
 
 **Ensiaskeleet:**
 
@@ -425,7 +425,7 @@ Tämä pikaopas kattaa mallin: CCR2004-1G-2XS-PCIe.
 - Jos laite vioittuu, irrota se virtalähteestä. Nopein tapa tehdä se on irrottaa pistoke pistorasiasta.
 - Tämä on luokan A tuote. Kotitalousympäristössä tämä tuote voi aiheuttaa radiohäiriöitä, jolloin käyttäjää voidaan joutua ryhtymään tarvittaviin toimenpiteisiin.
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  Sähköiskun vaara. Laitteita saa huoltaa vain koulutettu henkilöstö
 
 Valmistaja: Mikrotikls SIA, Unijas iela 2, Riika, Latvia, LV1039.
@@ -446,7 +446,7 @@ Ce document couvre le modèle: CCR2004-1G-2XS-PCIe.
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)*
 *Les appareils MikroTik sont destinés à un usage professionnel. Si vous n'avez pas de qualifications, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-35-53.badge-9.png)
+![](./img/qr/fr.badge.png)
 
 **Premiers pas:**
 
@@ -471,7 +471,7 @@ Ce document couvre le modèle: CCR2004-1G-2XS-PCIe.
 - En cas de panne de l'appareil, veuillez le débrancher de l'alimentation. Le moyen le plus rapide de le faire est de débrancher la fiche d'alimentation de la prise de courant.
 - Il s'agit d'un produit de classe A. Dans un environnement domestique, ce produit peut provoquer des interférences radio, auquel cas l'utilisateur peut être amené à prendre des mesures adéquates.
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  Risque de choc électrique. Cet équipement doit être entretenu uniquement par du personnel qualifié
 
 Fabricant: Mikrotikls SIA, Unijas iela 2, Riga, Lettonie, LV1039.
@@ -492,7 +492,7 @@ Ovaj brzi vodič pokriva model: CCR2004-1G-2XS-PCIe.
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)*
 *MikroTik uređaji su za profesionalnu upotrebu. Ako nemate kvalifikacije, potražite savjetnika [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-37-28.badge-9.png)
+![](./img/qr/hr.badge.png)
 
 **Prvi koraci:**
 
@@ -517,7 +517,7 @@ Ovaj brzi vodič pokriva model: CCR2004-1G-2XS-PCIe.
 - U slučaju kvara uređaja, isključite ga iz napajanja. Najbrži način za to je isključivanje utikača iz utičnice.
 - Ovo je proizvod klase A. U kućnom okruženju ovaj proizvod može uzrokovati radio smetnje, u tom slučaju od korisnika se može zahtijevati da poduzme odgovarajuće mjere.
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  Opasnost od strujnog udara. Ovu opremu smije servisirati samo obučeno osoblje
 
 Proizvođač: Mikrotikls SIA, Unijas iela 2, Riga, Latvija, LV1039.
@@ -538,7 +538,7 @@ Ez a gyors útmutató a következőre vonatkozik: CCR2004-1G-2XS-PCIe.
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)*
 *A MikroTik eszközök professzionális használatra készültek. Ha nem rendelkezik képesítéssel, kérjen tanácsadót [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-0-20.badge-9.png)
+![](./img/qr/hu.badge.png)
 
 **Első lépések:**
 
@@ -563,7 +563,7 @@ Ez a gyors útmutató a következőre vonatkozik: CCR2004-1G-2XS-PCIe.
 - A készülék meghibásodása esetén válassza le az áramellátást. Ennek leggyorsabb módja, ha kihúzza a hálózati csatlakozót a konnektorból.
 - Ez egy A osztályú termék. Háztartási környezetben ez a termék rádióinterferenciát okozhat, ebben az esetben a felhasználónak meg kell tennie a megfelelő intézkedéseket.
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  Áramütés veszélye. Ezt a berendezést csak képzett személyzet javíthatja
 
 Gyártó: Mikrotikls SIA, Unijas iela 2, Riga, Lettország, LV1039.
@@ -586,7 +586,7 @@ Panduan Cepat ini mencakup model: CCR2004-1G-2XS-PCIe.
 
 **Langkah pertama:**
 
-![](./img/id.badge-2.png)
+![](./img/qr/id.badge.png)
 
 - Masukkan perangkat ke slot PCIe komputer;
 - Nyalakan komputer;
@@ -609,7 +609,7 @@ Panduan Cepat ini mencakup model: CCR2004-1G-2XS-PCIe.
 - Jika terjadi kegagalan perangkat, harap putuskan sambungannya dari listrik. Cara tercepat untuk melakukannya adalah dengan mencabut steker listrik dari stopkontak.
 - Ini adalah produk Kelas A. Di lingkungan rumah tangga, produk ini dapat menyebabkan interferensi radio sehingga pengguna mungkin perlu mengambil tindakan yang memadai
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
 Bahaya sengatan listrik. Peralatan ini hanya boleh diservis oleh personel terlatih
 
 Pabrikan: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
@@ -630,7 +630,7 @@ Questa guida rapida copre il modello: CCR2004-1G-2XS-PCIe.
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)*
 *I dispositivi MikroTik sono per uso professionale. Se non si dispone di qualifiche, consultare un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-11-13.badge-9.png)
+![](./img/qr/it.badge.png)
 
 **Primi passi:**
 
@@ -655,7 +655,7 @@ Questa guida rapida copre il modello: CCR2004-1G-2XS-PCIe.
 - In caso di guasto del dispositivo, scollegarlo dall'alimentazione. Il modo più veloce per farlo è scollegare la spina di alimentazione dalla presa di corrente.
 - Questo è un prodotto di classe A. In un ambiente domestico, questo prodotto potrebbe causare interferenze radio, nel qual caso l'utente potrebbe essere tenuto ad adottare misure adeguate.
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  Rischio di scosse elettriche. Questa apparecchiatura deve essere riparata solo da personale qualificato
 
 Produttore: Mikrotikls SIA, Unijas iela 2, Riga, Lettonia, LV1039.
@@ -676,7 +676,7 @@ Produttore: Mikrotikls SIA, Unijas iela 2, Riga, Lettonia, LV1039.
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is)*
 *MikroTik tæki eru til atvinnu notkunar. Ef þú ert ekki með hæfi vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-12-32.badge-9.png)
+![](./img/qr/is.badge.png)
 
 **Fyrstu skrefin:**
 
@@ -701,7 +701,7 @@ Produttore: Mikrotikls SIA, Unijas iela 2, Riga, Lettonia, LV1039.
 - Ef tækið bilar skaltu aftengja það frá rafmagni. Fljótlegasta leiðin til að gera það er með því að taka rafmagnstengið úr sambandi við rafmagnsinnstunguna.
 - Þetta er vara í flokki A. Í heimalandi umhverfi gæti þessi vara valdið truflunum á útvarpi, en þá gæti þurft að gera notandann viðeigandi ráðstafanir.
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  Hætta á raflosti. Þessum búnaði er einungis heimilt að nota af þjálfuðum starfsmönnum
 
 Framleiðandi: Mikrotikls SIA, Unijas iela 2, Riga, Lettlandi, LV1039.
@@ -722,7 +722,7 @@ Denne hurtigveiledningen dekker modellen: CCR2004-1G-2XS-PCIe.
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)*
 *MikroTik-enheter er til profesjonell bruk. Hvis du ikke har kvalifikasjoner, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-13-45.badge-9.png)
+![](./img/qr/no.badge.png)
 
 **Første steg:**
 
@@ -747,7 +747,7 @@ Denne hurtigveiledningen dekker modellen: CCR2004-1G-2XS-PCIe.
 - I tilfelle feil på enheten, må du koble den fra strømmen. Den raskeste måten å gjøre det på er ved å trekke støpselet ut av stikkontakten.
 - Dette er et klasse A -produkt. I et hjemmemiljø kan dette produktet forårsake radioforstyrrelser. I så fall kan det være nødvendig at brukeren tar nødvendige tiltak.
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  Fare for elektrisk støt. Dette utstyret skal kun repareres av trent personell
 
 Produsent: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
@@ -768,7 +768,7 @@ Galutiniai vartotojai yra atsakingi už vietinių šalies įstatymų laikymąsi.
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)*
 *„MikroTik“ prietaisai yra skirti profesionaliam naudojimui. Jei neturite kvalifikacijos, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-15-30.badge-9.png)
+![](./img/qr/lt.badge.png)
 
 **Pirmieji žingsniai:**
 
@@ -793,7 +793,7 @@ Galutiniai vartotojai yra atsakingi už vietinių šalies įstatymų laikymąsi.
 - Įrenginio gedimo atveju atjunkite jį nuo maitinimo šaltinio. Greičiausias būdas tai padaryti yra ištraukti maitinimo kištuką iš elektros lizdo.
 - Tai yra A klasės produktas. Buitinėje aplinkoje šis gaminys gali sukelti radijo trukdžius, todėl vartotojas gali imtis atitinkamų priemonių.
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  Elektros šoko pavojus. Šią įrangą turi prižiūrėti tik apmokytas personalas
 
 Gamintojas: Mikrotikls SIA, Unijas iela 2, Ryga, Latvija, LV1039.
@@ -814,7 +814,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus. Visām Mikr
 *Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv)*
 *MikroTik ierīces ir paredzētas profesionālai lietošanai. Ja jums nav kvalifikācijas, lūdzu, meklējiet konsultanta palīdzību [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-18-11.badge-9.png)
+![](./img/qr/lv.badge.png)
 
 **Pirmie soļi:**
 
@@ -839,7 +839,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus. Visām Mikr
 - Ierīces bojājuma gadījumā, lūdzu, atvienojiet to no strāvas. Ātrākais veids, kā to izdarīt, ir atvienot strāvas kontaktdakšu no kontaktligzdas.
 - Šis ir A klases produkts. Sadzīves vidē šis produkts var izraisīt radio traucējumus, tādā gadījumā lietotājam var būt jāveic atbilstoši pasākumi.
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  Elektriskās strāvas trieciena risks. Šo aprīkojumu drīkst apkalpot tikai apmācīts personāls.
 
 Ražotājs: Mikrotikls SIA, Ūnijas iela 2, Rīga, Latvija, LV1039.
@@ -860,7 +860,7 @@ Din il-Gwida Quick tkopri l-mudell: CCR2004-1G-2XS-PCIe.
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)*
 *L-apparat MikroTik huwa għal użu professjonali. Jekk m'għandekx kwalifiki jekk jogħġbok fittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-20-59.badge-9.png)
+![](./img/qr/mt.badge.png)
 
 **L-ewwel passi:**
 
@@ -885,7 +885,7 @@ Din il-Gwida Quick tkopri l-mudell: CCR2004-1G-2XS-PCIe.
 - Fil-każ ta 'ħsara fl-apparat, jekk jogħġbok skonnettjaha mill-enerġija. L-iktar mod mgħaġġel biex tagħmel dan huwa billi tiskonnettja l-plagg tal-enerġija mill-iżbokk tal-elettriku.
 - Dan huwa prodott tal-Klassi A. F'ambjent domestiku, dan il-prodott jista 'jikkawża interferenza tar-radju f'liema każ l-utent jista' jkun meħtieġ li jieħu miżuri adegwati.
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  Periklu ta 'xokk elettriku. Dan it-tagħmir għandu jkun innotifikat minn persunal imħarreġ biss
 
 Manifattur: Mikrotikls SIA, Unijas iela 2, Riga, il-Latvja, LV1039.
@@ -906,7 +906,7 @@ Deze beknopte handleiding behandelt het model: CCR2004-1G-2XS-PCIe.
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl)*
 *MikroTik-apparaten zijn voor professioneel gebruik. Als u geen kwalificaties hebt, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-22-25.badge-9.png)
+![](./img/qr/nl.badge.png)
 
 **Eerste stappen:**
 
@@ -931,7 +931,7 @@ Deze beknopte handleiding behandelt het model: CCR2004-1G-2XS-PCIe.
 - In het geval van een apparaatstoring, koppel het dan los van de stroom. De snelste manier om dit te doen is door de stekker uit het stopcontact te halen.
 - Dit is een klasse A-product. In een huiselijke omgeving kan dit product radiostoring veroorzaken, in welk geval de gebruiker mogelijk passende maatregelen moet nemen.
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  Gevaar voor elektrische schokken. Deze apparatuur mag alleen worden onderhouden door opgeleid personeel
 
 Fabrikant: Mikrotikls SIA, Unijas iela 2, Riga, Letland, LV1039.
@@ -952,7 +952,7 @@ Niniejszy Krótki przewodnik obejmuje model: CCR2004-1G-2XS-PCIe.
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)*
 *Urządzenia MikroTik są przeznaczone do użytku profesjonalnego. Jeśli nie masz kwalifikacji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-39-6.badge-9.png)
+![](./img/qr/pl.badge.png)
 
 **Pierwsze kroki:**
 
@@ -977,7 +977,7 @@ Niniejszy Krótki przewodnik obejmuje model: CCR2004-1G-2XS-PCIe.
 - W przypadku awarii urządzenia należy odłączyć je od zasilania. Najszybszym sposobem na to jest wyjęcie wtyczki z gniazdka.
 - To jest produkt klasy A. W środowisku domowym ten produkt może powodować zakłócenia radiowe, w którym to przypadku użytkownik może być zobowiązany do podjęcia odpowiednich środków.
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  Zagrożenie porażeniem prądem elektrycznym. Sprzęt ten może być serwisowany wyłącznie przez przeszkolony personel
 
 Producent: Mikrotikls SIA, Unijas iela 2, Riga, Łotwa, LV1039.
@@ -998,7 +998,7 @@ Este Guia Rápido cobre o modelo: CCR2004-1G-2XS-PCIe.
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)*
 *Os dispositivos MikroTik são para uso profissional. Se você não possui qualificações, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-40-42.badge-9.png)
+![](./img/qr/pt.badge.png)
 
 **Primeiros passos:**
 
@@ -1023,7 +1023,7 @@ Este Guia Rápido cobre o modelo: CCR2004-1G-2XS-PCIe.
 - No caso de falha do dispositivo, desconecte-o da energia. A maneira mais rápida de fazer isso é desconectando o plugue de alimentação da tomada.
 - Este é um produto de Classe A. Em um ambiente doméstico, este produto pode causar interferência de rádio, caso em que o usuário pode ser obrigado a tomar as medidas adequadas.
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  Perigo de choque elétrico. Este equipamento deve ser reparado apenas por pessoal treinado
 
 Fabricante: Mikrotikls SIA, Unijas iela 2, Riga, Letônia, LV1039.
@@ -1044,7 +1044,7 @@ Acest Ghid rapid acoperă modelul: CCR2004-1G-2XS-PCIe.
 *Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro)*
 *Dispozitivele MikroTik sunt destinate utilizării profesionale. Dacă nu aveți calificări, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-42-33.badge-9.png)
+![](./img/qr/ro.badge.png)
 
 **Primii pasi:**
 
@@ -1069,7 +1069,7 @@ Acest Ghid rapid acoperă modelul: CCR2004-1G-2XS-PCIe.
 - În caz de defecțiune a dispozitivului, vă rugăm să îl deconectați de la alimentare. Cea mai rapidă modalitate de a face acest lucru este deconectând ștecherul de la priză.
 - Acesta este un produs de clasa A. Într-un mediu casnic, acest produs ar putea provoca interferențe radio, caz în care utilizatorul ar putea fi obligat să ia măsuri adecvate.
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  Pericol de electrocutare. Acest echipament va fi deservit doar de personal instruit
 
 Producător: Mikrotikls SIA, Unijas iela 2, Riga, Letonia, LV1039.
@@ -1090,7 +1090,7 @@ Táto Stručná príručka sa týka modelu: CCR2004-1G-2XS-PCIe.
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk)*
 *Zariadenia MikroTik sú určené pre profesionálne použitie. Ak nemáte kvalifikáciu, obráťte sa na konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-44-55.badge-9.png)
+![](./img/qr/sk.badge.png)
 
 **Prvé kroky:**
 
@@ -1115,7 +1115,7 @@ Táto Stručná príručka sa týka modelu: CCR2004-1G-2XS-PCIe.
 - V prípade poruchy zariadenia ho odpojte od napájania. Najrýchlejší spôsob, ako to urobiť, je vytiahnuť sieťovú zástrčku zo zásuvky.
 - Toto je výrobok triedy A. V domácom prostredí môže tento výrobok spôsobovať rádiové rušenie. V takom prípade môže byť od používateľa vyžadované prijatie primeraných opatrení.
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  Nebezpečenstvo úrazu elektrickým prúdom. Servis tohto zariadenia smie vykonávať iba vyškolený personál
 
 Výrobca: Mikrotikls SIA, Unijas iela 2, Riga, Lotyšsko, LV1039.
@@ -1136,7 +1136,7 @@ Ta hitri vodnik zajema model: CCR2004-1G-2XS-PCIe.
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)*
 *Naprave MikroTik so namenjene profesionalni uporabi. Če nimate kvalifikacij, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-46-47.badge-9.png)
+![](./img/qr/sl.badge.png)
 
 **Prvi koraki:**
 
@@ -1161,7 +1161,7 @@ Ta hitri vodnik zajema model: CCR2004-1G-2XS-PCIe.
 - V primeru okvare naprave odklopite napajanje. Najhitreje to storite tako, da izvlečete vtič iz vtičnice.
 - To je izdelek razreda A. V domačem okolju lahko ta izdelek povzroči radijske motnje, v tem primeru bo uporabnik morda moral sprejeti ustrezne ukrepe.
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  Nevarnost električnega udara To opremo lahko servisira samo usposobljeno osebje
 
 Proizvajalec: Mikrotikls SIA, Unijas iela 2, Riga, Latvija, LV1039.
@@ -1182,7 +1182,7 @@ Detta dokument täcker modellen: CCR2004-1G-2XS-PCIe.
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)*
 *MikroTik-enheter är för professionellt bruk. Om du inte har behörighet, sök en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-47-44.badge-9.png)
+![](./img/qr/sv.badge.png)
 
 **Första stegen:**
 
@@ -1207,7 +1207,7 @@ Detta dokument täcker modellen: CCR2004-1G-2XS-PCIe.
 - Vid enhetsfel, koppla bort den från strömmen. Det snabbaste sättet att göra det är att dra ut kontakten ur vägguttaget.
 - Detta är en klass A -produkt. I hemmet kan denna produkt orsaka radiostörningar, i vilket fall användaren kan behöva vidta lämpliga åtgärder.
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  Risk för elektrisk chock. Denna utrustning ska endast utföras av utbildad personal
 
 Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
@@ -1228,7 +1228,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)*
 *MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-49-44.badge-9.png)
+![](./img/qr/prc.badge.png)
 
 **第一步：**
 
@@ -1253,7 +1253,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 - 如果设备出现故障，请断开电源。最快的方法是从电源插座上拔下电源插头。
 - 这是A类产品。在家庭环境中，本产品可能会造成无线电干扰，在这种情况下，用户可能需要采取足够的措施
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  触电危险。 本设备只能由经过培训的人员进行维修
 
 制造商：Mikrotikls SIA，拉脱维亚Unijas iela 2, Riga，LV1039。
@@ -1274,7 +1274,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)*
 *Устройства MikroTik предназначены для профессионального использования. Если у вас нет квалификации, пожалуйста, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-51-14.badge-8.png)
+![](./img/qr/ru.badge.png)
 
 **Первые шаги:**
 
@@ -1342,7 +1342,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 
 - Во избежание загрязнения окружающей среды необходимо отделить устройство от бытовых отходов и утилизировать его безопасным способом, например в специально отведенных местах. Ознакомьтесь с процедурами надлежащей транспортировки оборудования к специальным местам утилизации в вашем регионе.
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  Опасность поражения электрическим током. Это оборудование должно обслуживаться только обученным персоналом.
 
 Информация о дате изготовления устройства указана в конце серийного номера на его наклейке через дробь. Первая цифра означает номер года (последняя цифра года), две последующие означают номер недели.
@@ -1353,7 +1353,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](./img/image2020-1-24_7-55-5.badge-9.png)
+![](./img/eac-mark.badge.png)
 
 ## UA - Українська. Короткий посібник
 
@@ -1371,7 +1371,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *Посібник з налаштування програмного забезпечення вашою мовою з додатковою інформацією можна знайти за посиланням [https://mt.lv/help-ua](https://mt.lv/help-ua)*
 *Якщо вам потрібна допомога з налаштуванням, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image-2022-12-9_12-48-16.badge-4.png)
+![](./img/qr/ua.badge.png)
 
 **Перші кроки:**
 
@@ -1396,14 +1396,14 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 - У разі несправності пристрою відключіть його від електроживлення. Найшвидший спосіб це зробити — від’єднати адаптер електроживлення від розетки. Розетка має бути встановлена ​​поблизу обладнання та бути легко доступною.
 - Це продукт класу А. У побутових умовах цей виріб може викликати радіоперешкоди, і в цьому випадку від користувача може знадобитися вжити відповідних заходів.
 
-![](./img/image2020-2-5_14-43-45.badge-3.png)
+![](./img/electric-shock.badge.png)
  Небезпека ураження електричним струмом Це обладнання має обслуговуватися тільки навченим персоналом
 
 Виробник: Mikrotikls SIA, Unijas iela 2, Рига, Латвія, LV1039.
 
 ## Federal Communication Commission Interference Statement
 
-![](./img/fcc_logo_ez.badge-8.jpg)
+![](./img/fcc-logo-ez.badge.jpg)
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
@@ -1429,6 +1429,6 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 ## UKCA marking
 
-![](./img/ukca_black_fill.badge-8.gif)
+![](./img/ukca-mark.badge.png)
 
 \#75544

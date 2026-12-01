@@ -2,7 +2,7 @@
 
 > It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements....
 
-![](./img/mt_logo_arrow_v2-02-106.png)
+![](./img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -21,7 +21,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
 *MikroTik devices are for professional use. If you do not have qualifications please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-1-31_12-4-32.badge-121.png)
+![](./img/qr/en.badge.png)
 
 **First steps:**
 
@@ -71,7 +71,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [https://mt.lv/help-bg](https://mt.lv/help-bg)*
 *Устройствата MikroTik са за професионална употреба. Ако нямате квалификация, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-15-57.badge-114.png)
+![](./img/qr/bg.badge.png)
 
 **Първи стъпки:**
 
@@ -123,7 +123,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)*
 *Zařízení MikroTik jsou určena pro profesionální použití. Pokud nemáte kvalifikaci, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-16-42.badge-115.png)
+![](./img/qr/cs.badge.png)
 
 **První kroky:**
 
@@ -173,7 +173,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)*
 *MikroTik-enheder er til professionel brug. Hvis du ikke har kvalifikationer, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-13-55.badge-115.png)
+![](./img/qr/da.badge.png)
 
 **Første trin:**
 
@@ -223,7 +223,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de)*
 *MikroTik-Geräte sind für den professionellen Einsatz bestimmt. Wenn Sie keine Qualifikationen haben, suchen Sie bitte einen Berater [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-20-45.badge-115.png)
+![](./img/qr/de.badge.png)
 
 **Erste Schritte:**
 
@@ -274,7 +274,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)*
 *Οι συσκευές MikroTik προορίζονται για επαγγελματική χρήση. Εάν δεν έχετε τα προσόντα παρακαλώ ζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-25-41.badge-115.png)
+![](./img/qr/el.badge.png)
 
 **Πρώτα βήματα:**
 
@@ -324,7 +324,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)*
 *Los dispositivos MikroTik son para uso profesional. Si no tiene calificaciones, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-27-25.badge-117.png)
+![](./img/qr/es.badge.png)
 
 **Primeros pasos:**
 
@@ -394,7 +394,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)*
 *MikroTik seadmed on mõeldud professionaalseks kasutamiseks. Kui teil pole kvalifikatsiooni, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-31-19.badge-115.png)
+![](./img/qr/et.badge.png)
 
 **Esimesed sammud:**
 
@@ -445,7 +445,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)*
 *MikroTik-laitteet on tarkoitettu ammattikäyttöön. Jos sinulla ei ole pätevyyttä, ota yhteys konsulttiin [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-33-3.badge-115.png)
+![](./img/qr/fi.badge.png)
 
 **Ensiaskeleet:**
 
@@ -495,7 +495,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)*
 *Les appareils MikroTik sont destinés à un usage professionnel. Si vous n'avez pas de qualifications, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-35-53.badge-115.png)
+![](./img/qr/fr.badge.png)
 
 **Premiers pas:**
 
@@ -546,7 +546,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)*
 *MikroTik uređaji su za profesionalnu upotrebu. Ako nemate kvalifikacije, potražite savjetnika [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-37-28.badge-115.png)
+![](./img/qr/hr.badge.png)
 
 **Prvi koraci:**
 
@@ -597,7 +597,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)*
 *A MikroTik eszközök professzionális használatra készültek. Ha nem rendelkezik képesítéssel, kérjen tanácsadót [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-0-20.badge-114.png)
+![](./img/qr/hu.badge.png)
 
 **Első lépések:**
 
@@ -647,7 +647,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)*
 *I dispositivi MikroTik sono per uso professionale. Se non si dispone di qualifiche, consultare un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-11-13.badge-115.png)
+![](./img/qr/it.badge.png)
 
 **Primi passi:**
 
@@ -698,7 +698,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is)*
 *MikroTik tæki eru til atvinnu notkunar. Ef þú ert ekki með hæfi vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-12-32.badge-115.png)
+![](./img/qr/is.badge.png)
 
 **Fyrstu skrefin:**
 
@@ -748,7 +748,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)*
 *MikroTik-enheter er til profesjonell bruk. Hvis du ikke har kvalifikasjoner, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-13-45.badge-115.png)
+![](./img/qr/no.badge.png)
 
 **Første steg:**
 
@@ -799,7 +799,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)*
 *„MikroTik“ prietaisai yra skirti profesionaliam naudojimui. Jei neturite kvalifikacijos, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-15-30.badge-114.png)
+![](./img/qr/lt.badge.png)
 
 **Pirmieji žingsniai:**
 
@@ -850,7 +850,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *Konfigurācijas rokasgrāmata programmatūrai ar papildus informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv)*
 *MikroTik ierīces ir paredzētas profesionālai lietošanai. Ja jums nav kvalifikācijas, lūdzu, meklējiet konsultanta palīdzību [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-18-11.badge-115.png)
+![](./img/qr/lv.badge.png)
 
 **Pirmie soļi:**
 
@@ -901,7 +901,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)*
 *L-apparat MikroTik huwa għal użu professjonali. Jekk m'għandekx kwalifiki jekk jogħġbok fittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-20-59.badge-115.png)
+![](./img/qr/mt.badge.png)
 
 **L-ewwel passi:**
 
@@ -951,7 +951,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl)*
 *MikroTik-apparaten zijn voor professioneel gebruik. Als u geen kwalificaties hebt, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-22-25.badge-115.png)
+![](./img/qr/nl.badge.png)
 
 **Eerste stappen:**
 
@@ -1002,7 +1002,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)*
 *Urządzenia MikroTik są przeznaczone do użytku profesjonalnego. Jeśli nie masz kwalifikacji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-39-6.badge-115.png)
+![](./img/qr/pl.badge.png)
 
 **Pierwsze kroki:**
 
@@ -1053,7 +1053,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)*
 *Os dispositivos MikroTik são para uso profissional. Se você não possui qualificações, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-40-42.badge-115.png)
+![](./img/qr/pt.badge.png)
 
 **Primeiros passos:**
 
@@ -1104,7 +1104,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro)*
 *Dispozitivele MikroTik sunt destinate utilizării profesionale. Dacă nu aveți calificări, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-42-33.badge-112.png)
+![](./img/qr/ro.badge.png)
 
 **Primii pasi:**
 
@@ -1155,7 +1155,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk)*
 *Zariadenia MikroTik sú určené pre profesionálne použitie. Ak nemáte kvalifikáciu, obráťte sa na konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-44-55.badge-115.png)
+![](./img/qr/sk.badge.png)
 
 **Prvé kroky:**
 
@@ -1206,7 +1206,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)*
 *Naprave MikroTik so namenjene profesionalni uporabi. Če nimate kvalifikacij, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-46-47.badge-115.png)
+![](./img/qr/sl.badge.png)
 
 **Prvi koraki:**
 
@@ -1256,7 +1256,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)*
 *MikroTik-enheter är för professionellt bruk. Om du inte har behörighet, sök en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-47-44.badge-115.png)
+![](./img/qr/sv.badge.png)
 
 **Första stegen:**
 
@@ -1307,7 +1307,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)*
 *MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-49-44.badge-116.png)
+![](./img/qr/prc.badge.png)
 
 **第一步：**
 
@@ -1357,7 +1357,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)*
 *Устройства MikroTik предназначены для профессионального использования. Если у вас нет квалификации, пожалуйста, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-51-14.badge-114.png)
+![](./img/qr/ru.badge.png)
 
 **Первые шаги:**
 
@@ -1440,7 +1440,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 
 Информация о дате изготовления устройства указана в конце серийного номера на его наклейке через дробь. Первая цифра означает номер года (последняя цифра года), две последующие означают номер недели.
 
-![](./img/image2020-1-24_7-55-5.badge-119.png)
+![](./img/eac-mark.badge.png)
 
 Изготовитель: SIA Mikrotikls, Aizkraukles iela 23, Riga, LV-1006, Латвия, support@mikrotik.com. Сделано в Китае, Латвии или Литве. **Cм. на упаковке.**
 
@@ -1465,7 +1465,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 *Посібник з налаштування програмного забезпечення на вашій мові з додатковою інформацією можна знайти за посиланням [https://mt.lv/help](https://mt.lv/help)*
 *Пристрої MikroTik призначені для професійного використання. Якщо у вас немає кваліфікації, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/ukraina.badge-11.png)
+![](./img/qr/ua.badge.png)
 
 **Перші кроки:**
 
@@ -1496,7 +1496,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 - Розетка має бути встановлена ​​поблизу обладнання та бути легко доступною.
 
 **Вплив радіочастотного випромінювання:** Це обладнання MikroTik відповідає нормам радіаційного опромінення FCC, IC та Європейського Союзу, встановленим для неконтрольованого середовища. Цей пристрій MikroTik слід встановлювати та експлуатувати не ближче 45 сантиметрів від вашого тіла, професіонала чи широкого загалу.
-![](./img/ua.badge-37.jpg)
+![](./img/ua-conformity-mark.badge.jpg)
 
 Виробник: Mikrotikls SIA, Unijas iela 2, Рига, Латвія, LV1039.
 
@@ -1515,7 +1515,7 @@ This "wAP R ac" series Quick Guide covers models: RBwAPGR-5HacD2HnD (wAP R ac), 
 | RBwAPGR-5HacD2HnD-US&R11e-4G | TV7WAPGR5AC2D | TV7R11E4G |
 | RBwAPGR-5HacD2HnD-US&R11e-LTE6 | TV7WAPGR5AC2D | TV7R11ELTE6 |
 
-![](./img/fcc_logo_ez.badge-104.jpg)
+![](./img/fcc-logo-ez.badge.jpg)
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one or more of the following measures:
@@ -1555,7 +1555,7 @@ Les dispositifs fonctionnant dans la bande de 5 150 à 5 250 MHz sont réservés
 
 ## UKCA marking
 
-![](./img/ukca_black_fill.badge-114.gif)
+![](./img/ukca-mark.badge.png)
 
 ## CE Declaration of Conformity
 
@@ -1611,7 +1611,7 @@ This MikroTik device meets Maximum WLAN and LTE transmit power limits per ETSI r
 
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.
 
-![](./img/picto-24.png)
+![](./img/picto.png)
 :::
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:

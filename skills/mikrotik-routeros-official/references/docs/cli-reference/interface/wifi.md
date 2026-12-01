@@ -18,8 +18,6 @@
 </ArgTable>
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
-<ArgTableRow arg="test.sigmadut-params" typ="string" unset="1" syscap="ww2-sigmadut"></ArgTableRow>
-<ArgTableRow arg="test.sigmadut-extra-params" typ="string" unset="1" syscap="ww2-sigmadut"></ArgTableRow>
 <ArgTableRow arg="configuration" typ="enum" unset="1"></ArgTableRow>
 <ArgTableRow arg="security" typ="enum" unset="1"></ArgTableRow>
 <ArgTableRow arg="interworking" typ="enum" unset="1"></ArgTableRow>

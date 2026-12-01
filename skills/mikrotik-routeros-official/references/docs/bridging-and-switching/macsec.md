@@ -9,7 +9,7 @@ Media Access Control Security (MACsec), defined by IEEE 802.1AE, protects Ethern
 RouterOS can run MACsec in software without special hardware. Hardware offload is available only on selected ports and modules; the `H` flag indicates that offload is active.
 
 :::warning
-RouterOS requires manually configured Connectivity Association Keys (CAKs) and Connectivity Association Names (CKNs). It does not provision or rotate these values automatically through dot1x. The software, CPSS and Alaska MACsec paths do not provide replay protection.
+RouterOS requires manually configured Connectivity Association Keys (CAKs) and Connectivity Association Names (CKNs). It does not provision or rotate these values automatically through dot1x. Replay protection is not available with software MACsec or with MACsec hardware offload.
 :::
 
 ## Secure a direct link

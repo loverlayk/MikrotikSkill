@@ -2,9 +2,9 @@
 
 > It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements....
 
-![](./img/mt_logo_arrow_v2-02-76.png)
+![](./img/mt_logo_arrow.png)
 
-![](./img/bluetooth_cm_black.badge-2.png)
+![](./img/bluetooth-cm-black.badge.png)
 
 ## EN - English - Quick Guide
 
@@ -24,7 +24,7 @@ This series Quick Guide covers models: RB924iR-2nD-BT5&BG77&R11e-LR9 (KNOT LR9 k
 *If you need help with configuration, please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *This Wireless product is featuring Bluetooth® technology.*
 
-![](./img/image2020-1-31_12-4-32.badge-84.png)
+![](./img/qr/en.badge.png)
 
 **First steps:**
 
@@ -74,7 +74,7 @@ Manufacturer: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvia, LV1039.
 *Ако имате нужда от помощ при конфигурирането, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Този безжичен продукт се отличава с технологията Bluetooth®.*
 
-![](./img/image2020-1-31_12-4-32.badge-84.png)
+![](./img/qr/bg.badge.png)
 
 **Първи стъпки:**
 
@@ -124,7 +124,7 @@ Tato série Stručný průvodce zahrnuje modely: RB924iR-2nD-BT5&BG77&R11e-LR9 (
 *Pokud potřebujete pomoc s konfigurací, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Tento bezdrátový produkt je vybaven technologií Bluetooth®.*
 
-![](./img/image2020-1-31_12-4-32.badge-84.png)
+![](./img/qr/cs.badge.png)
 
 **První kroky:**
 
@@ -174,7 +174,7 @@ Denne serie hurtigvejledninger dækker modeller: RB924iR-2nD-BT5&BG77&R11e-LR9 (
 *Hvis du har brug for hjælp til konfiguration, skal du søge en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Dette trådløse produkt er udstyret med Bluetooth®-teknologi.*
 
-![](./img/image2020-1-31_12-4-32.badge-84.png)
+![](./img/qr/da.badge.png)
 
 **Første trin:**
 
@@ -224,7 +224,7 @@ Diese Kurzanleitungsserie behandelt Modelle: RB924iR-2nD-BT5&BG77&R11e-LR9 (KNOT
 *Wenn Sie Hilfe bei der Konfiguration benötigen, wenden Sie sich an einen Berater unter [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Dieses drahtlose Produkt verfügt über Bluetooth®-Technologie.*
 
-![](./img/image2020-1-31_12-4-32.badge-84.png)
+![](./img/qr/de.badge.png)
 
 **Erste Schritte:**
 
@@ -274,7 +274,7 @@ Hersteller: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 *Εάν χρειάζεστε βοήθεια σχετικά με τη διαμόρφωση, αναζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Αυτό το ασύρματο προϊόν διαθέτει τεχνολογία Bluetooth®.*
 
-![](./img/image2020-1-31_12-4-32.badge-84.png)
+![](./img/qr/el.badge.png)
 
 **Πρώτα βήματα:**
 
@@ -324,7 +324,7 @@ Esta serie de guías rápidas cubre los modelos: RB924iR-2nD-BT5&BG77&R11e-LR9 (
 *Si necesita ayuda con la configuración, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Este producto inalámbrico cuenta con tecnología Bluetooth®.*
 
-![](./img/image2020-1-31_12-4-32.badge-84.png)
+![](./img/qr/es.badge.png)
 
 **Primeros pasos:**
 
@@ -392,7 +392,7 @@ Selle seeria lühijuhend hõlmab mudeleid: RB924iR-2nD-BT5&BG77&R11e-LR9 (KNOT L
 *Kui vajate seadistamisel abi, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Sellel traadita tootel on Bluetooth®-tehnoloogia.*
 
-![](./img/image2020-1-31_12-4-32.badge-84.png)
+![](./img/qr/et.badge.png)
 
 **Esimesed sammud:**
 
@@ -442,7 +442,7 @@ Tämän sarjan pikaopas kattaa mallit: RB924iR-2nD-BT5&BG77&R11e-LR9 (KNOT LR9 k
 *Jos tarvitset apua määrityksissä, ota yhteyttä konsulttiin [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Tämä langaton tuote sisältää Bluetooth®-tekniikan.*
 
-![](./img/image2020-1-31_12-4-32.badge-84.png)
+![](./img/qr/fi.badge.png)
 
 **Ensiaskeleet:**
 
@@ -492,7 +492,7 @@ Cette série de guides rapides couvre les modèles : RB924iR-2nD-BT5&BG77&R11e-L
 *Si vous avez besoin d'aide pour la configuration, veuillez chercher un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Ce produit sans fil est doté de la technologie Bluetooth®.*
 
-![](./img/image2020-1-31_12-4-32.badge-84.png)
+![](./img/qr/fr.badge.png)
 
 **Premiers pas:**
 
@@ -542,7 +542,7 @@ Ova serija kratkih vodiča pokriva modele: RB924iR-2nD-BT5&BG77&R11e-LR9 (KNOT L
 *Ako trebate pomoć oko konfiguracije, potražite savjetnika [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Ovaj bežični proizvod sadrži Bluetooth® tehnologiju.*
 
-![](./img/image2020-1-31_12-4-32.badge-84.png)
+![](./img/qr/hr.badge.png)
 
 **Prvi koraci:**
 
@@ -592,7 +592,7 @@ Ez a sorozat Gyors útmutató a következő modellekre terjed ki: RB924iR-2nD-BT
 *Ha segítségre van szüksége a konfiguráláshoz, kérjen tanácsadót: [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Ez a vezeték nélküli termék Bluetooth® technológiát tartalmaz.*
 
-![](./img/image2020-1-31_12-4-32.badge-84.png)
+![](./img/qr/hu.badge.png)
 
 **Első lépések:**
 
@@ -642,7 +642,7 @@ Questa serie di guide rapide copre i modelli: RB924iR-2nD-BT5&BG77&R11e-LR9 (KNO
 *Se hai bisogno di aiuto con la configurazione, cerca un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Questo prodotto wireless è dotato della tecnologia Bluetooth®.*
 
-![](./img/image2020-1-31_12-4-32.badge-84.png)
+![](./img/qr/it.badge.png)
 
 **Primi passi:**
 
@@ -692,7 +692,7 @@ Produttore: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettonia, LV1039.
 *Ef þú þarft hjálp við stillingar skaltu leita til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Þessi þráðlausa vara er með Bluetooth® tækni.*
 
-![](./img/image2020-1-31_12-4-32.badge-84.png)
+![](./img/qr/is.badge.png)
 
 **Fyrstu skrefin:**
 
@@ -742,7 +742,7 @@ Denne hurtigveiledningsserien dekker modellene: RB924iR-2nD-BT5&BG77&R11e-LR9 (K
 *Hvis du trenger hjelp med konfigurering, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Dette trådløse produktet har Bluetooth®-teknologi.*
 
-![](./img/image2020-1-31_12-4-32.badge-84.png)
+![](./img/qr/no.badge.png)
 
 **Første steg:**
 
@@ -792,7 +792,7 @@ Galutiniai vartotojai privalo laikytis vietos įstatymų, įskaitant veikimą te
 *Jei jums reikia pagalbos dėl konfigūracijos, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Šis belaidis produktas turi „Bluetooth®“ technologiją.*
 
-![](./img/image2020-1-31_12-4-32.badge-84.png)
+![](./img/qr/lt.badge.png)
 
 **Pirmieji žingsniai:**
 
@@ -842,7 +842,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 *Ja, jums nepieciešama palīdzība ar ierīces konfigurēšanu, lūdzu, konsultējieties ar konsultantiem, kontaktinformācija atrodama vietnē [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Šis bezvadu produkts ir aprīkots ar Bluetooth® tehnoloģiju.*
 
-![](./img/image2020-1-31_12-4-32.badge-84.png)
+![](./img/qr/lv.badge.png)
 
 **Pirmie soļi:**
 
@@ -892,7 +892,7 @@ Din is-serje ta' Gwidi Quick tkopri mudelli: RB924iR-2nD-BT5&BG77&R11e-LR9 (KNOT
 *Jekk għandek bżonn għajnuna bil-konfigurazzjoni, jekk jogħġbok fittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Dan il-prodott Wireless għandu teknoloġija Bluetooth®.*
 
-![](./img/image2020-1-31_12-4-32.badge-84.png)
+![](./img/qr/mt.badge.png)
 
 **L-ewwel passi:**
 
@@ -942,7 +942,7 @@ Deze serie snelgidsen behandelt modellen: RB924iR-2nD-BT5&BG77&R11e-LR9 (KNOT LR
 *Als u hulp nodig heeft bij de configuratie, zoek dan een consulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Dit draadloze product is voorzien van Bluetooth®-technologie.*
 
-![](./img/image2020-1-31_12-4-32.badge-84.png)
+![](./img/qr/nl.badge.png)
 
 **Eerste stappen:**
 
@@ -992,7 +992,7 @@ Krótki przewodnik po tej serii obejmuje modele: RB924iR-2nD-BT5&BG77&R11e-LR9 (
 *Jeśli potrzebujesz pomocy przy konfiguracji, skontaktuj się z konsultantem [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Ten produkt bezprzewodowy obsługuje technologię Bluetooth®.*
 
-![](./img/image2020-1-31_12-4-32.badge-84.png)
+![](./img/qr/pl.badge.png)
 
 **Pierwsze kroki:**
 
@@ -1042,7 +1042,7 @@ O Guia rápido desta série cobre os modelos: RB924iR-2nD-BT5&BG77&R11e-LR9 (KNO
 *Se precisar de ajuda com a configuração, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Este produto sem fio possui tecnologia Bluetooth®.*
 
-![](./img/image2020-1-31_12-4-32.badge-84.png)
+![](./img/qr/pt.badge.png)
 
 **Primeiros passos:**
 
@@ -1092,7 +1092,7 @@ Această serie de ghiduri rapide acoperă modelele: RB924iR-2nD-BT5&BG77&R11e-LR
 *Dacă aveți nevoie de ajutor pentru configurare, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Acest produs wireless oferă tehnologie Bluetooth®.*
 
-![](./img/image2020-1-31_12-4-32.badge-84.png)
+![](./img/qr/ro.badge.png)
 
 **Primii pasi:**
 
@@ -1142,7 +1142,7 @@ Táto séria Stručný sprievodca sa týka modelov: RB924iR-2nD-BT5&BG77&R11e-LR
 *Ak potrebujete pomoc s konfiguráciou, vyhľadajte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Tento bezdrôtový výrobok je vybavený technológiou Bluetooth®.*
 
-![](./img/image2020-1-31_12-4-32.badge-84.png)
+![](./img/qr/sk.badge.png)
 
 **Prvé kroky:**
 
@@ -1192,7 +1192,7 @@ Ta serija hitrih navodil zajema modele: RB924iR-2nD-BT5&BG77&R11e-LR9 (KNOT LR9 
 *Če potrebujete pomoč pri konfiguraciji, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Ta brezžični izdelek ima tehnologijo Bluetooth®.*
 
-![](./img/image2020-1-31_12-4-32.badge-84.png)
+![](./img/qr/sl.badge.png)
 
 **Prvi koraki:**
 
@@ -1242,7 +1242,7 @@ Den här snabbguideserien täcker modellerna: RB924iR-2nD-BT5&BG77&R11e-LR9 (KNO
 *Om du behöver hjälp med konfigurationen, vänligen sök en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Denna trådlösa produkt har Bluetooth®-teknik.*
 
-![](./img/image2020-1-31_12-4-32.badge-84.png)
+![](./img/qr/sv.badge.png)
 
 **Första stegen:**
 
@@ -1292,7 +1292,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 *如果您需要配置方面的帮助，请寻求顾问 [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *此无线产品具有Bluetooth®技术。*
 
-![](./img/image2020-1-31_12-4-32.badge-84.png)
+![](./img/qr/prc.badge.png)
 
 **第一步：**
 
@@ -1331,7 +1331,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 | --- | --- | --- |
 | RB924iR-2nD-BT5&BG77&R11e-LR9 | TV7924BT5LR9 | XMR201912BG77 |
 
-![](./img/fcc_logo_ez.badge-73.jpg)
+![](./img/fcc-logo-ez.badge.jpg)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 

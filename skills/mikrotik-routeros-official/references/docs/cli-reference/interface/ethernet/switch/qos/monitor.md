@@ -39,21 +39,21 @@ Monitors hardware QoS resources.
 ```
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
-<ArgTableRow arg="total-packet-cap" typ="num" syscap="!prestera-cpss">Total packet capacity. The maximum number of hardware packet descriptors that the device can store in all queues.</ArgTableRow>
-<ArgTableRow arg="total-packet-use" typ="num" syscap="!prestera-cpss">Total packet usage. The current number of packet descriptors residing in the hardware memory.</ArgTableRow>
+<ArgTableRow arg="total-packet-cap" typ="num" syscap="!switch-marvell">Total packet capacity. The maximum number of hardware packet descriptors that the device can store in all queues.</ArgTableRow>
+<ArgTableRow arg="total-packet-use" typ="num" syscap="!switch-marvell">Total packet usage. The current number of packet descriptors residing in the hardware memory.</ArgTableRow>
 <ArgTableRow arg="total-byte-cap" typ="num">Total tx memory capacity.</ArgTableRow>
 <ArgTableRow arg="total-byte-use" typ="num">Total tx memory usage. The current number of bytes occupied by the packets in all tx queues.</ArgTableRow>
-<ArgTableRow arg="multicast-packet-cap" typ="num" syscap="!prestera-cpss">Multicast packet capacity. The maximum number of hardware packet descriptors that can be used by multicast/broadcast traffic. Depends on the `multicast-buffers` setting.</ArgTableRow>
-<ArgTableRow arg="multicast-packet-use" typ="num" syscap="!prestera-cpss">Multicast packet usage. The hardware makes a copy of the packet descriptor for each multicast destination.</ArgTableRow>
+<ArgTableRow arg="multicast-packet-cap" typ="num" syscap="!switch-marvell">Multicast packet capacity. The maximum number of hardware packet descriptors that can be used by multicast/broadcast traffic. Depends on the `multicast-buffers` setting.</ArgTableRow>
+<ArgTableRow arg="multicast-packet-use" typ="num" syscap="!switch-marvell">Multicast packet usage. The hardware makes a copy of the packet descriptor for each multicast destination.</ArgTableRow>
 <ArgTableRow arg="multicast-packet-drop" typ="num">Multicast packets dropped by the switch due to hitting a multicast cap</ArgTableRow>
 <ArgTableRow arg="multicast-byte-cap" typ="num" syscap="!prestera-ac3">Multicast byte capacity.</ArgTableRow>
 <ArgTableRow arg="multicast-byte-use" typ="num" syscap="prestera-bc2">Multicast byte usage.</ArgTableRow>
-<ArgTableRow arg="mirror-ingress-packet-cap" typ="num" syscap="!prestera-cpss">Ingress mirror packet capacity. The maximum number of hardware packet descriptors that can be used by ingress mirrored traffic. Depends on the `mirror-buffers` setting.</ArgTableRow>
-<ArgTableRow arg="mirror-ingress-packet-use" typ="num" syscap="!prestera-cpss">Ingress mirror packet usage.</ArgTableRow>
+<ArgTableRow arg="mirror-ingress-packet-cap" typ="num" syscap="!switch-marvell">Ingress mirror packet capacity. The maximum number of hardware packet descriptors that can be used by ingress mirrored traffic. Depends on the `mirror-buffers` setting.</ArgTableRow>
+<ArgTableRow arg="mirror-ingress-packet-use" typ="num" syscap="!switch-marvell">Ingress mirror packet usage.</ArgTableRow>
 <ArgTableRow arg="mirror-ingress-byte-cap" typ="num" syscap="prestera-bc2">Ingress mirror byte capacity. Depends on the `mirror-buffers` setting.</ArgTableRow>
 <ArgTableRow arg="mirror-ingress-byte-use" typ="num" syscap="prestera-bc2">Ingress mirror byte usage.</ArgTableRow>
-<ArgTableRow arg="mirror-egress-packet-cap" typ="num" syscap="!prestera-cpss">Egress mirror packet capacity. The maximum number of hardware packet descriptors that can be used by egress mirrored traffic. Depends on the `mirror-buffers` setting.</ArgTableRow>
-<ArgTableRow arg="mirror-egress-packet-use" typ="num" syscap="!prestera-cpss">Egress mirror packet usage.</ArgTableRow>
+<ArgTableRow arg="mirror-egress-packet-cap" typ="num" syscap="!switch-marvell">Egress mirror packet capacity. The maximum number of hardware packet descriptors that can be used by egress mirrored traffic. Depends on the `mirror-buffers` setting.</ArgTableRow>
+<ArgTableRow arg="mirror-egress-packet-use" typ="num" syscap="!switch-marvell">Egress mirror packet usage.</ArgTableRow>
 <ArgTableRow arg="mirror-egress-byte-cap" typ="num" syscap="prestera-bc2">Egress mirror byte capacity. Depends on the `mirror-buffers` setting.</ArgTableRow>
 <ArgTableRow arg="mirror-egress-byte-use" typ="num" syscap="prestera-bc2">Egress mirror byte usage.</ArgTableRow>
 <ArgTableRow arg="shared-packet-cap" typ="num" syscap="prestera-ac3">Shared packet capacity. The maximum number of hardware packet descriptors that can be shared between ports and tx queues. Depends on the `shared-buffers` setting.</ArgTableRow>

@@ -2,7 +2,7 @@
 
 > It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements....
 
-![](./img/mt_logo_arrow_v2-02-97.png)
+![](./img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -21,7 +21,7 @@ This "RB912UAG-2HPnD" series Quick Guide covers models: RB912UAG-2HPnD.
 *Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
 *MikroTik devices are for professional use. If you do not have qualifications please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-1-31_12-4-32.badge-112.png)
+![](./img/qr/en.badge.png)
 
 Depending on the antenna used, you must set its gain. This is to ensure that EIRP meets the limit set by the local authorities. This is performed in the Quickset menu.
 
@@ -77,7 +77,7 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [https://mt.lv/help-bg](https://mt.lv/help-bg)*
 *Устройствата MikroTik са за професионална употреба. Ако нямате квалификация, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-15-57.badge-107.png)
+![](./img/qr/bg.badge.png)
 
 В зависимост от използваната антена, трябва да зададете нейното усилване. Това е за да се гарантира, че EIRP отговаря на ограничението, определено от местните власти. Това се извършва в менюто Quickset.
 
@@ -132,7 +132,7 @@ Tento Stručný průvodce „RB912UAG-2HPnD“ zahrnuje modely: RB912UAG-2HPnD.
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)*
 *Zařízení MikroTik jsou určena pro profesionální použití. Pokud nemáte kvalifikaci, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-16-42.badge-107.png)
+![](./img/qr/cs.badge.png)
 
 V závislosti na použité anténě musíte nastavit její zisk. Tím je zajištěno, že EIRP splňuje limit stanovený místními úřady. To se provádí v nabídce Quickset.
 
@@ -187,7 +187,7 @@ Denne "RB912UAG-2HPnD" serie hurtigvejledning dækker modeller: RB912UAG-2HPnD.
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)*
 *MikroTik-enheder er til professionel brug. Hvis du ikke har kvalifikationer, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-13-55.badge-107.png)
+![](./img/qr/da.badge.png)
 
 Afhængigt af den anvendte antenne skal du indstille dens forstærkning. Dette er for at sikre, at EIRP overholder den grænse, der er fastsat af de lokale myndigheder. Dette udføres i Quickset-menuen.
 
@@ -242,7 +242,7 @@ Diese "RB912UAG-2HPnD"-Serie Kurzanleitung behandelt Modelle: RB912UAG-2HPnD.
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de)*
 *MikroTik-Geräte sind für den professionellen Einsatz bestimmt. Wenn Sie keine Qualifikationen haben, suchen Sie bitte einen Berater [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-20-45.badge-107.png)
+![](./img/qr/de.badge.png)
 
 Abhängig von der verwendeten Antenne müssen Sie die Verstärkung einstellen. Dies soll sicherstellen, dass EIRP die von den lokalen Behörden festgelegten Grenzwerte einhält. Dies erfolgt im Quickset-Menü.
 
@@ -298,7 +298,7 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Οι συσκευές MikroTik προορίζονται για επαγγελματική χρήση. Εάν δεν έχετε τα προσόντα παρακαλώ ζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Ανάλογα με την κεραία που χρησιμοποιείται, πρέπει να ρυθμίσετε το κέρδος. Με τον τρόπο αυτό διασφαλίζεται ότι το EIRP πληροί το όριο που έχουν οριστεί από τις τοπικές αρχές. Αυτό εκτελείται στο μενού Quickset.*
 
-![](./img/image2020-2-4_17-25-41.badge-107.png)
+![](./img/qr/el.badge.png)
 
 **Πρώτα βήματα:**
 
@@ -351,7 +351,7 @@ Esta serie de guías rápidas "RB912UAG-2HPnD" cubre los modelos: RB912UAG-2HPnD
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)*
 *Los dispositivos MikroTik son para uso profesional. Si no tiene calificaciones, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-27-25.badge-109.png)
+![](./img/qr/es.badge.png)
 
 Dependiendo de la antena utilizada, debe establecer su ganancia. Esto es para garantizar que el PIRE cumpla con el límite establecido por las autoridades locales. Esto se realiza en el menú Quickset.
 
@@ -422,7 +422,7 @@ See "RB912UAG-2HPnD" seeria lühijuhend hõlmab mudeleid: RB912UAG-2HPnD.
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)*
 *MikroTik seadmed on mõeldud professionaalseks kasutamiseks. Kui teil pole kvalifikatsiooni, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-31-19.badge-107.png)
+![](./img/qr/et.badge.png)
 
 Sõltuvalt kasutatavast antennist peate määrama selle võimenduse. Selle eesmärk on tagada, et EIRP vastaks kohalike omavalitsuste seatud piirmääradele. Seda tehakse menüüs Quickset.
 
@@ -477,7 +477,7 @@ Tämä "RB912UAG-2HPnD" -sarjan pikaopas kattaa mallit: RB912UAG-2HPnD.
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)*
 *MikroTik-laitteet on tarkoitettu ammattikäyttöön. Jos sinulla ei ole pätevyyttä, ota yhteys konsulttiin [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-33-3.badge-107.png)
+![](./img/qr/fi.badge.png)
 
 Käytettävän antennin mukaan sinun on asetettava sen vahvistus. Tällä varmistetaan, että EIRP noudattaa paikallisten viranomaisten asettamia rajoituksia. Tämä tehdään Quickset-valikossa.
 
@@ -532,7 +532,7 @@ Cette série de guides rapides "RB912UAG-2HPnD" couvre les modèles : RB912UAG-2
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)*
 *Les appareils MikroTik sont destinés à un usage professionnel. Si vous n'avez pas de qualifications, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-35-53.badge-107.png)
+![](./img/qr/fr.badge.png)
 
 Selon l'antenne utilisée, vous devez régler son gain. Il s'agit de garantir que l'EIRP respecte la limite fixée par les autorités locales. Ceci est effectué dans le menu Quickset.
 
@@ -587,7 +587,7 @@ Ovaj „RB912UAG-2HPnD“ serija brzi vodič obuhvaća modele: RB912UAG-2HPnD.
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)*
 *MikroTik uređaji su za profesionalnu upotrebu. Ako nemate kvalifikacije, potražite savjetnika [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-37-28.badge-107.png)
+![](./img/qr/hr.badge.png)
 
 Ovisno o anteni koja se koristi, morate postaviti njezino pojačanje. Time se osigurava da EIRP ispunjava ograničenje koje su postavile lokalne vlasti. Ovo se izvodi u Quickset izborniku.
 
@@ -642,7 +642,7 @@ Ez a "RB912UAG-2HPnD" sorozat Gyors útmutató a következő modellekre terjed k
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)*
 *A MikroTik eszközök professzionális használatra készültek. Ha nem rendelkezik képesítéssel, kérjen tanácsadót [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-0-20.badge-107.png)
+![](./img/qr/hu.badge.png)
 
 A használt antennától függően be kell állítania annak erősítését. Ennek célja annak biztosítása, hogy az EIRP megfeleljen a helyi hatóságok által meghatározott határértéknek. Ez a Quickset menüben hajtható végre.
 
@@ -692,7 +692,7 @@ Gyártó: Mikrotikls SIA, Unijas 2, Riga, Lettország, LV1039.
 *Ini adalah perangkat jaringan nirkabel. Anda dapat menemukan nama model produk pada label casing (ID).*
 
 Kunjungi halaman panduan pengguna di [https://mt.lv/um-id](https://mt.lv/um-id) untuk mendapatkan panduan pengguna terbaru dan lengkap. Atau pindai kode QR dengan ponsel Anda.
-![](./img/indonesian_qr.badge-5.png)
+![](./img/qr/id.badge.png)
 
 *Spesifikasi teknis terpenting untuk produk ini dapat ditemukan di halaman terakhir Panduan Cepat ini.*
 
@@ -754,7 +754,7 @@ Questa serie di guide rapide "RB912UAG-2HPnD" copre i modelli: RB912UAG-2HPnD.
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)*
 *I dispositivi MikroTik sono per uso professionale. Se non si dispone di qualifiche, consultare un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-11-13.badge-107.png)
+![](./img/qr/it.badge.png)
 
 A seconda dell'antenna utilizzata, è necessario impostare il suo guadagno. Questo per garantire che l'EIRP soddisfi il limite fissato dalle autorità locali. Questa operazione viene eseguita nel menu Quickset.
 
@@ -809,7 +809,7 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is)*
 *MikroTik tæki eru til atvinnu notkunar. Ef þú ert ekki með hæfi vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-12-32.badge-107.png)
+![](./img/qr/is.badge.png)
 
 Þú verður að stilla ávinning þess eftir því hvaða loftnet er notað. Þetta er til að tryggja að EIRP uppfylli þau mörk sem sveitarfélögin hafa sett. Þetta er gert í Quickset valmyndinni.
 
@@ -864,7 +864,7 @@ Denne "RB912UAG-2HPnD" hurtigveiledningsserien dekker modellene: RB912UAG-2HPnD.
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)*
 *MikroTik-enheter er til profesjonell bruk. Hvis du ikke har kvalifikasjoner, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-13-45.badge-107.png)
+![](./img/qr/no.badge.png)
 
 Avhengig av hvilken antenne du bruker, må du stille inn dens forsterkning. Dette for å sikre at EIRP oppfyller grensen satt av lokale myndigheter. Dette utføres i hurtigsettmenyen.
 
@@ -919,7 +919,7 @@ Galutiniai vartotojai yra atsakingi už vietinių šalies įstatymų laikymąsi,
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)*
 *„MikroTik“ prietaisai yra skirti profesionaliam naudojimui. Jei neturite kvalifikacijos, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-15-30.badge-106.png)
+![](./img/qr/lt.badge.png)
 
 Priklausomai nuo naudojamos antenos, turite nustatyti jos stiprinimą. Tuo siekiama užtikrinti, kad EIRP atitiktų vietos valdžios nustatytą ribą. Tai atliekama „Quickset“ meniu.
 
@@ -977,7 +977,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 *Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv)*
 *MikroTik ierīces ir paredzētas profesionālai lietošanai. Ja jums nav kvalifikācijas, lūdzu, meklējiet konsultanta palīdzību [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-18-11.badge-107.png)
+![](./img/qr/lv.badge.png)
 
 Atkarībā no izmantotās antenas jums jāiestata tās pastiprinājums. Tas ir paredzēts, lai EIRP atbilstu vietējo iestāžu noteiktajiem ierobežojumiem. To veic Quickset izvēlnē.
 
@@ -1032,7 +1032,7 @@ Din is-serje "RB912UAG-2HPnD" Gwida ta 'malajr tkopri mudelli: RB912UAG-2HPnD.
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)*
 *L-apparat MikroTik huwa għal użu professjonali. Jekk m'għandekx kwalifiki jekk jogħġbok fittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-20-59.badge-107.png)
+![](./img/qr/mt.badge.png)
 
 Jiddependi fuq l-antenna użata, trid tissettja l-gwadann tagħha. Dan biex jiżgura li l-EIRP jilħaq il-limitu stabbilit mill-awtoritajiet lokali. Dan isir fil-menu Quickset.
 
@@ -1087,7 +1087,7 @@ Deze "RB912UAG-2HPnD" serie snelgidsen behandelt modellen: RB912UAG-2HPnD.
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl)*
 *MikroTik-apparaten zijn voor professioneel gebruik. Als u geen kwalificaties hebt, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-22-25.badge-107.png)
+![](./img/qr/nl.badge.png)
 
 Afhankelijk van de gebruikte antenne, moet u de versterking instellen. Dit is om ervoor te zorgen dat EIRP voldoet aan de limiet die door de lokale autoriteiten is vastgesteld. Dit wordt uitgevoerd in het Quickset-menu.
 
@@ -1142,7 +1142,7 @@ Niniejsza skrócona instrukcja „RB912UAG-2HPnD” obejmuje modele: RB912UAG-2H
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)*
 *Urządzenia MikroTik są przeznaczone do użytku profesjonalnego. Jeśli nie masz kwalifikacji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-39-6.badge-107.png)
+![](./img/qr/pl.badge.png)
 
 W zależności od zastosowanej anteny należy ustawić jej wzmocnienie. Ma to na celu zapewnienie, że EIRP spełnia limit określony przez władze lokalne. Można to zrobić w menu Quickset.
 
@@ -1197,7 +1197,7 @@ Este Guia Rápido da série "RB912UAG-2HPnD" abrange modelos: RB912UAG-2HPnD.
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)*
 *Os dispositivos MikroTik são para uso profissional. Se você não possui qualificações, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-40-42.badge-107.png)
+![](./img/qr/pt.badge.png)
 
 Dependendo da antena usada, você deve definir seu ganho. Isso é para garantir que o PIRP atenda ao limite estabelecido pelas autoridades locais. Isso é realizado no menu Quickset.
 
@@ -1252,7 +1252,7 @@ Acest Ghid rapid seria "RB912UAG-2HPnD" acoperă modele: RB912UAG-2HPnD.
 *Cele mai importante specificații tehnice pentru acest produs pot fi găsite pe ultima pagină a acestui Ghid rapid.*
 *Dispozitivele MikroTik sunt destinate utilizării profesionale. Dacă nu aveți calificări, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-42-33.badge-105.png)
+![](./img/qr/ro.badge.png)
 
 În funcție de antena folosită, trebuie să setați câștigul acesteia. Acest lucru se asigură că EIRP respectă limita stabilită de autoritățile locale. Aceasta se realizează în meniul Quickset.
 
@@ -1308,7 +1308,7 @@ Táto stručná príručka „RB912UAG-2HPnD“ zahŕňa modely: RB912UAG-2HPnD.
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk)*
 *Zariadenia MikroTik sú určené pre profesionálne použitie. Ak nemáte kvalifikáciu, obráťte sa na konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-44-55.badge-107.png)
+![](./img/qr/sk.badge.png)
 
 V závislosti od použitej antény musíte nastaviť jej zisk. Tým sa zabezpečí, aby EIRP spĺňal limit stanovený miestnymi orgánmi. Toto sa vykonáva v ponuke Quickset.
 
@@ -1363,7 +1363,7 @@ Ta hitri vodnik serije RB912UAG-2HPnD zajema modele: RB912UAG-2HPnD.
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)*
 *Naprave MikroTik so namenjene profesionalni uporabi. Če nimate kvalifikacij, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-46-47.badge-107.png)
+![](./img/qr/sl.badge.png)
 
 Glede na uporabljeno anteno morate nastaviti njeno ojačanje. Tako bi zagotovili, da bo EIRP izpolnjeval omejitev, ki so jo postavile lokalne oblasti. To se izvede v meniju Quickset.
 
@@ -1418,7 +1418,7 @@ Den här "RB912UAG-2HPnD" snabbguideserien täcker modellerna: RB912UAG-2HPnD.
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)*
 *MikroTik-enheter är för professionellt bruk. Om du inte har behörighet, sök en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-47-44.badge-107.png)
+![](./img/qr/sv.badge.png)
 
 Beroende på vilken antenn som används måste du ställa in förstärkningen. Detta för att säkerställa att EIRP uppfyller gränsen som fastställts av de lokala myndigheterna. Detta utförs i menyn Quickset.
 
@@ -1473,7 +1473,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)*
 *MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-49-44.badge-108.png)
+![](./img/qr/prc.badge.png)
 
 根据所使用的天线，必须设置其增益。 这是为了确保EIRP符合地方当局设定的限制。 这是在快速设置菜单中执行的。
 
@@ -1528,7 +1528,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)*
 *Устройства MikroTik предназначены для профессионального использования. Если у вас нет квалификации, пожалуйста, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-51-14.badge-106.png)
+![](./img/qr/ru.badge.png)
 
 В зависимости от используемой антенны, вы должны установить ее усиление. Это должно гарантировать соответствие EIRP пределу, установленному местными властями. Это выполняется в меню Quickset.
 
@@ -1621,7 +1621,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу.
 
-![](./img/image2020-1-24_7-55-5.badge-110.png)
+![](./img/eac-mark.badge.png)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
@@ -1641,7 +1641,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Посібник з налаштування програмного забезпечення вашою мовою з додатковою інформацією можна знайти за посиланням [https://mt.lv/help](https://mt.lv/help)*
 *Якщо вам потрібна допомога з налаштуванням, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image-2022-12-9_12-48-16.badge-45.png)
+![](./img/qr/ua.badge.png)
 
 Залежно від використовуваної антени, потрібно встановити її посилення. Це потрібно для того, щоб EIRP відповідав межі, встановленій місцевою владою. Це виконується в меню Quickset.
 
@@ -1686,7 +1686,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 FCC ID: TV7RB912G-2HPND
 
-![](./img/fcc_logo_ez.badge-95.jpg)
+![](./img/fcc-logo-ez.badge.jpg)
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
@@ -1736,7 +1736,7 @@ The same type of antenna and lower antenna gain than those listed above may also
 
 ## UKCA marking
 
-![](./img/ukca_black_fill.badge-106.gif)
+![](./img/ukca-mark.badge.png)
 
 ## CE Declaration of Conformity
 

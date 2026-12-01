@@ -118,3 +118,10 @@ From there, you have two ways to manage your plan:
 * **Via the "Details" tab:** Go to the **"Status"** field, which allows you to switch between **Active**, **Pause data transfer**, or **Cancel subscription**.
 
 </details>
+
+<details>
+<summary>Does MikroTik Connectivity subscription support SMS?</summary>
+
+No, the SMS service is not supported. MikroTik Connectivity eSIM subscriptions are data only.
+
+</details>

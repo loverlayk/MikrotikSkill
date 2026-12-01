@@ -22,7 +22,7 @@ By default, all ports are untrusted and receive the default QoS profile (Best-Ef
 <ArgTableRow arg="map" typ="enum" syscap="crs_prestera">QoS Packet-to-Profile mapping.</ArgTableRow>
 <ArgTableRow arg="trust-l2" typ="enum (ignore | trust | keep) { ignore:0, trust:1, keep:2 }" syscap="crs_prestera">Trust Layer 2 header (PCP) for QoS mapping.</ArgTableRow>
 <ArgTableRow arg="trust-l3" typ="enum (ignore | trust | keep) { ignore:0, trust:1, keep:2 }" syscap="crs_prestera">Trust Layer 3 header (DSCP) for QoS mapping.</ArgTableRow>
-<ArgTableRow arg="cut-through" typ="enum (disabled | tagged-only | all) { disabled:0, tagged-only:1, all:2 }" syscap="prestera-cpss">Cut-through forwarding mode for packets received on this port</ArgTableRow>
+<ArgTableRow arg="cut-through" typ="enum (auto | tagged-only | all | disabled) { auto:0, tagged-only:1, all:2, disabled:3 }" syscap="switch-marvell">Cut-through forwarding mode for packets received on this port</ArgTableRow>
 <ArgTableRow arg="tx-manager" typ="enum" syscap="crs_prestera">QoS Tx Manager for egress traffic on this port.</ArgTableRow>
 <ArgTableRow arg="pfc" typ="enum" syscap="!prestera-ac3">Priority Flow Control profile for ingress traffic on this port.</ArgTableRow>
 <ArgTableRow arg="egress-rate-queue0" typ="num" syscap="switch-rate">Egress rate limit for queue 0.</ArgTableRow>
@@ -121,7 +121,7 @@ pfc3-resume-threshold:        10 240
  }">The total number of packets transmitted via this port.</ArgTableRow>
 <ArgTableRow arg="tx-bytes" typ="multi { counter: num
  }">The total number of bytes transmitted via this port.</ArgTableRow>
-<ArgTableRow arg="packet-use" typ="num" syscap="!prestera-cpss">Port's packet usage. The number of packets currently enqueued in all port's queues.</ArgTableRow>
+<ArgTableRow arg="packet-use" typ="num" syscap="!switch-marvell">Port's packet usage. The number of packets currently enqueued in all port's queues.</ArgTableRow>
 <ArgTableRow arg="byte-use" typ="num">Port's byte usage. The size of hardware buffers (in bytes) that are currently allocated for the enqueued packets. Since the buffers are allocated by blocks (usually - 256B each), the allocated buffer size can be bigger than the actual payload.</ArgTableRow>
 <ArgTableRow arg="queue0-shared-packet-cap" typ="num" syscap="prestera-bc2">Shared queue capacity (individual queue capacity + shared buffers) for queue 0.</ArgTableRow>
 <ArgTableRow arg="queue1-shared-packet-cap" typ="num" syscap="prestera-bc2">Shared queue capacity (individual queue capacity + shared buffers) for queue 1.</ArgTableRow>
@@ -139,30 +139,30 @@ pfc3-resume-threshold:        10 240
 <ArgTableRow arg="queue5-shared-byte-cap" typ="num" syscap="!prestera-ac3">Shared queue capacity (individual queue capacity + shared buffers) for queue 5.</ArgTableRow>
 <ArgTableRow arg="queue6-shared-byte-cap" typ="num" syscap="!prestera-ac3">Shared queue capacity (individual queue capacity + shared buffers) for queue 6.</ArgTableRow>
 <ArgTableRow arg="queue7-shared-byte-cap" typ="num" syscap="!prestera-ac3">Shared queue capacity (individual queue capacity + shared buffers) for queue 7.</ArgTableRow>
-<ArgTableRow arg="queue0-packet-cap" typ="num" syscap="!prestera-cpss">Individual queue capacity. The maximum number of packets that can be enqueued in queue 0.</ArgTableRow>
-<ArgTableRow arg="queue1-packet-cap" typ="num" syscap="!prestera-cpss">Individual queue capacity. The maximum number of packets that can be enqueued in queue 1.</ArgTableRow>
-<ArgTableRow arg="queue2-packet-cap" typ="num" syscap="!prestera-cpss">Individual queue capacity. The maximum number of packets that can be enqueued in queue 2.</ArgTableRow>
-<ArgTableRow arg="queue3-packet-cap" typ="num" syscap="!prestera-cpss">Individual queue capacity. The maximum number of packets that can be enqueued in queue 3.</ArgTableRow>
-<ArgTableRow arg="queue4-packet-cap" typ="num" syscap="!prestera-cpss">Individual queue capacity. The maximum number of packets that can be enqueued in queue 4.</ArgTableRow>
-<ArgTableRow arg="queue5-packet-cap" typ="num" syscap="!prestera-cpss">Individual queue capacity. The maximum number of packets that can be enqueued in queue 5.</ArgTableRow>
-<ArgTableRow arg="queue6-packet-cap" typ="num" syscap="!prestera-cpss">Individual queue capacity. The maximum number of packets that can be enqueued in queue 6.</ArgTableRow>
-<ArgTableRow arg="queue7-packet-cap" typ="num" syscap="!prestera-cpss">Individual queue capacity. The maximum number of packets that can be enqueued in queue 7.</ArgTableRow>
-<ArgTableRow arg="queue0-byte-cap" typ="num" syscap="!prestera-cpss">Individual queue capacity. The maximum number of bytes that can be enqueued in queue 0.</ArgTableRow>
-<ArgTableRow arg="queue1-byte-cap" typ="num" syscap="!prestera-cpss">Individual queue capacity. The maximum number of bytes that can be enqueued in queue 1.</ArgTableRow>
-<ArgTableRow arg="queue2-byte-cap" typ="num" syscap="!prestera-cpss">Individual queue capacity. The maximum number of bytes that can be enqueued in queue 2.</ArgTableRow>
-<ArgTableRow arg="queue3-byte-cap" typ="num" syscap="!prestera-cpss">Individual queue capacity. The maximum number of bytes that can be enqueued in queue 3.</ArgTableRow>
-<ArgTableRow arg="queue4-byte-cap" typ="num" syscap="!prestera-cpss">Individual queue capacity. The maximum number of bytes that can be enqueued in queue 4.</ArgTableRow>
-<ArgTableRow arg="queue5-byte-cap" typ="num" syscap="!prestera-cpss">Individual queue capacity. The maximum number of bytes that can be enqueued in queue 5.</ArgTableRow>
-<ArgTableRow arg="queue6-byte-cap" typ="num" syscap="!prestera-cpss">Individual queue capacity. The maximum number of bytes that can be enqueued in queue 6.</ArgTableRow>
-<ArgTableRow arg="queue7-byte-cap" typ="num" syscap="!prestera-cpss">Individual queue capacity. The maximum number of bytes that can be enqueued in queue 7.</ArgTableRow>
-<ArgTableRow arg="queue0-packet-use" typ="num" syscap="!prestera-cpss">Queue packet usage. The number of enqueued packets in queue 0.</ArgTableRow>
-<ArgTableRow arg="queue1-packet-use" typ="num" syscap="!prestera-cpss">Queue packet usage. The number of enqueued packets in queue 1.</ArgTableRow>
-<ArgTableRow arg="queue2-packet-use" typ="num" syscap="!prestera-cpss">Queue packet usage. The number of enqueued packets in queue 2.</ArgTableRow>
-<ArgTableRow arg="queue3-packet-use" typ="num" syscap="!prestera-cpss">Queue packet usage. The number of enqueued packets in queue 3.</ArgTableRow>
-<ArgTableRow arg="queue4-packet-use" typ="num" syscap="!prestera-cpss">Queue packet usage. The number of enqueued packets in queue 4.</ArgTableRow>
-<ArgTableRow arg="queue5-packet-use" typ="num" syscap="!prestera-cpss">Queue packet usage. The number of enqueued packets in queue 5.</ArgTableRow>
-<ArgTableRow arg="queue6-packet-use" typ="num" syscap="!prestera-cpss">Queue packet usage. The number of enqueued packets in queue 6.</ArgTableRow>
-<ArgTableRow arg="queue7-packet-use" typ="num" syscap="!prestera-cpss">Queue packet usage. The number of enqueued packets in queue 7.</ArgTableRow>
+<ArgTableRow arg="queue0-packet-cap" typ="num" syscap="!switch-marvell">Individual queue capacity. The maximum number of packets that can be enqueued in queue 0.</ArgTableRow>
+<ArgTableRow arg="queue1-packet-cap" typ="num" syscap="!switch-marvell">Individual queue capacity. The maximum number of packets that can be enqueued in queue 1.</ArgTableRow>
+<ArgTableRow arg="queue2-packet-cap" typ="num" syscap="!switch-marvell">Individual queue capacity. The maximum number of packets that can be enqueued in queue 2.</ArgTableRow>
+<ArgTableRow arg="queue3-packet-cap" typ="num" syscap="!switch-marvell">Individual queue capacity. The maximum number of packets that can be enqueued in queue 3.</ArgTableRow>
+<ArgTableRow arg="queue4-packet-cap" typ="num" syscap="!switch-marvell">Individual queue capacity. The maximum number of packets that can be enqueued in queue 4.</ArgTableRow>
+<ArgTableRow arg="queue5-packet-cap" typ="num" syscap="!switch-marvell">Individual queue capacity. The maximum number of packets that can be enqueued in queue 5.</ArgTableRow>
+<ArgTableRow arg="queue6-packet-cap" typ="num" syscap="!switch-marvell">Individual queue capacity. The maximum number of packets that can be enqueued in queue 6.</ArgTableRow>
+<ArgTableRow arg="queue7-packet-cap" typ="num" syscap="!switch-marvell">Individual queue capacity. The maximum number of packets that can be enqueued in queue 7.</ArgTableRow>
+<ArgTableRow arg="queue0-byte-cap" typ="num" syscap="!switch-marvell">Individual queue capacity. The maximum number of bytes that can be enqueued in queue 0.</ArgTableRow>
+<ArgTableRow arg="queue1-byte-cap" typ="num" syscap="!switch-marvell">Individual queue capacity. The maximum number of bytes that can be enqueued in queue 1.</ArgTableRow>
+<ArgTableRow arg="queue2-byte-cap" typ="num" syscap="!switch-marvell">Individual queue capacity. The maximum number of bytes that can be enqueued in queue 2.</ArgTableRow>
+<ArgTableRow arg="queue3-byte-cap" typ="num" syscap="!switch-marvell">Individual queue capacity. The maximum number of bytes that can be enqueued in queue 3.</ArgTableRow>
+<ArgTableRow arg="queue4-byte-cap" typ="num" syscap="!switch-marvell">Individual queue capacity. The maximum number of bytes that can be enqueued in queue 4.</ArgTableRow>
+<ArgTableRow arg="queue5-byte-cap" typ="num" syscap="!switch-marvell">Individual queue capacity. The maximum number of bytes that can be enqueued in queue 5.</ArgTableRow>
+<ArgTableRow arg="queue6-byte-cap" typ="num" syscap="!switch-marvell">Individual queue capacity. The maximum number of bytes that can be enqueued in queue 6.</ArgTableRow>
+<ArgTableRow arg="queue7-byte-cap" typ="num" syscap="!switch-marvell">Individual queue capacity. The maximum number of bytes that can be enqueued in queue 7.</ArgTableRow>
+<ArgTableRow arg="queue0-packet-use" typ="num" syscap="!switch-marvell">Queue packet usage. The number of enqueued packets in queue 0.</ArgTableRow>
+<ArgTableRow arg="queue1-packet-use" typ="num" syscap="!switch-marvell">Queue packet usage. The number of enqueued packets in queue 1.</ArgTableRow>
+<ArgTableRow arg="queue2-packet-use" typ="num" syscap="!switch-marvell">Queue packet usage. The number of enqueued packets in queue 2.</ArgTableRow>
+<ArgTableRow arg="queue3-packet-use" typ="num" syscap="!switch-marvell">Queue packet usage. The number of enqueued packets in queue 3.</ArgTableRow>
+<ArgTableRow arg="queue4-packet-use" typ="num" syscap="!switch-marvell">Queue packet usage. The number of enqueued packets in queue 4.</ArgTableRow>
+<ArgTableRow arg="queue5-packet-use" typ="num" syscap="!switch-marvell">Queue packet usage. The number of enqueued packets in queue 5.</ArgTableRow>
+<ArgTableRow arg="queue6-packet-use" typ="num" syscap="!switch-marvell">Queue packet usage. The number of enqueued packets in queue 6.</ArgTableRow>
+<ArgTableRow arg="queue7-packet-use" typ="num" syscap="!switch-marvell">Queue packet usage. The number of enqueued packets in queue 7.</ArgTableRow>
 <ArgTableRow arg="queue0-byte-use" typ="num">Queue buffer usage (in bytes) for queue 0.</ArgTableRow>
 <ArgTableRow arg="queue1-byte-use" typ="num">Queue buffer usage (in bytes) for queue 1.</ArgTableRow>
 <ArgTableRow arg="queue2-byte-use" typ="num">Queue buffer usage (in bytes) for queue 2.</ArgTableRow>
@@ -212,9 +212,9 @@ pfc3-resume-threshold:        10 240
  }" syscap="prestera-bc2">Received PFC frame count.</ArgTableRow>
 <ArgTableRow arg="pfc-tx" typ="num" syscap="prestera-bc2">Transmitted PFC frame count.</ArgTableRow>
 <ArgTableRow arg="rx-pause" typ="multi { counter: num
- }" syscap="prestera-cpss">Received pause frame count.</ArgTableRow>
+ }" syscap="switch-marvell">Received pause frame count.</ArgTableRow>
 <ArgTableRow arg="tx-pause" typ="multi { counter: num
- }" syscap="prestera-cpss">Transmitted pause frame count.</ArgTableRow>
+ }" syscap="switch-marvell">Transmitted pause frame count.</ArgTableRow>
 <ArgTableRow arg="tx-queue0-packet" typ="multi { counter: num
  }">The number of packets transmitted via this port from queue 0.</ArgTableRow>
 <ArgTableRow arg="tx-queue0-byte" typ="multi { counter: num

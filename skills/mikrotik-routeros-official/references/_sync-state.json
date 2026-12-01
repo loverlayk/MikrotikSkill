@@ -1,5 +1,5 @@
 {
-  "index_sha256": "b84b4ec25968636a545404b67f6f913414b52dd47f3fafdb430432bf35d75307",
+  "index_sha256": "49c43adae81375a4890f5e661e8d8822b090bd1f0d448e750952d11f780e17cd",
   "pages": {
     "https://manual.mikrotik.com/docs/introduction.md": {
       "title": "Introduction",
@@ -323,7 +323,7 @@
       "title": "TR-069",
       "markdown_url": "https://manual.mikrotik.com/docs/management-tools/tr-069.md",
       "path": "docs/management-tools/tr-069.md",
-      "sha256": "81cf08e33b85d2fd39aee7ebed81e1b72331d525c652864a7475c0d26c9f6464"
+      "sha256": "1f8d60ed7edd0776fee1b5d13942be6c975b027db4526e8e3994392a276d56b6"
     },
     "https://manual.mikrotik.com/docs/management-tools/dude.md": {
       "title": "Dude",
@@ -335,13 +335,13 @@
       "title": "CMR",
       "markdown_url": "https://manual.mikrotik.com/docs/management-tools/cmr.md",
       "path": "docs/management-tools/cmr.md",
-      "sha256": "ab16082991f716481754cdb606935d087349bfb8a47f33a14f0053c5c4849d05"
+      "sha256": "6617803772bad9616e1561ae6e6e8311a0146d511127ad5fd50e4f544325eaae"
     },
     "https://manual.mikrotik.com/docs/management-tools/cmr/client.md": {
       "title": "CMR-Client",
       "markdown_url": "https://manual.mikrotik.com/docs/management-tools/cmr/client.md",
       "path": "docs/management-tools/cmr/client.md",
-      "sha256": "69b99e59fd006949928f8a17cc1063bc16a1f212d28f9faebb8d385fe7a12959"
+      "sha256": "3ae6d4044112cc5a3f818851830a66c8ac0cb03a4e9eeb9c915ef32d968673a1"
     },
     "https://manual.mikrotik.com/docs/management-tools/branding.md": {
       "title": "Branding",
@@ -515,7 +515,7 @@
       "title": "Traffic Generator",
       "markdown_url": "https://manual.mikrotik.com/docs/diagnostics-monitoring-and-troubleshooting/traffic-generator.md",
       "path": "docs/diagnostics-monitoring-and-troubleshooting/traffic-generator.md",
-      "sha256": "b6f9c2dd91d70001702cb5ca49b1518fbc193b86281c991c7b2549a6cf29b521"
+      "sha256": "655b9ccaecf2e60469eae1436b7acfcbb75e2884b2580ecdb295ac314e9c221e"
     },
     "https://manual.mikrotik.com/docs/diagnostics-monitoring-and-troubleshooting/netwatch.md": {
       "title": "Netwatch",
@@ -533,7 +533,7 @@
       "title": "SNMP",
       "markdown_url": "https://manual.mikrotik.com/docs/diagnostics-monitoring-and-troubleshooting/snmp.md",
       "path": "docs/diagnostics-monitoring-and-troubleshooting/snmp.md",
-      "sha256": "ca6eaedd1baae11ea80021c2e52ca85baabb46d8747461c2f8ad1c4e3c7bb457"
+      "sha256": "eac85c7720e41c2ab27083fba5f3cc16817d1ec57374430d157b75b2ed45e1e1"
     },
     "https://manual.mikrotik.com/docs/diagnostics-monitoring-and-troubleshooting/health.md": {
       "title": "Health",
@@ -959,7 +959,7 @@
       "title": "LTE/5G",
       "markdown_url": "https://manual.mikrotik.com/docs/mobile-networking/lte-5g.md",
       "path": "docs/mobile-networking/lte-5g.md",
-      "sha256": "1498dac8f2fa270abdc6a02ceb59c0401923bc1ccf703921fa9f1dd04f183af7"
+      "sha256": "bb1a262c90d6567e95c335790f5f3d7e8796e2b9fe014d8fec24dcbb568bbf2a"
     },
     "https://manual.mikrotik.com/docs/mobile-networking/gps.md": {
       "title": "GPS",
@@ -983,7 +983,7 @@
       "title": "MikroTik Connectivity",
       "markdown_url": "https://manual.mikrotik.com/docs/mobile-networking/mikrotik-connectivity.md",
       "path": "docs/mobile-networking/mikrotik-connectivity.md",
-      "sha256": "27e5299097222e79a58a45af740f357ffebad5d83265fcd776a8ea6a113ffd56"
+      "sha256": "4772ef2dd43ca6b298c249ed0833fc9b33f1158c97ae9862325392c22f4aa1bc"
     },
     "https://manual.mikrotik.com/docs/mobile-networking/sms.md": {
       "title": "SMS",
@@ -1031,19 +1031,19 @@
       "title": "L3 Hardware Offloading",
       "markdown_url": "https://manual.mikrotik.com/docs/bridging-and-switching/l3-hardware-offloading.md",
       "path": "docs/bridging-and-switching/l3-hardware-offloading.md",
-      "sha256": "5791fa40eb2df0634ec0fb90940ede988a302dfb13971853e294f25120e414ad"
+      "sha256": "8f97a56eb531fcab2b8a7524c42418177f6d9b45e675a6423c124586e2780799"
     },
     "https://manual.mikrotik.com/docs/bridging-and-switching/quality-of-service.md": {
       "title": "Quality of Service",
       "markdown_url": "https://manual.mikrotik.com/docs/bridging-and-switching/quality-of-service.md",
       "path": "docs/bridging-and-switching/quality-of-service.md",
-      "sha256": "c82317c6e154f44ec19912d8883cf7866ad00299b7d0c3f94b390fc1ba928783"
+      "sha256": "b6940057852c9c5246858743fad3ecf0f46b28c996c65e1a28affe8e253478ff"
     },
     "https://manual.mikrotik.com/docs/bridging-and-switching/macsec.md": {
       "title": "MACsec",
       "markdown_url": "https://manual.mikrotik.com/docs/bridging-and-switching/macsec.md",
       "path": "docs/bridging-and-switching/macsec.md",
-      "sha256": "a26eb6d2613a3c12df6e06aff0ca79cdf215d171688785ee8439e3aeb6c655a3"
+      "sha256": "e052a85e99dd88f0d5145216f2fc98327dc661357553c0e6e0d887c38031fb6d"
     },
     "https://manual.mikrotik.com/docs/bridging-and-switching/macvlan.md": {
       "title": "MACVLAN",
@@ -1055,7 +1055,7 @@
       "title": "VXLAN",
       "markdown_url": "https://manual.mikrotik.com/docs/bridging-and-switching/vxlan.md",
       "path": "docs/bridging-and-switching/vxlan.md",
-      "sha256": "49c77d3eff0be06b5944691ae3ec0e6850643769b046ae7bb11c205dcdc95911"
+      "sha256": "3209fc9affc6d073c65e3ba687d941a4c299400068bd5fe7848af880fdc07c66"
     },
     "https://manual.mikrotik.com/docs/bridging-and-switching/switch-chip-features.md": {
       "title": "Switch Chip Features",
@@ -1301,7 +1301,7 @@
       "title": "Moving from ROSv6 to ROSv7",
       "markdown_url": "https://manual.mikrotik.com/docs/user-guides/routing-and-networking-protocols/moving-from-rosv6-to-rosv7.md",
       "path": "docs/user-guides/routing-and-networking-protocols/moving-from-rosv6-to-rosv7.md",
-      "sha256": "4b7416dfb1b6783206876a9f6c119f8508b97c4c1ae33cf687142d5853996bb3"
+      "sha256": "af20f76c11140b1344eac124f6e4d76d9e2dd17c2f1cb9576b79936000d06205"
     },
     "https://manual.mikrotik.com/docs/user-guides/routing-and-networking-protocols/routing-protocol-multi-core-support.md": {
       "title": "Routing Protocol Multi-core Support",
@@ -1331,7 +1331,7 @@
       "title": "BFD",
       "markdown_url": "https://manual.mikrotik.com/docs/user-guides/routing-and-networking-protocols/unicast/bfd.md",
       "path": "docs/user-guides/routing-and-networking-protocols/unicast/bfd.md",
-      "sha256": "5a56348ad18fb53b488b00ac484d2a3c6d32f330be4201b61950d34d96718465"
+      "sha256": "bb0e3bb89b2a5d293eefd2814200a12682a846723ebc9cc1bd011e7bd569d195"
     },
     "https://manual.mikrotik.com/docs/user-guides/routing-and-networking-protocols/unicast/bgp.md": {
       "title": "BGP",
@@ -1349,7 +1349,7 @@
       "title": "Peering Sessions",
       "markdown_url": "https://manual.mikrotik.com/docs/user-guides/routing-and-networking-protocols/unicast/bgp/peering-sessions.md",
       "path": "docs/user-guides/routing-and-networking-protocols/unicast/bgp/peering-sessions.md",
-      "sha256": "3e1d1f670bd33f98570965d0410e00da5673aaadbe7628d9552360f3dd23c995"
+      "sha256": "ecc68a3e1d803387a3e5342972b2c4a1bfa643be4bc7695dd1d138a1d0260e30"
     },
     "https://manual.mikrotik.com/docs/user-guides/routing-and-networking-protocols/unicast/bgp/nexthop-selection.md": {
       "title": "Nexthop Selection",
@@ -1385,43 +1385,43 @@
       "title": "OSPF",
       "markdown_url": "https://manual.mikrotik.com/docs/user-guides/routing-and-networking-protocols/unicast/ospf.md",
       "path": "docs/user-guides/routing-and-networking-protocols/unicast/ospf.md",
-      "sha256": "f12eec7d2b69cd27ab0f678b412c9bafdbff2520b5b0935a1c5dc2a3e1a7f2ac"
+      "sha256": "8a12aab7e0d9d6b0ade45adf300c8766f2a82a9927d0eb70701d97d9bfef4121"
     },
     "https://manual.mikrotik.com/docs/user-guides/routing-and-networking-protocols/unicast/ospf/understanding-ospf.md": {
       "title": "Understanding OSPF",
       "markdown_url": "https://manual.mikrotik.com/docs/user-guides/routing-and-networking-protocols/unicast/ospf/understanding-ospf.md",
       "path": "docs/user-guides/routing-and-networking-protocols/unicast/ospf/understanding-ospf.md",
-      "sha256": "85551c60d0dc7f6badc7a0443c5a866605520edb89e487d6854289f282cc2b77"
+      "sha256": "a9218fe0c642e648cb9bbb91155e6c68a8519f1f7971dc40d0e0ceefbca74145"
     },
     "https://manual.mikrotik.com/docs/user-guides/routing-and-networking-protocols/unicast/ospf/neighbour-relationship.md": {
       "title": "Neighbor Relationship",
       "markdown_url": "https://manual.mikrotik.com/docs/user-guides/routing-and-networking-protocols/unicast/ospf/neighbour-relationship.md",
       "path": "docs/user-guides/routing-and-networking-protocols/unicast/ospf/neighbour-relationship.md",
-      "sha256": "deccb6cbe463a4f268eeecb56020e02c2d4b102e059c2f9b85cfdb9cfa9ff6c2"
+      "sha256": "9ce2cadcf69c82194fb986bcdbf7f96c1924eb54ca725e2cd31825acfdcf6e65"
     },
     "https://manual.mikrotik.com/docs/user-guides/routing-and-networking-protocols/unicast/ospf/routing-calculation.md": {
       "title": "Routing Table Calculation",
       "markdown_url": "https://manual.mikrotik.com/docs/user-guides/routing-and-networking-protocols/unicast/ospf/routing-calculation.md",
       "path": "docs/user-guides/routing-and-networking-protocols/unicast/ospf/routing-calculation.md",
-      "sha256": "0d2c7d5803ba13e8eb03f3b2b49325cfbcfcc0d82262461ef4d8a611ce79c3cd"
+      "sha256": "f96259b7fa62547b4ec50f6649ef3d0525c89e9d3bd7ed8c3ee0aada27c8c830"
     },
     "https://manual.mikrotik.com/docs/user-guides/routing-and-networking-protocols/unicast/ospf/areas-and-virtual-links.md": {
       "title": "Areas and Virtual Links",
       "markdown_url": "https://manual.mikrotik.com/docs/user-guides/routing-and-networking-protocols/unicast/ospf/areas-and-virtual-links.md",
       "path": "docs/user-guides/routing-and-networking-protocols/unicast/ospf/areas-and-virtual-links.md",
-      "sha256": "d0343a0d0cf19187147272c64fc102a4013aef65289634d1b43468b4c2ba64df"
+      "sha256": "5406214a58015469097ac9703bc45b8a43ddd35f883e1d1d2282aa4ec169f822"
     },
     "https://manual.mikrotik.com/docs/user-guides/routing-and-networking-protocols/unicast/ospf/faq.md": {
-      "title": "FAQ",
+      "title": "Troubleshooting",
       "markdown_url": "https://manual.mikrotik.com/docs/user-guides/routing-and-networking-protocols/unicast/ospf/faq.md",
       "path": "docs/user-guides/routing-and-networking-protocols/unicast/ospf/faq.md",
-      "sha256": "556a329668aa115e7e26407bb5b6f4d26d6c73e5c532914c4511896fba9c1624"
+      "sha256": "fc46216b4f23356f2f28873b2a7f1ea2744840b2bcffaaeeeaa85e8820824fc7"
     },
     "https://manual.mikrotik.com/docs/user-guides/routing-and-networking-protocols/unicast/rip.md": {
       "title": "RIP",
       "markdown_url": "https://manual.mikrotik.com/docs/user-guides/routing-and-networking-protocols/unicast/rip.md",
       "path": "docs/user-guides/routing-and-networking-protocols/unicast/rip.md",
-      "sha256": "cdfb0e3cc272925099c38d51a137c1f2e2cacb6f4e87deee14160737636ee949"
+      "sha256": "ee15956af6a271efee03d016090211db442895d4260c4e68f5830e78004aa9d2"
     },
     "https://manual.mikrotik.com/docs/user-guides/routing-and-networking-protocols/unicast/rpki.md": {
       "title": "RPKI",
@@ -1529,7 +1529,7 @@
       "title": "Filter",
       "markdown_url": "https://manual.mikrotik.com/docs/firewall-and-quality-of-service/firewall/filter.md",
       "path": "docs/firewall-and-quality-of-service/firewall/filter.md",
-      "sha256": "db4c22d562a953a84ae6e9ed8359fa059bf4c34b4b2150c0457377dc19bc4f89"
+      "sha256": "f9088d848f77c4d4e8146f944b48475dc7987e89d0766d855c68c2b9be13ec6c"
     },
     "https://manual.mikrotik.com/docs/firewall-and-quality-of-service/firewall/layer7.md": {
       "title": "Layer7",
@@ -2789,7 +2789,7 @@
       "title": "/cmr/client/forget",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/cmr/client/forget.md",
       "path": "docs/cli-reference/cmr/client/forget.md",
-      "sha256": "959b23fc3fd17d04ffdf73acea3737d597b6e953a21509f397d26fe39da259a7"
+      "sha256": "de4ac204fd7e5cad246e30593e782ad0b39d923ef6c3331b8b27fb6e6c42a5b5"
     },
     "https://manual.mikrotik.com/docs/cli-reference/cmr/client/pair.md": {
       "title": "/cmr/client/pair",
@@ -2951,7 +2951,7 @@
       "title": "/console/inspect",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/console/inspect.md",
       "path": "docs/cli-reference/console/inspect.md",
-      "sha256": "1cdce7844256f449f9bfeec14e40e55cd5b4a66568311c7eb741198f98059491"
+      "sha256": "5f04509e8fea64a27a69362e677346966f119cfa9f049bbc11413f61e9313499"
     },
     "https://manual.mikrotik.com/docs/cli-reference/console/settings.md": {
       "title": "/console/settings",
@@ -2963,7 +2963,7 @@
       "title": "/container",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/container.md",
       "path": "docs/cli-reference/container.md",
-      "sha256": "24202b5a57c28ab3bfa81156cd9d73b51be5959e163e911e0af10b4c7fcc7288"
+      "sha256": "caff484d99f5699b01ac4105c076caf461e6d77b9d6ae75022c35fee9d6c5e57"
     },
     "https://manual.mikrotik.com/docs/cli-reference/container/check-update.md": {
       "title": "/container/check-update",
@@ -3461,7 +3461,7 @@
       "title": "/interface/bridge",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/bridge.md",
       "path": "docs/cli-reference/interface/bridge.md",
-      "sha256": "c57dfb18f850008f576b3b586d093b331afd01876cbbfa9157a4f8d0bc8e7c6b"
+      "sha256": "e431607ff2ffca7bbc44cb77bb3cce066ace621fe35d637e80e3d2dc82599354"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/bridge/calea.md": {
       "title": "/interface/bridge/calea",
@@ -3485,7 +3485,7 @@
       "title": "/interface/bridge/filter",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/bridge/filter.md",
       "path": "docs/cli-reference/interface/bridge/filter.md",
-      "sha256": "39bcd00725a36a42e32521e4fae60167b3471fa8bdeaa8316583950f56a4b2e0"
+      "sha256": "b6a8dd85e5b9847ad770cc78d653f36fb51f19d90c2107c1a0a8c8230b9e389a"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/bridge/filter/reset-counters-all.md": {
       "title": "/interface/bridge/filter/reset-counters-all",
@@ -3533,7 +3533,7 @@
       "title": "/interface/bridge/nat",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/bridge/nat.md",
       "path": "docs/cli-reference/interface/bridge/nat.md",
-      "sha256": "5c65736ab028bda3df35139fc47eb58f1bb14b68aca09a3f6510401456fac204"
+      "sha256": "5282df0aca8dfce635fd47d7b35c68321dc19a30df34d835a4f4af721749ce30"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/bridge/nat/reset-counters-all.md": {
       "title": "/interface/bridge/nat/reset-counters-all",
@@ -3587,7 +3587,7 @@
       "title": "/interface/bridge/vlan/mvrp",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/bridge/vlan/mvrp.md",
       "path": "docs/cli-reference/interface/bridge/vlan/mvrp.md",
-      "sha256": "50830cada84b12818e4045120f1d2cc5e4d3eaf9c36e6503cacb177327a902ac"
+      "sha256": "daab79b9c72154717e50bc9472c4946eacc7d6fd782bf7d181f61e4caa3b5867"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/detect-internet.md": {
       "title": "/interface/detect-internet",
@@ -3671,7 +3671,7 @@
       "title": "/interface/ethernet/poe",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/ethernet/poe.md",
       "path": "docs/cli-reference/interface/ethernet/poe.md",
-      "sha256": "1344b9064f8c1af96ad66abd6800a124ad3eb50aaf45c63af46d9f6834c3693d"
+      "sha256": "69f5c665cbe008e7de6b1dcbe5abbf422e20e4b70792faa9bc1abda432dc3054"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/ethernet/poe/monitor.md": {
       "title": "/interface/ethernet/poe/monitor",
@@ -3719,7 +3719,7 @@
       "title": "/interface/ethernet/switch",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/ethernet/switch.md",
       "path": "docs/cli-reference/interface/ethernet/switch.md",
-      "sha256": "7c7aa5495bc29b58b0fdcb7b6a4946790f1240e8d1aa70188e59f24c6f4a0ec7"
+      "sha256": "a58abcfcac00a0536fc3a47107afe90e6a83a289db0d3e6ee00a3013577838d2"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/ethernet/switch/acl.md": {
       "title": "/interface/ethernet/switch/acl",
@@ -3779,25 +3779,25 @@
       "title": "/interface/ethernet/switch/l3hw-settings",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/ethernet/switch/l3hw-settings.md",
       "path": "docs/cli-reference/interface/ethernet/switch/l3hw-settings.md",
-      "sha256": "3a5aad30b6e3234ee025fae98fb46e35c703044d862e3f1868c93d67c06c5c0a"
+      "sha256": "eef2870b03bf71d80a38c2ba57d806200454a1a6356ed730b9cc51c371650f96"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/ethernet/switch/l3hw-settings/advanced.md": {
       "title": "/interface/ethernet/switch/l3hw-settings/advanced",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/ethernet/switch/l3hw-settings/advanced.md",
       "path": "docs/cli-reference/interface/ethernet/switch/l3hw-settings/advanced.md",
-      "sha256": "f08aa7a4965970add221b1e638378e74c7bfd470156924a537915ee942e7de67"
+      "sha256": "ea5bb8f4bf09df369f4aa9d7dbf95fdb8ab75df82da1b9df71a4a07cf714d29d"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/ethernet/switch/l3hw-settings/advanced/monitor.md": {
       "title": "/interface/ethernet/switch/l3hw-settings/advanced/monitor",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/ethernet/switch/l3hw-settings/advanced/monitor.md",
       "path": "docs/cli-reference/interface/ethernet/switch/l3hw-settings/advanced/monitor.md",
-      "sha256": "a09bc429f180759cff85b8cdd768bbdcd272cac219fd18c3846e1fc1c45b67eb"
+      "sha256": "3ea31418521cc932f0bb3e5d32bf18d787c8cbd0cb7ef39d00d43445d79db49c"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/ethernet/switch/l3hw-settings/monitor.md": {
       "title": "/interface/ethernet/switch/l3hw-settings/monitor",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/ethernet/switch/l3hw-settings/monitor.md",
       "path": "docs/cli-reference/interface/ethernet/switch/l3hw-settings/monitor.md",
-      "sha256": "f69f621e38ba983275ede71e18f11d426f751b5a97d776ade142b58a00d5710b"
+      "sha256": "164575a5b2527ed775b6663bbc2b79ff426853efaf6878e0d4ffffa2889bda94"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/ethernet/switch/mac-based-vlan.md": {
       "title": "/interface/ethernet/switch/mac-based-vlan",
@@ -3881,13 +3881,13 @@
       "title": "/interface/ethernet/switch/qos/monitor",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/ethernet/switch/qos/monitor.md",
       "path": "docs/cli-reference/interface/ethernet/switch/qos/monitor.md",
-      "sha256": "769f24ad70b0af4c7d9a7e91f891e07d88129d3d19e2390ee8c71f2dc1fb4ff5"
+      "sha256": "45beb81831e1b673fa0db1d7bec1ee8743e49404e82c4c2c08e8722048eda009"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/ethernet/switch/qos/port.md": {
       "title": "/interface/ethernet/switch/qos/port",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/ethernet/switch/qos/port.md",
       "path": "docs/cli-reference/interface/ethernet/switch/qos/port.md",
-      "sha256": "911f8892fd09f90e9e3a94eba85cbc308f4738a695da55d9bbcf0b2c1772abb0"
+      "sha256": "4e34eabaf5702382347381911840dc5c606a3c1e6a69aae9b83079dab09b85f8"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/ethernet/switch/qos/port/reset-counters.md": {
       "title": "/interface/ethernet/switch/qos/port/reset-counters",
@@ -3917,7 +3917,7 @@
       "title": "/interface/ethernet/switch/qos/settings",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/ethernet/switch/qos/settings.md",
       "path": "docs/cli-reference/interface/ethernet/switch/qos/settings.md",
-      "sha256": "2b5575f73a540464c76d7efc8487d2d2d2e9a123c118173e5687c130e1c98a59"
+      "sha256": "fde7fdf6b1426ccf75382db4997460bd9a608fa8ffdc85d0ef0a4e5991cea0a1"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/ethernet/switch/qos/tx-manager.md": {
       "title": "/interface/ethernet/switch/qos/tx-manager",
@@ -3929,7 +3929,7 @@
       "title": "/interface/ethernet/switch/qos/tx-manager/queue",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/ethernet/switch/qos/tx-manager/queue.md",
       "path": "docs/cli-reference/interface/ethernet/switch/qos/tx-manager/queue.md",
-      "sha256": "97927ccad41f018ddfb46ae949c07724e327e118c8a5c193299ac0c6a96afce8"
+      "sha256": "5807b7ea3c3315ef9de98a7ed376134484318e41d6bd62713defbb79e0257cc4"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/ethernet/switch/qos-group.md": {
       "title": "/interface/ethernet/switch/qos-group",
@@ -4187,7 +4187,7 @@
       "title": "/interface/lte/settings",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/lte/settings.md",
       "path": "docs/cli-reference/interface/lte/settings.md",
-      "sha256": "87bd00891a926e8284a9c1b76fbaf2dbc11c21c4492d814139218c468f802dea"
+      "sha256": "6fed8d6fefe3c9ad3f82a27edcc75fa6c71ef80460f876c093a9d17b774ee0ae"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/lte/show-capabilities.md": {
       "title": "/interface/lte/show-capabilities",
@@ -4205,13 +4205,13 @@
       "title": "/interface/macsec/monitor",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/macsec/monitor.md",
       "path": "docs/cli-reference/interface/macsec/monitor.md",
-      "sha256": "6ff065fcac6c5b7f3cd5ee1ad4e88142ae85529ce923e668b6bd29bb7b1a55a1"
+      "sha256": "cc731c6c3ab771d4e46bcd6e072e651ebdfed00a35d9e110ef0db943370cc1fb"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/macsec/profile.md": {
       "title": "/interface/macsec/profile",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/macsec/profile.md",
       "path": "docs/cli-reference/interface/macsec/profile.md",
-      "sha256": "6d762028a20881de8fb6895b4ae38cd96c0411b00fafc7730685e23885e061b7"
+      "sha256": "dbb8ffe978d3a7b7979c619edac00afd942a13149bd1490bc2fb85d4a437e26c"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/macsec/reset-counters.md": {
       "title": "/interface/macsec/reset-counters",
@@ -4535,7 +4535,7 @@
       "title": "/interface/vxlan",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/vxlan.md",
       "path": "docs/cli-reference/interface/vxlan.md",
-      "sha256": "fad487f7caf8637c72f52d7914f0b301abebb6e5adcb0d319c70142e43f368b3"
+      "sha256": "0bcee0c1540811867a510a75c8abfc00a852618806cd3a320c791e648b0dd867"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/vxlan/fdb.md": {
       "title": "/interface/vxlan/fdb",
@@ -4595,7 +4595,7 @@
       "title": "/interface/wifi",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wifi.md",
       "path": "docs/cli-reference/interface/wifi.md",
-      "sha256": "cf1481fa3d8e0b8588d851366622a26ad04e9035101606bc27b0ce130ed0d16d"
+      "sha256": "0e1f16c1ea9380f1e2a8bdafa25ace383b4b4f5fa9e135f60f13e9ea22457198"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/aaa.md": {
       "title": "/interface/wifi/aaa",
@@ -5321,7 +5321,7 @@
       "title": "/iot/lora",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/iot/lora.md",
       "path": "docs/cli-reference/iot/lora.md",
-      "sha256": "a36596afa33f64738d4a7c5c30004c593aad5bf9dee0bc932c8acf81e4bab9e9"
+      "sha256": "2bca4b0f8e2caaacf994578211cb6f3a7709ee3147266e3460fc0aee5ae16067"
     },
     "https://manual.mikrotik.com/docs/cli-reference/iot/lora/channels.md": {
       "title": "/iot/lora/channels",
@@ -6407,7 +6407,7 @@
       "title": "/ip/ssh",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/ip/ssh.md",
       "path": "docs/cli-reference/ip/ssh.md",
-      "sha256": "49e66128875f8e828aaad284bfd0d58f2da15fb96c883b31b4cebb6249425f40"
+      "sha256": "181a0e92e2ab4e9586879550984ebd0bed2a4e795973a5aa2663a611b00b9bac"
     },
     "https://manual.mikrotik.com/docs/cli-reference/ip/ssh/export-host-key.md": {
       "title": "/ip/ssh/export-host-key",
@@ -6425,7 +6425,7 @@
       "title": "/ip/ssh/known-hosts",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/ip/ssh/known-hosts.md",
       "path": "docs/cli-reference/ip/ssh/known-hosts.md",
-      "sha256": "018a627170d4e7e8aedd61c13cda80cd2cc8472fc5f22f7b0ce8b685b0688279"
+      "sha256": "3e2651b17ccc13fc0a04b36eaa4fabc9012d1e458d8f776f2e1e92c002dd06c4"
     },
     "https://manual.mikrotik.com/docs/cli-reference/ip/ssh/regenerate-host-key.md": {
       "title": "/ip/ssh/regenerate-host-key",
@@ -6707,7 +6707,7 @@
       "title": "/ipv6/pool",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/ipv6/pool.md",
       "path": "docs/cli-reference/ipv6/pool.md",
-      "sha256": "bda7f872358f1fd2379b74b9caeadf5173d1a916ee056b1743ec061ae55dbd21"
+      "sha256": "8b736f2df093b20836cfb138ad9650ccf197d53462fbec0dff0333c337f06b68"
     },
     "https://manual.mikrotik.com/docs/cli-reference/ipv6/pool/used.md": {
       "title": "/ipv6/pool/used",
@@ -7391,49 +7391,49 @@
       "title": "/routing/ospf/area",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/routing/ospf/area.md",
       "path": "docs/cli-reference/routing/ospf/area.md",
-      "sha256": "23ce0a6ffb13b4d629940c159c09a7b27fb63649803011192ba2590325a12b85"
+      "sha256": "83d0d29159f05e73b14773ad6f33d04484fb6ff221c0c45d7b21d41dbfa5b5ab"
     },
     "https://manual.mikrotik.com/docs/cli-reference/routing/ospf/area/range.md": {
       "title": "/routing/ospf/area/range",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/routing/ospf/area/range.md",
       "path": "docs/cli-reference/routing/ospf/area/range.md",
-      "sha256": "c4e10dfa53069b612ccd999572c8b5f3af9ca66546c37070d09f1671f1933605"
+      "sha256": "e8badbf36552a41245c21693b1042ceb0b73193ebe7492d443de245c4b970b74"
     },
     "https://manual.mikrotik.com/docs/cli-reference/routing/ospf/instance.md": {
       "title": "/routing/ospf/instance",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/routing/ospf/instance.md",
       "path": "docs/cli-reference/routing/ospf/instance.md",
-      "sha256": "a2dd89f92549dcd4f6bf03cbd82ed3b70190449c984c68d214222dfb11627bda"
+      "sha256": "62a202d2df8a0b06f49445f1d5fa2abfb8e2c4079b7f01590c732c1623a3e93e"
     },
     "https://manual.mikrotik.com/docs/cli-reference/routing/ospf/interface-template.md": {
       "title": "/routing/ospf/interface-template",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/routing/ospf/interface-template.md",
       "path": "docs/cli-reference/routing/ospf/interface-template.md",
-      "sha256": "05840eab5df534febc509d23698c4a212d9179d67275bed2fefaf6a99792fc33"
+      "sha256": "8493a8c797520f3a9c7edb70cdc7b8f5f335d9e9e06db194d564b77df8220bd5"
     },
     "https://manual.mikrotik.com/docs/cli-reference/routing/ospf/interface.md": {
       "title": "/routing/ospf/interface",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/routing/ospf/interface.md",
       "path": "docs/cli-reference/routing/ospf/interface.md",
-      "sha256": "58ce2a1743fa1f2159c116bc5af30ba84217c61bcee20081e6c1385243156518"
+      "sha256": "91c86fc68e25d5ec3b26225a0e95331941fe8a41eb7a972ef30f89816e138609"
     },
     "https://manual.mikrotik.com/docs/cli-reference/routing/ospf/lsa.md": {
       "title": "/routing/ospf/lsa",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/routing/ospf/lsa.md",
       "path": "docs/cli-reference/routing/ospf/lsa.md",
-      "sha256": "c56405b9b6c44f2fd7be6401dd7f87985bf5387d037a31034ab58ed52cfb9e93"
+      "sha256": "ea084d0358d8d2df49ec9d0dbac90f4ab9ecfbfebea7ba2d2a6fa9289a63e677"
     },
     "https://manual.mikrotik.com/docs/cli-reference/routing/ospf/neighbor.md": {
       "title": "/routing/ospf/neighbor",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/routing/ospf/neighbor.md",
       "path": "docs/cli-reference/routing/ospf/neighbor.md",
-      "sha256": "33757f6e9daa9b83bc6a6f6aaa5544aa12074d60610da8f1dec86fd6be0b1b60"
+      "sha256": "722cd26cd88ca16e422dcd6c173b764a45da4b5bf5a3bceb9291be5968078a3c"
     },
     "https://manual.mikrotik.com/docs/cli-reference/routing/ospf/static-neighbor.md": {
       "title": "/routing/ospf/static-neighbor",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/routing/ospf/static-neighbor.md",
       "path": "docs/cli-reference/routing/ospf/static-neighbor.md",
-      "sha256": "d423ee26854941e799a9611f37764fa719a73d22f9c12a201635e3d408d55cff"
+      "sha256": "7d696f8432128d3dc7f97a2e4f2f11d56847e85e2c350294e63383e3cb8f30b2"
     },
     "https://manual.mikrotik.com/docs/cli-reference/routing/pimsm.md": {
       "title": "/routing/pimsm",
@@ -8335,24 +8335,6 @@
       "path": "docs/cli-reference/system/swos/upgrade.md",
       "sha256": "317c2a19d38d0b4a806d5c21ef4904cec291087a29f2235f1825fef7b50a51a8"
     },
-    "https://manual.mikrotik.com/docs/cli-reference/system/sync-e.md": {
-      "title": "/system/sync-e",
-      "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/system/sync-e.md",
-      "path": "docs/cli-reference/system/sync-e.md",
-      "sha256": "68d46088ec8f3071e85876bd76050411337154b96f965f6448d65bccda924ed9"
-    },
-    "https://manual.mikrotik.com/docs/cli-reference/system/sync-e/monitor.md": {
-      "title": "/system/sync-e/monitor",
-      "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/system/sync-e/monitor.md",
-      "path": "docs/cli-reference/system/sync-e/monitor.md",
-      "sha256": "733fa618f20679385bb5e04b41d47275e71c56e61a2ba153fc9323526ce90a07"
-    },
-    "https://manual.mikrotik.com/docs/cli-reference/system/sync-e/port.md": {
-      "title": "/system/sync-e/port",
-      "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/system/sync-e/port.md",
-      "path": "docs/cli-reference/system/sync-e/port.md",
-      "sha256": "9a125d3c3be7c88c016f1b80fc4ff855de1fe70e1db656e1241769ae21ddd594"
-    },
     "https://manual.mikrotik.com/docs/cli-reference/system/telnet.md": {
       "title": "/system/telnet",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/system/telnet.md",
@@ -8567,7 +8549,7 @@
       "title": "/tool/netwatch",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/tool/netwatch.md",
       "path": "docs/cli-reference/tool/netwatch.md",
-      "sha256": "757424f48694875ab3e416ecd99db15102923beb6de8001dff753ae5839dcc68"
+      "sha256": "a22c961d676860f631de19975beba357654cb0f37cf1fc7e7a559580e5bc5286"
     },
     "https://manual.mikrotik.com/docs/cli-reference/tool/ping-speed.md": {
       "title": "/tool/ping-speed",
@@ -8819,13 +8801,7 @@
       "title": "/tr069-client",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/tr069-client.md",
       "path": "docs/cli-reference/tr069-client.md",
-      "sha256": "f8c8bade5e3598ddefd42525eda43bc9d1820b72c0abf24d996a9ecad9c3dc61"
-    },
-    "https://manual.mikrotik.com/docs/cli-reference/tr069-client/reset-tr069-config.md": {
-      "title": "/tr069-client/reset-tr069-config",
-      "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/tr069-client/reset-tr069-config.md",
-      "path": "docs/cli-reference/tr069-client/reset-tr069-config.md",
-      "sha256": "a6f2515b8d584b4e67b20e74e200d62f404009edf8b4a7ee14f941150589adf7"
+      "sha256": "26cfabc6a16b0eb262d1638b109a559355babfdf0b62a50c7e22e85ff8350a00"
     },
     "https://manual.mikrotik.com/docs/cli-reference/undo.md": {
       "title": "/undo",
@@ -8873,7 +8849,7 @@
       "title": "/user/ssh-keys",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/user/ssh-keys.md",
       "path": "docs/cli-reference/user/ssh-keys.md",
-      "sha256": "d7d49cd48f948ce7ed22651f634668d3e830c881f6c6a45a6df3f9b17bbcf281"
+      "sha256": "a04eb39ce6aca9d906fa05aa350d20c405bf7416784b78c61fe7559fc1845f62"
     },
     "https://manual.mikrotik.com/docs/cli-reference/user/ssh-keys/import.md": {
       "title": "/user/ssh-keys/import",
@@ -8885,7 +8861,7 @@
       "title": "/user/ssh-keys/private",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/user/ssh-keys/private.md",
       "path": "docs/cli-reference/user/ssh-keys/private.md",
-      "sha256": "8906370a3e2c9def734f3039185bc57dc859ff37eafa73c8973044b319903f35"
+      "sha256": "998d6183f1f56d6be8480e64d1abaf55dc8ccc7a4ad438c484f611ce8c48804f"
     },
     "https://manual.mikrotik.com/docs/cli-reference/user/ssh-keys/private/import.md": {
       "title": "/user/ssh-keys/private/import",
@@ -9095,811 +9071,811 @@
       "title": "Quick Guide - 5GHz RouterBOARD ax series",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-5ghz-routerboard-ax-series.md",
       "path": "hardware/quick-guide-5ghz-routerboard-ax-series.md",
-      "sha256": "e11abb82c46775947ffcfd3370465d9992c3736af2e7b435fc8b631061672b38"
+      "sha256": "c410ce16ffe7dd445e08a5ea69857daede699be08f88e486c501cc2608dd3e73"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-atl-lte18-kit.md": {
       "title": "Quick Guide - ATL LTE18 kit",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-atl-lte18-kit.md",
       "path": "hardware/quick-guide-atl-lte18-kit.md",
-      "sha256": "ec20ccce9122800ddefa3e4fdcdf1f6b60bae437792b1133eddd20462da1a31f"
+      "sha256": "d124afad01d5e5b6303f1194648757ff13d25f4776ae5237ca6ebbeaf0642ab2"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-audience-series.md": {
       "title": "Quick Guide - Audience series",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-audience-series.md",
       "path": "hardware/quick-guide-audience-series.md",
-      "sha256": "135659bb04ac89f5bceff1ce10a19b34e0adad39bcbaaa87b74cb8a0ea9ba6e3"
+      "sha256": "a3f2a1fd6b733977778d3bb3bc85a1a01f37687a8748582133ce4fb9c83256e6"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-cap-ax.md": {
       "title": "Quick Guide - cAP ax",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-cap-ax.md",
       "path": "hardware/quick-guide-cap-ax.md",
-      "sha256": "97afd1e9052a98370217d3329c51642a8108dfcdcf01bcbb369660ddbe9a6223"
+      "sha256": "9d8fc057582c2f2f68e4727dac97d5e1b638cba074152b6b03c7e6c6b4e8b9ab"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-cap-xl-ac.md": {
       "title": "Quick Guide - cAP XL ac",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-cap-xl-ac.md",
       "path": "hardware/quick-guide-cap-xl-ac.md",
-      "sha256": "f3af408cd1c8fbdb2d120b504ef3409c946ab78956cb6fd772142f52553da42f"
+      "sha256": "f2922fa313b8605e4571b66b787daf2bcde84e8a33093cc4388f78693705b0f4"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-ccr2004-16g-2s-plus-pc.md": {
       "title": "Quick Guide - CCR2004-16G-2S+PC",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-ccr2004-16g-2s-plus-pc.md",
       "path": "hardware/quick-guide-ccr2004-16g-2s-plus-pc.md",
-      "sha256": "a43d114e2950108eb1f789c5607a587fb353f3d451126f3429608d1470cf328f"
+      "sha256": "7cda835c9fa041a62cb84f91fe125cc7c9a899d56c0a2aff57d8e6901b9004f2"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-ccr2004-16g-2s-plus.md": {
       "title": "Quick Guide - CCR2004-16G-2S+",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-ccr2004-16g-2s-plus.md",
       "path": "hardware/quick-guide-ccr2004-16g-2s-plus.md",
-      "sha256": "c4d08a709cf093da0f376b9edc34b764eac91dc31176ca1f7fea6e1461045799"
+      "sha256": "499790dd637df56daf642f811b50298b6d5aec3c60d0a72269a8d4e55ca912b9"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-ccr2004-1g-12s-plus-2xs.md": {
       "title": "Quick Guide - CCR2004-1G-12S+2XS",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-ccr2004-1g-12s-plus-2xs.md",
       "path": "hardware/quick-guide-ccr2004-1g-12s-plus-2xs.md",
-      "sha256": "cefcb3d938ffb01737dcecadafc5e68f71905787ffe46809afe570776edb38f6"
+      "sha256": "42f7ff349d8f991ea3f29341e0a139d5a90ba4b8fcff9db5658f04fb98d3bf62"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-ccr2004-1g-2xs-pcie.md": {
       "title": "Quick Guide - CCR2004-1G-2XS-PCIe",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-ccr2004-1g-2xs-pcie.md",
       "path": "hardware/quick-guide-ccr2004-1g-2xs-pcie.md",
-      "sha256": "105ec98ae29d331549faff96e0d2b7fe11ebd3a5c0a4c92893212662b0dd0ca8"
+      "sha256": "7fc8a7311c6074afa81f64a1196ec423a425010254c5947b4ceb82500042e83e"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-ccr2116-12g-4s-plus.md": {
       "title": "Quick Guide - CCR2116-12G-4S+",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-ccr2116-12g-4s-plus.md",
       "path": "hardware/quick-guide-ccr2116-12g-4s-plus.md",
-      "sha256": "efcd80fa216f62d015bfe552344f8321c1ebda7f59ec26651b9a4a00ccd1a535"
+      "sha256": "3e5dcc13e48e38b253581b5ec65afc2578ca4506c95a8f2919cc45a624922dfa"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-ccr2216-1g-12xs-2xq.md": {
       "title": "Quick Guide - CCR2216-1G-12XS-2XQ",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-ccr2216-1g-12xs-2xq.md",
       "path": "hardware/quick-guide-ccr2216-1g-12xs-2xq.md",
-      "sha256": "70f50a692cfdd4abf48ba41a4ead886e5f36fe2ece40bfe56ecfd855df467c7e"
+      "sha256": "0ee0b31407bc3832521520087c6c47beedcd86abf5fbbe5941f0f1ca6fa84dcd"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-chateau-5g-ax.md": {
       "title": "Quick Guide - Chateau 5G ax",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-chateau-5g-ax.md",
       "path": "hardware/quick-guide-chateau-5g-ax.md",
-      "sha256": "4ac2899338609733faf96830ee4600f28eac5b6d9224b78996cf21f2c26cfa75"
+      "sha256": "2f97b1b6c2d4a56f8b19f04578288fa6509f32562f278d3f4c0bbf36798553e7"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-chateau-5g-r16.md": {
       "title": "Quick Guide - Chateau 5G R16",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-chateau-5g-r16.md",
       "path": "hardware/quick-guide-chateau-5g-r16.md",
-      "sha256": "05f46babb0d88aa2ddc391d738171752a4e34aed01067b98f63917982e5c789e"
+      "sha256": "cf8c81ef56a79a8730d3155e8272e90e6969d1df2a833e51e4acab78da63861a"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-chateau-5g.md": {
       "title": "Quick Guide - Chateau 5G",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-chateau-5g.md",
       "path": "hardware/quick-guide-chateau-5g.md",
-      "sha256": "73f23eb0af0c523a33d24447f421fd2dff1bb6267e2b5cf9e061a6ed7b7ce97b"
+      "sha256": "0f40216b7d2a2cdda5a57c72b2c7f993084d29485e25ffd95c101a3947953f0b"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-chateau-lte18-ax.md": {
       "title": "Quick Guide - Chateau LTE18 ax",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-chateau-lte18-ax.md",
       "path": "hardware/quick-guide-chateau-lte18-ax.md",
-      "sha256": "61e5f4d50dfaf701f63cd770b0c5391fa1a4d07db8d0e54f355cdbb2d9cfcfdb"
+      "sha256": "be362a867c310d354cf01c3a9c56c5ba9263759309b150456b99774feaa7bfdc"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-chateau-lte6-ax.md": {
       "title": "Quick Guide - Chateau LTE6 ax",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-chateau-lte6-ax.md",
       "path": "hardware/quick-guide-chateau-lte6-ax.md",
-      "sha256": "aca8c656b4e082cd06f540dd02272fa432b7a176e5db91f01885056f1b2dede3"
+      "sha256": "b525cb90b271319f7fabd3e961df7a45160f3428b64d8acb9bec7e4526531a77"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-chateau-lte6-us-us-version.md": {
       "title": "Quick Guide - Chateau LTE6-US (US version)",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-chateau-lte6-us-us-version.md",
       "path": "hardware/quick-guide-chateau-lte6-us-us-version.md",
-      "sha256": "c8c65015fffc8a519084ad69ff797cac6ae008138fade422b60059db106751e6"
+      "sha256": "683ca1ba5acb6d7577d0fa26f40def665ee56f17f5da5d0e3e69e5459360d4d4"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-crs106-1c-5s.md": {
       "title": "Quick Guide - CRS106-1C-5S",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-crs106-1c-5s.md",
       "path": "hardware/quick-guide-crs106-1c-5s.md",
-      "sha256": "963d6ce570798d8e6959267a629d474531a42a8469c4219c7ee797958cd08b50"
+      "sha256": "eee59df0bb374143c963d95613643471fda3f122990ee2c79fab5148ddd1aab4"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-crs112-8p-4s-in.md": {
       "title": "Quick Guide - CRS112-8P-4S-IN",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-crs112-8p-4s-in.md",
       "path": "hardware/quick-guide-crs112-8p-4s-in.md",
-      "sha256": "4415d60ed5922fd21c1726215d666d68fbcedf4fc2240ca7cb2d3690833cedb9"
+      "sha256": "a246232955ff0303d6341b28ae0c21ed340c7da46562cb9d8918ba331453f6ef"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-crs305-1g-4s-plus-out.md": {
       "title": "Quick Guide - CRS305-1G-4S+OUT",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-crs305-1g-4s-plus-out.md",
       "path": "hardware/quick-guide-crs305-1g-4s-plus-out.md",
-      "sha256": "cfcf529ce8dbc6afeb9f7bb92a3b3246f6ec32bafa1e899adf46a395a5dc7521"
+      "sha256": "61dfbeb0a9fa33e9de5d65ee8bed0acb23f9b5c1d95224dd4a05dffe6c82eccc"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-crs310-1g-5s-4s-plus-in.md": {
       "title": "Quick Guide - CRS310-1G-5S-4S+IN",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-crs310-1g-5s-4s-plus-in.md",
       "path": "hardware/quick-guide-crs310-1g-5s-4s-plus-in.md",
-      "sha256": "366e69aba14c198ec7c9a725c2c0e5127469f9c53bc53d900be569b9f6a846a4"
+      "sha256": "cd435c297fddcb75b51a52c42305cae6bbec30ff5493157298b3b90db3a4171f"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-crs310-8g-plus-2s-plus-in.md": {
       "title": "Quick Guide - CRS310-8G+2S+IN",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-crs310-8g-plus-2s-plus-in.md",
       "path": "hardware/quick-guide-crs310-8g-plus-2s-plus-in.md",
-      "sha256": "f3dd53ca94ed63938895ede2d72a568c091c6f32ec0e1c6d951ec7b0b62b95af"
+      "sha256": "b73a67bc0f07c4392c15264a29609d487c64e356ebb5166058a5d53b7e40b81d"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-crs312-4c-plus-8xg-rm.md": {
       "title": "Quick Guide - CRS312-4C+8XG-RM",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-crs312-4c-plus-8xg-rm.md",
       "path": "hardware/quick-guide-crs312-4c-plus-8xg-rm.md",
-      "sha256": "6943a1262e14330fee2581dcf8faf08458be5c5229ce51d672eee33102af7030"
+      "sha256": "0f9ca61d24d73f18aa9add07362f5b2db5d8152fd031aedc43fee60e41a7c90b"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-crs318-16p-2s-plus-out.md": {
       "title": "Quick Guide - CRS318-16P-2S+OUT, CRS318-1Fi-15Fr-2S-OUT",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-crs318-16p-2s-plus-out.md",
       "path": "hardware/quick-guide-crs318-16p-2s-plus-out.md",
-      "sha256": "ddcb42b92b8999f3a919143a6c8f61391d5c7dc643364a0c4b0f346304c1da7d"
+      "sha256": "2d0bc96af4deee317d242003e62bcd5da9adb497656bc69043e9f8e563deac88"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-crs320-8p-8b-4s-plus-rm.md": {
       "title": "Quick Guide - CRS320-8P-8B-4S+RM",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-crs320-8p-8b-4s-plus-rm.md",
       "path": "hardware/quick-guide-crs320-8p-8b-4s-plus-rm.md",
-      "sha256": "2949e697bfa270d7cbdebb397975e5587ac21b6fe39548850a4c36958ba325f8"
+      "sha256": "bf3fbf388bc9b8f5937ff4550b69c1b9a4ec0fa7fbd49d8752731e4481678a00"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-crs326-24s-plus-2q-plus-rm.md": {
       "title": "Quick Guide - CRS326-24S+2Q+RM",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-crs326-24s-plus-2q-plus-rm.md",
       "path": "hardware/quick-guide-crs326-24s-plus-2q-plus-rm.md",
-      "sha256": "b7f7dc55170922b3bc6fdb761d92ce5e827e15cfcdc787f6b405016970240a13"
+      "sha256": "ac1926053f9dbf9ea6fe1c948b60f5b93e135b42b4b3aa95aed906a282ddb787"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-crs354-48g-4s-plus-2q-plus.md": {
       "title": "Quick Guide - CRS354-48G-4S+2Q+RM",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-crs354-48g-4s-plus-2q-plus.md",
       "path": "hardware/quick-guide-crs354-48g-4s-plus-2q-plus.md",
-      "sha256": "29041f68cd56830156567d8c8c4d4b87360d8435ce04834305d612d2aa165220"
+      "sha256": "328514ef904d13caa498864461d79a1c49d17201336305dbe7ecab9274caa10b"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-crs504-4xq-in.md": {
       "title": "Quick Guide - CRS504-4XQ-IN",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-crs504-4xq-in.md",
       "path": "hardware/quick-guide-crs504-4xq-in.md",
-      "sha256": "216db99146bd64e31fb41938a573b39e9fb37e95b4d5ef55c917a4e2ee98233c"
+      "sha256": "fe1dce6fc92f4452cbd56c4dd876b5c3d0a8af64c914df542c0c3b6a70fb5c4c"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-crs504-4xq-out.md": {
       "title": "Quick Guide - CRS504-4XQ-OUT",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-crs504-4xq-out.md",
       "path": "hardware/quick-guide-crs504-4xq-out.md",
-      "sha256": "e2d3e9df0aa559ece97663b2f3945afcfdb4bb562fd17837cb91e59eb91861ef"
+      "sha256": "7411e2f16a75d85ffd10da04563ac8bc26feae3b450ff4713bb8a1fb42194503"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-crs510-8xs-2xq-in.md": {
       "title": "Quick Guide - CRS510-8XS-2XQ-IN",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-crs510-8xs-2xq-in.md",
       "path": "hardware/quick-guide-crs510-8xs-2xq-in.md",
-      "sha256": "c8b83e9e4afc666feef7f14e68147a3cab764c4e524caf185427856888d91458"
+      "sha256": "ee469018dba791053436bdce2f718b498462ce8e64402a9f5233729d4fab6da3"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-crs518-16xs-2xq-rm.md": {
       "title": "Quick Guide - CRS518-16XS-2XQ-RM",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-crs518-16xs-2xq-rm.md",
       "path": "hardware/quick-guide-crs518-16xs-2xq-rm.md",
-      "sha256": "1ed827bd71fe37f0185d3dcfedd772b9e6b4ff37b5c2bc5f30693a58ca22cc4e"
+      "sha256": "5c44301cad25ebdc4cc28c2278c8821b165dfcbec5c930df6d649781fbca41d5"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-css610-1gi-7r-2s-plus-out.md": {
       "title": "Quick Guide - CSS610-1Gi-7R-2S+OUT",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-css610-1gi-7r-2s-plus-out.md",
       "path": "hardware/quick-guide-css610-1gi-7r-2s-plus-out.md",
-      "sha256": "41426ae49904ed36f6c7d47b6313660defe777689c938809f9c5f6b7912ab58d"
+      "sha256": "b41a890ad37cfbaf2508fb2ecf233799bc91a5376b7b6c4a5f0d30c9442885be"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-css610-8g-2s-plus-in.md": {
       "title": "Quick Guide - CSS610-8G-2S+IN",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-css610-8g-2s-plus-in.md",
       "path": "hardware/quick-guide-css610-8g-2s-plus-in.md",
-      "sha256": "4bf74d86b45c50de7c58da865d1351964c6542f649825c30c6b55bf99e8d4c92"
+      "sha256": "d5a515201d62e57a03a925e3ff8ec7518dcf0b77852553557f4ec5fe6b0a3145"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-css610-8p-2s-plus-in.md": {
       "title": "Quick Guide - CSS610-8P-2S+IN",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-css610-8p-2s-plus-in.md",
       "path": "hardware/quick-guide-css610-8p-2s-plus-in.md",
-      "sha256": "862b3dfaf62a91377c742e5e60d07b5e56ea007c14a9fdac8e1e1e7b5895d3a6"
+      "sha256": "0799c10fbf1c3d3c4668dcfbaf5c1988300b660f60b1c60ab1be7cf08ad8eec5"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-css610-8p-2s-plus-out.md": {
       "title": "Quick Guide - CSS610-8P-2S+OUT",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-css610-8p-2s-plus-out.md",
       "path": "hardware/quick-guide-css610-8p-2s-plus-out.md",
-      "sha256": "aff3d77ab504a721bd1794919834c20251313f84323950e445770bb633013bc4"
+      "sha256": "ab52de60985085c4920a54d3b7963b8a00d4d93cf4fa7b8b826f94f78081001b"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-cube-60g-series.md": {
       "title": "Quick Guide - Cube 60G series",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-cube-60g-series.md",
       "path": "hardware/quick-guide-cube-60g-series.md",
-      "sha256": "7aa380c27008ad0aa585009675c5ce28ee7bf53abdce7ac30e2340c3cb582970"
+      "sha256": "217238e72bd17f11c5be634331d8d0a0e438d1630d547cb1957ba5ff4883aff7"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-cube-60pro-series.md": {
       "title": "Quick Guide - Cube 60Pro Series",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-cube-60pro-series.md",
       "path": "hardware/quick-guide-cube-60pro-series.md",
-      "sha256": "bd53854ac843a0926a648fd13bc2b2835607054045a37d8daa2456a85e810169"
+      "sha256": "640d8438450801379e282bfd2e9b22eeec5036a369dda58894cceb8b94e7694c"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-ftc11xg.md": {
       "title": "Quick Guide - FTC11XG",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-ftc11xg.md",
       "path": "hardware/quick-guide-ftc11xg.md",
-      "sha256": "ad8cbe0b4338c3b7f94ad624f5fbe5fcd2dd92e9790f47495fa7464aef033b7c"
+      "sha256": "ceb97691af825e0998d15527c66f131a9ed3bfd3461061959ce442e9a750fd43"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-ftc21-ups.md": {
       "title": "Quick Guide - FTC21-ups",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-ftc21-ups.md",
       "path": "hardware/quick-guide-ftc21-ups.md",
-      "sha256": "296b1fefce4ae203aa1eafb22f1a1a231826e45fe878b75ad2f5ad485c78e2d2"
+      "sha256": "e958ab492f876a5c975c9a1c8344fc1a691a8c219775af54a3cfabf6aae87dbf"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-ftc21.md": {
       "title": "Quick Guide - FTC21",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-ftc21.md",
       "path": "hardware/quick-guide-ftc21.md",
-      "sha256": "3aee239324be5e748f7acef632172b678e2a59a65ee74deb6a2db335603f1dbd"
+      "sha256": "bb6170abc31d52640713b8318496bc667ab86821bdecab0a3949c58417d3e40d"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g1-b.md": {
       "title": "Quick Guide G1-b",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g1-b.md",
       "path": "hardware/quick-guide-g1-b.md",
-      "sha256": "933e931d91ab6d17837358fe912301ebc46f7a27198c052808e07588ad32b9e7"
+      "sha256": "adcbb9f9e51662b4233fa7f718f458c02b1a667478198b02a42cf620c50f7f56"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g1-c.md": {
       "title": "Quick Guide G1-c",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g1-c.md",
       "path": "hardware/quick-guide-g1-c.md",
-      "sha256": "fe2c5a5c2405b252215f0bfbb89f5b0464f5596b03eac18bff249e68fafb3a48"
+      "sha256": "3aa6f01a44ba825207c78bd126d2c4ba975b1179830a5f5c3ab167b110744326"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g1-crs-series.md": {
       "title": "Quick Guide G1 CRS series",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g1-crs-series.md",
       "path": "hardware/quick-guide-g1-crs-series.md",
-      "sha256": "765f483d7329376f2680321ad3062d2650e77ad9da62c1b3a33839ffbd73bdb6"
+      "sha256": "15f441a66318e93b75c53c82f500bcaeda3042191afc053e87ff337a2e8e3a49"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g1-css106-series.md": {
       "title": "Quick Guide - G1 CSS106 series",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g1-css106-series.md",
       "path": "hardware/quick-guide-g1-css106-series.md",
-      "sha256": "3a86a75a087474fe4cca4a879047f5e2eb2a6db84f9787be6b62d976cb3ea5ea"
+      "sha256": "ded9d7bec2ec183b59bbf1948c0d3af88971474827fb3abecef1936cc75faa77"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g1-d.md": {
       "title": "Quick Guide G1-d",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g1-d.md",
       "path": "hardware/quick-guide-g1-d.md",
-      "sha256": "a9ac1a61ae0d4794723792957b1bd2ac450035e462f8f6c8bca365efe5db1dcf"
+      "sha256": "59794dd4858a039b5a2a77b17e99fa54162d36c06da09a24c86929cb48eab274"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g1-m-series.md": {
       "title": "Quick Guide - G1 M series",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g1-m-series.md",
       "path": "hardware/quick-guide-g1-m-series.md",
-      "sha256": "a117576a0de15f6d98cd8bd0d093c6aae9d28fa483bf1d7ab3371da81bfa5169"
+      "sha256": "51d9e7fbee34822e8fd72e7754fa8e7dc7966638f8a694e3ef5dcd103e0ded6c"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g10a.md": {
       "title": "Quick Guide G10a",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g10a.md",
       "path": "hardware/quick-guide-g10a.md",
-      "sha256": "6d75dad7c977df3088e2e14016439940ecb9ec791a175022d0235badef39653e"
+      "sha256": "c48eb79a9d51ca4787e6feea2f7c007619a25c89a8f9d39a24c6a024a6cf3c04"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g10b.md": {
       "title": "Quick Guide G10b",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g10b.md",
       "path": "hardware/quick-guide-g10b.md",
-      "sha256": "74102ec12cfb97f7212f53e8c5cc860a475361fed253d72233611a11b746c208"
+      "sha256": "42ff45a47a8df7564692a8a76dd96d83c8b9cf9da699aac17404f7a92fa75076"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g11.md": {
       "title": "Quick Guide G11",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g11.md",
       "path": "hardware/quick-guide-g11.md",
-      "sha256": "d287d47f41bf7c696d76b4b8b4925666babdac93d6dd863ab214fe72a9df6ec9"
+      "sha256": "477e0d16e5abbe1bddff441df86c4b0c7f0412856395fa67e5e2de42dbfede17"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g12-a.md": {
       "title": "Quick Guide G12-a",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g12-a.md",
       "path": "hardware/quick-guide-g12-a.md",
-      "sha256": "fb2e4f286d40918969dfc69d1c9a05774dd0328823a4997862da7b73c368d91a"
+      "sha256": "ee1b683b57b0a7e23612d8be176a98c0581388aa95823aec621b9d533ca254eb"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g12-b.md": {
       "title": "Quick Guide G12-b",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g12-b.md",
       "path": "hardware/quick-guide-g12-b.md",
-      "sha256": "fb2cafb0abfafadfeb9401a0973a2d1758695f923b40080ebb6291da1ff387b8"
+      "sha256": "9f1301c3628eb311aa6a0862b47958e9f43f6bce88e48f62636f6ef8404329cd"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g14-a-hap-ac-lte6.md": {
       "title": "Quick Guide G14-a-hap-ac-lte6",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g14-a-hap-ac-lte6.md",
       "path": "hardware/quick-guide-g14-a-hap-ac-lte6.md",
-      "sha256": "b90e8a5be17e0ab54a1d805511cbc403b0ebd4912029214ed614340178d1030a"
+      "sha256": "264857a3c1f24ce29bdb2ffd8b27e6314629b8341acdd773a67cd81402ce965c"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g14-b-chateau-lte12.md": {
       "title": "Quick Guide G14-b - Chateau LTE12",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g14-b-chateau-lte12.md",
       "path": "hardware/quick-guide-g14-b-chateau-lte12.md",
-      "sha256": "e24812738c331b6518117d8f4017edb48a091f923712d313efabda05acdf7ac2"
+      "sha256": "0a1351fb1beb3598d0250a2f60d09125ec75337b302f990b04209a7a9e08d3a6"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g15.md": {
       "title": "Quick Guide G15",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g15.md",
       "path": "hardware/quick-guide-g15.md",
-      "sha256": "93ef4240a7a784788b95f94f9a112b550f57e8f1413ae522c523453e3d668b2d"
+      "sha256": "e04dd6a7589a0616962863ffcb803356cf788de7f71b22f9fc83072aeb9804d3"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g16-a-lhgr-kit-series.md": {
       "title": "Quick Guide G16-a - LHGR kit series",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g16-a-lhgr-kit-series.md",
       "path": "hardware/quick-guide-g16-a-lhgr-kit-series.md",
-      "sha256": "b2c9cf91562390929b13511b1bf0a840dcc242494f661c4a0dfec8fd3f322126"
+      "sha256": "28483af1837a8b38b8e70c9225eb7c364317362341380a8d4409b8e778af66c8"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g16-b-sxtr-kit-series.md": {
       "title": "Quick Guide G16-b - SXTR kit series",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g16-b-sxtr-kit-series.md",
       "path": "hardware/quick-guide-g16-b-sxtr-kit-series.md",
-      "sha256": "500e42bc89e3f60da150141b09d08dcfbd99f537b93ed65dba7d4c04221a75fe"
+      "sha256": "f391eef86e2407ae104d62ffb3b3aa558067326752f8dcf96f89fbfac5146888"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g17-a-wap-lr8-kit.md": {
       "title": "Quick Guide G17-a - wAP LR8 kit",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g17-a-wap-lr8-kit.md",
       "path": "hardware/quick-guide-g17-a-wap-lr8-kit.md",
-      "sha256": "be680322d61f904d3e93dba5125971684d5a651d989bea69817a0a4559d66d44"
+      "sha256": "8d0266b109ee6d530480eed05c31e3cc110e9c148971300a7d34a0d480400935"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g17-b-wap-lr9-kit.md": {
       "title": "Quick Guide G17-b - wAP LR9 kit",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g17-b-wap-lr9-kit.md",
       "path": "hardware/quick-guide-g17-b-wap-lr9-kit.md",
-      "sha256": "b5a44e8baa2cb484375735a553fe8a100d82f8355cf19110b2e56408c5fd45f2"
+      "sha256": "49d792418a59766b1d9fec6a0633f02c39da4eea5152c316b8fd0dffec1e3e40"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g19-b-lr-mini-pcie-card.md": {
       "title": "Quick Guide G19-b - LR mini PCIe card series",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g19-b-lr-mini-pcie-card.md",
       "path": "hardware/quick-guide-g19-b-lr-mini-pcie-card.md",
-      "sha256": "d5bdd59b5676f7ca6c719962bbce3b2db095ddfa7bad69a5a687197903d09f3d"
+      "sha256": "7bb9119949bedd29c0420eba588f0e03b6925bc2e6302e9c8a0367ff3459d01f"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g19-c-5ghz-mini-pcie-card.md": {
       "title": "Quick Guide G19-c - 5GHz mini PCIe card series",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g19-c-5ghz-mini-pcie-card.md",
       "path": "hardware/quick-guide-g19-c-5ghz-mini-pcie-card.md",
-      "sha256": "f4743ff00caa54a020328d693adc9cc2d926daf5a96b18a437fd4a3938c861d1"
+      "sha256": "061c7ee4540a6b7e5005a63dcd505951c9ae0992722d587fdda287e1e6aafb73"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g19-d-2-4-ghz-mini-pcie.md": {
       "title": "Quick Guide G19-d - 2.4 GHz mini PCIe card series",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g19-d-2-4-ghz-mini-pcie.md",
       "path": "hardware/quick-guide-g19-d-2-4-ghz-mini-pcie.md",
-      "sha256": "6922056c023d21a321671673690c7eb4df4963a563d4fe16b4e6c3fc25072e66"
+      "sha256": "8746047d7c6c1af04b7b264083c1aa46740d5edb3f068ea9699eab738b640c8c"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g19-lte-mini-pcie-card.md": {
       "title": "Quick Guide G19-a - LTE mini PCIe card series",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g19-lte-mini-pcie-card.md",
       "path": "hardware/quick-guide-g19-lte-mini-pcie-card.md",
-      "sha256": "03b73088a110a974bc1eeea2f44997d6682638ff8c8f484665fa72b8d2b95f2c"
+      "sha256": "d6743ec389709495154a303489df3eba50b4af3a28ae6f78fb161f9a14d08010"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g2.md": {
       "title": "Quick Guide G2",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g2.md",
       "path": "hardware/quick-guide-g2.md",
-      "sha256": "a9e92790606261ccfe898ca02df9b9e2322bd04bfd7ce30d9782d988d533eb6c"
+      "sha256": "1c7e680315aec926591a86f301fe9427a7095448b87db773c02ef55292ff4dbe"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g20-5ghz-routerboard-series.md": {
       "title": "Quick Guide G20 - 5GHz RouterBOARD series",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g20-5ghz-routerboard-series.md",
       "path": "hardware/quick-guide-g20-5ghz-routerboard-series.md",
-      "sha256": "b1dcef1863c5a6b428e26bc0381a9bc1494f1c8fcc5b9b2d5496875ed28f154a"
+      "sha256": "bd6fd7cbecbbf0f3f5e8aa1ea97c22c15a2b7d7f6ce2e91518d1e3a568610b74"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g3.md": {
       "title": "Quick Guide G3",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g3.md",
       "path": "hardware/quick-guide-g3.md",
-      "sha256": "48a6b1d6eb5dda4844b194e4969e1f68c905fe39d82b28b5aaa4631fd51ddb64"
+      "sha256": "364ac21d4be16be2d59f2af0b9cc6b3d67d6e43d07943615906b962d8b1ac897"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g4.md": {
       "title": "Quick Guide G4",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g4.md",
       "path": "hardware/quick-guide-g4.md",
-      "sha256": "b12607205a3a55f8c2c9d5fbdcc8580749ba7082dcf6b347aca6881f7d96d514"
+      "sha256": "f486b8bcc1a0a4c2209e4df5a5319a8f0ffed581b497a4e28ef356c6517fb1b4"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g5.md": {
       "title": "Quick Guide G5",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g5.md",
       "path": "hardware/quick-guide-g5.md",
-      "sha256": "de4791b6c1f3e86a9cc5046cbbff56526cf624fed0cb9209c1ea78d21c363696"
+      "sha256": "ae26ca88fcfad7943aacf55e7ba9c433ff578db9e852992e7de399f696caa786"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g6.md": {
       "title": "Quick Guide G6",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g6.md",
       "path": "hardware/quick-guide-g6.md",
-      "sha256": "c3dfdb77432c28854717cb2ca0a03df65b62dc73803b0db043508189ea090f58"
+      "sha256": "223ecd69863b6cd839b9f3420eaa42593e5ffaf8a7fdb022f46483a6e0d55727"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g7-basebox-2.md": {
       "title": "Quick Guide G7 - BaseBox 2",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g7-basebox-2.md",
       "path": "hardware/quick-guide-g7-basebox-2.md",
-      "sha256": "7460f11f079644061afce2257f357023844e27892285c46efcc9624010adb5d2"
+      "sha256": "693ce847d8fd490225568ea0941e5d84a7ab476a90431b50ad5de2d4b1a718a1"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g8-a-cube-lite60.md": {
       "title": "Quick Guide G8-a - Cube Lite60",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g8-a-cube-lite60.md",
       "path": "hardware/quick-guide-g8-a-cube-lite60.md",
-      "sha256": "79a4a7c0ee5e79c54690aec31116bc8dc2d5f4b265a10ef4e72510a782c94e14"
+      "sha256": "37a02106598d4888b0c1e8cd939e5cb42ca926f06bef5eaa9492ec492008b17a"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g8-b-wap-60g-series.md": {
       "title": "Quick Guide G8-b - wAP 60G series",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g8-b-wap-60g-series.md",
       "path": "hardware/quick-guide-g8-b-wap-60g-series.md",
-      "sha256": "3aab5d066b30d4af301c53aefad2e6d400b858a7de66382fbce1cd8a8407e0de"
+      "sha256": "c350ef421727c95f0d29bd23c2de6101f1e51d510cfc32a7bf14b1b6adda9a76"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g8-c-lhg-60g-series.md": {
       "title": "Quick Guide G8-c - LHG 60G series",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g8-c-lhg-60g-series.md",
       "path": "hardware/quick-guide-g8-c-lhg-60g-series.md",
-      "sha256": "e9113c2fe23e9065b2f043a249f685eb587c57d9737ee5fd53ea838247093498"
+      "sha256": "1a4d95c3652a2ec811467f16073831c05b1ea53ea4529a1e2ff4b21e192aa27a"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g9-a.md": {
       "title": "Quick Guide G9-a",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g9-a.md",
       "path": "hardware/quick-guide-g9-a.md",
-      "sha256": "f2e85fc8e89750327838cfbf6bf29972038889f32bd5509d338a51f0bf7efe61"
+      "sha256": "8ed6d08fb6cfcd3b5479a98a01561a20e437ca8b33c0918838d4f7cd1964d804"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-g9-b.md": {
       "title": "Quick Guide G9-b",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-g9-b.md",
       "path": "hardware/quick-guide-g9-b.md",
-      "sha256": "ebd0e8a7e93a0b2ecd271fd9d4a29189ef31929079a11772661ad096909114a8"
+      "sha256": "d12696b8fdcb2d2b093fcc93b328828c9acdb616fb72e6e9d57abb9a8ee8a0f9"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-gpen21.md": {
       "title": "Quick Guide - GPEN21",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-gpen21.md",
       "path": "hardware/quick-guide-gpen21.md",
-      "sha256": "ea48f64f97f4bb8312c624da7f0f2ea8bda7c660fb21dffabb79b19b31fa68b7"
+      "sha256": "d9495001b6e746c16896e4a8753ee925f31161d2a23d92596f4f3086376d194a"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-groovea-52.md": {
       "title": "Quick Guide GrooveA 52",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-groovea-52.md",
       "path": "hardware/quick-guide-groovea-52.md",
-      "sha256": "2d0ac973819d33b456d37da6d66cacfe98430e24b948fc9b24c3cdaf9001792a"
+      "sha256": "ac8e6606c4be6d1b9a0dc0d4a4f560387eaa68f4c76cf5955252ddb3e151c049"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-hap-ac-3.md": {
       "title": "Quick Guide - hAP acÂ³",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-hap-ac-3.md",
       "path": "hardware/quick-guide-hap-ac-3.md",
-      "sha256": "f428313368ea3416a6098e4c17d43d9cf81933649395ce995433a5476c1151f7"
+      "sha256": "8c0d8dddfd6bc26e5e026c180572ffc6a46b4d30dcc6c48c55fb9c1d13362470"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-hap-ac.md": {
       "title": "Quick Guide - hAP ac",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-hap-ac.md",
       "path": "hardware/quick-guide-hap-ac.md",
-      "sha256": "6d066cb71ae71c62227fb5ed7dd1f62cbeef719ce34c22b49dfa128d12a45750"
+      "sha256": "93f3e482566f903ca24d2ebc09d2c968e2fa2e24e95049d551658ba59725ee45"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-hap-ax-3.md": {
       "title": "Quick Guide - hAP axÂ³",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-hap-ax-3.md",
       "path": "hardware/quick-guide-hap-ax-3.md",
-      "sha256": "6f28d31fc5117b51410705e92e41afd853c3140cd16f655dc7f311938608bc7c"
+      "sha256": "14228268771e417d966cb7040637881f186e33c989ee70ecbba4a6ebae7885af"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-hap-ax-lite-lte6.md": {
       "title": "Quick Guide - hAP ax lite LTE6",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-hap-ax-lite-lte6.md",
       "path": "hardware/quick-guide-hap-ax-lite-lte6.md",
-      "sha256": "c7f46158bf4b612440c855b422500e813c8dda220bf8d57148c42265dc5774ab"
+      "sha256": "4660cc9ec4fab71bb20eba2ee71f46d6416d07f7054aa6709e26c578ad2e6b09"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-hap-ax-lite.md": {
       "title": "Quick Guide - hAP ax lite",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-hap-ax-lite.md",
       "path": "hardware/quick-guide-hap-ax-lite.md",
-      "sha256": "4da58b974644d0c6d0d19a2999775a3eb13af40a55d8bd7e9787c6eadc9ebee2"
+      "sha256": "1702ea0f9f87d81243e4cffc5af122303ba556796be85d8035a07978573a489e"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-hap-ax.md": {
       "title": "Quick Guide - hAP axÂ²",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-hap-ax.md",
       "path": "hardware/quick-guide-hap-ax.md",
-      "sha256": "859e615d6ceff3748610c2ff14dbc2f6d721f46d9234416c9dfd794873fcfe82"
+      "sha256": "a861a8bd19e39296220f377cf97028e20d561526a958a6d9452aec2d86121b1f"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-hex.md": {
       "title": "Quick Guide - hEX",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-hex.md",
       "path": "hardware/quick-guide-hex.md",
-      "sha256": "898caa548b16bf8febd5f140c693422b02e3b51663351526c7739772f6048803"
+      "sha256": "69a11f6ddb7a80a98fdf2c1e1de60c4a67296ed3480790d920f65cccb3ae5c93"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-knot-lr8-kit.md": {
       "title": "Quick Guide - KNOT LR8 kit",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-knot-lr8-kit.md",
       "path": "hardware/quick-guide-knot-lr8-kit.md",
-      "sha256": "8318d765481147873d40c9371c21432570a6518d40be923b4aca7442883a98eb"
+      "sha256": "2e6b3261fc6532b1fcb8c68ae54b5f12b525e08930d8aa8ca4c8cd8341a66ac8"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-knot-lr9-kit.md": {
       "title": "Quick Guide - KNOT LR9 kit",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-knot-lr9-kit.md",
       "path": "hardware/quick-guide-knot-lr9-kit.md",
-      "sha256": "cff0ef8daa129d63f7f1208b57b761b6e8d7a70248af573b1aac23c0cb3316d4"
+      "sha256": "92d70682df890892405ca88e01c78845f97e05a1d39e33a8f1e8db92f4d74a40"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-knot-r5.md": {
       "title": "Quick Guide - KNOT (r5)",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-knot-r5.md",
       "path": "hardware/quick-guide-knot-r5.md",
-      "sha256": "a3321677b989a0530aca3f7a74d0502f1578164a50c4b3bd005f52ff7c9b3614"
+      "sha256": "4718609bab819fa221114092e29870b50dcd604aaebd085b992c23850c2fe02a"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-l009uigs-2haxd-in.md": {
       "title": "Quick Guide - L009UiGS-2HaxD-IN",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-l009uigs-2haxd-in.md",
       "path": "hardware/quick-guide-l009uigs-2haxd-in.md",
-      "sha256": "284209d971af0d082d421b62015b195babf581968e94e11c5b70ddce8462aa1e"
+      "sha256": "4e52b29e2f334eecf672f58b9a35bf66d3d31d5c2d13c4b0d8e9a6f04f8689c7"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-l009uigs-rm.md": {
       "title": "Quick Guide - L009UiGS-RM",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-l009uigs-rm.md",
       "path": "hardware/quick-guide-l009uigs-rm.md",
-      "sha256": "45d900e23db71900e8de47ad1eb6050ff736101e01177ef83bc49c8f483e08c5"
+      "sha256": "f1442ea55f250299a31bddb279bd59eac8fa9637300b932dc87ac4e59784611e"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-l23ugsr-5haxd2haxd.md": {
       "title": "Quick Guide - L23UGSR-5HaxD2HaxD",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-l23ugsr-5haxd2haxd.md",
       "path": "hardware/quick-guide-l23ugsr-5haxd2haxd.md",
-      "sha256": "7d3104a4709b7d2d02797fef26fcb33a7e3d98fcc126a5c3b00aa3d2877e8ede"
+      "sha256": "e81317e6df3b60af7f4a93eca0b03015e4235fc323c628ad7c383f7cad5f5df0"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-ldf-lte6-kit.md": {
       "title": "Quick Guide - LDF LTE6 kit",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-ldf-lte6-kit.md",
       "path": "hardware/quick-guide-ldf-lte6-kit.md",
-      "sha256": "0464b5fdc5f6b65356e80d020c1f6d505979a99324d95d77571aa21a4307339f"
+      "sha256": "dbcff9435fa52285550e762bb1dee2cdb1ab1e83f30b1b0e0b8fca21755cc63c"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-lhgg-lte6-kit.md": {
       "title": "Quick Guide - LHGG LTE6 kit",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-lhgg-lte6-kit.md",
       "path": "hardware/quick-guide-lhgg-lte6-kit.md",
-      "sha256": "a7249ad4863783adc35410e972a0882a9712d75cfc709d86a54ef5535129cdcf"
+      "sha256": "465f814196f325e6da81f8aaa98e751f1fbb9e2777a8e8f9faf39cfc2157e774"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-lhggm-and-eg18-ea.md": {
       "title": "Quick Guide - LHGGM&EG18-EA",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-lhggm-and-eg18-ea.md",
       "path": "hardware/quick-guide-lhggm-and-eg18-ea.md",
-      "sha256": "1f0c309a1ee2b21e837182a1540201952b0e3da4117a9e254c25f746f91838b1"
+      "sha256": "615d7cf42777d3dabac6d84b6aa153d2a3e193dd3a1db6944915a0f25870ab41"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-ltap-lr8-lte-kit.md": {
       "title": "Quick Guide - LtAP LR8 LTE kit",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-ltap-lr8-lte-kit.md",
       "path": "hardware/quick-guide-ltap-lr8-lte-kit.md",
-      "sha256": "ed1f439b528bb65e3bc015fa37e008f8a84220a3b12199ff02d4a0be00bf633c"
+      "sha256": "e9c72178c10c150e58b94f31be145032154d886f3da42004d17eeaefbe7cc24b"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-ltap-lr8-lte6-kit.md": {
       "title": "Quick Guide - LtAP LR8 LTE6 kit",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-ltap-lr8-lte6-kit.md",
       "path": "hardware/quick-guide-ltap-lr8-lte6-kit.md",
-      "sha256": "cadb31bf8f58866cd80ade781067e15a359ae82a648301491f0736485e583ed0"
+      "sha256": "a3fdc8111d23dbcbac0ec94f5417c07e4261c0fc45e70b4c75a066ea853a5be5"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-ltap-lr9-lte-kit.md": {
       "title": "Quick Guide - LtAP LR9 LTE kit",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-ltap-lr9-lte-kit.md",
       "path": "hardware/quick-guide-ltap-lr9-lte-kit.md",
-      "sha256": "48dbfa236d27d68f6d7dd406afb7225d702c1782715c439945d43349fd9a6098"
+      "sha256": "9775eab61add0d53dc442dd1b54ff35b3fc5f8d08eae27e772fa594fa2f1b5c5"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-ltap-series.md": {
       "title": "Quick Guide - LtAP series",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-ltap-series.md",
       "path": "hardware/quick-guide-ltap-series.md",
-      "sha256": "aa75cada2b71b10502dd789e86c8a87de3a3afc746364c1cdce900d9faeb622c"
+      "sha256": "a74c314b6e8d524af4002ca7cf281691fdb215cca7066d3e57455d7921e37fb8"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-mantbox-2-12s.md": {
       "title": "Quick Guide - mANTBox 2 12s",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-mantbox-2-12s.md",
       "path": "hardware/quick-guide-mantbox-2-12s.md",
-      "sha256": "9989ccad11147ff2762cd40fed0b19f42567e5dc263e56e103137e57ecf231ff"
+      "sha256": "14916c9aded5e84ea5b5845283248b5fe6b2680f38aba5c77318dd4b483e4327"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-mantbox-5-series.md": {
       "title": "Quick Guide - mANTBox 5 Series",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-mantbox-5-series.md",
       "path": "hardware/quick-guide-mantbox-5-series.md",
-      "sha256": "8f262117e50ade323a4b8bd1afb4e37f6af1d4a4654a3c7e8485e06f83c180f4"
+      "sha256": "e3b07e186eb65baf3bd78a7f0394c0c196670fe38e92744260e18994685ff1b9"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-mantbox-52-15s.md": {
       "title": "Quick Guide - mANTBox 52 15s",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-mantbox-52-15s.md",
       "path": "hardware/quick-guide-mantbox-52-15s.md",
-      "sha256": "d78477c48c81cf0b793c82fa9f3aeaca016d910cd7f9b6f8b20bf14855f8ff86"
+      "sha256": "12aa80402e2be21c1a8b18788b6cf71dd4eef6fb0239369c72c7669b789a9119"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-netbox-5.md": {
       "title": "Quick Guide - NetBox 5",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-netbox-5.md",
       "path": "hardware/quick-guide-netbox-5.md",
-      "sha256": "95efa55185eee6334ee88e3de4bc92451e9c26b5fdf9d5db676d7941b794fa22"
+      "sha256": "71e6af96d6c8a63c9d5e87f29edff51530e8b4cc031e2fc817caa6906606b769"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-netfiber-9.md": {
       "title": "Quick Guide - netFiber 9",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-netfiber-9.md",
       "path": "hardware/quick-guide-netfiber-9.md",
-      "sha256": "8f16e4b689af9b4934baccadf1b19af0d5e39703ea9984bdd97f58e3d8845c42"
+      "sha256": "f6a1b85c191a7ab76b6f8a674592ecff1d3ba6bbfcb7514dc061a63e35f48811"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-netmetal-5-series.md": {
       "title": "Quick Guide - NetMetal 5 series",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-netmetal-5-series.md",
       "path": "hardware/quick-guide-netmetal-5-series.md",
-      "sha256": "920995b4f3e9ebd4bdeac8e44bceab5f32166b9a29f37d50336f824b9dcf69c0"
+      "sha256": "ce6649eb8b435d3d5e4f1fa55c92d870e8b1992868eb9b3f3e66d90c594a7347"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-netmetal-ac.md": {
       "title": "Quick Guide - NetMetal acÂ²",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-netmetal-ac.md",
       "path": "hardware/quick-guide-netmetal-ac.md",
-      "sha256": "4e83db6908ed36eea17f2cb83046712023138259aa07deb630e216ed8f5a8044"
+      "sha256": "09e4fa36a3f0d9ac946d4c8f4dfc54b832890a8d81f19e1b7ccfe9bffed27951"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-nray-series.md": {
       "title": "Quick Guide - nRAY series",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-nray-series.md",
       "path": "hardware/quick-guide-nray-series.md",
-      "sha256": "adf82f1ad85a7b5c2cc132b45b368d5ff2bb35dd2fda3626c23ca5d82f547885"
+      "sha256": "3b593bc6fa588cb4a38f7f18f3f9d81d6296c9f5c9dcd82ae1692d431059a43e"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-pwr-line-ap-series.md": {
       "title": "Quick Guide - PWR-LINE AP series",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-pwr-line-ap-series.md",
       "path": "hardware/quick-guide-pwr-line-ap-series.md",
-      "sha256": "163d3d033174830dfccff6d4563d2c1d8a1db0c3a2da2d63842f4487873c0f44"
+      "sha256": "22082c2611d653b4eb3a121854a605acf2219465aa64a20c18084c74f7a77c5a"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-r11e-lr2.md": {
       "title": "Quick Guide - R11e-LR2",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-r11e-lr2.md",
       "path": "hardware/quick-guide-r11e-lr2.md",
-      "sha256": "c901258dad1259d312b817339b1bbae377fb41985909f05a5d05474a36058f72"
+      "sha256": "088faf4c83f11ba7e2692e420ba9ca09bc87a6897d6353568647c19a431ec249"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-r11el-ec200a-eu.md": {
       "title": "Quick Guide - R11eL-EC200A-EU",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-r11el-ec200a-eu.md",
       "path": "hardware/quick-guide-r11el-ec200a-eu.md",
-      "sha256": "9a30f7529e0f41d3dea7a99d97bf019edbfbb86ea72899be1ca3c8d4b7b9f53e"
+      "sha256": "47b76c1022885756688ac9d8452906989642f4913a933a3f3f648fc2afafc8a4"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-r11el-fg621-ea.md": {
       "title": "Quick Guide - R11eL-FG621-EA",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-r11el-fg621-ea.md",
       "path": "hardware/quick-guide-r11el-fg621-ea.md",
-      "sha256": "e3d8b8ae85bbcd6b65f9761f055fb7d37c8474c4d373acd8fa36406ab22fc1b0"
+      "sha256": "2f85c2e68d6a18b02aee4d87ade422d58180ea0fc05e0471caaf7ea1afbb6b56"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-rb4011igs-plus-5hacq2hnd-in.md": {
       "title": "Quick Guide - RB4011iGS+5HacQ2HnD-IN",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-rb4011igs-plus-5hacq2hnd-in.md",
       "path": "hardware/quick-guide-rb4011igs-plus-5hacq2hnd-in.md",
-      "sha256": "4270fdda44df1a42d9cc24a3386ba6bf062fee952133253b24c9a2236213fc7a"
+      "sha256": "026f8778ab0c37100123cdd3f1de36129ce5a51c5f8797689ea2f5d5ea549838"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-rb5009ug-plus-s-plus-in.md": {
       "title": "Quick Guide - RB5009UG+S+IN",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-rb5009ug-plus-s-plus-in.md",
       "path": "hardware/quick-guide-rb5009ug-plus-s-plus-in.md",
-      "sha256": "3970c0f8d4696fa6a337fcc121219db77b3f7240cb3d87261a8e93a19bd356f3"
+      "sha256": "77dc2a33d21676b4bddbcd9c7c6cf07a0e9b0e42f64ade4cb9a77f28ec1d4764"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-rb5009upr-plus-s-plus-in.md": {
       "title": "Quick Guide - RB5009UPr+S+IN",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-rb5009upr-plus-s-plus-in.md",
       "path": "hardware/quick-guide-rb5009upr-plus-s-plus-in.md",
-      "sha256": "36fa6a53c769c4cd7047b828bfa6dc79380253b33582485e17016fee464db816"
+      "sha256": "4a4c3104040f95d05c5b9d881d9c5f7dabd19065c6b4b3cf1fa3a2328b7ef872"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-rb5009upr-plus-s-plus-out.md": {
       "title": "Quick Guide - RB5009UPr+S+OUT",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-rb5009upr-plus-s-plus-out.md",
       "path": "hardware/quick-guide-rb5009upr-plus-s-plus-out.md",
-      "sha256": "780ef916ecfca7c6341a7b023e983010c70653394c6daca68b017126c49fc567"
+      "sha256": "50c81d121608eacfaa62f5660ac5329d502e85e35883750365f3e16836e74128"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-rb912uag-2hpnd.md": {
       "title": "Quick Guide - RB912UAG-2HPnD",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-rb912uag-2hpnd.md",
       "path": "hardware/quick-guide-rb912uag-2hpnd.md",
-      "sha256": "e08d821aa2df23e75378435923050c8e5c91369364463c4be23650e999074c8e"
+      "sha256": "099a00e0b24dc5c865816183ee93d01edb6c9c75dbf6404d7475c120f6a7cf44"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-rb960pgs-pb-powerbox-pro.md": {
       "title": "Quick Guide - RB960PGS-PB (PowerBox Pro)",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-rb960pgs-pb-powerbox-pro.md",
       "path": "hardware/quick-guide-rb960pgs-pb-powerbox-pro.md",
-      "sha256": "5ad946944f281d2d73d6cdcc8b7a14fc62fef06a5dc46fbdafa3b6f7fd70f81d"
+      "sha256": "373f01a10628d732af48efc068cf966bf38ec0498202be10fa0a4345086b6198"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-rbftc11.md": {
       "title": "Quick Guide - RBFTC11",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-rbftc11.md",
       "path": "hardware/quick-guide-rbftc11.md",
-      "sha256": "4c72a4e9d3e8b349bbb642cc3083c23dabf70988cf42f6897074a70109e76dcb"
+      "sha256": "f5b6caf4306ae8692a19732c653dc40d918a7291ce60127166b4688fd11b8cf9"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-rbmapl-2nd.md": {
       "title": "Quick Guide RBmAPL-2nD",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-rbmapl-2nd.md",
       "path": "hardware/quick-guide-rbmapl-2nd.md",
-      "sha256": "f9e1be6516d38bb3e295a8efa96cfc3efa2b093c1290f7a6c53d9380ad0a547a"
+      "sha256": "b15bbe8db61a6044e919372e5a70f6bca9b9dff4f33a570635e436323b8739e8"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-sxt-lte6-kit-us.md": {
       "title": "Quick Guide - SXT LTE6 kit-US",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-sxt-lte6-kit-us.md",
       "path": "hardware/quick-guide-sxt-lte6-kit-us.md",
-      "sha256": "a063c043ea64ed15c8f356464999645ed252c35c8bdba9f7a44e65841cf05dcc"
+      "sha256": "6cba7ebd765da6c9da01c1a5a322821ab7602b79cf0815cb8d6d12e3c3962ad4"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-tg-bt5-in.md": {
       "title": "Quick Guide - TG-BT5-IN",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-tg-bt5-in.md",
       "path": "hardware/quick-guide-tg-bt5-in.md",
-      "sha256": "c97bfeacd85373df270a2b7a7fdb64b648bbdbd36a1f68f3d425b593e81858f2"
+      "sha256": "1e4c696aa703a4579866397600042b39ac02f5daed67866c980c18766ccf61a4"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-tg-bt5-out.md": {
       "title": "Quick Guide - TG-BT5-OUT",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-tg-bt5-out.md",
       "path": "hardware/quick-guide-tg-bt5-out.md",
-      "sha256": "2af6ab74a55185bf369875c8ef1caf283984e1a8c4f7bd360a84b746f34983a3"
+      "sha256": "59fee9ff2199412ac962871aa17a7d041e1a9b1b40f9df0db3ce945d6cb7a52d"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-wap-ac-series.md": {
       "title": "Quick Guide - wAP ac series",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-wap-ac-series.md",
       "path": "hardware/quick-guide-wap-ac-series.md",
-      "sha256": "b3e1734ef532e6869e407b07d927272db832761dcc75360d82ce1398d0178cc7"
+      "sha256": "4d7fb56edee6d2c8c420ef2332591ca5d9abd684b15da6d572b1e5a0dfb54721"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-wap-lr2-kit.md": {
       "title": "Quick Guide - wAP LR2 kit",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-wap-lr2-kit.md",
       "path": "hardware/quick-guide-wap-lr2-kit.md",
-      "sha256": "33e36f34d9d0403489ad1b134ac89d37fde517c2366dff802f8d064f812f58d9"
+      "sha256": "7524448fddee45a67972fe6c8bceb7d8cf39488d6b47093ae7bca998f6c8548d"
     },
     "https://manual.mikrotik.com/hardware/quick-guide-wap-r-ac-series.md": {
       "title": "Quick Guide - wAP R ac series",
       "markdown_url": "https://manual.mikrotik.com/hardware/quick-guide-wap-r-ac-series.md",
       "path": "hardware/quick-guide-wap-r-ac-series.md",
-      "sha256": "baca6d4b88d3894b8d1959eaf4403f215d7ae236b6623cedd9c842bd4c5a4c1d"
+      "sha256": "8d3bf411226114201b85a43d8fb292f71e4c40b639e075e1c730c484cb5acff9"
     },
     "https://manual.mikrotik.com/hardware/safety-and-regulatory-information-wap-ax.md": {
       "title": "Safety and regulatory information - wAP ax",
       "markdown_url": "https://manual.mikrotik.com/hardware/safety-and-regulatory-information-wap-ax.md",
       "path": "hardware/safety-and-regulatory-information-wap-ax.md",
-      "sha256": "97e9953750432372f2cbd61a28c109bd9833a5f6c79af401df48168c5ff6eca1"
+      "sha256": "59e997f2ad49e763530bd4974d5f125e40856b35f79561bd8d686c1dbe5b9c4a"
     },
     "https://manual.mikrotik.com/hardware/safety-regulatory-information-chateau.md": {
       "title": "Safety and regulatory information - Chateau LTE6",
       "markdown_url": "https://manual.mikrotik.com/hardware/safety-regulatory-information-chateau.md",
       "path": "hardware/safety-regulatory-information-chateau.md",
-      "sha256": "3fc8288e78035df92aa3ecadd82842aee25efe09aefbd7a98af2f4fcb43021fe"
+      "sha256": "af80e777a0ff53fa29247616c3c136527b6a25ad1b4f69213886348e9bdd1110"
     },
     "https://manual.mikrotik.com/hardware/safety-regulatory-information-chateau-2.md": {
       "title": "Safety and regulatory information - Chateau Pro ax",
       "markdown_url": "https://manual.mikrotik.com/hardware/safety-regulatory-information-chateau-2.md",
       "path": "hardware/safety-regulatory-information-chateau-2.md",
-      "sha256": "9b1a25f25ff66db608bb0c57aef449019c288647582a5bd587b9647a13474817"
+      "sha256": "20a30801bd827117728ce78522651dc5490c325d5982dd23fae0063089dffc54"
     },
     "https://manual.mikrotik.com/hardware/safety-regulatory-information-crs326-4c.md": {
       "title": "Safety and regulatory information - CRS326-4C+20G+2Q+RM",
       "markdown_url": "https://manual.mikrotik.com/hardware/safety-regulatory-information-crs326-4c.md",
       "path": "hardware/safety-regulatory-information-crs326-4c.md",
-      "sha256": "ddc4dbdd67c3d4b9e4b75cb2bee7b26eb5ae9c9a9519447b099a5c1dc8d7e767"
+      "sha256": "b4ee6fa48735c84c66d1c7872f1791bbbba36958c3497bbd8f7f6df69d85251a"
     },
     "https://manual.mikrotik.com/hardware/safety-regulatory-information-css318.md": {
       "title": "Safety and Regulatory information - CSS318-16G-2S+IN",
       "markdown_url": "https://manual.mikrotik.com/hardware/safety-regulatory-information-css318.md",
       "path": "hardware/safety-regulatory-information-css318.md",
-      "sha256": "883e43a49d770c080cd913badd055d4827da0d25573f90a2d6c535eed33dbec8"
+      "sha256": "4f2e17a287cd1b3e65b930a5433ba9f0ab94692eaddde3cd4a9ca710d7360944"
     },
     "https://manual.mikrotik.com/hardware/safety-regulatory-information-css326.md": {
       "title": "Safety and Regulatory information - CSS326-24G-2S+RM",
       "markdown_url": "https://manual.mikrotik.com/hardware/safety-regulatory-information-css326.md",
       "path": "hardware/safety-regulatory-information-css326.md",
-      "sha256": "b723a500aa3e29aa9a333dcbd4843afef1cb4674f31a14934bb23337359d3212"
+      "sha256": "6aeb4c7e0450df535e7a9aad975463dd0d6b9c3fbb2bd866305ed492e9dbaa45"
     },
     "https://manual.mikrotik.com/hardware/safety-regulatory-information-lhgg-lte6.md": {
       "title": "Safety and regulatory information - LHGG LTE6 kit",
       "markdown_url": "https://manual.mikrotik.com/hardware/safety-regulatory-information-lhgg-lte6.md",
       "path": "hardware/safety-regulatory-information-lhgg-lte6.md",
-      "sha256": "1acfce7b9c52838bafa9c6dd76d3896f1fb37a2d50afac403373d1da3354d7c3"
+      "sha256": "da2bd2aa0b732e710a92501376fe58bc501e354deff44a6d26c72ad3ee639de9"
     },
     "https://manual.mikrotik.com/hardware/safety-regulatory-information-ltap-lte6.md": {
       "title": "Safety and regulatory information - LtAP LTE6 kit",
       "markdown_url": "https://manual.mikrotik.com/hardware/safety-regulatory-information-ltap-lte6.md",
       "path": "hardware/safety-regulatory-information-ltap-lte6.md",
-      "sha256": "bc3eb5c7a170997fcb5005e45cf4084e58c02b82c9408b81a13a8fd17c138a45"
+      "sha256": "6229d479b635f09eabab958c6fc3a2457adf1dac65fa02dd2251dae1f5aa718a"
     },
     "https://manual.mikrotik.com/hardware/safety-regulatory-information-mantbox.md": {
       "title": "Safety and Regulatory information - mANTBox ax 15s Lite",
       "markdown_url": "https://manual.mikrotik.com/hardware/safety-regulatory-information-mantbox.md",
       "path": "hardware/safety-regulatory-information-mantbox.md",
-      "sha256": "6ea0cd64ea7c62fb5dc00090e6a00186fa56f5a4b3a78a5e5470465c0afb145c"
+      "sha256": "09f70552ce0c0323bc06f6fd16b2b6c9c8471f2f2f17f5c5aeb2b8d0fefd72b2"
     },
     "https://manual.mikrotik.com/hardware/safety-regulatory-information-netbox-5.md": {
       "title": "Safety and Regulatory information - NetBox 5 ax Lite",
       "markdown_url": "https://manual.mikrotik.com/hardware/safety-regulatory-information-netbox-5.md",
       "path": "hardware/safety-regulatory-information-netbox-5.md",
-      "sha256": "138fcc20b83beb624913aead6e047e7a006d63d552ff0518b8001bf49d59a961"
+      "sha256": "e0d13a9da3ae6d46556e5c4b27cb59eea757e28ac579af236c4dda00154d9113"
     },
     "https://manual.mikrotik.com/hardware/safety-regulatory-information-netmetal.md": {
       "title": "Safety and regulatory information - NetMetal ax",
       "markdown_url": "https://manual.mikrotik.com/hardware/safety-regulatory-information-netmetal.md",
       "path": "hardware/safety-regulatory-information-netmetal.md",
-      "sha256": "8e9b60d0867579d984073a6cec7d6244c86bfd550a33b4d662be002fa6e4f7fe"
+      "sha256": "8cc109e9df87ec82006da2ceb36b0b7b6b388df10d30110726740c072538d58e"
     },
     "https://manual.mikrotik.com/hardware/safety-regulatory-information-sxtr.md": {
       "title": "Safety and Regulatory information - SXTR&FG621-EA",
       "markdown_url": "https://manual.mikrotik.com/hardware/safety-regulatory-information-sxtr.md",
       "path": "hardware/safety-regulatory-information-sxtr.md",
-      "sha256": "b33235ccdb88f35dc51df53855f84930aeb63bedf1da735cb6c59a8bac9a3697"
+      "sha256": "10e3ec5c24a3e185c4771bb2f25fe1235e81aee8375c4d9cf7e82627ad94e5d1"
     },
     "https://manual.mikrotik.com/hardware/safety-regulatory-information-wap-lte.md": {
       "title": "Safety and regulatory information - wAP LTE kit",
       "markdown_url": "https://manual.mikrotik.com/hardware/safety-regulatory-information-wap-lte.md",
       "path": "hardware/safety-regulatory-information-wap-lte.md",
-      "sha256": "a6ee028c12381a2b38bad5582d390c11b6f9354835a7b6f35d67b7b2236fb0c4"
+      "sha256": "dcf7a07d1b43699028ff40e11851e215ffdf21950fcb7c19bb53cbced798d06a"
     },
     "https://manual.mikrotik.com/hardware/cube-60g-ac.md": {
       "title": "Cube 60G ac",
@@ -10121,7 +10097,7 @@
       "title": "CCR2004-16G-2S+PC",
       "markdown_url": "https://manual.mikrotik.com/hardware/ccr2004-16g-2s-plus-pc.md",
       "path": "hardware/ccr2004-16g-2s-plus-pc.md",
-      "sha256": "cab078813c9a6362e34a7e571b3b0ec3aeb6c30495c77c3665619333952f11d7"
+      "sha256": "af58569a9d989776ffda2ffc62c5071adb7135f2b6fdc8ac3d0fc4a081b366fa"
     },
     "https://manual.mikrotik.com/hardware/ccr2004-16g-2s-plus.md": {
       "title": "CCR2004-16G-2S+",
@@ -10283,7 +10259,7 @@
       "title": "ROSE Data Server",
       "markdown_url": "https://manual.mikrotik.com/hardware/rose-data-server.md",
       "path": "hardware/rose-data-server.md",
-      "sha256": "880bef5b6cb29e1df211e6bd356672abd078068041bec2914717ba0efbb14cb6"
+      "sha256": "1fe4bb0dd0931ce620de7a3fe318c77a7d47960049ab2909f56f77267d421f40"
     },
     "https://manual.mikrotik.com/hardware/audience.md": {
       "title": "Audience",
@@ -10499,7 +10475,7 @@
       "title": "IAQM-THC2PV-W and IAQM-THC2PV-G",
       "markdown_url": "https://manual.mikrotik.com/hardware/iaqm-thc2pv-w-and-iaqm-thc2pv-g.md",
       "path": "hardware/iaqm-thc2pv-w-and-iaqm-thc2pv-g.md",
-      "sha256": "5db843cc5a5ad1809a57d06f496ea88e0bbeacefe4ffe7ffb589b4bc2e4ed595"
+      "sha256": "5a7dd75ce7da77b816dfe0745cd3c3b7e0396164469b47965da93c27b3ea7fec"
     },
     "https://manual.mikrotik.com/hardware/knot-embedded-lte4-ec25-eu-and-kne.md": {
       "title": "KNOT Embedded LTE4 EC25-EU&KNe",
@@ -11045,7 +11021,7 @@
       "title": "CRS326-4C+20G+2Q+RM",
       "markdown_url": "https://manual.mikrotik.com/hardware/crs326-4c-plus-20g-plus-2q-plus-rm.md",
       "path": "hardware/crs326-4c-plus-20g-plus-2q-plus-rm.md",
-      "sha256": "6ba05b1594fc41174cb389998b4b54498733c09767749af008df5611614c7de4"
+      "sha256": "9aa524056ffe65a5c3b7df43f3b2633fd2ab27643c2f7f27cc5ef51ca23eafad"
     },
     "https://manual.mikrotik.com/hardware/crs328-24p-4s-plus-rm.md": {
       "title": "CRS328-24P-4S+RM",

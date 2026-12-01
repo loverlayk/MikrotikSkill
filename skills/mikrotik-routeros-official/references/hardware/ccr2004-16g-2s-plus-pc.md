@@ -18,7 +18,7 @@ Up to 300% faster than the previous CCR1009 routers - in a blissful silence! Lux
 - In the case of device failure, please disconnect it from power. The fastest way to do so is by unplugging the power plug from the power outlet.
 - This is a Class A product. In a domestic environment, this product might cause radio interference in which case the user might be required to take adequate measures
 
-![](../img/image2020-2-5_14-43-45.badge.webp)
+![](../img/electric-shock.badge.webp)
 
  Electric shock hazard. This equipment is to be serviced by trained personnel only
 

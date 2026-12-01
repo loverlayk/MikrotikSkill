@@ -1,10 +1,10 @@
 # MikroTik RouterOS Official Manual — Sync Manifest
 
 Source: https://manual.mikrotik.com/llms.txt
-Index SHA-256: `b84b4ec25968636a545404b67f6f913414b52dd47f3fafdb430432bf35d75307`
-Pages in current index: 1902
-Pages changed/written: 148
-Pages removed: 0
+Index SHA-256: `49c43adae81375a4890f5e661e8d8822b090bd1f0d448e750952d11f780e17cd`
+Pages in current index: 1898
+Pages changed/written: 199
+Pages removed: 4
 Pages failed: 0
 
 - [AAA and User Management](docs/authentication-authorization-accounting.md) `1369d6987464`
@@ -17,11 +17,11 @@ Pages failed: 0
 - [User Manager](docs/authentication-authorization-accounting/user-manager.md) `c88238f7d0da`
 - [User](docs/authentication-authorization-accounting/user.md) `814cf3ee0a6c`
 - [Bridging and Switching](docs/bridging-and-switching.md) `26f9415d6596`
-- [L3 Hardware Offloading](docs/bridging-and-switching/l3-hardware-offloading.md) `5791fa40eb2d`
-- [MACsec](docs/bridging-and-switching/macsec.md) `a26eb6d2613a`
+- [L3 Hardware Offloading](docs/bridging-and-switching/l3-hardware-offloading.md) `8f97a56eb531`
+- [MACsec](docs/bridging-and-switching/macsec.md) `e052a85e99dd`
 - [MACVLAN](docs/bridging-and-switching/macvlan.md) `8135bf84fc73`
 - [Marvell Prestera switch chip features](docs/bridging-and-switching/marvell-prestera-switch-chip-features.md) `e0524d54aa2a`
-- [Quality of Service](docs/bridging-and-switching/quality-of-service.md) `c82317c6e154`
+- [Quality of Service](docs/bridging-and-switching/quality-of-service.md) `b6940057852c`
 - [Switch Chip Features](docs/bridging-and-switching/switch-chip-features.md) `7922ce54d6d3`
 - [Introduction to SwitchOS (SwOS)](docs/bridging-and-switching/swos.md) `bd048884231e`
 - [CRS3xx and CSS3xx Series Manual](docs/bridging-and-switching/swos/crs3.md) `581fad6f6a17`
@@ -41,7 +41,7 @@ Pages failed: 0
 - [Wireless VLAN Trunk](docs/bridging-and-switching/user-guides/wireless-vlan-trunk.md) `ca5b1f0cac99`
 - [WMM and VLAN priority](docs/bridging-and-switching/user-guides/wmm-and-vlan-priority.md) `ae443add1044`
 - [VLAN](docs/bridging-and-switching/vlan.md) `670eea913665`
-- [VXLAN](docs/bridging-and-switching/vxlan.md) `49c77d3eff0b`
+- [VXLAN](docs/bridging-and-switching/vxlan.md) `3209fc9affc6`
 - [/address-flags](docs/cli-reference.md) `8049423092b3`
 - [/app](docs/cli-reference/app.md) `7391a7b8a073`
 - [/app/check-update](docs/cli-reference/app/check-update.md) `0fe2eb18e406`
@@ -110,7 +110,7 @@ Pages failed: 0
 - [/cmr/alert/show-devices](docs/cli-reference/cmr/alert/show-devices.md) `76ed47a16b29`
 - [/cmr/alert/test](docs/cli-reference/cmr/alert/test.md) `aec0c2de4359`
 - [/cmr/client](docs/cli-reference/cmr/client.md) `822a9d191b7c`
-- [/cmr/client/forget](docs/cli-reference/cmr/client/forget.md) `959b23fc3fd1`
+- [/cmr/client/forget](docs/cli-reference/cmr/client/forget.md) `de4ac204fd7e`
 - [/cmr/client/pair](docs/cli-reference/cmr/client/pair.md) `db8b123aefc1`
 - [/cmr/client/push-button](docs/cli-reference/cmr/client/push-button.md) `4561e83c189f`
 - [/cmr/device](docs/cli-reference/cmr/device.md) `1dfe40d5a796`
@@ -138,9 +138,9 @@ Pages failed: 0
 - [/cmr/wifi](docs/cli-reference/cmr/wifi.md) `70c4e120199e`
 - [/cmr/wifi/radio](docs/cli-reference/cmr/wifi/radio.md) `37c28ee29d72`
 - [/compare-versions](docs/cli-reference/compare-versions.md) `4eac1a1b6193`
-- [/console/inspect](docs/cli-reference/console/inspect.md) `1cdce7844256`
+- [/console/inspect](docs/cli-reference/console/inspect.md) `5f04509e8fea`
 - [/console/settings](docs/cli-reference/console/settings.md) `2410b7e18f57`
-- [/container](docs/cli-reference/container.md) `24202b5a57c2`
+- [/container](docs/cli-reference/container.md) `caff484d99f5`
 - [/container/check-update](docs/cli-reference/container/check-update.md) `772c230050fa`
 - [/container/config](docs/cli-reference/container/config.md) `711351a5275e`
 - [/container/envs](docs/cli-reference/container/envs.md) `bd259135a854`
@@ -223,11 +223,11 @@ Pages failed: 0
 - [/interface/bonding](docs/cli-reference/interface/bonding.md) `c9b4eaed019a`
 - [/interface/bonding/monitor-slaves](docs/cli-reference/interface/bonding/monitor-slaves.md) `9ec8962033f3`
 - [/interface/bonding/monitor](docs/cli-reference/interface/bonding/monitor.md) `90a842e2f15d`
-- [/interface/bridge](docs/cli-reference/interface/bridge.md) `c57dfb18f850`
+- [/interface/bridge](docs/cli-reference/interface/bridge.md) `e431607ff2ff`
 - [/interface/bridge/calea](docs/cli-reference/interface/bridge/calea.md) `690afd5316d1`
 - [/interface/bridge/calea/reset-counters-all](docs/cli-reference/interface/bridge/calea/reset-counters-all.md) `6a246b19e505`
 - [/interface/bridge/calea/reset-counters](docs/cli-reference/interface/bridge/calea/reset-counters.md) `6bfdd8a9ee4e`
-- [/interface/bridge/filter](docs/cli-reference/interface/bridge/filter.md) `39bcd00725a3`
+- [/interface/bridge/filter](docs/cli-reference/interface/bridge/filter.md) `b6a8dd85e5b9`
 - [/interface/bridge/filter/reset-counters-all](docs/cli-reference/interface/bridge/filter/reset-counters-all.md) `49e312140116`
 - [/interface/bridge/filter/reset-counters](docs/cli-reference/interface/bridge/filter/reset-counters.md) `dfabce08884a`
 - [/interface/bridge/host](docs/cli-reference/interface/bridge/host.md) `dbbbb8928787`
@@ -235,7 +235,7 @@ Pages failed: 0
 - [/interface/bridge/monitor](docs/cli-reference/interface/bridge/monitor.md) `567106979fdd`
 - [/interface/bridge/msti](docs/cli-reference/interface/bridge/msti.md) `51d218b44dc5`
 - [/interface/bridge/msti/monitor](docs/cli-reference/interface/bridge/msti/monitor.md) `9e4cb690a770`
-- [/interface/bridge/nat](docs/cli-reference/interface/bridge/nat.md) `5c65736ab028`
+- [/interface/bridge/nat](docs/cli-reference/interface/bridge/nat.md) `5282df0aca8d`
 - [/interface/bridge/nat/reset-counters-all](docs/cli-reference/interface/bridge/nat/reset-counters-all.md) `53df5f643fb4`
 - [/interface/bridge/nat/reset-counters](docs/cli-reference/interface/bridge/nat/reset-counters.md) `0258a6b38c78`
 - [/interface/bridge/port](docs/cli-reference/interface/bridge/port.md) `342a0ef32b4d`
@@ -244,7 +244,7 @@ Pages failed: 0
 - [/interface/bridge/port/mst-override/monitor](docs/cli-reference/interface/bridge/port/mst-override/monitor.md) `08ac95032b89`
 - [/interface/bridge/settings](docs/cli-reference/interface/bridge/settings.md) `6628ee993406`
 - [/interface/bridge/vlan](docs/cli-reference/interface/bridge/vlan.md) `65cc2802dc0e`
-- [/interface/bridge/vlan/mvrp](docs/cli-reference/interface/bridge/vlan/mvrp.md) `50830cada84b`
+- [/interface/bridge/vlan/mvrp](docs/cli-reference/interface/bridge/vlan/mvrp.md) `daab79b9c721`
 - [/interface/detect-internet](docs/cli-reference/interface/detect-internet.md) `de165f9934d6`
 - [/interface/detect-internet/state](docs/cli-reference/interface/detect-internet/state.md) `435dd45b3521`
 - [/interface/dot1x](docs/cli-reference/interface/dot1x.md) `654e75415860`
@@ -258,7 +258,7 @@ Pages failed: 0
 - [/interface/ethernet/blink](docs/cli-reference/interface/ethernet/blink.md) `f982fa71b065`
 - [/interface/ethernet/cable-test](docs/cli-reference/interface/ethernet/cable-test.md) `09be9a785a62`
 - [/interface/ethernet/monitor](docs/cli-reference/interface/ethernet/monitor.md) `84c81fa7f965`
-- [/interface/ethernet/poe](docs/cli-reference/interface/ethernet/poe.md) `1344b9064f8c`
+- [/interface/ethernet/poe](docs/cli-reference/interface/ethernet/poe.md) `69f5c665cbe0`
 - [/interface/ethernet/poe/monitor](docs/cli-reference/interface/ethernet/poe/monitor.md) `809991550214`
 - [/interface/ethernet/poe/power-cycle](docs/cli-reference/interface/ethernet/poe/power-cycle.md) `082242d9a6e4`
 - [/interface/ethernet/poe/settings](docs/cli-reference/interface/ethernet/poe/settings.md) `3e1ea025d9c8`
@@ -266,7 +266,7 @@ Pages failed: 0
 - [/interface/ethernet/pon/monitor](docs/cli-reference/interface/ethernet/pon/monitor.md) `7a1af68e3ab8`
 - [/interface/ethernet/reset-counters](docs/cli-reference/interface/ethernet/reset-counters.md) `6513434466e7`
 - [/interface/ethernet/reset-mac-address](docs/cli-reference/interface/ethernet/reset-mac-address.md) `4bc43d73b592`
-- [/interface/ethernet/switch](docs/cli-reference/interface/ethernet/switch.md) `7c7aa5495bc2`
+- [/interface/ethernet/switch](docs/cli-reference/interface/ethernet/switch.md) `a58abcfcac00`
 - [/interface/ethernet/switch/acl](docs/cli-reference/interface/ethernet/switch/acl.md) `053901d82a53`
 - [/interface/ethernet/switch/acl/policer](docs/cli-reference/interface/ethernet/switch/acl/policer.md) `85f85ce62b8c`
 - [/interface/ethernet/switch/dscp-qos-map](docs/cli-reference/interface/ethernet/switch/dscp-qos-map.md) `a35b80826e09`
@@ -276,10 +276,10 @@ Pages failed: 0
 - [/interface/ethernet/switch/host](docs/cli-reference/interface/ethernet/switch/host.md) `28d9d1c6d880`
 - [/interface/ethernet/switch/ingress-port-policer](docs/cli-reference/interface/ethernet/switch/ingress-port-policer.md) `246a6467ba67`
 - [/interface/ethernet/switch/ingress-vlan-translation](docs/cli-reference/interface/ethernet/switch/ingress-vlan-translation.md) `d3e23216489e`
-- [/interface/ethernet/switch/l3hw-settings](docs/cli-reference/interface/ethernet/switch/l3hw-settings.md) `3a5aad30b6e3`
-- [/interface/ethernet/switch/l3hw-settings/advanced](docs/cli-reference/interface/ethernet/switch/l3hw-settings/advanced.md) `f08aa7a49659`
-- [/interface/ethernet/switch/l3hw-settings/advanced/monitor](docs/cli-reference/interface/ethernet/switch/l3hw-settings/advanced/monitor.md) `a09bc429f180`
-- [/interface/ethernet/switch/l3hw-settings/monitor](docs/cli-reference/interface/ethernet/switch/l3hw-settings/monitor.md) `f69f621e38ba`
+- [/interface/ethernet/switch/l3hw-settings](docs/cli-reference/interface/ethernet/switch/l3hw-settings.md) `eef2870b03bf`
+- [/interface/ethernet/switch/l3hw-settings/advanced](docs/cli-reference/interface/ethernet/switch/l3hw-settings/advanced.md) `ea5bb8f4bf09`
+- [/interface/ethernet/switch/l3hw-settings/advanced/monitor](docs/cli-reference/interface/ethernet/switch/l3hw-settings/advanced/monitor.md) `3ea31418521c`
+- [/interface/ethernet/switch/l3hw-settings/monitor](docs/cli-reference/interface/ethernet/switch/l3hw-settings/monitor.md) `164575a5b252`
 - [/interface/ethernet/switch/mac-based-vlan](docs/cli-reference/interface/ethernet/switch/mac-based-vlan.md) `15cea1146c2b`
 - [/interface/ethernet/switch/multicast-fdb](docs/cli-reference/interface/ethernet/switch/multicast-fdb.md) `2cf74201aa56`
 - [/interface/ethernet/switch/one2one-vlan-switching](docs/cli-reference/interface/ethernet/switch/one2one-vlan-switching.md) `73a04e46e4d6`
@@ -294,15 +294,15 @@ Pages failed: 0
 - [/interface/ethernet/switch/qos/map](docs/cli-reference/interface/ethernet/switch/qos/map.md) `276b60f26cbf`
 - [/interface/ethernet/switch/qos/map/ip](docs/cli-reference/interface/ethernet/switch/qos/map/ip.md) `52604afa7045`
 - [/interface/ethernet/switch/qos/map/vlan](docs/cli-reference/interface/ethernet/switch/qos/map/vlan.md) `656b60233ab7`
-- [/interface/ethernet/switch/qos/monitor](docs/cli-reference/interface/ethernet/switch/qos/monitor.md) `769f24ad70b0`
-- [/interface/ethernet/switch/qos/port](docs/cli-reference/interface/ethernet/switch/qos/port.md) `911f8892fd09`
+- [/interface/ethernet/switch/qos/monitor](docs/cli-reference/interface/ethernet/switch/qos/monitor.md) `45beb81831e1`
+- [/interface/ethernet/switch/qos/port](docs/cli-reference/interface/ethernet/switch/qos/port.md) `4e34eabaf570`
 - [/interface/ethernet/switch/qos/port/reset-counters](docs/cli-reference/interface/ethernet/switch/qos/port/reset-counters.md) `ac1f1738b444`
 - [/interface/ethernet/switch/qos/priority-flow-control](docs/cli-reference/interface/ethernet/switch/qos/priority-flow-control.md) `ea812db95063`
 - [/interface/ethernet/switch/qos/profile](docs/cli-reference/interface/ethernet/switch/qos/profile.md) `5f8fd037706f`
 - [/interface/ethernet/switch/qos/reset-counters](docs/cli-reference/interface/ethernet/switch/qos/reset-counters.md) `e98135dcb4b4`
-- [/interface/ethernet/switch/qos/settings](docs/cli-reference/interface/ethernet/switch/qos/settings.md) `2b5575f73a54`
+- [/interface/ethernet/switch/qos/settings](docs/cli-reference/interface/ethernet/switch/qos/settings.md) `fde7fdf6b142`
 - [/interface/ethernet/switch/qos/tx-manager](docs/cli-reference/interface/ethernet/switch/qos/tx-manager.md) `72f0b5aca15a`
-- [/interface/ethernet/switch/qos/tx-manager/queue](docs/cli-reference/interface/ethernet/switch/qos/tx-manager/queue.md) `97927ccad41f`
+- [/interface/ethernet/switch/qos/tx-manager/queue](docs/cli-reference/interface/ethernet/switch/qos/tx-manager/queue.md) `5807b7ea3c33`
 - [/interface/ethernet/switch/reserved-fdb](docs/cli-reference/interface/ethernet/switch/reserved-fdb.md) `4f24831add5c`
 - [/interface/ethernet/switch/reset-counters](docs/cli-reference/interface/ethernet/switch/reset-counters.md) `8fc1444335dd`
 - [/interface/ethernet/switch/rule](docs/cli-reference/interface/ethernet/switch/rule.md) `87f125805432`
@@ -344,11 +344,11 @@ Pages failed: 0
 - [/interface/lte/monitor](docs/cli-reference/interface/lte/monitor.md) `61c3a0a96b94`
 - [/interface/lte/run-modem-update](docs/cli-reference/interface/lte/run-modem-update.md) `0de02117f60d`
 - [/interface/lte/scan](docs/cli-reference/interface/lte/scan.md) `1f778a290af0`
-- [/interface/lte/settings](docs/cli-reference/interface/lte/settings.md) `87bd00891a92`
+- [/interface/lte/settings](docs/cli-reference/interface/lte/settings.md) `6fed8d6fefe3`
 - [/interface/lte/show-capabilities](docs/cli-reference/interface/lte/show-capabilities.md) `0cc4c69eeb1d`
 - [/interface/macsec](docs/cli-reference/interface/macsec.md) `70f0c07a592a`
-- [/interface/macsec/monitor](docs/cli-reference/interface/macsec/monitor.md) `6ff065fcac6c`
-- [/interface/macsec/profile](docs/cli-reference/interface/macsec/profile.md) `6d762028a208`
+- [/interface/macsec/monitor](docs/cli-reference/interface/macsec/monitor.md) `cc731c6c3ab7`
+- [/interface/macsec/profile](docs/cli-reference/interface/macsec/profile.md) `dbb8ffe978d3`
 - [/interface/macsec/reset-counters](docs/cli-reference/interface/macsec/reset-counters.md) `7876bfdf414e`
 - [/interface/macvlan](docs/cli-reference/interface/macvlan.md) `33557d0aa7ec`
 - [/interface/mesh](docs/cli-reference/interface/mesh.md) `715a3eef6843`
@@ -402,7 +402,7 @@ Pages failed: 0
 - [/interface/vpls](docs/cli-reference/interface/vpls.md) `b51b597ecf6b`
 - [/interface/vpls/monitor](docs/cli-reference/interface/vpls/monitor.md) `9b57bb6933b7`
 - [/interface/vrrp](docs/cli-reference/interface/vrrp.md) `3f37781dc343`
-- [/interface/vxlan](docs/cli-reference/interface/vxlan.md) `fad487f7caf8`
+- [/interface/vxlan](docs/cli-reference/interface/vxlan.md) `0bcee0c15408`
 - [/interface/vxlan/fdb](docs/cli-reference/interface/vxlan/fdb.md) `d5849fc6dbb3`
 - [/interface/vxlan/vteps](docs/cli-reference/interface/vxlan/vteps.md) `28cb523fc9e5`
 - [/interface/w60g](docs/cli-reference/interface/w60g.md) `8d1e15c36739`
@@ -412,7 +412,7 @@ Pages failed: 0
 - [/interface/w60g/scan](docs/cli-reference/interface/w60g/scan.md) `dbe87c55bdd3`
 - [/interface/w60g/station](docs/cli-reference/interface/w60g/station.md) `80611779d550`
 - [/interface/w60g/station/monitor](docs/cli-reference/interface/w60g/station/monitor.md) `e609915c8f03`
-- [/interface/wifi](docs/cli-reference/interface/wifi.md) `cf1481fa3d8e`
+- [/interface/wifi](docs/cli-reference/interface/wifi.md) `0e1f16c1ea93`
 - [/interface/wifi/aaa](docs/cli-reference/interface/wifi/aaa.md) `d2423784986f`
 - [/interface/wifi/access-list](docs/cli-reference/interface/wifi/access-list.md) `7f06f6c98bda`
 - [/interface/wifi/cap](docs/cli-reference/interface/wifi/cap.md) `1baa7dfc173b`
@@ -533,7 +533,7 @@ Pages failed: 0
 - [/iot/gpio](docs/cli-reference/iot/gpio.md) `cc7f7eb937d2`
 - [/iot/gpio/analog](docs/cli-reference/iot/gpio/analog.md) `54ca06c16488`
 - [/iot/gpio/digital](docs/cli-reference/iot/gpio/digital.md) `3dc6da39a90f`
-- [/iot/lora](docs/cli-reference/iot/lora.md) `a36596afa33f`
+- [/iot/lora](docs/cli-reference/iot/lora.md) `2bca4b0f8e2c`
 - [/iot/lora/channels](docs/cli-reference/iot/lora/channels.md) `17e17d53bd34`
 - [/iot/lora/joineui](docs/cli-reference/iot/lora/joineui.md) `e29910800db1`
 - [/iot/lora/netid](docs/cli-reference/iot/lora/netid.md) `ceb0e11bf4c4`
@@ -714,10 +714,10 @@ Pages failed: 0
 - [/ip/socks/connections](docs/cli-reference/ip/socks/connections.md) `3ebe840cfe6f`
 - [/ip/socks/users](docs/cli-reference/ip/socks/users.md) `bfb7d81be78b`
 - [/ip/socksify](docs/cli-reference/ip/socksify.md) `3016730ba0a8`
-- [/ip/ssh](docs/cli-reference/ip/ssh.md) `49e66128875f`
+- [/ip/ssh](docs/cli-reference/ip/ssh.md) `181a0e92e2ab`
 - [/ip/ssh/export-host-key](docs/cli-reference/ip/ssh/export-host-key.md) `712cca89d3e6`
 - [/ip/ssh/import-host-key](docs/cli-reference/ip/ssh/import-host-key.md) `8075bace72a7`
-- [/ip/ssh/known-hosts](docs/cli-reference/ip/ssh/known-hosts.md) `018a627170d4`
+- [/ip/ssh/known-hosts](docs/cli-reference/ip/ssh/known-hosts.md) `3e2651b17ccc`
 - [/ip/ssh/regenerate-host-key](docs/cli-reference/ip/ssh/regenerate-host-key.md) `55054cdff109`
 - [/ip/tftp](docs/cli-reference/ip/tftp.md) `b24a9bdc848f`
 - [/ip/tftp/settings](docs/cli-reference/ip/tftp/settings.md) `b87e65cd8de8`
@@ -764,7 +764,7 @@ Pages failed: 0
 - [/ipv6/nd/proxy](docs/cli-reference/ipv6/nd/proxy.md) `d76da61bd49a`
 - [/ipv6/nd/settings](docs/cli-reference/ipv6/nd/settings.md) `e4ef068c6bdc`
 - [/ipv6/neighbor](docs/cli-reference/ipv6/neighbor.md) `6a939ad20d4f`
-- [/ipv6/pool](docs/cli-reference/ipv6/pool.md) `bda7f872358f`
+- [/ipv6/pool](docs/cli-reference/ipv6/pool.md) `8b736f2df093`
 - [/ipv6/pool/used](docs/cli-reference/ipv6/pool/used.md) `068ed3edc289`
 - [/ipv6/route](docs/cli-reference/ipv6/route.md) `d50d9e3c79bb`
 - [/ipv6/settings](docs/cli-reference/ipv6/settings.md) `785ef5c252ad`
@@ -878,14 +878,14 @@ Pages failed: 0
 - [/routing/isis/neighbor](docs/cli-reference/routing/isis/neighbor.md) `3b326241dd47`
 - [/routing/nexthop](docs/cli-reference/routing/nexthop.md) `538040299279`
 - [/routing/nexthop/dump-dot](docs/cli-reference/routing/nexthop/dump-dot.md) `4a3e0569533b`
-- [/routing/ospf/area](docs/cli-reference/routing/ospf/area.md) `23ce0a6ffb13`
-- [/routing/ospf/area/range](docs/cli-reference/routing/ospf/area/range.md) `c4e10dfa5306`
-- [/routing/ospf/instance](docs/cli-reference/routing/ospf/instance.md) `a2dd89f92549`
-- [/routing/ospf/interface-template](docs/cli-reference/routing/ospf/interface-template.md) `05840eab5df5`
-- [/routing/ospf/interface](docs/cli-reference/routing/ospf/interface.md) `58ce2a1743fa`
-- [/routing/ospf/lsa](docs/cli-reference/routing/ospf/lsa.md) `c56405b9b6c4`
-- [/routing/ospf/neighbor](docs/cli-reference/routing/ospf/neighbor.md) `33757f6e9daa`
-- [/routing/ospf/static-neighbor](docs/cli-reference/routing/ospf/static-neighbor.md) `d423ee268549`
+- [/routing/ospf/area](docs/cli-reference/routing/ospf/area.md) `83d0d29159f0`
+- [/routing/ospf/area/range](docs/cli-reference/routing/ospf/area/range.md) `e8badbf36552`
+- [/routing/ospf/instance](docs/cli-reference/routing/ospf/instance.md) `62a202d2df8a`
+- [/routing/ospf/interface-template](docs/cli-reference/routing/ospf/interface-template.md) `8493a8c79752`
+- [/routing/ospf/interface](docs/cli-reference/routing/ospf/interface.md) `91c86fc68e25`
+- [/routing/ospf/lsa](docs/cli-reference/routing/ospf/lsa.md) `ea084d0358d8`
+- [/routing/ospf/neighbor](docs/cli-reference/routing/ospf/neighbor.md) `722cd26cd88c`
+- [/routing/ospf/static-neighbor](docs/cli-reference/routing/ospf/static-neighbor.md) `7d696f843212`
 - [/routing/pimsm](docs/cli-reference/routing/pimsm.md) `48f0e1e7e330`
 - [/routing/pimsm/bsr](docs/cli-reference/routing/pimsm/bsr.md) `e00547b8f487`
 - [/routing/pimsm/bsr/candidate](docs/cli-reference/routing/pimsm/bsr/candidate.md) `a91d21370dfa`
@@ -1036,9 +1036,6 @@ Pages failed: 0
 - [/system/swos/reset-config](docs/cli-reference/system/swos/reset-config.md) `2d9e995ed0e0`
 - [/system/swos/save-config](docs/cli-reference/system/swos/save-config.md) `ad6d94d7156e`
 - [/system/swos/upgrade](docs/cli-reference/system/swos/upgrade.md) `317c2a19d38d`
-- [/system/sync-e](docs/cli-reference/system/sync-e.md) `68d46088ec8f`
-- [/system/sync-e/monitor](docs/cli-reference/system/sync-e/monitor.md) `733fa618f206`
-- [/system/sync-e/port](docs/cli-reference/system/sync-e/port.md) `9a125d3c3be7`
 - [/system/telnet](docs/cli-reference/system/telnet.md) `2eedff7c091c`
 - [/system/ups](docs/cli-reference/system/ups.md) `9722a001b4ee`
 - [/system/ups/beep](docs/cli-reference/system/ups/beep.md) `709c2f04b4fd`
@@ -1074,7 +1071,7 @@ Pages failed: 0
 - [/tool/mac-server/ping](docs/cli-reference/tool/mac-server/ping.md) `9061dd693936`
 - [/tool/mac-server/sessions](docs/cli-reference/tool/mac-server/sessions.md) `40890a5f1282`
 - [/tool/mac-telnet](docs/cli-reference/tool/mac-telnet.md) `3f22130478b2`
-- [/tool/netwatch](docs/cli-reference/tool/netwatch.md) `757424f48694`
+- [/tool/netwatch](docs/cli-reference/tool/netwatch.md) `a22c961d6768`
 - [/tool/ping-speed](docs/cli-reference/tool/ping-speed.md) `a9642af639ea`
 - [/tool/ping](docs/cli-reference/tool/ping.md) `548e44db9d7c`
 - [/tool/profile](docs/cli-reference/tool/profile.md) `5bcb9eadbffd`
@@ -1116,8 +1113,7 @@ Pages failed: 0
 - [/tool/traffic-generator/stream](docs/cli-reference/tool/traffic-generator/stream.md) `f826c8ac65d8`
 - [/tool/traffic-monitor](docs/cli-reference/tool/traffic-monitor.md) `6434e3f7f998`
 - [/tool/wol](docs/cli-reference/tool/wol.md) `1f14fc2d2f5a`
-- [/tr069-client](docs/cli-reference/tr069-client.md) `f8c8bade5e35`
-- [/tr069-client/reset-tr069-config](docs/cli-reference/tr069-client/reset-tr069-config.md) `a6f2515b8d58`
+- [/tr069-client](docs/cli-reference/tr069-client.md) `26cfabc6a16b`
 - [/undo](docs/cli-reference/undo.md) `c657ae47abdc`
 - [/user-manager](docs/cli-reference/user-manager.md) `c2a7d550677d`
 - [/user-manager/advanced](docs/cli-reference/user-manager/advanced.md) `ab672d485893`
@@ -1151,9 +1147,9 @@ Pages failed: 0
 - [/user/expire-password](docs/cli-reference/user/expire-password.md) `e16bbf9602fd`
 - [/user/group](docs/cli-reference/user/group.md) `57cd4e9da8df`
 - [/user/settings](docs/cli-reference/user/settings.md) `8dd866c9469e`
-- [/user/ssh-keys](docs/cli-reference/user/ssh-keys.md) `d7d49cd48f94`
+- [/user/ssh-keys](docs/cli-reference/user/ssh-keys.md) `a04eb39ce6ac`
 - [/user/ssh-keys/import](docs/cli-reference/user/ssh-keys/import.md) `59a016593824`
-- [/user/ssh-keys/private](docs/cli-reference/user/ssh-keys/private.md) `8906370a3e2c`
+- [/user/ssh-keys/private](docs/cli-reference/user/ssh-keys/private.md) `998d6183f1f5`
 - [/user/ssh-keys/private/import](docs/cli-reference/user/ssh-keys/private/import.md) `5458de277e9c`
 - [/zerotier](docs/cli-reference/zerotier.md) `d25c6db5323a`
 - [/zerotier/controller](docs/cli-reference/zerotier/controller.md) `ee714d1aae79`
@@ -1200,20 +1196,20 @@ Pages failed: 0
 - [Ping](docs/diagnostics-monitoring-and-troubleshooting/ping.md) `9f6fbd6b69de`
 - [Profiler](docs/diagnostics-monitoring-and-troubleshooting/profiler.md) `925e2de93d53`
 - [Resource](docs/diagnostics-monitoring-and-troubleshooting/resource.md) `7eddda8813f3`
-- [SNMP](docs/diagnostics-monitoring-and-troubleshooting/snmp.md) `ca6eaedd1baa`
+- [SNMP](docs/diagnostics-monitoring-and-troubleshooting/snmp.md) `eac85c7720e4`
 - [Speed Test](docs/diagnostics-monitoring-and-troubleshooting/speed-test.md) `368f5f7d902e`
 - [Torch](docs/diagnostics-monitoring-and-troubleshooting/torch.md) `cb819e03c33b`
 - [Traceroute](docs/diagnostics-monitoring-and-troubleshooting/traceroute.md) `d2b5a069d3d5`
 - [Traffic Flow](docs/diagnostics-monitoring-and-troubleshooting/traffic-flow.md) `06da1fd5bad9`
 - [NetFlow analysis with Elasticsearch](docs/diagnostics-monitoring-and-troubleshooting/traffic-flow/netflow-analysis-with-elasticsearch.md) `69bb33b21559`
-- [Traffic Generator](docs/diagnostics-monitoring-and-troubleshooting/traffic-generator.md) `b6f9c2dd91d7`
+- [Traffic Generator](docs/diagnostics-monitoring-and-troubleshooting/traffic-generator.md) `655b9ccaecf2`
 - [Watchdog](docs/diagnostics-monitoring-and-troubleshooting/watchdog.md) `cfa0097ec733`
 - [Firewall and Quality of Service](docs/firewall-and-quality-of-service.md) `0aaff9f56453`
 - [Connection tracking](docs/firewall-and-quality-of-service/connection-tracking.md) `ed2c4a21d27a`
 - [Firewall](docs/firewall-and-quality-of-service/firewall.md) `73f30893430c`
 - [Address lists](docs/firewall-and-quality-of-service/firewall/address-lists.md) `a7bceeae3dff`
 - [Common Firewall Matchers and Actions](docs/firewall-and-quality-of-service/firewall/common-firewall-matchers-and-actions.md) `9ddb4f68781e`
-- [Filter](docs/firewall-and-quality-of-service/firewall/filter.md) `db4c22d562a9`
+- [Filter](docs/firewall-and-quality-of-service/firewall/filter.md) `f9088d848f77`
 - [Layer7](docs/firewall-and-quality-of-service/firewall/layer7.md) `9579a02f2389`
 - [Mangle](docs/firewall-and-quality-of-service/firewall/mangle.md) `7c042ac0cb64`
 - [NAT](docs/firewall-and-quality-of-service/firewall/nat.md) `c539a7edab89`
@@ -1337,8 +1333,8 @@ Pages failed: 0
 - [Introduction](docs/introduction.md) `42e56c0faaa8`
 - [Management Tools](docs/management-tools.md) `b5508836446b`
 - [Branding](docs/management-tools/branding.md) `220dac68d633`
-- [CMR](docs/management-tools/cmr.md) `ab16082991f7`
-- [CMR-Client](docs/management-tools/cmr/client.md) `69b99e59fd00`
+- [CMR](docs/management-tools/cmr.md) `6617803772ba`
+- [CMR-Client](docs/management-tools/cmr/client.md) `3ae6d4044112`
 - [Console](docs/management-tools/console.md) `18e3be2a2073`
 - [Dude](docs/management-tools/dude.md) `4b42a1e53db5`
 - [FlashFig](docs/management-tools/flashfig.md) `9afa63887954`
@@ -1348,7 +1344,7 @@ Pages failed: 0
 - [RoMON](docs/management-tools/romon.md) `8eab6f0e2235`
 - [Serial Console](docs/management-tools/serial-console.md) `c46a4075068a`
 - [SSH](docs/management-tools/ssh.md) `1920f1c04d0f`
-- [TR-069](docs/management-tools/tr-069.md) `81cf08e33b85`
+- [TR-069](docs/management-tools/tr-069.md) `1f8d60ed7edd`
 - [WebFig](docs/management-tools/webfig.md) `9a9f9c7728c5`
 - [WinBox v3 (Legacy)](docs/management-tools/winbox-legacy.md) `e14eb8b27dd1`
 - [WinBox](docs/management-tools/winbox.md) `f9d4526735a0`
@@ -1359,8 +1355,8 @@ Pages failed: 0
 - [GPS](docs/mobile-networking/gps.md) `900a51942f5a`
 - [GPS-tracking using HTTP POST](docs/mobile-networking/gps/gps-tracking-using-http-post.md) `465ccd56b5a6`
 - [GPS-tracking using MQTT and ThingsBoard](docs/mobile-networking/gps/gps-tracking-using-mqtt-and-thingsboard.md) `0b73ad750e45`
-- [LTE/5G](docs/mobile-networking/lte-5g.md) `1498dac8f2fa`
-- [MikroTik Connectivity](docs/mobile-networking/mikrotik-connectivity.md) `27e529909722`
+- [LTE/5G](docs/mobile-networking/lte-5g.md) `bb1a262c90d6`
+- [MikroTik Connectivity](docs/mobile-networking/mikrotik-connectivity.md) `4772ef2dd43c`
 - [PPP](docs/mobile-networking/ppp.md) `a6b8a3a1f7b9`
 - [SMS](docs/mobile-networking/sms.md) `89ba0073e173`
 - [Network Services](docs/network-management.md) `1ec129b3ecc8`
@@ -1421,7 +1417,7 @@ Pages failed: 0
 - [Wake on LAN](docs/system-information-and-utilities/wake-on-lan.md) `4279f55c9cd3`
 - [User Guides](docs/user-guides.md) `6ef0c2245008`
 - [Routing and Networking Protocols](docs/user-guides/routing-and-networking-protocols.md) `2d1e920b63dd`
-- [Moving from ROSv6 to ROSv7](docs/user-guides/routing-and-networking-protocols/moving-from-rosv6-to-rosv7.md) `4b7416dfb1b6`
+- [Moving from ROSv6 to ROSv7](docs/user-guides/routing-and-networking-protocols/moving-from-rosv6-to-rosv7.md) `af20f76c1114`
 - [MPLS](docs/user-guides/routing-and-networking-protocols/mpls.md) `c5cd03d99a97`
 - [EXP bit and MPLS Queuing](docs/user-guides/routing-and-networking-protocols/mpls/exp-bit-and-mpls-queuing.md) `967a733c250c`
 - [LDP](docs/user-guides/routing-and-networking-protocols/mpls/ldp.md) `295abc5bab9f`
@@ -1438,22 +1434,22 @@ Pages failed: 0
 - [Routing Decision](docs/user-guides/routing-and-networking-protocols/routing-decision.md) `9a5a17e8fd11`
 - [Routing Protocol Multi-core Support](docs/user-guides/routing-and-networking-protocols/routing-protocol-multi-core-support.md) `569856e98d6d`
 - [Unicast routing protocols](docs/user-guides/routing-and-networking-protocols/unicast.md) `3797cce0f171`
-- [BFD](docs/user-guides/routing-and-networking-protocols/unicast/bfd.md) `5a56348ad18f`
+- [BFD](docs/user-guides/routing-and-networking-protocols/unicast/bfd.md) `bb0e3bb89b2a`
 - [BGP](docs/user-guides/routing-and-networking-protocols/unicast/bgp.md) `ed7536e2f509`
 - [FAQ](docs/user-guides/routing-and-networking-protocols/unicast/bgp/faq.md) `6f391a61ff4d`
 - [Nexthop Selection](docs/user-guides/routing-and-networking-protocols/unicast/bgp/nexthop-selection.md) `6c9215f28770`
-- [Peering Sessions](docs/user-guides/routing-and-networking-protocols/unicast/bgp/peering-sessions.md) `3e1d1f670bd3`
+- [Peering Sessions](docs/user-guides/routing-and-networking-protocols/unicast/bgp/peering-sessions.md) `ecc68a3e1d80`
 - [Route Leak Prevention](docs/user-guides/routing-and-networking-protocols/unicast/bgp/route-leak-prevention.md) `06c810956201`
 - [Understanding BGP](docs/user-guides/routing-and-networking-protocols/unicast/bgp/understanding-bgp.md) `a582d7ee7746`
 - [EVPN](docs/user-guides/routing-and-networking-protocols/unicast/evpn.md) `db5edeef35e3`
 - [IS-IS](docs/user-guides/routing-and-networking-protocols/unicast/is-is.md) `62c2c7e3c4df`
-- [OSPF](docs/user-guides/routing-and-networking-protocols/unicast/ospf.md) `f12eec7d2b69`
-- [Areas and Virtual Links](docs/user-guides/routing-and-networking-protocols/unicast/ospf/areas-and-virtual-links.md) `d0343a0d0cf1`
-- [FAQ](docs/user-guides/routing-and-networking-protocols/unicast/ospf/faq.md) `556a329668aa`
-- [Neighbor Relationship](docs/user-guides/routing-and-networking-protocols/unicast/ospf/neighbour-relationship.md) `deccb6cbe463`
-- [Routing Table Calculation](docs/user-guides/routing-and-networking-protocols/unicast/ospf/routing-calculation.md) `0d2c7d5803ba`
-- [Understanding OSPF](docs/user-guides/routing-and-networking-protocols/unicast/ospf/understanding-ospf.md) `85551c60d0dc`
-- [RIP](docs/user-guides/routing-and-networking-protocols/unicast/rip.md) `cdfb0e3cc272`
+- [OSPF](docs/user-guides/routing-and-networking-protocols/unicast/ospf.md) `8a12aab7e0d9`
+- [Areas and Virtual Links](docs/user-guides/routing-and-networking-protocols/unicast/ospf/areas-and-virtual-links.md) `5406214a5801`
+- [Troubleshooting](docs/user-guides/routing-and-networking-protocols/unicast/ospf/faq.md) `fc46216b4f23`
+- [Neighbor Relationship](docs/user-guides/routing-and-networking-protocols/unicast/ospf/neighbour-relationship.md) `9ce2cadcf69c`
+- [Routing Table Calculation](docs/user-guides/routing-and-networking-protocols/unicast/ospf/routing-calculation.md) `f96259b7fa62`
+- [Understanding OSPF](docs/user-guides/routing-and-networking-protocols/unicast/ospf/understanding-ospf.md) `a9218fe0c642`
+- [RIP](docs/user-guides/routing-and-networking-protocols/unicast/rip.md) `ee15956af6a2`
 - [RPKI](docs/user-guides/routing-and-networking-protocols/unicast/rpki.md) `8985d50209a9`
 - [VRF](docs/user-guides/routing-and-networking-protocols/vrf.md) `f73f51782db6`
 - [Virtual Private Networks](docs/virtual-private-networks.md) `9be5673d87e8`
@@ -1543,7 +1539,7 @@ Pages failed: 0
 - [CCR1036-12G-4S-series](hardware/ccr1036-12g-4s-series.md) `7dff0842cc17`
 - [CCR1036-8G-2S+-series](hardware/ccr1036-8g-2s-plus-series.md) `5eda7a88cc0a`
 - [CCR1072-1G-8S+](hardware/ccr1072-1g-8s-plus.md) `3448109c3523`
-- [CCR2004-16G-2S+PC](hardware/ccr2004-16g-2s-plus-pc.md) `cab078813c9a`
+- [CCR2004-16G-2S+PC](hardware/ccr2004-16g-2s-plus-pc.md) `af58569a9d98`
 - [CCR2004-16G-2S+](hardware/ccr2004-16g-2s-plus.md) `0aa51eb4c99c`
 - [CCR2004-1G-12S+2XS](hardware/ccr2004-1g-12s-plus-2xs.md) `deff3580d232`
 - [CCR2004-1G-2XS-PCIe](hardware/ccr2004-1g-2xs-pcie.md) `cc3609afefb5`
@@ -1578,7 +1574,7 @@ Pages failed: 0
 - [CRS326-24G-2S+IN](hardware/crs326-24g-2s-plus-in.md) `1fe3efa29801`
 - [CRS326-24G-2S+RM](hardware/crs326-24g-2s-plus-rm.md) `e26d81c463d1`
 - [CRS326-24S+2Q+RM](hardware/crs326-24s-plus-2q-plus-rm.md) `a0acff4d7e47`
-- [CRS326-4C+20G+2Q+RM](hardware/crs326-4c-plus-20g-plus-2q-plus-rm.md) `6ba05b1594fc`
+- [CRS326-4C+20G+2Q+RM](hardware/crs326-4c-plus-20g-plus-2q-plus-rm.md) `9aa524056ffe`
 - [CRS328-24P-4S+RM](hardware/crs328-24p-4s-plus-rm.md) `d41bc7807a2a`
 - [CRS328-4C-20S-4S+RM](hardware/crs328-4c-20s-4s-plus-rm.md) `23dfb1bdd17c`
 - [CRS354-48G-4S+2Q+RM](hardware/crs354-48g-4s-plus-2q-plus-rm.md) `b56008746d0d`
@@ -1639,7 +1635,7 @@ Pages failed: 0
 - [hEX S (2025)](hardware/hex-s-2025.md) `3c2f9f071c3a`
 - [hEX S](hardware/hex-s.md) `4f49927fbbe7`
 - [hEX](hardware/hex.md) `161c171524b2`
-- [IAQM-THC2PV-W and IAQM-THC2PV-G](hardware/iaqm-thc2pv-w-and-iaqm-thc2pv-g.md) `5db843cc5a5a`
+- [IAQM-THC2PV-W and IAQM-THC2PV-G](hardware/iaqm-thc2pv-w-and-iaqm-thc2pv-g.md) `5a7dd75ce7da`
 - [Intercell](hardware/intercell.md) `6ead09e8a283`
 - [KNOT Embedded LTE4 EC25-EU&KNe](hardware/knot-embedded-lte4-ec25-eu-and-kne.md) `6e5cfc980497`
 - [KNOT Embedded LTE4 Global EG25-G&KNe](hardware/knot-embedded-lte4-global-eg25-g-and-kne.md) `7763e85834bf`
@@ -1709,128 +1705,128 @@ Pages failed: 0
 - [QRT 2](hardware/qrt-2.md) `4f420ed91372`
 - [QRT 5 ac](hardware/qrt-5-ac.md) `fa6c0dcdc014`
 - [QRT 5](hardware/qrt-5.md) `2b9e77c8c798`
-- [Quick Guide - 5GHz RouterBOARD ax series](hardware/quick-guide-5ghz-routerboard-ax-series.md) `e11abb82c467`
-- [Quick Guide - ATL LTE18 kit](hardware/quick-guide-atl-lte18-kit.md) `ec20ccce9122`
-- [Quick Guide - Audience series](hardware/quick-guide-audience-series.md) `135659bb04ac`
-- [Quick Guide - cAP ax](hardware/quick-guide-cap-ax.md) `97afd1e9052a`
-- [Quick Guide - cAP XL ac](hardware/quick-guide-cap-xl-ac.md) `f3af408cd1c8`
-- [Quick Guide - CCR2004-16G-2S+PC](hardware/quick-guide-ccr2004-16g-2s-plus-pc.md) `a43d114e2950`
-- [Quick Guide - CCR2004-16G-2S+](hardware/quick-guide-ccr2004-16g-2s-plus.md) `c4d08a709cf0`
-- [Quick Guide - CCR2004-1G-12S+2XS](hardware/quick-guide-ccr2004-1g-12s-plus-2xs.md) `cefcb3d938ff`
-- [Quick Guide - CCR2004-1G-2XS-PCIe](hardware/quick-guide-ccr2004-1g-2xs-pcie.md) `105ec98ae29d`
-- [Quick Guide - CCR2116-12G-4S+](hardware/quick-guide-ccr2116-12g-4s-plus.md) `efcd80fa216f`
-- [Quick Guide - CCR2216-1G-12XS-2XQ](hardware/quick-guide-ccr2216-1g-12xs-2xq.md) `70f50a692cfd`
-- [Quick Guide - Chateau 5G ax](hardware/quick-guide-chateau-5g-ax.md) `4ac289933860`
-- [Quick Guide - Chateau 5G R16](hardware/quick-guide-chateau-5g-r16.md) `05f46babb0d8`
-- [Quick Guide - Chateau 5G](hardware/quick-guide-chateau-5g.md) `73f23eb0af0c`
-- [Quick Guide - Chateau LTE18 ax](hardware/quick-guide-chateau-lte18-ax.md) `61e5f4d50dfa`
-- [Quick Guide - Chateau LTE6 ax](hardware/quick-guide-chateau-lte6-ax.md) `aca8c656b4e0`
-- [Quick Guide - Chateau LTE6-US (US version)](hardware/quick-guide-chateau-lte6-us-us-version.md) `c8c65015fffc`
-- [Quick Guide - CRS106-1C-5S](hardware/quick-guide-crs106-1c-5s.md) `963d6ce57079`
-- [Quick Guide - CRS112-8P-4S-IN](hardware/quick-guide-crs112-8p-4s-in.md) `4415d60ed592`
-- [Quick Guide - CRS305-1G-4S+OUT](hardware/quick-guide-crs305-1g-4s-plus-out.md) `cfcf529ce8db`
-- [Quick Guide - CRS310-1G-5S-4S+IN](hardware/quick-guide-crs310-1g-5s-4s-plus-in.md) `366e69aba14c`
-- [Quick Guide - CRS310-8G+2S+IN](hardware/quick-guide-crs310-8g-plus-2s-plus-in.md) `f3dd53ca94ed`
-- [Quick Guide - CRS312-4C+8XG-RM](hardware/quick-guide-crs312-4c-plus-8xg-rm.md) `6943a1262e14`
-- [Quick Guide - CRS318-16P-2S+OUT, CRS318-1Fi-15Fr-2S-OUT](hardware/quick-guide-crs318-16p-2s-plus-out.md) `ddcb42b92b89`
-- [Quick Guide - CRS320-8P-8B-4S+RM](hardware/quick-guide-crs320-8p-8b-4s-plus-rm.md) `2949e697bfa2`
-- [Quick Guide - CRS326-24S+2Q+RM](hardware/quick-guide-crs326-24s-plus-2q-plus-rm.md) `b7f7dc551709`
-- [Quick Guide - CRS354-48G-4S+2Q+RM](hardware/quick-guide-crs354-48g-4s-plus-2q-plus.md) `29041f68cd56`
-- [Quick Guide - CRS504-4XQ-IN](hardware/quick-guide-crs504-4xq-in.md) `216db99146bd`
-- [Quick Guide - CRS504-4XQ-OUT](hardware/quick-guide-crs504-4xq-out.md) `e2d3e9df0aa5`
-- [Quick Guide - CRS510-8XS-2XQ-IN](hardware/quick-guide-crs510-8xs-2xq-in.md) `c8b83e9e4afc`
-- [Quick Guide - CRS518-16XS-2XQ-RM](hardware/quick-guide-crs518-16xs-2xq-rm.md) `1ed827bd71fe`
-- [Quick Guide - CSS610-1Gi-7R-2S+OUT](hardware/quick-guide-css610-1gi-7r-2s-plus-out.md) `41426ae49904`
-- [Quick Guide - CSS610-8G-2S+IN](hardware/quick-guide-css610-8g-2s-plus-in.md) `4bf74d86b45c`
-- [Quick Guide - CSS610-8P-2S+IN](hardware/quick-guide-css610-8p-2s-plus-in.md) `862b3dfaf62a`
-- [Quick Guide - CSS610-8P-2S+OUT](hardware/quick-guide-css610-8p-2s-plus-out.md) `aff3d77ab504`
-- [Quick Guide - Cube 60G series](hardware/quick-guide-cube-60g-series.md) `7aa380c27008`
-- [Quick Guide - Cube 60Pro Series](hardware/quick-guide-cube-60pro-series.md) `bd53854ac843`
-- [Quick Guide - FTC11XG](hardware/quick-guide-ftc11xg.md) `ad8cbe0b4338`
-- [Quick Guide - FTC21-ups](hardware/quick-guide-ftc21-ups.md) `296b1fefce4a`
-- [Quick Guide - FTC21](hardware/quick-guide-ftc21.md) `3aee239324be`
-- [Quick Guide G1-b](hardware/quick-guide-g1-b.md) `933e931d91ab`
-- [Quick Guide G1-c](hardware/quick-guide-g1-c.md) `fe2c5a5c2405`
-- [Quick Guide G1 CRS series](hardware/quick-guide-g1-crs-series.md) `765f483d7329`
-- [Quick Guide - G1 CSS106 series](hardware/quick-guide-g1-css106-series.md) `3a86a75a0874`
-- [Quick Guide G1-d](hardware/quick-guide-g1-d.md) `a9ac1a61ae0d`
-- [Quick Guide - G1 M series](hardware/quick-guide-g1-m-series.md) `a117576a0de1`
-- [Quick Guide G10a](hardware/quick-guide-g10a.md) `6d75dad7c977`
-- [Quick Guide G10b](hardware/quick-guide-g10b.md) `74102ec12cfb`
-- [Quick Guide G11](hardware/quick-guide-g11.md) `d287d47f41bf`
-- [Quick Guide G12-a](hardware/quick-guide-g12-a.md) `fb2e4f286d40`
-- [Quick Guide G12-b](hardware/quick-guide-g12-b.md) `fb2cafb0abfa`
-- [Quick Guide G14-a-hap-ac-lte6](hardware/quick-guide-g14-a-hap-ac-lte6.md) `b90e8a5be17e`
-- [Quick Guide G14-b - Chateau LTE12](hardware/quick-guide-g14-b-chateau-lte12.md) `e24812738c33`
-- [Quick Guide G15](hardware/quick-guide-g15.md) `93ef4240a7a7`
-- [Quick Guide G16-a - LHGR kit series](hardware/quick-guide-g16-a-lhgr-kit-series.md) `b2c9cf915623`
-- [Quick Guide G16-b - SXTR kit series](hardware/quick-guide-g16-b-sxtr-kit-series.md) `500e42bc89e3`
-- [Quick Guide G17-a - wAP LR8 kit](hardware/quick-guide-g17-a-wap-lr8-kit.md) `be680322d61f`
-- [Quick Guide G17-b - wAP LR9 kit](hardware/quick-guide-g17-b-wap-lr9-kit.md) `b5a44e8baa2c`
-- [Quick Guide G19-b - LR mini PCIe card series](hardware/quick-guide-g19-b-lr-mini-pcie-card.md) `d5bdd59b5676`
-- [Quick Guide G19-c - 5GHz mini PCIe card series](hardware/quick-guide-g19-c-5ghz-mini-pcie-card.md) `f4743ff00caa`
-- [Quick Guide G19-d - 2.4 GHz mini PCIe card series](hardware/quick-guide-g19-d-2-4-ghz-mini-pcie.md) `6922056c023d`
-- [Quick Guide G19-a - LTE mini PCIe card series](hardware/quick-guide-g19-lte-mini-pcie-card.md) `03b73088a110`
-- [Quick Guide G2](hardware/quick-guide-g2.md) `a9e927906062`
-- [Quick Guide G20 - 5GHz RouterBOARD series](hardware/quick-guide-g20-5ghz-routerboard-series.md) `b1dcef1863c5`
-- [Quick Guide G3](hardware/quick-guide-g3.md) `48a6b1d6eb5d`
-- [Quick Guide G4](hardware/quick-guide-g4.md) `b12607205a3a`
-- [Quick Guide G5](hardware/quick-guide-g5.md) `de4791b6c1f3`
-- [Quick Guide G6](hardware/quick-guide-g6.md) `c3dfdb77432c`
-- [Quick Guide G7 - BaseBox 2](hardware/quick-guide-g7-basebox-2.md) `7460f11f0796`
-- [Quick Guide G8-a - Cube Lite60](hardware/quick-guide-g8-a-cube-lite60.md) `79a4a7c0ee5e`
-- [Quick Guide G8-b - wAP 60G series](hardware/quick-guide-g8-b-wap-60g-series.md) `3aab5d066b30`
-- [Quick Guide G8-c - LHG 60G series](hardware/quick-guide-g8-c-lhg-60g-series.md) `e9113c2fe23e`
-- [Quick Guide G9-a](hardware/quick-guide-g9-a.md) `f2e85fc8e897`
-- [Quick Guide G9-b](hardware/quick-guide-g9-b.md) `ebd0e8a7e93a`
-- [Quick Guide - GPEN21](hardware/quick-guide-gpen21.md) `ea48f64f97f4`
-- [Quick Guide GrooveA 52](hardware/quick-guide-groovea-52.md) `2d0ac973819d`
-- [Quick Guide - hAP acÂ³](hardware/quick-guide-hap-ac-3.md) `f428313368ea`
-- [Quick Guide - hAP ac](hardware/quick-guide-hap-ac.md) `6d066cb71ae7`
-- [Quick Guide - hAP axÂ³](hardware/quick-guide-hap-ax-3.md) `6f28d31fc511`
-- [Quick Guide - hAP ax lite LTE6](hardware/quick-guide-hap-ax-lite-lte6.md) `c7f46158bf4b`
-- [Quick Guide - hAP ax lite](hardware/quick-guide-hap-ax-lite.md) `4da58b974644`
-- [Quick Guide - hAP axÂ²](hardware/quick-guide-hap-ax.md) `859e615d6cef`
-- [Quick Guide - hEX](hardware/quick-guide-hex.md) `898caa548b16`
-- [Quick Guide - KNOT LR8 kit](hardware/quick-guide-knot-lr8-kit.md) `8318d7654811`
-- [Quick Guide - KNOT LR9 kit](hardware/quick-guide-knot-lr9-kit.md) `cff0ef8daa12`
-- [Quick Guide - KNOT (r5)](hardware/quick-guide-knot-r5.md) `a3321677b989`
-- [Quick Guide - L009UiGS-2HaxD-IN](hardware/quick-guide-l009uigs-2haxd-in.md) `284209d971af`
-- [Quick Guide - L009UiGS-RM](hardware/quick-guide-l009uigs-rm.md) `45d900e23db7`
-- [Quick Guide - L23UGSR-5HaxD2HaxD](hardware/quick-guide-l23ugsr-5haxd2haxd.md) `7d3104a4709b`
-- [Quick Guide - LDF LTE6 kit](hardware/quick-guide-ldf-lte6-kit.md) `0464b5fdc5f6`
-- [Quick Guide - LHGG LTE6 kit](hardware/quick-guide-lhgg-lte6-kit.md) `a7249ad48637`
-- [Quick Guide - LHGGM&EG18-EA](hardware/quick-guide-lhggm-and-eg18-ea.md) `1f0c309a1ee2`
-- [Quick Guide - LtAP LR8 LTE kit](hardware/quick-guide-ltap-lr8-lte-kit.md) `ed1f439b528b`
-- [Quick Guide - LtAP LR8 LTE6 kit](hardware/quick-guide-ltap-lr8-lte6-kit.md) `cadb31bf8f58`
-- [Quick Guide - LtAP LR9 LTE kit](hardware/quick-guide-ltap-lr9-lte-kit.md) `48dbfa236d27`
-- [Quick Guide - LtAP series](hardware/quick-guide-ltap-series.md) `aa75cada2b71`
-- [Quick Guide - mANTBox 2 12s](hardware/quick-guide-mantbox-2-12s.md) `9989ccad1114`
-- [Quick Guide - mANTBox 5 Series](hardware/quick-guide-mantbox-5-series.md) `8f262117e50a`
-- [Quick Guide - mANTBox 52 15s](hardware/quick-guide-mantbox-52-15s.md) `d78477c48c81`
-- [Quick Guide - NetBox 5](hardware/quick-guide-netbox-5.md) `95efa55185ee`
-- [Quick Guide - netFiber 9](hardware/quick-guide-netfiber-9.md) `8f16e4b689af`
-- [Quick Guide - NetMetal 5 series](hardware/quick-guide-netmetal-5-series.md) `920995b4f3e9`
-- [Quick Guide - NetMetal acÂ²](hardware/quick-guide-netmetal-ac.md) `4e83db6908ed`
-- [Quick Guide - nRAY series](hardware/quick-guide-nray-series.md) `adf82f1ad85a`
-- [Quick Guide - PWR-LINE AP series](hardware/quick-guide-pwr-line-ap-series.md) `163d3d033174`
-- [Quick Guide - R11e-LR2](hardware/quick-guide-r11e-lr2.md) `c901258dad12`
-- [Quick Guide - R11eL-EC200A-EU](hardware/quick-guide-r11el-ec200a-eu.md) `9a30f7529e0f`
-- [Quick Guide - R11eL-FG621-EA](hardware/quick-guide-r11el-fg621-ea.md) `e3d8b8ae85bb`
-- [Quick Guide - RB4011iGS+5HacQ2HnD-IN](hardware/quick-guide-rb4011igs-plus-5hacq2hnd-in.md) `4270fdda44df`
-- [Quick Guide - RB5009UG+S+IN](hardware/quick-guide-rb5009ug-plus-s-plus-in.md) `3970c0f8d469`
-- [Quick Guide - RB5009UPr+S+IN](hardware/quick-guide-rb5009upr-plus-s-plus-in.md) `36fa6a53c769`
-- [Quick Guide - RB5009UPr+S+OUT](hardware/quick-guide-rb5009upr-plus-s-plus-out.md) `780ef916ecfc`
-- [Quick Guide - RB912UAG-2HPnD](hardware/quick-guide-rb912uag-2hpnd.md) `e08d821aa2df`
-- [Quick Guide - RB960PGS-PB (PowerBox Pro)](hardware/quick-guide-rb960pgs-pb-powerbox-pro.md) `5ad946944f28`
-- [Quick Guide - RBFTC11](hardware/quick-guide-rbftc11.md) `4c72a4e9d3e8`
-- [Quick Guide RBmAPL-2nD](hardware/quick-guide-rbmapl-2nd.md) `f9e1be6516d3`
-- [Quick Guide - SXT LTE6 kit-US](hardware/quick-guide-sxt-lte6-kit-us.md) `a063c043ea64`
-- [Quick Guide - TG-BT5-IN](hardware/quick-guide-tg-bt5-in.md) `c97bfeacd853`
-- [Quick Guide - TG-BT5-OUT](hardware/quick-guide-tg-bt5-out.md) `2af6ab74a551`
-- [Quick Guide - wAP ac series](hardware/quick-guide-wap-ac-series.md) `b3e1734ef532`
-- [Quick Guide - wAP LR2 kit](hardware/quick-guide-wap-lr2-kit.md) `33e36f34d9d0`
-- [Quick Guide - wAP R ac series](hardware/quick-guide-wap-r-ac-series.md) `baca6d4b88d3`
+- [Quick Guide - 5GHz RouterBOARD ax series](hardware/quick-guide-5ghz-routerboard-ax-series.md) `c410ce16ffe7`
+- [Quick Guide - ATL LTE18 kit](hardware/quick-guide-atl-lte18-kit.md) `d124afad01d5`
+- [Quick Guide - Audience series](hardware/quick-guide-audience-series.md) `a3f2a1fd6b73`
+- [Quick Guide - cAP ax](hardware/quick-guide-cap-ax.md) `9d8fc057582c`
+- [Quick Guide - cAP XL ac](hardware/quick-guide-cap-xl-ac.md) `f2922fa313b8`
+- [Quick Guide - CCR2004-16G-2S+PC](hardware/quick-guide-ccr2004-16g-2s-plus-pc.md) `7cda835c9fa0`
+- [Quick Guide - CCR2004-16G-2S+](hardware/quick-guide-ccr2004-16g-2s-plus.md) `499790dd637d`
+- [Quick Guide - CCR2004-1G-12S+2XS](hardware/quick-guide-ccr2004-1g-12s-plus-2xs.md) `42f7ff349d8f`
+- [Quick Guide - CCR2004-1G-2XS-PCIe](hardware/quick-guide-ccr2004-1g-2xs-pcie.md) `7fc8a7311c60`
+- [Quick Guide - CCR2116-12G-4S+](hardware/quick-guide-ccr2116-12g-4s-plus.md) `3e5dcc13e48e`
+- [Quick Guide - CCR2216-1G-12XS-2XQ](hardware/quick-guide-ccr2216-1g-12xs-2xq.md) `0ee0b31407bc`
+- [Quick Guide - Chateau 5G ax](hardware/quick-guide-chateau-5g-ax.md) `2f97b1b6c2d4`
+- [Quick Guide - Chateau 5G R16](hardware/quick-guide-chateau-5g-r16.md) `cf8c81ef56a7`
+- [Quick Guide - Chateau 5G](hardware/quick-guide-chateau-5g.md) `0f40216b7d2a`
+- [Quick Guide - Chateau LTE18 ax](hardware/quick-guide-chateau-lte18-ax.md) `be362a867c31`
+- [Quick Guide - Chateau LTE6 ax](hardware/quick-guide-chateau-lte6-ax.md) `b525cb90b271`
+- [Quick Guide - Chateau LTE6-US (US version)](hardware/quick-guide-chateau-lte6-us-us-version.md) `683ca1ba5acb`
+- [Quick Guide - CRS106-1C-5S](hardware/quick-guide-crs106-1c-5s.md) `eee59df0bb37`
+- [Quick Guide - CRS112-8P-4S-IN](hardware/quick-guide-crs112-8p-4s-in.md) `a246232955ff`
+- [Quick Guide - CRS305-1G-4S+OUT](hardware/quick-guide-crs305-1g-4s-plus-out.md) `61dfbeb0a9fa`
+- [Quick Guide - CRS310-1G-5S-4S+IN](hardware/quick-guide-crs310-1g-5s-4s-plus-in.md) `cd435c297fdd`
+- [Quick Guide - CRS310-8G+2S+IN](hardware/quick-guide-crs310-8g-plus-2s-plus-in.md) `b73a67bc0f07`
+- [Quick Guide - CRS312-4C+8XG-RM](hardware/quick-guide-crs312-4c-plus-8xg-rm.md) `0f9ca61d24d7`
+- [Quick Guide - CRS318-16P-2S+OUT, CRS318-1Fi-15Fr-2S-OUT](hardware/quick-guide-crs318-16p-2s-plus-out.md) `2d0bc96af4de`
+- [Quick Guide - CRS320-8P-8B-4S+RM](hardware/quick-guide-crs320-8p-8b-4s-plus-rm.md) `bf3fbf388bc9`
+- [Quick Guide - CRS326-24S+2Q+RM](hardware/quick-guide-crs326-24s-plus-2q-plus-rm.md) `ac1926053f9d`
+- [Quick Guide - CRS354-48G-4S+2Q+RM](hardware/quick-guide-crs354-48g-4s-plus-2q-plus.md) `328514ef904d`
+- [Quick Guide - CRS504-4XQ-IN](hardware/quick-guide-crs504-4xq-in.md) `fe1dce6fc92f`
+- [Quick Guide - CRS504-4XQ-OUT](hardware/quick-guide-crs504-4xq-out.md) `7411e2f16a75`
+- [Quick Guide - CRS510-8XS-2XQ-IN](hardware/quick-guide-crs510-8xs-2xq-in.md) `ee469018dba7`
+- [Quick Guide - CRS518-16XS-2XQ-RM](hardware/quick-guide-crs518-16xs-2xq-rm.md) `5c44301cad25`
+- [Quick Guide - CSS610-1Gi-7R-2S+OUT](hardware/quick-guide-css610-1gi-7r-2s-plus-out.md) `b41a890ad37c`
+- [Quick Guide - CSS610-8G-2S+IN](hardware/quick-guide-css610-8g-2s-plus-in.md) `d5a515201d62`
+- [Quick Guide - CSS610-8P-2S+IN](hardware/quick-guide-css610-8p-2s-plus-in.md) `0799c10fbf1c`
+- [Quick Guide - CSS610-8P-2S+OUT](hardware/quick-guide-css610-8p-2s-plus-out.md) `ab52de609850`
+- [Quick Guide - Cube 60G series](hardware/quick-guide-cube-60g-series.md) `217238e72bd1`
+- [Quick Guide - Cube 60Pro Series](hardware/quick-guide-cube-60pro-series.md) `640d84384508`
+- [Quick Guide - FTC11XG](hardware/quick-guide-ftc11xg.md) `ceb97691af82`
+- [Quick Guide - FTC21-ups](hardware/quick-guide-ftc21-ups.md) `e958ab492f87`
+- [Quick Guide - FTC21](hardware/quick-guide-ftc21.md) `bb6170abc31d`
+- [Quick Guide G1-b](hardware/quick-guide-g1-b.md) `adcbb9f9e516`
+- [Quick Guide G1-c](hardware/quick-guide-g1-c.md) `3aa6f01a44ba`
+- [Quick Guide G1 CRS series](hardware/quick-guide-g1-crs-series.md) `15f441a66318`
+- [Quick Guide - G1 CSS106 series](hardware/quick-guide-g1-css106-series.md) `ded9d7bec2ec`
+- [Quick Guide G1-d](hardware/quick-guide-g1-d.md) `59794dd4858a`
+- [Quick Guide - G1 M series](hardware/quick-guide-g1-m-series.md) `51d9e7fbee34`
+- [Quick Guide G10a](hardware/quick-guide-g10a.md) `c48eb79a9d51`
+- [Quick Guide G10b](hardware/quick-guide-g10b.md) `42ff45a47a8d`
+- [Quick Guide G11](hardware/quick-guide-g11.md) `477e0d16e5ab`
+- [Quick Guide G12-a](hardware/quick-guide-g12-a.md) `ee1b683b57b0`
+- [Quick Guide G12-b](hardware/quick-guide-g12-b.md) `9f1301c3628e`
+- [Quick Guide G14-a-hap-ac-lte6](hardware/quick-guide-g14-a-hap-ac-lte6.md) `264857a3c1f2`
+- [Quick Guide G14-b - Chateau LTE12](hardware/quick-guide-g14-b-chateau-lte12.md) `0a1351fb1beb`
+- [Quick Guide G15](hardware/quick-guide-g15.md) `e04dd6a7589a`
+- [Quick Guide G16-a - LHGR kit series](hardware/quick-guide-g16-a-lhgr-kit-series.md) `28483af1837a`
+- [Quick Guide G16-b - SXTR kit series](hardware/quick-guide-g16-b-sxtr-kit-series.md) `f391eef86e24`
+- [Quick Guide G17-a - wAP LR8 kit](hardware/quick-guide-g17-a-wap-lr8-kit.md) `8d0266b109ee`
+- [Quick Guide G17-b - wAP LR9 kit](hardware/quick-guide-g17-b-wap-lr9-kit.md) `49d792418a59`
+- [Quick Guide G19-b - LR mini PCIe card series](hardware/quick-guide-g19-b-lr-mini-pcie-card.md) `7bb9119949be`
+- [Quick Guide G19-c - 5GHz mini PCIe card series](hardware/quick-guide-g19-c-5ghz-mini-pcie-card.md) `061c7ee4540a`
+- [Quick Guide G19-d - 2.4 GHz mini PCIe card series](hardware/quick-guide-g19-d-2-4-ghz-mini-pcie.md) `8746047d7c6c`
+- [Quick Guide G19-a - LTE mini PCIe card series](hardware/quick-guide-g19-lte-mini-pcie-card.md) `d6743ec38970`
+- [Quick Guide G2](hardware/quick-guide-g2.md) `1c7e680315ae`
+- [Quick Guide G20 - 5GHz RouterBOARD series](hardware/quick-guide-g20-5ghz-routerboard-series.md) `bd6fd7cbecbb`
+- [Quick Guide G3](hardware/quick-guide-g3.md) `364ac21d4be1`
+- [Quick Guide G4](hardware/quick-guide-g4.md) `f486b8bcc1a0`
+- [Quick Guide G5](hardware/quick-guide-g5.md) `ae26ca88fcfa`
+- [Quick Guide G6](hardware/quick-guide-g6.md) `223ecd69863b`
+- [Quick Guide G7 - BaseBox 2](hardware/quick-guide-g7-basebox-2.md) `693ce847d8fd`
+- [Quick Guide G8-a - Cube Lite60](hardware/quick-guide-g8-a-cube-lite60.md) `37a02106598d`
+- [Quick Guide G8-b - wAP 60G series](hardware/quick-guide-g8-b-wap-60g-series.md) `c350ef421727`
+- [Quick Guide G8-c - LHG 60G series](hardware/quick-guide-g8-c-lhg-60g-series.md) `1a4d95c3652a`
+- [Quick Guide G9-a](hardware/quick-guide-g9-a.md) `8ed6d08fb6cf`
+- [Quick Guide G9-b](hardware/quick-guide-g9-b.md) `d12696b8fdcb`
+- [Quick Guide - GPEN21](hardware/quick-guide-gpen21.md) `d9495001b6e7`
+- [Quick Guide GrooveA 52](hardware/quick-guide-groovea-52.md) `ac8e6606c4be`
+- [Quick Guide - hAP acÂ³](hardware/quick-guide-hap-ac-3.md) `8c0d8dddfd6b`
+- [Quick Guide - hAP ac](hardware/quick-guide-hap-ac.md) `93f3e482566f`
+- [Quick Guide - hAP axÂ³](hardware/quick-guide-hap-ax-3.md) `14228268771e`
+- [Quick Guide - hAP ax lite LTE6](hardware/quick-guide-hap-ax-lite-lte6.md) `4660cc9ec4fa`
+- [Quick Guide - hAP ax lite](hardware/quick-guide-hap-ax-lite.md) `1702ea0f9f87`
+- [Quick Guide - hAP axÂ²](hardware/quick-guide-hap-ax.md) `a861a8bd19e3`
+- [Quick Guide - hEX](hardware/quick-guide-hex.md) `69a11f6ddb7a`
+- [Quick Guide - KNOT LR8 kit](hardware/quick-guide-knot-lr8-kit.md) `2e6b3261fc65`
+- [Quick Guide - KNOT LR9 kit](hardware/quick-guide-knot-lr9-kit.md) `92d70682df89`
+- [Quick Guide - KNOT (r5)](hardware/quick-guide-knot-r5.md) `4718609bab81`
+- [Quick Guide - L009UiGS-2HaxD-IN](hardware/quick-guide-l009uigs-2haxd-in.md) `4e52b29e2f33`
+- [Quick Guide - L009UiGS-RM](hardware/quick-guide-l009uigs-rm.md) `f1442ea55f25`
+- [Quick Guide - L23UGSR-5HaxD2HaxD](hardware/quick-guide-l23ugsr-5haxd2haxd.md) `e81317e6df3b`
+- [Quick Guide - LDF LTE6 kit](hardware/quick-guide-ldf-lte6-kit.md) `dbcff9435fa5`
+- [Quick Guide - LHGG LTE6 kit](hardware/quick-guide-lhgg-lte6-kit.md) `465f814196f3`
+- [Quick Guide - LHGGM&EG18-EA](hardware/quick-guide-lhggm-and-eg18-ea.md) `615d7cf42777`
+- [Quick Guide - LtAP LR8 LTE kit](hardware/quick-guide-ltap-lr8-lte-kit.md) `e9c72178c10c`
+- [Quick Guide - LtAP LR8 LTE6 kit](hardware/quick-guide-ltap-lr8-lte6-kit.md) `a3fdc8111d23`
+- [Quick Guide - LtAP LR9 LTE kit](hardware/quick-guide-ltap-lr9-lte-kit.md) `9775eab61add`
+- [Quick Guide - LtAP series](hardware/quick-guide-ltap-series.md) `a74c314b6e8d`
+- [Quick Guide - mANTBox 2 12s](hardware/quick-guide-mantbox-2-12s.md) `14916c9aded5`
+- [Quick Guide - mANTBox 5 Series](hardware/quick-guide-mantbox-5-series.md) `e3b07e186eb6`
+- [Quick Guide - mANTBox 52 15s](hardware/quick-guide-mantbox-52-15s.md) `12aa80402e2b`
+- [Quick Guide - NetBox 5](hardware/quick-guide-netbox-5.md) `71e6af96d6c8`
+- [Quick Guide - netFiber 9](hardware/quick-guide-netfiber-9.md) `f6a1b85c191a`
+- [Quick Guide - NetMetal 5 series](hardware/quick-guide-netmetal-5-series.md) `ce6649eb8b43`
+- [Quick Guide - NetMetal acÂ²](hardware/quick-guide-netmetal-ac.md) `09e4fa36a3f0`
+- [Quick Guide - nRAY series](hardware/quick-guide-nray-series.md) `3b593bc6fa58`
+- [Quick Guide - PWR-LINE AP series](hardware/quick-guide-pwr-line-ap-series.md) `22082c2611d6`
+- [Quick Guide - R11e-LR2](hardware/quick-guide-r11e-lr2.md) `088faf4c83f1`
+- [Quick Guide - R11eL-EC200A-EU](hardware/quick-guide-r11el-ec200a-eu.md) `47b76c102288`
+- [Quick Guide - R11eL-FG621-EA](hardware/quick-guide-r11el-fg621-ea.md) `2f85c2e68d6a`
+- [Quick Guide - RB4011iGS+5HacQ2HnD-IN](hardware/quick-guide-rb4011igs-plus-5hacq2hnd-in.md) `026f8778ab0c`
+- [Quick Guide - RB5009UG+S+IN](hardware/quick-guide-rb5009ug-plus-s-plus-in.md) `77dc2a33d216`
+- [Quick Guide - RB5009UPr+S+IN](hardware/quick-guide-rb5009upr-plus-s-plus-in.md) `4a4c3104040f`
+- [Quick Guide - RB5009UPr+S+OUT](hardware/quick-guide-rb5009upr-plus-s-plus-out.md) `50c81d121608`
+- [Quick Guide - RB912UAG-2HPnD](hardware/quick-guide-rb912uag-2hpnd.md) `099a00e0b24d`
+- [Quick Guide - RB960PGS-PB (PowerBox Pro)](hardware/quick-guide-rb960pgs-pb-powerbox-pro.md) `373f01a10628`
+- [Quick Guide - RBFTC11](hardware/quick-guide-rbftc11.md) `f5b6caf4306a`
+- [Quick Guide RBmAPL-2nD](hardware/quick-guide-rbmapl-2nd.md) `b15bbe8db61a`
+- [Quick Guide - SXT LTE6 kit-US](hardware/quick-guide-sxt-lte6-kit-us.md) `6cba7ebd765d`
+- [Quick Guide - TG-BT5-IN](hardware/quick-guide-tg-bt5-in.md) `1e4c696aa703`
+- [Quick Guide - TG-BT5-OUT](hardware/quick-guide-tg-bt5-out.md) `59fee9ff2199`
+- [Quick Guide - wAP ac series](hardware/quick-guide-wap-ac-series.md) `4d7fb56edee6`
+- [Quick Guide - wAP LR2 kit](hardware/quick-guide-wap-lr2-kit.md) `7524448fddee`
+- [Quick Guide - wAP R ac series](hardware/quick-guide-wap-r-ac-series.md) `8d3bf4112261`
 - [R11e-LR2](hardware/r11e-lr2.md) `5039049c9207`
 - [R11e-LR8](hardware/r11e-lr8.md) `999e1d4f18a4`
 - [R11e-LR8G](hardware/r11e-lr8g.md) `465dcd7f18a8`
@@ -1859,21 +1855,21 @@ Pages failed: 0
 - [RBFTC11](hardware/rbftc11.md) `204d46419dce`
 - [RBM11G](hardware/rbm11g.md) `e6a7b5953b15`
 - [RBM33G](hardware/rbm33g.md) `b79066c7ef99`
-- [ROSE Data Server](hardware/rose-data-server.md) `880bef5b6cb2`
+- [ROSE Data Server](hardware/rose-data-server.md) `1fe4bb0dd093`
 - [S-3553LC20D](hardware/s-3553lc20d.md) `653d6a340d25`
-- [Safety and regulatory information - wAP ax](hardware/safety-and-regulatory-information-wap-ax.md) `97e995375043`
-- [Safety and regulatory information - Chateau Pro ax](hardware/safety-regulatory-information-chateau-2.md) `9b1a25f25ff6`
-- [Safety and regulatory information - Chateau LTE6](hardware/safety-regulatory-information-chateau.md) `3fc8288e7803`
-- [Safety and regulatory information - CRS326-4C+20G+2Q+RM](hardware/safety-regulatory-information-crs326-4c.md) `ddc4dbdd67c3`
-- [Safety and Regulatory information - CSS318-16G-2S+IN](hardware/safety-regulatory-information-css318.md) `883e43a49d77`
-- [Safety and Regulatory information - CSS326-24G-2S+RM](hardware/safety-regulatory-information-css326.md) `b723a500aa3e`
-- [Safety and regulatory information - LHGG LTE6 kit](hardware/safety-regulatory-information-lhgg-lte6.md) `1acfce7b9c52`
-- [Safety and regulatory information - LtAP LTE6 kit](hardware/safety-regulatory-information-ltap-lte6.md) `bc3eb5c7a170`
-- [Safety and Regulatory information - mANTBox ax 15s Lite](hardware/safety-regulatory-information-mantbox.md) `6ea0cd64ea7c`
-- [Safety and Regulatory information - NetBox 5 ax Lite](hardware/safety-regulatory-information-netbox-5.md) `138fcc20b83b`
-- [Safety and regulatory information - NetMetal ax](hardware/safety-regulatory-information-netmetal.md) `8e9b60d08675`
-- [Safety and Regulatory information - SXTR&FG621-EA](hardware/safety-regulatory-information-sxtr.md) `b33235ccdb88`
-- [Safety and regulatory information - wAP LTE kit](hardware/safety-regulatory-information-wap-lte.md) `a6ee028c1238`
+- [Safety and regulatory information - wAP ax](hardware/safety-and-regulatory-information-wap-ax.md) `59e997f2ad49`
+- [Safety and regulatory information - Chateau Pro ax](hardware/safety-regulatory-information-chateau-2.md) `20a30801bd82`
+- [Safety and regulatory information - Chateau LTE6](hardware/safety-regulatory-information-chateau.md) `af80e777a0ff`
+- [Safety and regulatory information - CRS326-4C+20G+2Q+RM](hardware/safety-regulatory-information-crs326-4c.md) `b4ee6fa48735`
+- [Safety and Regulatory information - CSS318-16G-2S+IN](hardware/safety-regulatory-information-css318.md) `4f2e17a287cd`
+- [Safety and Regulatory information - CSS326-24G-2S+RM](hardware/safety-regulatory-information-css326.md) `6aeb4c7e0450`
+- [Safety and regulatory information - LHGG LTE6 kit](hardware/safety-regulatory-information-lhgg-lte6.md) `da2bd2aa0b73`
+- [Safety and regulatory information - LtAP LTE6 kit](hardware/safety-regulatory-information-ltap-lte6.md) `6229d479b635`
+- [Safety and Regulatory information - mANTBox ax 15s Lite](hardware/safety-regulatory-information-mantbox.md) `09f70552ce0c`
+- [Safety and Regulatory information - NetBox 5 ax Lite](hardware/safety-regulatory-information-netbox-5.md) `e0d13a9da3ae`
+- [Safety and regulatory information - NetMetal ax](hardware/safety-regulatory-information-netmetal.md) `8cc109e9df87`
+- [Safety and Regulatory information - SXTR&FG621-EA](hardware/safety-regulatory-information-sxtr.md) `10e3ec5c24a3`
+- [Safety and regulatory information - wAP LTE kit](hardware/safety-regulatory-information-wap-lte.md) `dcf7a07d1b43`
 - [SEXTANT G](hardware/sextant-g.md) `39a0588c2f1a`
 - [SXT 2](hardware/sxt-2.md) `099f8839d35b`
 - [SXT 6](hardware/sxt-6.md) `ed7eaff61277`
@@ -1909,3 +1905,10 @@ Pages failed: 0
 - [Wireless Wire Dish](hardware/wireless-wire-dish.md) `69127e27342d`
 - [Woobm-USB](hardware/woobm-usb.md) `90a7c6a71c07`
 - [wsAP ac lite](hardware/wsap-ac-lite.md) `0589c5252ed0`
+
+## Removed pages
+
+- `docs/cli-reference/system/sync-e.md`
+- `docs/cli-reference/system/sync-e/monitor.md`
+- `docs/cli-reference/system/sync-e/port.md`
+- `docs/cli-reference/tr069-client/reset-tr069-config.md`

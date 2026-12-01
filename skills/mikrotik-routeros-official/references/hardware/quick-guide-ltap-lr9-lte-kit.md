@@ -2,7 +2,7 @@
 
 > It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements....
 
-![](./img/mt_logo_arrow_v2-02-16.png)
+![](./img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -20,7 +20,7 @@ This "LtAP LR9 LTE kit" series Quick Guide covers models: RBLtAP-2HnD&R11e-LTE&L
 *Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
 *MikroTik devices are for professional use. If you do not have qualifications please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-1-31_12-4-32.badge-94.png)
+![](./img/qr/en.badge.png)
 
 This Device accepts input of a 24V DC power adapter, which is provided in the original packaging of this device.
 
@@ -70,7 +70,7 @@ Esta serie de guías rápidas "LtAP LR9 LTE kit" cubre los modelos: RBLtAP-2HnD&
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)*
 *Los dispositivos MikroTik son para uso profesional. Si no tiene calificaciones, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-27-25.badge-91.png)
+![](./img/qr/es.badge.png)
 
 Este dispositivo acepta la entrada del adaptador de alimentación de 24 V CC, que se proporciona en el embalaje original de este dispositivo.
 
@@ -138,7 +138,7 @@ Por favor contacte a su distribuidor local para preguntas regionales específica
 *可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)*
 *MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-49-44.badge-90.png)
+![](./img/qr/prc.badge.png)
 
 本设备接受本设备原始包装中提供的24V DC电源适配器的输入。
 
@@ -187,7 +187,7 @@ Por favor contacte a su distribuidor local para preguntas regionales específica
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)*
 *Устройства MikroTik предназначены для профессионального использования. Если у вас нет квалификации, пожалуйста, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-51-14.badge-88.png)
+![](./img/qr/ru.badge.png)
 
 Данное устройство допускает ввод адаптера питания 24 В постоянного тока, который входит в оригинальную упаковку данного устройства.
 
@@ -270,7 +270,7 @@ Por favor contacte a su distribuidor local para preguntas regionales específica
 Информация о дате изготовления устройства указана в конце серийного номера на его наклейке через дробь. Первая цифра означает номер года (последняя цифра года), две
 последующие означают номер недели.
 
-![](./img/image2020-1-24_7-55-5.badge-92.png)
+![](./img/eac-mark.badge.png)
 
 Во избежание загрязнения окружающей среды необходимо отделить устройство от бытовых отходов и утилизировать его безопасным способом, например в специально отведенных местах. Ознакомьтесь с процедурами надлежащей транспортировки оборудования к специальным местам утилизации в вашем регионе.
 
@@ -286,7 +286,7 @@ Por favor contacte a su distribuidor local para preguntas regionales específica
 | --- | --- | --- |
 | RBLtAP-2HnD&R11e-LTE&LR9 | TV7LTAP2HND | TV7LR9 |
 
-![](./img/fcc_logo_ez.badge-79.jpg)
+![](./img/fcc-logo-ez.badge.jpg)
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one or more of the following measures:

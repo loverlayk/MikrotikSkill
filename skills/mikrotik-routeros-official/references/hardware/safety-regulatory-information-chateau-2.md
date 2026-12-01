@@ -2,7 +2,7 @@
 
 > This document covers the model: H53UiG-5HaxQ2HaxQ (Chateau Pro ax).
 
-![](./img/mt_logo_arrow_v2-02-107.png)
+![](./img/mt_logo_arrow.png)
 
 ## EN - English - Safety and Regulatory information
 
@@ -20,7 +20,7 @@ This is a wireless network device. You can find the product model name on the ca
 *Configuration manual for software in your language with additional information can be found at https://mt.lv/help*
 *If you need help with configuration, please seek a consultant https://mikrotik.com/consultants*
 
-![](./img/image2020-1-31_12-4-32.badge-122.png)
+![](./img/qr/en.badge.png)
 
 **Safety Information:**
 
@@ -53,7 +53,7 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на https://mt.lv/help-bg*
 *Ако имате нужда от помощ при конфигуриране, моля, потърсете консултант https://mikrotik.com/consultants*
 
-![](./img/image2020-2-4_17-15-57.badge-115.png)
+![](./img/qr/bg.badge.png)
 
 **Информация за безопасност:**
 
@@ -86,7 +86,7 @@ Toto je bezdrátové síťové zařízení. Název modelu produktu najdete na �
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese https://mt.lv/help-cs*
 *Pokud potřebujete pomoc s konfigurací, vyhledejte konzultanta https://mikrotik.com/consultants*
 
-![](./img/image2020-2-4_17-16-42.badge-116.png)
+![](./img/qr/cs.badge.png)
 
 **Bezpečná informace:**
 
@@ -119,7 +119,7 @@ Dette er trådløs netværksenhed. Du kan finde produktmodelnavnet på sagetike
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på https://mt.lv/help-da*
 *Hvis du har brug for hjælp til konfiguration, bedes du kontakte en konsulent https://mikrotik.com/consultants*
 
-![](./img/image2020-2-4_17-13-55.badge-116.png)
+![](./img/qr/da.badge.png)
 
 **Sikkerhedsoplysninger:**
 
@@ -152,7 +152,7 @@ Dies ist ein drahtloses Netzwerkgerät. Den Produktmodellnamen finden Sie auf d
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter https://mt.lv/help-de*
 *Wenn Sie Hilfe bei der Konfiguration benötigen, wenden Sie sich an einen Berater unter https://mikrotik.com/consultants*
 
-![](./img/image2020-2-4_17-20-45.badge-116.png)
+![](./img/qr/de.badge.png)
 
 **Sicherheitsinformation:**
 
@@ -185,7 +185,7 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση https://mt.lv/help-el*
 *Εάν χρειάζεστε βοήθεια με τη διαμόρφωση, αναζητήστε έναν σύμβουλο https://mikrotik.com/consultants*
 
-![](./img/image2020-2-4_17-25-41.badge-116.png)
+![](./img/qr/el.badge.png)
 
 **Οδηγίες ασφαλείας:**
 
@@ -218,7 +218,7 @@ Este es un dispositivo de red inalámbrica. Puede encontrar el nombre del model
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en https://mt.lv/help-es*
 *Si necesita ayuda con la configuración, busque un consultor https://mikrotik.com/consultants*
 
-![](./img/image2020-2-4_17-27-25.badge-118.png)
+![](./img/qr/es.badge.png)
 
 **Información de seguridad:**
 
@@ -267,7 +267,7 @@ See on traadita võrguseade. Toote mudeli nime leiate kohvri sildilt (ID).
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt https://mt.lv/help-et*
 *Kui vajate seadistamisel abi, pöörduge konsultandi poole https://mikrotik.com/consultants*
 
-![](./img/image2020-2-4_17-31-19.badge-116.png)
+![](./img/qr/et.badge.png)
 
 **Ohutusteave:**
 
@@ -300,7 +300,7 @@ Tämä on langaton verkkolaite. Tuotemallin nimi löytyy kotelon etiketistä (I
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa https://mt.lv/help-fi*
 *Jos tarvitset apua konfiguroinnissa, kysy neuvoa- antajalta https://mikrotik.com/consultants*
 
-![](./img/image2020-2-4_17-33-3.badge-116.png)
+![](./img/qr/fi.badge.png)
 
 **Turvallisuustieto:**
 
@@ -333,7 +333,7 @@ Il s'agit d'un périphérique réseau sans fil. Vous pouvez trouver le nom du m
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur https://mt.lv/help-fr*
 *Si vous avez besoin d'aide pour la configuration, veuillez consulter un consultant https://mikrotik.com/consultants*
 
-![](./img/image2020-2-4_17-35-53.badge-116.png)
+![](./img/qr/fr.badge.png)
 
 **Information sur la sécurité:**
 
@@ -366,7 +366,7 @@ Ovo je bežični mrežni uređaj. Naziv modela proizvoda možete pronaći na na
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na https://mt.lv/help-hr*
 *Ako vam je potrebna pomoć u vezi s konfiguracijom, potražite savjetnika https://mikrotik.com/consultants*
 
-![](./img/image2020-2-4_17-37-28.badge-116.png)
+![](./img/qr/hr.badge.png)
 
 **Sigurnosne informacije:**
 
@@ -399,7 +399,7 @@ Ez a vezeték nélküli hálózati eszköz. A terméktípus nevét a tok címk�
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: https://mt.lv/help-hu*
 *Ha segítségre van szüksége a konfigurálás során, kérjen tanácsadót a https://mikrotik.com/consultants*
 
-![](./img/image2020-2-5_9-0-20.badge-115.png)
+![](./img/qr/hu.badge.png)
 
 **Biztonsági információk:**
 
@@ -432,7 +432,7 @@ Ini adalah Perangkat Jaringan. Anda dapat menemukan nama model produk pada label
 *Panduan konfigurasi untuk software dalam bahasa Anda dengan informasi tambahan dapat ditemukan di https://mt.lv/help*
 *Perangkat MikroTik untuk penggunaan profesional. Jika Anda tidak memiliki kualifikasi silahkan mencari konsultan https://mikrotik.com/consultants*
 
-![](./img/id.badge-15.png)
+![](./img/qr/id.badge.png)
 
 **Informasi keselamatan:**
 
@@ -465,7 +465,7 @@ Questo è un dispositivo di rete wireless. È possibile trovare il nome del mod
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo https://mt.lv/help-it*
 *Se hai bisogno di aiuto con la configurazione, consulta un consulente https://mikrotik.com/consultants*
 
-![](./img/image2020-2-5_9-11-13.badge-116.png)
+![](./img/qr/it.badge.png)
 
 **Informazioni sulla sicurezza:**
 
@@ -498,7 +498,7 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á https://mt.lv/help-is*
 *Ef þú þarft hjálp við stillingar, vinsamlegast leitaðu til ráðgjafa https://mikrotik.com/consultants*
 
-![](./img/image2020-2-5_9-12-32.badge-116.png)
+![](./img/qr/is.badge.png)
 
 **Öryggisupplýsingar:**
 
@@ -531,7 +531,7 @@ Dette er trådløs nettverksenhet. Du kan finne produktmodellnavnet på etikett
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på https://mt.lv/help-no*
 *Hvis du trenger hjelp med konfigurering, kan du søke en konsulent https://mikrotik.com/consultants*
 
-![](./img/image2020-2-5_9-13-45.badge-116.png)
+![](./img/qr/no.badge.png)
 
 **Sikkerhetsinformasjon:**
 
@@ -564,7 +564,7 @@ Galutiniai vartotojai privalo laikytis vietos įstatymų, įskaitant veikimą te
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje https://mt.lv/help-lt*
 *Jei jums reikia pagalbos dėl konfigūracijos, kreipkitės į konsultantą https://mikrotik.com/consultants*
 
-![](./img/image2020-2-5_9-15-30.badge-115.png)
+![](./img/qr/lt.badge.png)
 
 **Saugumo informacija:**
 
@@ -597,7 +597,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 *Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē https://mt.lv/help-lv*
 *Ja jums ir nepieciešama palīdzība ierīces uzstādīšanā, lūdzu, konsultējieties ar konsultantiem https://mikrotik.com/consultants*
 
-![](./img/image2020-2-5_9-18-11.badge-116.png)
+![](./img/qr/lv.badge.png)
 
 **Drošības informācija:**
 
@@ -630,7 +630,7 @@ Dan huwa Apparat tan-Netwerk Wireless. Tista 'ssib l-isem tal-mudell tal-prodot
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq https://mt.lv/help-mt*
 *Jekk għandek bżonn għajnuna fil-konfigurazzjoni, jekk jogħġbok tfittex konsulent https://mikrotik.com/consultants*
 
-![](./img/image2020-2-5_9-20-59.badge-116.png)
+![](./img/qr/mt.badge.png)
 
 **Informazzjoni dwar is-Sikurezza:**
 
@@ -663,7 +663,7 @@ Dit is een draadloos netwerkapparaat. U kunt de naam van het productmodel vinde
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op https://mt.lv/help-nl*
 *Als u hulp nodig heeft bij het configureren, zoek dan een adviseur https://mikrotik.com/consultants*
 
-![](./img/image2020-2-5_9-22-25.badge-116.png)
+![](./img/qr/nl.badge.png)
 
 **Veiligheidsinformatie:**
 
@@ -696,7 +696,7 @@ To jest urządzenie sieci bezprzewodowej. Nazwę modelu produktu można znaleź
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie https://mt.lv/help-pl*
 *Jeśli potrzebujesz pomocy w konfiguracji, poszukaj konsultanta https://mikrotik.com/consultants*
 
-![](./img/image2020-2-5_9-39-6.badge-116.png)
+![](./img/qr/pl.badge.png)
 
 **Informacje dotyczące bezpieczeństwa:**
 
@@ -729,7 +729,7 @@ Este é o dispositivo de rede sem fio. Você pode encontrar o nome do modelo do
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em https://mt.lv/help-pt*
 *Se precisar de ajuda com a configuração, procure um consultor https://mikrotik.com/consultants*
 
-![](./img/image2020-2-5_9-40-42.badge-116.png)
+![](./img/qr/pt.badge.png)
 
 **Informação de Segurança:**
 
@@ -762,7 +762,7 @@ Acesta este dispozitivul de rețea wireless. Puteți găsi numele modelului pro
 *Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la https://mt.lv/help-ro*
 *Dacă aveți nevoie de ajutor pentru configurare, vă rugăm să căutați un consultant https://mikrotik.com/consultants*
 
-![](./img/image2020-2-5_9-42-33.badge-113.png)
+![](./img/qr/ro.badge.png)
 
 **Informații de siguranță:**
 
@@ -795,7 +795,7 @@ Toto je bezdrôtové sieťové zariadenie. Názov modelu produktu nájdete na �
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na https://mt.lv/help-sk*
 *Ak potrebujete pomoc s konfiguráciou, obráťte sa na konzultanta https://mikrotik.com/consultants*
 
-![](./img/image2020-2-5_9-44-55.badge-116.png)
+![](./img/qr/sk.badge.png)
 
 **Bezpečnostné informácie:**
 
@@ -828,7 +828,7 @@ To je brezžična omrežna naprava. Ime modela izdelka najdete na nalepki (ID).
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu https://mt.lv/help-sl*
 *Če potrebujete pomoč pri konfiguraciji, poiščite svetovalca https://mikrotik.com/consultants*
 
-![](./img/image2020-2-5_9-46-47.badge-116.png)
+![](./img/qr/sl.badge.png)
 
 **Varnostne informacije:**
 
@@ -861,7 +861,7 @@ Det här är trådlöst nätverksenhet. Du hittar produktmodellnamnet på etike
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på https://mt.lv/help-sv*
 *Om du behöver hjälp med konfiguration, sök en konsult https://mikrotik.com/consultants*
 
-![](./img/image2020-2-5_9-47-44.badge-116.png)
+![](./img/qr/sv.badge.png)
 
 **Säkerhetsinformation:**
 
@@ -894,7 +894,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *可以在以下位置找到使用您的语言的软件配置手册以及更多信息 https://mt.lv/help-zh*
 *如果您需要配置方面的帮助，请咨询顾问 https://mikrotik.com/consultants*
 
-![](./img/image2020-2-5_9-49-44.badge-117.png)
+![](./img/qr/prc.badge.png)
 
 **安全信息：**
 
@@ -927,7 +927,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу https://mt.lv/help-ru*
 *Если вам нужна помощь с настройкой, пожалуйста, обратитесь к консультанту https://mikrotik.com/consultants*
 
-![](./img/image2020-2-5_9-51-14.badge-115.png)
+![](./img/qr/ru.badge.png)
 
 **Информация по технике безопасности:**
 
@@ -999,7 +999,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 Продукция MikroTik, поставляемая в Евразийский таможенный союз, оценивается согласно соответствующим требованиям и маркируется знаком EAC.
 
-![](./img/image2020-1-24_7-55-5.badge-120.png)
+![](./img/eac-mark.badge.png)
 
 ## UA - Українська. Інформація про безпеку та нормативні вимоги
 
@@ -1017,7 +1017,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Посібник з налаштування програмного забезпечення вашою мовою з додатковою інформацією можна знайти за посиланням https://mt.lv/help*
 *Пристрої MikroTik призначені для професійного використання. Якщо у вас немає кваліфікації, зверніться до консультанта https://mikrotik.com/consultants*
 
-![](./img/ua.badge.png)
+![](./img/qr/ua.badge.png)
 
 **Інформація про безпеку:**
 
@@ -1049,7 +1049,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 Експлуатація цього радіообладнання у зазначеному складі та технічними характеристиками здійснюється за дозволом на експлуатацію (Рішення НКРЗІ No844 від 23.12.2014 р. зареєстровано у Міністерстві юстиції України 19.02.2015 р. за No 201/26646), з урахуванням змін до положення про порядок і форму ведення реєстру радіоелектронних засобів та випромінювальних пристроїв, що можуть застосовуватися на території України в смугах радіочастот загального користування, затвердженого рішенням НКРЗІ 03.04.2018 р. за No 188, зареєстрованого Міністерстві Юстиції України 07.06.2018 р. за No 688/32140. Надання виробником радіообладнання інформації для споживачів (користувачів) щодо наявності вимог отримання дозволу на експлуатацію згідно рішення НКРЗІ No77 від 13.02.2018 р., зареєстроване Міністерстві Юстиції України 12.03.2018р. за No 284/31736.
 
-## ![](./img/5b0555ad40518a25f1ceeda790bc115c.badge-16.jpg)
+## ![](./img/ua-conformity-mark.badge.jpg)
 
 ## Federal Communication Commission Interference Statement
 
@@ -1058,7 +1058,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 | H53UiG-5HaxQ2HaxQ-US | TV7H53U52HAX |
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
-![](./img/fcc_logo_ez.badge-105.jpg)
+![](./img/fcc-logo-ez.badge.jpg)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one or more of the following measures:
 
@@ -1102,7 +1102,7 @@ Les dispositifs fonctionnant dans la bande de 5 150 à 5 250 MHz sont réservés
 
 ## UKCA marking
 
-## ![](./img/ukca_black_fill.badge-115.gif)
+## ![](./img/ukca-mark.badge.png)
 
 ## CE Declaration of Conformity
 
@@ -1161,7 +1161,7 @@ This MikroTik device meets Maximum TX power limits per ETSI regulations. For mor
 
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.
 
-![](./img/picto-25.png)
+![](./img/picto.png)
 :::
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:

@@ -2,7 +2,7 @@
 
 > It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements....
 
-![](./img/mt_logo_arrow_v2-02-100.png)
+![](./img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -21,7 +21,7 @@ This Quick Guide covers models: RBmAPL-2nD (mAP lite).
 *Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
 *If you need help with configuration, please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-1-31_12-4-32.badge-115.png)
+![](./img/qr/en.badge.png)
 
 **First steps:**
 
@@ -71,7 +71,7 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [https://mt.lv/help-bg](https://mt.lv/help-bg)*
 *Ако имате нужда от помощ при конфигуриране, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-15-57.badge-110.png)
+![](./img/qr/bg.badge.png)
 
 **Първи стъпки:**
 
@@ -121,7 +121,7 @@ Tento Stručný průvodce zahrnuje modely: RBmAPL-2nD (mAP lite).
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)*
 *Pokud potřebujete pomoc s konfigurací, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-16-42.badge-110.png)
+![](./img/qr/cs.badge.png)
 
 **První kroky:**
 
@@ -171,7 +171,7 @@ Denne hurtigvejledning dækker modellen: RBmAPL-2nD (mAP lite).
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)*
 *Hvis du har brug for hjælp til konfiguration, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-13-55.badge-110.png)
+![](./img/qr/da.badge.png)
 
 **Første trin:**
 
@@ -221,7 +221,7 @@ Diese *Kurzanleitung* behandelt Modelle: RBmAPL-2nD (mAP lite).
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de)*
 *Wenn Sie Hilfe bei der Konfiguration benötigen, wenden Sie sich an einen Berater unter [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-20-45.badge-110.png)
+![](./img/qr/de.badge.png)
 
 **Erste Schritte:**
 
@@ -271,7 +271,7 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)*
 *Εάν χρειάζεστε βοήθεια σχετικά με τη διαμόρφωση, αναζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-25-41.badge-110.png)
+![](./img/qr/el.badge.png)
 
 **Πρώτα βήματα:**
 
@@ -321,7 +321,7 @@ Esta guía rápida cubre los modelos: RBmAPL-2nD (mAP lite).
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)*
 *Si necesita ayuda con la configuración, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-27-25.badge-112.png)
+![](./img/qr/es.badge.png)
 
 **Primeros pasos:**
 
@@ -387,7 +387,7 @@ See kiirjuhend hõlmab mudeleid: RBmAPL-2nD (mAP lite).
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)*
 *Kui vajate konfigureerimisel abi, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-31-19.badge-110.png)
+![](./img/qr/et.badge.png)
 
 **Esimesed sammud:**
 
@@ -437,7 +437,7 @@ Tämä pikaopas kattaa mallit: RBmAPL-2nD (mAP lite).
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)*
 *Jos tarvitset ohjeita konfiguroinnissa, kysy neuvoa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-33-3.badge-110.png)
+![](./img/qr/fi.badge.png)
 
 **Ensiaskeleet:**
 
@@ -487,7 +487,7 @@ Ce guide rapide couvre le modèle : RBmAPL-2nD (mAP lite).
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)*
 *Si vous avez besoin d'aide pour la configuration, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-35-53.badge-110.png)
+![](./img/qr/fr.badge.png)
 
 **Premiers pas:**
 
@@ -537,7 +537,7 @@ Ovaj kratki vodič obuhvaća modele: RBmAPL-2nD (mAP lite).
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)*
 *Ako vam je potrebna pomoć u vezi s konfiguracijom, potražite konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-37-28.badge-110.png)
+![](./img/qr/hr.badge.png)
 
 **Prvi koraci:**
 
@@ -587,7 +587,7 @@ Ez a Gyors útmutató a következő modellekre terjed ki: RBmAPL-2nD (mAP lite).
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)*
 *Ha segítségre van szüksége a konfigurálás során, kérjen tanácsadót a [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-0-20.badge-110.png)
+![](./img/qr/hu.badge.png)
 
 **Első lépések:**
 
@@ -637,7 +637,7 @@ Panduan Memulai Cepat ini mencakup model: RBmAPL-2nD (mAP lite).
 *Panduan konfigurasi software dalam bahasa Anda dengan informasi tambahan tersedia di [https://mt.lv/help](https://mt.lv/help)*
 *Jika Anda memerlukan bantuan untuk penyiapan, cari konsultan [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/indonesian.badge-36.png)
+![](./img/qr/id.badge.png)
 
 **Langkah pertama:**
 
@@ -687,7 +687,7 @@ Questa Guida rapida copre i modelli: RBmAPL-2nD (mAP lite).
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)*
 *Se hai bisogno di aiuto con la configurazione, cerca un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-11-13.badge-110.png)
+![](./img/qr/it.badge.png)
 
 **Primi passi:**
 
@@ -737,7 +737,7 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is)*
 *Ef þú þarft hjálp við stillingar, vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-12-32.badge-110.png)
+![](./img/qr/is.badge.png)
 
 **Fyrstu skrefin:**
 
@@ -787,7 +787,7 @@ Denne hurtigveiledningen dekker modellen: RBmAPL-2nD (mAP lite).
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)*
 *Hvis du trenger hjelp med konfigurering, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-13-45.badge-110.png)
+![](./img/qr/no.badge.png)
 
 **Første steg:**
 
@@ -837,7 +837,7 @@ Galutiniai vartotojai privalo laikytis vietos įstatymų, įskaitant veikimą te
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)*
 *Jei jums reikia pagalbos dėl konfigūravimo, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-15-30.badge-109.png)
+![](./img/qr/lt.badge.png)
 
 **Pirmieji žingsniai:**
 
@@ -887,7 +887,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 *Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv)*
 *Ja jums nepieciešama palīdzība ar ierīces konfigurēšanu, lūdzu, konsultējieties ar konsultantiem, kontaktinformācija atrodama vietnē [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-18-11.badge-110.png)
+![](./img/qr/lv.badge.png)
 
 **Pirmie soļi:**
 
@@ -937,7 +937,7 @@ Din il-Gwida Quick tkopri mudelli: RBmAPL-2nD (mAP lite).
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)*
 *Jekk għandek bżonn għajnuna fil-konfigurazzjoni, jekk jogħġbok tfittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-20-59.badge-110.png)
+![](./img/qr/mt.badge.png)
 
 **L-ewwel passi:**
 
@@ -987,7 +987,7 @@ Deze snelgids behandelt modellen: RBmAPL-2nD (mAP lite).
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl)*
 *Als je hulp nodig hebt bij het configureren, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-22-25.badge-110.png)
+![](./img/qr/nl.badge.png)
 
 **Eerste stappen:**
 
@@ -1037,7 +1037,7 @@ Niniejszy Krótki przewodnik obejmuje modele: RBmAPL-2nD (mAP lite).
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)*
 *Jeśli potrzebujesz pomocy w konfiguracji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-39-6.badge-110.png)
+![](./img/qr/pl.badge.png)
 
 **Pierwsze kroki:**
 
@@ -1087,7 +1087,7 @@ Este Guia Rápido abrange modelos: RBmAPL-2nD (mAP lite).
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)*
 *Se precisar de ajuda com a configuração, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-40-42.badge-110.png)
+![](./img/qr/pt.badge.png)
 
 **Primeiros passos:**
 
@@ -1137,7 +1137,7 @@ Acest Ghid rapid acoperă modele: RBmAPL-2nD (mAP lite).
 *Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro)*
 *Dacă aveți nevoie de ajutor pentru configurare, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-42-33.badge-108.png)
+![](./img/qr/ro.badge.png)
 
 **Primii pasi:**
 
@@ -1187,7 +1187,7 @@ Táto Stručná príručka sa týka modelov: RBmAPL-2nD (mAP lite).
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk)*
 *Ak potrebujete pomoc s konfiguráciou, vyhľadajte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-44-55.badge-110.png)
+![](./img/qr/sk.badge.png)
 
 **Prvé kroky:**
 
@@ -1237,7 +1237,7 @@ Ta hitri vodnik zajema modele: RBmAPL-2nD (mAP lite).
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)*
 *Če potrebujete pomoč pri konfiguraciji, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-46-47.badge-110.png)
+![](./img/qr/sl.badge.png)
 
 **Prvi koraki:**
 
@@ -1287,7 +1287,7 @@ Den här snabbguiden täcker modellen: RBmAPL-2nD (mAP lite).
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)*
 *Om du behöver hjälp med konfiguration, vänligen kontakta en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-47-44.badge-110.png)
+![](./img/qr/sv.badge.png)
 
 **Första stegen:**
 
@@ -1337,7 +1337,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)*
 *如果您需要配置方面的帮助，请寻求顾问 [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-49-44.badge-111.png)
+![](./img/qr/prc.badge.png)
 
 **第一步：**
 
@@ -1387,7 +1387,7 @@ This Quick Guide covers models: RBmAPL-2nD (mAP lite).
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)*
 *Если вам нужна помощь с настройкой, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-51-14.badge-109.png)
+![](./img/qr/ru.badge.png)
 
 **Первые шаги:**
 
@@ -1474,7 +1474,7 @@ This Quick Guide covers models: RBmAPL-2nD (mAP lite).
 
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу.
 
-![](./img/image2020-1-24_7-55-5.badge-113.png)
+![](./img/eac-mark.badge.png)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
@@ -1495,7 +1495,7 @@ This Quick Guide covers models: RBmAPL-2nD (mAP lite).
 *Посібник з налаштування програмного забезпечення вашою мовою з додатковою інформацією можна знайти за посиланням [https://mt.lv/help](https://mt.lv/help)*
 *Якщо вам потрібна допомога з налаштуванням, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image-2022-12-9_12-48-16.badge-48.png)
+![](./img/qr/ua.badge.png)
 
 **Перші кроки:**
 
@@ -1532,11 +1532,11 @@ This Quick Guide covers models: RBmAPL-2nD (mAP lite).
 
 Справжнім Mikrotikls SIA заявляє, що маршрутизатор відповідає основним вимогам та іншим відповідним положенням директиви 2014/53/EC, а також суттєвим вимогам Технічного регламенту радіообладнання, затвердженого постановою Кабінету Міністрів України від 24 травня 2017 року № 355.
 
-![](./img/ua.badge-36.jpg)
+![](./img/ua-conformity-mark.badge.jpg)
 
 ## Federal Communication Commission Interference Statement
 
-![](./img/fcc_logo_ez.badge-98.jpg)
+![](./img/fcc-logo-ez.badge.jpg)
 
 | Model | FCC ID |
 | --- | --- |
@@ -1580,7 +1580,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](./img/ukca_black_fill.badge-109.gif)
+![](./img/ukca-mark.badge.png)
 
 ## CE Declaration of Conformity
 

@@ -9,14 +9,14 @@
 Returns the command tree, built-in help, tab-completion candidates and syntax highlighting data that the console uses. Scripts and tools use it to discover menus, commands, arguments and value types, or to check a command line before running it. For request details and examples, see [Console inspect](../../developer-guides/scripting/console-inspect).
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
-<ArgTableRow arg="request" typ="ubit (self, child, completion, highlight, syntax, error)">Request to perform. Combine values with commas, for example `child,completion`. Each returned row has a `type` field that names the request that produced it.</ArgTableRow>
+<ArgTableRow arg="request" typ="ubit (self, child, completion, highlight, syntax)">Request to perform. Combine values with commas, for example `child,completion`. Each returned row has a `type` field that names the request that produced it.</ArgTableRow>
 <ArgTableRow arg="path" typ="multi { name: string
  }">Menu or command path as a comma-separated list of names, for example `ip,address,add`. Omit it for the root menu. Do not use slashes or a leading slash.</ArgTableRow>
 <ArgTableRow arg="input" typ="string">Command line to analyze for `completion`, `highlight`, and `syntax` requests. Use an absolute path such as `/ip/address/print`, or a path relative to `path`.</ArgTableRow>
 </ArgTable>
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
-<ArgTableRow arg="type" typ="enum (self | child | completion | highlight | syntax | error)">Request that produced the row: `self`, `child`, `completion`, `highlight`, `syntax`, or `error`.</ArgTableRow>
+<ArgTableRow arg="type" typ="enum (self | child | completion | highlight | syntax)">Request that produced the row: `self`, `child`, `completion`, `highlight`, `syntax`, or `error`.</ArgTableRow>
 <ArgTableRow arg="name" typ="string">Name of the menu, command, or argument. Returned for `self` and `child` rows.</ArgTableRow>
 <ArgTableRow arg="node-type" typ="enum (path | dir | cmd | arg)">Kind of node: `path` for a top-level menu path, `dir` for a menu directory, `cmd` for a command, and `arg` for an argument.</ArgTableRow>
 <ArgTableRow arg="completion" typ="string">Text to insert for a completion candidate.</ArgTableRow>

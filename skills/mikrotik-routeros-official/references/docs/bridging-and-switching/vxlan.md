@@ -201,7 +201,7 @@ The supported underlay is more restricted than software VXLAN:
 
 - Use a standalone routed Ethernet underlay. ECMP and bond, bridge or VLAN underlay interfaces are not supported.
 - Multicast underlay and IPv6 VTEP offload are not supported.
-- VXLAN-VRF offload is supported on CPSS switch chips. On other switch chips, keep the underlay in `main` unless the device support matrix explicitly lists VXLAN-VRF support. The software `vtep-vrf` property does not imply hardware support.
+- VXLAN-VRF offload is supported on switches that run the [switch-marvell package](../getting-started/installation-and-upgrade/packages.md#extra-packages). On other switch chips, keep the underlay in `main` unless the device support matrix explicitly lists VXLAN-VRF support. The software `vtep-vrf` property does not imply hardware support.
 
 For the overlay, hardware supports static one-to-one untagged VLAN-to-VNI mappings and tagged VLAN-aware mappings within a VLAN-filtering bridge. The following restrictions apply:
 

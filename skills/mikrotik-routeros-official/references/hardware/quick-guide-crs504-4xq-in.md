@@ -2,7 +2,7 @@
 
 > The most relevant technical specifications for this product can be found on the last page of this Quick Guide.
 
-![](./img/mt_logo_arrow_v2-02-28.png)
+![](./img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -21,7 +21,7 @@ This Quick Guide covers the model: CRS504-4XQ-IN.
 *Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
 *MikroTik devices are for professional use. If you do not have qualifications please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-1-31_12-4-32.badge-28.png)
+![](./img/qr/en.badge.png)
 
 **First steps:**
 
@@ -47,7 +47,7 @@ This Quick Guide covers the model: CRS504-4XQ-IN.
 - This is a Class A product. In a domestic environment, this product might cause radio interference in which case the user might be required to take adequate measures.
 - To avoid contamination of the environment, separate the device from household waste and dispose of it in a safe manner, for example, in designated areas. Become familiar with procedures for properly transporting the equipment to designated collection points in your area.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  Electric shock hazard if AC input is to be used. This equipment is to be serviced by trained personnel only!
 
 Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
@@ -68,7 +68,7 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [https://mt.lv/help-bg](https://mt.lv/help-bg)*
 *Устройствата MikroTik са за професионална употреба. Ако нямате квалификация, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-15-57.badge-27.png)
+![](./img/qr/bg.badge.png)
 
 **Първи стъпки:**
 
@@ -94,7 +94,7 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 - Това е продукт от клас А. В домашна среда този продукт може да причини радиосмущения, като в този случай от потребителя може да се изисква да предприеме адекватни мерки.
 - За да избегнете замърсяване на околната среда, отделете устройството от битовите отпадъци и го изхвърлете по безопасен начин, например на определени места. Запознайте се с процедурите за правилно транспортиране на оборудването до определените пунктове за събиране във вашия район.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  Опасност от токов удар, ако се използва AC вход. Това оборудване трябва да се обслужва само от обучен персонал!
 
 Производител: Mikrotikls SIA, Unijas 2, Рига, Латвия, LV1039.
@@ -115,7 +115,7 @@ Tento Stručný průvodce se týká modelu: CRS504-4XQ-IN.
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)*
 *Zařízení MikroTik jsou určena pro profesionální použití. Pokud nemáte kvalifikaci, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-16-42.badge-27.png)
+![](./img/qr/cs.badge.png)
 
 **První kroky:**
 
@@ -141,7 +141,7 @@ Tento Stručný průvodce se týká modelu: CRS504-4XQ-IN.
 - Toto je produkt třídy A. V domácím prostředí může tento produkt způsobovat rádiové rušení. V takovém případě může být uživatel požádán, aby přijal odpovídající opatření.
 - Abyste zabránili znečištění životního prostředí, oddělte zařízení od domácího odpadu a zlikvidujte jej bezpečným způsobem, například na určených místech. Seznamte se s postupy správné přepravy zařízení na určená sběrná místa ve vaší oblasti.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  Nebezpečí úrazu elektrickým proudem, pokud má být použit AC vstup. Toto zařízení smí opravovat pouze vyškolený personál!
 
 Výrobce: Mikrotikls SIA, Unijas 2, Riga, Lotyšsko, LV1039.
@@ -162,7 +162,7 @@ Dette dokument dækker modellen: CRS504-4XQ-IN.
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)*
 *MikroTik-enheder er til professionel brug. Hvis du ikke har kvalifikationer, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-13-55.badge-27.png)
+![](./img/qr/da.badge.png)
 
 **Første trin:**
 
@@ -188,7 +188,7 @@ Dette dokument dækker modellen: CRS504-4XQ-IN.
 - Dette er et klasse A-produkt. I et hjemligt miljø kan dette produkt forårsage radiointerferens, i hvilket tilfælde brugeren muligvis skal træffe passende foranstaltninger.
 - For at undgå forurening af miljøet skal apparatet adskilles fra husholdningsaffald og bortskaffes på en sikker måde, f.eks. I bestemte områder. Bliv fortrolig med procedurer til korrekt transport af udstyr til udpegede indsamlingssteder i dit område.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  Fare for elektrisk stød, hvis AC-indgang skal bruges. Dette udstyr må kun serviceres af uddannet personale!
 
 Producent: Mikrotikls SIA, Unijas 2, Riga, Letland, LV1039.
@@ -209,7 +209,7 @@ Diese Kurzanleitung behandelt das Modell: CRS504-4XQ-IN.
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de)*
 *MikroTik-Geräte sind für den professionellen Einsatz bestimmt. Wenn Sie keine Qualifikationen haben, suchen Sie bitte einen Berater [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-20-45.badge-27.png)
+![](./img/qr/de.badge.png)
 
 **Erste Schritte:**
 
@@ -235,7 +235,7 @@ Diese Kurzanleitung behandelt das Modell: CRS504-4XQ-IN.
 - Dies ist ein Produkt der Klasse A. In einer häuslichen Umgebung kann dieses Produkt Funkstörungen verursachen. In diesem Fall muss der Benutzer möglicherweise angemessene Maßnahmen ergreifen.
 - Um eine Kontamination der Umwelt zu vermeiden, trennen Sie das Gerät vom Hausmüll und entsorgen Sie es auf sichere Weise, z. B. in dafür vorgesehenen Bereichen. Machen Sie sich mit den Verfahren für den ordnungsgemäßen Transport der Geräte zu bestimmten Sammelstellen in Ihrer Nähe vertraut.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  Stromschlaggefahr, wenn der AC-Eingang verwendet werden soll. Dieses Gerät darf nur von geschultem Personal gewartet werden!
 
 Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
@@ -256,7 +256,7 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)*
 *Οι συσκευές MikroTik προορίζονται για επαγγελματική χρήση. Εάν δεν έχετε τα προσόντα παρακαλώ ζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-25-41.badge-27.png)
+![](./img/qr/el.badge.png)
 
 **Πρώτα βήματα:**
 
@@ -282,7 +282,7 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 - Πρόκειται για προϊόν κλάσης Α. Σε οικιακό περιβάλλον, αυτό το προϊόν μπορεί να προκαλέσει ραδιοπαρεμβολές, οπότε ενδέχεται να χρειαστεί να ληφθούν τα κατάλληλα μέτρα από τον χρήστη.
 - Για να αποφύγετε τη μόλυνση του περιβάλλοντος, διαχωρίστε τη συσκευή από οικιακά απορρίμματα και απορρίψτε την με ασφαλή τρόπο, για παράδειγμα, σε καθορισμένες περιοχές. Εξοικειωθείτε με τις διαδικασίες για τη σωστή μεταφορά του εξοπλισμού σε καθορισμένα σημεία συλλογής στην περιοχή σας.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  Κίνδυνος ηλεκτροπληξίας εάν πρόκειται να χρησιμοποιηθεί είσοδος AC. Αυτός ο εξοπλισμός πρέπει να επισκευάζεται μόνο από εκπαιδευμένο προσωπικό!
 
 Κατασκευαστής: Mikrotikls SIA, Unijas 2, Ρίγα, Λετονία, LV1039.
@@ -303,7 +303,7 @@ Esta guía rápida cubre el modelo: CRS504-4XQ-IN.
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)*
 *Los dispositivos MikroTik son para uso profesional. Si no tiene calificaciones, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-27-25.badge-27.png)
+![](./img/qr/es.badge.png)
 
 **Primeros pasos:**
 
@@ -329,7 +329,7 @@ Esta guía rápida cubre el modelo: CRS504-4XQ-IN.
 - Este es un producto de clase A. En un entorno doméstico, este producto puede causar interferencias de radio, en cuyo caso el usuario deberá tomar las medidas adecuadas.
 - Para evitar la contaminación del medio ambiente, separe el dispositivo de la basura doméstica y deséchelo de manera segura, por ejemplo, en las áreas designadas. Familiarícese con los procedimientos para transportar correctamente el equipo a los puntos de recolección designados en su área.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  Peligro de descarga eléctrica si se va a utilizar la entrada de CA. ¡Este equipo debe ser reparado únicamente por personal capacitado!
 
 Fabricante: Mikrotikls SIA, Unijas 2, Riga, Letonia, LV1039.
@@ -362,7 +362,7 @@ See kiirjuhend hõlmab mudelit: CRS504-4XQ-IN.
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)*
 *MikroTik seadmed on mõeldud professionaalseks kasutamiseks. Kui teil pole kvalifikatsiooni, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-31-19.badge-27.png)
+![](./img/qr/et.badge.png)
 
 **Esimesed sammud:**
 
@@ -388,7 +388,7 @@ See kiirjuhend hõlmab mudelit: CRS504-4XQ-IN.
 - See on A-klassi toode. Koduses keskkonnas võib see toode põhjustada raadiohäireid, sel juhul võidakse kasutajalt nõuda asjakohaste meetmete võtmist.
 - Keskkonna saastumise vältimiseks eraldage seade olmejäätmetest ja utiliseerige see ohutult, näiteks selleks ettenähtud kohtades. Tutvuge seadmete nõuetekohase transportimise protseduuridega teie piirkonnas asuvatesse kogumispunktidesse.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  Elektrilöögi oht, kui kasutatakse vahelduvvoolu sisendit. Seda seadet tohivad hooldada ainult koolitatud personal!
 
 Tootja: Mikrotikls SIA, Unijas 2, Riia, Läti, LV1039.
@@ -409,7 +409,7 @@ Tämä pikaopas kattaa mallin: CRS504-4XQ-IN.
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)*
 *MikroTik-laitteet on tarkoitettu ammattikäyttöön. Jos sinulla ei ole pätevyyttä, ota yhteys konsulttiin [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-33-3.badge-27.png)
+![](./img/qr/fi.badge.png)
 
 **Ensiaskeleet:**
 
@@ -435,7 +435,7 @@ Tämä pikaopas kattaa mallin: CRS504-4XQ-IN.
 - Tämä on luokan A tuote. Kotitalousympäristössä tämä tuote voi aiheuttaa radiohäiriöitä, jolloin käyttäjää saatetaan joutua toteuttamaan riittävät toimenpiteet.
 - Ympäristön saastumisen välttämiseksi erota laite kotitalousjätteestä ja hävitä se turvallisella tavalla esimerkiksi määrätyillä alueilla. Tutustu toimenpiteisiin, joilla laite kuljetetaan asianmukaisesti alueellesi määritettyihin keräyspisteisiin.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  Sähköiskun vaara, jos käytetään AC-tuloa. Vain koulutettu henkilöstö saa huoltaa tätä laitetta!
 
 Valmistaja: Mikrotikls SIA, Unijas 2, Riika, Latvia, LV1039.
@@ -456,7 +456,7 @@ Ce document couvre le modèle: CRS504-4XQ-IN.
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)*
 *Les appareils MikroTik sont destinés à un usage professionnel. Si vous n'avez pas de qualifications, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-35-53.badge-27.png)
+![](./img/qr/fr.badge.png)
 
 **Premiers pas:**
 
@@ -482,7 +482,7 @@ Ce document couvre le modèle: CRS504-4XQ-IN.
 - Ceci est un produit de classe A. Dans un environnement domestique, ce produit peut provoquer des interférences radio, auquel cas l'utilisateur peut être amené à prendre des mesures adéquates.
 - Pour éviter la contamination de l'environnement, séparez l'appareil des déchets ménagers et éliminez-le de manière sûre, par exemple dans des zones désignées. Familiarisez-vous avec les procédures pour transporter correctement l'équipement vers les points de collecte désignés dans votre région.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  Risque d'électrocution si l'entrée CA doit être utilisée. Cet équipement doit être entretenu uniquement par du personnel qualifié!
 
 Fabricant: Mikrotikls SIA, Unijas 2, Riga, Lettonie, LV1039.
@@ -503,7 +503,7 @@ Fabricant: Mikrotikls SIA, Unijas 2, Riga, Lettonie, LV1039.
 *आपकी भाषा में सॉफ़्टवेयर के लिए कॉन्फ़िगरेशन मैनुअल और अतिरिक्त जानकारी यहां पाएं: [https://mt.lv/help](https://mt.lv/help)*
 *MikroTik डिवाइस केवल पेशेवर उपयोग के लिए हैं। यदि आपके पास आवश्यक योग्यताएं नहीं हैं, तो कृपया किसी सलाहकार से संपर्क करें: [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/hi-um_2.badge-3.png)
+![](./img/qr/hi.badge.png)
 
 **प्रारंभिक चरण:**
 
@@ -529,7 +529,7 @@ Fabricant: Mikrotikls SIA, Unijas 2, Riga, Lettonie, LV1039.
 - यह एक Class A उत्पाद है। घरेलू वातावरण में यह उत्पाद रेडियो हस्तक्षेप कर सकता है, ऐसी स्थिति में उपयोगकर्ता को उपयुक्त कदम उठाने की आवश्यकता हो सकती है।
 - पर्यावरण को दूषित होने से बचाने के लिए डिवाइस को घरेलू कचरे से अलग रखें और इसे सुरक्षित तरीके से निपटाएं, जैसे कि निर्दिष्ट क्षेत्रों में। अपने क्षेत्र में इस उपकरण को सही कलेक्शन पॉइंट तक पहुंचाने की प्रक्रियाओं से परिचित हो जाएं।
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
 यदि AC इनपुट का उपयोग किया जाए तो विद्युत झटका लगने का खतरा है। यह उपकरण केवल प्रशिक्षित कर्मियों द्वारा सेवित किया जाना चाहिए!
 
 निर्माता: Mikrotikls SIA, Unijas 2, रिगा, लातविया, LV1039
@@ -550,7 +550,7 @@ Ovaj brzi vodič pokriva model: CRS504-4XQ-IN.
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)*
 *MikroTik uređaji su za profesionalnu upotrebu. Ako nemate kvalifikacije, potražite savjetnika [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-37-28.badge-27.png)
+![](./img/qr/hr.badge.png)
 
 **Prvi koraci:**
 
@@ -576,7 +576,7 @@ Ovaj brzi vodič pokriva model: CRS504-4XQ-IN.
 - Ovo je proizvod klase A. U domaćem okruženju, ovaj proizvod može prouzročiti radio smetnje. U tom slučaju se od korisnika može tražiti da poduzme odgovarajuće mjere.
 - Da biste izbjegli onečišćenje okoliša, odvojite uređaj od kućnog otpada i odložite ga na siguran način, na primjer, na za to predviđena mjesta. Upoznajte se s postupcima pravilnog transporta opreme do određenih sabirnih mjesta u vašem području.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  Opasnost od strujnog udara ako se koristi AC ulaz. Ovu opremu smije servisirati samo obučeno osoblje!
 
 Proizvođač: Mikrotikls SIA, Unijas 2, Riga, Latvija, LV1039.
@@ -597,7 +597,7 @@ Ez a gyors útmutató a következőre vonatkozik: CRS504-4XQ-IN.
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)*
 *A MikroTik eszközök professzionális használatra készültek. Ha nem rendelkezik képesítéssel, kérjen tanácsadót [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-0-20.badge-27.png)
+![](./img/qr/hu.badge.png)
 
 **Első lépések:**
 
@@ -623,7 +623,7 @@ Ez a gyors útmutató a következőre vonatkozik: CRS504-4XQ-IN.
 - Ez egy A osztályú termék. Háztartási környezetben ez a termék rádióinterferenciát okozhat, amely esetben a felhasználót fel kell kérni a megfelelő intézkedések megtételére.
 - A környezet szennyeződésének elkerülése érdekében különítse el a készüléket a háztartási hulladéktól, és biztonságos módon dobja el, például a kijelölt területekre. Ismerje meg a berendezés megfelelő szállítási eljárásait a környéken található gyűjtőhelyekre.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  Áramütés veszélye váltakozó áramú bemenet használata esetén. Ezt a berendezést csak képzett személyzet javíthatja!
 
 Gyártó: Mikrotikls SIA, Unijas 2, Riga, Lettország, LV1039.
@@ -644,7 +644,7 @@ Panduan Cepat ini mencakup model: CRS504-4XQ-IN.
 *Panduan konfigurasi untuk perangkat lunak dalam bahasa Anda dengan informasi tambahan dapat ditemukan di [https://mt.lv/help](https://mt.lv/help)*
 *Perangkat MikroTik ditujukan untuk penggunaan profesional. Jika Anda tidak memiliki kualifikasi, silakan cari konsultan [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image-2023-4-4_11-32-32.badge.png)
+![](./img/qr/id.badge.png)
 
 **Langkah pertama:**
 
@@ -670,7 +670,7 @@ Panduan Cepat ini mencakup model: CRS504-4XQ-IN.
 - Ini adalah produk Kelas A. Di lingkungan rumah tangga, produk ini dapat menyebabkan interferensi radio, sehingga pengguna harus mengambil tindakan yang memadai.
 - To avoid contamination of the environment, separate the device from household waste and dispose of it in a safe manner, for example, in designated areas. Become familiar with procedures for properly transporting the equipment to designated collection points in your area.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
 Electric shock hazard if AC input is to be used. This equipment is to be serviced by trained personnel only!
 
 Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
@@ -691,7 +691,7 @@ Questa guida rapida copre il modello: CRS504-4XQ-IN.
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)*
 *I dispositivi MikroTik sono per uso professionale. Se non si dispone di qualifiche, consultare un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-11-13.badge-27.png)
+![](./img/qr/it.badge.png)
 
 **Primi passi:**
 
@@ -717,7 +717,7 @@ Questa guida rapida copre il modello: CRS504-4XQ-IN.
 - Questo è un prodotto di classe A. In un ambiente domestico, questo prodotto potrebbe causare interferenze radio, nel qual caso all'utente potrebbe essere richiesto di adottare misure adeguate.
 - Per evitare la contaminazione dell'ambiente, separare il dispositivo dai rifiuti domestici e smaltirlo in modo sicuro, ad esempio, in aree designate. Acquisire familiarità con le procedure per trasportare correttamente l'attrezzatura ai punti di raccolta designati nella propria zona.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  Pericolo di scossa elettrica se si utilizza l'ingresso CA. Questa apparecchiatura deve essere riparata solo da personale addestrato!
 
 Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
@@ -738,7 +738,7 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is)*
 *MikroTik tæki eru til atvinnu notkunar. Ef þú ert ekki með hæfi vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-12-32.badge-27.png)
+![](./img/qr/is.badge.png)
 
 **Fyrstu skrefin:**
 
@@ -764,7 +764,7 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 - Þetta er A-vara. Í innlendu umhverfi gæti þessi vara valdið truflunum á útvarpi og þá gæti verið krafist þess að notandinn geri viðeigandi ráðstafanir.
 - Til að koma í veg fyrir mengun umhverfisins skaltu aðskilja tækið frá heimilissorpi og farga því á öruggan hátt, til dæmis á afmörkuðum svæðum. Kynntu þér verklagsreglur til að flytja búnaðinn rétt til tilnefndra söfnunarstaða á þínu svæði.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  Hætta á raflosti ef nota á AC-inntak. Þennan búnað á aðeins þjálfað starfsfólk að þjónusta!
 
 Framleiðandi: Mikrotikls SIA, Unijas 2, Riga, Lettlandi, LV1039.
@@ -785,7 +785,7 @@ Denne hurtigveiledningen dekker modellen: CRS504-4XQ-IN.
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)*
 *MikroTik-enheter er til profesjonell bruk. Hvis du ikke har kvalifikasjoner, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-13-45.badge-27.png)
+![](./img/qr/no.badge.png)
 
 **Første steg:**
 
@@ -811,7 +811,7 @@ Denne hurtigveiledningen dekker modellen: CRS504-4XQ-IN.
 - Dette er et produkt i klasse A. I hjemlige omgivelser kan dette produktet forårsake radioforstyrrelser, i hvilket tilfelle brukeren kan bli pålagt å treffe tilstrekkelige tiltak.
 - For å unngå forurensning av miljøet, må du skille enheten fra husholdningsavfall og kaste den på en sikker måte, for eksempel i bestemte områder. Bli kjent med prosedyrer for riktig transport av utstyret til utpekte innsamlingssteder i ditt område.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  Fare for elektrisk støt hvis AC-inngang skal brukes. Dette utstyret skal kun vedlikeholdes av opplært personell!
 
 Produsent: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
@@ -832,7 +832,7 @@ Galutiniai vartotojai yra atsakingi už vietinių šalies taisyklių laikymąsi.
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)*
 *„MikroTik“ prietaisai yra skirti profesionaliam naudojimui. Jei neturite kvalifikacijos, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-15-30.badge-27.png)
+![](./img/qr/lt.badge.png)
 
 **Pirmieji žingsniai:**
 
@@ -858,7 +858,7 @@ Galutiniai vartotojai yra atsakingi už vietinių šalies taisyklių laikymąsi.
 - Tai yra A klasės produktas. Buitinėje aplinkoje šis gaminys gali sukelti radijo trikdžius; tokiu atveju gali reikėti vartotojo imtis tinkamų priemonių.
 - Kad išvengtumėte aplinkos užteršimo, atskirkite prietaisą nuo buitinių atliekų ir saugiai išmeskite, pavyzdžiui, tam skirtose vietose. Susipažinkite su procedūromis, kaip tinkamai transportuoti įrangą į paskirtus surinkimo punktus jūsų vietovėje.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  Elektros smūgio pavojus, jei reikia naudoti kintamosios srovės įvestį. Šią įrangą turi prižiūrėti tik apmokytas personalas!
 
 Gamintojas: Mikrotikls SIA, Unijas 2, Ryga, Latvija, LV1039.
@@ -879,7 +879,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus. Visām Mikr
 *Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv)*
 *MikroTik ierīces ir paredzētas profesionālai lietošanai. Ja jums nav kvalifikācijas, lūdzu, meklējiet konsultanta palīdzību [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-18-11.badge-27.png)
+![](./img/qr/lv.badge.png)
 
 **Pirmie soļi:**
 
@@ -905,7 +905,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus. Visām Mikr
 - Šis ir A klases produkts. Sadzīves apstākļos šis izstrādājums var izraisīt radio traucējumus, un tādā gadījumā lietotājam var būt jāveic atbilstoši pasākumi.
 - Lai izvairītos no vides piesārņošanas, atdaliet ierīci no sadzīves atkritumiem un atbrīvojieties no tās drošā un paredzētā veidā, piemēram, noteiktās vietās. Iepazīstieties ar kārtību, kā pareizi transportēt aprīkojumu uz noteiktajiem savākšanas punktiem jūsu apkārtnē.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  Elektriskās strāvas trieciena risks, ja tiek izmantots AC ievads. Šo aprīkojumu drīkst apkalpot tikai apmācīts personāls.
 
 Ražotājs: Mikrotikls SIA, Ūnijas 2, Rīga, Latvija, LV1039.
@@ -926,7 +926,7 @@ Din il-Gwida Quick tkopri l-mudell: CRS504-4XQ-IN.
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)*
 *L-apparat MikroTik huwa għal użu professjonali. Jekk m'għandekx kwalifiki jekk jogħġbok fittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-20-59.badge-27.png)
+![](./img/qr/mt.badge.png)
 
 **L-ewwel passi:**
 
@@ -952,7 +952,7 @@ Din il-Gwida Quick tkopri l-mudell: CRS504-4XQ-IN.
 - Dan huwa prodott tal-Klassi A. F'ambjent domestiku, dan il-prodott jista 'jikkawża interferenza bir-radju f'liema każ l-utent jista' jkun meħtieġ li jieħu miżuri adegwati.
 - Biex tevita l-kontaminazzjoni ta 'l-ambjent, issepara l-apparat mill-iskart domestiku u armih b'mod sigur, per eżempju, f'żoni magħżula. Sir familjari mal-proċeduri biex it-tagħmir jiġi ttrasportat sewwa għal punti magħżula tal-ġbir fl-inħawi tiegħek.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  Periklu ta' xokk elettriku jekk se jintuża input AC. Dan it-tagħmir għandu jiġi servit minn persunal imħarreġ biss!
 
 Manifattur: Mikrotikls SIA, Unijas 2, Riga, il-Latvja, LV1039.
@@ -973,7 +973,7 @@ Deze beknopte handleiding behandelt het model: CRS504-4XQ-IN.
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl)*
 *MikroTik-apparaten zijn voor professioneel gebruik. Als u geen kwalificaties hebt, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-22-25.badge-27.png)
+![](./img/qr/nl.badge.png)
 
 **Eerste stappen:**
 
@@ -999,7 +999,7 @@ Deze beknopte handleiding behandelt het model: CRS504-4XQ-IN.
 - Dit is een Klasse A-product. In een huishoudelijke omgeving kan dit product radiostoring veroorzaken. In dat geval moet de gebruiker mogelijk passende maatregelen nemen.
 - Om milieuverontreiniging te voorkomen, dient u het apparaat van het huisvuil te scheiden en op een veilige manier af te voeren, bijvoorbeeld in daarvoor bestemde ruimtes. Zorg dat u vertrouwd raakt met de procedures voor het correct vervoeren van de apparatuur naar aangewezen inzamelpunten in uw omgeving.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  Gevaar voor elektrische schokken als AC-ingang wordt gebruikt. Deze apparatuur mag alleen worden onderhouden door opgeleid personeel!
 
 Fabrikant: Mikrotikls SIA, Unijas 2, Riga, Letland, LV1039.
@@ -1020,7 +1020,7 @@ Niniejszy Krótki przewodnik obejmuje model: CRS504-4XQ-IN.
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)*
 *Urządzenia MikroTik są przeznaczone do użytku profesjonalnego. Jeśli nie masz kwalifikacji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-39-6.badge-27.png)
+![](./img/qr/pl.badge.png)
 
 **Pierwsze kroki:**
 
@@ -1046,7 +1046,7 @@ Niniejszy Krótki przewodnik obejmuje model: CRS504-4XQ-IN.
 - To jest produkt klasy A. W środowisku domowym ten produkt może powodować zakłócenia radiowe. W takim przypadku użytkownik może zostać zobowiązany do podjęcia odpowiednich kroków.
 - Aby uniknąć zanieczyszczenia środowiska, oddziel urządzenie od odpadów domowych i utylizuj je w bezpieczny sposób, na przykład w wyznaczonych miejscach. Zapoznaj się z procedurami prawidłowego transportu sprzętu do wyznaczonych punktów zbiórki w Twojej okolicy.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  Ryzyko porażenia prądem w przypadku użycia wejścia AC. To urządzenie może być serwisowane wyłącznie przez przeszkolony personel!
 
 Producent: Mikrotikls SIA, Unijas 2, Riga, Łotwa, LV1039.
@@ -1067,7 +1067,7 @@ Este Guia Rápido cobre o modelo: CRS504-4XQ-IN.
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)*
 *Os dispositivos MikroTik são para uso profissional. Se você não possui qualificações, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-40-42.badge-27.png)
+![](./img/qr/pt.badge.png)
 
 **Primeiros passos:**
 
@@ -1093,7 +1093,7 @@ Este Guia Rápido cobre o modelo: CRS504-4XQ-IN.
 - Este é um produto de classe A. Em um ambiente doméstico, este produto pode causar interferência de rádio. Nesse caso, pode ser necessário que o usuário tome as medidas adequadas.
 - Para evitar a contaminação do meio ambiente, separe o dispositivo do lixo doméstico e descarte-o de maneira segura, por exemplo, em áreas designadas. Familiarize-se com os procedimentos para o transporte adequado do equipamento aos pontos de coleta designados em sua área.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  Perigo de choque elétrico se a entrada CA for usada. Este equipamento deve ser reparado apenas por pessoal treinado!
 
 Fabricante: Mikrotikls SIA, Unijas 2, Riga, Letônia, LV1039.
@@ -1114,7 +1114,7 @@ Acest Ghid rapid acoperă modelul: CRS504-4XQ-IN.
 *Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro)*
 *Dispozitivele MikroTik sunt destinate utilizării profesionale. Dacă nu aveți calificări, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-42-33.badge-27.png)
+![](./img/qr/ro.badge.png)
 
 **Primii pasi:**
 
@@ -1140,7 +1140,7 @@ Acest Ghid rapid acoperă modelul: CRS504-4XQ-IN.
 - Acesta este un produs de clasa A. Într-un mediu intern, acest produs poate provoca interferențe radio, caz în care utilizatorul ar putea fi obligat să ia măsuri adecvate.
 - Pentru a evita contaminarea mediului, separați dispozitivul de deșeurile menajere și aruncați-le într-un mod sigur, de exemplu, în zonele desemnate. Familiarizați-vă cu procedurile pentru transportul corespunzător al echipamentelor la punctele de colectare desemnate din zona dumneavoastră.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  Pericol de electrocutare dacă urmează să fie utilizată intrarea AC. Acest echipament trebuie întreținut numai de personal calificat!
 
 Producător: Mikrotikls SIA, Unijas 2, Riga, Letonia, LV1039.
@@ -1161,7 +1161,7 @@ Táto Stručná príručka sa týka modelu: CRS504-4XQ-IN.
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk)*
 *Zariadenia MikroTik sú určené pre profesionálne použitie. Ak nemáte kvalifikáciu, obráťte sa na konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-44-55.badge-27.png)
+![](./img/qr/sk.badge.png)
 
 **Prvé kroky:**
 
@@ -1187,7 +1187,7 @@ Táto Stručná príručka sa týka modelu: CRS504-4XQ-IN.
 - Toto je produkt triedy A. V domácom prostredí môže tento produkt spôsobovať rádiové rušenie. V takom prípade môže byť od používateľa požadované, aby prijal primerané opatrenia.
 - Aby ste zabránili kontaminácii životného prostredia, odpojte prístroj od domáceho odpadu a zneškodnite ho bezpečným spôsobom, napríklad na určených miestach. Oboznámte sa s postupmi správnej prepravy zariadenia na určené zberné miesta vo vašej oblasti.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  Nebezpečenstvo úrazu elektrickým prúdom, ak sa má použiť AC vstup. Toto zariadenie smie opravovať iba vyškolený personál!
 
 Výrobca: Mikrotikls SIA, Unijas 2, Riga, Lotyšsko, LV1039.
@@ -1208,7 +1208,7 @@ Ta hitri vodnik zajema model: CRS504-4XQ-IN.
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)*
 *Naprave MikroTik so namenjene profesionalni uporabi. Če nimate kvalifikacij, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-46-47.badge-27.png)
+![](./img/qr/sl.badge.png)
 
 **Prvi koraki:**
 
@@ -1234,7 +1234,7 @@ Ta hitri vodnik zajema model: CRS504-4XQ-IN.
 - To je izdelek razreda A. V domačem okolju lahko ta izdelek povzroči radijske motnje, v tem primeru se od uporabnika zahteva, da sprejme ustrezne ukrepe.
 - Da se izognete onesnaženju okolja, napravo ločite od gospodinjskih odpadkov in jo varno odvrzite, na primer na določena mesta. Spoznajte postopke za pravilen prevoz opreme do določenih zbirnih mest na vašem območju.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  Nevarnost električnega udara, če se uporablja AC vhod. To opremo sme servisirati samo usposobljeno osebje!
 
 Proizvajalec: Mikrotikls SIA, Unijas 2, Riga, Latvija, LV1039.
@@ -1255,7 +1255,7 @@ Detta dokument täcker modellen: CRS504-4XQ-IN.
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)*
 *MikroTik-enheter är för professionellt bruk. Om du inte har behörighet, sök en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-47-44.badge-27.png)
+![](./img/qr/sv.badge.png)
 
 **Første steg:**
 
@@ -1281,7 +1281,7 @@ Detta dokument täcker modellen: CRS504-4XQ-IN.
 - Detta är en klass A-produkt. I en hemmamiljö kan denna produkt orsaka radiostörningar, i vilket fall användaren kan behöva vidta lämpliga åtgärder.
 - För att undvika förorening av miljön, separera enheten från hushållsavfall och kassera den på ett säkert sätt, till exempel i avsedda områden. Bli bekant med procedurer för korrekt transport av utrustningen till utsedda uppsamlingsställen i ditt område.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  Risk för elektriska stötar om AC-ingång ska användas. Denna utrustning får endast servas av utbildad personal!
 
 Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
@@ -1302,7 +1302,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)*
 *MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-49-44.badge-27.png)
+![](./img/qr/prc.badge.png)
 
 **第一步：**
 
@@ -1328,7 +1328,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 - 这是A类产品。 在家庭环境中，此产品可能会造成无线电干扰，在这种情况下，可能要求用户采取适当的措施.
 - 为避免污染环境，请将设备与生活垃圾分开，并以安全的方式进行处置，例如在指定区域。熟悉将设备正确运输到您所在地区指定收集点的过程。
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  如果要使用交流輸入，則有電擊危險。本設備只能由經過培訓的人員進行維修！
 
 制造商：Mikrotikls SIA，拉脱维亚Unijas 2, Riga，LV1039。
@@ -1349,7 +1349,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)*
 *Устройства MikroTik предназначены для профессионального использования. Если у вас нет квалификации, пожалуйста, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-51-14.badge-26.png)
+![](./img/qr/ru.badge.png)
 
 **Первые шаги:**
 
@@ -1417,14 +1417,14 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 - Во избежание загрязнения окружающей среды необходимо отделить устройство от бытовых отходов и утилизировать его безопасным способом, например в специально отведенных местах. Ознакомьтесь с процедурами надлежащей транспортировки оборудования к специальным местам утилизации в вашем регионе.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  Опасность поражения электрическим током при использовании входа переменного тока. Это оборудование должно обслуживаться только обученным персоналом!
 
 Производитель: Mikrotikls SIA, улица Унияс 2, Рига, Латвия, LV1039.
 
 Информация о дате изготовления устройства указана в конце серийного номера на его наклейке через дробь. Первая цифра означает номер года (последняя цифра года), две последующие означают номер недели.
 
-![](./img/image2020-1-24_7-55-5.badge-27.png)
+![](./img/eac-mark.badge.png)
 
 Во избежание загрязнения окружающей среды необходимо отделить устройство от бытовых отходов и утилизировать его безопасным способом, например в специально отведенных местах. Ознакомьтесь с процедурами надлежащей транспортировки оборудования к специальным местам утилизации в вашем регионе.
 
@@ -1448,7 +1448,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Посібник з налаштування програмного забезпечення вашою мовою з додатковою інформацією можна знайти за посиланням [https://mt.lv/help-ua](https://mt.lv/help-ua)*
 *Якщо вам потрібна допомога з налаштуванням, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image-2022-12-9_12-48-16.badge-10.png)
+![](./img/qr/ua.badge.png)
 
 **Перші кроки:**
 
@@ -1470,19 +1470,19 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 - Це обладнання має встановлювати навчений та кваліфікований персонал відповідно до цих інструкцій зі встановлення. Особа, що виконує роботи зі встановлення устаткування несе відповідальність за те, щоб встановлення обладнання відповідало місцевим і національним електричним нормам. Не намагайтеся розібрати, відремонтувати чи модифікувати пристрій.
 - Цей виріб призначений для встановлення в приміщенні. Тримайте цей пристрій подалі від води, вогню, вологи або гарячого середовища.
 - Ми не можемо гарантувати відсутність нещасних випадків або пошкоджень через неправильне використання пристрою. Використовуйте цей продукт обережно та на свій страх і ризик!
--![](./img/ua.badge-11.jpg)
+-![](./img/ua-conformity-mark.badge.jpg)
 У разі відмови пристрою, відключіть його від живлення. Найшвидший спосіб зробити це - від'єднавши адаптер живлення від розетки.
 - Це продукт класу А. У домашньому середовищі цей виріб може спричиняти радіоперешкоди. В цьому випадку від користувача може знадобитися вжити відповідних заходів.
 - Щоб уникнути забруднення навколишнього середовища, відокремте пристрій від побутових відходів та утилізуйте його безпечним способом, наприклад, у відведених місцях. Ознайомтесь із процедурами належного транспортування обладнання до визначених пунктів збору у вашому районі.
 
-![](./img/image2020-2-5_14-43-45.badge-11.png)
+![](./img/electric-shock.badge.png)
  Небезпека ураження електричним струмом, якщо буде використовуватися вхід змінного струму. Це обладнання має обслуговуватись тільки навченим персоналом!
 
 Виробник: Mikrotikls SIA, Unijas 2, Рига, Латвія, LV1039.
 
 ## Federal Communication Commission Interference Statement
 
-![](./img/fcc_logo_ez.badge-22.jpg)
+![](./img/fcc-logo-ez.badge.jpg)
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
@@ -1508,7 +1508,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 ## UKCA marking
 
-![](./img/ukca_black_fill.badge-26.gif)
+![](./img/ukca-mark.badge.png)
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:
 

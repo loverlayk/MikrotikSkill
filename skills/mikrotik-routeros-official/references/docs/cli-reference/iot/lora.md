@@ -25,6 +25,7 @@
 <ArgTableRow arg="lbt-enabled" typ="bool"></ArgTableRow>
 <ArgTableRow arg="listen-time" typ="num"></ArgTableRow>
 <ArgTableRow arg="rssi-threshold" typ="num"></ArgTableRow>
+<ArgTableRow arg="ftime-mode" typ="enum (disabled | high-capacity | all-sf)"></ArgTableRow>
 <ArgTableRow arg="spoof-gps" typ="bool"></ArgTableRow>
 <ArgTableRow arg="lat" typ="num"></ArgTableRow>
 <ArgTableRow arg="long" typ="num"></ArgTableRow>

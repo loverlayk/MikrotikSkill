@@ -2,7 +2,7 @@
 
 > It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements....
 
-![](./img/mt_logo_arrow_v2-02-86.png)
+![](./img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -21,7 +21,7 @@ This "mANTBox 5" series Quick Guide covers models: RB921GS-5HPacD-15S (mANTBox 1
 *Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
 *MikroTik devices are for professional use. If you do not have qualifications please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-1-31_12-4-32.badge-98.png)
+![](./img/qr/en.badge.png)
 
 Depending on the antenna used, you must set its gain and set the installation setting to 'Outdoor'. This is to ensure that EIRP meets the limit set by the local authorities. This is done in the *Quickset, CPE* menu.
 
@@ -72,7 +72,7 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [https://mt.lv/help-bg](https://mt.lv/help-bg)*
 *Устройствата MikroTik са за професионална употреба. Ако нямате квалификация, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-15-57.badge-93.png)
+![](./img/qr/bg.badge.png)
 
 В зависимост от използваната антена, трябва да настроите нейното усилване и да зададете настройката за инсталиране на '*Outdoor*'. Това е, за да се гарантира, че EIRP отговаря на ограничението, определено от местните власти. Това се прави в менюто *Quickset, CPE*.
 
@@ -123,7 +123,7 @@ Tato rychlá příručka „mANTBox 5“ zahrnuje modely: RB921GS-5HPacD-15S (mA
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)*
 *Zařízení MikroTik jsou určena pro profesionální použití. Pokud nemáte kvalifikaci, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-16-42.badge-93.png)
+![](./img/qr/cs.badge.png)
 
 V závislosti na použité anténě musíte nastavit její zisk a nastavit instalační nastavení na „*Outdoor*“. To má zajistit, že EIRP splňuje limit stanovený místními úřady. To se provádí v nabídce *Quickset, CPE*.
 
@@ -174,7 +174,7 @@ Denne "mANTBox 5" serie hurtigvejledning dækker modeller: RB921GS-5HPacD-15S (m
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)*
 *MikroTik-enheder er til professionel brug. Hvis du ikke har kvalifikationer, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-13-55.badge-93.png)
+![](./img/qr/da.badge.png)
 
 Afhængigt af den anvendte antenne skal du indstille dens forstærkning og indstille installationsindstillingen til '*Outdoor*'. Dette er for at sikre, at EIRP overholder grænsen fastsat af de lokale myndigheder. Dette gøres i *Quickset, CPE*-menuen.
 
@@ -225,7 +225,7 @@ Diese "mANTBox 5"-Serie Kurzanleitung behandelt Modelle: RB921GS-5HPacD-15S (mAN
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de)*
 *MikroTik-Geräte sind für den professionellen Einsatz bestimmt. Wenn Sie keine Qualifikationen haben, suchen Sie bitte einen Berater [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-20-45.badge-93.png)
+![](./img/qr/de.badge.png)
 
 Je nach verwendeter Antenne müssen Sie deren Verstärkung einstellen und die Installationseinstellung auf „*Outdoor*“ stellen. Dadurch soll sichergestellt werden, dass die EIRP den von den lokalen Behörden festgelegten Grenzwert einhält. Dies geschieht im *Quickset, CPE*-Menü.
 
@@ -276,7 +276,7 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)*
 *Οι συσκευές MikroTik προορίζονται για επαγγελματική χρήση. Εάν δεν έχετε τα προσόντα παρακαλώ ζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-25-41.badge-93.png)
+![](./img/qr/el.badge.png)
 
 Ανάλογα με την κεραία που χρησιμοποιείται, πρέπει να ρυθμίσετε το κέρδος της και να ορίσετε τη ρύθμιση εγκατάστασης σε «*Outdoor*». Αυτό γίνεται για να διασφαλιστεί ότι το EIRP πληροί το όριο που έχουν θέσει οι τοπικές αρχές. Αυτό γίνεται στο μενού *Quickset, CPE*.
 
@@ -327,7 +327,7 @@ Esta serie de guías rápidas "mANTBox 5" cubre los modelos: RB921GS-5HPacD-15S 
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)*
 *Los dispositivos MikroTik son para uso profesional. Si no tiene calificaciones, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-27-25.badge-95.png)
+![](./img/qr/es.badge.png)
 
 Dependiendo de la antena utilizada, debe configurar su ganancia y establecer la configuración de instalación en '*Outdoor*'. Esto es para garantizar que EIRP cumpla con el límite establecido por las autoridades locales. Esto se hace en el menú *Quickset, CPE*.
 
@@ -398,7 +398,7 @@ See "mANTBox 5" seeria lühijuhend hõlmab mudeleid: RB921GS-5HPacD-15S (mANTBox
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)*
 *MikroTik seadmed on mõeldud professionaalseks kasutamiseks. Kui teil pole kvalifikatsiooni, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-31-19.badge-93.png)
+![](./img/qr/et.badge.png)
 
 Olenevalt kasutatavast antennist peate määrama selle võimenduse ja seadma paigaldussäteteks '*Outdoor*'. Selle eesmärk on tagada, et EIRP järgiks kohalike võimude kehtestatud piirmäära. Seda tehakse menüüs *Quickset, CPE*.
 
@@ -449,7 +449,7 @@ Tämä "mANTBox 5" -sarjan pikaopas kattaa mallit: RB921GS-5HPacD-15S (mANTBox 1
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)*
 *MikroTik-laitteet on tarkoitettu ammattikäyttöön. Jos sinulla ei ole pätevyyttä, ota yhteys konsulttiin [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-33-3.badge-93.png)
+![](./img/qr/fi.badge.png)
 
 Käytetystä antennista riippuen sinun on asetettava sen vahvistus ja asetettava asennusasetukseksi "*Outdoor*". Tällä varmistetaan, että EIRP täyttää paikallisten viranomaisten asettaman rajan. Tämä tehdään *Quickset, CPE* -valikossa.
 
@@ -500,7 +500,7 @@ Cette série de guides rapides "mANTBox 5" couvre les modèles : RB921GS-5HPacD-
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)*
 *Les appareils MikroTik sont destinés à un usage professionnel. Si vous n'avez pas de qualifications, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-35-53.badge-93.png)
+![](./img/qr/fr.badge.png)
 
 En fonction de l'antenne utilisée, vous devez régler son gain et régler le paramètre d'installation sur '*Outdoor*'. Il s'agit de s'assurer que l'EIRP respecte la limite fixée par les autorités locales. Cela se fait dans le menu *Quickset, CPE*.
 
@@ -551,7 +551,7 @@ Ovaj kratki vodič serije "mANTBox 5" obuhvaća modele: RB921GS-5HPacD-15S (mANT
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)*
 *MikroTik uređaji su za profesionalnu upotrebu. Ako nemate kvalifikacije, potražite savjetnika [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-37-28.badge-93.png)
+![](./img/qr/hr.badge.png)
 
 Ovisno o korištenoj anteni, morate postaviti njezino pojačanje i postaviti postavku instalacije na '*Outdoor*'. Time se osigurava da EIRP zadovoljava ograničenje koje su postavile lokalne vlasti. To se radi u *Quickset, CPE* izborniku.
 
@@ -602,7 +602,7 @@ Ez a "mANTBox 5" sorozat Gyors útmutató a következő modellekre terjed ki: RB
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)*
 *A MikroTik eszközök professzionális használatra készültek. Ha nem rendelkezik képesítéssel, kérjen tanácsadót [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-0-20.badge-93.png)
+![](./img/qr/hu.badge.png)
 
 A használt antennától függően be kell állítania az erősítést, és a telepítési beállítást "*Outdoor*"-re kell állítani. Ezzel biztosítható, hogy az EIRP megfeleljen a helyi hatóságok által meghatározott határértéknek. Ez a *Quickset, CPE* menüben történik.
 
@@ -653,7 +653,7 @@ Questa serie di guide rapide "mANTBox 5" copre i modelli: RB921GS-5HPacD-15S (mA
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)*
 *I dispositivi MikroTik sono per uso professionale. Se non si dispone di qualifiche, consultare un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-11-13.badge-93.png)
+![](./img/qr/it.badge.png)
 
 A seconda dell'antenna utilizzata, è necessario impostarne il guadagno e impostare l'impostazione di installazione su '*Outdoor*'. Questo per garantire che l'EIRP soddisfi il limite fissato dalle autorità locali. Questo viene fatto nel menu *Quickset, CPE*.
 
@@ -704,7 +704,7 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is)*
 *MikroTik tæki eru til atvinnu notkunar. Ef þú ert ekki með hæfi vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-12-32.badge-93.png)
+![](./img/qr/is.badge.png)
 
 Það fer eftir loftnetinu sem er notað, þú verður að stilla styrk þess og stilla uppsetningarstillinguna á '*Outdoor*'. Þetta er til að tryggja að EIRP standist þau mörk sem sveitarfélögin setja. Þetta er gert í *Quickset, CPE* valmyndinni.
 
@@ -755,7 +755,7 @@ Denne "mANTBox 5" hurtigveiledningsserien dekker modellene: RB921GS-5HPacD-15S (
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)*
 *MikroTik-enheter er til profesjonell bruk. Hvis du ikke har kvalifikasjoner, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-13-45.badge-93.png)
+![](./img/qr/no.badge.png)
 
 Avhengig av antennen som brukes, må du stille inn forsterkningen og sette installasjonsinnstillingen til "*Outdoor*". Dette for å sikre at EIRP holder grensen fastsatt av lokale myndigheter. Dette gjøres i *Quickset, CPE*-menyen.
 
@@ -806,7 +806,7 @@ Is „mANTBox 5“ serijos trumpasis vadovas apima modelius: RB921GS-5HPacD-15S 
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)*
 *„MikroTik“ prietaisai yra skirti profesionaliam naudojimui. Jei neturite kvalifikacijos, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-15-30.badge-92.png)
+![](./img/qr/lt.badge.png)
 
 Priklausomai nuo naudojamos antenos, turite nustatyti jos stiprinimą ir nustatyti diegimo nustatymą į „*Outdoor*“. Taip siekiama užtikrinti, kad EIRP atitiktų vietos valdžios institucijų nustatytą ribą. Tai atliekama meniu *Quickset, CPE*.
 
@@ -858,7 +858,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 *Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv)*
 *MikroTik ierīces ir paredzētas profesionālai lietošanai. Ja jums nav kvalifikācijas, lūdzu, meklējiet konsultanta palīdzību [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-18-11.badge-93.png)
+![](./img/qr/lv.badge.png)
 
 Atkarībā no izmantotās antenas ir jāiestata tās pastiprinājums un instalācijas iestatījums uz '*Outdoor*'. Tas ir paredzēts, lai nodrošinātu, ka EIRP atbilst vietējo iestāžu noteiktajam ierobežojumam. Tas tiek darīts izvēlnē *Quickset, CPE*.
 
@@ -909,7 +909,7 @@ Din is-serje "mANTBox 5" Gwida ta 'malajr tkopri mudelli: RB921GS-5HPacD-15S (mA
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)*
 *L-apparat MikroTik huwa għal użu professjonali. Jekk m'għandekx kwalifiki jekk jogħġbok fittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-20-59.badge-93.png)
+![](./img/qr/mt.badge.png)
 
 Skont l-antenna użata, trid issettja l-gwadann tagħha u ssettja l-issettjar tal-installazzjoni għal '*Outdoor*'. Dan biex jiġi żgurat li l-EIRP jilħaq il-limitu stabbilit mill-awtoritajiet lokali. Dan isir fil-*Quickset*, menu *CPE*.
 
@@ -960,7 +960,7 @@ Deze "mANTBox 5" serie snelgidsen behandelt modellen: RB921GS-5HPacD-15S (mANTBo
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl)*
 *MikroTik-apparaten zijn voor professioneel gebruik. Als u geen kwalificaties hebt, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-22-25.badge-93.png)
+![](./img/qr/nl.badge.png)
 
 Afhankelijk van de gebruikte antenne, moet u de versterking instellen en de installatie-instelling op '*Outdoor*' zetten. Dit om ervoor te zorgen dat EIRP voldoet aan de door de lokale autoriteiten gestelde grens. Dit doet u in het *Quickset*, *CPE*-menu.
 
@@ -1011,7 +1011,7 @@ Niniejsza skrócona instrukcja „mANTBox 5” obejmuje modele: RB921GS-5HPacD-1
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)*
 *Urządzenia MikroTik są przeznaczone do użytku profesjonalnego. Jeśli nie masz kwalifikacji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-39-6.badge-93.png)
+![](./img/qr/pl.badge.png)
 
 W zależności od używanej anteny należy ustawić jej wzmocnienie i ustawić ustawienie instalacji na '*Outdoor*'. Ma to na celu zapewnienie, że EIRP spełnia limit ustalony przez władze lokalne. Odbywa się to w menu *Quickset*, *CPE*.
 
@@ -1062,7 +1062,7 @@ Este Guia Rápido da série "mANTBox 5" abrange modelos: RB921GS-5HPacD-15S (mAN
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)*
 *Os dispositivos MikroTik são para uso profissional. Se você não possui qualificações, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-40-42.badge-93.png)
+![](./img/qr/pt.badge.png)
 
 Dependendo da antena usada, você deve definir seu ganho e definir a configuração de instalação para '*Outdoor*'. Isso é para garantir que o EIRP atenda ao limite estabelecido pelas autoridades locais. Isso é feito no menu *Quickset*, *CPE*.
 
@@ -1113,7 +1113,7 @@ Acest Ghid rapid seria "mANTBox 5" acoperă modele: RB921GS-5HPacD-15S (mANTBox 
 *Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro)*
 *Dispozitivele MikroTik sunt destinate utilizării profesionale. Dacă nu aveți calificări, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-42-33.badge-91.png)
+![](./img/qr/ro.badge.png)
 
 În funcție de antena utilizată, trebuie să setați câștigul acesteia și să setați setarea de instalare la „*Outdoor*”. Acest lucru este pentru a ne asigura că EIRP îndeplinește limita stabilită de autoritățile locale. Acest lucru se face în meniul *Quickset*, *CPE*.
 
@@ -1164,7 +1164,7 @@ Táto stručná príručka „mANTBox 5“ zahŕňa modely: RB921GS-5HPacD-15S (
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk)*
 *Zariadenia MikroTik sú určené pre profesionálne použitie. Ak nemáte kvalifikáciu, obráťte sa na konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-44-55.badge-93.png)
+![](./img/qr/sk.badge.png)
 
 V závislosti od použitej antény musíte nastaviť jej zisk a nastaviť inštalačné nastavenie na „*Outdoor*“. To má zabezpečiť, aby EIRP spĺňal limit stanovený miestnymi orgánmi. Toto sa vykonáva v ponuke *Quickset*, *CPE*.
 
@@ -1215,7 +1215,7 @@ Ta hitri vodnik serije "mANTBox 5" zajema modele: RB921GS-5HPacD-15S (mANTBox 15
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)*
 *Naprave MikroTik so namenjene profesionalni uporabi. Če nimate kvalifikacij, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-46-47.badge-93.png)
+![](./img/qr/sl.badge.png)
 
 Glede na uporabljeno anteno morate nastaviti njeno ojačenje in nastavitev namestitve na "*Outdoor*". S tem zagotovimo, da EIRP ustreza omejitvi, ki so jo določile lokalne oblasti. To se naredi v meniju *Quickset*, *CPE*.
 
@@ -1266,7 +1266,7 @@ Den här "mANTBox 5" snabbguideserien täcker modellerna: RB921GS-5HPacD-15S (mA
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)*
 *MikroTik-enheter är för professionellt bruk. Om du inte har behörighet, sök en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-47-44.badge-93.png)
+![](./img/qr/sv.badge.png)
 
 Beroende på vilken antenn som används måste du ställa in dess förstärkning och ställa in installationsinställningen till "*Outdoor*". Detta för att säkerställa att EIRP uppfyller den gräns som de lokala myndigheterna har satt. Detta görs i *Quickset*, *CPE*-menyn.
 
@@ -1317,7 +1317,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)*
 *MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-49-44.badge-94.png)
+![](./img/qr/prc.badge.png)
 
 根據使用的天線，您必須設置其增益並將安裝設置設置為“Outdoor”。這是為了確保 EIRP 滿足地方當局設定的限制。這是在 Quickset、CPE 菜單中完成的。
 
@@ -1368,7 +1368,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)*
 *Устройства MikroTik предназначены для профессионального использования. Если у вас нет квалификации, пожалуйста, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-51-14.badge-92.png)
+![](./img/qr/ru.badge.png)
 
 В зависимости от используемой антенны необходимо настроить ее коэффициент усиления и установить настройку установки на «*Outdoor*». Это делается для того, чтобы EIRP соответствовал пределу, установленному местными властями. Делается это в меню *Quickset*, *CPE*.
 
@@ -1448,7 +1448,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 Информация о дате изготовления устройства указана в конце серийного номера на его наклейке через дробь. Первая цифра означает номер года (последняя цифра года), две последующие означают номер недели.
 
-![](./img/image2020-1-24_7-55-5.badge-96.png)
+![](./img/eac-mark.badge.png)
 
 Во избежание загрязнения окружающей среды необходимо отделить устройство от бытовых отходов и утилизировать его безопасным способом, например в специально отведенных местах. Ознакомьтесь с процедурами надлежащей транспортировки оборудования к специальным местам утилизации в вашем регионе.
 
@@ -1473,7 +1473,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Посібник з налаштування програмного забезпечення на вашій мові з додатковою інформацією можна знайти за посиланням [https://mt.lv/help](https://mt.lv/help)*
 *Пристрої MikroTik призначені для професійного використання. Якщо у вас немає кваліфікації, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image-2022-12-9_12-48-16.badge-39.png)
+![](./img/qr/ua.badge.png)
 
 Залежно від використовуваної антени, ви повинні встановити її посилення та встановити для параметра встановлення значення «Outdoor». Це необхідно для того, щоб EIRP відповідав ліміту, встановленим місцевою владою. Це робиться в меню Quickset, CPE.
 
@@ -1516,7 +1516,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 ## Federal Communication Commission Interference Statement
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
-![](./img/fcc_logo_ez.badge-83.jpg)
+![](./img/fcc-logo-ez.badge.jpg)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications. Operation of this equipment in a residential area is likely to cause harmful interference in which case the user will be required to correct the interference at his own expense.
 
@@ -1566,7 +1566,7 @@ The same type of antenna and lower antenna gain than those listed above may also
 
 ## UKCA marking
 
-![](./img/ukca_black_fill.badge-92.gif)
+![](./img/ukca-mark.badge.png)
 
 ## CE Declaration of Conformity
 
@@ -1621,7 +1621,7 @@ This MikroTik device meets Maximum TX power limits per ETSI regulations. For mor
 
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.
 
-![](./img/picto-21.png)
+![](./img/picto.png)
 :::
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:

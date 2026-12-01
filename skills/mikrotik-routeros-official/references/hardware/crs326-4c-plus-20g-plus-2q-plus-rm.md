@@ -18,7 +18,7 @@ The socket-outlet shall be installed near the equipment and shall be easily acce
 In the case of device failure, please disconnect it from power. The fastest way to do so is by unplugging the power adapter from the power outlet.
 To avoid contamination of the environment, separate the device from household waste and dispose of it in a safe manner, for example, in designated areas. Become familiar with procedures for properly transporting the equipment to designated collection points in your area.
 
-![](../img/image2020-2-5_14-43-45.badge.webp)
+![](../img/electric-shock.badge.webp)
 
  Electric shock hazard. This equipment is to be serviced by trained personnel only
 

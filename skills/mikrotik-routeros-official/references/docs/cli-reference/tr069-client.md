@@ -8,11 +8,12 @@
 **Package:** tr069-client
 **Type:** Settings Directory
 
-Settings of the TR-069 (CWMP) client, which connects the router to an Auto Configuration Server (ACS). The menu is available when the `tr069-client` package is installed. See [TR-069](../../management-tools/tr-069) for setup and the RPCs the router supports.
+Settings of the TR-069 (CWMP) client, which connects the router to an Auto Configuration Server (ACS). The menu is available when the `tr069-client` package is installed. See [TR-069](../management-tools/tr-069) for setup and the RPCs the router supports.
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="enabled" typ="enum (yes | no)">Enables the CWMP client. When enabled with an `acs-url`, the client starts a session with the ACS. Default: `no`.</ArgTableRow>
 <ArgTableRow arg="acs-url" typ="string">URL of the ACS, `http://` or `https://`, for example `https://acs.example.com:7547/`. For HTTPS with `check-certificate=yes`, the certificate store must contain the CA certificate that signed the ACS certificate. Changing the URL makes the next Inform carry the `0 BOOTSTRAP` event, so the new ACS treats the router as a new device. Maps to `Device.ManagementServer.URL`.</ArgTableRow>
+<ArgTableRow arg="vrf" typ="enum"></ArgTableRow>
 <ArgTableRow arg="username" typ="string">Username the router sends to the ACS for HTTP authentication. Over HTTP the router sends the credentials after the ACS asks for them (HTTP 401); over HTTPS it sends them with the first request.</ArgTableRow>
 <ArgTableRow arg="password" typ="string">Password the router sends to the ACS for HTTP authentication. It is a sensitive value: `/export` leaves it out unless `show-sensitive` is given. Changing it does not start a session; the next scheduled or retried session uses it.</ArgTableRow>
 <ArgTableRow arg="periodic-inform-enabled" typ="bool">Starts a session with the ACS every `periodic-inform-interval`. The Inform of such a session carries the `2 PERIODIC` event. Maps to `Device.ManagementServer.PeriodicInformEnable`. Default: `yes`.</ArgTableRow>

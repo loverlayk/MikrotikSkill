@@ -34,7 +34,7 @@ Controls fragmentation and the Don't Fragment (DF) flag of outer packets.
 - `inherit` - Copy the inner IPv4 DF flag to the outer IPv4 header. For non-IP inner packets, leave outer DF clear and allow fragmentation. For inner IPv6 packets, set outer DF. Drop an oversized packet when DF applies. With an IPv6 underlay, operate as `disabled`.
 Default: `auto`.
 </ArgTableRow>
-<ArgTableRow arg="vtep-vrf" typ="enum">Routing table in which local VTEPs listen and originate underlay connections. Multicast `group` and `interface` settings do not support a VRF underlay. The same UDP `port` cannot be used in multiple routing tables. VXLAN-VRF offload is supported on CPSS switch chips; do not infer hardware support on other chips from this software property. Default: `main`.</ArgTableRow>
+<ArgTableRow arg="vtep-vrf" typ="enum">Routing table in which local VTEPs listen and originate underlay connections. Multicast `group` and `interface` settings do not support a VRF underlay. The same UDP `port` cannot be used in multiple routing tables. VXLAN-VRF offload is supported on switches that run the switch-marvell package; do not infer hardware support on other chips from this software property. Default: `main`.</ArgTableRow>
 <ArgTableRow arg="vteps-ip-version" typ="enum (ipv4 | ipv6) { ipv4:1, ipv6:2 }">
 Address family for local and remote VTEPs:
 - `ipv4` (default) - Use an IPv4 underlay.

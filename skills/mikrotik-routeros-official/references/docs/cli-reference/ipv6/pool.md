@@ -19,6 +19,8 @@ IP pools are used to define ipv6 prefixes that can be used by various RouterOS u
 <ArgTableRow arg="prefix" typ="ip6Prefix"></ArgTableRow>
 <ArgTableRow arg="from-pool" typ="enum">Name of another pool from which to acquire prefix dynamically.</ArgTableRow>
 <ArgTableRow arg="prefix-length" typ="num" mandatory="1">The option represents the prefix size that will be given out to the client.</ArgTableRow>
+<ArgTableRow arg="address-lists" typ="multi { array-id, address-list: string
+ }">Address lists to which the pool prefix will be added (if from-pool is set, prefix will be added only when pool is acquired)</ArgTableRow>
 </ArgTable>
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">

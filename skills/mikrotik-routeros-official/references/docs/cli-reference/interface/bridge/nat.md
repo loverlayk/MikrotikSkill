@@ -13,7 +13,6 @@
 <ArgTableRow arg="dynamic" typ="switch">Shows only the dynamically created rules.</ArgTableRow>
 <ArgTableRow arg="chain" typ="enum" mandatory="1">Bridge firewall chain the rule is placed in. It can be a built-in chain or a user-defined one.</ArgTableRow>
 <ArgTableRow arg="action" typ="enum (accept | passthrough | drop | jump | return | log | mark-packet | set-priority | src-nat | dst-nat | redirect | arp-reply) { accept:0, passthrough:1, drop:2, jump:3, return:4, log:5, mark-packet:6, set-priority:11, src-nat:7, dst-nat:8, redirect:9, arp-reply:10 }">
-
 Action to take when the packet is matched by the rule:
 
 - `accept` - accept the packet. No action is taken, the packet is passed through and no more rules are processed in the chain.
@@ -30,7 +29,6 @@ Action to take when the packet is matched by the rule:
 - `arp-reply` - send a reply to an ARP request with the specified MAC address. Any other packets are ignored by this rule. Only valid in the dstnat chain.
 
 Default: accept.
-
 </ArgTableRow>
 <ArgTableRow arg="jump-target" typ="enum ()">The user-defined firewall chain to process the packet when `action=jump` is specified.</ArgTableRow>
 <ArgTableRow arg="new-packet-mark" typ="enum ()">The packet mark to set on a matching packet.</ArgTableRow>
@@ -76,7 +74,6 @@ Default: accept.
 , protocol-number: num [ .. 65535]
  }
  }">
-
 Ethernet payload type (MAC-level protocol). To match protocol type for VLAN encapsulated frames (0x8100 or 0x88a8), a vlan-encap property should be used.
 - 802.2 - 802.2 Frames (0x0004)
 - arp - Address Resolution Protocol (0x0806)
@@ -97,7 +94,6 @@ Ethernet payload type (MAC-level protocol). To match protocol type for VLAN enca
 - rarp - Reverse Address Resolution Protocol (0x8035)
 - service-vlan - Provider Bridging (IEEE 802.1ad) & Shortest Path Bridging IEEE 802.1aq (0x88A8)
 - vlan - VLAN-tagged frame (IEEE 802.1Q) and Shortest Path Bridging IEEE 802.1aq with NNI compatibility (0x8100)
-
 </ArgTableRow>
 <ArgTableRow arg="src-address" typ="super { !
 , address: ipAddr
@@ -124,7 +120,6 @@ Ethernet payload type (MAC-level protocol). To match protocol type for VLAN enca
 <ArgTableRow arg="ip-protocol" typ="super { !
 , protocol: enum ()
  }">
-
 IP protocol (only if MAC protocol is set to IPv4)
 - dccp - Datagram Congestion Control Protocol
 - ddp - Datagram Delivery Protocol
@@ -164,7 +159,6 @@ IP protocol (only if MAC protocol is set to IPv4)
 - vrrp - Virtual Router Redundancy Protocol
 - xns-idp - Xerox Network Systems Internet Datagram Protocol
 - xtp - Xpress Transport Protocol
-
 </ArgTableRow>
 <ArgTableRow arg="packet-mark" typ="super { !
 , mark: enum
@@ -172,24 +166,20 @@ IP protocol (only if MAC protocol is set to IPv4)
 <ArgTableRow arg="packet-type" typ="super { !
 , type: enum (host | broadcast | multicast | other-host) { host:0, broadcast:1, multicast:2, other-host:3 }
  }">
-
 MAC frame type:
 - broadcast - broadcast MAC packet
 - host - packet is destined to the bridge itself
 - multicast - multicast MAC packet
 - other-host - packet is destined to some other unicast address, not to the bridge itself
-
 </ArgTableRow>
 <ArgTableRow arg="limit" typ="super { count: num
 , [time] [ /time]
 , [burst] ,num
  }">
-
 Matches packets up to a limited rate. A rule using this matcher will match until this limit is reached.
 - count - maximum average packet rate, measured in packets per second (pps), unless followed by Time option
 - time - specifies the time interval over which the packet rate is measured
 - burst - number of packets to match in a burst
-
 </ArgTableRow>
 <ArgTableRow arg="802.3-sap" typ="super { !
 , sap: num [ .. 0xff]
@@ -202,7 +192,6 @@ Matches packets up to a limited rate. A rule using this matcher will match until
 , opcode-number: num [ .. 65535]
  }
  }">
-
 ARP opcode (packet type)
 - arp-nak - negative ARP reply (rarely used, mostly in ATM networks)
 - drarp-error - Dynamic RARP error code, saying that an IP address for the given MAC address can not be allocated
@@ -214,7 +203,6 @@ ARP opcode (packet type)
 - reply-reverse - reverse ARP (RARP) reply with an IP address assigned
 - request - standard ARP request to a known IP address to find out unknown MAC address
 - request-reverse - reverse ARP (RARP) request to a known MAC address to find out the unknown IP address (intended to be used by hosts to find out their own IP address, similarly to DHCP service)
-
 </ArgTableRow>
 <ArgTableRow arg="arp-hardware-type" typ="super { !
 , type: num [ .. 0xffff]
@@ -256,22 +244,18 @@ ARP opcode (packet type)
 , type-number: num [ .. 255]
  }
  }">
-
 The BPDU type:
 - config - configuration BPDU
 - tcn - topology change notification
-
 </ArgTableRow>
 <ArgTableRow arg="stp-flags" typ="super { !
 , type: alt { type-name: enum (topology-change | topology-change-ack) { topology-change:1, topology-change-ack:0x80 }
 , type-number: num [ .. 255]
  }
  }">
-
 The BPDU (Bridge Protocol Data Unit) flags. Bridges exchange configuration messages named BPDU periodically for preventing loops
 - topology-change - topology change flag is set when a bridge detects port state change, to force all other bridges to drop their host tables and recalculate network topology
 - topology-change-ack - topology change acknowledgment flag is sent in replies to the notification packets
-
 </ArgTableRow>
 <ArgTableRow arg="stp-root-priority" typ="super { !
 , min: num [0 .. 65535]

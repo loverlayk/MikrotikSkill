@@ -4,7 +4,7 @@
 
 **Models:** RBcAPGi-5acD2nD-XL (cAP XL ac)
 
-![MikroTik](./img/mt_logo_arrow_v2-02-13.png)
+![MikroTik](./img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -22,7 +22,7 @@ This "cAP XL ac" series Quick Guide covers models: RBcAPGi-5acD2nD-XL (cAP XL ac
 *Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
 *If you need help with configuration, please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-1-31_12-4-32.badge-64.png)
+![](./img/qr/en.badge.png)
 
 **First Use:**
 
@@ -72,7 +72,7 @@ Manufacturer: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [https://mt.lv/help-bg](https://mt.lv/help-bg)*
 *Ако имате нужда от помощ при конфигуриране, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-15-57.badge-62.png)
+![](./img/qr/bg.badge.png)
 
 **First Use:**
 
@@ -123,7 +123,7 @@ Tato rychlá příručka „cAP XL ac“ zahrnuje modely: RBcAPGi-5acD2nD-XL (cA
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)*
 *Pokud potřebujete pomoc s konfigurací, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-16-42.badge-62.png)
+![](./img/qr/cs.badge.png)
 
 **First Use:**
 
@@ -174,7 +174,7 @@ Denne "cAP XL ac" serie hurtigguide dækker modeller: RBcAPGi-5acD2nD-XL (cAP XL
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)*
 *Hvis du har brug for hjælp til konfiguration, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-13-55.badge-62.png)
+![](./img/qr/da.badge.png)
 
 **First Use:**
 
@@ -225,7 +225,7 @@ Diese Kurzanleitung der "cAP XL ac" -Serie behandelt die folgenden Modelle: RBcA
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de)*
 *Wenn Sie Hilfe bei der Konfiguration benötigen, wenden Sie sich an einen Berater unter [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-20-45.badge-62.png)
+![](./img/qr/de.badge.png)
 
 **First Use:**
 
@@ -276,7 +276,7 @@ Hersteller: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)*
 *Εάν χρειάζεστε βοήθεια σχετικά με τη διαμόρφωση, αναζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-25-41.badge-62.png)
+![](./img/qr/el.badge.png)
 
 **First Use:**
 
@@ -327,7 +327,7 @@ Especificaciones técnicas, folletos y más información sobre productos en [ht
 Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)
 *Si necesita ayuda con la configuración, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-27-25.badge-62.png)
+![](./img/qr/es.badge.png)
 
 **First Use:**
 
@@ -395,7 +395,7 @@ See "cAP XL ac" seeria lühijuhend hõlmab mudeleid: RBcAPGi-5acD2nD-XL (cAP XL 
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)*
 *Kui vajate konfigureerimisel abi, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-31-19.badge-62.png)
+![](./img/qr/et.badge.png)
 
 **First Use:**
 
@@ -447,7 +447,7 @@ Tämä "cAP XL ac" sarjan pikaopas kattaa mallit: RBcAPGi-5acD2nD-XL (cAP XL ac)
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)*
 *Jos tarvitset ohjeita konfiguroinnissa, kysy neuvoa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-33-3.badge-62.png)
+![](./img/qr/fi.badge.png)
 
 **First Use:**
 
@@ -498,7 +498,7 @@ Ce guide rapide de la série "cAP XL ac" couvre les modèles: RBcAPGi-5acD2nD-XL
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)*
 *Si vous avez besoin d'aide pour la configuration, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-35-53.badge-62.png)
+![](./img/qr/fr.badge.png)
 
 **First Use:**
 
@@ -549,7 +549,7 @@ Ovaj kratki vodič serije "cAP XL ac" obuhvaća modele: RBcAPGi-5acD2nD-XL (cAP 
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)*
 *Ako vam je potrebna pomoć u vezi s konfiguracijom, potražite konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-37-28.badge-62.png)
+![](./img/qr/hr.badge.png)
 
 **First Use:**
 
@@ -600,7 +600,7 @@ Ez a "cAP XL ac" sorozat Gyors útmutató modellek: RBcAPGi-5acD2nD-XL (cAP XL a
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)*
 *Ha segítségre van szüksége a konfigurálás során, kérjen tanácsadót a [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-0-20.badge-62.png)
+![](./img/qr/hu.badge.png)
 
 **First Use:**
 
@@ -652,7 +652,7 @@ Panduan Cepat seri "cAP XL ac" ini mencakup model: RBcAPGi-5acD2nD-XL (cAP XL ac
 *Manual konfigurasi untuk perangkat lunak dalam bahasa Anda dengan informasi tambahan dapat ditemukan di [https://mt.lv/help](https://mt.lv/help)*
 *Jika Anda memerlukan bantuan dengan konfigurasi, silakan hubungi konsultan [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/indonesian.badge-62.png)
+![](./img/qr/id.badge.png)
 
 **First Use:**
 
@@ -703,7 +703,7 @@ Questa guida rapida della serie "cAP XL ac" copre i modelli: RBcAPGi-5acD2nD-XL 
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)*
 *Se hai bisogno di aiuto con la configurazione, cerca un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-11-13.badge-62.png)
+![](./img/qr/it.badge.png)
 
 **First Use:**
 
@@ -754,7 +754,7 @@ Produttore: Mikrotikls SIA, Unijas iela 2, Riga, Lettonia, LV1039.
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is)*
 *Ef þú þarft hjálp við stillingar, vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-12-32.badge-62.png)
+![](./img/qr/is.badge.png)
 
 **First Use:**
 
@@ -805,7 +805,7 @@ Denne "cAP XL ac" serien Hurtigguide dekker modeller: RBcAPGi-5acD2nD-XL (cAP XL
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)*
 *Hvis du trenger hjelp med konfigurering, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-13-45.badge-62.png)
+![](./img/qr/no.badge.png)
 
 **First Use:**
 
@@ -856,7 +856,7 @@ Galutiniai vartotojai privalo laikytis vietos įstatymų, įskaitant veikimą te
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)*
 *Jei jums reikia pagalbos dėl konfigūravimo, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-15-30.badge-62.png)
+![](./img/qr/lt.badge.png)
 
 **First Use:**
 
@@ -907,7 +907,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 *Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv)*
 *Ja, jums nepieciešama palīdzība ar ierīces konfigurēšanu, lūdzu, konsultējieties ar konsultantiem, kontaktinformācija atrodama vietnē [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-18-11.badge-62.png)
+![](./img/qr/lv.badge.png)
 
 **First Use:**
 
@@ -958,7 +958,7 @@ Din is-serje "cAP XL ac" tkopri mudelli: RBcAPGi-5acD2nD-XL (cAP XL ac).
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)*
 *Jekk għandek bżonn għajnuna fil-konfigurazzjoni, jekk jogħġbok tfittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-20-59.badge-62.png)
+![](./img/qr/mt.badge.png)
 
 **First Use:**
 
@@ -1009,7 +1009,7 @@ Deze "cAP XL ac" -serie Beknopte handleiding omvat modellen: RBcAPGi-5acD2nD-XL 
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl)*
 *Als je hulp nodig hebt bij het configureren, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-22-25.badge-62.png)
+![](./img/qr/nl.badge.png)
 
 **First Use:**
 
@@ -1060,7 +1060,7 @@ Niniejsza skrócona instrukcja „cAP XL ac” obejmuje modele: RBcAPGi-5acD2nD-
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)*
 *Jeśli potrzebujesz pomocy w konfiguracji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-39-6.badge-62.png)
+![](./img/qr/pl.badge.png)
 
 **First Use:**
 
@@ -1111,7 +1111,7 @@ Este guia rápido da série "cAP XL ac" abrange os modelos: RBcAPGi-5acD2nD-XL (
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)*
 *Se precisar de ajuda com a configuração, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-40-42.badge-62.png)
+![](./img/qr/pt.badge.png)
 
 **First Use:**
 
@@ -1162,7 +1162,7 @@ Acest Ghid rapid seria „cAP XL ac” acoperă modele: RBcAPGi-5acD2nD-XL (cAP 
 *Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro)*
 *Dacă aveți nevoie de ajutor pentru configurare, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-42-33.badge-62.png)
+![](./img/qr/ro.badge.png)
 
 **First Use:**
 
@@ -1213,7 +1213,7 @@ Táto príručka „cAP XL ac“ obsahuje modely: RBcAPGi-5acD2nD-XL (cAP XL ac)
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help](https://mt.lv/help)[-sk](https://mt.lv/help-sk.)*
 *Ak potrebujete pomoc s konfiguráciou, vyhľadajte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-44-55.badge-62.png)
+![](./img/qr/sk.badge.png)
 
 **First Use:**
 
@@ -1264,7 +1264,7 @@ Ta hitri vodnik serije "cAP XL ac" zajema modele: RBcAPGi-5acD2nD-XL (cAP XL ac)
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)*
 *Če potrebujete pomoč pri konfiguraciji, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-46-47.badge-62.png)
+![](./img/qr/sl.badge.png)
 
 **First Use:**
 
@@ -1315,7 +1315,7 @@ Denna "cAP XL ac" serie snabbguide täcker modeller: RBcAPGi-5acD2nD-XL (cAP XL 
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)*
 *Om du behöver hjälp med konfiguration, vänligen kontakta en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-47-44.badge-62.png)
+![](./img/qr/sv.badge.png)
 
 **First Use:**
 
@@ -1367,7 +1367,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)*
 *如果您需要配置方面的帮助，请寻求顾问 [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-49-44.badge-62.png)
+![](./img/qr/prc.badge.png)
 
 **First Use:**
 
@@ -1418,7 +1418,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)*
 *Если вам нужна помощь с настройкой, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-51-14.badge-62.png)
+![](./img/qr/ru.badge.png)
 
 **First Use:**
 
@@ -1506,7 +1506,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 Изготовитель: SIA Mikrotikls, Aizkraukles iela 23, Riga, LV-1006, Латвия, [support@mikrotik.com](mailto:support@mikrotik.com). Сделано в Китае, Латвии или Литве. Cм. на упаковке.
 
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу.
-![](./img/image2020-1-24_7-55-5.badge-62.png)
+![](./img/eac-mark.badge.png)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
@@ -1529,6 +1529,8 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *Найважливіші технічні характеристики цього виробу можна знайти на останній сторінці цього короткого посібника.*
 *Посібник з налаштування програмного забезпечення вашою мовою з додатковою інформацією можна знайти за посиланням [https://mt.lv/help-ua](https://mt.lv/help)*
 *Якщо вам потрібна допомога з налаштуванням, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
+
+![](./img/qr/ua.badge.png)
 
 **First Use:**
 
@@ -1572,7 +1574,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 | *RBcAPGi-5acD2nD-XL*-US | TV7CPGI52XL |
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
-![](./img/fcc_logo_ez.badge-54.jpg)
+![](./img/fcc-logo-ez.badge.jpg)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one or more of the following measures:
 
@@ -1609,7 +1611,7 @@ Les dispositifs fonctionnant dans la bande de 5 150 à 5 250 MHz sont réservés
 
 ## UKCA marking
 
-![](./img/ukca_black_fill.badge-60.gif)
+![](./img/ukca-mark.badge.png)
 
 ## CE Declaration of Conformity
 
@@ -1666,7 +1668,7 @@ This MikroTik device meets Maximum WLAN and LTE transmit power limits per ETSI r
 
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.
 
-![](./img/picto-14.png)
+![](./img/picto.png)
 :::
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:

@@ -223,6 +223,8 @@ A stream defines the generated traffic: the packet template used (`tx-template`,
 
 Each stream has a unique `id` (the old property name `num` is no longer used) that identifies its packets in the statistics and in the **start** and **quick** commands.
 
+The stream's `packet-size` must fit the L2MTU of the port interface, including the Ethernet header. A stream that asks for a larger L2 frame fails to start with a `packet size bigger than l2mtu` error that names the packet size and the interface, for example `packet size bigger than l2mtu (1700 > 1606) on ether2`.
+
 ## Configuration Examples
 
 ### IPsec tunnel performance test

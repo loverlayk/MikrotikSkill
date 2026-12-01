@@ -2,7 +2,7 @@
 
 > It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements....
 
-![](./img/mt_logo_arrow_v2-02-101.png)
+![](./img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -20,7 +20,7 @@ This "SXTR kit" series Quick Guide covers models: SXTR&EP06-A (SXT LTE6 kit-US).
 *Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
 *If you need help with configuration, please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-1-31_12-4-32.badge-116.png)
+![](./img/qr/en.badge.png)
 
 This device accepts input of 24 V DC, 1.2 A power adapter connected to PoE, which is provided in the original packaging of this device. When using a PoE injector and a different power source, the range is 12-57 V (direct current).
 
@@ -67,7 +67,7 @@ Manufacturer: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [https://mt.lv/help-bg](https://mt.lv/help-bg)*
 *Ако имате нужда от помощ при конфигуриране, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-15-57.badge-111.png)
+![](./img/qr/bg.badge.png)
 
 Това устройство приема вход от 24 V DC, 1.2 A захранващ адаптер, свързан към PoE, който се предлага в оригиналната опаковка на това устройство. Когато използвате PoE инжектор и различен източник на захранване, обхватът е 12-57 V (постоянен ток).
 
@@ -114,7 +114,7 @@ Tento Stručný průvodce se týká modelu: SXTR&EP06-A (SXT LTE6 kit-US)
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)*
 *Pokud potřebujete pomoc s konfigurací, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-16-42.badge-111.png)
+![](./img/qr/cs.badge.png)
 
 Toto zařízení přijímá vstup 24 V DC, 1.2 A napájecí adaptér připojený k PoE, který je součástí originálního balení tohoto zařízení. Při použití injektoru PoE a jiného zdroje energie je dosah 12-57 V (stejnosměrný proud).
 
@@ -161,7 +161,7 @@ Denne "SXTR kit" serie hurtigvejledning dækker modeller: SXTR&EP06-A (SXT LTE6 
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)*
 *Hvis du har brug for hjælp til konfiguration, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-13-55.badge-111.png)
+![](./img/qr/da.badge.png)
 
 Denne enhed accepterer indgang på 24 V DC, 1,2 En strømadapter, der er tilsluttet PoE, og som leveres i denne enheds originale emballage. Når du bruger en PoE-injektor og en anden strømkilde, er området 12-57 V (jævnstrøm).
 
@@ -208,7 +208,7 @@ Diese Kurzanleitung behandelt das Modell: SXTR&EP06-A (SXT LTE6 kit-US)
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de)*
 *Wenn Sie Hilfe bei der Konfiguration benötigen, wenden Sie sich an einen Berater unter [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-20-45.badge-111.png)
+![](./img/qr/de.badge.png)
 
 Dieses Gerät akzeptiert Eingänge von 24 V DC, 1,2 A Netzteil, das an PoE angeschlossen ist und in der Originalverpackung dieses Geräts enthalten ist. Bei Verwendung eines PoE-Injektors und einer anderen Stromquelle liegt der Bereich zwischen 12 und 57 V (Gleichstrom).
 
@@ -255,7 +255,7 @@ Hersteller: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)*
 *Εάν χρειάζεστε βοήθεια με τη διαμόρφωση, αναζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-25-41.badge-111.png)
+![](./img/qr/el.badge.png)
 
 Αυτή η συσκευή δέχεται είσοδο τροφοδοτικού 24 V DC, 1.2 A συνδεδεμένο με PoE, ο οποίος παρέχεται στην αρχική συσκευασία αυτής της συσκευής. Όταν χρησιμοποιείτε εγχυτήρα PoE και διαφορετική πηγή ισχύος, το εύρος είναι 12-57 V (συνεχές ρεύμα).
 
@@ -302,7 +302,7 @@ Esta guía rápida cubre el modelo: SXTR&EP06-A (SXT LTE6 kit-US)
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)*
 *Si necesita ayuda con la configuración, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-27-25.badge-113.png)
+![](./img/qr/es.badge.png)
 
 Este dispositivo acepta entradas de 24 V CC, un adaptador de corriente de 1.2 A conectado a PoE, que se proporciona en el embalaje original de este dispositivo. Cuando se usa un inyector PoE y una fuente de alimentación diferente, el rango es de 12-57 V (corriente continua).
 
@@ -363,7 +363,7 @@ See lühijuhend hõlmab mudelit: SXTR&EP06-A (SXT LTE6 kit-US)
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)*
 *Kui vajate seadistamisel abi, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-31-19.badge-111.png)
+![](./img/qr/et.badge.png)
 
 See seade võtab vastu 24 V alalisvoolu, 1.2 PoE-ga ühendatud toiteadapterit, mis on selle seadme originaalpakendis. Kui kasutate PoE pihusti ja teist toiteallikaga, vahemik on 12-57 V (alalisvool).
 
@@ -410,7 +410,7 @@ Tämä pikaopas kattaa mallin: SXTR&EP06-A (SXT LTE6 kit-US)
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)*
 *Jos tarvitset apua konfiguroinnissa, kysy neuvoa antajalta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-33-3.badge-111.png)
+![](./img/qr/fi.badge.png)
 
 Tämä laite hyväksyy PoE: hen kytketyn 24 V DC: n, 1.2 virtalähteen, joka on laitteen alkuperäispakkauksessa. Käytettäessä PoE-injektoria ja toista virtalähdettä, alue on 12-57 V (tasavirta).
 
@@ -457,7 +457,7 @@ Cette série de guides rapides "SXTR kit" couvre les modèles : SXTR&EP06-A (SXT
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)*
 *Si vous avez besoin d'aide pour la configuration, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-35-53.badge-111.png)
+![](./img/qr/fr.badge.png)
 
 Cet appareil accepte une entrée d'alimentation 24 V CC, 1.2 A connectée à PoE, qui est fournie dans l'emballage d'origine de cet appareil. Lorsque vous utilisez un injecteur PoE et une source d'alimentation différente, la plage est de 12 à 57 V (courant continu).
 
@@ -504,7 +504,7 @@ Ovaj kratki vodič pokriva model: SXTR&EP06-A (SXT LTE6 kit-US)
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)*
 *Ako vam je potrebna pomoć u vezi s konfiguracijom, potražite savjetnika [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-37-28.badge-111.png)
+![](./img/qr/hr.badge.png)
 
 Ovaj uređaj prihvaća ulaz od 24 V DC, 1.2 A adapter za napajanje spojen na PoE, koji je isporučen u originalnom pakiranju ovog uređaja. Kada koristite PoE injektor i drugi izvor napajanja, raspon je 12-57 V (istosmjerna struja).
 
@@ -551,7 +551,7 @@ Ez a Gyors útmutató a következőre vonatkozik: SXTR&EP06-A (SXT LTE6 kit-US)
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)*
 *Ha segítségre van szüksége a konfigurálás során, kérjen tanácsadót a [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-0-20.badge-111.png)
+![](./img/qr/hu.badge.png)
 
 Ez az eszköz elfogadja a 24 V DC, 1.2 A PoE-hez csatlakoztatott hálózati adaptert, amelyet az eszköz eredeti csomagolásában talál. Amikor egy PoE injektorral és egy másik áramforrás, a tartomány 12-57 V (egyenáram).
 
@@ -598,7 +598,7 @@ Questa guida rapida copre il modello: SXTR&EP06-A (SXT LTE6 kit-US)
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)*
 *Se hai bisogno di aiuto con la configurazione, consulta un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-11-13.badge-111.png)
+![](./img/qr/it.badge.png)
 
 Questo dispositivo accetta input di 24 V DC, 1.2 A adattatore di alimentazione collegato a PoE, fornito nella confezione originale di questo dispositivo. Quando si utilizza un iniettore PoE e una fonte di alimentazione diversa, l'intervallo è 12-57 V (corrente continua).
 
@@ -645,7 +645,7 @@ Produttore: Mikrotikls SIA, Unijas iela 2, Riga, Lettonia, LV1039.
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is)*
 *Ef þú þarft hjálp við stillingar, vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-12-32.badge-111.png)
+![](./img/qr/is.badge.png)
 
 Þetta tæki tekur inntak 24 V DC, 1.2 rafmagns millistykki sem er tengt við PoE, sem er í upprunalegum umbúðum þessa tækis. Þegar þú notar PoE inndælingartæki og annan aflgjafa er sviðið 12-57 V (jafnstraumur).
 
@@ -692,7 +692,7 @@ Denne "SXTR kit" hurtigveiledningsserien dekker modellene: SXTR&EP06-A (SXT LTE6
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)*
 *Hvis du trenger hjelp med konfigurering, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-13-45.badge-111.png)
+![](./img/qr/no.badge.png)
 
 Denne enheten aksepterer inngang på 24 V DC, 1.2 En strømadapter koblet til PoE, som følger med originalemballasjen til denne enheten. Når du bruker en PoE-injektor og en annen strømkilde, er rekkevidden 12-57 V (likestrøm).
 
@@ -739,7 +739,7 @@ Galutiniai vartotojai privalo laikytis vietos įstatymų, įskaitant veikimą te
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)*
 *Jei jums reikia pagalbos dėl konfigūracijos, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-15-30.badge-110.png)
+![](./img/qr/lt.badge.png)
 
 Šis prietaisas priima 24 V DC, 1.2 maitinimo adapterį, prijungtą prie „PoE“, pateiktą originalioje šio prietaiso pakuotėje. Naudojant „PoE“ purkštuvą ir kitą energijos šaltinį, diapazonas yra 12–57 V (nuolatinė srovė).
 
@@ -786,7 +786,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 *Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv)*
 *Ja jums ir nepieciešama palīdzība ierīces uzstādīšanā, lūdzu, konsultējieties ar konsultantiem [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-18-11.badge-111.png)
+![](./img/qr/lv.badge.png)
 
 Šī ierīce darbojas ar 24 V DC, 1.2 barošanas adapteri, kas tiek pievienots PoE inžektoram, atrodas šīs ierīces oriģinālajā iepakojumā. Izmantojot PoE inžektoru ar citu enerģijas avotu, ierīce darbojas līdzstrāvas diapazonā 12-57 V.
 
@@ -833,7 +833,7 @@ Din il-Gwida Quick tkopri l-mudell: SXTR&EP06-A (SXT LTE6 kit-US)
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)*
 *Jekk għandek bżonn għajnuna fil-konfigurazzjoni, jekk jogħġbok tfittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-20-59.badge-111.png)
+![](./img/qr/mt.badge.png)
 
 Dan l-apparat jaċċetta input ta ’24 V DC, 1.2 A adapter tal-enerġija konness mal-PoE, li huwa pprovdut fl-imballaġġ oriġinali ta’ dan l-apparat. Meta tuża injettur PoE u sors ta 'enerġija differenti, il-firxa hija 12-57 V (kurrent dirett).
 
@@ -880,7 +880,7 @@ Deze "SXTR kit" serie snelgidsen behandelt modellen: SXTR&EP06-A (SXT LTE6 kit-U
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl)*
 *Als u hulp nodig heeft bij het configureren, zoek dan een adviseur [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-22-25.badge-111.png)
+![](./img/qr/nl.badge.png)
 
 Dit apparaat accepteert invoer van 24 V DC, 1.2 A voedingsadapter aangesloten op PoE, die wordt geleverd in de originele verpakking van dit apparaat. Bij gebruik van een PoE-injector en een andere stroombron is het bereik 12-57 V (gelijkstroom).
 
@@ -927,7 +927,7 @@ Niniejszy Krótki przewodnik obejmuje model: SXTR&EP06-A (SXT LTE6 kit-US)
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)*
 *Jeśli potrzebujesz pomocy w konfiguracji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-39-6.badge-111.png)
+![](./img/qr/pl.badge.png)
 
 To urządzenie akceptuje wejście zasilacza 24 V DC, 1.2 A podłączonego do PoE, który jest dostarczany w oryginalnym opakowaniu tego urządzenia. W przypadku stosowania wtryskiwacza PoE i innego źródła zasilania zakres wynosi 12–57 V (prąd stały).
 
@@ -974,7 +974,7 @@ Este Guia Rápido abrange o modelo: SXTR&EP06-A (SXT LTE6 kit-US)
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)*
 *Se precisar de ajuda com a configuração, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-40-42.badge-111.png)
+![](./img/qr/pt.badge.png)
 
 Este dispositivo aceita entrada de 24 V DC,1.2 A adaptador de energia conectado ao PoE, que é fornecido na embalagem original deste dispositivo. Ao usar um injetor PoE e uma fonte de energia diferente, a faixa é de 12 a 57 V (corrente contínua).
 
@@ -1021,7 +1021,7 @@ Acest Ghid rapid acoperă modelul: SXTR&EP06-A (SXT LTE6 kit-US)
 *Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro)*
 *Dacă aveți nevoie de ajutor pentru configurare, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-42-33.badge-109.png)
+![](./img/qr/ro.badge.png)
 
 Acest dispozitiv acceptă introducerea de 24 V DC, 1.2 Un adaptor de alimentare conectat la PoE, care este prevăzut în ambalajul original al acestui dispozitiv. Când utilizați un injector PoE și o altă sursă de alimentare, domeniul este de 12-57 V (curent continuu).
 
@@ -1068,7 +1068,7 @@ Táto Stručná príručka sa týka modelu: SXTR&EP06-A (SXT LTE6 kit-US)
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk)*
 *Ak potrebujete pomoc s konfiguráciou, obráťte sa na konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-44-55.badge-111.png)
+![](./img/qr/sk.badge.png)
 
 Toto zariadenie prijíma vstup 24 V DC, 1.2 A napájacieho adaptéra pripojeného k PoE, ktorý sa dodáva v pôvodnom balení tohto zariadenia. Pri použití injektora PoE a iného zdroja energie je dosah 12-57 V (jednosmerný prúd).
 
@@ -1115,7 +1115,7 @@ Ta hitri vodnik zajema model: SXTR&EP06-A (SXT LTE6 kit-US)
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)*
 *Če potrebujete pomoč pri konfiguraciji, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-46-47.badge-111.png)
+![](./img/qr/sl.badge.png)
 
 Ta naprava sprejema vhod 24 V DC, 1.2 A napajalnika, priključen na PoE, ki je na voljo v originalni embalaži te naprave. Pri uporabi PoE injektorja in drugega vira napajanja je območje 12-57 V (enosmerni tok).
 
@@ -1162,7 +1162,7 @@ Den här "SXTR kit" snabbguideserien täcker modellerna: SXTR&EP06-A (SXT LTE6 k
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)*
 *Om du behöver hjälp med konfiguration, sök en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-47-44.badge-111.png)
+![](./img/qr/sv.badge.png)
 
 Denna enhet accepterar ingång på 24 V DC, 1.2 En strömadapter ansluten till PoE, som finns i originalförpackningen på denna enhet. När du använder en PoE-injektor och en annan strömkälla är intervallet 12-57 V (likström).
 
@@ -1209,7 +1209,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)*
 *如果您需要配置方面的帮助，请咨询顾问 [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-49-44.badge-112.png)
+![](./img/qr/prc.badge.png)
 
 该设备接受连接到PoE的24 V DC，1.2 A电源适配器的输入，该适配器在该设备的原始包装中提供。当使用 PoE注入器和其他电源时，范围是12-57 V（直流电）。
 
@@ -1256,7 +1256,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)*
 *Если вам нужна помощь с настройкой, пожалуйста, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-51-14.badge-110.png)
+![](./img/qr/ru.badge.png)
 
 Это устройство принимает вход 24 В постоянного тока, адаптер питания 1.2 А, подключенный к PoE, который входит в оригинальную упаковку этого устройства. При использовании инжектора PoE и другого источника питания диапазон составляет 12-57 В (постоянный ток).
 
@@ -1290,7 +1290,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 
 Информация о дате изготовления устройства указана в конце серийного номера на его наклейке через дробь. Первая цифра означает номер года (последняя цифра года), две последующие означают номер недели.
 
-![](./img/image2020-1-24_7-55-5.badge-114.png)
+![](./img/eac-mark.badge.png)
 
 Во избежание загрязнения окружающей среды необходимо отделить устройство от бытовых отходов и утилизировать его безопасным способом, например в специально отведенных местах. Ознакомьтесь с процедурами надлежащей транспортировки оборудования к специальным местам утилизации в вашем регионе.
 
@@ -1315,7 +1315,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *Посібник з налаштування програмного забезпечення вашою мовою з додатковою інформацією можна знайти за посиланням [https://mt.lv/help-ua](https://mt.lv/help-ua)*
 *Якщо вам потрібна допомога з налаштуванням, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/ukraina.badge-10.png)
+![](./img/qr/ua.badge.png)
 
 Цей пристрій приймає вхід 24 В постійного струму, 1.2 А адаптер живлення, підключений до PoE, який передбачений в оригінальній упаковці цього пристрою. При використанні інжектора PoE та іншого джерела живлення діапазон становить 12-57 В (постійний струм).
 
@@ -1357,7 +1357,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 | --- | --- |
 | SXTR&EP06-A | XMR201807EP06A |
 
-![](./img/fcc_logo_ez.badge-99.jpg)
+![](./img/fcc-logo-ez.badge.jpg)
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 

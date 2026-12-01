@@ -2,7 +2,7 @@
 
 > It is the end users responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements. All...
 
-![](./img/mt_logo_arrow_v2-02-69.png)
+![](./img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -20,7 +20,7 @@ This "hAP ac³" series Quick Guide covers models: RBD53iG-5HacD2HnD (hAP ac³).
 *Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
 *If you need help with configuration, please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-1-31_12-4-32.badge-77.png)
+![](./img/qr/en.badge.png)
 
 This Device accepts the input of a 24V DC power adapter. This Device can be powered using DC Jack or PoE injector (Provided in the packaging).
 
@@ -75,7 +75,7 @@ Manufacturer: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [https://mt.lv/help-bg](https://mt.lv/help-bg)*
 *Ако имате нужда от помощ при конфигуриране, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-15-57.badge-76.png)
+![](./img/qr/bg.badge.png)
 
 Това устройство приема вход на 24V DC адаптер за захранване, който се предлага в оригиналната опаковка на това устройство. Това устройство може да се захранва чрез DC жак или с помощта на PoE инжектор (PoE, предоставен в пакета).
 
@@ -130,7 +130,7 @@ Tato rychlá příručka „hAP ac³“ zahrnuje modely: RBD53iG-5HacD2HnD (hAP 
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)*
 *Pokud potřebujete pomoc s konfigurací, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-16-42.badge-76.png)
+![](./img/qr/cs.badge.png)
 
 Toto zařízení přijímá vstup 24 V DC napájecího adaptéru, který je součástí originálního balení tohoto zařízení. Toto zařízení může být napájeno prostřednictvím stejnosměrného konektoru nebo pomocí injektoru PoE (PoE v balení).
 
@@ -185,7 +185,7 @@ Dette dokument dækker modellen: RBD53iG-5HacD2HnD (hAP ac³).
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)*
 *Hvis du har brug for hjælp til konfiguration, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-13-55.badge-76.png)
+![](./img/qr/da.badge.png)
 
 Denne enhed accepterer input fra 24V DC-strømadapter, der leveres i denne enheds originale emballage. Denne enhed kan drives via DC-stik eller ved hjælp af PoE-injektor (PoE med i pakken).
 
@@ -240,7 +240,7 @@ Diese Kurzanleitung behandelt das Modell: RBD53iG-5HacD2HnD (hAP ac³).
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de)*
 *Wenn Sie Hilfe bei der Konfiguration benötigen, wenden Sie sich an einen Berater unter [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-20-45.badge-76.png)
+![](./img/qr/de.badge.png)
 
 Dieses Gerät akzeptiert den Eingang eines 24-V-Gleichstromadapters, das in der Originalverpackung dieses Geräts enthalten ist. Dieses Gerät kann über eine DC-Buchse oder einen PoE-Injektor mit Strom versorgt werden (PoE im Lieferumfang enthalten).
 
@@ -295,7 +295,7 @@ Hersteller: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)*
 *Εάν χρειάζεστε βοήθεια σχετικά με τη διαμόρφωση, αναζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-25-41.badge-76.png)
+![](./img/qr/el.badge.png)
 
 Αυτή η συσκευή δέχεται είσοδο τροφοδοτικού DC 24V, ο οποίος παρέχεται στην αρχική συσκευασία αυτής της συσκευής. Αυτή η συσκευή μπορεί να τροφοδοτηθεί μέσω βύσματος DC ή με χρήση μπεκ PoE (PoE στο πακέτο).
 
@@ -350,7 +350,7 @@ Esta guía rápida cubre el modelo: RBD53iG-5HacD2HnD (hAP ac³).
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)*
 *Si necesita ayuda con la configuración, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-27-25.badge-77.png)
+![](./img/qr/es.badge.png)
 
 Este dispositivo acepta la entrada del adaptador de alimentación de 24 V CC, que se proporciona en el embalaje original de este dispositivo. Este dispositivo se puede alimentar a través de un conector de CC o usando un inyector PoE (PoE proporcionado en el paquete).
 
@@ -424,7 +424,7 @@ See "hAP ac³" seeria lühijuhend hõlmab mudeleid: RBD53iG-5HacD2HnD (hAP ac³)
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)*
 *Kui vajate konfigureerimisel abi, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-31-19.badge-76.png)
+![](./img/qr/et.badge.png)
 
 See seade aktsepteerib 24 V alalisvoolu adapteri sisendit, mis on esitatud selle seadme originaalpakendis. Selle seadme toiteks saab alalisvoolu pistikupesa või PoE-injektorit (PoE pakendis).
 
@@ -479,7 +479,7 @@ Tämä "hAP ac³" sarjan pikaopas kattaa mallit: RBD53iG-5HacD2HnD (hAP ac³).
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)*
 *Jos tarvitset ohjeita konfiguroinnissa, kysy neuvoa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-33-3.badge-76.png)
+![](./img/qr/fi.badge.png)
 
 Tämä laite hyväksyy 24 V DC -virtasovittimen tulon, joka toimitetaan laitteen alkuperäispakkauksessa. Laite voidaan saada virtalähteeksi DC-liittimellä tai PoE-injektorilla (PoE-pakkaus mukana).
 
@@ -534,7 +534,7 @@ Ce document couvre le modèle: RBD53iG-5HacD2HnD (hAP ac³).
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)*
 *Si vous avez besoin d'aide pour la configuration, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-35-53.badge-76.png)
+![](./img/qr/fr.badge.png)
 
 Cet appareil accepte l'entrée d'un adaptateur d'alimentation 24 V CC, qui est fourni dans l'emballage d'origine de cet appareil. Cet appareil peut être alimenté via une prise DC ou en utilisant un injecteur PoE (PoE fourni dans le package).
 
@@ -589,7 +589,7 @@ Ovaj kratki vodič serije "hAP ac³" obuhvaća modele: RBD53iG-5HacD2HnD (hAP ac
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)*
 *Ako vam je potrebna pomoć u vezi s konfiguracijom, potražite konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-37-28.badge-76.png)
+![](./img/qr/hr.badge.png)
 
 Ovaj uređaj prihvaća ulaz 24-strujnog mrežnog adaptera, koji je isporučen u originalnom pakiranju ovog uređaja. Ovaj uređaj se može napajati preko DC priključka ili pomoću PoE injektora (PoE u paketu).
 
@@ -644,7 +644,7 @@ Ez a "hAP ac³" sorozat Gyors útmutató modellek: RBD53iG-5HacD2HnD (hAP ac³).
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)*
 *Ha segítségre van szüksége a konfigurálás során, kérjen tanácsadót a [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-0-20.badge-76.png)
+![](./img/qr/hu.badge.png)
 
 Ez az eszköz elfogadja a 24 V-os egyenáramú adapter bemeneti adatait, amely a készülék eredeti csomagolásában található. Ez az eszköz tápellátást kaphat DC aljzaton keresztül vagy PoE injektorral (PoE-t tartalmaz a csomagban).
 
@@ -699,7 +699,7 @@ Panduan Cepat seri "hAP ac³" ini mencakup model: RBD53iG-5HacD2HnD (hAP ac³).
 *Panduan konfigurasi untuk software dalam bahasa Anda dan informasi tambahan dapat ditemukan di [https://mt.lv/help](https://mt.lv/help)*
 *Jika Anda memerlukan bantuan dalam konfigurasi, silakan mencari konsultan [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/id.badge-11.png)
+![](./img/qr/id.badge.png)
 
 Perangkat ini menerima input adaptor daya 24V DC. Perangkat ini dapat diberi daya menggunakan Jack DC atau injektor PoE (Disediakan dalam kemasan).
 
@@ -754,7 +754,7 @@ Questa guida rapida copre il modello: RBD53iG-5HacD2HnD (hAP ac³).
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)*
 *Se hai bisogno di aiuto con la configurazione, cerca un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-11-13.badge-76.png)
+![](./img/qr/it.badge.png)
 
 Questo dispositivo accetta l'ingresso dell'alimentatore 24 V CC, fornito nella confezione originale di questo dispositivo. Questo dispositivo può essere alimentato tramite jack DC o utilizzando l'iniettore PoE (PoE fornito nella confezione).
 
@@ -809,7 +809,7 @@ Produttore: Mikrotikls SIA, Unijas iela 2, Riga, Lettonia, LV1039.
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is)*
 *Ef þú þarft hjálp við stillingar, vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-12-32.badge-76.png)
+![](./img/qr/is.badge.png)
 
 Þetta tæki tekur við inngangi 24V DC rafmagns millistykki sem er að finna í upprunalegum umbúðum þessa tækis. Hægt er að knýja þetta tæki um DC-tengi eða nota PoE inndælingartæki (PoE í pakka).
 
@@ -864,7 +864,7 @@ Denne hurtigveiledningen dekker modellen: RBD53iG-5HacD2HnD (hAP ac³).
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)*
 *Hvis du trenger hjelp med konfigurering, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-13-45.badge-76.png)
+![](./img/qr/no.badge.png)
 
 Denne enheten godtar inngangen til 24V DC-strømadapter, som følger med originalemballasjen til denne enheten. Denne enheten kan drives via DC-jack eller ved å bruke PoE-injektor (PoE med i pakken).
 
@@ -919,7 +919,7 @@ Galutiniai vartotojai privalo laikytis vietos įstatymų, įskaitant veikimą te
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)*
 *Jei jums reikia pagalbos dėl konfigūravimo, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-15-30.badge-75.png)
+![](./img/qr/lt.badge.png)
 
 Šis įrenginys priima 24 V nuolatinės srovės maitinimo adapterį, pateiktą originalioje šio prietaiso pakuotėje. Šis prietaisas gali būti maitinamas iš nuolatinės srovės lizdo arba naudojant PoE injektorių (pakuotėje yra „PoE“).
 
@@ -974,7 +974,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 *Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv)*
 *Ja, jums nepieciešama palīdzība ar ierīces konfigurēšanu, lūdzu, konsultējieties ar konsultantiem, kontaktinformācija atrodama vietnē [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-18-11.badge-76.png)
+![](./img/qr/lv.badge.png)
 
 Šī ierīce pieņem 24 V līdzstrāvas barošanas adaptera ievadi, kas ir norādīts šīs ierīces oriģinālajā iepakojumā. Šo ierīci var darbināt, izmantojot līdzstrāvas ligzdu vai izmantojot PoE inžektoru (komplektācijā iekļauts PoE).
 
@@ -1029,7 +1029,7 @@ Din is-serje "hAP ac³" tkopri mudelli: RBD53iG-5HacD2HnD (hAP ac³).
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)*
 *Jekk għandek bżonn għajnuna fil-konfigurazzjoni, jekk jogħġbok tfittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-20-59.badge-76.png)
+![](./img/qr/mt.badge.png)
 
 Dan l-Apparat jaċċetta input ta ’24V DC adapter power, li huwa pprovdut fl-imballaġġ oriġinali ta’ dan l-apparat. Dan l-Apparat jista ’jitħaddem permezz ta’ jack DC jew bl-użu ta ’injettur PoE (PoE provdut fil-pakkett).
 
@@ -1084,7 +1084,7 @@ Deze beknopte handleiding behandelt het model: RBD53iG-5HacD2HnD (hAP ac³).
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl)*
 *Als je hulp nodig hebt bij het configureren, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-22-25.badge-76.png)
+![](./img/qr/nl.badge.png)
 
 Dit apparaat accepteert invoer van een 24V DC-voedingsadapter, die wordt geleverd in de originele verpakking van dit apparaat. Dit apparaat kan worden gevoed via een DC-aansluiting of met behulp van een PoE-injector (PoE in het pakket).
 
@@ -1139,7 +1139,7 @@ Niniejsza skrócona instrukcja „hAP ac³” obejmuje modele: RBD53iG-5HacD2HnD
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)*
 *Jeśli potrzebujesz pomocy w konfiguracji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-39-6.badge-76.png)
+![](./img/qr/pl.badge.png)
 
 To urządzenie akceptuje wejście zasilacza 24 V DC, który jest dostarczany w oryginalnym opakowaniu tego urządzenia. To urządzenie może być zasilane przez gniazdo prądu stałego lub za pomocą iniektora PoE (PoE dostarczone w pakiecie).
 
@@ -1194,7 +1194,7 @@ Este guia rápido da série "hAP ac³" abrange os modelos: RBD53iG-5HacD2HnD (hA
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)*
 *Se precisar de ajuda com a configuração, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-40-42.badge-76.png)
+![](./img/qr/pt.badge.png)
 
 Este dispositivo aceita a entrada do adaptador de energia de 24 Vcc, fornecido na embalagem original deste dispositivo. Este dispositivo pode ser alimentado via conector DC ou usando um injetor PoE (PoE fornecido no pacote).
 
@@ -1249,7 +1249,7 @@ Acest Ghid rapid seria „hAP ac³” acoperă modele: RBD53iG-5HacD2HnD (hAP ac
 *Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro)*
 *Dacă aveți nevoie de ajutor pentru configurare, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-42-33.badge-75.png)
+![](./img/qr/ro.badge.png)
 
 Acest dispozitiv acceptă introducerea adaptorului de curent continuu de 24V DC, care este prevăzut în ambalajul original al acestui dispozitiv. Acest dispozitiv poate fi alimentat prin mufă DC sau cu ajutorul unui injector PoE (PoE furnizat în pachet).
 
@@ -1304,7 +1304,7 @@ Táto príručka „hAP ac³“ obsahuje modely: RBD53iG-5HacD2HnD (hAP ac³).
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk)*
 *Ak potrebujete pomoc s konfiguráciou, vyhľadajte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-44-55.badge-76.png)
+![](./img/qr/sk.badge.png)
 
 Toto zariadenie prijíma vstup 24V DC napájacieho adaptéra, ktorý je súčasťou originálneho balenia tohto zariadenia. Toto zariadenie môže byť napájané prostredníctvom DC konektora alebo pomocou PoE injektora (PoE uvedené v balení).
 
@@ -1359,7 +1359,7 @@ Ta hitri vodnik serije "hAP ac³" zajema modele: RBD53iG-5HacD2HnD (hAP ac³).
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)*
 *Če potrebujete pomoč pri konfiguraciji, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-46-47.badge-76.png)
+![](./img/qr/sl.badge.png)
 
 Ta naprava sprejme vhod 24V napajalnika, ki je na voljo v originalni embalaži te naprave. To napravo lahko napajate z DC priključkom ali z uporabo injektorja PoE (paketu tudi PoE).
 
@@ -1414,7 +1414,7 @@ Detta dokument täcker modellen: RBD53iG-5HacD2HnD (hAP ac³).
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)*
 *Om du behöver hjälp med konfiguration, vänligen kontakta en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-47-44.badge-76.png)
+![](./img/qr/sv.badge.png)
 
 Denna enhet accepterar ingång från 24V DC-nätadapter, som finns i originalförpackningen på denna enhet. Den här enheten kan drivas via DC-uttaget eller med en PoE-injektor (PoE med i paketet).
 
@@ -1469,7 +1469,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)*
 *如果您需要配置方面的帮助，请寻求顾问 [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-49-44.badge-76.png)
+![](./img/qr/prc.badge.png)
 
 本设备接受本设备原始包装中提供的24V DC电源适配器的输入。该设备可以通过DC插孔或使用PoE注入器供电（包装中提供PoE）。
 
@@ -1525,7 +1525,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)*
 *Если вам нужна помощь с настройкой, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-51-14.badge-75.png)
+![](./img/qr/ru.badge.png)
 
 Данное устройство допускает ввод адаптера питания 24 В постоянного тока, который входит в оригинальную упаковку данного устройства. Это устройство может получать питание через разъем постоянного тока или через инжектор PoE (в комплект поставки входит PoE).
 
@@ -1571,7 +1571,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 
 Изготовитель: SIA Mikrotikls, Aizkraukles iela 23, Riga, LV-1006, Латвия, support@mikrotik.com. Сделано в Китае, Латвии или Литве
 
-![](./img/image2020-1-24_7-55-5.badge-76.png)
+![](./img/eac-mark.badge.png)
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
 ## UA - Українська. Короткий посібник
@@ -1589,7 +1589,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *Посібник з налаштування програмного забезпечення на вашій мові з додатковою інформацією можна знайти за посиланням [https://mt.lv/help-ua](https://mt.lv/help-ua)*
 *Якщо вам потрібна допомога з налаштуванням, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/image-2022-12-9_12-48-16.badge-29.png)
+![](./img/qr/ua.badge.png)
 
 Цей пристрій приймає вхід 24В адаптера живлення постійного струму, який надається в оригінальній упаковці цього пристрою. Цей пристрій можна живити через роз'єм постійного струму або за допомогою інжектора PoE (у пакеті PoE).
 
@@ -1638,7 +1638,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 | RBD53iG-5HacD2HnD-US | TV7D53I-5ACD2ND |
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
-![](./img/fcc_logo_ez.badge-68.jpg)
+![](./img/fcc-logo-ez.badge.jpg)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one or more of the following measures:
 
@@ -1674,7 +1674,7 @@ Les dispositifs fonctionnant dans la bande de 5 150 à 5 250 MHz sont réservés
 
 ## UKCA
 
-![](./img/ukca_black_fill.badge-3.png)
+![](./img/ukca-mark.badge.png)
 
 ## CE Declaration of Conformity
 
@@ -1729,7 +1729,7 @@ This MikroTik device meets Maximum WLAN transmit power limits per ETSI regulatio
 
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.
 
-![](./img/picto-18.png)
+![](./img/picto.png)
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:
 

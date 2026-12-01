@@ -142,6 +142,20 @@ RouterOS includes many configuration options in addition to what is described in
 
 The device is equipped with an RJ45 serial console port, set by default to 115200 bit/s, 8 data bits, 1 stop bit, no parity.
 
+The device comes with a selection of [Containerized apps](../../docs/containers/apps/) pre-installed on the internal drive, allowing them to be run out of the box in fully offline setups.
+
+To use these apps, they must first be enabled. We suggest referring to the [Apps documentation](../../docs/containers/apps/).
+
+## Pre-installed apps
+
+| Name | Description |
+| --- | --- |
+| **Snipe-IT** | An IT asset management system used to track hardware, software, licenses, and assigned equipment. |
+| **RustFS** | An S3-compatible object storage system for storing and managing files and data. |
+| **Uptime Kuma** | A monitoring tool used to check the availability and uptime of websites, servers, and services. |
+| **Filegator** | A web-based file manager for uploading, downloading, organizing, and sharing files. |
+| **Gitea** | A lightweight Git service for hosting repositories and managing source code and version control. |
+
 ## Powering
 
 The unit is equipped with two hot-swap IEC type AC power supplies, 550 W, which accept 100-240 V ⏦ (~50/60 Hz, 7 A max).

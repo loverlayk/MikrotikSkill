@@ -75,7 +75,8 @@ LTE and router-specific LTE settings. The menu is available starting from Router
 | **firmware-path** (*string*) | Firmware path in host OS. [Modem gobi firmware](lte-5g.md#modem-fotadfota-downloads) |
 | **external-antenna** (*auto \| both \| div \| main \| none*; Default: **auto**) | This setting is only available for "Chateau" routers, except for Chateau 5G versions. auto - measures the signal levels on both internal and external antennas and selects the antennas with the best signal (RSRP).both - both antennas are set to externaldiv - diversity antenna set to externalmain - main antenna set to externalnone - no external antenna selected (using internal antennas)  |
 | **external-antenna-selected** () | This setting is only available for "Chateau" routers, except for Chateau 5G versions. Shows the currently selected antenna if "**external-antenna**" is set to "auto" |
-| **sim-slot** () | This setting is available for routers that have switchable SIM slots (LtAP, SXT). Selection options differ between products. |
+| **sim-slot** () | This setting is available for routers that have switchable SIM slots (LtAP, LtAP mini, SXT). Selection options differ between products. Not available on devices with hard-wired SIM slots, such as LtAP-5HaxT2HaxD&EG120K-EA - use **sim-link** on those devices. |
+| **sim-link** (*esim-disconnected \| esim-to-expansion \| esim-to-onboard*; Default: **esim-disconnected**) | Only available on devices where the onboard eSIM chip can be connected to more than one slot, for example, LtAP-5HaxT2HaxD&EG120K-EA. Selects the slot the onboard eSIM is connected to. esim-disconnected - eSIM is not connected to any slot.esim-to-onboard - eSIM is connected to the onboard modem.esim-to-expansion - eSIM is connected to a modem installed in the expansion (miniPCIe) slot. |
 | **esim-channel** (*auto \| at;* Default: *auto*)  | Control channel to use for esim management |
 | **link-recovery-timer** (*integer* Default: *120* Range: *120..4294967295*)  | Time in seconds after which the lte interface will be reconfigured if it does not get to (R)running state |
 
@@ -103,8 +104,18 @@ Other requirements:
 - Connectivity to eSIM SIM profile provider SM-DP+ provisioning server during provisioning and deletion of SIM profiles on the eSIM chip (for connectivity, you can use another eSIM profile or another WAN interface).
 - eSIM can be provisioned only if the active slot is eSIM.
 - Some devices have multiple SIM slots, and to use an eSIM, you need to switch the slot using the command "/interface/lte/settings/set sim-slot=esim".
+- Some devices have hard-wired SIM card slots, but the onboard eSIM chip can be connected to different slots, for example, LtAP-5HaxT2HaxD&EG120K-EA. On these devices there is no **sim-slot** selection, use the **sim-link** setting instead.
 
 The command `/interface/lte/esim/esim-id [find /interface/lte]` can be used to check whether the modem supports SIM low access commands and eSIM presence.
+
+On the LtAP-5HaxT2HaxD&EG120K-EA the onboard eSIM chip can be connected either to the soldered EG120K-EA modem or to a modem installed in the miniPCIe expansion slot. Select the connection with **sim-link**:
+
+```ros
+/interface/lte/settings/set sim-link=esim-to-onboard
+/interface/lte/settings/set sim-link=esim-to-expansion
+```
+
+Use **sim-link** `esim-disconnected` to connect the eSIM to neither slot.
 
 If a 3rd party modem with embedded eSIM chip is used, please consult the modem manual regarding AT commands needed to select the eSIM slot (AT!UIMS; AT+QUIMSLOT etc).
 

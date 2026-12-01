@@ -32,6 +32,7 @@ Type of the probe (default value: **"simple"**) :
 <ArgTableRow arg="startup-delay" typ="time" unset="1">Time to wait until starting the Netwatch probe after system startup. (default value: **5m**)</ArgTableRow>
 <ArgTableRow arg="ignore-initial-up" typ="bool" unset="1">Specifies if "Up" script should be run if the probe state change goes from Unknown to "Up", used to help against false positives after enabling the probe, or after a reboot. "no" means that the change from "Unknown" to "Up" will not be ignored. (default value: **no**)</ArgTableRow>
 <ArgTableRow arg="ignore-initial-down" typ="bool" unset="1">Specifies if "Down" script should be run if the probe state change goes from Unknown to "Down". "no" means that the change from "Unknown" to "Down" will not be ignored. (default value: **no**)  **Warning**: Should be used with care, as the first "Down" status won't be executed, and Down script will only be run if the probe goes from "Up" to "Down" state.</ArgTableRow>
+<ArgTableRow arg="thr-fail-count" typ="num" unset="1"></ArgTableRow>
 <ArgTableRow arg="up-script" typ="alt { script: string
  }" unset="1">Script to execute on the event of probe state change from "Down" to "Up".</ArgTableRow>
 <ArgTableRow arg="down-script" typ="alt { script: string

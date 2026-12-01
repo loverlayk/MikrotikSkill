@@ -2,7 +2,7 @@
 
 > It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements....
 
-![](./img/mt_logo_arrow_v2-02-16.png)
+![](./img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -22,7 +22,7 @@ This "mANTBox 52 15s" series Quick Guide covers models:RBD22UGS-5HPacD2HnD-15S (
 *If you need help with configuration, please seek a consultant [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 *Depending on the antenna used, you must set its gain and set the installation setting to 'Outdoor'. This is to ensure that EIRP meets the limit set by the local authorities. This is done in the Quickset, CPE menu.*
 
-![](./img/image2020-1-31_12-4-32.badge-97.png)
+![](./img/qr/en.badge.png)
 
 **First steps:**
 
@@ -71,7 +71,7 @@ Manufacturer: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [[https://mt.lv/help-bg](https://mt.lv/help-bg)](https://mt.lv/help-bg)*
 *Ако имате нужда от помощ при конфигуриране, моля, потърсете консултант [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-15-57.badge-92.png)
+![](./img/qr/bg.badge.png)
 
 В зависимост от използваната антена, трябва да настроите нейното усилване и да зададете настройката за инсталиране на 'Outdoor'. Това е, за да се гарантира, че EIRP отговаря на ограничението, определено от местните власти. Това се прави в менюто Quickset, CPE.
 
@@ -122,7 +122,7 @@ Tato rychlá příručka „mANTBox 52 15s“ zahrnuje modely:RBD22UGS-5HPacD2Hn
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [[https://mt.lv/help-cs](https://mt.lv/help-cs)](https://mt.lv/help-cs)*
 *Pokud potřebujete pomoc s konfigurací, vyhledejte konzultanta [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-16-42.badge-92.png)
+![](./img/qr/cs.badge.png)
 
 V závislosti na použité anténě musíte nastavit její zisk a nastavit instalační nastavení na „Outdoor“. To má zajistit, že EIRP splňuje limit stanovený místními úřady. To se provádí v nabídce Quickset, CPE.
 
@@ -173,7 +173,7 @@ Denne "mANTBox 52 15s" serie hurtigvejledning dækker modellen: RBD22UGS-5HPacD2
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [[https://mt.lv/help-da](https://mt.lv/help-da)](https://mt.lv/help-da)*
 *Hvis du har brug for hjælp til konfiguration, bedes du kontakte en konsulent [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-13-55.badge-92.png)
+![](./img/qr/da.badge.png)
 
 Afhængigt af den anvendte antenne skal du indstille dens forstærkning og indstille installationsindstillingen til 'Outdoor'. Dette er for at sikre, at EIRP overholder grænsen fastsat af de lokale myndigheder. Dette gøres i Quickset, CPE-menuen.
 
@@ -224,7 +224,7 @@ Diese "mANTBox 52 15s"-Serie Kurzanleitung behandelt das Modell: RBD22UGS-5HPacD
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [[https://mt.lv/help-de](https://mt.lv/help-de)](https://mt.lv/help-de)*
 *Wenn Sie Hilfe bei der Konfiguration benötigen, wenden Sie sich an einen Berater unter [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-20-45.badge-92.png)
+![](./img/qr/de.badge.png)
 
 Je nach verwendeter Antenne müssen Sie deren Verstärkung einstellen und die Installationseinstellung auf „Outdoor“ stellen. Dadurch soll sichergestellt werden, dass die EIRP den von den lokalen Behörden festgelegten Grenzwert einhält. Dies geschieht im Quickset, CPE-Menü.
 
@@ -275,7 +275,7 @@ Hersteller: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [[https://mt.lv/help-el](https://mt.lv/help-el)](https://mt.lv/help-el)*
 *Εάν χρειάζεστε βοήθεια με τη διαμόρφωση, ζητήστε έναν σύμβουλο [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-25-41.badge-92.png)
+![](./img/qr/el.badge.png)
 
 Ανάλογα με την κεραία που χρησιμοποιείται, πρέπει να ρυθμίσετε το κέρδος της και να ορίσετε τη ρύθμιση εγκατάστασης σε «Outdoor». Αυτό γίνεται για να διασφαλιστεί ότι το EIRP πληροί το όριο που έχουν θέσει οι τοπικές αρχές. Αυτό γίνεται στο μενού Quickset, CPE.
 
@@ -326,7 +326,7 @@ Esta serie de guías rápidas "mANTBox 52 15s" cubre el modelo: RBD22UGS-5HPacD2
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en [[https://mt.lv/help-es](https://mt.lv/help-es)](https://mt.lv/help-es)*
 *Si necesita ayuda con la configuración, busque un consultor [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-27-25.badge-94.png)
+![](./img/qr/es.badge.png)
 
 Dependiendo de la antena utilizada, debe configurar su ganancia y establecer la configuración de instalación en 'Outdoor'. Esto es para garantizar que EIRP cumpla con el límite establecido por las autoridades locales. Esto se hace en el menú Quickset, CPE.
 
@@ -396,7 +396,7 @@ See "mANTBox 52 15s" seeria lühijuhend hõlmab mudeleid: RBD22UGS-5HPacD2HnD-15
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [[https://mt.lv/help-et](https://mt.lv/help-et)](https://mt.lv/help-et)*
 *Kui vajate konfigureerimisel abi, pöörduge konsultandi poole [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-31-19.badge-92.png)
+![](./img/qr/et.badge.png)
 
 Olenevalt kasutatavast antennist peate määrama selle võimenduse ja seadma paigaldussäteteks 'Outdoor'. Selle eesmärk on tagada, et EIRP järgiks kohalike võimude kehtestatud piirmäära. Seda tehakse menüüs Quickset, CPE.
 
@@ -447,7 +447,7 @@ Tämä "mANTBox 52 15s" -sarjan pikaopas kattaa mallit: RBD22UGS-5HPacD2HnD-15S 
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [[https://mt.lv/help-fi](https://mt.lv/help-fi)](https://mt.lv/help-fi)*
 *Jos tarvitset ohjeita konfiguroinnissa, ota yhteys konsulttiin [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-33-3.badge-92.png)
+![](./img/qr/fi.badge.png)
 
 Käytetystä antennista riippuen sinun on asetettava sen vahvistus ja asetettava asennusasetukseksi "Outdoor". Tällä varmistetaan, että EIRP täyttää paikallisten viranomaisten asettaman rajan. Tämä tehdään Quickset, CPE -valikossa.
 
@@ -498,7 +498,7 @@ Cette série de guides rapides "mANTBox 52 15s" couvre le modèle : RBD22UGS-5HP
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [[https://mt.lv/help-fr](https://mt.lv/help-fr)](https://mt.lv/help-fr)*
 *Si vous avez besoin d'aide pour la configuration, veuillez consulter un consultant [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-35-53.badge-92.png)
+![](./img/qr/fr.badge.png)
 
 En fonction de l'antenne utilisée, vous devez régler son gain et régler le paramètre d'installation sur 'Outdoor'. Il s'agit de s'assurer que l'EIRP respecte la limite fixée par les autorités locales. Cela se fait dans le menu Quickset, CPE.
 
@@ -549,7 +549,7 @@ Ovaj kratki vodič "mANTBox 52 15s" obuhvaća modele: RBD22UGS-5HPacD2HnD-15S (m
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [[https://mt.lv/help-hr](https://mt.lv/help-hr)](https://mt.lv/help-hr)*
 *Ako vam je potrebna pomoć u vezi s konfiguracijom, potražite konzultanta [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-4_17-37-28.badge-92.png)
+![](./img/qr/hr.badge.png)
 
 Ovisno o korištenoj anteni, morate postaviti njezino pojačanje i postaviti postavku instalacije na 'Outdoor'. Time se osigurava da EIRP zadovoljava ograničenje koje su postavile lokalne vlasti. To se radi u Quickset, CPE izborniku.
 
@@ -600,7 +600,7 @@ Ez a "mANTBox 52 15s" sorozat Gyors útmutató a következő modellekre terjed k
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [[https://mt.lv/help-hu](https://mt.lv/help-hu)](https://mt.lv/help-hu)*
 *Ha segítségre van szüksége a konfigurálás során, kérjen tanácsadót a [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-0-20.badge-92.png)
+![](./img/qr/hu.badge.png)
 
 A használt antennától függően be kell állítania az erősítést, és a telepítési beállítást "Outdoor"-re kell állítani. Ezzel biztosítható, hogy az EIRP megfeleljen a helyi hatóságok által meghatározott határértéknek. Ez a Quickset, CPE menüben történik.
 
@@ -651,7 +651,7 @@ Questa guida rapida della serie "mANTBox 52 15s" copre i modelli:* RBD22UGS-5HPa
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [[https://mt.lv/help-it](https://mt.lv/help-it)](https://mt.lv/help-it)*
 *Se hai bisogno di aiuto con la configurazione, cerca un consulente [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-11-13.badge-92.png)
+![](./img/qr/it.badge.png)
 
 A seconda dell'antenna utilizzata, è necessario impostarne il guadagno e impostare l'impostazione di installazione su '*Outdoor*'. Questo per garantire che l'EIRP soddisfi il limite fissato dalle autorità locali. Questo viene fatto nel menu *Quickset, CPE*.
 
@@ -702,7 +702,7 @@ Produttore: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettonia, LV1039.
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [[https://mt.lv/help-is](https://mt.lv/help-is)](https://mt.lv/help-is)*
 *Ef þú þarft hjálp við stillingar skaltu leita til ráðgjafa [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-12-32.badge-92.png)
+![](./img/qr/is.badge.png)
 
 Það fer eftir loftnetinu sem er notað, þú verður að stilla styrk þess og stilla uppsetningarstillinguna á '*Outdoor*'. Þetta er til að tryggja að EIRP standist þau mörk sem sveitarfélögin setja. Þetta er gert í *Quickset, CPE* valmyndinni.
 
@@ -753,7 +753,7 @@ Denne "mANTBox 52 15s" hurtigveiledningsserien dekker modellen: RBD22UGS-5HPacD2
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [[https://mt.lv/help-no](https://mt.lv/help-no)](https://mt.lv/help-no)*
 *Hvis du trenger hjelp med konfigurering, kan du søke en konsulent [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-13-45.badge-92.png)
+![](./img/qr/no.badge.png)
 
 Avhengig av antennen som brukes, må du stille inn forsterkningen og sette installasjonsinnstillingen til "*Outdoor*". Dette for å sikre at EIRP holder grensen fastsatt av lokale myndigheter. Dette gjøres i *Quickset, CPE*-menyen.
 
@@ -804,7 +804,7 @@ Galutiniai vartotojai privalo laikytis vietos įstatymų, įskaitant veikimą te
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [[https://mt.lv/help-lt](https://mt.lv/help-lt)](https://mt.lv/help-lt)*
 *Jei jums reikia pagalbos dėl konfigūravimo, kreipkitės į konsultantą [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-15-30.badge-91.png)
+![](./img/qr/lt.badge.png)
 
 Priklausomai nuo naudojamos antenos, turite nustatyti jos stiprinimą ir nustatyti diegimo nustatymą į „*Outdoor*“. Taip siekiama užtikrinti, kad EIRP atitiktų vietos valdžios institucijų nustatytą ribą. Tai atliekama meniu *Quickset, CPE*.
 
@@ -854,7 +854,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 *Vissvarīgākās šī produkta tehniskās specifikācijas ir atrodamas šīs rokasgrāmatas pēdējā lappusē.*
 *Ja, jums nepieciešama palīdzība ar konfigurēšanu, lūdzu, konsultējieties vietnē [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-18-11.badge-92.png)
+![](./img/qr/lv.badge.png)
 
 Atkarībā no izmantotās antenas ir jāiestata tās pastiprinājums un instalācijas iestatījums uz '*Outdoor*'. Tas ir paredzēts, lai nodrošinātu, ka EIRP atbilst vietējo iestāžu noteiktajam ierobežojumam. Tas tiek darīts izvēlnē *Quickset, CPE*.
 
@@ -905,7 +905,7 @@ Din is-serje "mANTBox 52 15s" Gwida ta 'malajr tkopri mudelli: RBD22UGS-5HPacD2H
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [[https://mt.lv/help-mt](https://mt.lv/help-mt)](https://mt.lv/help-mt)*
 *Jekk għandek bżonn għajnuna fil-konfigurazzjoni, jekk jogħġbok tfittex konsulent [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-20-59.badge-92.png)
+![](./img/qr/mt.badge.png)
 
 Skont l-antenna użata, trid issettja l-gwadann tagħha u ssettja l-issettjar tal-installazzjoni għal '*Outdoor*'. Dan biex jiġi żgurat li l-EIRP jilħaq il-limitu stabbilit mill-awtoritajiet lokali. Dan isir fil-*Quickset*, menu *CPE*.
 
@@ -956,7 +956,7 @@ Deze "mANTBox 52 15s" serie snelgidsen behandelt het model: RBD22UGS-5HPacD2HnD-
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [[https://mt.lv/help-nl](https://mt.lv/help-nl)](https://mt.lv/help-nl)*
 *Als u hulp nodig heeft bij de configuratie, zoek dan een adviseur [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-22-25.badge-92.png)
+![](./img/qr/nl.badge.png)
 
 Afhankelijk van de gebruikte antenne, moet u de versterking instellen en de installatie-instelling op '*Outdoor*' zetten. Dit om ervoor te zorgen dat EIRP voldoet aan de door de lokale autoriteiten gestelde grens. Dit doet u in het *Quickset*, *CPE*-menu.
 
@@ -1007,7 +1007,7 @@ Niniejsza krótka instrukcja „mANTBox 52 15s” obejmuje modele: RBD22UGS-5HPa
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [[https://mt.lv/help-pl](https://mt.lv/help-pl)](https://mt.lv/help-pl)*
 *Jeśli potrzebujesz pomocy w konfiguracji, poszukaj konsultanta [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-39-6.badge-92.png)
+![](./img/qr/pl.badge.png)
 
 W zależności od używanej anteny należy ustawić jej wzmocnienie i ustawić ustawienie instalacji na '*Outdoor*'. Ma to na celu zapewnienie, że EIRP spełnia limit ustalony przez władze lokalne. Odbywa się to w menu *Quickset*, *CPE*.
 
@@ -1058,7 +1058,7 @@ Este guia rápido da série "mANTBox 52 15s" abrange modelos: RBD22UGS-5HPacD2Hn
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [[https://mt.lv/help-pt](https://mt.lv/help-pt)](https://mt.lv/help-pt)*
 *Se precisar de ajuda com a configuração, procure um consultor [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-40-42.badge-92.png)
+![](./img/qr/pt.badge.png)
 
 Dependendo da antena usada, você deve definir seu ganho e definir a configuração de instalação para '*Outdoor*'. Isso é para garantir que o EIRP atenda ao limite estabelecido pelas autoridades locais. Isso é feito no menu *Quickset*, *CPE*.
 
@@ -1109,7 +1109,7 @@ Această serie „mANTBox 52 15s” Ghid rapid acoperă modele:* RBD22UGS-5HPacD
 *Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [[https://mt.lv/help-ro](https://mt.lv/help-ro)](https://mt.lv/help-ro)*
 *Dacă aveți nevoie de ajutor pentru configurare, vă rugăm să căutați un consultant [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-42-33.badge-90.png)
+![](./img/qr/ro.badge.png)
 
 În funcție de antena utilizată, trebuie să setați câștigul acesteia și să setați setarea de instalare la „*Outdoor*”. Acest lucru este pentru a ne asigura că EIRP îndeplinește limita stabilită de autoritățile locale. Acest lucru se face în meniul *Quickset*, *CPE*.
 
@@ -1160,7 +1160,7 @@ Táto stručná príručka „mANTBox 52 15s“ zahŕňa modely: RBD22UGS-5HPacD
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [[https://mt.lv/help-sk](https://mt.lv/help-sk)](https://mt.lv/help-sk)*
 *Ak potrebujete pomoc s konfiguráciou, vyhľadajte konzultanta [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-44-55.badge-92.png)
+![](./img/qr/sk.badge.png)
 
 V závislosti od použitej antény musíte nastaviť jej zisk a nastaviť inštalačné nastavenie na „*Outdoor*“. To má zabezpečiť, aby EIRP spĺňal limit stanovený miestnymi orgánmi. Toto sa vykonáva v ponuke *Quickset*, *CPE*.
 
@@ -1211,7 +1211,7 @@ Ta hitri vodnik serije "mANTBox 52 15s" zajema modele: RBD22UGS-5HPacD2HnD-15S (
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [[https://mt.lv/help-sl](https://mt.lv/help-sl)](https://mt.lv/help-sl)*
 *Če potrebujete pomoč pri konfiguraciji, poiščite svetovalca [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-46-47.badge-92.png)
+![](./img/qr/sl.badge.png)
 
 Glede na uporabljeno anteno morate nastaviti njeno ojačenje in nastavitev namestitve na "*Outdoor*". S tem zagotovimo, da EIRP ustreza omejitvi, ki so jo določile lokalne oblasti. To se naredi v meniju *Quickset*, *CPE*.
 
@@ -1262,7 +1262,7 @@ Denna "mANTBox 52 15s" -serie snabbguide täcker modeller:* RBD22UGS-5HPacD2HnD-
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [[https://mt.lv/help-sv](https://mt.lv/help-sv)](https://mt.lv/help-sv)*
 *Om du behöver hjälp med konfiguration, vänligen kontakta en konsult [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-47-44.badge-92.png)
+![](./img/qr/sv.badge.png)
 
 Beroende på vilken antenn som används måste du ställa in dess förstärkning och ställa in installationsinställningen till "*Outdoor*". Detta för att säkerställa att EIRP uppfyller den gräns som de lokala myndigheterna har satt. Detta görs i *Quickset*, *CPE*-menyn.
 
@@ -1313,7 +1313,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 *可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [[https://mt.lv/help-zh](https://mt.lv/help-zh)](https://mt.lv/help-zh)*
 *如果您需要配置方面的帮助，请寻求顾问 [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-49-44.badge-93.png)
+![](./img/qr/prc.badge.png)
 
 根據使用的天線，您必須設置其增益並將安裝設置設置為“Outdoor”。這是為了確保 EIRP 滿足地方當局設定的限制。這是在 Quickset、CPE 菜單中完成的。
 
@@ -1368,7 +1368,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [[https://mt.lv/help-ru](https://mt.lv/help-ru)](https://mt.lv/help-ru)*
 *Если вам нужна помощь с настройкой, обратитесь к консультанту [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
-![](./img/image2020-2-5_9-51-14.badge-91.png)
+![](./img/qr/ru.badge.png)
 
 В зависимости от используемой антенны необходимо настроить ее коэффициент усиления и установить настройку установки на «*Outdoor*». Это делается для того, чтобы EIRP соответствовал пределу, установленному местными властями. Делается это в меню *Quickset*, *CPE*.
 
@@ -1456,7 +1456,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу. Информация об импортерах продукции MikroTik в Российскую Федерацию: https://mikrotik.com/buy/europe/russia
 
-![](./img/image2020-1-24_7-55-5.badge-95.png)
+![](./img/eac-mark.badge.png)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
@@ -1478,7 +1478,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 *Посібник з налаштування програмного забезпечення на вашій мові з додатковою інформацією можна знайти за посиланням [[https://mt.lv/help](https://mt.lv/help)](https://mt.lv/help)*
 *Якщо вам потрібна допомога з налаштуванням, зверніться до консультанта [[https://mikrotik.com/consultants](https://mikrotik.com/consultants)](https://mikrotik.com/consultants)*
 
-![](./img/image2020-6-9_12-38-35.badge.png)
+![](./img/qr/ua.badge.png)
 
 Залежно від використовуваної антени, ви повинні встановити її посилення та встановити для параметра встановлення значення «*Outdoor*». Це необхідно для того, щоб EIRP відповідав ліміту, встановленим місцевою владою. Це робиться в меню *Quickset*, *CPE*.
 
@@ -1519,7 +1519,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 
 FCC ID: TV7D2352AC
 
-![](./img/fcc_logo_ez.badge-82.jpg)
+![](./img/fcc-logo-ez.badge.jpg)
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
@@ -1587,7 +1587,7 @@ The same type of antenna and lower antenna gain than those listed above may also
 
 ## UKCA marking
 
-![](./img/ukca_black_fill.badge-91.gif)
+![](./img/ukca-mark.badge.png)
 
 ## CE Declaration of Conformity
 
@@ -1643,7 +1643,7 @@ This MikroTik device meets Maximum WLAN and LTE transmit power limits per ETSI r
 
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.
 
-![](./img/picto-20.png)
+![](./img/picto.png)
 :::
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:
