@@ -19,9 +19,9 @@ The router lets the IoT devices and the guests reach the router itself, but not 
 ## Before you begin
 
 - The CAPsMAN router has the LAN bridge `bridge` with the address `192.168.99.1`, and it is the router of the LAN.
-- Each access point has its LAN port in a bridge named `bridge` and an address in the LAN. The access points become CAPs of the CAPsMAN router in this guide. For CAPsMAN in general, see [CAPsMAN](./capsman).
-- The access points use the `wifi-qcom` package. They take the VLAN of a passphrase from CAPsMAN and need no VLAN configuration of their own. Access points with the `wifi-qcom-ac` package do not accept clients of a passphrase with a VLAN; see the caution at `vlan-id` in [Security multi-passphrase properties](./#security-multi-passphrase-properties).
-- VLAN filtering is off on the bridges of the router and the access points, and the switches between them pass tagged frames. With VLAN filtering on, add the VLANs to the bridge VLAN table as in [Wi-Fi for an office with CAPsMAN](./capsman/office-network).
+- Each access point has its LAN port in a bridge named `bridge` and an address in the LAN. The access points become CAPs of the CAPsMAN router in this guide. For CAPsMAN in general, see [CAPsMAN](../capsman/).
+- The access points use the `wifi-qcom` package. They take the VLAN of a passphrase from CAPsMAN and need no VLAN configuration of their own. Access points with the `wifi-qcom-ac` package do not accept clients of a passphrase with a VLAN; see the caution at `vlan-id` in [Security multi-passphrase properties](../#security-multi-passphrase-properties).
+- VLAN filtering is off on the bridges of the router and the access points, and the switches between them pass tagged frames. With VLAN filtering on, add the VLANs to the bridge VLAN table as in [Wi-Fi for an office with CAPsMAN](../capsman/office-network/).
 
 ## Create the SSID and the passphrases
 
@@ -65,7 +65,7 @@ What the settings do:
 
 - Each entry of the group `office-keys` is a passphrase that the SSID accepts. The comment names the device or group of devices that uses it.
 - `expires` sets the date and time, on the clock of the CAPsMAN router, after which the access point disconnects the clients of the passphrase and no longer accepts it. Keep the router clock correct, for example with NTP.
-- `authentication-types=wpa2-psk`: the passphrases of a group work with WPA2-PSK, not with WPA3-PSK; see [Security multi-passphrase properties](./#security-multi-passphrase-properties). A client that allows only WPA3-PSK cannot connect.
+- `authentication-types=wpa2-psk`: the passphrases of a group work with WPA2-PSK, not with WPA3-PSK; see [Security multi-passphrase properties](../#security-multi-passphrase-properties). A client that allows only WPA3-PSK cannot connect.
 - `country` sets the regulatory rules for the radios. Set it to the country where the access points are installed.
 - When an SSID that already has clients changes to PPSK, use its old passphrase as the staff entry, so the staff laptops keep working.
 
@@ -199,4 +199,4 @@ set [find comment=guest] passphrase="change-this-new-guest-passphrase" \
     expires="2027-01-31 18:00:00" disabled=no
 ```
 
-The passphrases, the 10000-passphrase limit and the use of passphrase groups in the access list are described in [Security multi-passphrase properties](./#security-multi-passphrase-properties).
+The passphrases, the 10000-passphrase limit and the use of passphrase groups in the access list are described in [Security multi-passphrase properties](../#security-multi-passphrase-properties).

@@ -7,7 +7,7 @@
 ## snmp 
 **Type:** Settings Directory
 
-The `/snmp` menu turns the SNMP agent on and sets its general behavior: the engine ID that identifies the router to SNMPv3 clients, the address and VRF it answers on, and how traps are sent. The agent is off by default. The communities that may actually read or write are defined in the `/snmp/community` menu. See the [SNMP guide](../../diagnostics-monitoring-and-troubleshooting/snmp) for configuration examples.
+The `/snmp` menu turns the SNMP agent on and sets its general behavior: the engine ID that identifies the router to SNMPv3 clients, the address and VRF it answers on, and how traps are sent. The agent is off by default. The communities that may actually read or write are defined in the `/snmp/community` menu. See the [SNMP guide](../../diagnostics-monitoring-and-troubleshooting/snmp/) for configuration examples.
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="enabled" typ="bool">Whether the SNMP agent answers queries and sends traps. Default: no.</ArgTableRow>

@@ -23,11 +23,11 @@ The device will reboot with the default configuration.
 If you still have access to the device, you can restore the default configuration directly from RouterOS:
 
 - Run `/system/reset-configuration` in the terminal.
-- Or open **System → Reset Configuration** in [WinBox](../../management-tools/winbox) or [WebFig](../../management-tools/webfig).
+- Or open **System → Reset Configuration** in [WinBox](../../../management-tools/winbox/) or [WebFig](../../../management-tools/webfig/).
 
 The command resets users and the `admin` password, saves a backup first, and has options to keep
 users, skip the default configuration or run your own script. See [Reset the
-configuration](./#reset-the-configuration).
+configuration](../#reset-the-configuration).
 
 ## Using the Reset Button
 
@@ -49,7 +49,7 @@ Press and hold the reset button until the LED starts flashing, then release it. 
 
 ### Enable CAPs Mode
 
-Continue holding the button for approximately **5 additional seconds** after the LED begins flashing. When the LED becomes solid, release the button to enable **[CAPs mode](../../wireless/abgn/capsman)**.
+Continue holding the button for approximately **5 additional seconds** after the LED begins flashing. When the LED becomes solid, release the button to enable **[CAPs mode](../../../wireless/abgn/capsman/)**.
 
 **CAPs mode** can also be enabled from the command line: `/system/reset-configuration caps-mode=yes`
 
@@ -63,7 +63,7 @@ The device will enter Netinstall mode and start searching for a Netinstall serve
 Watch the official MikroTips series: [Netinstall](https://youtu.be/gzlLbIf3Dbk).
 :::
 
-For detailed Netinstall instructions, see the **[Netinstall documentation](../installation-and-upgrade/netinstall)**.
+For detailed Netinstall instructions, see the **[Netinstall documentation](../../installation-and-upgrade/netinstall/)**.
 
 ## Reset Jumper Method
 
@@ -86,4 +86,4 @@ Don't forget to remove the jumper after the configuration has been reset, or it 
 ### WPS
 
 Some devices have a WPS button, or a reset button with WPS functionality that can be used to simplify wireless client connections without manually entering a password. Some models also support WPS synchronization between devices.
-For model-specific information about WPS and reset button functionality, refer to the [User Manual](../../../hardware) for your device.
+For model-specific information about WPS and reset button functionality, refer to the [User Manual](../../../../hardware/) for your device.

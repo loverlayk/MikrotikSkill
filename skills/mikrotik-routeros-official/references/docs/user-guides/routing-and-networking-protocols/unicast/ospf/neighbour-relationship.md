@@ -32,7 +32,7 @@ add area=area1 interfaces=ether4
 add area=area1 networks=10.0.12.0/30
 ```
 
-[OSPF](./) has a complete configuration of OSPFv2 and OSPFv3 on three routers.
+[OSPF](../) has a complete configuration of OSPFv2 and OSPFv3 on three routers.
 
 ## Communication between OSPF routers
 
@@ -69,9 +69,9 @@ Five OSPF packet types ensure proper LSA flooding over the OSPF network:
 
 ## Neighbor discovery
 
-OSPF discovers potential neighbors by sending Hello packets periodically out of configured interfaces. By default, *Hello packets* are sent out at 10-second intervals. You can change this by setting [`hello-interval`](../../../../cli-reference/routing/ospf/interface-template#hello-interval) in OSPF interface settings. The router learns the existence of a neighboring router when it receives the neighbor's Hello in return with matching parameters.
+OSPF discovers potential neighbors by sending Hello packets periodically out of configured interfaces. By default, *Hello packets* are sent out at 10-second intervals. You can change this by setting [`hello-interval`](../../../../../cli-reference/routing/ospf/interface-template/#hello-interval) in OSPF interface settings. The router learns the existence of a neighboring router when it receives the neighbor's Hello in return with matching parameters.
 
-The transmission and reception of Hello packets also allow a router to detect the failure of the neighbor. If Hello packets are not received within [`dead-interval`](../../../../cli-reference/routing/ospf/interface-template#dead-interval) (which by default is 40 seconds), the router starts to route packets around the failure. The "Hello" protocol ensures that the neighboring routers agree on the Hello interval and Dead interval parameters, preventing situations where Hello packets that are not received in time mistakenly bring the link down.
+The transmission and reception of Hello packets also allow a router to detect the failure of the neighbor. If Hello packets are not received within [`dead-interval`](../../../../../cli-reference/routing/ospf/interface-template/#dead-interval) (which by default is 40 seconds), the router starts to route packets around the failure. The "Hello" protocol ensures that the neighboring routers agree on the Hello interval and Dead interval parameters, preventing situations where Hello packets that are not received in time mistakenly bring the link down.
 
 ```mermaid
 flowchart LR
@@ -131,19 +131,19 @@ This approach provides several advantages:
 
 ### Discovery on NBMA subnets
 
-Non-broadcast multiaccess (NBMA) segments are similar to broadcast. They support more than two routers. The only difference is that NBMA does not support a data-link broadcast capability. Due to this limitation, OSPF neighbors must be discovered initially through configuration. On RouterOS, static neighbor configuration is set in the [`/routing/ospf/static-neighbor`](../../../../cli-reference/routing/ospf/static-neighbor) menu. Set the Router Priority to 0 on the routers attached to the NBMA subnet that should not become the DR or BDR, and leave a priority other than 0 only on the routers that should. The default priority is 128 on NBMA interfaces too. With priority 0, a router never becomes DR or BDR.
+Non-broadcast multiaccess (NBMA) segments are similar to broadcast. They support more than two routers. The only difference is that NBMA does not support a data-link broadcast capability. Due to this limitation, OSPF neighbors must be discovered initially through configuration. On RouterOS, static neighbor configuration is set in the [`/routing/ospf/static-neighbor`](../../../../../cli-reference/routing/ospf/static-neighbor/) menu. Set the Router Priority to 0 on the routers attached to the NBMA subnet that should not become the DR or BDR, and leave a priority other than 0 only on the routers that should. The default priority is 128 on NBMA interfaces too. With priority 0, a router never becomes DR or BDR.
 
 ### Discovery on PTMP subnets
 
 Point-to-MultiPoint treats the network as a collection of point-to-point links.
 
-By design, PTMP networks lack broadcast capabilities, so OSPF neighbors must be discovered initially through configuration, the same as for NBMA networks. All communication happens by sending unicast packets directly between neighbors. On RouterOS, the static neighbor configuration is set in the [`/routing/ospf/static-neighbor`](../../../../cli-reference/routing/ospf/static-neighbor) menu. Designated Routers and Backup Designated Routers are not elected on point-to-multipoint subnets.
+By design, PTMP networks lack broadcast capabilities, so OSPF neighbors must be discovered initially through configuration, the same as for NBMA networks. All communication happens by sending unicast packets directly between neighbors. On RouterOS, the static neighbor configuration is set in the [`/routing/ospf/static-neighbor`](../../../../../cli-reference/routing/ospf/static-neighbor/) menu. Designated Routers and Backup Designated Routers are not elected on point-to-multipoint subnets.
 
 For PTMP networks with broadcast support, a hybrid type named "ptmp-broadcast" can be used. This network type uses multicast Hellos to discover neighbors automatically and detect bidirectional communication between neighbors. After neighbor detection, "ptmp-broadcast" sends unicast packets directly to the discovered neighbors.
 
 ## Master-slave relation
 
-Before database synchronization can begin, the two neighbors decide which of them controls the exchange of **Database Description** (**DD**) packets (the **Master**). Both start by claiming the master role. The router with the higher Router ID becomes the master, and the other router continues as the slave with the master's DD sequence number. The interface [`priority`](../../../../cli-reference/routing/ospf/interface-template#priority) plays no part in this, and the master/slave relation does not affect the DR/BDR election (the **DR** does not have to be the **Master**).
+Before database synchronization can begin, the two neighbors decide which of them controls the exchange of **Database Description** (**DD**) packets (the **Master**). Both start by claiming the master role. The router with the higher Router ID becomes the master, and the other router continues as the slave with the master's DD sequence number. The interface [`priority`](../../../../../cli-reference/routing/ospf/interface-template/#priority) plays no part in this, and the master/slave relation does not affect the DR/BDR election (the **DR** does not have to be the **Master**).
 
 ## Database synchronization
 
@@ -175,7 +175,7 @@ The previous image illustrates adjacency formations on broadcast subnets. R1 is 
 
 #### DR election
 
-DR and BDR routers are elected from data received in the Hello packet. When OSPF starts on a broadcast or NBMA interface, the interface stays in the `waiting` state for the dead interval and listens for an existing DR before it takes part in the election. Routers that start together elect the router with the highest [`priority`](../../../../cli-reference/routing/ospf/interface-template#priority) as the DR and the next one as the BDR. With equal priorities, the higher Router ID wins. A router that starts alone on a subnet becomes the DR, and the next router becomes the BDR. The election is not preemptive: a router with a higher priority does not take over from a working DR or BDR. When the DR fails or leaves the election, the BDR becomes the DR, and the remaining router with the highest priority becomes the new BDR. The default priority is 128.
+DR and BDR routers are elected from data received in the Hello packet. When OSPF starts on a broadcast or NBMA interface, the interface stays in the `waiting` state for the dead interval and listens for an existing DR before it takes part in the election. Routers that start together elect the router with the highest [`priority`](../../../../../cli-reference/routing/ospf/interface-template/#priority) as the DR and the next one as the BDR. With equal priorities, the higher Router ID wins. A router that starts alone on a subnet becomes the DR, and the next router becomes the BDR. The election is not preemptive: a router with a higher priority does not take over from a working DR or BDR. When the DR fails or leaves the election, the BDR becomes the DR, and the remaining router with the highest priority becomes the new BDR. The default priority is 128.
 
 Being a Designated Router or Backup Designated Router consumes additional resources. A router with priority 0 does not take part in the election and never becomes DR or BDR. Set priority 0 on routers that should not take this role, for example slower routers on a segment with many neighbors.
 

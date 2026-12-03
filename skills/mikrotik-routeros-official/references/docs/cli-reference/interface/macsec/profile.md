@@ -8,7 +8,7 @@
 **Conditions:** !smips
 **Type:** Directory
 
-Configure MACsec profiles with an ordered cipher-suite list and a key-server election priority, then assign a profile to a MACsec interface. See [MACsec](../../../bridging-and-switching/macsec) for key provisioning, cipher selection, and election behavior.
+Configure MACsec profiles with an ordered cipher-suite list and a key-server election priority, then assign a profile to a MACsec interface. See [MACsec](../../../../bridging-and-switching/macsec/) for key provisioning, cipher selection, and election behavior.
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="*" typ="default">Marks the built-in default MACsec profile.</ArgTableRow>

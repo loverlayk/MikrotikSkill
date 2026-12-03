@@ -8,10 +8,10 @@ Network address translation (NAT) lets the hosts of a local network use one set 
 
 NAT rules are in the `/ip/firewall/nat` menu for IPv4 and in the `/ipv6/firewall/nat` menu for IPv6. RouterOS does not support NAT64.
 
-A NAT rule matches only the first packet of a connection. [Connection tracking](../connection-tracking) remembers the translation and applies it to all other packets of the connection.
+A NAT rule matches only the first packet of a connection. [Connection tracking](../../connection-tracking/) remembers the translation and applies it to all other packets of the connection.
 
 :::note
-A NAT rule that you add, change or remove does not affect connections that are already open: they keep their translation until they end. To apply the new rules to them at once, remove the connections from the connection list, see [Connection tracking](../connection-tracking).
+A NAT rule that you add, change or remove does not affect connections that are already open: they keep their translation until they end. To apply the new rules to them at once, remove the connections from the connection list, see [Connection tracking](../../connection-tracking/).
 :::
 
 The examples on this page use the network of the diagrams: the local network 10.0.0.0/24 behind the gateway 10.0.0.1, and the public address 172.16.16.1 on the interface to the internet. The interface lists `WAN` and `LAN` hold the interface to the internet and the local bridge, as in the default configuration. In your own rules, replace the local network 10.0.0.0/24, the server 10.0.0.3 and the public address 172.16.16.1 with your values.
@@ -103,7 +103,7 @@ add chain=dstnat action=dst-nat protocol=tcp \
     comment="SSH to the server"
 ```
 
-The default firewall accepts forwarded connections that are destination NATed, so no filter rule is needed. In a firewall that you built yourself, accept these connections in the forward chain, see [Filter](./filter).
+The default firewall accepts forwarded connections that are destination NATed, so no filter rule is needed. In a firewall that you built yourself, accept these connections in the forward chain, see [Filter](../filter/).
 
 A forwarded port no longer reaches the router itself: with this rule, SSH to the public address opens the server and not the router.
 
@@ -264,7 +264,7 @@ add chain=srcnat action=netmap src-address=10.0.0.8/29 \
 The first rule translates connections from the internet to the public addresses. The second rule translates the connections that the local hosts open, so that they leave with their own public address. It has to be before the masquerade rule, which would otherwise match first.
 
 :::warning
-The first rule makes every port of the mapped hosts reachable from the internet, because the default firewall accepts destination NATed connections. Add filter rules in the forward chain that accept only the services that you want to offer, see [Filter](./filter).
+The first rule makes every port of the mapped hosts reachable from the internet, because the default firewall accepts destination NATed connections. Add filter rules in the forward chain that accept only the services that you want to offer, see [Filter](../filter/).
 :::
 
 ```ros
@@ -465,4 +465,4 @@ Columns: NAME, PORTS
 
 When connection tracking is not active, all service ports are shown as invalid, with the `I` flag.
 
-The settings are described in the CLI reference of [`/ip/firewall/service-port`](../../cli-reference/ip/firewall/service-port). All NAT properties are in the CLI reference of [`/ip/firewall/nat`](../../cli-reference/ip/firewall/nat) and [`/ipv6/firewall/nat`](../../cli-reference/ipv6/firewall/nat).
+The settings are described in the CLI reference of [`/ip/firewall/service-port`](../../../cli-reference/ip/firewall/service-port/). All NAT properties are in the CLI reference of [`/ip/firewall/nat`](../../../cli-reference/ip/firewall/nat/) and [`/ipv6/firewall/nat`](../../../cli-reference/ipv6/firewall/nat/).

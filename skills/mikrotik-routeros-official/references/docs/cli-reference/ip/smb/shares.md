@@ -19,7 +19,7 @@
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="name" typ="string" mandatory="1">Name of the SMB share that clients connect to.</ArgTableRow>
 <ArgTableRow arg="directory" typ="file">Directory on the router that the share points to. When it is not set, the value of `name` from the root directory is used. The directory is created automatically if it does not exist.</ArgTableRow>
-<ArgTableRow arg="read-only" typ="bool">Whether clients can only read the share. Access can also be restricted per user with `read-only` in [`users`](users). Default: no.</ArgTableRow>
+<ArgTableRow arg="read-only" typ="bool">Whether clients can only read the share. Access can also be restricted per user with `read-only` in [`users`](../users/). Default: no.</ArgTableRow>
 <ArgTableRow arg="require-encryption" typ="bool">Whether only encrypted connections can access the share; recommended for macOS clients. Default: no.</ArgTableRow>
 <ArgTableRow arg="valid-users" typ="multi { array-id, user: enum
  }">List of SMB users allowed to access the share. When the list is empty, all users can access it.</ArgTableRow>

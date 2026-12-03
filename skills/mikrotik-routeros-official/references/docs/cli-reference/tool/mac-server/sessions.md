@@ -7,7 +7,7 @@
 ## tool/mac-server/sessions 
 **Type:** Directory
 
-Open MAC Telnet sessions to this router. MAC WinBox connections are not listed. For examples, see [MAC server](../../../management-tools/mac-server).
+Open MAC Telnet sessions to this router. MAC WinBox connections are not listed. For examples, see [MAC server](../../../../management-tools/mac-server/).
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="interface" typ="iface_enum">Interface the session arrived on.</ArgTableRow>

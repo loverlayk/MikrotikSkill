@@ -30,7 +30,7 @@ Columns: LIST, ADDRESS, CREATION-TIME
 1 blocked  198.51.100.7    2026-10-01 08:50:12
 ```
 
-Rules in `/ip/firewall/raw` run before [connection tracking](../connection-tracking), so this rule drops every packet from these addresses that arrives on the WAN: new connections to the router and to forwarded services, and also the replies to connections that hosts in your LAN open to them. To block more addresses later, add them to the list.
+Rules in `/ip/firewall/raw` run before [connection tracking](../../connection-tracking/), so this rule drops every packet from these addresses that arrives on the WAN: new connections to the router and to forwarded services, and also the replies to connections that hosts in your LAN open to them. To block more addresses later, add them to the list.
 
 To add many entries at once, paste several `add` lines into the terminal, or put them in an `.rsc` file and import it with `/import`. `203.0.113.77/24` and `203.0.113.0/24` are the same entry, so the second `add` fails with `failure: already have such entry`, and an import stops there.
 
@@ -76,7 +76,7 @@ Columns: LIST, ADDRESS, CREATION-TIME
 When the DNS record expires, the router resolves the name again and replaces an address that has changed, so the rule follows the office's address.
 
 :::warning
-The rule opens SSH and WinBox to every host that has the address the name resolves to. Use a name that only you control. Access depends on the answers of the router's DNS servers, so use DNS servers you trust, and keep another way in, such as a VPN. If `/ip/service` limits WinBox or SSH with `available-from`, the address must be allowed there as well (see [Limit who can use a service](../../system-information-and-utilities/services#limit-who-can-use-a-service)).
+The rule opens SSH and WinBox to every host that has the address the name resolves to. Use a name that only you control. Access depends on the answers of the router's DNS servers, so use DNS servers you trust, and keep another way in, such as a VPN. If `/ip/service` limits WinBox or SSH with `available-from`, the address must be allowed there as well (see [Limit who can use a service](../../../system-information-and-utilities/services/#limit-who-can-use-a-service)).
 :::
 
 ## Block hosts that probe a closed port
@@ -108,7 +108,7 @@ Columns: LIST, ADDRESS, CREATION-TIME, TIMEOUT
 
 Entries with a timeout are dynamic (`D`): they are not saved in the configuration, and a reboot clears them. Scanners come back, so the list fills again. `address-list-timeout=none-static` keeps the entries over reboots, but the list then grows with every scanner until you remove entries, and every new entry changes the saved configuration.
 
-For rules that list a host only after several attempts, see [SSH brute-force protection](../user-guides/bruteforce-prevention) and [Port knocking](../user-guides/port-knocking), which opens a port only after a secret sequence of connection attempts.
+For rules that list a host only after several attempts, see [SSH brute-force protection](../../user-guides/bruteforce-prevention/) and [Port knocking](../../user-guides/port-knocking/), which opens a port only after a secret sequence of connection attempts.
 
 ## View, remove and export entries
 
@@ -141,7 +141,7 @@ add address=203.0.113.0/24 comment="Abuse reports" disabled=no dynamic=no \
 add address=198.51.100.7 disabled=no dynamic=no list=blocked
 ```
 
-Copy the file to the other router, with **Files** in WinBox (see [Manage files in WinBox](../../system-information-and-utilities/files#manage-files-in-winbox)) or with `scp`, and import it:
+Copy the file to the other router, with **Files** in WinBox (see [Manage files in WinBox](../../../system-information-and-utilities/files/#manage-files-in-winbox)) or with `scp`, and import it:
 
 ```ros
 /import blocked.rsc
@@ -199,14 +199,14 @@ Anything that is not a valid address is stored as a DNS name, without an error. 
 - The router resolves the name with its own DNS settings (`/ip/dns`) and adds one dynamic entry for each address in the answer, with the name as the comment. IPv4 lists get the A records, IPv6 lists the AAAA records.
 - The dynamic entries show no timeout. When the DNS record expires, the router resolves the name again: addresses that changed are replaced, the others stay.
 - The list holds whatever the router's DNS server answers. A filtering DNS server that answers `0.0.0.0` for a name puts `0.0.0.0` in the list. A device that asks another DNS server can get other addresses for the same name.
-- Names served by CDNs or by round-robin DNS can return different addresses on each query, so a list built from the name can miss addresses that devices use. When the devices use the router as their DNS server, a static DNS `FWD` entry with `address-list` adds exactly the addresses the router answers them (see [Use domain names in firewall rules](../../network-management/dns#use-domain-names-in-firewall-rules)).
+- Names served by CDNs or by round-robin DNS can return different addresses on each query, so a list built from the name can miss addresses that devices use. When the devices use the router as their DNS server, a static DNS `FWD` entry with `address-list` adds exactly the addresses the router answers them (see [Use domain names in firewall rules](../../../network-management/dns/#use-domain-names-in-firewall-rules)).
 - An entry that holds a name shows the name in `ADDRESS`. When the name resolves, dynamic entries with the name as their comment follow it. A name entry without them does not resolve, which is how a short range that became a name shows up.
 - Removing the name entry removes the addresses it resolved to.
 
 ## Other features that add entries
 
-- DNS: a static DNS entry with `address-list` adds the addresses the router answers for the name, see [Use domain names in firewall rules](../../network-management/dns#use-domain-names-in-firewall-rules).
-- DHCP server: `address-lists` on the server or on a lease adds the address of a bound lease, see [`/ip/dhcp-server`](../../cli-reference/ip/dhcp-server/) and [`/ip/dhcp-server/lease`](../../cli-reference/ip/dhcp-server/lease/).
-- PPP: `address-list` in a PPP profile adds the address the server assigns or the client receives, see [PPP AAA](../../authentication-authorization-accounting/ppp-aaa).
+- DNS: a static DNS entry with `address-list` adds the addresses the router answers for the name, see [Use domain names in firewall rules](../../../network-management/dns/#use-domain-names-in-firewall-rules).
+- DHCP server: `address-lists` on the server or on a lease adds the address of a bound lease, see [`/ip/dhcp-server`](../../../cli-reference/ip/dhcp-server/) and [`/ip/dhcp-server/lease`](../../../cli-reference/ip/dhcp-server/lease/).
+- PPP: `address-list` in a PPP profile adds the address the server assigns or the client receives, see [PPP AAA](../../../authentication-authorization-accounting/ppp-aaa/).
 
-For all parameters, see the CLI reference for [`/ip/firewall/address-list`](../../cli-reference/ip/firewall/address-list) and [`/ipv6/firewall/address-list`](../../cli-reference/ipv6/firewall/address-list).
+For all parameters, see the CLI reference for [`/ip/firewall/address-list`](../../../cli-reference/ip/firewall/address-list/) and [`/ipv6/firewall/address-list`](../../../cli-reference/ipv6/firewall/address-list/).

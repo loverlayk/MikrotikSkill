@@ -7,7 +7,7 @@
 ## ip/proxy/direct 
 **Type:** Directory
 
-Rules that decide which requests go directly to the server when a parent proxy is set with `parent-proxy` and `parent-proxy-port` in [`/ip/proxy`](../). The proxy checks the rules from top to bottom, and the first matching rule decides. A request that matches no rule goes through the parent proxy. Without a parent proxy, every request goes directly to the server and the list has no effect. The matchers work as in [`/ip/proxy/access`](../access/). Prefix a matcher value with `!` to negate it, for example `src-address=!192.168.88.0/24`. For an example, see [Web Proxy](../../../../network-management/proxy/web-proxy).
+Rules that decide which requests go directly to the server when a parent proxy is set with `parent-proxy` and `parent-proxy-port` in [`/ip/proxy`](../). The proxy checks the rules from top to bottom, and the first matching rule decides. A request that matches no rule goes through the parent proxy. Without a parent proxy, every request goes directly to the server and the list has no effect. The matchers work as in [`/ip/proxy/access`](../access/). Prefix a matcher value with `!` to negate it, for example `src-address=!192.168.88.0/24`. For an example, see [Web Proxy](../../../../network-management/proxy/web-proxy/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">disabled. The rule is not used. New rules are created enabled.</ArgTableRow>
@@ -57,5 +57,5 @@ How the proxy sends a matching request.
 </ArgTable>
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
-<ArgTableRow arg="hits" typ="num">Number of requests the rule matched. Reset it with [`reset-counters`](reset-counters) or [`reset-counters-all`](reset-counters-all).</ArgTableRow>
+<ArgTableRow arg="hits" typ="num">Number of requests the rule matched. Reset it with [`reset-counters`](reset-counters/) or [`reset-counters-all`](reset-counters-all/).</ArgTableRow>
 </ArgTable>

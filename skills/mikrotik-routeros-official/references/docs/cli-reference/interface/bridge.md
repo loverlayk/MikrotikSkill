@@ -9,7 +9,7 @@
 
 :::warning
 
-Changing certain properties restarts the bridge spanning tree, so non-edge ports can be blocked for a while until the topology is recalculated and packets are dropped in the meantime. Take this into account on production networks. Such properties include [`vlan-filtering`](../bridge/#vlan-filtering), [`protocol-mode`](../bridge/#protocol-mode), [`igmp-snooping`](../bridge/#igmp-snooping), [`fast-forward`](../bridge/#fast-forward) and others.
+Changing certain properties restarts the bridge spanning tree, so non-edge ports can be blocked for a while until the topology is recalculated and packets are dropped in the meantime. Take this into account on production networks. Such properties include [`vlan-filtering`](./#vlan-filtering), [`protocol-mode`](./#protocol-mode), [`igmp-snooping`](./#igmp-snooping), [`fast-forward`](./#fast-forward) and others.
 
 :::
 

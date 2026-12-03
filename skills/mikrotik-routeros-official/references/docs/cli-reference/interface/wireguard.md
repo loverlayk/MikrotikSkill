@@ -7,7 +7,7 @@
 ## interface/wireguard 
 **Type:** Directory
 
-[WireGuard](../../../virtual-private-networks/wireguard) creates encrypted IP tunnels between peers identified by public keys.
+[WireGuard](../../../virtual-private-networks/wireguard/) creates encrypted IP tunnels between peers identified by public keys.
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">Whether an item is disabled.</ArgTableRow>

@@ -10,7 +10,7 @@ CAPsMAN (Controlled Access Point system Manager) manages many access points from
 
 This page covers CAPsMAN in the WiFi menu, for access points with the `wifi-qcom` and `wifi-qcom-ac` packages. Access points with the older `wireless` package use a different CAPsMAN: see [CAPsMAN for the wireless package](../../abgn/capsman/). A WiFi CAP connects only to WiFi CAPsMAN, and a `wireless` CAP only to the CAPsMAN of the `wireless` package.
 
-To set up a network step by step, start with [Wi-Fi for an office with CAPsMAN](./office-network).
+To set up a network step by step, start with [Wi-Fi for an office with CAPsMAN](office-network/).
 
 ## What runs where
 
@@ -104,7 +104,7 @@ With traffic processing on CAPsMAN, the CAPsMAN router carries the client traffi
 
 The comment of each interface in `/interface/wifi/print` shows the mode, for example `traffic processing on CAPsMAN (no encryption)`.
 
-Access points with the `wifi-qcom-ac` package do not take `vlan-id` from CAPsMAN (`vlan-id configured, but interface does not support assigning vlans`) and cannot send client traffic to CAPsMAN (`data channel not supported`). Put their interfaces in VLANs on their own bridge, as in [the office guide](./office-network). Multi-Link Operation (MLO) does not support traffic processing on CAPsMAN.
+Access points with the `wifi-qcom-ac` package do not take `vlan-id` from CAPsMAN (`vlan-id configured, but interface does not support assigning vlans`) and cannot send client traffic to CAPsMAN (`data channel not supported`). Put their interfaces in VLANs on their own bridge, as in [the office guide](office-network/). Multi-Link Operation (MLO) does not support traffic processing on CAPsMAN.
 
 ## Certificates
 
@@ -115,7 +115,7 @@ CAPsMAN can use certificates to make sure that only known CAPs connect, and that
 - `lock-to-caps-man=yes` on a CAP locks it to the certificate of the CAPsMAN it connected to; `locked-caps-man-common-name` shows that certificate.
 - `require-peer-certificate=yes` on CAPsMAN refuses CAPs without a certificate (`ssl: empty certificate chain received`). While it is on, a new CAP cannot request its first certificate. Turn it on after all CAPs have their certificates. Changing it reconnects all CAPs.
 
-If CAPsMAN loses its certificate authority (for example after a reset), the CAPs are refused with `ssl: unknown CA certificate` until each of them removes its certificates and requests a new one. The steps are in [the office guide](./office-network).
+If CAPsMAN loses its certificate authority (for example after a reset), the CAPs are refused with `ssl: unknown CA certificate` until each of them removes its certificates and requests a new one. The steps are in [the office guide](office-network/).
 
 ## Upgrade the CAPs
 
@@ -186,8 +186,8 @@ set ca-certificate=auto enabled=yes
 
 ## In this section
 
-- [Wi-Fi for an office with CAPsMAN](./office-network): staff and guest SSIDs in VLANs, a per-access-point exception, `wifi-qcom-ac` access points, traffic processing on CAPsMAN, certificates.
-- [Steering clients between access points](../configuring-steering)
-- [Per-device passphrases and VLANs on one SSID](../configuring-ppsk)
-- [Enterprise Wi-Fi and MAC authentication with User Manager](../configuring-enterprise-and-mac-authentication)
-- CLI reference: [`/interface/wifi/capsman`](../../../cli-reference/interface/wifi/capsman/), [`/interface/wifi/capsman/remote-cap`](../../../cli-reference/interface/wifi/capsman/remote-cap/), [`/interface/wifi/provisioning`](../../../cli-reference/interface/wifi/provisioning), [`/interface/wifi/cap`](../../../cli-reference/interface/wifi/cap), [`/interface/wifi/datapath`](../../../cli-reference/interface/wifi/datapath).
+- [Wi-Fi for an office with CAPsMAN](office-network/): staff and guest SSIDs in VLANs, a per-access-point exception, `wifi-qcom-ac` access points, traffic processing on CAPsMAN, certificates.
+- [Steering clients between access points](../configuring-steering/)
+- [Per-device passphrases and VLANs on one SSID](../configuring-ppsk/)
+- [Enterprise Wi-Fi and MAC authentication with User Manager](../configuring-enterprise-and-mac-authentication/)
+- CLI reference: [`/interface/wifi/capsman`](../../../cli-reference/interface/wifi/capsman/), [`/interface/wifi/capsman/remote-cap`](../../../cli-reference/interface/wifi/capsman/remote-cap/), [`/interface/wifi/provisioning`](../../../cli-reference/interface/wifi/provisioning/), [`/interface/wifi/cap`](../../../cli-reference/interface/wifi/cap/), [`/interface/wifi/datapath`](../../../cli-reference/interface/wifi/datapath/).

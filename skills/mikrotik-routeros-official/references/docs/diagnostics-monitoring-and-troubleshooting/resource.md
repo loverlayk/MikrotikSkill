@@ -4,7 +4,7 @@
 
 # Resource
 
-The [`/system/resource`](../cli-reference/system/resource) menu shows the overall resource usage and identity of the router: uptime, version, memory, disk, CPU model, architecture and the bad-block percentage of the NAND. All values are read-only.
+The [`/system/resource`](../../cli-reference/system/resource/) menu shows the overall resource usage and identity of the router: uptime, version, memory, disk, CPU model, architecture and the bad-block percentage of the NAND. All values are read-only.
 
 ```ros
 [admin@MikroTik] > /system/resource/print
@@ -28,7 +28,7 @@ The [`/system/resource`](../cli-reference/system/resource) menu shows the overal
                  platform: MikroTik
 ```
 
-The properties (uptime, version, build-time, memory, hdd space, write-sector and bad-block counters, board and platform names) are described in the [`/system/resource`](../cli-reference/system/resource) CLI reference page.
+The properties (uptime, version, build-time, memory, hdd space, write-sector and bad-block counters, board and platform names) are described in the [`/system/resource`](../../cli-reference/system/resource/) CLI reference page.
 
 ## Watch usage live
 
@@ -62,7 +62,7 @@ Columns: CPU, LOAD, IRQ, DISK
 
 ## Interrupts (IRQ)
 
-The [`/system/resource/irq`](../cli-reference/system/resource/irq) menu shows all used IRQs on the router, including the CPU the IRQ is assigned to and the interrupt counter rows for each device:
+The [`/system/resource/irq`](../../cli-reference/system/resource/irq/) menu shows all used IRQs on the router, including the CPU the IRQ is assigned to and the interrupt counter rows for each device:
 
 ```ros
 [admin@MikroTik] > /system/resource/irq/print where count>0
@@ -84,7 +84,7 @@ To pin an IRQ to a specific core:
 
 ### Receive packet steering
 
-[`/system/resource/irq/rps`](../cli-reference/system/resource/irq/rps) is Receive Packet Steering (RPS), similar to Receive Side Scaling (RSS), but implemented in software: it directs packet processing work of an interface to a chosen CPU. RPS is useful when packets require additional processing that uses a relatively large amount of CPU time, such as PPP tunnel termination, VPLS, or firewall processing: the cost of RPS steering is outweighed by spreading the heavy work over the cores.
+[`/system/resource/irq/rps`](../../cli-reference/system/resource/irq/rps/) is Receive Packet Steering (RPS), similar to Receive Side Scaling (RSS), but implemented in software: it directs packet processing work of an interface to a chosen CPU. RPS is useful when packets require additional processing that uses a relatively large amount of CPU time, such as PPP tunnel termination, VPLS, or firewall processing: the cost of RPS steering is outweighed by spreading the heavy work over the cores.
 
 RPS does not always pay off. If a network device has multiple hardware queues, its receive side scaling (RSS) already maps queues to CPUs, and RPS steering costs more than it saves. Configure RPS when the hardware has fewer queues than CPUs, or when RSS does not cover the path (for example packets decapsulated off a tunnel interface).
 
@@ -94,11 +94,11 @@ RPS does not always pay off. If a network device has multiple hardware queues, i
 
 ### USB device authorization
 
-When USB device authorization is turned on globally (`authorization=yes` in [`/system/resource/hardware/usb-settings`](../cli-reference/system/resource/hardware/usb-settings)), newly attached USB devices stay disabled until the administrator allows them in [`/system/resource/hardware/authorize`](../cli-reference/system/resource/hardware/authorize).
+When USB device authorization is turned on globally (`authorization=yes` in [`/system/resource/hardware/usb-settings`](../../cli-reference/system/resource/hardware/usb-settings/)), newly attached USB devices stay disabled until the administrator allows them in [`/system/resource/hardware/authorize`](../../cli-reference/system/resource/hardware/authorize/).
 
 ### Reset USB devices
 
-To reset a misbehaving USB modem or drive without rebooting the router, power-cycle its USB port with [`/system/resource/hardware/usb-power-reset`](../cli-reference/system/resource/hardware/usb-power-reset) (the `bus` and `slot` come from the device's `/system/resource/hardware` row):
+To reset a misbehaving USB modem or drive without rebooting the router, power-cycle its USB port with [`/system/resource/hardware/usb-power-reset`](../../cli-reference/system/resource/hardware/usb-power-reset/) (the `bus` and `slot` come from the device's `/system/resource/hardware` row):
 
 ```ros
 /system/resource/hardware/usb-power-reset bus=1 slot=2 duration=5s
@@ -107,6 +107,6 @@ To reset a misbehaving USB modem or drive without rebooting the router, power-cy
 ## Technical details
 
 - `cpu-load` is the average usage across all cores, so one fully busy core of two shows as 50%; use `/system/resource/cpu` or `monitor` for the per-core breakdown.
-- `write-sect-since-reboot`/`write-sect-total` and `bad-blocks` help spot flash wear on NAND devices (together with the [Health](health) readings and `.65`-style early warnings).
+- `write-sect-since-reboot`/`write-sect-total` and `bad-blocks` help spot flash wear on NAND devices (together with the [Health](../health/) readings and `.65`-style early warnings).
 
-For all parameters and their defaults, see the [`/system/resource`](../cli-reference/system/resource), [`cpu`](../cli-reference/system/resource/cpu), [`irq`](../cli-reference/system/resource/irq), [`irq/rps`](../cli-reference/system/resource/irq/rps), [`hardware`](../cli-reference/system/resource/hardware), [`usb-settings`](../cli-reference/system/resource/hardware/usb-settings), [`authorize`](../cli-reference/system/resource/hardware/authorize) and [`usb-power-reset`](../cli-reference/system/resource/hardware/usb-power-reset) CLI reference pages.
+For all parameters and their defaults, see the [`/system/resource`](../../cli-reference/system/resource/), [`cpu`](../../cli-reference/system/resource/cpu/), [`irq`](../../cli-reference/system/resource/irq/), [`irq/rps`](../../cli-reference/system/resource/irq/rps/), [`hardware`](../../cli-reference/system/resource/hardware/), [`usb-settings`](../../cli-reference/system/resource/hardware/usb-settings/), [`authorize`](../../cli-reference/system/resource/hardware/authorize/) and [`usb-power-reset`](../../cli-reference/system/resource/hardware/usb-power-reset/) CLI reference pages.

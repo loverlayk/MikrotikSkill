@@ -7,7 +7,7 @@
 ## ip/hotspot/ip-binding 
 **Type:** Directory
 
-The `/ip/hotspot/ip-binding` menu sets how the HotSpot treats single devices: let them through without login, block them, or translate their address. See the [HotSpot](../../../authentication-authorization-accounting/hotspot-captive-portal) guide.
+The `/ip/hotspot/ip-binding` menu sets how the HotSpot treats single devices: let them through without login, block them, or translate their address. See the [HotSpot](../../../../authentication-authorization-accounting/hotspot-captive-portal/) guide.
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">The binding is disabled.</ArgTableRow>

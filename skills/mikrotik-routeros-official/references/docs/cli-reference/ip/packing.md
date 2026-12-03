@@ -7,7 +7,7 @@
 ## ip/packing 
 **Type:** Directory
 
-Packing rules aggregate the outgoing packets of an interface into larger packets, optionally with compression, and unpack them on the receiving side. Both routers need neighbor discovery on the interface. TCP connections that the router opens over a packed link fail, see [IP Packing](../../system-information-and-utilities/ip-packing).
+Packing rules aggregate the outgoing packets of an interface into larger packets, optionally with compression, and unpack them on the receiving side. Both routers need neighbor discovery on the interface. TCP connections that the router opens over a packed link fail, see [IP Packing](../../../system-information-and-utilities/ip-packing/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">Packing rule is disabled.</ArgTableRow>

@@ -11,7 +11,7 @@ Two properties define what a queue limits:
 - `parent` is where the queue is attached. With an interface as the parent, the queue limits the traffic that leaves the router through this interface. With `parent=global`, the queue limits marked traffic in all directions. With another queue as the parent, the queue is a child of that queue.
 - `packet-mark` selects the packets. `no-mark` selects the packets that have no packet mark. A queue with children needs no packet mark: it gets the traffic of its children. A queue without children and without a packet mark gets no traffic.
 
-Packet marks come from [mangle](../firewall/mangle) rules. Queue trees have no order: each packet goes to the queue with its packet mark.
+Packet marks come from [mangle](../../firewall/mangle/) rules. Queue trees have no order: each packet goes to the queue with its packet mark.
 
 ## Limit an Internet connection
 
@@ -35,7 +35,7 @@ Check that both queues count traffic:
    queued-bytes=0 queued-packets=0 bytes=200814 packets=199 dropped=0
 ```
 
-To keep the delay low while the connection is full, add a queue type such as [FQ-CoDel](./queue-types/codel-fq-codel) or [CAKE](./queue-types/cake) to both queues.
+To keep the delay low while the connection is full, add a queue type such as [FQ-CoDel](../queue-types/codel-fq-codel/) or [CAKE](../queue-types/cake/) to both queues.
 
 ## Packet marks and FastTrack
 
@@ -86,7 +86,7 @@ Check that the voice queue counts the marked packets and the parent queue counts
    dropped=0
 ```
 
-See [HTB](./htb-hierarchical-token-bucket) for how `limit-at`, `max-limit` and `priority` work between parent and child queues.
+See [HTB](../htb-hierarchical-token-bucket/) for how `limit-at`, `max-limit` and `priority` work between parent and child queues.
 
 ## Limit marked traffic in both directions
 
@@ -126,15 +126,15 @@ Check that both queues count traffic. The traffic of devices that are not in the
 
 ## More properties
 
-- `queue` selects the [queue type](./queue-types). A new queue uses `default-small`.
-- `burst-limit`, `burst-threshold` and `burst-time` allow a higher rate for a short time. See [Queue Burst](./queue-burst).
-- `bucket-size` controls how much traffic a queue can send in one burst after an idle time. See [HTB](./htb-hierarchical-token-bucket).
+- `queue` selects the [queue type](../queue-types/). A new queue uses `default-small`.
+- `burst-limit`, `burst-threshold` and `burst-time` allow a higher rate for a short time. See [Queue Burst](../queue-burst/).
+- `bucket-size` controls how much traffic a queue can send in one burst after an idle time. See [HTB](../htb-hierarchical-token-bucket/).
 
 When a queue tree has an interface as its parent, `/queue/interface` shows `queue-tree` as the active queue of this interface.
 
 ## Read more
 
-- [Simple queue](./simple-queue) - limits by address, network or interface without packet marks.
-- [Queue types](./queue-types) - the queuing algorithms and their examples.
-- [Packet flow](../packet-flow-in-routeros) - where the queues are in the path of a packet.
-- [`/queue/tree` CLI reference](../../cli-reference/queue/tree) - all properties.
+- [Simple queue](../simple-queue/) - limits by address, network or interface without packet marks.
+- [Queue types](../queue-types/) - the queuing algorithms and their examples.
+- [Packet flow](../../packet-flow-in-routeros/) - where the queues are in the path of a packet.
+- [`/queue/tree` CLI reference](../../../cli-reference/queue/tree/) - all properties.

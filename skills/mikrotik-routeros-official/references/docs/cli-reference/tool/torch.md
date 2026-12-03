@@ -7,7 +7,7 @@
 ## tool/torch 
 **Type:** Command
 
-Shows the traffic that passes one interface right now, grouped into flows by addresses, protocol, ports and DSCP, with the rate of each flow in both directions. Torch sees packets before the firewall, and turns IP fast path off while it runs. It runs until stopped with Ctrl-C or until `duration` ends. For examples and how to read the output, see [Torch](../../diagnostics-monitoring-and-troubleshooting/torch).
+Shows the traffic that passes one interface right now, grouped into flows by addresses, protocol, ports and DSCP, with the rate of each flow in both directions. Torch sees packets before the firewall, and turns IP fast path off while it runs. It runs until stopped with Ctrl-C or until `duration` ends. For examples and how to read the output, see [Torch](../../../diagnostics-monitoring-and-troubleshooting/torch/).
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="interface" typ="iface_enum">Interface to watch. The name can be given without `interface=`, for example `/tool/torch bridge`.</ArgTableRow>

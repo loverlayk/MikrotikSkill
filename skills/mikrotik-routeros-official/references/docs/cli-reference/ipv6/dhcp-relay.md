@@ -7,7 +7,7 @@
 ## ipv6/dhcp-relay 
 **Type:** Directory
 
-The DHCPv6 relay forwards DHCPv6 messages from clients on its interface to DHCPv6 servers, wrapped in Relay-Forward messages, and delivers the servers' Relay-Reply messages back to the clients. For an overview, see [DHCP Relay](../../../network-management/dhcp/relay).
+The DHCPv6 relay forwards DHCPv6 messages from clients on its interface to DHCPv6 servers, wrapped in Relay-Forward messages, and delivers the servers' Relay-Reply messages back to the clients. For an overview, see [DHCP Relay](../../../network-management/dhcp/relay/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">The relay is disabled.</ArgTableRow>

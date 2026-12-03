@@ -10,7 +10,7 @@ Routing is the part that changed most between the two major releases. Read the s
 
 ## Prerequisites
 
-- If the router runs an older release, upgrade it to the latest long-term or stable v6 release first. The [Upgrade](./installation-and-upgrade/upgrade) page describes the procedure.
+- If the router runs an older release, upgrade it to the latest long-term or stable v6 release first. The [Upgrade](../installation-and-upgrade/upgrade/) page describes the procedure.
 - Use hardware with at least 64 MB of RAM. Do not run v7 on devices with less memory. `/system resource print` shows the memory as `total-memory`, and the architecture as `architecture-name`.
 - Save a backup and a configuration export, and copy both files from the router to your computer:
 
@@ -31,7 +31,7 @@ RouterOS v7 has one `routeros` package that contains most of the features that w
 
 When you upgrade with package files, upload these packages together with the `routeros` package.
 
-The [Packages](./installation-and-upgrade/packages) page lists all extra packages.
+The [Packages](../installation-and-upgrade/packages/) page lists all extra packages.
 
 The v6 `multicast` package has no v7 counterpart: multicast routing is part of the `routeros` package. With the `multicast` package installed, the `install` command of Check for updates can stop and report that the v7 package is missing. Upgrade with package files in that case. RouterOS v7 has no `lcd` and `kvm` packages.
 
@@ -67,7 +67,7 @@ The `upgrade` channel can offer an intermediate v7 release instead of the latest
    /system reboot
    ```
 
-The [Upgrade](./installation-and-upgrade/upgrade) page describes both methods in detail.
+The [Upgrade](../installation-and-upgrade/upgrade/) page describes both methods in detail.
 
 ## Check the router after the upgrade
 
@@ -124,23 +124,23 @@ On a router that runs routing protocols, check the sessions, the filter rules an
 The routing protocol configuration is converted only once, during the first boot on v7. If you downgrade the router to v6, change the configuration there and upgrade again, the router does not convert the changed configuration: it starts with the v7 configuration that it had before the downgrade.
 :::
 
-To convert a v6 configuration again, save a backup on v6 that contains the configuration, upgrade the router, and load the backup on v7 with the `force-v6-to-v7-configuration-upgrade=yes` option of [`/system/backup/load`](../cli-reference/system/backup/load):
+To convert a v6 configuration again, save a backup on v6 that contains the configuration, upgrade the router, and load the backup on v7 with the `force-v6-to-v7-configuration-upgrade=yes` option of [`/system/backup/load`](../../cli-reference/system/backup/load/):
 
 ```ros
 /system/backup/load name=before-v7 password=StrongPassword \
     force-v6-to-v7-configuration-upgrade=yes
 ```
 
-The router asks for confirmation, restores the v6 configuration, reboots and converts it. The loaded configuration replaces everything that you configured on v7 after the upgrade. Without such a backup, make the change in the v7 configuration instead. The [Backup](./configuration-management/backup) page describes how backups are saved and restored.
+The router asks for confirmation, restores the v6 configuration, reboots and converts it. The loaded configuration replaces everything that you configured on v7 after the upgrade. Without such a backup, make the change in the v7 configuration instead. The [Backup](../configuration-management/backup/) page describes how backups are saved and restored.
 
 ## BGP
 
 The BGP configuration has a new structure. The v6 `instance` and `peer` menus are replaced with these menus:
 
-- [`/routing/bgp/instance`](../cli-reference/routing/bgp/instance) holds the AS number and the router ID of a BGP instance.
-- [`/routing/bgp/connection`](../cli-reference/routing/bgp/connection) defines a peer: where to connect or listen, and which instance the peer belongs to.
-- [`/routing/bgp/template`](../cli-reference/routing/bgp/template) holds BGP protocol options that several connections can share. A template is also used for dynamic peers. Most options are similar to the v6 ones. The options that apply to received or sent routes are grouped under `input.` and `output.`, which shows in which direction an option works.
-- [`/routing/bgp/session`](../cli-reference/routing/bgp/session) shows the state of all connected and disconnected peers.
+- [`/routing/bgp/instance`](../../cli-reference/routing/bgp/instance/) holds the AS number and the router ID of a BGP instance.
+- [`/routing/bgp/connection`](../../cli-reference/routing/bgp/connection/) defines a peer: where to connect or listen, and which instance the peer belongs to.
+- [`/routing/bgp/template`](../../cli-reference/routing/bgp/template/) holds BGP protocol options that several connections can share. A template is also used for dynamic peers. Most options are similar to the v6 ones. The options that apply to received or sent routes are grouped under `input.` and `output.`, which shows in which direction an option works.
+- [`/routing/bgp/session`](../../cli-reference/routing/bgp/session/) shows the state of all connected and disconnected peers.
 
 A connection requires `instance` and `local.role`. The peer role is mandatory: for a basic setup, use `ebgp` or `ibgp`. Set `remote.address` to the address of the peer.
 
@@ -169,13 +169,13 @@ After the upgrade, check that each connection refers to an instance with the rig
 /routing/bgp/session/print
 ```
 
-The [`/routing/stats`](../cli-reference/routing/stats/process) menu shows debugging information about all routing processes, for example their memory use.
+The [`/routing/stats`](../../cli-reference/routing/stats/process/) menu shows debugging information about all routing processes, for example their memory use.
 
-The [BGP](../user-guides/routing-and-networking-protocols/unicast/bgp) page describes the configuration in detail.
+The [BGP](../../user-guides/routing-and-networking-protocols/unicast/bgp/) page describes the configuration in detail.
 
 ## OSPF
 
-OSPFv2 and OSPFv3 are configured in one menu, [`/routing/ospf`](../cli-reference/routing/ospf/instance). A new v7 router has no default instance and no default area: to start OSPF, create an instance, add an area to it, and add an interface template.
+OSPFv2 and OSPFv3 are configured in one menu, [`/routing/ospf`](../../cli-reference/routing/ospf/instance/). A new v7 router has no default instance and no default area: to start OSPF, create an instance, add an area to it, and add an interface template.
 
 ```ros
 /routing/ospf/instance
@@ -186,7 +186,7 @@ add name=backbone-v2 area-id=0.0.0.0 instance=ospf-v2
 add area=backbone-v2 networks=10.255.0.0/30
 ```
 
-RouterOS v7 matches interfaces against the entries of [`/routing/ospf/interface-template`](../cli-reference/routing/ospf/interface-template) and runs OSPF on each matched interface with the settings of the template. The [`interface`](../cli-reference/routing/ospf/interface) and [`neighbor`](../cli-reference/routing/ospf/neighbor) menus show the matched interfaces and the discovered neighbors for monitoring.
+RouterOS v7 matches interfaces against the entries of [`/routing/ospf/interface-template`](../../cli-reference/routing/ospf/interface-template/) and runs OSPF on each matched interface with the settings of the template. The [`interface`](../../cli-reference/routing/ospf/interface/) and [`neighbor`](../../cli-reference/routing/ospf/neighbor/) menus show the matched interfaces and the discovered neighbors for monitoring.
 
 The upgrade converts the v6 configuration as follows:
 
@@ -195,21 +195,21 @@ The upgrade converts the v6 configuration as follows:
 - The v6 `network` and `interface` entries become interface templates. Interface settings such as the network type, cost and authentication are kept.
 - The `in-filter` and `out-filter` chains become `in-filter-chain` and `out-filter-chain` of the instance.
 
-The [OSPF](../user-guides/routing-and-networking-protocols/unicast/ospf) page describes the configuration in detail.
+The [OSPF](../../user-guides/routing-and-networking-protocols/unicast/ospf/) page describes the configuration in detail.
 
 ## MPLS
 
 Upgrade MPLS setups with caution, and save a backup before the upgrade.
 
-The upgrade converts the LDP settings to an entry in [`/mpls/ldp`](../cli-reference/mpls/ldp) with the same LSR ID and transport address, and keeps the LDP interfaces, the accept and advertise filters, and the VPLS interfaces.
+The upgrade converts the LDP settings to an entry in [`/mpls/ldp`](../../cli-reference/mpls/ldp/) with the same LSR ID and transport address, and keeps the LDP interfaces, the accept and advertise filters, and the VPLS interfaces.
 
 LDP needs a route to the transport address of each neighbor. If the routes come from a routing protocol, the LDP sessions come up only after that protocol works: check OSPF and the routing filters first, then `/mpls/ldp/neighbor/print`.
 
-The [MPLS](../user-guides/routing-and-networking-protocols/mpls) page describes the configuration in detail.
+The [MPLS](../../user-guides/routing-and-networking-protocols/mpls/) page describes the configuration in detail.
 
 ## Routing filters
 
-Routing filters use a script-like syntax in v7. A rule in [`/routing/filter/rule`](../cli-reference/routing/filter/rule) can have the form "if .. then": it sets route attributes or applies an action when the condition matches.
+Routing filters use a script-like syntax in v7. A rule in [`/routing/filter/rule`](../../cli-reference/routing/filter/rule/) can have the form "if .. then": it sets route attributes or applies an action when the condition matches.
 
 ```ros
 /routing/filter/rule
@@ -230,15 +230,15 @@ The upgrade converts each v6 filter rule to one v7 rule in the same chain, and k
 - A v6 option that v7 does not support is left out of the converted rule. The router adds a note to the comment of the rule that starts with `upgrade-notes:` and names the option, for example `'set-routing-mark to-isp2' not supported`, and disables all rules of that chain. While its rules are disabled, the chain accepts no routes. Review the chain, replace the unsupported option, and enable the rules.
 - A route that no rule of the chain accepts is rejected. In v6, a route that matched no rule was accepted. Make sure that each chain ends with the action that you expect for the remaining routes.
 
-The [Route Selection and Filtering](../user-guides/routing-and-networking-protocols/route-selection-and-filtering) page describes the rule syntax, and [Moving from ROSv6 to ROSv7](../user-guides/routing-and-networking-protocols/moving-from-rosv6-to-rosv7#routing-filters) has more examples of converted rules.
+The [Route Selection and Filtering](../../user-guides/routing-and-networking-protocols/route-selection-and-filtering/) page describes the rule syntax, and [Moving from ROSv6 to ROSv7](../../user-guides/routing-and-networking-protocols/moving-from-rosv6-to-rosv7/#routing-filters) has more examples of converted rules.
 
 ## PIM-SM
 
-The upgrade does not preserve the PIM configuration. Multicast routing is configured in the [`/routing/pimsm`](../cli-reference/routing/pimsm) menu, and the separate `multicast` package is not required. Configure PIM-SM again after the upgrade as described on the [PIM-SM](../user-guides/routing-and-networking-protocols/multicast/pim-sm) page.
+The upgrade does not preserve the PIM configuration. Multicast routing is configured in the [`/routing/pimsm`](../../cli-reference/routing/pimsm/) menu, and the separate `multicast` package is not required. Configure PIM-SM again after the upgrade as described on the [PIM-SM](../../user-guides/routing-and-networking-protocols/multicast/pim-sm/) page.
 
 ## User Manager
 
-RouterOS v7 has a new implementation of [User Manager](../authentication-authorization-accounting/user-manager). It is configured in WinBox and in the console; the web interface for administrators is not available.
+RouterOS v7 has a new implementation of [User Manager](../../authentication-authorization-accounting/user-manager/). It is configured in WinBox and in the console; the web interface for administrators is not available.
 
 The upgrade does not convert the User Manager configuration: a direct migration is not possible. The v6 database stays in its folder on the router, and the v7 User Manager starts with an empty database. The `database` menu shows the folder of the v6 database when it finds one:
 
@@ -253,7 +253,7 @@ The upgrade does not convert the User Manager configuration: a direct migration 
        free-disk-space: 27.6MiB       
 ```
 
-To migrate the v6 database, run [`/user-manager/database/migrate-legacy-db`](../cli-reference/user-manager/database/migrate-legacy-db) with the path of that folder:
+To migrate the v6 database, run [`/user-manager/database/migrate-legacy-db`](../../cli-reference/user-manager/database/migrate-legacy-db/) with the path of that folder:
 
 ```ros
 /user-manager/database/migrate-legacy-db database-path=user-manager
@@ -261,7 +261,7 @@ To migrate the v6 database, run [`/user-manager/database/migrate-legacy-db`](../
 
 The command migrates users, profiles, limitations, the links between them, and routers. When the v7 database already contains data, the command stops with an error. Add `overwrite=yes` to delete the data of the v7 database and migrate again.
 
-Check the migrated entries, for example the limits of each limitation, before you enable User Manager. Alternatively, configure User Manager from scratch. The system [backup](./configuration-management/backup) does not contain the User Manager database.
+Check the migrated entries, for example the limits of each limitation, before you enable User Manager. Alternatively, configure User Manager from scratch. The system [backup](../configuration-management/backup/) does not contain the User Manager database.
 
 ## New features in v7
 

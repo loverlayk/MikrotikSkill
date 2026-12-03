@@ -21,7 +21,7 @@ host.
 Use the same RouterOS version on all routers that share a VRID.
 :::
 
-The configuration examples are on [VRRP configuration examples](./user-guides/vrrp-configuration-examples).
+The configuration examples are on [VRRP configuration examples](../user-guides/vrrp-configuration-examples/).
 
 ## How VRRP works
 
@@ -108,7 +108,7 @@ VRRP interface. Set `rp-filter=loose` on routers that must reach the virtual add
 :::
 
 Configure the second router the same way with its own real address, the same VRID and the same
-virtual address. The [configuration examples](./user-guides/vrrp-configuration-examples) show both
+virtual address. The [configuration examples](../user-guides/vrrp-configuration-examples/) show both
 routers and the failover test. Set the virtual address as the default gateway on the LAN hosts, for
 example with the `gateway` setting of the DHCP server, not the real address of either router.
 
@@ -175,7 +175,7 @@ The log shows the synchronization state, for example on the master:
 
 In the default `passive-active` mode, only the master sends connection tracking data. Use
 `active-active` mode when several VRRP groups spread the master role across routers; every group then
-needs its own `connection-tracking-port`. See the [`/interface/vrrp`](../cli-reference/interface/vrrp)
+needs its own `connection-tracking-port`. See the [`/interface/vrrp`](../../cli-reference/interface/vrrp/)
 CLI reference for the synchronization arguments.
 
 ## Group authority
@@ -216,7 +216,7 @@ read-only `hw-offloaded` property as the `H` flag in `/interface/vrrp/print`.
 
 Offloading is removed when the instance is not master or when L3 hardware offloading is disabled.
 VRRP hardware offloading is not available on every switch that supports L3 hardware offloading. See
-[L3 Hardware Offloading](../bridging-and-switching/l3-hardware-offloading) for the configuration and
+[L3 Hardware Offloading](../../bridging-and-switching/l3-hardware-offloading/) for the configuration and
 the list of supported devices.
 
 ## Troubleshooting
@@ -317,4 +317,4 @@ HMAC-MD5). RFC 5798 deprecates authentication for VRRPv3. All members of a VRRPv
 must use the same authentication method and password.
 
 The menu and its arguments are described in the
-[`/interface/vrrp`](../cli-reference/interface/vrrp) CLI reference.
+[`/interface/vrrp`](../../cli-reference/interface/vrrp/) CLI reference.

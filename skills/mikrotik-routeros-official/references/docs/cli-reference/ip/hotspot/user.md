@@ -7,7 +7,7 @@
 ## ip/hotspot/user 
 **Type:** Directory
 
-The `/ip/hotspot/user` menu lists the users that the HotSpot authenticates from the router itself, with their limits and counters. See the [HotSpot](../../../../authentication-authorization-accounting/hotspot-captive-portal) guide.
+The `/ip/hotspot/user` menu lists the users that the HotSpot authenticates from the router itself, with their limits and counters. See the [HotSpot](../../../../authentication-authorization-accounting/hotspot-captive-portal/) guide.
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="*" typ="default">The default entry, `default-trial`. It holds the counters and limits of trial users.</ArgTableRow>

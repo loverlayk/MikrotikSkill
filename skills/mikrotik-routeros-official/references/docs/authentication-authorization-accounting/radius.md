@@ -6,15 +6,15 @@
 
 RADIUS (Remote Authentication Dial-In User Service) keeps user accounts on a central server. The RouterOS RADIUS client asks the server whether a user is allowed to connect, applies the settings that the server returns for the user (an address, a rate limit, a session time), and reports the session to the server for accounting. One server can manage the users of many routers.
 
-The `/radius` menu holds the list of servers. Each entry names the router services that use it: `ppp`, `login` ([router users](user)), `hotspot` ([HotSpot](hotspot-captive-portal/)), `dhcp` ([DHCP server](../network-management/dhcp/server)), `dot1x` ([Dot1X](dot1x)), `ipsec` ([IPsec](../virtual-private-networks/ipsec/)) and `wireless`. The `ppp` service covers all PPP servers: PPPoE, L2TP, SSTP and the others. Each service also has its own setting that turns RADIUS on.
+The `/radius` menu holds the list of servers. Each entry names the router services that use it: `ppp`, `login` ([router users](../user/)), `hotspot` ([HotSpot](../hotspot-captive-portal/)), `dhcp` ([DHCP server](../../network-management/dhcp/server/)), `dot1x` ([Dot1X](../dot1x/)), `ipsec` ([IPsec](../../virtual-private-networks/ipsec/)) and `wireless`. The `ppp` service covers all PPP servers: PPPoE, L2TP, SSTP and the others. Each service also has its own setting that turns RADIUS on.
 
 A PPP secret or a router user that exists on the router is checked on the router. The router does not ask the server about that name.
 
-On the server, add the router as a client with the same shared secret, and load the MikroTik attribute dictionary (see RADIUS attributes at the end of this page). [User Manager](user-manager) is a RADIUS server that runs on RouterOS. The server examples on this page use the `users` file format of FreeRADIUS.
+On the server, add the router as a client with the same shared secret, and load the MikroTik attribute dictionary (see RADIUS attributes at the end of this page). [User Manager](../user-manager/) is a RADIUS server that runs on RouterOS. The server examples on this page use the `users` file format of FreeRADIUS.
 
 ## Authenticate PPP users
 
-This example sends the logins of a PPP server, for example a [PPPoE server](../virtual-private-networks/pppoe/), to the RADIUS server at 192.0.2.10. Add the server and turn RADIUS on for PPP:
+This example sends the logins of a PPP server, for example a [PPPoE server](../../virtual-private-networks/pppoe/), to the RADIUS server at 192.0.2.10. Add the server and turn RADIUS on for PPP:
 
 ```ros
 /radius/add service=ppp address=192.0.2.10 secret=Example-secret-1
@@ -50,7 +50,7 @@ Flags: D - DYNAMIC
     bucket-size=0.1/0.1
 ```
 
-The default configuration has a FastTrack rule, and simple queues do not limit FastTracked connections. See [Simple queue](../firewall-and-quality-of-service/queues/simple-queue) before you rely on these queues.
+The default configuration has a FastTrack rule, and simple queues do not limit FastTracked connections. See [Simple queue](../../firewall-and-quality-of-service/queues/simple-queue/) before you rely on these queues.
 
 Framed-IP-Address or Framed-Pool from the server replaces `remote-address` of the PPP profile. Settings that the server does not send come from the default profile of the PPP server (`default-profile` in the settings of the server). `Mikrotik-Group` in the reply selects another PPP profile for the user.
 
@@ -63,7 +63,7 @@ This example lets administrators log in to the router with accounts from the sam
 /user/aaa/set use-radius=yes
 ```
 
-On the server, `Mikrotik-Group` names the [user group](user) of the account:
+On the server, `Mikrotik-Group` names the [user group](../user/) of the account:
 
 ```text
 netadmin Cleartext-Password := "Example-pass-2"
@@ -83,14 +83,14 @@ Columns: WHEN, NAME, ADDRESS, VIA
 `ADDRESS` is the address that the administrator logged in from.
 
 :::warning
-Every account that the server accepts for a login request can log in to the router. An account without `Mikrotik-Group`, or with a group that does not exist on the router, gets the group set in `default-group` of `/user/aaa`, which is `read` by default. The `read` group can do more than look: see [User](user) for its policies. When the same server also holds PPP or HotSpot users, configure it to accept requests with Service-Type `Login` only for administrator accounts.
+Every account that the server accepts for a login request can log in to the router. An account without `Mikrotik-Group`, or with a group that does not exist on the router, gets the group set in `default-group` of `/user/aaa`, which is `read` by default. The `read` group can do more than look: see [User](../user/) for its policies. When the same server also holds PPP or HotSpot users, configure it to accept requests with Service-Type `Login` only for administrator accounts.
 :::
 
 The router does not ask the server about names that exist in `/user`, so keep a local administrator account for the time when the server cannot be reached.
 
 ## Authorize DHCP clients
 
-With RADIUS, the [DHCP server](../network-management/dhcp/server) asks the RADIUS server before it gives a lease. The server can set the address, the lease time and a rate limit for each device. The example uses the DHCP server of the default configuration, `defconf`:
+With RADIUS, the [DHCP server](../../network-management/dhcp/server/) asks the RADIUS server before it gives a lease. The server can set the address, the lease time and a rate limit for each device. The example uses the DHCP server of the default configuration, `defconf`:
 
 ```ros
 /radius/set [find address=192.0.2.10] service=ppp,login,dhcp
@@ -121,11 +121,11 @@ A device that the server rejects gets no address. Add all devices of the network
 
 ## Authenticate HotSpot users
 
-Add `hotspot` to the services of the entry and set `use-radius=yes` in the HotSpot server profile. The [HotSpot](hotspot-captive-portal/) page describes the HotSpot server and its profiles.
+Add `hotspot` to the services of the entry and set `use-radius=yes` in the HotSpot server profile. The [HotSpot](../hotspot-captive-portal/) page describes the HotSpot server and its profiles.
 
 ## Authenticate IPsec users
 
-An IKEv2 server can pass the EAP authentication of its clients to RADIUS. [IPsec](../virtual-private-networks/ipsec/) has the complete server setup; this example shows the RADIUS part. The server certificate is `ike-server`. Add `ipsec` to the services of the entry and set `auth-method=eap-radius` in the identity:
+An IKEv2 server can pass the EAP authentication of its clients to RADIUS. [IPsec](../../virtual-private-networks/ipsec/) has the complete server setup; this example shows the RADIUS part. The server certificate is `ike-server`. Add `ipsec` to the services of the entry and set `auth-method=eap-radius` in the identity:
 
 ```ros
 /radius/set [find address=192.0.2.10] \
@@ -157,7 +157,7 @@ Columns: ID, STATE, UPTIME, PH2-TOTAL, REMOTE-ADDRESS, DYNAMIC-ADDRESS
 
 ## Authenticate Dot1X clients
 
-The [Dot1X](dot1x) server passes the EAP authentication of the devices on an Ethernet port to RADIUS. Add `dot1x` to the services of the entry and add the port to the Dot1X server:
+The [Dot1X](../dot1x/) server passes the EAP authentication of the devices on an Ethernet port to RADIUS. Add `dot1x` to the services of the entry and add the port to the Dot1X server:
 
 ```ros
 /radius/set [find address=192.0.2.10] \
@@ -178,7 +178,7 @@ Columns: INTERFACE, STATUS
 0  ether2     authorized
 ```
 
-With `auth-types=mac-auth`, the router sends the MAC address of the device as the user name, by default with an empty password, as the DHCP server does. `mac-auth-mode` and `radius-mac-format` of the [Dot1X](dot1x) server change the password and the format of the address.
+With `auth-types=mac-auth`, the router sends the MAC address of the device as the user name, by default with an empty password, as the DHCP server does. `mac-auth-mode` and `radius-mac-format` of the [Dot1X](../dot1x/) server change the password and the format of the address.
 
 ## Send accounting
 
@@ -287,7 +287,7 @@ Some vendors call the Disconnect-Request a Packet of Disconnect (PoD).
 
 With RadSec, the requests come inside the TLS connection to the server, not to `port` of `/radius/incoming`.
 
-[User Manager](user-manager) sends these requests itself, for example when the plan of a connected user changes.
+[User Manager](../user-manager/) sends these requests itself, for example when the plan of a connected user changes.
 
 ### Send the requests from FreeRADIUS
 
@@ -390,7 +390,7 @@ RadSec carries RADIUS over TLS on TCP port 2083. Use it when the path between th
 - The certificate authority that signed the certificate of the server, as a trusted certificate.
 - A server certificate that contains the address set in `address` of the entry.
 
-[Certificates](certificates) explains how to create, sign, export and import certificates. In this example the client certificate is imported with the name `radius-client`. Change the entry to RadSec:
+[Certificates](../certificates/) explains how to create, sign, export and import certificates. In this example the client certificate is imported with the name `radius-client`. Change the entry to RadSec:
 
 ```ros
 /radius/set [find address=192.0.2.10] protocol=radsec \
@@ -411,7 +411,7 @@ After the first request, `status` shows the state of the TLS connection:
 - With RadSec, the router connects to TCP port 2083. `authentication-port` and `accounting-port` are not used.
 - `secret` is not used. RFC 6614 sets the shared secret of RadSec to `radsec`: configure this secret on a server that asks for one.
 
-When the server is [User Manager](user-manager) on another router, set the server certificate and mark the router entry as a RadSec client:
+When the server is [User Manager](../user-manager/) on another router, set the server certificate and mark the router entry as a RadSec client:
 
 ```ros
 /user-manager/set enabled=yes radsec-certificate=radius-server
@@ -476,7 +476,7 @@ An entry is used for a request when all of these match:
 
 A user who logs in as `EXAMPLE\alice` is sent to the server as `alice`, with `EXAMPLE` in the MS-CHAP-Domain attribute. A user who logs in as `alice@example.org` is sent with the complete name, and `example.org` in MS-CHAP-Domain.
 
-Put the entries with a `domain` before the entries with an empty `domain`. When the server of the first matching entry refuses the user, the router does not ask the next entry. [User Manager](user-manager) has an example that sends the users of a partner realm to the server of the partner.
+Put the entries with a `domain` before the entries with an empty `domain`. When the server of the first matching entry refuses the user, the router does not ask the next entry. [User Manager](../user-manager/) has an example that sends the users of a partner realm to the server of the partner.
 
 A HotSpot server profile with `radius-default-domain` sends all logins of the profile to the entry with the same `domain`, also names that have another domain. The name is sent as the user typed it, and the default domain is in MS-CHAP-Domain and Mikrotik-Realm.
 
@@ -569,8 +569,8 @@ The password attributes depend on the authentication method. Router login uses M
 - **Mikrotik-Wireless-Enc-Key** - WEP encryption key for the client (wireless only).
 - **Mikrotik-Wireless-VLANID** - VLAN ID for the client (wireless only).
 - **Mikrotik-Wireless-VLANIDtype** - VLAN ID type for the client: 0 - 802.1q tag, 1 - 802.1ad tag (wireless only).
-- **Mikrotik-Switching-Filter** - Dynamic switch rules for a client that the [Dot1X](dot1x) server authenticates.
-- **Tunnel-Type**, **Tunnel-Medium-Type**, **Tunnel-Private-Group-ID** - VLAN of a client that the [Dot1X](dot1x) server authenticates.
+- **Mikrotik-Switching-Filter** - Dynamic switch rules for a client that the [Dot1X](../dot1x/) server authenticates.
+- **Tunnel-Type**, **Tunnel-Medium-Type**, **Tunnel-Private-Group-ID** - VLAN of a client that the [Dot1X](../dot1x/) server authenticates.
 - **Mikrotik-Rate-Limit** - Data rate limit for the client. See Rate limit format.
 - **Mikrotik-Group** - Router login - name of the user group; HotSpot - name of the HotSpot user profile; PPP - name of the PPP profile.
 - **Mikrotik-Advertise-URL** - URL of the page with advertisements that is displayed to HotSpot clients. If this attribute is sent, advertisements are enabled, including the transparent proxy, even if they are disabled in the user profile. The server can send the attribute several times; the URLs are used in turn.
@@ -773,11 +773,11 @@ The vendor ID of MikroTik is 14988.
 
 ## Read more
 
-- [`/radius`](../cli-reference/radius/), [`/radius/monitor`](../cli-reference/radius/monitor), [`/radius/incoming`](../cli-reference/radius/incoming/), [`/radius/incoming/monitor`](../cli-reference/radius/incoming/monitor)
-- [User](user)
-- [PPP AAA](ppp-aaa)
-- [HotSpot](hotspot-captive-portal/)
-- [Dot1X](dot1x)
-- [IPsec](../virtual-private-networks/ipsec/)
-- [User Manager](user-manager)
-- [Certificates](certificates)
+- [`/radius`](../../cli-reference/radius/), [`/radius/monitor`](../../cli-reference/radius/monitor/), [`/radius/incoming`](../../cli-reference/radius/incoming/), [`/radius/incoming/monitor`](../../cli-reference/radius/incoming/monitor/)
+- [User](../user/)
+- [PPP AAA](../ppp-aaa/)
+- [HotSpot](../hotspot-captive-portal/)
+- [Dot1X](../dot1x/)
+- [IPsec](../../virtual-private-networks/ipsec/)
+- [User Manager](../user-manager/)
+- [Certificates](../certificates/)

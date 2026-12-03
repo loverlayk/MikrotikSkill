@@ -6,7 +6,7 @@
 
 The Apps menu provides a catalog of applications you can run on RouterOS. An app can contain one or more containers, and RouterOS creates the required container configuration, VETH interface, bridge port, firewall rules, and reverse proxy entry. The catalog is maintained by MikroTik and sources images from Docker Hub, GCR, Quay, and other registries. You can edit an app's configuration before you enable it and view its YAML at any time.
 
-The [list of available Apps](available-apps) shows the catalog. The same YAML format is used by catalog apps and custom apps.
+The [list of available Apps](available-apps/) shows the catalog. The same YAML format is used by catalog apps and custom apps.
 
 ## Prerequisites
 
@@ -67,7 +67,7 @@ The first enable pulls and extracts the images, creates the network, and starts 
 
 While the app starts, `status` shows `downloading/extracting` or `starting`. When the app runs, `status` is empty, flag `R` appears, and `ui-url` contains the access URL.
 
-With `use-https=yes`, RouterOS creates a reverse proxy rule and uses the app certificate from `/app/settings`. The URL uses the cloud hostname. Without a working app certificate, an app with `use-https=yes` stays in `status=wait for reverse proxy`; set `use-https=no` on the app to use plain HTTP instead. With `use-https=no`, the URL is `http://<router-ip>:<port>`. An app with a port named `web` gets a UI URL. See [Container apps](../../network-management/proxy/reverse-proxy#container-apps) for the reverse proxy details.
+With `use-https=yes`, RouterOS creates a reverse proxy rule and uses the app certificate from `/app/settings`. The URL uses the cloud hostname. Without a working app certificate, an app with `use-https=yes` stays in `status=wait for reverse proxy`; set `use-https=no` on the app to use plain HTTP instead. With `use-https=no`, the URL is `http://<router-ip>:<port>`. An app with a port named `web` gets a UI URL. See [Container apps](../../network-management/proxy/reverse-proxy/#container-apps) for the reverse proxy details.
 
 ## Manage apps
 
@@ -509,7 +509,7 @@ Set `router-ip` before enabling an app so that its generated URLs and environmen
 ## Related topics
 
 - [Container](../) for manual container configuration.
-- [VETH](../veth) for virtual Ethernet interfaces.
-- [Reverse proxy](../../network-management/proxy/reverse-proxy#container-apps) for HTTPS app URLs.
-- [Certificates](../../authentication-authorization-accounting/certificates) for certificate management.
-- [List of available Apps](available-apps).
+- [VETH](../veth/) for virtual Ethernet interfaces.
+- [Reverse proxy](../../network-management/proxy/reverse-proxy/#container-apps) for HTTPS app URLs.
+- [Certificates](../../authentication-authorization-accounting/certificates/) for certificate management.
+- [List of available Apps](available-apps/).

@@ -16,15 +16,15 @@ The protocols are in three groups:
 
 | You want to | See |
 | :-- | :-- |
-| Connect the networks of two offices | [Site-to-site tunnel](site-to-site) |
-| Run dynamic routing over the tunnel, or route traffic into it | [Route-based IPsec with XFRM](route-based-ipsec-xfrm) |
-| Let remote computers and phones connect with certificates | [Road warrior with certificates](road-warrior-ikev2-certificates) |
-| Let remote users connect with a user name and a password | [Road warrior with EAP and User Manager](road-warrior-ikev2-eap) |
-| Protect an L2TP, GRE, IPIP or EoIP tunnel with a shared key | `ipsec-secret` of the tunnel: see [L2TP](../l2tp/), [GRE](../gre), [IPIP](../ipip), [EoIP](../eoip) |
-| Allow only encrypted traffic, or use a certain WAN address | [Firewall and routing for IPsec](firewall-and-routing) |
-| Find why a tunnel does not work | [Troubleshooting](troubleshooting) |
-| Connect to NordVPN | [IKEv2 EAP between NordVPN and RouterOS](ikev2-eap-between-nordvpn-and-routeros) |
-| Add a post-quantum pre-shared key (PPK) with quantum key distribution | [QKD integration in RouterOS IPsec](qkd-integration-in-routeros-ipsec-ppk) |
+| Connect the networks of two offices | [Site-to-site tunnel](site-to-site/) |
+| Run dynamic routing over the tunnel, or route traffic into it | [Route-based IPsec with XFRM](route-based-ipsec-xfrm/) |
+| Let remote computers and phones connect with certificates | [Road warrior with certificates](road-warrior-ikev2-certificates/) |
+| Let remote users connect with a user name and a password | [Road warrior with EAP and User Manager](road-warrior-ikev2-eap/) |
+| Protect an L2TP, GRE, IPIP or EoIP tunnel with a shared key | `ipsec-secret` of the tunnel: see [L2TP](../l2tp/), [GRE](../gre/), [IPIP](../ipip/), [EoIP](../eoip/) |
+| Allow only encrypted traffic, or use a certain WAN address | [Firewall and routing for IPsec](firewall-and-routing/) |
+| Find why a tunnel does not work | [Troubleshooting](troubleshooting/) |
+| Connect to NordVPN | [IKEv2 EAP between NordVPN and RouterOS](ikev2-eap-between-nordvpn-and-routeros/) |
+| Add a post-quantum pre-shared key (PPK) with quantum key distribution | [QKD integration in RouterOS IPsec](qkd-integration-in-routeros-ipsec-ppk/) |
 
 ## The configuration menus
 
@@ -32,13 +32,13 @@ An IPsec connection in RouterOS is built from several entries under `/ip/ipsec`:
 
 | Menu | What it has |
 | :-- | :-- |
-| [`profile`](../../cli-reference/ip/ipsec/profile) | The algorithms and timers of the IKE connection (phase 1). |
-| [`proposal`](../../cli-reference/ip/ipsec/proposal) | The algorithms and the lifetime of the encrypted traffic (phase 2). |
-| [`peer`](../../cli-reference/ip/ipsec/peer) | The other side: its address, the IKE version (`exchange-mode`) and the profile. A peer with `passive=yes` waits for connections. |
-| [`identity`](../../cli-reference/ip/ipsec/identity) | How the two sides authenticate each other: a pre-shared key, certificates or EAP. It also selects the mode config and the policy group for the peer. |
+| [`profile`](../../cli-reference/ip/ipsec/profile/) | The algorithms and timers of the IKE connection (phase 1). |
+| [`proposal`](../../cli-reference/ip/ipsec/proposal/) | The algorithms and the lifetime of the encrypted traffic (phase 2). |
+| [`peer`](../../cli-reference/ip/ipsec/peer/) | The other side: its address, the IKE version (`exchange-mode`) and the profile. A peer with `passive=yes` waits for connections. |
+| [`identity`](../../cli-reference/ip/ipsec/identity/) | How the two sides authenticate each other: a pre-shared key, certificates or EAP. It also selects the mode config and the policy group for the peer. |
 | [`policy`](../../cli-reference/ip/ipsec/policy/) | Which traffic is encrypted: source and destination addresses, and the peer. A policy with `template=yes` is a pattern for the policies that are made dynamically. |
-| [`policy/group`](../../cli-reference/ip/ipsec/policy/group) | A name that connects policy templates to identities. |
-| [`mode-config`](../../cli-reference/ip/ipsec/mode-config) | Addresses, DNS servers and networks that a server gives to remote clients, or that a client asks for. |
+| [`policy/group`](../../cli-reference/ip/ipsec/policy/group/) | A name that connects policy templates to identities. |
+| [`mode-config`](../../cli-reference/ip/ipsec/mode-config/) | Addresses, DNS servers and networks that a server gives to remote clients, or that a client asks for. |
 | [`active-peers`](../../cli-reference/ip/ipsec/active-peers/) | The IKE connections that exist now. |
 | [`installed-sa`](../../cli-reference/ip/ipsec/installed-sa/) | The security associations (SAs) that encrypt traffic now. |
 

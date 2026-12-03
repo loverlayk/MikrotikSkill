@@ -8,7 +8,7 @@
 **Conditions:** !smips
 **Type:** Command
 
-Sends a series of ICMP echo requests to one host and shows only the totals. Not available on SMIPS devices. Needs the `traffic-gen` device-mode feature; without it the command fails with `failure: not allowed by device-mode`. For examples, see [Flood Ping](../../diagnostics-monitoring-and-troubleshooting/flood-ping).
+Sends a series of ICMP echo requests to one host and shows only the totals. Not available on SMIPS devices. Needs the `traffic-gen` device-mode feature; without it the command fails with `failure: not allowed by device-mode`. For examples, see [Flood Ping](../../../diagnostics-monitoring-and-troubleshooting/flood-ping/).
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="address" typ="alt { ipv6: ip6Addr

@@ -8,7 +8,7 @@ Connection rate is a firewall matcher that selects packets by the present speed 
 
 ## How it works
 
-Each entry in the [connection tracking](../connection-tracking) table represents bidirectional communication. Every time a packet is associated with an entry, the size of the packet (including the IP header) is added to the byte counter of the entry. The `connection-bytes` matcher compares this counter, so it includes both directions, upload and download.
+Each entry in the [connection tracking](../../connection-tracking/) table represents bidirectional communication. Every time a packet is associated with an entry, the size of the packet (including the IP header) is added to the byte counter of the entry. The `connection-bytes` matcher compares this counter, so it includes both directions, upload and download.
 
 The `connection-rate` matcher compares the present rate of the connection, in bits per second. It is the rate of both directions together. The connection table shows the rate of each direction as `orig-rate` and `repl-rate` in `/ip/firewall/connection/print detail`.
 
@@ -44,7 +44,7 @@ Your network can have other values of `connection-bytes` for web browsing and of
 The example assumes a 6 Mbit/s upload and download connection to the ISP. For another connection, set `max-limit` of the `upload` and `download` queues to its rate and keep the sum of the two `limit-at` values of each direction within `max-limit`. The rules mark IPv4 traffic. `ether1` is the WAN interface and `bridge` is the LAN interface, as in the default configuration.
 
 :::warning
-The queues of this example select traffic by packet marks. Mangle rules do not process FastTracked packets, and the default configuration FastTracks established connections. This example marks every forwarded connection, so disable the FastTrack rule first, see [Before you start: FastTrack](../queues/simple-queue#before-you-start-fasttrack).
+The queues of this example select traffic by packet marks. Mangle rules do not process FastTracked packets, and the default configuration FastTracks established connections. This example marks every forwarded connection, so disable the FastTrack rule first, see [Before you start: FastTrack](../../queues/simple-queue/#before-you-start-fasttrack).
 :::
 
 ### Mark the connections and packets
@@ -75,7 +75,7 @@ add chain=forward action=mark-packet new-packet-mark=other_traffic \
 
 ### Queue the traffic
 
-The queue tree is attached to the interfaces. The `other` queues have the higher priority and a guaranteed 4 Mbit/s, and the `heavy` queues are guaranteed 2 Mbit/s. See [HTB](../queues/htb-hierarchical-token-bucket) for `limit-at`, `max-limit` and `priority`.
+The queue tree is attached to the interfaces. The `other` queues have the higher priority and a guaranteed 4 Mbit/s, and the `heavy` queues are guaranteed 2 Mbit/s. See [HTB](../../queues/htb-hierarchical-token-bucket/) for `limit-at`, `max-limit` and `priority`.
 
 ```ros
 /queue/tree
@@ -91,7 +91,7 @@ add name=heavy_download parent=download packet-mark=heavy_traffic \
     limit-at=2M max-limit=6M priority=8
 ```
 
-If the router has more than one WAN or more than one LAN interface, mark upload and download with different packet marks and attach the queues to `parent=global`, see [Queue tree](../queues/queue-tree).
+If the router has more than one WAN or more than one LAN interface, mark upload and download with different packet marks and attach the queues to `parent=global`, see [Queue tree](../../queues/queue-tree/).
 
 ### Check that it works
 

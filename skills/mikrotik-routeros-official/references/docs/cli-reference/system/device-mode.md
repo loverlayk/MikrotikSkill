@@ -7,7 +7,7 @@
 ## system/device-mode 
 **Type:** Settings Directory
 
-Current device-mode settings. The mode and the per-feature switches apply at startup and can be changed only with [`update`](update), which requires physical confirmation. See the [Device mode](../../../system-information-and-utilities/device-mode) guide.
+Current device-mode settings. The mode and the per-feature switches apply at startup and can be changed only with [`update`](update/), which requires physical confirmation. See the [Device mode](../../../system-information-and-utilities/device-mode/) guide.
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
 <ArgTableRow arg="mode" typ="enum">

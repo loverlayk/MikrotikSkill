@@ -24,7 +24,7 @@ Use FQ-CoDel when you require per-flow fairness and active queue management with
 
 ## Basic configuration
 
-CAKE is a queue type, not a complete traffic-matching rule. Creating a CAKE entry under `/queue/type` defines a reusable queue profile but does not process any traffic by itself. Assign that profile to a Simple Queue, Queue Tree, or Interface Queue. See the generated [`/queue/type` CLI reference](../../../cli-reference/queue/type) for the complete list of properties and accepted values.
+CAKE is a queue type, not a complete traffic-matching rule. Creating a CAKE entry under `/queue/type` defines a reusable queue profile but does not process any traffic by itself. Assign that profile to a Simple Queue, Queue Tree, or Interface Queue. See the generated [`/queue/type` CLI reference](../../../../cli-reference/queue/type/) for the complete list of properties and accepted values.
 
 The following example applies the same CAKE profile to both directions of a Simple Queue. HTB supplies the upload and download limits, so CAKE's internal shaper remains unlimited:
 
@@ -96,7 +96,7 @@ Check that both queues count traffic:
 
 ## Memory limit
 
-The rate limit and the memory limit are different settings. Queue rate limits, described in [Queues](../), use `max-limit` with HTB to control how fast packets leave the queue. `cake-memlimit` controls how much queued traffic the CAKE instance can hold in memory before it starts to drop packets.
+The rate limit and the memory limit are different settings. Queue rate limits, described in [Queues](../../), use `max-limit` with HTB to control how fast packets leave the queue. `cake-memlimit` controls how much queued traffic the CAKE instance can hold in memory before it starts to drop packets.
 
 CAKE can either drop excess packets or keep them queued in memory. When the memory limit is reached, CAKE drops packets. The `cake-memlimit` property selects the memory bound. It belongs to the queue type in `/queue/type`, not to `/queue/simple`.
 
@@ -123,7 +123,7 @@ add name=limited parent=ether1 max-limit=9M queue=cake-limited \
     packet-mark=no-mark
 ```
 
-A limit that is too low causes earlier packet drops. This is normal active queue management (AQM) behavior. When `cake-memlimit` is not set, the effective buffer can be much larger. The packet-count queue size described in [Queue size](../queue-size) does not control CAKE memory use.
+A limit that is too low causes earlier packet drops. This is normal active queue management (AQM) behavior. When `cake-memlimit` is not set, the effective buffer can be much larger. The packet-count queue size described in [Queue size](../../queue-size/) does not control CAKE memory use.
 
 :::warning
 On devices with limited RAM, an unconstrained CAKE queue can exhaust memory. Set `cake-memlimit` when CAKE is used on a simple queue.
@@ -162,7 +162,7 @@ A shaped CAKE instance does not divide its packet processing across multiple CPU
 :::
 
 :::note
-FastTracked traffic bypasses Simple Queues and Queue Trees with `parent=global`. Queue Trees parented directly to an interface can process FastTracked traffic. See [FastTrack](../../connection-tracking#fasttrack).
+FastTracked traffic bypasses Simple Queues and Queue Trees with `parent=global`. Queue Trees parented directly to an interface can process FastTracked traffic. See [FastTrack](../../../connection-tracking/#fasttrack).
 :::
 
 ## Overhead compensation

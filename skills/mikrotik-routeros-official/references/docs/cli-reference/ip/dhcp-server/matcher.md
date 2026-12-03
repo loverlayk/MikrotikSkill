@@ -7,7 +7,7 @@
 ## ip/dhcp-server/matcher 
 **Type:** Directory
 
-Assigns addresses from a specific IP pool to clients whose request contains a matching DHCP option, for example a vendor class identifier or host name. Clients with a static lease keep their static lease even when a matcher matches them. For examples, see [DHCP Server](../../../network-management/dhcp/server).
+Assigns addresses from a specific IP pool to clients whose request contains a matching DHCP option, for example a vendor class identifier or host name. Clients with a static lease keep their static lease even when a matcher matches them. For examples, see [DHCP Server](../../../../network-management/dhcp/server/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">The matcher is disabled.</ArgTableRow>

@@ -21,7 +21,7 @@ graph LR
     post --> out(["Out-interface"])
 ```
 
-[Packet flow in RouterOS](../packet-flow-in-routeros#chains) shows all the steps of each chain in their order.
+[Packet flow in RouterOS](../../packet-flow-in-routeros/#chains) shows all the steps of each chain in their order.
 
 - **input** - processes packets that enter the router and have one of the addresses of the router as their destination. Packets that pass through the router are not processed by the rules of the input chain.
 - **forward** - processes packets that pass through the router.
@@ -121,7 +121,7 @@ The rule accepts the neighbor's address only on the `WAN` interfaces, so a packe
 another interface does not match.
 
 The rules accept the protocol from every device on that link. Protect OSPF with
-[authentication](../../user-guides/routing-and-networking-protocols/unicast/ospf/) when other devices
+[authentication](../../../user-guides/routing-and-networking-protocols/unicast/ospf/) when other devices
 can reach the link.
 
 To check the rules, look at their counters and at the neighbors of each protocol:
@@ -133,7 +133,7 @@ To check the rules, look at their counters and at the neighbors of each protocol
 /routing/bgp/session/print
 ```
 
-The protocol pages describe the rest of the setup: [OSPF](../../user-guides/routing-and-networking-protocols/unicast/ospf/), [BFD](../../user-guides/routing-and-networking-protocols/unicast/bfd), [RIP](../../user-guides/routing-and-networking-protocols/unicast/rip) and [BGP](../../user-guides/routing-and-networking-protocols/unicast/bgp/peering-sessions).
+The protocol pages describe the rest of the setup: [OSPF](../../../user-guides/routing-and-networking-protocols/unicast/ospf/), [BFD](../../../user-guides/routing-and-networking-protocols/unicast/bfd/), [RIP](../../../user-guides/routing-and-networking-protocols/unicast/rip/) and [BGP](../../../user-guides/routing-and-networking-protocols/unicast/bgp/peering-sessions/).
 
 ### Block a device from the internet
 
@@ -279,7 +279,7 @@ remove [find dst-address=203.0.113.10]
 
 The packets of a FastTracked connection that take the fast path bypass the filter rules. When the connection is removed from the list, its next packets go through the rules again and reach the drop rule.
 
-Removing a connection without the drop rule does not stop it: with the default `loose-tcp-tracking=yes` setting, the router adds the connection to the list again when its next packet arrives. See [Connection tracking](../connection-tracking).
+Removing a connection without the drop rule does not stop it: with the default `loose-tcp-tracking=yes` setting, the router adds the connection to the list again when its next packet arrives. See [Connection tracking](../../connection-tracking/).
 
 To check, look at the counters of the rule, and make sure that the connection list has no entry for the address: `/ip/firewall/connection/print where dst-address=203.0.113.10`.
 
@@ -307,7 +307,7 @@ add list=WAN interface=ether1
 add list=LAN interface=bridge
 ```
 
-The filter does not translate addresses. For internet access of a network with private addresses, the router also needs a source NAT rule, see [NAT](./nat).
+The filter does not translate addresses. For internet access of a network with private addresses, the router also needs a source NAT rule, see [NAT](../nat/).
 
 Follow these rules of thumb:
 
@@ -320,7 +320,7 @@ Follow these rules of thumb:
 The input chain protects the router itself. In this example, any address can send ICMP packets to the router, for example a ping. Only the addresses 192.168.88.2-192.168.88.254 of the local network have access to everything else. Replace the range with the addresses of your network.
 
 :::warning
-The last rule of this block drops every connection to the router that the rules before it do not accept. Before you add the rules, make sure that the address from which you manage the router is in the `allowed_to_router` list and that its interface is in the `LAN` list, or use [Safe Mode](../../management-tools/console#safe-mode), so that you do not lock yourself out.
+The last rule of this block drops every connection to the router that the rules before it do not accept. Before you add the rules, make sure that the address from which you manage the router is in the `allowed_to_router` list and that its interface is in the `LAN` list, or use [Safe Mode](../../../management-tools/console/#safe-mode), so that you do not lock yourself out.
 :::
 
 ```ros
@@ -438,7 +438,7 @@ The IPv6 firewall follows the same idea as the IPv4 firewall, but IPv6 needs mor
 First create an address list with the addresses of your local network: the link-local addresses, the public prefix that your provider has assigned, and a ULA prefix if you use one. Replace `2001:db8:1::/48` and `fd12:672e:6f65:8899::/64` with your prefixes. The same list is used for the devices of the local network in the next section: a device whose address is not in the list can send only ICMPv6 to the internet.
 
 :::warning
-The last rule of this block drops every connection to the router that the rules before it do not accept. Before you add the rules, make sure that the address from which you manage the router is in the `allowed` list and that its interface is in the `LAN` list, or use [Safe Mode](../../management-tools/console#safe-mode).
+The last rule of this block drops every connection to the router that the rules before it do not accept. Before you add the rules, make sure that the address from which you manage the router is in the `allowed` list and that its interface is in the `LAN` list, or use [Safe Mode](../../../management-tools/console/#safe-mode).
 :::
 
 Then add the input rules:
@@ -513,14 +513,14 @@ add chain=forward action=drop comment="Drop everything else"
 
 The firewall RAW table drops or bypasses packets before connection tracking, which reduces the load on the CPU. It is well suited for DoS and DDoS attack mitigation.
 
-The RAW table has its own chains, `prerouting` and `output`, and does not have matchers that depend on connection tracking. Chains, properties and examples are described on the [RAW](./raw) page.
+The RAW table has its own chains, `prerouting` and `output`, and does not have matchers that depend on connection tracking. Chains, properties and examples are described on the [RAW](../raw/) page.
 
 ## Read more
 
-- [Common Firewall Matchers and Actions](./common-firewall-matchers-and-actions) - rule counters and the order of the matchers.
-- [Connection tracking](../connection-tracking) - connection states and FastTrack.
-- [Building advanced firewall](../user-guides/building-advanced-firewall)
-- [Connection Rate](../user-guides/connection-rate)
-- [SSH brute-force protection](../user-guides/bruteforce-prevention)
-- [Syn/DoS protection](../user-guides/ddos-protection)
-- CLI reference: [`/ip/firewall/filter`](../../cli-reference/ip/firewall/filter), [`/ipv6/firewall/filter`](../../cli-reference/ipv6/firewall/filter)
+- [Common Firewall Matchers and Actions](../common-firewall-matchers-and-actions/) - rule counters and the order of the matchers.
+- [Connection tracking](../../connection-tracking/) - connection states and FastTrack.
+- [Building advanced firewall](../../user-guides/building-advanced-firewall/)
+- [Connection Rate](../../user-guides/connection-rate/)
+- [SSH brute-force protection](../../user-guides/bruteforce-prevention/)
+- [Syn/DoS protection](../../user-guides/ddos-protection/)
+- CLI reference: [`/ip/firewall/filter`](../../../cli-reference/ip/firewall/filter/), [`/ipv6/firewall/filter`](../../../cli-reference/ipv6/firewall/filter/)

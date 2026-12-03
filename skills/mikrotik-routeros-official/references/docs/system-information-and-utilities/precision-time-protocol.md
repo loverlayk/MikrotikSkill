@@ -18,7 +18,7 @@ PTP support is hardware dependent; see [supported devices](#supported-devices). 
 
 ## Configure PTP
 
-Configuration has two steps: create a PTP profile in [`/system/ptp`](../cli-reference/system/ptp), then assign the ports that participate in it in [`/system/ptp/port`](../cli-reference/system/ptp/port).
+Configuration has two steps: create a PTP profile in [`/system/ptp`](../../cli-reference/system/ptp/), then assign the ports that participate in it in [`/system/ptp/port`](../../cli-reference/system/ptp/port/).
 
 Create a profile instance (this example uses the 802.1AS profile):
 
@@ -44,7 +44,7 @@ Then assign the ports of the profile. Here sfp28-12 is connected to the grandmas
 /system/ptp/port/add interface=sfp28-12 ptp=ptp1
 ```
 
-A port can also have its role pinned instead of letting the best master clock algorithm decide: with `role=bmca` the algorithm chooses master or slave, on a known topology you can pin a port directly with `role=master` or `role=slave`. `ptp-mode` in [`/system/ptp`](../cli-reference/system/ptp) selects between ordinary-clock and transparent-clock behaviour.
+A port can also have its role pinned instead of letting the best master clock algorithm decide: with `role=bmca` the algorithm chooses master or slave, on a known topology you can pin a port directly with `role=master` or `role=slave`. `ptp-mode` in [`/system/ptp`](../../cli-reference/system/ptp/) selects between ordinary-clock and transparent-clock behaviour.
 
 ### PTP on VLAN ports
 
@@ -62,12 +62,12 @@ When PTP ports are also part of VLANs on your boundary clock device, you must ad
 
 This is necessary because the bridge interface functions as a bridge port towards the CPU. Therefore, it must be included in the VLAN table along with the PTP ports, so packets can be correctly received from the physical port and forwarded to the CPU through the bridge.
 
-If PTP instead arrives tagged over a trunk port, set the tag directly on the PTP port with `vlan-id` in [`/system/ptp/port`](../cli-reference/system/ptp/port).
+If PTP instead arrives tagged over a trunk port, set the tag directly on the PTP port with `vlan-id` in [`/system/ptp/port`](../../cli-reference/system/ptp/port/).
 
 :::note
 This applies to the IPv4 and L2-forwardable (01-1B-19-00-00-00) transport modes. The only exception is L2-non-forwardable (01-80-C2-00-00-0E), where the bridge does not have to be included in the bridge VLAN table.
 
-To check the default (auto) transport mode values for each profile, refer to the [`transport`](../cli-reference/system/ptp) description in the CLI reference.
+To check the default (auto) transport mode values for each profile, refer to the [`transport`](../../cli-reference/system/ptp/) description in the CLI reference.
 :::
 
 ### PTP with IGMP snooping
@@ -93,7 +93,7 @@ Check whether the ports are up and running first:
 
 The `state`, `delay` and `as-capable` columns show where a port is stuck before synchronization settles.
 
-Then monitor the profile instance (by number or name) with [`/system/ptp/monitor`](../cli-reference/system/ptp/monitor):
+Then monitor the profile instance (by number or name) with [`/system/ptp/monitor`](../../cli-reference/system/ptp/monitor/):
 
 ```ros
 /system/ptp/monitor ptp1
@@ -159,4 +159,4 @@ Profiles preset the parameters whose values you left at `auto`:
 - L2-forwardable uses the multicast MAC 01-1B-19-00-00-00, which PTP-unaware bridges forward; L2-non-forwardable uses 01-80-C2-00-00-0E, which compliant bridges cannot forward, so PTP communication stays on the local link.
 - Domains separate independent PTP instances on one network; allowed ranges differ per profile (0-127 for most profiles, 24-43 for G.8275.1).
 
-For all parameters, see the [`/system/ptp`](../cli-reference/system/ptp), [`/system/ptp/port`](../cli-reference/system/ptp/port), [`/system/ptp/status`](../cli-reference/system/ptp/status) and [`/system/ptp/monitor`](../cli-reference/system/ptp/monitor) CLI reference pages.
+For all parameters, see the [`/system/ptp`](../../cli-reference/system/ptp/), [`/system/ptp/port`](../../cli-reference/system/ptp/port/), [`/system/ptp/status`](../../cli-reference/system/ptp/status/) and [`/system/ptp/monitor`](../../cli-reference/system/ptp/monitor/) CLI reference pages.

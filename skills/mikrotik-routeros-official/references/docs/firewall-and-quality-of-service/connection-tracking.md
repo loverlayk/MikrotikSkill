@@ -67,7 +67,7 @@ The IPv6 connections are in the `/ipv6/firewall/connection` menu, with the same 
 /ipv6/firewall/connection/print
 ```
 
-All flags and properties are described in the CLI reference of [`/ip/firewall/connection`](../cli-reference/ip/firewall/connection) and [`/ipv6/firewall/connection`](../cli-reference/ipv6/firewall/connection).
+All flags and properties are described in the CLI reference of [`/ip/firewall/connection`](../../cli-reference/ip/firewall/connection/) and [`/ipv6/firewall/connection`](../../cli-reference/ipv6/firewall/connection/).
 
 ## Remove connections
 
@@ -89,7 +89,7 @@ When a packet arrives, connection tracking looks for its connection in the conne
 - **established** - the packet belongs to a connection in the connection list that has seen packets in both directions.
 - **related** - the packet does not belong to a connection in the list, but is related to one. Examples are ICMP error packets, such as "port unreachable", and the data connection of an FTP session.
 - **invalid** - the packet does not belong to a connection and cannot start one, for example a TCP reply to a connection that the router has not seen. Drop such packets, unless the router has asymmetric routing.
-- **untracked** - the packet was excluded from connection tracking with a [RAW](./firewall/raw) rule that has `action=notrack`.
+- **untracked** - the packet was excluded from connection tracking with a [RAW](../firewall/raw/) rule that has `action=notrack`.
 
 With these states, the firewall accepts the packets of connections that are already allowed, drops invalid packets, and applies the detailed rules only to the packets that start a connection. This also reduces the load on the CPU:
 
@@ -210,7 +210,7 @@ With `enabled=no`, the router keeps no connection list, and the firewall feature
 
 `max-entries` is the number of connections that the list can hold. It depends on the amount of RAM. The router does not reserve the memory for all entries when it starts: the list grows when needed while free RAM is available, up to 1048576 entries. `total-entries` is the number of connections in the list now.
 
-All settings are described in the CLI reference of [`/ip/firewall/connection/tracking`](../cli-reference/ip/firewall/connection/tracking).
+All settings are described in the CLI reference of [`/ip/firewall/connection/tracking`](../../cli-reference/ip/firewall/connection/tracking/).
 
 ## Features that need connection tracking
 
@@ -248,7 +248,7 @@ Packets that take the fast path bypass:
 - VRF assignment.
 
 :::warning
-The router does not apply queues, except queue trees that are attached to an interface, and firewall filter and mangle rules to FastTracked traffic. Make sure that FastTrack does not interfere with the rest of the configuration: exclude the traffic that needs these features from the `fasttrack-connection` rule. FastTrack works only with the main routing table, so also exclude the connections that use another routing table. The [Packet flow](./packet-flow-in-routeros) page has an example that excludes one host. A connection is FastTracked while a `fasttrack-connection` rule selects it. When you remove or disable that rule, the packets of the connections that are already open take the normal path again.
+The router does not apply queues, except queue trees that are attached to an interface, and firewall filter and mangle rules to FastTracked traffic. Make sure that FastTrack does not interfere with the rest of the configuration: exclude the traffic that needs these features from the `fasttrack-connection` rule. FastTrack works only with the main routing table, so also exclude the connections that use another routing table. The [Packet flow](../packet-flow-in-routeros/) page has an example that excludes one host. A connection is FastTracked while a `fasttrack-connection` rule selects it. When you remove or disable that rule, the packets of the connections that are already open take the normal path again.
 :::
 
 To check whether the firewall has a FastTrack rule:
@@ -285,4 +285,4 @@ IPv4 FastTrack is active when all of these conditions are met:
 
 FastPath and FastTrack can both be enabled, but only one of them is active at a time.
 
-The [Packet flow](./packet-flow-in-routeros) page shows where FastTrack sits in the packet flow.
+The [Packet flow](../packet-flow-in-routeros/) page shows where FastTrack sits in the packet flow.

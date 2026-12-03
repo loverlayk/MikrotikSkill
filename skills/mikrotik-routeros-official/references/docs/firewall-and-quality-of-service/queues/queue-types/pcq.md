@@ -23,7 +23,7 @@ This example limits the LAN to 20 Mbps upload and 100 Mbps download. The devices
 
 PCQ shares by packets, not by bytes: every active device sends the same number of packets. Devices that send packets of the same size get the same rate. A device that sends larger packets gets a larger part of the rate.
 
-Simple queues do not limit FastTracked connections, and the default configuration has a FastTrack rule for established connections. The first two lines of the example disable this rule. See [Simple queue](../simple-queue) for other ways to take traffic off FastTrack.
+Simple queues do not limit FastTracked connections, and the default configuration has a FastTrack rule for established connections. The first two lines of the example disable this rule. See [Simple queue](../../simple-queue/) for other ways to take traffic off FastTrack.
 
 ```ros
 /ip/firewall/filter
@@ -45,7 +45,7 @@ Check the queue. `pcq-queues` shows the number of sub-streams for upload and for
 
 ## Limit each device to a fixed rate
 
-Set `pcq-rate` to give each device its own rate limit. See [PCQ example](../pcq-example) for the complete configuration with a simple queue and with a queue tree.
+Set `pcq-rate` to give each device its own rate limit. See [PCQ example](../../pcq-example/) for the complete configuration with a simple queue and with a queue tree.
 
 ## Limit networks instead of addresses
 
@@ -83,7 +83,7 @@ Check the queue. In this output, three devices from two /30 networks are active,
 
 ## Read more
 
-- [PCQ example](../pcq-example) - a fixed rate limit for each device.
-- [Queue Burst](../queue-burst) - how burst works. PCQ has the same burst settings for each sub-stream: `pcq-burst-rate`, `pcq-burst-threshold` and `pcq-burst-time`.
-- [Queue types](./) - all kinds and the default queue types.
-- [`/queue/type` CLI reference](../../../cli-reference/queue/type) - all properties.
+- [PCQ example](../../pcq-example/) - a fixed rate limit for each device.
+- [Queue Burst](../../queue-burst/) - how burst works. PCQ has the same burst settings for each sub-stream: `pcq-burst-rate`, `pcq-burst-threshold` and `pcq-burst-time`.
+- [Queue types](../) - all kinds and the default queue types.
+- [`/queue/type` CLI reference](../../../../cli-reference/queue/type/) - all properties.

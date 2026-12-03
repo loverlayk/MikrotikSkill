@@ -7,7 +7,7 @@
 ## file/read 
 **Type:** Command
 
-Reads a chunk of a file's contents and returns it as a string in `data`. Works with files of any size, unlike the `contents` property, which is limited to just under 60 KiB. See the [Files](../../system-information-and-utilities/files#read-file-contents) guide.
+Reads a chunk of a file's contents and returns it as a string in `data`. Works with files of any size, unlike the `contents` property, which is limited to just under 60 KiB. See the [Files](../../../system-information-and-utilities/files/#read-file-contents) guide.
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="file" typ="file">Name of the file to read.</ArgTableRow>

@@ -7,7 +7,7 @@
 ## tool/sniffer/connection 
 **Type:** Directory
 
-The TCP connections seen in the last capture. See [Packet sniffer](../../../diagnostics-monitoring-and-troubleshooting/packet-sniffer).
+The TCP connections seen in the last capture. See [Packet sniffer](../../../../diagnostics-monitoring-and-troubleshooting/packet-sniffer/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="A" typ="active">Active connection.</ArgTableRow>

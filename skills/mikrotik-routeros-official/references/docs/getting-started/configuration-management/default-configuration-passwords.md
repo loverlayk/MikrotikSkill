@@ -11,7 +11,7 @@ MikroTik devices ship from the factory with a default configuration that include
 Earlier MikroTik models typically used the username `admin` with no password — type `admin` for the login and press **Enter** when prompted. Later models are manufactured with a unique default password per device.
 
 :::note[Custom-branded units]
-Custom-branded or OEM units may have a different default password. If you cannot locate a standard sticker, the device can still be reset with the **[Netinstall utility](../installation-and-upgrade/netinstall)**.
+Custom-branded or OEM units may have a different default password. If you cannot locate a standard sticker, the device can still be reset with the **[Netinstall utility](../../installation-and-upgrade/netinstall/)**.
 :::
 
 ## Where to Find the Password
@@ -40,7 +40,7 @@ Watch our video guide: [Secret CSV password file for seamless configuration](htt
 
 :::
 
-If you cannot reach the distributor or the password is not retrievable, you can still regain access by **reinstalling RouterOS** with **[Netinstall](../installation-and-upgrade/netinstall)** or performing a **[full configuration reset](./routeros-configuration-reset)**.
+If you cannot reach the distributor or the password is not retrievable, you can still regain access by **reinstalling RouterOS** with **[Netinstall](../../installation-and-upgrade/netinstall/)** or performing a **[full configuration reset](../routeros-configuration-reset/)**.
 
 :::tip[Mass-configuration with Flashfig]
 

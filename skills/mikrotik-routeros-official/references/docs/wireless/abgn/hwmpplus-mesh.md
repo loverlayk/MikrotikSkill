@@ -13,7 +13,7 @@ The HWMP+ protocol, however, is not compatible with HWMP from the IEEE 802.11s d
 Note that the distribution system you use for your network need not be a Wireless Distribution System (WDS). HWMP+ mesh routing supports not only WDS interfaces but also Ethernet interfaces inside the mesh. So you can use a simple Ethernet-based distribution system, or you can combine both WDS and Ethernet links!
 
 :::warning
-HWMPplus is not supported on  [Wifi](../wifi/index.md) interfaces, but can be used on [Wireless](./) interfaces.
+HWMPplus is not supported on  [Wifi](../wifi/index.md) interfaces, but can be used on [Wireless](../) interfaces.
 :::
 
 ## Properties

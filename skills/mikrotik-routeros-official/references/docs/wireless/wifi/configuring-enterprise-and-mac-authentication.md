@@ -8,14 +8,14 @@
 
 With one shared Wi-Fi passphrase, everybody who leaves the company still knows it. With WPA2/WPA3-Enterprise each person logs in with their own user name and password, which User Manager checks. Devices that cannot log in this way, such as printers and sensors, join a separate SSID with a passphrase, and only the devices whose MAC address is on the list are let in.
 
-This guide sets up both on a CAPsMAN network, with [User Manager](../../authentication-authorization-accounting/user-manager) on the CAPsMAN router as the RADIUS server:
+This guide sets up both on a CAPsMAN network, with [User Manager](../../../authentication-authorization-accounting/user-manager/) on the CAPsMAN router as the RADIUS server:
 
 - the `Staff` SSID with WPA2/WPA3-Enterprise and the users `mario` and `normie`;
 - the `IoT` SSID with a passphrase and MAC address authentication.
 
 ## Before you begin
 
-- The access points are CAPs of a CAPsMAN router, set up as in [Steering clients between access points](./configuring-steering). This guide uses the channel profiles `ch-5g` and `ch-2g` and the steering profile `steer-office` from that guide, and replaces its provisioning rules.
+- The access points are CAPs of a CAPsMAN router, set up as in [Steering clients between access points](../configuring-steering/). This guide uses the channel profiles `ch-5g` and `ch-2g` and the steering profile `steer-office` from that guide, and replaces its provisioning rules.
 - The CAPsMAN router has the address `192.168.99.1` and the `user-manager` package installed.
 
 When an access point is a CAP, the CAPsMAN router sends the RADIUS requests for all access points. The access points need no RADIUS configuration, and User Manager needs only the CAPsMAN router as its client.
@@ -109,14 +109,14 @@ What the settings do:
 - `username-format=aaaaaaaaaaaa` sends the MAC address of the client as 12 lowercase hexadecimal digits, for example `48a98ae02ca8`. The default format is `AA:AA:AA:AA:AA:AA`. The device users in User Manager have to use the same format.
 - `action=query-radius` asks RADIUS about each client of `IoT`. A client whose MAC address User Manager does not know cannot connect, even with the right passphrase. Phones and laptops often use a private MAC address for each network; a device on the list has to use its own address.
 - `slave-name-format=%m-iot` names the `IoT` interface after the `Staff` interface of the same radio, for example `ap-meeting-5g-iot`.
-- `IoT` clients are in the same LAN as `Staff` clients. To put them in a network of their own, use a VLAN as in [Wi-Fi for an office with CAPsMAN](./capsman/office-network).
-- `Staff` has no steering profile. The access points do not build a neighbor group for an SSID with EAP; see [Steering properties](./#steering-properties).
+- `IoT` clients are in the same LAN as `Staff` clients. To put them in a network of their own, use a VLAN as in [Wi-Fi for an office with CAPsMAN](../capsman/office-network/).
+- `Staff` has no steering profile. The access points do not build a neighbor group for an SSID with EAP; see [Steering properties](../#steering-properties).
 
-The format characters of `username-format` are described in [AAA properties](./#aaa-properties).
+The format characters of `username-format` are described in [AAA properties](../#aaa-properties).
 
 ## Connect a client
 
-Copy `office-ca.crt` from the router's files to the client and install it as a certificate authority for Wi-Fi. Then choose `Staff` and enter the user name and password. Where the device asks, choose PEAP with MSCHAPv2, the CA certificate `office-ca`, and the domain `radius.office.lan`. A device that does not have the CA certificate shows the server certificate `radius.office.lan`, issued by `office-ca`, and asks whether to trust it. The notes for Windows, Android and iOS in [Enterprise wireless security with User Manager](../user-guides/enterprise-wireless-security-user) apply.
+Copy `office-ca.crt` from the router's files to the client and install it as a certificate authority for Wi-Fi. Then choose `Staff` and enter the user name and password. Where the device asks, choose PEAP with MSCHAPv2, the CA certificate `office-ca`, and the domain `radius.office.lan`. A device that does not have the CA certificate shows the server certificate `radius.office.lan`, issued by `office-ca`, and asks whether to trust it. The notes for Windows, Android and iOS in [Enterprise wireless security with User Manager](../../user-guides/enterprise-wireless-security-user/) apply.
 
 ## Check that it works
 

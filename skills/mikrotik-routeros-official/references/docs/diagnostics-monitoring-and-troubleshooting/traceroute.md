@@ -4,7 +4,7 @@
 
 # Traceroute
 
-Traceroute lists the routers that packets pass on their way to a remote host, and shows for each of them how many probes it answered and how long the answers took. Use it to find where a connection fails or slows down: in your own network, at the ISP gateway or further away. To test only whether one host answers, use [ping](ping).
+Traceroute lists the routers that packets pass on their way to a remote host, and shows for each of them how many probes it answered and how long the answers took. Use it to find where a connection fails or slows down: in your own network, at the ISP gateway or further away. To test only whether one host answers, use [ping](../ping/).
 
 Traceroute relies on the time to live (TTL) field in the IP header, which prevents routing loops: every router decrements the TTL of a packet it forwards, and when the TTL reaches zero, the router discards the packet and sends an ICMP time exceeded message back to the sender. Traceroute sends its first probe with TTL 1, so the first router on the path answers; the next probe has TTL 2 and reaches the second router, and so on, until the probe reaches the destination, which answers the probe itself.
 
@@ -37,7 +37,7 @@ The packets pass two routers, 203.0.113.1 and 203.0.113.6, before they reach the
 
 ## Show host names
 
-With `use-dns=yes`, traceroute shows the host name of each hop instead of its address. The router looks the names up with reverse DNS queries through its own [DNS resolver](../network-management/dns), so a hop without a reverse DNS record keeps its address. The destination can also be a host name:
+With `use-dns=yes`, traceroute shows the host name of each hop instead of its address. The router looks the names up with reverse DNS queries through its own [DNS resolver](../../network-management/dns/), so a hop without a reverse DNS record keeps its address. The destination can also be a host name:
 
 ```ros
 /tool/traceroute server.example.com count=3 use-dns=yes
@@ -74,7 +74,7 @@ Columns: ADDRESS, LOSS, SENT, LAST, AVG, BEST, WORST, STD-DEV
 
 The first router answers, and nothing after it does. The problem is after the last hop that answers: a link that is down, a missing route, a missing route back to your address (for example when you trace with `src-address` set to a LAN address that the remote network does not route back), or a firewall that drops the packets without an answer. Check the router 203.0.113.1: its route to the destination and the link to its next hop. Without `max-hops`, the trace continues with timeouts up to 30 hops.
 
-The same output appears when every router on the path answers but the destination itself drops ICMP echo requests: the rows after the last router stay empty. [Ping](ping) the destination, or use [ARP ping](ping#find-a-host-that-does-not-answer-ping) when it is on a directly connected subnet.
+The same output appears when every router on the path answers but the destination itself drops ICMP echo requests: the rows after the last router stay empty. [Ping](../ping/) the destination, or use [ARP ping](../ping/#find-a-host-that-does-not-answer-ping) when it is on a directly connected subnet.
 
 ### A router rejects the traffic
 
@@ -90,7 +90,7 @@ Columns: ADDRESS, LOSS, SENT, LAST, AVG, BEST, WORST, STD-DEV, STATUS
 2               0%       0  0ms
 ```
 
-The router 203.0.113.1 answers the second probe with an error instead of forwarding it, and the trace ends there; the empty row after it is the hop the probes did not reach. `host unreachable from 203.0.113.1` means that the router cannot deliver the packet to the host; a firewall rule that rejects packets with `reject-with=icmp-host-unreachable` gives the same answer. `network unreachable from 203.0.113.1` means that the router has no route to the destination network, or that a firewall rule rejects the packet with the default `reject` action. `packet filtered from 203.0.113.1` means that a firewall on the router rejects the packet as administratively prohibited (`reject-with=icmp-admin-prohibited`); [ping](ping) shows the same answer as `admin prohibited`.
+The router 203.0.113.1 answers the second probe with an error instead of forwarding it, and the trace ends there; the empty row after it is the hop the probes did not reach. `host unreachable from 203.0.113.1` means that the router cannot deliver the packet to the host; a firewall rule that rejects packets with `reject-with=icmp-host-unreachable` gives the same answer. `network unreachable from 203.0.113.1` means that the router has no route to the destination network, or that a firewall rule rejects the packet with the default `reject` action. `packet filtered from 203.0.113.1` means that a firewall on the router rejects the packet as administratively prohibited (`reject-with=icmp-admin-prohibited`); [ping](../ping/) shows the same answer as `admin prohibited`.
 
 ### The same routers repeat
 
@@ -111,7 +111,7 @@ Columns: ADDRESS, LOSS, SENT, LAST, AVG, BEST, WORST, STD-DEV
 7  203.0.113.6  0%       1  0.8ms  0.8  0.8   0.8          0
 ```
 
-Two routers alternate: a routing loop. Each of them routes the destination to the other, so the packets go back and forth until their TTL runs out. Check the routes to the destination on both routers. A [ping](ping) to the destination then reports `TTL exceeded` from one of the routers instead of a reply.
+Two routers alternate: a routing loop. Each of them routes the destination to the other, so the packets go back and forth until their TTL runs out. Check the routes to the destination on both routers. A [ping](../ping/) to the destination then reports `TTL exceeded` from one of the routers instead of a reply.
 
 The router 203.0.113.1 receives the looping packets from 203.0.113.6 on a different interface than the probes that come from you, but it answers every time from its address towards you.
 
@@ -152,11 +152,11 @@ Columns: ADDRESS, LOSS, SENT, LAST, AVG, BEST, WORST, STD-DEV, STATUS
 3               0%       0  0ms
 ```
 
-The router 203.0.113.6 has the smaller link. To find the MTU of the path, see [Find the path MTU](ping#find-the-path-mtu) on the ping page.
+The router 203.0.113.6 has the smaller link. To find the MTU of the path, see [Find the path MTU](../ping/#find-the-path-mtu) on the ping page.
 
 ## Trace from a VRF or a specific source
 
-By default, traceroute sends the probes by the main routing table, from the address of the outgoing interface. On a provider router, a customer's network is often in a [VRF](../user-guides/routing-and-networking-protocols/vrf); `vrf` traces the path the customer's traffic takes:
+By default, traceroute sends the probes by the main routing table, from the address of the outgoing interface. On a provider router, a customer's network is often in a [VRF](../../user-guides/routing-and-networking-protocols/vrf/); `vrf` traces the path the customer's traffic takes:
 
 ```ros
 /tool/traceroute 198.51.100.10 vrf=customer1
@@ -164,7 +164,7 @@ By default, traceroute sends the probes by the main routing table, from the addr
 
 `vrf` accepts only VRFs. A routing table created for policy routing is not a VRF, and the command refuses it.
 
-To trace the path as traffic from a particular network sees it, for example from the LAN address instead of the WAN address, set the source address of the probes. [Routing rules](../user-guides/routing-and-networking-protocols/policy-routing) that match the source address apply to the probes too, so `src-address` also traces the path of a policy-routing table:
+To trace the path as traffic from a particular network sees it, for example from the LAN address instead of the WAN address, set the source address of the probes. [Routing rules](../../user-guides/routing-and-networking-protocols/policy-routing/) that match the source address apply to the probes too, so `src-address` also traces the path of a policy-routing table:
 
 ```ros
 /tool/traceroute 198.51.100.10 src-address=192.168.88.1
@@ -183,6 +183,6 @@ To trace the path as traffic from a particular network sees it, for example from
 
 ### Host names in WinBox and WebFig
 
-When you enter a host name in Tools > Traceroute in WinBox or in WebFig, the router resolves the name with its own [DNS resolver](../network-management/dns). The legacy WinBox 3 client resolves the name on the computer it runs on.
+When you enter a host name in Tools > Traceroute in WinBox or in WebFig, the router resolves the name with its own [DNS resolver](../../network-management/dns/). The legacy WinBox 3 client resolves the name on the computer it runs on.
 
-For all parameters, see [`/tool/traceroute`](../cli-reference/tool/traceroute) in the CLI reference.
+For all parameters, see [`/tool/traceroute`](../../cli-reference/tool/traceroute/) in the CLI reference.

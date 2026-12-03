@@ -8,7 +8,7 @@
 
 The API service must be enabled before you try to establish a connection — enable it with `/ip/service set api disabled=no`. By default, the API uses TCP ports **8728** and **8729** (secure).
 
-The **API-SSL** service can operate in two modes: with or without a certificate. Without a certificate configured for the service, the service offers only anonymous Diffie-Hellman ciphers, which current TLS clients do not accept, so the connection fails with a handshake error. With a certificate configured for the service, the client can establish a regular TLS session. For the service settings, see [the `ip/service` CLI reference](../../cli-reference/ip/service).
+The **API-SSL** service can operate in two modes: with or without a certificate. Without a certificate configured for the service, the service offers only anonymous Diffie-Hellman ciphers, which current TLS clients do not accept, so the connection fails with a handshake error. With a certificate configured for the service, the client can establish a regular TLS session. For the service settings, see [the `ip/service` CLI reference](../../cli-reference/ip/service/).
 
 ## Protocol
 
@@ -386,7 +386,7 @@ With `pretty`, the same object arrives indented inside the one sentence:
 
 A command that returns one record rather than a list gives one JSON object instead of an array, as `/system/resource/print` does. `monitor-traffic` also gives one object, not an array.
 
-The [REST API](../rest-api) reaches the same console API, so the same attributes go in the request body and give the same types.
+The [REST API](../rest-api/) reaches the same console API, so the same attributes go in the request body and give the same types.
 
 ### Queries
 

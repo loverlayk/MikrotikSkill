@@ -4,7 +4,7 @@
 
 # GPIO
 
-***note**: In order to access GPIO settings, make sure that the **iot** [package](../../getting-started/installation-and-upgrade/packages) is installed beforehand.*
+***note**: In order to access GPIO settings, make sure that the **iot** [package](../../getting-started/installation-and-upgrade/packages/) is installed beforehand.*
 
 You can find more information about GPIO by following the [link](https://en.wikipedia.org/wiki/General-purpose_input/output).
 
@@ -124,7 +124,7 @@ Flags: X - disabled
 
 #### Controlling relays
 
-One of the scenarios for the GPIO implementation is "controlling other relays" using digital output pins. Basically, sending a "0" or "1" signal to the unit that is connected to the pin. To automate the process, you can use a [scheduler](../../system-information-and-utilities/scheduler), which will run the script at specific times.
+One of the scenarios for the GPIO implementation is "controlling other relays" using digital output pins. Basically, sending a "0" or "1" signal to the unit that is connected to the pin. To automate the process, you can use a [scheduler](../../system-information-and-utilities/scheduler/), which will run the script at specific times.
 
 For example, you can add the first [script](../../developer-guides/scripting/) (a single line shown below) and name it "output=0":
 
@@ -182,7 +182,7 @@ In the example above, the e-mail notification script is named "script1".
 
 As a result, whenever the input value changes (from 0 to 1 or from 1 to 0), the script automatically initiates an e-mail notification that will display the input value in the e-mail body.
 
-Do not forget to change the script line and configure the e-mail settings ([/tool/e-mail](../../system-information-and-utilities/e-mail) accordingly:
+Do not forget to change the script line and configure the e-mail settings ([/tool/e-mail](../../system-information-and-utilities/e-mail/) accordingly:
 
 ```ros
 /tool/e-mail/send to="config@mydomain.com" subject="$[/system/identity/get name]"  body="$[/iot/gpio/digital/get pin5 input]"
@@ -260,7 +260,7 @@ The broker's "name" should be changed accordingly (you can check all created bro
 
 The topic should be changed as well. The topic itself is configured on the server-side, so make sure that the correct topic is used.
 
-Save the script and name it, for example, "voltagepublish". To automate the process, you can use the [scheduler](../../system-information-and-utilities/scheduler).
+Save the script and name it, for example, "voltagepublish". To automate the process, you can use the [scheduler](../../system-information-and-utilities/scheduler/).
 
 ```ros
 [admin@device] /system/scheduler> add name=run-45s interval=45s on-event="voltagepublish"

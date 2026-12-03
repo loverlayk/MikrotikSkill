@@ -7,7 +7,7 @@
 ## system/backup/cloud 
 **Type:** Directory
 
-Backup of this device stored on the MikroTik cloud server. Each device has one slot. Every command in this menu, including `print`, connects to `cloud2.mikrotik.com`. For examples, see [Cloud backup](../../../../network-management/cloud/cloud-backup).
+Backup of this device stored on the MikroTik cloud server. Each device has one slot. Every command in this menu, including `print`, connects to `cloud2.mikrotik.com`. For examples, see [Cloud backup](../../../../network-management/cloud/cloud-backup/).
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
 <ArgTableRow arg="name" typ="string">Name of the backup, set with `name` in `upload-file`. `download-file` saves the backup as `<name>.backup` unless `dst-file` is given.</ArgTableRow>

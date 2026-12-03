@@ -103,7 +103,7 @@ Routing rules can also act as a basic firewall. For example, to block a customer
 
 ## Example: Send one device through a second WAN
 
-The router has two internet connections: WAN1 on ether1, with the default route from its DHCP client, and WAN2 on ether2, with the gateway 10.20.0.1. All devices on the LAN, 192.168.88.0/24, use WAN1, except 192.168.88.50, which must use WAN2. Give the device a fixed address, so the rule keeps matching it (see [Give a device a fixed address](../../network-management/dhcp/server#give-a-device-a-fixed-address)).
+The router has two internet connections: WAN1 on ether1, with the default route from its DHCP client, and WAN2 on ether2, with the gateway 10.20.0.1. All devices on the LAN, 192.168.88.0/24, use WAN1, except 192.168.88.50, which must use WAN2. Give the device a fixed address, so the rule keeps matching it (see [Give a device a fixed address](../../../network-management/dhcp/server/#give-a-device-a-fixed-address)).
 
 1. Create a routing table with a default route through WAN2. With `check-gateway=ping`, the route becomes inactive when the gateway stops answering:
 

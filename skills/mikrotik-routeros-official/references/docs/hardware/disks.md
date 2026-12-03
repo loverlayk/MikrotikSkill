@@ -170,7 +170,7 @@ To keep files in RAM, add a `tmpfs` folder. Its content is emptied when the rout
 /disk/add type=tmpfs tmpfs-max-size=100M
 ```
 
-The folder appears in `/file` as a disk entry, for example `tmp1`. `tmpfs-max-size` caps how much RAM the folder can use. Use a RAM-backed folder on devices with limited storage or for data that must be cleared on reboot. For size limits, sharing and what happens after a reboot, see [Tmpfs](../../storage/tmpfs).
+The folder appears in `/file` as a disk entry, for example `tmp1`. `tmpfs-max-size` caps how much RAM the folder can use. Use a RAM-backed folder on devices with limited storage or for data that must be cleared on reboot. For size limits, sharing and what happens after a reboot, see [Tmpfs](../../storage/tmpfs/).
 
 ## Mount images
 
@@ -222,7 +222,7 @@ The web proxy carries its cache on a disk, usually a USB drive. Set the cache pa
  5 usb1/cache-n-db/proxy                            web-proxy store                       2015-07-03 11:42:09
 ```
 
-See [Web proxy](../../network-management/proxy/web-proxy) for the cache configuration.
+See [Web proxy](../../network-management/proxy/web-proxy/) for the cache configuration.
 
 ## Check and repair
 
@@ -321,11 +321,11 @@ An ejected drive is unmounted and its slot shows the `E - EMPTY` flag until the 
 
 ## S.M.A.R.T. drive health
 
-Drive health monitoring with S.M.A.R.T. reads the diagnostics of drives that support it, for example temperature, use and error counters. See [S.M.A.R.T. info](./smart).
+Drive health monitoring with S.M.A.R.T. reads the diagnostics of drives that support it, for example temperature, use and error counters. See [S.M.A.R.T. info](smart/).
 
 ## Related
 
 - [Storage](../../storage/)  -  RAID, network storage protocols and the advanced file systems.
 - [Containers](../../containers/)  -  uses disk space for images and swap space.
-- [S.M.A.R.T. info](./smart)  -  drive health monitoring.
+- [S.M.A.R.T. info](smart/)  -  drive health monitoring.
 - [Disks CLI Reference](../../cli-reference/disk/)  -  every command and parameter of `/disk`.

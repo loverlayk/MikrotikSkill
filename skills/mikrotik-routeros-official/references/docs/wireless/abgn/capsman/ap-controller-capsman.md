@@ -7,10 +7,10 @@
 **Package:** `wireless`
 
 :::info
-This page covers the CAPsMAN of the `wireless` package (`/caps-man`), for access points with `/interface/wireless`. For access points with the `wifi-qcom` or `wifi-qcom-ac` package (`/interface/wifi`), see [WiFi CAPsMAN](../../wifi/capsman/).
+This page covers the CAPsMAN of the `wireless` package (`/caps-man`), for access points with `/interface/wireless`. For access points with the `wifi-qcom` or `wifi-qcom-ac` package (`/interface/wifi`), see [WiFi CAPsMAN](../../../wifi/capsman/).
 :::
 
-CAPsMAN (Controlled Access Point system Manager) manages the Wi-Fi of many access points from one router. The access points are CAPs: they connect to CAPsMAN and need only the settings for that connection. CAPsMAN keeps the Wi-Fi settings, authenticates the clients, and can also forward the client traffic. For a complete setup, see [Wi-Fi for an office with CAPsMAN (wireless package)](./capsman-with-vlans).
+CAPsMAN (Controlled Access Point system Manager) manages the Wi-Fi of many access points from one router. The access points are CAPs: they connect to CAPsMAN and need only the settings for that connection. CAPsMAN keeps the Wi-Fi settings, authenticates the clients, and can also forward the client traffic. For a complete setup, see [Wi-Fi for an office with CAPsMAN (wireless package)](../capsman-with-vlans/).
 
 ## Requirements and limits
 
@@ -212,7 +212,7 @@ CAPsMAN can upgrade CAPs to its own RouterOS version; it compares only the versi
 
 ## Related pages
 
-- [Wi-Fi for an office with CAPsMAN (wireless package)](./capsman-with-vlans)
-- [CAPsMAN for the wireless package](./)
-- [WiFi CAPsMAN](../../wifi/capsman/), for `wifi-qcom` and `wifi-qcom-ac` access points.
-- CLI reference: [`/caps-man/manager`](../../../cli-reference/caps-man/manager/) and the other `/caps-man` menus.
+- [Wi-Fi for an office with CAPsMAN (wireless package)](../capsman-with-vlans/)
+- [CAPsMAN for the wireless package](../)
+- [WiFi CAPsMAN](../../../wifi/capsman/), for `wifi-qcom` and `wifi-qcom-ac` access points.
+- CLI reference: [`/caps-man/manager`](../../../../cli-reference/caps-man/manager/) and the other `/caps-man` menus.

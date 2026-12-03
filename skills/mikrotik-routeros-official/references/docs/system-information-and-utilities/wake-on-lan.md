@@ -16,11 +16,11 @@ Give the MAC address of the computer and the interface it is connected to, for e
 /tool/wol mac=FE:4B:71:05:EA:8B interface=bridge
 ```
 
-The router broadcasts the magic packet on that interface. When the interface is a bridge, the packet reaches all its ports; for a computer in a VLAN, give the VLAN interface. The command prints nothing. To check that the computer woke up, [ping](../diagnostics-monitoring-and-troubleshooting/ping) it after it has had time to start.
+The router broadcasts the magic packet on that interface. When the interface is a bridge, the packet reaches all its ports; for a computer in a VLAN, give the VLAN interface. The command prints nothing. To check that the computer woke up, [ping](../../diagnostics-monitoring-and-troubleshooting/ping/) it after it has had time to start.
 
 Always give `interface`. Without it, the router sends the magic packet as an IP broadcast through its default route, which on most routers is the internet connection, not the LAN.
 
-Note the MAC address of the computer while it is on. The [DHCP server leases](../network-management/dhcp/server#leases) show it with the host name, and the ARP table with the address:
+Note the MAC address of the computer while it is on. The [DHCP server leases](../../network-management/dhcp/server/#leases) show it with the host name, and the ARP table with the address:
 
 ```ros
 /ip/arp/print where address=192.168.88.20
@@ -41,11 +41,11 @@ Select **Wake on LAN** to send the packet, or **Cancel** to close the dialog wit
 
 ## Wake a computer from outside the network
 
-Connect to the router over a VPN, such as [Back To Home](../network-management/cloud/back-to-home) or [WireGuard](../virtual-private-networks/wireguard). Then open WinBox, WebFig or an SSH session to the router through the VPN and run the command there. The router sends the magic packet on the LAN, where the computer receives it.
+Connect to the router over a VPN, such as [Back To Home](../../network-management/cloud/back-to-home/) or [WireGuard](../../virtual-private-networks/wireguard/). Then open WinBox, WebFig or an SSH session to the router through the VPN and run the command there. The router sends the magic packet on the LAN, where the computer receives it.
 
 ## Wake a computer at a set time
 
-To turn on an office computer every morning at 07:45, add a [scheduler](scheduler) entry. The scheduler uses the router's clock, so check its time and time zone in [Clock](clock):
+To turn on an office computer every morning at 07:45, add a [scheduler](../scheduler/) entry. The scheduler uses the router's clock, so check its time and time zone in [Clock](../clock/):
 
 ```ros
 /system/scheduler/add name=wake-office-pc interval=1d \
@@ -82,4 +82,4 @@ The magic packet holds 6 bytes of `FF` followed by the target MAC address repeat
 - With `interface`: an Ethernet frame with EtherType `0x0842` (Wake on LAN), sent to the broadcast MAC address `FF:FF:FF:FF:FF:FF` from the MAC address of the interface. It needs no IP configuration and stays on that layer-2 segment.
 - Without `interface`: a UDP packet to `255.255.255.255`, port 9, from the router's address, sent through the interface of the default route.
 
-For the parameters, see the [`/tool/wol` CLI reference](../cli-reference/tool/wol).
+For the parameters, see the [`/tool/wol` CLI reference](../../cli-reference/tool/wol/).

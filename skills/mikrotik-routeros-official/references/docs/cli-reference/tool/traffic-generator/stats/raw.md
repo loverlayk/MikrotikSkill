@@ -6,7 +6,7 @@
 
 ## tool/traffic-generator/stats/raw 
 **Type:** Directory
-Raw statistics of a completed or running test, per measurement sequence, port and stream. See the [Traffic Generator](../../../../diagnostics-monitoring-and-troubleshooting/traffic-generator) guide.
+Raw statistics of a completed or running test, per measurement sequence, port and stream. See the [Traffic Generator](../../../../../diagnostics-monitoring-and-troubleshooting/traffic-generator/) guide.
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
 <ArgTableRow arg="seq" typ="enum (TOT) { TOT:0xffffffff }">Measurement sequence number, or TOT for totals.</ArgTableRow>

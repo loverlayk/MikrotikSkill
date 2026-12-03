@@ -20,7 +20,7 @@ Licensing information can be retrieved from the CLI system console:
 [admin@MikroTik] >
 ```
 
-The same information can also be viewed in [WinBox](../../../management-tools/winbox) or [WebFig](../../../management-tools/webfig).
+The same information can also be viewed in [WinBox](../../../management-tools/winbox/) or [WebFig](../../../management-tools/webfig/).
 
 ```text
 [admin@MikroTik] /system/license/print 
@@ -174,4 +174,4 @@ Transferring the device license is not possible.
 
 Covers RouterOS x86 system requirements and installation methods, including USB and Netinstall deployment.
 
-[x86 Installation Guide](../../installation-and-upgrade/install/x86-installation)
+[x86 Installation Guide](../../installation-and-upgrade/install/x86-installation/)

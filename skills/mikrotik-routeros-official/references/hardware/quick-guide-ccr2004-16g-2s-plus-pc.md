@@ -4,6 +4,8 @@
 
 ![](./img/mt_logo_arrow.png)
 
+![](./img/placeholder-70x36.png)
+
 ## EN - English - Quick Guide
 
 :::warning
@@ -1332,6 +1334,6 @@ DC Jack (36 - 57 V DC) 2-pin terminal (36 - 57 V DC)
 48
 0.9
 IP20
-±0°..+60°C
+-20°..+60°C
 
-\#72845
+\#92916

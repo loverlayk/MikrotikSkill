@@ -7,7 +7,7 @@
 ## ipv6/dhcp-server/binding 
 **Type:** Directory
 
-Bindings of the DHCPv6 servers: the prefixes and addresses given to clients. Dynamic bindings are created from the server's pools; static bindings give a client, identified by its DUID and IAID, a fixed prefix or address. For details, see [DHCPv6 Server](../../../../network-management/dhcp/dhcpv6-server).
+Bindings of the DHCPv6 servers: the prefixes and addresses given to clients. Dynamic bindings are created from the server's pools; static bindings give a client, identified by its DUID and IAID, a fixed prefix or address. For details, see [DHCPv6 Server](../../../../network-management/dhcp/dhcpv6-server/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="I" typ="invalid">The binding is invalid.</ArgTableRow>

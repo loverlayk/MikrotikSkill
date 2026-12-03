@@ -8,7 +8,7 @@ Ping checks whether a host answers and how long the answer takes. The router sen
 
 Each reply also shows its Time to Live (TTL). Every router that forwards a packet lowers its TTL by one, and a packet whose TTL runs out is dropped. The TTL column shows the TTL of the reply as it arrived, so it tells roughly how many routers the reply crossed: most systems send with TTL 64, 128 or 255, so a reply that arrives with TTL 62 crossed two routers. The router sends its own requests with TTL 255 (IPv4) or hop limit 64 (IPv6).
 
-`/ping` is the short form of `/tool/ping`. To find out where on the path packets stop, use [Traceroute](traceroute).
+`/ping` is the short form of `/tool/ping`. To find out where on the path packets stop, use [Traceroute](../traceroute/).
 
 ## Check that a host is reachable
 
@@ -38,7 +38,7 @@ To check the internet connection, ping a public address, then a name:
     sent=3 received=3 packet-loss=0% min-rtt=1ms450us avg-rtt=1ms515us max-rtt=1ms582us
 ```
 
-The router resolves the name with its own [DNS](../network-management/dns) settings. When the address answers and the name does not, the connection works and the DNS configuration is at fault. A name that does not resolve fails with `failure: resolve failed`; see [Check and troubleshoot](../network-management/dns#check-and-troubleshoot) on the DNS page. In [WinBox](../management-tools/winbox) 4 and [WebFig](../management-tools/webfig), Tools > Ping sends the name to the router, which also resolves it with its DNS; WinBox 3 resolves the name on the computer it runs on.
+The router resolves the name with its own [DNS](../../network-management/dns/) settings. When the address answers and the name does not, the connection works and the DNS configuration is at fault. A name that does not resolve fails with `failure: resolve failed`; see [Check and troubleshoot](../../network-management/dns/#check-and-troubleshoot) on the DNS page. In [WinBox](../../management-tools/winbox/) 4 and [WebFig](../../management-tools/webfig/), Tools > Ping sends the name to the router, which also resolves it with its DNS; WinBox 3 resolves the name on the computer it runs on.
 
 Each row is one reply:
 
@@ -120,11 +120,11 @@ The router at 203.0.113.6 has the link with the smaller MTU and answers the firs
 
 1400 is the largest size that gets replies: the path MTU is 1400 bytes. Without `do-not-fragment`, a larger ping is fragmented and gets replies, so it does not show the MTU problem. When a firewall on the path drops the fragmentation needed messages, pings above the path MTU only time out.
 
-To see which router on the path has the smaller link, run [traceroute with `do-not-fragment`](traceroute#find-the-hop-with-the-smaller-mtu). To keep TCP connections working across such a link, clamp the TCP MSS with a [mangle rule](../firewall-and-quality-of-service/firewall/mangle#change-mss).
+To see which router on the path has the smaller link, run [traceroute with `do-not-fragment`](../traceroute/#find-the-hop-with-the-smaller-mtu). To keep TCP connections working across such a link, clamp the TCP MSS with a [mangle rule](../../firewall-and-quality-of-service/firewall/mangle/#change-mss).
 
 ## Ping from a specific address, interface or VRF
 
-By default, the router picks the source address as for its other traffic: the `pref-src` of the route when it is set, otherwise the address of the outgoing interface. That is not always the address a test needs. An [IPsec](../virtual-private-networks/ipsec/) site-to-site tunnel, for example, carries only traffic between the two LANs: a ping from the router's WAN address to the remote LAN does not match the IPsec policy and does not enter the tunnel. To test the tunnel, ping from the router's LAN address:
+By default, the router picks the source address as for its other traffic: the `pref-src` of the route when it is set, otherwise the address of the outgoing interface. That is not always the address a test needs. An [IPsec](../../virtual-private-networks/ipsec/) site-to-site tunnel, for example, carries only traffic between the two LANs: a ping from the router's WAN address to the remote LAN does not match the IPsec policy and does not enter the tunnel. To test the tunnel, ping from the router's LAN address:
 
 ```ros
 /ping 192.168.2.10 src-address=192.168.88.1 count=3
@@ -132,13 +132,13 @@ By default, the router picks the source address as for its other traffic: the `p
 
 `interface=` sets the interface the requests leave through. When no route through that interface covers the destination, the router treats the destination as directly connected there and sends ARP requests for it. ARP ping, ND ping to a global address and pings to IPv6 link-local addresses need `interface=`.
 
-`vrf=` sends the ping in a [VRF](../user-guides/routing-and-networking-protocols/vrf):
+`vrf=` sends the ping in a [VRF](../../user-guides/routing-and-networking-protocols/vrf/):
 
 ```ros
 /ping 10.0.0.1 vrf=customer1 count=3
 ```
 
-Only VRFs are accepted. A routing table that exists for policy routing is not a VRF, and the ping is refused with `input does not match any value of vrf`. To test such a table, set `src-address` to an address that a [routing rule](../user-guides/routing-and-networking-protocols/policy-routing) sends to that table: the rules apply to the router's own pings.
+Only VRFs are accepted. A routing table that exists for policy routing is not a VRF, and the ping is refused with `input does not match any value of vrf`. To test such a table, set `src-address` to an address that a [routing rule](../../user-guides/routing-and-networking-protocols/policy-routing/) sends to that table: the rules apply to the router's own pings.
 
 ## Find a host that does not answer ping
 
@@ -168,7 +168,7 @@ A host on the same subnet as the router must still answer ARP, or it cannot rece
     sent=2 received=2 packet-loss=0% min-rtt=346us avg-rtt=366us max-rtt=386us
 ```
 
-To find out which device has that MAC address, look it up in the [DHCP server leases](../network-management/dhcp/server#leases) or on the device's label.
+To find out which device has that MAC address, look it up in the [DHCP server leases](../../network-management/dhcp/server/#leases) or on the device's label.
 
 For IPv6, `nd-ping=yes` does the same with Neighbor Discovery: the router sends Neighbor Solicitations (NS) instead of ICMPv6 echo requests and counts a Neighbor Advertisement (NA) as a reply. It confirms that a host is present and that Neighbor Discovery works, even when ICMPv6 echo is filtered or turned off on the host. ND ping works only for addresses on a directly connected IPv6 subnet; an address on another subnet returns a `no route to host` error. A global address needs `interface=`, otherwise the ping fails with `interface needs to be specified for ND ping`; a link-local address carries the interface in its `%interface` suffix:
 
@@ -208,7 +208,7 @@ All hosts answer the same request, so several rows share one `SEQ`, and the list
 
 ## Ping a MAC address
 
-MAC ping reaches a MikroTik device by its MAC address, without IP configuration, on the same layer-2 segment. The target answers when its MAC ping server is enabled, which it is by default (see [MAC server](../management-tools/mac-server)):
+MAC ping reaches a MikroTik device by its MAC address, without IP configuration, on the same layer-2 segment. The target answers when its MAC ping server is enabled, which it is by default (see [MAC server](../../management-tools/mac-server/)):
 
 ```ros
 /tool/mac-server/ping/set enabled=yes
@@ -239,9 +239,9 @@ In a script, ping returns the number of replies it received:
 }
 ```
 
-When the address is a name that does not resolve, ping fails with `resolve failed` and stops the script; put it in `:do { ... } on-error={ ... }` to handle that case. To run the check regularly, add the script to the [scheduler](../system-information-and-utilities/scheduler).
+When the address is a name that does not resolve, ping fails with `resolve failed` and stops the script; put it in `:do { ... } on-error={ ... }` to handle that case. To run the check regularly, add the script to the [scheduler](../../system-information-and-utilities/scheduler/).
 
-With `as-value`, ping returns one entry per reply, with the `host`, `seq`, `size`, `ttl` and `time` of the reply, or its `status` when it failed. To watch a host continuously and run scripts when it goes down or comes back, use [Netwatch](netwatch) instead of a scheduled ping.
+With `as-value`, ping returns one entry per reply, with the `host`, `seq`, `size`, `ttl` and `time` of the reply, or its `status` when it failed. To watch a host continuously and run scripts when it goes down or comes back, use [Netwatch](../netwatch/) instead of a scheduled ping.
 
 ## Technical details
 
@@ -265,4 +265,4 @@ The router sends one request per `interval`, 10 ms to 5 s, 1 s by default. A rep
 
 An IPv6 link-local address (`fe80::/10`) exists on every link, so it needs the interface as a suffix: `fe80::1%ether1`.
 
-For all parameters, see the [`/tool/ping` CLI reference](../cli-reference/tool/ping).
+For all parameters, see the [`/tool/ping` CLI reference](../../cli-reference/tool/ping/).

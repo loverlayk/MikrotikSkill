@@ -52,7 +52,7 @@ After the reboot, verify that **current-firmware** matches **upgrade-firmware**.
 
 Preboot etherboot instructs a RouterOS device to search for a Netinstall server on every boot for a specified amount of time, before starting the regular boot process (for example, RouterOS).
 
-By default, Etherboot accepts addresses from any BOOTP/DHCP server, but it is possible to lock preboot-etherboot process to aspecific Netinstall server with a specific IP address with [`preboot-etherboot-server`](../cli-reference/system/routerboard/settings#preboot-etherboot-server) parameter.
+By default, Etherboot accepts addresses from any BOOTP/DHCP server, but it is possible to lock preboot-etherboot process to aspecific Netinstall server with a specific IP address with [`preboot-etherboot-server`](../../cli-reference/system/routerboard/settings/#preboot-etherboot-server) parameter.
 
 When both options are enabled, you can reinstall the device remotely without accessing RouterOS or pressing the reset button.
 
@@ -200,7 +200,7 @@ If your device is running RouterOS **v6** and you encounter the same message, fo
 All MikroTik devices running RouterOS support additional options for the **Reset** button. Select RouterBOARD devices also include a **Mode** button, which you can configure to run a custom script when pressed.
 
 :::warning
-Scripts triggered by the Mode or Reset button run with the `ftp`, `reboot`, `read`, `write`, `test`, and `romon` policies. See [script permissions](../developer-guides/scripting/#script-permissions) for more information.
+Scripts triggered by the Mode or Reset button run with the `ftp`, `reboot`, `read`, `write`, `test`, and `romon` policies. See [script permissions](../../developer-guides/scripting/#script-permissions) for more information.
 :::
 
 ---

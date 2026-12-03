@@ -7,7 +7,7 @@
 ## ipv6/dhcp-client 
 **Type:** Directory
 
-The DHCPv6 client requests IPv6 addresses, delegated prefixes (DHCPv6-PD) or other settings from a DHCPv6 server. For an overview and configuration examples, see [DHCPv6 Client](../../../network-management/dhcp/dhcpv6-client). For how DHCPv6 differs from DHCP for IPv4, see [DHCP](../../../network-management/dhcp/).
+The DHCPv6 client requests IPv6 addresses, delegated prefixes (DHCPv6-PD) or other settings from a DHCPv6 server. For an overview and configuration examples, see [DHCPv6 Client](../../../network-management/dhcp/dhcpv6-client/). For how DHCPv6 differs from DHCP for IPv4, see [DHCP](../../../network-management/dhcp/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="D" typ="dynamic">The DHCPv6 client was created dynamically.</ArgTableRow>

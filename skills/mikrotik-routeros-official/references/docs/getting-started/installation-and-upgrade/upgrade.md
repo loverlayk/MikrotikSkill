@@ -39,7 +39,7 @@ From the command line, check for a new version, then install it:
 example `ERROR: IPv4: could not resolve dns name (timeout)` or `ERROR: IPv4: server is not
 responding`; see Troubleshooting below.
 
-Make a [backup](../configuration-management/backup) before an upgrade.
+Make a [backup](../../configuration-management/backup/) before an upgrade.
 
 The versions offered depend on the selected release channel. The channel offers only its latest version; to install a specific version, upload its package
 files. A channel can also offer an older version than the installed one, for example `long-term` on a router that runs the stable release; installing it downgrades the router. On RouterOS 6.49, the `upgrade` channel offers RouterOS v7 and installs it in one step.
@@ -48,7 +48,7 @@ If extra packages are installed, the router downloads their new versions too.
 
 ### Check for Updates settings
 
-The connection to the MikroTik download server can be fine-tuned in the System → Packages → Check for Updates window, or with the [`/system/package/update/set`](../../cli-reference/system/package/update) command:
+The connection to the MikroTik download server can be fine-tuned in the System → Packages → Check for Updates window, or with the [`/system/package/update/set`](../../../cli-reference/system/package/update/) command:
 
 - **Channel**: Upgrade channel to use when checking for new versions. The release chains are described in the Version numbering section.
 - **Mode**: Protocol for connecting to the MikroTik download server. Use `http` only if your network blocks HTTPS. HTTPS is recommended.
@@ -93,7 +93,7 @@ verify that the router can resolve and reach the upgrade server, `upgrade.mikrot
 :put [:resolve upgrade.mikrotik.com]
 ```
 
-The result should be `159.148.147.251`. If the address does not resolve or resolves to a different IP, review your DNS settings. See the [DNS](../../network-management/dns) article for more information.
+The result should be `159.148.147.251`. If the address does not resolve or resolves to a different IP, review your DNS settings. See the [DNS](../../../network-management/dns/) article for more information.
 
 Once DNS resolution is confirmed, verify that the device can reach the server:
 
@@ -129,7 +129,7 @@ On RouterBOARD devices, it is strongly recommended to upgrade the bootloader aft
 ### Manual upgrade process
 
 - Open the [MikroTik download page](https://mikrotik.com/download) and choose the architecture of the router (System → Resources, or `architecture-name` in `/system/resource/print`).
-- Download the **routeros** package and the extra packages that are installed on the router. File names are listed on the [Packages](./packages) page.
+- Download the **routeros** package and the extra packages that are installed on the router. File names are listed on the [Packages](../packages/) page.
 - Upload packages to the device with one of the methods listed above.
 
 If you need to skip some specific package upgrade or a package file is no longer available, then use [`/system/package/update/install ignore-missing`](../../cli-reference/system/package/update/install.md) to skip missing packages.
@@ -183,12 +183,12 @@ Columns: NAME, VERSION, BUILD-TIME, SIZE
 
 If a package was not installed, the log says why, for example `omitting package system-<version>:
 newer package system-<version> is already installed` when the uploaded package is older than the
-installed one (to install an older version, see [Packages](./packages)). The uploaded files are
+installed one (to install an older version, see [Packages](../packages/)). The uploaded files are
 removed after the reboot.
 
 ## Upgrade several routers from a local source
 
-Routers can download RouterOS packages from another RouterOS router in the local network instead of the MikroTik download server. The router that holds the packages is the package source. The other routers log in to it with a user name and password through the WinBox service, and each router downloads the packages of its own architecture. This is configured in [`/system/package/local-update`](../../cli-reference/system/package/local-update).
+Routers can download RouterOS packages from another RouterOS router in the local network instead of the MikroTik download server. The router that holds the packages is the package source. The other routers log in to it with a user name and password through the WinBox service, and each router downloads the packages of its own architecture. This is configured in [`/system/package/local-update`](../../../cli-reference/system/package/local-update/).
 
 The example has routers in the LAN 192.168.88.0/24: the main router 192.168.88.1 holds the packages, an optional mirror 192.168.88.2 copies them, and the routers to upgrade use one of the two as their source. The same steps work with any number of routers.
 
@@ -284,4 +284,4 @@ Columns: NAME, VERSION, BUILD-TIME, SIZE
 0 routeros  7.25.2   2026-11-20 11:11:10  20.0MiB
 ```
 
-`refresh` and `download-all` are commands, so a script can run them, for example from the [scheduler](../../system-information-and-utilities/scheduler).
+`refresh` and `download-all` are commands, so a script can run them, for example from the [scheduler](../../../system-information-and-utilities/scheduler/).

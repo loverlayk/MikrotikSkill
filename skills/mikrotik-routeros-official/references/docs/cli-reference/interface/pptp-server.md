@@ -7,7 +7,7 @@
 ## interface/pptp-server 
 **Type:** Directory
 
-[PPTP](../../../virtual-private-networks/pptp) server interfaces exist for each connected or configured client. Dynamic entries (`D`) are created for connected users; static entries keep a name for firewall rules.
+[PPTP](../../../virtual-private-networks/pptp/) server interfaces exist for each connected or configured client. Dynamic entries (`D`) are created for connected users; static entries keep a name for firewall rules.
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">Whether an item is disabled.</ArgTableRow>

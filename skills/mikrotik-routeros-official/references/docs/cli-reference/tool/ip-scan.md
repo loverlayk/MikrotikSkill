@@ -8,7 +8,7 @@
 **Conditions:** !smips
 **Type:** Command
 
-Finds the hosts on a network, IPv4 only. With `address-range`, the router probes every address of the range and lists the hosts that answer; with only `interface`, it takes the /24 of the first packet it sees on the interface as the range and scans that subnet. The scan runs until you stop it or for `duration`. For examples, see [IP Scan](../../diagnostics-monitoring-and-troubleshooting/ip-scan).
+Finds the hosts on a network, IPv4 only. With `address-range`, the router probes every address of the range and lists the hosts that answer; with only `interface`, it takes the /24 of the first packet it sees on the interface as the range and scans that subnet. The scan runs until you stop it or for `duration`. For examples, see [IP Scan](../../../diagnostics-monitoring-and-troubleshooting/ip-scan/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="D" typ="dhcp">dhcp</ArgTableRow>

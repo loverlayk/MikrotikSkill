@@ -7,7 +7,7 @@
 ## ip/dhcp-relay 
 **Type:** Directory
 
-The DHCP relay forwards DHCP requests from clients on its interface to DHCP servers in other networks, and delivers the replies back to the clients. New relays are created disabled; enable them after adding. For an overview and examples, see [DHCP Relay](../../../network-management/dhcp/relay).
+The DHCP relay forwards DHCP requests from clients on its interface to DHCP servers in other networks, and delivers the replies back to the clients. New relays are created disabled; enable them after adding. For an overview and examples, see [DHCP Relay](../../../network-management/dhcp/relay/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">The relay is disabled. New relays are created disabled.</ArgTableRow>

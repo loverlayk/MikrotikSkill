@@ -8,7 +8,7 @@ Every public IP address is scanned constantly, by bots and by services such as S
 
 A typical use is a router at a remote site that you manage from changing addresses, where a fixed list of allowed source addresses does not work.
 
-Port knocking is an extra layer, not a replacement for real authentication. Knocks are plain packets, and anyone who can observe the traffic between you and the router can repeat them. You should reach management services through a VPN such as [WireGuard](../../virtual-private-networks/wireguard) where you can; see [Securing your router](../../getting-started/securing-your-router) for the other measures.
+Port knocking is an extra layer, not a replacement for real authentication. Knocks are plain packets, and anyone who can observe the traffic between you and the router can repeat them. You should reach management services through a VPN such as [WireGuard](../../../virtual-private-networks/wireguard/) where you can; see [Securing your router](../../../getting-started/securing-your-router/) for the other measures.
 
 ## Open access with a knock sequence
 
@@ -84,7 +84,7 @@ add chain=input action=add-src-to-address-list \
 - The second rule slows port scans down until they are pointless, without locking out a real user for long: a connection attempt to one of the listed ports puts the source on the blacklist for one minute. The list can hold every port apart from the knock ports. It skips addresses on the `secured` list, so after a successful knock you can use these ports.
 
 :::warning
-You can block yourself. When the rules are enabled, connecting to SSH or WinBox before you knock puts your own address on the blacklist for a minute, and your knocks are dropped during that time. A client that was blocked keeps retrying its connection for a while, and each retry can renew the entry: wait a minute after a blocked attempt before you knock again. Enable the rules only when you have another way to reach the router, or in [Safe Mode](../../getting-started/configuration-management/#work-safely-with-safe-mode).
+You can block yourself. When the rules are enabled, connecting to SSH or WinBox before you knock puts your own address on the blacklist for a minute, and your knocks are dropped during that time. A client that was blocked keeps retrying its connection for a while, and each retry can renew the entry: wait a minute after a blocked attempt before you knock again. Enable the rules only when you have another way to reach the router, or in [Safe Mode](../../../getting-started/configuration-management/#work-safely-with-safe-mode).
 :::
 
 When you are ready, enable the rules:
@@ -140,7 +140,7 @@ These rules apply to IPv4. When the router is reachable over IPv6, add the TCP k
 
 ## Related topics
 
-- [SSH brute-force protection](bruteforce-prevention) limits repeated SSH connections from one address and uses the same `secured` list to exempt clients that knocked correctly.
-- [DDoS protection](ddos-protection) detects floods of new connections towards hosts behind the router.
+- [SSH brute-force protection](../bruteforce-prevention/) limits repeated SSH connections from one address and uses the same `secured` list to exempt clients that knocked correctly.
+- [DDoS protection](../ddos-protection/) detects floods of new connections towards hosts behind the router.
 
-For all rule properties, see [`/ip/firewall/filter`](../../cli-reference/ip/firewall/filter/), [`/ip/firewall/address-list`](../../cli-reference/ip/firewall/address-list) and [`/ip/firewall/layer7-protocol`](../../cli-reference/ip/firewall/layer7-protocol) in the CLI reference.
+For all rule properties, see [`/ip/firewall/filter`](../../../cli-reference/ip/firewall/filter/), [`/ip/firewall/address-list`](../../../cli-reference/ip/firewall/address-list/) and [`/ip/firewall/layer7-protocol`](../../../cli-reference/ip/firewall/layer7-protocol/) in the CLI reference.

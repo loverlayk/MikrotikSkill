@@ -36,7 +36,7 @@
 <ArgTableRow arg="disable-running-check" typ="bool" unset="1"></ArgTableRow>
 <ArgTableRow arg="radio-mac" typ="macAddr" unset="1"></ArgTableRow>
 <ArgTableRow arg="master-interface" typ="iface_enum" unset="1"></ArgTableRow>
-<ArgTableRow arg="mld-name" typ="string" unset="1">Unique name of the MLD (multi-link device) for this interface; an interface with `mld-name` is an MLD interface, which interfaces of the radios join with `mld-interface`. See [Multi-Link Operation](../../../wireless/wifi/multi-link-operation).</ArgTableRow>
+<ArgTableRow arg="mld-name" typ="string" unset="1">Unique name of the MLD (multi-link device) for this interface; an interface with `mld-name` is an MLD interface, which interfaces of the radios join with `mld-interface`. See [Multi-Link Operation](../../../wireless/wifi/multi-link-operation/).</ArgTableRow>
 <ArgTableRow arg="mld-interface" typ="iface_enum" unset="1">MLD interface this radio interface is a link of. Its SSID and security have to match the MLD interface.</ArgTableRow>
 <ArgTableRow arg="test.dfs.ignore-radar" typ="bool" unset="1" syscap="dfstest"></ArgTableRow>
 <ArgTableRow arg="test.dfs.ignore-cac" typ="bool" unset="1" syscap="dfstest"></ArgTableRow>

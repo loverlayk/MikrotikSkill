@@ -4,7 +4,7 @@
 
 # NTP
 
-RouterOS includes a Network Time Protocol (NTP, [RFC 5905](https://www.rfc-editor.org/rfc/rfc5905.html)) client and server in the main RouterOS package. The client synchronizes the router's clock with NTP servers, and the server distributes the router's time to other devices on the network. Both are disabled by default. NTP exchanges Universal Coordinated Time (UTC); the time zone and daylight saving rules for the displayed time are configured in [`/system/clock`](./clock).
+RouterOS includes a Network Time Protocol (NTP, [RFC 5905](https://www.rfc-editor.org/rfc/rfc5905.html)) client and server in the main RouterOS package. The client synchronizes the router's clock with NTP servers, and the server distributes the router's time to other devices on the network. Both are disabled by default. NTP exchanges Universal Coordinated Time (UTC); the time zone and daylight saving rules for the displayed time are configured in [`/system/clock`](../clock/).
 
 ## Synchronize the router's clock
 
@@ -34,7 +34,7 @@ To configure the client in WinBox, open **System > NTP Client**:
 
 The `status` field shows the client state: `stopped` while the client is disabled, `waiting` while no server is usable, and `synchronized` when the clock follows `synced-server`. With several servers the client polls them all and picks the best one.
 
-Servers can be IPv4 or IPv6 addresses, or domain names (which are resolved with [`/ip/dns`](../network-management/dns); the result appears as `resolved-address`). Servers are managed in the [`/system/ntp/client/servers`](../cli-reference/system/ntp/client/servers) list. When the DHCP client has `use-peer-ntp=yes` (the default), servers received over DHCP appear in the list as dynamic entries, which cannot be edited:
+Servers can be IPv4 or IPv6 addresses, or domain names (which are resolved with [`/ip/dns`](../../network-management/dns/); the result appears as `resolved-address`). Servers are managed in the [`/system/ntp/client/servers`](../../cli-reference/system/ntp/client/servers/) list. When the DHCP client has `use-peer-ntp=yes` (the default), servers received over DHCP appear in the list as dynamic entries, which cannot be edited:
 
 ```ros
 [admin@MikroTik] > /system/ntp/client/servers/print
@@ -75,7 +75,7 @@ When the local clock is the only reference, a client in this state shows `status
 
 ## Authenticate clients and servers
 
-Symmetric keys configured in [`/system/ntp/key`](../cli-reference/system/ntp/key) authenticate the time exchange. Create a key and select it on the client's server entry with `auth-key`:
+Symmetric keys configured in [`/system/ntp/key`](../../cli-reference/system/ntp/key/) authenticate the time exchange. Create a key and select it on the client's server entry with `auth-key`:
 
 ```ros
 [admin@MikroTik] > /system/ntp/key/add key-id=10 key-val=mysecret
@@ -97,7 +97,7 @@ The key value is sensitive: `print` and `export` never show it. A reply that fai
 
 `refid` is the source the peer itself synchronizes to. A `stratum` of 16 means the peer is not synchronized.
 
-The estimated frequency correction of the router's clock is shown as `freq-drift` in the client settings; reset it with [`/system/ntp/client/reset-freq-drift`](../cli-reference/system/ntp/client/reset-freq-drift).
+The estimated frequency correction of the router's clock is shown as `freq-drift` in the client settings; reset it with [`/system/ntp/client/reset-freq-drift`](../../cli-reference/system/ntp/client/reset-freq-drift/).
 
 ## Technical details
 
@@ -128,4 +128,4 @@ A peer `NOT FIT, because p->leap == NOSYNC` is answering but is not synchronized
 
 The client and the server are configured independently; enabling one does not require the other. Both have a `vrf` setting (`main` by default) that scopes which routing table the NTP traffic uses.
 
-For all properties, see [`/system/ntp/client`](../cli-reference/system/ntp/client/), [`/system/ntp/client/servers`](../cli-reference/system/ntp/client/servers), [`/system/ntp/server`](../cli-reference/system/ntp/server), [`/system/ntp/key`](../cli-reference/system/ntp/key) and [`/system/ntp/monitor-peers`](../cli-reference/system/ntp/monitor-peers) in the CLI reference.
+For all properties, see [`/system/ntp/client`](../../cli-reference/system/ntp/client/), [`/system/ntp/client/servers`](../../cli-reference/system/ntp/client/servers/), [`/system/ntp/server`](../../cli-reference/system/ntp/server/), [`/system/ntp/key`](../../cli-reference/system/ntp/key/) and [`/system/ntp/monitor-peers`](../../cli-reference/system/ntp/monitor-peers/) in the CLI reference.

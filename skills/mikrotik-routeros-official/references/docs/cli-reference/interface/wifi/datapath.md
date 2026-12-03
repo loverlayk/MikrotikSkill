@@ -7,7 +7,7 @@
 ## interface/wifi/datapath 
 **Type:** Directory
 
-Datapath profiles: where the traffic of a Wi-Fi interface goes (bridge, VLAN, interface list) and, with CAPsMAN, where it is processed. See Datapath properties on the [WiFi](../../../wireless/wifi/) page.
+Datapath profiles: where the traffic of a Wi-Fi interface goes (bridge, VLAN, interface list) and, with CAPsMAN, where it is processed. See Datapath properties on the [WiFi](../../../../wireless/wifi/) page.
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">disabled</ArgTableRow>

@@ -7,7 +7,7 @@
 ## radius/monitor 
 **Type:** Command
 
-Shows the request counters of one entry. See [RADIUS](../../authentication-authorization-accounting/radius) for the full guide.
+Shows the request counters of one entry. See [RADIUS](../../../authentication-authorization-accounting/radius/) for the full guide.
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
 <ArgTableRow arg="pending" typ="num">Requests that wait for an answer.</ArgTableRow>

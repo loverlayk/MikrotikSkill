@@ -7,7 +7,7 @@
 ## ip/dhcp-server/network 
 **Type:** Directory
 
-Settings sent to DHCP clients. The server sends a client the settings of the network entry that contains the client's address. For details, see [DHCP Server](../../../network-management/dhcp/server).
+Settings sent to DHCP clients. The server sends a client the settings of the network entry that contains the client's address. For details, see [DHCP Server](../../../../network-management/dhcp/server/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="D" typ="dynamic">The network was created dynamically.</ArgTableRow>

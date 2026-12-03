@@ -5,8 +5,8 @@
 # PPTP
 
 PPTP (Point-to-Point Tunneling Protocol) is a legacy VPN protocol that carries a PPP session
-between a client and a server. RouterOS can be either end: [`/interface/pptp-client`](../cli-reference/interface/pptp-client/)
-connects to a remote server, and [`/interface/pptp-server`](../cli-reference/interface/pptp-server/)
+between a client and a server. RouterOS can be either end: [`/interface/pptp-client`](../../cli-reference/interface/pptp-client/)
+connects to a remote server, and [`/interface/pptp-server`](../../cli-reference/interface/pptp-server/)
 accepts clients. PPTP is built into Windows and many older devices, so it is still used where
 compatibility is the main requirement.
 
@@ -14,7 +14,7 @@ compatibility is the main requirement.
 PPTP is not secure. Its authentication and encryption mechanisms are weak by current standards,
 and implementations have a history of vulnerabilities. An exposed PPTP server is a security risk;
 keep RouterOS up to date and use PPTP only for legacy clients. For new deployments, use
-[L2TP/IPsec](./l2tp/), [SSTP](./sstp), [OpenVPN](./openvpn) or [WireGuard](./wireguard).
+[L2TP/IPsec](../l2tp/), [SSTP](../sstp/), [OpenVPN](../openvpn/) or [WireGuard](../wireguard/).
 :::
 
 PPTP runs over IPv4. The control connection uses TCP port 1723, and the tunneled PPP frames travel
@@ -23,10 +23,10 @@ and IPv6 traffic, according to the PPP profile.
 
 Authentication, encryption and accounting come from PPP. Users are configured in `/ppp/secret` or
 on a RADIUS server, and the session options come from a
-[PPP profile](../authentication-authorization-accounting/ppp-aaa).
+[PPP profile](../../authentication-authorization-accounting/ppp-aaa/).
 The default `default-encryption` profile enables MPPE encryption, which requires MSCHAP
 authentication; the `default` profile does not encrypt. See
-[PPP AAA](../authentication-authorization-accounting/ppp-aaa) for RADIUS.
+[PPP AAA](../../authentication-authorization-accounting/ppp-aaa/) for RADIUS.
 
 ## How PPTP works
 
@@ -218,6 +218,6 @@ Because PPTP runs over IPv4 GRE, the outer packets cannot use IPv6. The PPP sess
 IPv6 traffic when the PPP profile enables it.
 
 The menu and its arguments are described in the
-[`/interface/pptp-client`](../cli-reference/interface/pptp-client/),
-[`/interface/pptp-server`](../cli-reference/interface/pptp-server/) and
-[`/interface/pptp-server/server`](../cli-reference/interface/pptp-server/server) CLI references.
+[`/interface/pptp-client`](../../cli-reference/interface/pptp-client/),
+[`/interface/pptp-server`](../../cli-reference/interface/pptp-server/) and
+[`/interface/pptp-server/server`](../../cli-reference/interface/pptp-server/server/) CLI references.

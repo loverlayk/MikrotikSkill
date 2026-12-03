@@ -6,7 +6,7 @@
 
 ## tool/traffic-generator/stats/port 
 **Type:** Directory
-Statistics of a completed or running test, sorted by transmit/receive port. See the [Traffic Generator](../../../../diagnostics-monitoring-and-troubleshooting/traffic-generator) guide.
+Statistics of a completed or running test, sorted by transmit/receive port. See the [Traffic Generator](../../../../../diagnostics-monitoring-and-troubleshooting/traffic-generator/) guide.
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
 <ArgTableRow arg="seq" typ="enum (TOT) { TOT:0xffffffff }">Measurement sequence number, or TOT for totals.</ArgTableRow>

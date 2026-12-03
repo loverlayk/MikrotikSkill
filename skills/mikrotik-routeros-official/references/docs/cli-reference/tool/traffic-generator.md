@@ -6,7 +6,7 @@
 
 ## tool/traffic-generator 
 **Type:** Settings Directory
-Overall traffic generator settings and commands. See the [Traffic Generator](../../../diagnostics-monitoring-and-troubleshooting/traffic-generator) guide.
+Overall traffic generator settings and commands. See the [Traffic Generator](../../../diagnostics-monitoring-and-troubleshooting/traffic-generator/) guide.
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="test-id" typ="num">ID of the test session. The `start` and `quick` commands accept `test-id` to override it. Default: 0.</ArgTableRow>

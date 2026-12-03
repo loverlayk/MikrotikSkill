@@ -7,7 +7,7 @@
 ## interface/vxlan/vteps 
 **Type:** Directory
 
-View and configure remote VXLAN tunnel endpoints (VTEPs). Static entries provide head-end replication for broadcast, unknown-unicast, and multicast traffic and can carry a `comment`; dynamic entries can be supplied by EVPN. See the [VXLAN guide](../../../bridging-and-switching/vxlan) for forwarding and configuration examples.
+View and configure remote VXLAN tunnel endpoints (VTEPs). Static entries provide head-end replication for broadcast, unknown-unicast, and multicast traffic and can carry a `comment`; dynamic entries can be supplied by EVPN. See the [VXLAN guide](../../../../bridging-and-switching/vxlan/) for forwarding and configuration examples.
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="D" typ="dynamic">Whether the VTEP entry is dynamic rather than statically configured.</ArgTableRow>

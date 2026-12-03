@@ -13,14 +13,14 @@ The HotSpot can:
 - log in known devices without a login page, by their MAC address;
 - give time-limited trial access without an account;
 - let selected sites, services, and devices through without login (walled garden and IP bindings);
-- show your own login page, see [HotSpot customisation](./hotspot-customisation).
+- show your own login page, see [HotSpot customisation](hotspot-customisation/).
 
 ## Before you start
 
 - HotSpot works with IPv4 only.
-- [Device-mode](../../system-information-and-utilities/device-mode) can block HotSpot. Check that `hotspot` is `yes` in `/system/device-mode/print`.
+- [Device-mode](../../system-information-and-utilities/device-mode/) can block HotSpot. Check that `hotspot` is `yes` in `/system/device-mode/print`.
 - One HotSpot server runs on one interface. To serve several ports, put them in a bridge and run the HotSpot on the bridge interface, not on a bridge port. Do not put the interface that leads to the Internet into this bridge.
-- A user rate limit creates a simple queue. Simple queues do not limit FastTracked connections, see [Simple queue](../../firewall-and-quality-of-service/queues/simple-queue).
+- A user rate limit creates a simple queue. Simple queues do not limit FastTracked connections, see [Simple queue](../../firewall-and-quality-of-service/queues/simple-queue/).
 - If you set up the HotSpot on the interface through which you manage the router, you lose access until you log in on the login page. Manage the router through another interface, or add an IP binding for your computer first, as described in the IP bindings section of this page.
 
 ## Set up a HotSpot
@@ -217,7 +217,7 @@ With the `https` method, the login page opens over HTTPS, so the user name and t
 - It is valid for the DNS name of the login page, which is the `dns-name` of the server profile.
 - The devices of the users trust the authority that issued it. A certificate from a public certificate authority meets this condition without any setup on the devices.
 
-This example uses the IP Cloud name of the router as the name of the login page, and a Let's Encrypt certificate for that name. The IP Cloud DDNS service has to be enabled; see [Let's Encrypt certificate](../certificates#lets-encrypt-certificate). To use a name of your own domain instead, see [Certificate for your own domain name](../certificates#certificate-for-your-own-domain-name).
+This example uses the IP Cloud name of the router as the name of the login page, and a Let's Encrypt certificate for that name. The IP Cloud DDNS service has to be enabled; see [Let's Encrypt certificate](../certificates/#lets-encrypt-certificate). To use a name of your own domain instead, see [Certificate for your own domain name](../certificates/#certificate-for-your-own-domain-name).
 
 Request the certificate:
 
@@ -367,7 +367,7 @@ To keep the users on a RADIUS server, add the server for the `hotspot` service a
 
 Users that exist in `/ip/hotspot/user` still log in from the local list. A session that RADIUS authenticated has the `R` flag in `/ip/hotspot/active`. The reply of the server can set the limits of the session, for example `Session-Timeout` for the session time and `Mikrotik-Rate-Limit` for the rate limit. With `radius-accounting=yes`, which is the default, the router also sends accounting records for each session.
 
-The attributes are listed on the [RADIUS](../radius) page. [User Manager](../user-manager) is a RADIUS server that runs on RouterOS.
+The attributes are listed on the [RADIUS](../radius/) page. [User Manager](../user-manager/) is a RADIUS server that runs on RouterOS.
 
 ## How HotSpot behaves
 
@@ -490,5 +490,5 @@ Each rule in `/ip/hotspot/walled-garden/ip` appears in the filter as two dynamic
 
 ## Read more
 
-- [HotSpot customisation](./hotspot-customisation) - your own login page.
-- CLI reference: [`/ip/hotspot`](../../cli-reference/ip/hotspot), [`/ip/hotspot/profile`](../../cli-reference/ip/hotspot/profile), [`/ip/hotspot/user`](../../cli-reference/ip/hotspot/user), [`/ip/hotspot/user/profile`](../../cli-reference/ip/hotspot/user/profile), [`/ip/hotspot/active`](../../cli-reference/ip/hotspot/active), [`/ip/hotspot/host`](../../cli-reference/ip/hotspot/host), [`/ip/hotspot/walled-garden`](../../cli-reference/ip/hotspot/walled-garden), [`/ip/hotspot/walled-garden/ip`](../../cli-reference/ip/hotspot/walled-garden/ip), [`/ip/hotspot/ip-binding`](../../cli-reference/ip/hotspot/ip-binding), [`/ip/hotspot/cookie`](../../cli-reference/ip/hotspot/cookie), [`/ip/hotspot/setup`](../../cli-reference/ip/hotspot/setup).
+- [HotSpot customisation](hotspot-customisation/) - your own login page.
+- CLI reference: [`/ip/hotspot`](../../cli-reference/ip/hotspot/), [`/ip/hotspot/profile`](../../cli-reference/ip/hotspot/profile/), [`/ip/hotspot/user`](../../cli-reference/ip/hotspot/user/), [`/ip/hotspot/user/profile`](../../cli-reference/ip/hotspot/user/profile/), [`/ip/hotspot/active`](../../cli-reference/ip/hotspot/active/), [`/ip/hotspot/host`](../../cli-reference/ip/hotspot/host/), [`/ip/hotspot/walled-garden`](../../cli-reference/ip/hotspot/walled-garden/), [`/ip/hotspot/walled-garden/ip`](../../cli-reference/ip/hotspot/walled-garden/ip/), [`/ip/hotspot/ip-binding`](../../cli-reference/ip/hotspot/ip-binding/), [`/ip/hotspot/cookie`](../../cli-reference/ip/hotspot/cookie/), [`/ip/hotspot/setup`](../../cli-reference/ip/hotspot/setup/).

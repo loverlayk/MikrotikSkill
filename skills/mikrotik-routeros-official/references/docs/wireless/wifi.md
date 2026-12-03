@@ -37,11 +37,11 @@ New to one of these devices? Start with a task-oriented guide, then use the prop
 - [Configuring a repeater](./configuring-repeater.md)
 - [Configuring outdoor CPE-to-AP links](./configuring-outdoor-cpe-to-ap-links.md)
 - [Interworking (802.11u / Hotspot 2.0) for WiFi6](./interworking-for-wifi6.md)
-- [Centralized management with WiFi CAPsMAN](./capsman/)
-- [First steps with the hAP be³ Media](./first-steps-hap-be3-media)
-- [Multi-Link Operation (MLO)](./multi-link-operation)
-- [Configuring EasyMesh](./configuring-easymesh)
-- [Configuring MeshPoint](./configuring-meshpoint)
+- [Centralized management with WiFi CAPsMAN](capsman/)
+- [First steps with the hAP be³ Media](first-steps-hap-be3-media/)
+- [Multi-Link Operation (MLO)](multi-link-operation/)
+- [Configuring EasyMesh](configuring-easymesh/)
+- [Configuring MeshPoint](configuring-meshpoint/)
 
 ## WiFi Terminology
 
@@ -249,7 +249,7 @@ The access list has two kinds of parameters - [filtering](#access-list), and [ac
 
 Implemented through the **query-radius** action, MAC address authentication is a way to implement a centralized whitelist of client MAC addresses using a RADIUS server.
 
-For a tested configuration with User Manager on a CAPsMAN network, see [Enterprise Wi-Fi and MAC authentication with User Manager](./configuring-enterprise-and-mac-authentication).
+For a tested configuration with User Manager on a CAPsMAN network, see [Enterprise Wi-Fi and MAC authentication with User Manager](configuring-enterprise-and-mac-authentication/).
 
 When a client device tries to associate with an AP, which is configured to perform MAC address authentication, the AP will send an access-request message to a RADIUS server with the device's MAC address as the user name and an empty password. If the RADIUS server answers with access-accept to such a request, the AP proceeds with whatever regular authentication procedure (passphrase or EAP authentication) is configured for the interface.
 
@@ -484,15 +484,15 @@ Wireless peers can be manually de-authenticated (forcing re-association) by remo
 
 ## WiFi CAPsMAN
 
-CAPsMAN (Controlled Access Point system Manager) for the new WiFi menu lets you apply wireless settings to many MikroTik WiFi APs from a central controller. See the dedicated page: [WiFi CAPsMAN](./capsman/).
+CAPsMAN (Controlled Access Point system Manager) for the new WiFi menu lets you apply wireless settings to many MikroTik WiFi APs from a central controller. See the dedicated page: [WiFi CAPsMAN](capsman/).
 
 ## WiFi EasyMesh
 
-EasyMesh is a Wi-Fi Alliance standard for multi-AP Wi-Fi networks, where a central controller manages one or more agents, including certified devices from different vendors. See the dedicated page: [Configuring EasyMesh](./configuring-easymesh).
+EasyMesh is a Wi-Fi Alliance standard for multi-AP Wi-Fi networks, where a central controller manages one or more agents, including certified devices from different vendors. See the dedicated page: [Configuring EasyMesh](configuring-easymesh/).
 
 ## WiFi MeshPoint
 
-MeshPoint is an IEEE 802.11s Layer 2 mesh. It works on `wifi-qcom-be` and `wifi-mediatek`, and does not work on `wifi-qcom` or `wifi-qcom-ac`. See the dedicated page: [Configuring MeshPoint](./configuring-meshpoint).
+MeshPoint is an IEEE 802.11s Layer 2 mesh. It works on `wifi-qcom-be` and `wifi-mediatek`, and does not work on `wifi-qcom` or `wifi-qcom-ac`. See the dedicated page: [Configuring MeshPoint](configuring-meshpoint/).
 
 ## Advanced examples
 
@@ -644,7 +644,7 @@ Parameters relating to authentication.
 | **eap-tls-certificate** (*certificate*; default: **none**) | Name or id of a certificate in the device's certificate store to use, when the chosen EAP authentication method requires one. |
 | **eap-username** (*string*; default: **none**) | Username to use when the chosen EAP method requires one. |
 | **encryption** (*list of  ccmp, ccmp-256, gcmp, gcmp-256, tkip*; default: **ccmp**) | A list of ciphers to support for encrypting unicast traffic.  Defaults to *ccmp*.⚠️ **Caution:** Take care when configuring encryption ciphers.  All client devices MUST support the group encryption cipher used by the AP to connect, and some client devices (notably, Intel® 8260) will also fail to connect if the list of unicast ciphers includes any they don't support.  |
-| **ft** (*no \| yes*; default: **no**) | Whether to enable 802.11r fast BSS transitions (roaming).  ⚠️ **Warning:** For a client device to successfully roam between 2 APs, the APs need to be managed by the same instance of RouterOS. For information on how to centrally manage multiple APs, see [CAPsMAN](./capsman/)  |
+| **ft** (*no \| yes*; default: **no**) | Whether to enable 802.11r fast BSS transitions (roaming).  ⚠️ **Warning:** For a client device to successfully roam between 2 APs, the APs need to be managed by the same instance of RouterOS. For information on how to centrally manage multiple APs, see [CAPsMAN](capsman/)  |
 | **ft-mobility-domain** (*integer 0..65535*; default: **44484 (0xADC4)**) | The fast BSS transition mobility domain ID. |
 | **ft-nas-identifier** (string of *2..96 hex characters*) | Fast BSS transition PMK-R0 key holder identifier. Default: MAC address of the interface. |
 | **ft-over-ds** (*no* \| *yes*; *default: **no**) | Whether to enable fast BSS transitions over DS (distributed system). |
@@ -669,7 +669,7 @@ Parameters relating to authentication.
 
 `multi-passphrase` allows the use of PPSK - private pre-shared keys.
 
-For a tested configuration with a passphrase per group of devices and a VLAN per passphrase, see [Per-device passphrases and VLANs on one SSID](./configuring-ppsk).
+For a tested configuration with a passphrase per group of devices and a VLAN per passphrase, see [Per-device passphrases and VLANs on one SSID](configuring-ppsk/).
 It can be used by creating an access list entry and setting `multi-passphrase-group` name, or by assigning the group to a security profile that the interface uses.
 
 The total limit of supported passphrases is 10000. The limit is shared between all interfaces. When the interface has an associated multi-passphrase group, upon being enabled it will start caching all passphrases from the specified group. While caching is taking place, the authentication will be slower. Once caching is completed, there will be no perceptible added delay due to the use of a multi-passphrase group.
@@ -695,7 +695,7 @@ multi-passphrase is not supported for the WPA3-PSK authentication type.
 
 Properties in this category govern mechanisms for advertising potential roaming candidates to client devices.
 
-For a tested CAPsMAN configuration with a steering profile, see [Steering clients between access points](./configuring-steering).
+For a tested CAPsMAN configuration with a steering profile, see [Steering clients between access points](configuring-steering/).
 
 | Property | Description |
 | :-- | :-- |

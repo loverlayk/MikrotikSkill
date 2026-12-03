@@ -89,4 +89,4 @@ The `regexp` value uses a regular expression syntax with these behaviors: hex es
 
 Patterns for common protocols are collected in the [l7-filter project](https://l7-filter.sourceforge.net/Pattern-HOWTO), but check each pattern on your traffic: the project's syntax and the RouterOS regexp engine may differ.
 
-All properties of the `/ip/firewall/layer7-protocol` menu are described in the [`/ip/firewall/layer7-protocol`](../../cli-reference/ip/firewall/layer7-protocol/) CLI reference.
+All properties of the `/ip/firewall/layer7-protocol` menu are described in the [`/ip/firewall/layer7-protocol`](../../../cli-reference/ip/firewall/layer7-protocol/) CLI reference.

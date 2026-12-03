@@ -21,7 +21,7 @@ The license is tied directly to the CHR system ID.
 
 A running CHR instance periodically connects to the MikroTik account server to renew its license status. The system displays the deadline by which the renewal must occur. If the CHR instance cannot renew its license before the deadline, it behaves as if the Trial period has expired, and upgrading RouterOS to newer versions is no longer allowed.
 
-To activate a Trial license on a CHR instance running the Free license level, you **must** manually run the [`/system/license/renew`](../../../cli-reference/system/license/renew) command and register the CHR instance to your MikroTik.com account.
+To activate a Trial license on a CHR instance running the Free license level, you **must** manually run the [`/system/license/renew`](../../../../cli-reference/system/license/renew/) command and register the CHR instance to your MikroTik.com account.
 
 | License | Speed Limit | Price | Description |
 | :-- | :-- | :-- | :-- |
@@ -29,7 +29,7 @@ To activate a Trial license on a CHR instance running the Free license level, yo
 | P1 (Perpetual-1) | 1Gbit | $45 | P1 (Perpetual-1) allows CHR to run indefinitely. It is limited to 1 Gbps upload per interface. All other RouterOS features are available without restrictions. You can upgrade from P1 to P10 or P-Unlimited. When an upgrade is purchased at full price, the previous license becomes available again in your MikroTik account.|
 | P10 (Perpetual-10) | 10Gbit | $95 | P10 (Perpetual-10) allows CHR to run indefinitely. It is limited to 10 Gbps upload per interface. All other RouterOS features are available without restrictions. You can upgrade P10 to P-Unlimited. When an upgrade is purchased at full price, the previous license becomes available again in your MikroTik account.|
 | P-Unlimited | Unlimited | $250 | P-Unlimited (Perpetual-Unlimited) allows CHR to run indefinitely. It is the highest-tier license and has no enforced limitations.|
-| 60-day Trial | | FREE | You can evaluate higher performance levels (P1, P10, or P-Unlimited) by using a 60-day trial. A registered [MikroTik.com](https://mikrotik.com) account is required. From the CHR instance, you can request a trial license. This associates the instance System ID with your MikroTik account and enables license management and purchases.All paid license levels are available for trial. The trial period is valid for 60 days from activation.After expiration, the license status changes to **"Limited upgrades"**, meaning RouterOS cannot be upgraded.If you intend to purchase the license, complete the purchase before the trial expires. If no purchase is made within 2 months after expiration, the CHR instance is removed from your MikroTik account. In that case, a new CHR installation is required.To request a trial license, run the following command on the CHR instance: [`/system/license/renew`](../../../cli-reference/system/license/renew). You are prompted to enter your MikroTik.com account username and password. (*[sensitive](../../configuration-management/list-of-menus-with-sensitive-parameters)*).|
+| 60-day Trial | | FREE | You can evaluate higher performance levels (P1, P10, or P-Unlimited) by using a 60-day trial. A registered [MikroTik.com](https://mikrotik.com) account is required. From the CHR instance, you can request a trial license. This associates the instance System ID with your MikroTik account and enables license management and purchases.All paid license levels are available for trial. The trial period is valid for 60 days from activation.After expiration, the license status changes to **"Limited upgrades"**, meaning RouterOS cannot be upgraded.If you intend to purchase the license, complete the purchase before the trial expires. If no purchase is made within 2 months after expiration, the CHR instance is removed from your MikroTik account. In that case, a new CHR installation is required.To request a trial license, run the following command on the CHR instance: [`/system/license/renew`](../../../../cli-reference/system/license/renew/). You are prompted to enter your MikroTik.com account username and password. (*[sensitive](../../../configuration-management/list-of-menus-with-sensitive-parameters/)*).|
 
 :::warning
 If you want to upgrade a perpetual license to a higher level, transfer the existing license to another CHR instance first. This prevents the license from being lost during the upgrade process.
@@ -44,7 +44,7 @@ To start a new trial period, perform a fresh CHR installation and configure Rout
 ## System ID and Cloning Considerations
 
 When deploying multiple CHR instances from the same disk image, some cloud providers (for example, Linode) may assign identical System IDs to multiple machines.
-To prevent this, run the following command after the first boot and before requesting a trial license: [`/system/license/generate-new-id`](../../../cli-reference/system/license/generate-new-id)
+To prevent this, run the following command after the first boot and before requesting a trial license: [`/system/license/generate-new-id`](../../../../cli-reference/system/license/generate-new-id/)
 
 :::warning
 This command must only be used on a CHR running the Free license level. Do not use it after a trial or paid license has been applied, as it may prevent further license updates.
@@ -148,7 +148,7 @@ This registration associates the CHR System ID with your MikroTik.com account an
       level: free
 ```
 
-1. Run the [`renew`](../../../cli-reference/system/license/renew) command with your account credentials and desired level:
+1. Run the [`renew`](../../../../cli-reference/system/license/renew/) command with your account credentials and desired level:
 
 ```
 [admin@MikroTik] > /system/license/renew
@@ -328,7 +328,7 @@ Follow these steps to transfer your license:
 
 1. **Register the new instance**
 
-  Register the new CHR instance under the same MikroTik account where your old CHR is registered. Use the [`renew`](../../../cli-reference/system/license/renew) CLI command:
+  Register the new CHR instance under the same MikroTik account where your old CHR is registered. Use the [`renew`](../../../../cli-reference/system/license/renew/) CLI command:
 
    ```
    /system/license/renew
@@ -374,7 +374,7 @@ It means you don't have a CHR instance in Trial mode to receive the license.
 
 CHR licenses require periodic communication with the MikroTik license server to maintain license validity.
 
-In the [`/system/license`](../../../cli-reference/system/license) menu, the router displays two timestamps:
+In the [`/system/license`](../../../../cli-reference/system/license/) menu, the router displays two timestamps:
 
 - **next-renewal-at** — the next time the router attempts to contact the MikroTik license server.
 - **deadline-at** — the latest time by which successful communication with the license server must occur.

@@ -7,7 +7,7 @@
 ## interface/vxlan 
 **Type:** Directory
 
-Create and configure Virtual eXtensible Local Area Network (VXLAN) interfaces for Layer 2 overlays over routed IPv4 or IPv6 underlays. Interfaces can carry a `comment`. See the [VXLAN guide](../../../bridging-and-switching/vxlan) for forwarding, configuration examples, and hardware offload.
+Create and configure Virtual eXtensible Local Area Network (VXLAN) interfaces for Layer 2 overlays over routed IPv4 or IPv6 underlays. Interfaces can carry a `comment`. See the [VXLAN guide](../../../bridging-and-switching/vxlan/) for forwarding, configuration examples, and hardware offload.
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">Whether the VXLAN interface is disabled. New interfaces are enabled by default.</ArgTableRow>

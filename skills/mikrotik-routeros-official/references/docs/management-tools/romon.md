@@ -20,7 +20,7 @@ If the RoMON service is enabled and the switch chip supports ACL rules, dynamic 
 
 ## Enable RoMON
 
-Enable the service in the [`/tool/romon`](../cli-reference/tool/romon) menu:
+Enable the service in the [`/tool/romon`](../../cli-reference/tool/romon/) menu:
 
 ```ros
 /tool/romon/set enabled=yes
@@ -37,7 +37,7 @@ When the ID is not configured, it is selected automatically:
 
 ## Choose ports
 
-Ports that participate in the RoMON network are configured in the [`/tool/romon/port`](../cli-reference/tool/romon/port) menu. Each entry matches one physical interface name (or the built-in wildcard `all`) and either forbids RoMON on it or allows it with a port cost. Bridge or other master interfaces are not accepted as RoMON ports — name the physical ports that talk to the network. More specific entries override the wildcard entry.
+Ports that participate in the RoMON network are configured in the [`/tool/romon/port`](../../cli-reference/tool/romon/port/) menu. Each entry matches one physical interface name (or the built-in wildcard `all`) and either forbids RoMON on it or allows it with a port cost. Bridge or other master interfaces are not accepted as RoMON ports — name the physical ports that talk to the network. More specific entries override the wildcard entry.
 
 A default entry with the interface list `all` is preconfigured, so every interface participates with cost 100 until you change it:
 
@@ -105,7 +105,7 @@ A client whose secret does not match gets no answer:
 
 ## Find routers in the overlay
 
-Run [`/tool/romon/discover`](../cli-reference/tool/romon/discover) to list the reachable routers:
+Run [`/tool/romon/discover`](../../cli-reference/tool/romon/discover/) to list the reachable routers:
 
 ```ros
 [admin@MikroTik] > /tool/romon/discover
@@ -130,7 +130,7 @@ The discovery table keeps refreshing; with `duration` it stops after the given t
 
 ## Open an SSH session over RoMON
 
-[`/tool/romon/ssh`](../cli-reference/tool/romon/ssh) opens an SSH session through the overlay, even when the remote router has no IP address:
+[`/tool/romon/ssh`](../../cli-reference/tool/romon/ssh/) opens an SSH session through the overlay, even when the remote router has no IP address:
 
 ```ros
 [admin@MikroTik] > /tool/romon/ssh F4:1E:57:46:89:89 user=admin
@@ -138,7 +138,7 @@ The discovery table keeps refreshing; with `duration` it stops after the given t
 
 ## Connect with WinBox
 
-In WinBox, select **Connect To > RoMON Agent** on the login screen and choose a saved router with RoMON enabled as the agent, then connect to the target by its RoMON ID (see [WinBox](winbox)). Watch the [video tutorial](https://www.youtube.com/watch?v=Peg6UcSJ_eA).
+In WinBox, select **Connect To > RoMON Agent** on the login screen and choose a saved router with RoMON enabled as the agent, then connect to the target by its RoMON ID (see [WinBox](../winbox/)). Watch the [video tutorial](https://www.youtube.com/watch?v=Peg6UcSJ_eA).
 
 You can also run WinBox from the command line with a RoMON agent and the target router's ID. The agent router must be saved in the WinBox managed router list for the connection to succeed:
 
@@ -149,7 +149,7 @@ winbox.exe --romon 192.168.88.24 F4:1E:57:46:89:89 admin ""
 ## Technical details
 
 - Discovery, ping and RoMON SSH all run over raw Ethernet frames, so they keep working without any IP configuration.
-- The [packet sniffer](../diagnostics-monitoring-and-troubleshooting/packet-sniffer) and [Torch](../diagnostics-monitoring-and-troubleshooting/torch) show only the RoMON frames that the router sends; received RoMON frames are not shown.
+- The [packet sniffer](../../diagnostics-monitoring-and-troubleshooting/packet-sniffer/) and [Torch](../../diagnostics-monitoring-and-troubleshooting/torch/) show only the RoMON frames that the router sends; received RoMON frames are not shown.
 - `hops`, `path` and `cost` in the discovery table describe the RoMON path: routers that run RoMON forward the overlay traffic, so a target several segments away shows the intermediate IDs in `path`.
 - A `[find default=yes]` wildcard port entry always exists: it cannot be removed, disabled or enabled — only its `cost`, `forbid` and `secrets` can be changed ("failure: only cost, forbid and secrets can be changed for preset"). Setting it to `forbid=yes` turns the default into "deny all".
 
@@ -169,4 +169,4 @@ Columns: TIME, DIRECTION, SRC-MAC, DST-MAC, PROTOCOL, SIZE
 
 To see both directions of a RoMON exchange, capture on a device between the two routers, for example through a mirror port of a switch.
 
-For all parameters, see the [`/tool/romon`](../cli-reference/tool/romon), [`/tool/romon/port`](../cli-reference/tool/romon/port), [`/tool/romon/discover`](../cli-reference/tool/romon/discover), [`/tool/romon/ping`](../cli-reference/tool/romon/ping) and [`/tool/romon/ssh`](../cli-reference/tool/romon/ssh) CLI reference pages.
+For all parameters, see the [`/tool/romon`](../../cli-reference/tool/romon/), [`/tool/romon/port`](../../cli-reference/tool/romon/port/), [`/tool/romon/discover`](../../cli-reference/tool/romon/discover/), [`/tool/romon/ping`](../../cli-reference/tool/romon/ping/) and [`/tool/romon/ssh`](../../cli-reference/tool/romon/ssh/) CLI reference pages.

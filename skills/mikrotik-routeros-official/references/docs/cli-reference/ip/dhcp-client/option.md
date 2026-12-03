@@ -7,7 +7,7 @@
 ## ip/dhcp-client/option 
 **Type:** Directory
 
-Options the DHCP client can send to the DHCP server. A client sends the options listed in its `dhcp-options` property. For details, see [DHCP Client](../../../network-management/dhcp/client).
+Options the DHCP client can send to the DHCP server. A client sends the options listed in its `dhcp-options` property. For details, see [DHCP Client](../../../../network-management/dhcp/client/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="*" typ="default">Predefined option.</ArgTableRow>

@@ -7,7 +7,7 @@
 ## interface/wifi/capsman 
 **Type:** Settings Directory
 
-CAPsMAN settings of the router that manages the access points (CAPs). See [WiFi CAPsMAN](../../../../wireless/wifi/capsman/) and [Wi-Fi for an office with CAPsMAN](../../../../wireless/wifi/capsman/office-network).
+CAPsMAN settings of the router that manages the access points (CAPs). See [WiFi CAPsMAN](../../../../wireless/wifi/capsman/) and [Wi-Fi for an office with CAPsMAN](../../../../wireless/wifi/capsman/office-network/).
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="enabled" typ="enum (yes | no)">Whether CAPsMAN runs on this router. Default: no.</ArgTableRow>

@@ -4,11 +4,11 @@
 
 # User Manager
 
-User Manager is a RADIUS server that runs on RouterOS. It keeps one user database for many routers, and each router asks it to authenticate users with the [RADIUS](radius) client. DHCP, [Dot1X](dot1x), HotSpot, IPsec, [PPP](ppp-aaa), wireless and the router login can use it.
+User Manager is a RADIUS server that runs on RouterOS. It keeps one user database for many routers, and each router asks it to authenticate users with the [RADIUS](../radius/) client. DHCP, [Dot1X](../dot1x/), HotSpot, IPsec, [PPP](../ppp-aaa/), wireless and the router login can use it.
 
-- User Manager is a separate [package](../getting-started/installation-and-upgrade/packages), `user-manager`. It is available for all architectures except SMIPS. The database is stored on the router, so check the free space of a device with a small disk.
+- User Manager is a separate [package](../../getting-started/installation-and-upgrade/packages/), `user-manager`. It is available for all architectures except SMIPS. The database is stored on the router, so check the free space of a device with a small disk.
 - The authentication methods are PAP, CHAP, MS-CHAP, MS-CHAPv2, EAP-TLS, EAP-TTLS and EAP-PEAP.
-- The license level limits the number of active sessions: see the tables for [MikroTik devices](../getting-started/routeros-licensing/mikrotik-hardware/) and for [x86 and CHR](../getting-started/routeros-licensing/x86/). Two sessions of one user count as two.
+- The license level limits the number of active sessions: see the tables for [MikroTik devices](../../getting-started/routeros-licensing/mikrotik-hardware/) and for [x86 and CHR](../../getting-started/routeros-licensing/x86/). Two sessions of one user count as two.
 - User Manager follows [RFC 2865](https://tools.ietf.org/html/rfc2865) and [RFC 3579](https://tools.ietf.org/html/rfc3579).
 
 ![PPPoE, DHCP and VPN servers, wireless access points, 802.1X switches and HotSpot routers send RADIUS requests to User Manager](./img/user-manager-01.webp)
@@ -85,7 +85,7 @@ Sessions are listed only when the NAS sends accounting. `/user-manager/router/mo
 
 User Manager can also serve the router it runs on. Add a router entry and a `/radius` entry with the address 127.0.0.1. The L2TP/IPsec example near the end of this page is a complete configuration of this kind.
 
-The connection to a NAS can be encrypted with RadSec: see [RADIUS](radius). With RadSec, User Manager sends the change and disconnect requests inside the TLS connection, and `coa-port` is not used.
+The connection to a NAS can be encrypted with RadSec: see [RADIUS](../radius/). With RadSec, User Manager sends the change and disconnect requests inside the TLS connection, and `coa-port` is not used.
 
 ## Send RADIUS attributes to the NAS
 
@@ -126,7 +126,7 @@ This replaces the earlier attributes of the user.
     value-type=string
 ```
 
-[RADIUS](radius) explains what RouterOS does with each attribute.
+[RADIUS](../radius/) explains what RouterOS does with each attribute.
 
 ## Group users
 
@@ -143,7 +143,7 @@ A group gives the same attributes to many users and sets the authentication meth
 - `inner-auths` are the methods inside an EAP-TTLS or EAP-PEAP tunnel: `ttls-pap`, `ttls-chap`, `ttls-mschap1`, `ttls-mschap2`, `peap-mschap2`.
 - There are two built-in groups. `default` allows all methods and is the group of a new user. `default-anonymous` allows EAP-TTLS and EAP-PEAP without inner methods.
 
-For the EAP methods, set a server certificate from the [certificate](certificates) store in `certificate` of `/user-manager`.
+For the EAP methods, set a server certificate from the [certificate](../certificates/) store in `certificate` of `/user-manager`.
 
 ## Limit speed, traffic and time with profiles
 
@@ -471,13 +471,13 @@ With `otp-secret`, a user must add a time-based one-time password (TOTP) to the 
 - `otp-secret` is the key in Base32 format, as authenticator applications such as Google Authenticator use it. Enter the same key in the application.
 - The user types the password and the code together. When the application shows 620872, luigi logs in with `Luigi-Pass-2620872`.
 - The password alone is refused, and a code works for one login only.
-- The codes depend on the time. Set the [clock](../system-information-and-utilities/clock) of the User Manager router correctly, for example with an NTP client.
+- The codes depend on the time. Set the [clock](../../system-information-and-utilities/clock/) of the User Manager router correctly, for example with an NTP client.
 
 ### Log in to the router with a one-time password
 
 This gives the router login a second factor. The example runs User Manager on the same router, so the address is 127.0.0.1.
 
-Add the router to User Manager and add a user. The Mikrotik-Group attribute sets the [user group](user) of the login:
+Add the router to User Manager and add a user. The Mikrotik-Group attribute sets the [user group](../user/) of the login:
 
 ```ros
 /user-manager/set enabled=yes
@@ -545,7 +545,7 @@ By default, each user gets a card with the user name, the password and the name 
 
 ![Three printable vouchers with the MikroTik logo, the user name, the password, the profile name trial and the text "If you want to extend time, please contact reception"](./img/user-manager-printable-vouchers.png)
 
-The files can be copied from the router as any other [file](../system-information-and-utilities/files), or opened in a web browser at `/um/PRIVATE/GENERATED/vouchers/`. The web server refuses the `PRIVATE` folder until a name and a password are set:
+The files can be copied from the router as any other [file](../../system-information-and-utilities/files/), or opened in a web browser at `/um/PRIVATE/GENERATED/vouchers/`. The web server refuses the `PRIVATE` folder until a name and a password are set:
 
 ```ros
 /user-manager/advanced/set web-private-username=report \
@@ -591,7 +591,7 @@ To disconnect a user, close the session. The NAS must accept disconnect requests
 
 ## Web page for users
 
-Each user can open a web page to see the statistics of the account and the profiles. The page is at `/um/` of the User Manager router, for example `http://172.31.30.195/um/`. It uses the `www` and `www-ssl` [services](../system-information-and-utilities/services) of the router.
+Each user can open a web page to see the statistics of the account and the profiles. The page is at `/um/` of the User Manager router, for example `http://172.31.30.195/um/`. It uses the `www` and `www-ssl` [services](../../system-information-and-utilities/services/) of the router.
 
 The page can be changed. Its files are in the folder `um5files`:
 
@@ -630,7 +630,7 @@ When the payment is completed, User Manager asks PayPal to approve it. After the
 
 User Manager keeps its users, profiles, routers, sessions and payments in its own database, in the folder set with `db-path` of `/user-manager/database`.
 
-- The system [backup](../getting-started/configuration-management/backup) and `/export` of the router do not include the database.
+- The system [backup](../../getting-started/configuration-management/backup/) and `/export` of the router do not include the database.
 - `enabled` and `db-path` are part of the router configuration, not of the database. A configuration reset changes them.
 - Save the database before and after large changes.
 
@@ -717,7 +717,7 @@ A login is also refused when the method of the request is not in `outer-auths` o
 
 ## Predefined attributes
 
-These attributes exist in `/user-manager/attribute` after the installation. Vendor 14988 is MikroTik. [RADIUS](radius) explains the attributes.
+These attributes exist in `/user-manager/attribute` after the installation. Vendor 14988 is MikroTik. [RADIUS](../radius/) explains the attributes.
 
 | Attribute | Vendor ID | Type ID | Value type |
 | :-- | :-- | --: | :-- |
@@ -807,11 +807,11 @@ Values of Tunnel-Medium-Type:
 
 ## Read more
 
-- [`/user-manager`](../cli-reference/user-manager/), [`/user-manager/user`](../cli-reference/user-manager/user/), [`/user-manager/user/group`](../cli-reference/user-manager/user/group), [`/user-manager/router`](../cli-reference/user-manager/router/), [`/user-manager/session`](../cli-reference/user-manager/session/)
-- [`/user-manager/limitation`](../cli-reference/user-manager/limitation), [`/user-manager/profile`](../cli-reference/user-manager/profile), [`/user-manager/profile-limitation`](../cli-reference/user-manager/profile-limitation), [`/user-manager/user-profile`](../cli-reference/user-manager/user-profile/)
-- [`/user-manager/attribute`](../cli-reference/user-manager/attribute), [`/user-manager/database`](../cli-reference/user-manager/database/), [`/user-manager/advanced`](../cli-reference/user-manager/advanced), [`/user-manager/payment`](../cli-reference/user-manager/payment)
-- [RADIUS](radius)
-- [PPP AAA](ppp-aaa)
-- [Dot1X](dot1x)
-- [Enterprise wireless security with User Manager](../wireless/user-guides/enterprise-wireless-security-user)
-- [Enterprise Wi-Fi and MAC authentication with User Manager](../wireless/wifi/configuring-enterprise-and-mac-authentication)
+- [`/user-manager`](../../cli-reference/user-manager/), [`/user-manager/user`](../../cli-reference/user-manager/user/), [`/user-manager/user/group`](../../cli-reference/user-manager/user/group/), [`/user-manager/router`](../../cli-reference/user-manager/router/), [`/user-manager/session`](../../cli-reference/user-manager/session/)
+- [`/user-manager/limitation`](../../cli-reference/user-manager/limitation/), [`/user-manager/profile`](../../cli-reference/user-manager/profile/), [`/user-manager/profile-limitation`](../../cli-reference/user-manager/profile-limitation/), [`/user-manager/user-profile`](../../cli-reference/user-manager/user-profile/)
+- [`/user-manager/attribute`](../../cli-reference/user-manager/attribute/), [`/user-manager/database`](../../cli-reference/user-manager/database/), [`/user-manager/advanced`](../../cli-reference/user-manager/advanced/), [`/user-manager/payment`](../../cli-reference/user-manager/payment/)
+- [RADIUS](../radius/)
+- [PPP AAA](../ppp-aaa/)
+- [Dot1X](../dot1x/)
+- [Enterprise wireless security with User Manager](../../wireless/user-guides/enterprise-wireless-security-user/)
+- [Enterprise Wi-Fi and MAC authentication with User Manager](../../wireless/wifi/configuring-enterprise-and-mac-authentication/)

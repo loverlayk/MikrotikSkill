@@ -6,7 +6,7 @@
 
 ## console/inspect 
 **Type:** Command
-Returns the command tree, built-in help, tab-completion candidates and syntax highlighting data that the console uses. Scripts and tools use it to discover menus, commands, arguments and value types, or to check a command line before running it. For request details and examples, see [Console inspect](../../developer-guides/scripting/console-inspect).
+Returns the command tree, built-in help, tab-completion candidates and syntax highlighting data that the console uses. Scripts and tools use it to discover menus, commands, arguments and value types, or to check a command line before running it. For request details and examples, see [Console inspect](../../../developer-guides/scripting/console-inspect/).
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="request" typ="ubit (self, child, completion, highlight, syntax)">Request to perform. Combine values with commas, for example `child,completion`. Each returned row has a `type` field that names the request that produced it.</ArgTableRow>

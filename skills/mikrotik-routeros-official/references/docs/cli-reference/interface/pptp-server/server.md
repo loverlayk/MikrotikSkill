@@ -7,7 +7,7 @@
 ## interface/pptp-server/server 
 **Type:** Settings Directory
 
-Global settings for the [PPTP](../../../virtual-private-networks/pptp) server. The server listens on TCP port 1723 when enabled.
+Global settings for the [PPTP](../../../../virtual-private-networks/pptp/) server. The server listens on TCP port 1723 when enabled.
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="enabled" typ="bool">Defines whether the PPTP server is enabled. Default: `no`.</ArgTableRow>

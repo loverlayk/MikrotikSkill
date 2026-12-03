@@ -25,14 +25,14 @@ By default, all ports are untrusted and receive the default QoS profile (Best-Ef
 <ArgTableRow arg="cut-through" typ="enum (auto | tagged-only | all | disabled) { auto:0, tagged-only:1, all:2, disabled:3 }" syscap="switch-marvell">Cut-through forwarding mode for packets received on this port</ArgTableRow>
 <ArgTableRow arg="tx-manager" typ="enum" syscap="crs_prestera">QoS Tx Manager for egress traffic on this port.</ArgTableRow>
 <ArgTableRow arg="pfc" typ="enum" syscap="!prestera-ac3">Priority Flow Control profile for ingress traffic on this port.</ArgTableRow>
-<ArgTableRow arg="egress-rate-queue0" typ="num" syscap="switch-rate">Egress rate limit for queue 0.</ArgTableRow>
-<ArgTableRow arg="egress-rate-queue1" typ="num" syscap="switch-rate">Egress rate limit for queue 1.</ArgTableRow>
-<ArgTableRow arg="egress-rate-queue2" typ="num" syscap="switch-rate">Egress rate limit for queue 2.</ArgTableRow>
-<ArgTableRow arg="egress-rate-queue3" typ="num" syscap="switch-rate">Egress rate limit for queue 3.</ArgTableRow>
-<ArgTableRow arg="egress-rate-queue4" typ="num" syscap="switch-rate">Egress rate limit for queue 4.</ArgTableRow>
-<ArgTableRow arg="egress-rate-queue5" typ="num" syscap="switch-rate">Egress rate limit for queue 5.</ArgTableRow>
-<ArgTableRow arg="egress-rate-queue6" typ="num" syscap="switch-rate">Egress rate limit for queue 6.</ArgTableRow>
-<ArgTableRow arg="egress-rate-queue7" typ="num" syscap="switch-rate">Egress rate limit for queue 7.</ArgTableRow>
+<ArgTableRow arg="egress-rate-queue0" typ="num" syscap="switch-rate">Egress rate limit for queue 0. PFC receive also uses the rate to calculate the pause time. For a PFC-enabled traffic class without a set rate, the switch uses the link speed.</ArgTableRow>
+<ArgTableRow arg="egress-rate-queue1" typ="num" syscap="switch-rate">Egress rate limit for queue 1. PFC receive also uses the rate to calculate the pause time. For a PFC-enabled traffic class without a set rate, the switch uses the link speed.</ArgTableRow>
+<ArgTableRow arg="egress-rate-queue2" typ="num" syscap="switch-rate">Egress rate limit for queue 2. PFC receive also uses the rate to calculate the pause time. For a PFC-enabled traffic class without a set rate, the switch uses the link speed.</ArgTableRow>
+<ArgTableRow arg="egress-rate-queue3" typ="num" syscap="switch-rate">Egress rate limit for queue 3. PFC receive also uses the rate to calculate the pause time. For a PFC-enabled traffic class without a set rate, the switch uses the link speed.</ArgTableRow>
+<ArgTableRow arg="egress-rate-queue4" typ="num" syscap="switch-rate">Egress rate limit for queue 4. PFC receive also uses the rate to calculate the pause time. For a PFC-enabled traffic class without a set rate, the switch uses the link speed.</ArgTableRow>
+<ArgTableRow arg="egress-rate-queue5" typ="num" syscap="switch-rate">Egress rate limit for queue 5. PFC receive also uses the rate to calculate the pause time. For a PFC-enabled traffic class without a set rate, the switch uses the link speed.</ArgTableRow>
+<ArgTableRow arg="egress-rate-queue6" typ="num" syscap="switch-rate">Egress rate limit for queue 6. PFC receive also uses the rate to calculate the pause time. For a PFC-enabled traffic class without a set rate, the switch uses the link speed.</ArgTableRow>
+<ArgTableRow arg="egress-rate-queue7" typ="num" syscap="switch-rate">Egress rate limit for queue 7. PFC receive also uses the rate to calculate the pause time. For a PFC-enabled traffic class without a set rate, the switch uses the link speed.</ArgTableRow>
 </ArgTable>
 **Port Stats**
 
@@ -109,36 +109,36 @@ pfc3-resume-threshold:        10 240
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
 <ArgTableRow arg="name" typ="string">Port name.</ArgTableRow>
 <ArgTableRow arg="switch" typ="enum">Switch chip name.</ArgTableRow>
-<ArgTableRow arg="egress-rate-queue0-actual" typ="num" syscap="switch-rate">Actual egress-rate-queue0</ArgTableRow>
-<ArgTableRow arg="egress-rate-queue1-actual" typ="num" syscap="switch-rate">Actual egress-rate-queue1</ArgTableRow>
-<ArgTableRow arg="egress-rate-queue2-actual" typ="num" syscap="switch-rate">Actual egress-rate-queue2</ArgTableRow>
-<ArgTableRow arg="egress-rate-queue3-actual" typ="num" syscap="switch-rate">Actual egress-rate-queue3</ArgTableRow>
-<ArgTableRow arg="egress-rate-queue4-actual" typ="num" syscap="switch-rate">Actual egress-rate-queue4</ArgTableRow>
-<ArgTableRow arg="egress-rate-queue5-actual" typ="num" syscap="switch-rate">Actual egress-rate-queue5</ArgTableRow>
-<ArgTableRow arg="egress-rate-queue6-actual" typ="num" syscap="switch-rate">Actual egress-rate-queue6</ArgTableRow>
-<ArgTableRow arg="egress-rate-queue7-actual" typ="num" syscap="switch-rate">Actual egress-rate-queue7</ArgTableRow>
+<ArgTableRow arg="egress-rate-queue0-actual" typ="num" syscap="switch-rate">The egress rate that the switch uses for queue 0: `egress-rate-queue0`, or the link speed for a PFC-enabled traffic class without a set rate.</ArgTableRow>
+<ArgTableRow arg="egress-rate-queue1-actual" typ="num" syscap="switch-rate">The egress rate that the switch uses for queue 1: `egress-rate-queue1`, or the link speed for a PFC-enabled traffic class without a set rate.</ArgTableRow>
+<ArgTableRow arg="egress-rate-queue2-actual" typ="num" syscap="switch-rate">The egress rate that the switch uses for queue 2: `egress-rate-queue2`, or the link speed for a PFC-enabled traffic class without a set rate.</ArgTableRow>
+<ArgTableRow arg="egress-rate-queue3-actual" typ="num" syscap="switch-rate">The egress rate that the switch uses for queue 3: `egress-rate-queue3`, or the link speed for a PFC-enabled traffic class without a set rate.</ArgTableRow>
+<ArgTableRow arg="egress-rate-queue4-actual" typ="num" syscap="switch-rate">The egress rate that the switch uses for queue 4: `egress-rate-queue4`, or the link speed for a PFC-enabled traffic class without a set rate.</ArgTableRow>
+<ArgTableRow arg="egress-rate-queue5-actual" typ="num" syscap="switch-rate">The egress rate that the switch uses for queue 5: `egress-rate-queue5`, or the link speed for a PFC-enabled traffic class without a set rate.</ArgTableRow>
+<ArgTableRow arg="egress-rate-queue6-actual" typ="num" syscap="switch-rate">The egress rate that the switch uses for queue 6: `egress-rate-queue6`, or the link speed for a PFC-enabled traffic class without a set rate.</ArgTableRow>
+<ArgTableRow arg="egress-rate-queue7-actual" typ="num" syscap="switch-rate">The egress rate that the switch uses for queue 7: `egress-rate-queue7`, or the link speed for a PFC-enabled traffic class without a set rate.</ArgTableRow>
 <ArgTableRow arg="tx-packet" typ="multi { counter: num
  }">The total number of packets transmitted via this port.</ArgTableRow>
 <ArgTableRow arg="tx-bytes" typ="multi { counter: num
  }">The total number of bytes transmitted via this port.</ArgTableRow>
 <ArgTableRow arg="packet-use" typ="num" syscap="!switch-marvell">Port's packet usage. The number of packets currently enqueued in all port's queues.</ArgTableRow>
 <ArgTableRow arg="byte-use" typ="num">Port's byte usage. The size of hardware buffers (in bytes) that are currently allocated for the enqueued packets. Since the buffers are allocated by blocks (usually - 256B each), the allocated buffer size can be bigger than the actual payload.</ArgTableRow>
-<ArgTableRow arg="queue0-shared-packet-cap" typ="num" syscap="prestera-bc2">Shared queue capacity (individual queue capacity + shared buffers) for queue 0.</ArgTableRow>
-<ArgTableRow arg="queue1-shared-packet-cap" typ="num" syscap="prestera-bc2">Shared queue capacity (individual queue capacity + shared buffers) for queue 1.</ArgTableRow>
-<ArgTableRow arg="queue2-shared-packet-cap" typ="num" syscap="prestera-bc2">Shared queue capacity (individual queue capacity + shared buffers) for queue 2.</ArgTableRow>
-<ArgTableRow arg="queue3-shared-packet-cap" typ="num" syscap="prestera-bc2">Shared queue capacity (individual queue capacity + shared buffers) for queue 3.</ArgTableRow>
-<ArgTableRow arg="queue4-shared-packet-cap" typ="num" syscap="prestera-bc2">Shared queue capacity (individual queue capacity + shared buffers) for queue 4.</ArgTableRow>
-<ArgTableRow arg="queue5-shared-packet-cap" typ="num" syscap="prestera-bc2">Shared queue capacity (individual queue capacity + shared buffers) for queue 5.</ArgTableRow>
-<ArgTableRow arg="queue6-shared-packet-cap" typ="num" syscap="prestera-bc2">Shared queue capacity (individual queue capacity + shared buffers) for queue 6.</ArgTableRow>
-<ArgTableRow arg="queue7-shared-packet-cap" typ="num" syscap="prestera-bc2">Shared queue capacity (individual queue capacity + shared buffers) for queue 7.</ArgTableRow>
-<ArgTableRow arg="queue0-shared-byte-cap" typ="num" syscap="!prestera-ac3">Shared queue capacity (individual queue capacity + shared buffers) for queue 0.</ArgTableRow>
-<ArgTableRow arg="queue1-shared-byte-cap" typ="num" syscap="!prestera-ac3">Shared queue capacity (individual queue capacity + shared buffers) for queue 1.</ArgTableRow>
-<ArgTableRow arg="queue2-shared-byte-cap" typ="num" syscap="!prestera-ac3">Shared queue capacity (individual queue capacity + shared buffers) for queue 2.</ArgTableRow>
-<ArgTableRow arg="queue3-shared-byte-cap" typ="num" syscap="!prestera-ac3">Shared queue capacity (individual queue capacity + shared buffers) for queue 3.</ArgTableRow>
-<ArgTableRow arg="queue4-shared-byte-cap" typ="num" syscap="!prestera-ac3">Shared queue capacity (individual queue capacity + shared buffers) for queue 4.</ArgTableRow>
-<ArgTableRow arg="queue5-shared-byte-cap" typ="num" syscap="!prestera-ac3">Shared queue capacity (individual queue capacity + shared buffers) for queue 5.</ArgTableRow>
-<ArgTableRow arg="queue6-shared-byte-cap" typ="num" syscap="!prestera-ac3">Shared queue capacity (individual queue capacity + shared buffers) for queue 6.</ArgTableRow>
-<ArgTableRow arg="queue7-shared-byte-cap" typ="num" syscap="!prestera-ac3">Shared queue capacity (individual queue capacity + shared buffers) for queue 7.</ArgTableRow>
+<ArgTableRow arg="queue0-shared-packet-cap" typ="num" syscap="prestera-bc2">Shared queue capacity (individual queue capacity + shared buffers) for queue 0. On switch chips without Dynamic Buffers, enabling WRED or ECN on the queue lowers this value (see `wred-threshold` in [QoS Settings](../settings.md)).</ArgTableRow>
+<ArgTableRow arg="queue1-shared-packet-cap" typ="num" syscap="prestera-bc2">Shared queue capacity (individual queue capacity + shared buffers) for queue 1. On switch chips without Dynamic Buffers, enabling WRED or ECN on the queue lowers this value (see `wred-threshold` in [QoS Settings](../settings.md)).</ArgTableRow>
+<ArgTableRow arg="queue2-shared-packet-cap" typ="num" syscap="prestera-bc2">Shared queue capacity (individual queue capacity + shared buffers) for queue 2. On switch chips without Dynamic Buffers, enabling WRED or ECN on the queue lowers this value (see `wred-threshold` in [QoS Settings](../settings.md)).</ArgTableRow>
+<ArgTableRow arg="queue3-shared-packet-cap" typ="num" syscap="prestera-bc2">Shared queue capacity (individual queue capacity + shared buffers) for queue 3. On switch chips without Dynamic Buffers, enabling WRED or ECN on the queue lowers this value (see `wred-threshold` in [QoS Settings](../settings.md)).</ArgTableRow>
+<ArgTableRow arg="queue4-shared-packet-cap" typ="num" syscap="prestera-bc2">Shared queue capacity (individual queue capacity + shared buffers) for queue 4. On switch chips without Dynamic Buffers, enabling WRED or ECN on the queue lowers this value (see `wred-threshold` in [QoS Settings](../settings.md)).</ArgTableRow>
+<ArgTableRow arg="queue5-shared-packet-cap" typ="num" syscap="prestera-bc2">Shared queue capacity (individual queue capacity + shared buffers) for queue 5. On switch chips without Dynamic Buffers, enabling WRED or ECN on the queue lowers this value (see `wred-threshold` in [QoS Settings](../settings.md)).</ArgTableRow>
+<ArgTableRow arg="queue6-shared-packet-cap" typ="num" syscap="prestera-bc2">Shared queue capacity (individual queue capacity + shared buffers) for queue 6. On switch chips without Dynamic Buffers, enabling WRED or ECN on the queue lowers this value (see `wred-threshold` in [QoS Settings](../settings.md)).</ArgTableRow>
+<ArgTableRow arg="queue7-shared-packet-cap" typ="num" syscap="prestera-bc2">Shared queue capacity (individual queue capacity + shared buffers) for queue 7. On switch chips without Dynamic Buffers, enabling WRED or ECN on the queue lowers this value (see `wred-threshold` in [QoS Settings](../settings.md)).</ArgTableRow>
+<ArgTableRow arg="queue0-shared-byte-cap" typ="num" syscap="!prestera-ac3">Shared queue capacity (individual queue capacity + shared buffers) for queue 0. On switch chips without Dynamic Buffers, enabling WRED or ECN on the queue lowers this value (see `wred-threshold` in [QoS Settings](../settings.md)).</ArgTableRow>
+<ArgTableRow arg="queue1-shared-byte-cap" typ="num" syscap="!prestera-ac3">Shared queue capacity (individual queue capacity + shared buffers) for queue 1. On switch chips without Dynamic Buffers, enabling WRED or ECN on the queue lowers this value (see `wred-threshold` in [QoS Settings](../settings.md)).</ArgTableRow>
+<ArgTableRow arg="queue2-shared-byte-cap" typ="num" syscap="!prestera-ac3">Shared queue capacity (individual queue capacity + shared buffers) for queue 2. On switch chips without Dynamic Buffers, enabling WRED or ECN on the queue lowers this value (see `wred-threshold` in [QoS Settings](../settings.md)).</ArgTableRow>
+<ArgTableRow arg="queue3-shared-byte-cap" typ="num" syscap="!prestera-ac3">Shared queue capacity (individual queue capacity + shared buffers) for queue 3. On switch chips without Dynamic Buffers, enabling WRED or ECN on the queue lowers this value (see `wred-threshold` in [QoS Settings](../settings.md)).</ArgTableRow>
+<ArgTableRow arg="queue4-shared-byte-cap" typ="num" syscap="!prestera-ac3">Shared queue capacity (individual queue capacity + shared buffers) for queue 4. On switch chips without Dynamic Buffers, enabling WRED or ECN on the queue lowers this value (see `wred-threshold` in [QoS Settings](../settings.md)).</ArgTableRow>
+<ArgTableRow arg="queue5-shared-byte-cap" typ="num" syscap="!prestera-ac3">Shared queue capacity (individual queue capacity + shared buffers) for queue 5. On switch chips without Dynamic Buffers, enabling WRED or ECN on the queue lowers this value (see `wred-threshold` in [QoS Settings](../settings.md)).</ArgTableRow>
+<ArgTableRow arg="queue6-shared-byte-cap" typ="num" syscap="!prestera-ac3">Shared queue capacity (individual queue capacity + shared buffers) for queue 6. On switch chips without Dynamic Buffers, enabling WRED or ECN on the queue lowers this value (see `wred-threshold` in [QoS Settings](../settings.md)).</ArgTableRow>
+<ArgTableRow arg="queue7-shared-byte-cap" typ="num" syscap="!prestera-ac3">Shared queue capacity (individual queue capacity + shared buffers) for queue 7. On switch chips without Dynamic Buffers, enabling WRED or ECN on the queue lowers this value (see `wred-threshold` in [QoS Settings](../settings.md)).</ArgTableRow>
 <ArgTableRow arg="queue0-packet-cap" typ="num" syscap="!switch-marvell">Individual queue capacity. The maximum number of packets that can be enqueued in queue 0.</ArgTableRow>
 <ArgTableRow arg="queue1-packet-cap" typ="num" syscap="!switch-marvell">Individual queue capacity. The maximum number of packets that can be enqueued in queue 1.</ArgTableRow>
 <ArgTableRow arg="queue2-packet-cap" typ="num" syscap="!switch-marvell">Individual queue capacity. The maximum number of packets that can be enqueued in queue 2.</ArgTableRow>

@@ -6,7 +6,7 @@
 
 ## tool/traffic-generator/stats/latency-distribution 
 **Type:** Directory
-Shows how many received packets fall into each latency range, per stream or per measurement sequence. See the [Traffic Generator](../../../../diagnostics-monitoring-and-troubleshooting/traffic-generator) guide.
+Shows how many received packets fall into each latency range, per stream or per measurement sequence. See the [Traffic Generator](../../../../../diagnostics-monitoring-and-troubleshooting/traffic-generator/) guide.
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="stream-id" typ="num">Filter the output to one stream ID.</ArgTableRow>

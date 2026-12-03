@@ -14,5 +14,5 @@
 , max: time [0 .. 60]
  }">Triggers the button action only when the button is held for a duration within the specified range.</ArgTableRow>
 <ArgTableRow arg="on-event" typ="alt { script: string
- }">The name of the script to run when the button is pressed. You must create and name the script in the [Script](../../../developer-guides/scripting) menu.</ArgTableRow>
+ }">The name of the script to run when the button is pressed. You must create and name the script in the [Script](../../../../developer-guides/scripting/) menu.</ArgTableRow>
 </ArgTable>

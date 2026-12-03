@@ -7,7 +7,7 @@
 ## system/scheduler 
 **Type:** Directory
 
-Scheduler entries run RouterOS commands or a `/system/script` entry at a set date and time, repeatedly at an interval, during startup, or on selected weekdays. See the [Scheduler](../../system-information-and-utilities/scheduler) guide for examples and for how the next run is calculated. The `reset` command clears `on-event` and sets `interval` to `0s`; it does not reset `run-count`.
+Scheduler entries run RouterOS commands or a `/system/script` entry at a set date and time, repeatedly at an interval, during startup, or on selected weekdays. See the [Scheduler](../../../system-information-and-utilities/scheduler/) guide for examples and for how the next run is calculated. The `reset` command clears `on-event` and sets `interval` to `0s`; it does not reset `run-count`.
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">Disabled entry; it does not run until enabled.</ArgTableRow>
@@ -42,7 +42,7 @@ An `interval` of `1d` or longer is not supported when `days` is set; the entry t
 <ArgTableRow arg="on-event" typ="alt { script: string
  }">RouterOS commands to run, or the name of a `/system/script` entry. A script called by name runs with this entry's `policy`; it is refused with `not enough permissions` when the script's own policy has rights this entry's policy lacks. Default: empty.</ArgTableRow>
 <ArgTableRow arg="policy" typ="multi { array-id, policy: enum
- }">Policies the commands run with. Commands that need a missing policy fail with `not enough permissions (9)` in the log. See [script permissions](../../developer-guides/scripting/#script-permissions). Default: the policies of the user who adds the entry, limited to `ftp`, `reboot`, `read`, `write`, `policy`, `test`, `password`, `sniff`, `sensitive` and `romon`.</ArgTableRow>
+ }">Policies the commands run with. Commands that need a missing policy fail with `not enough permissions (9)` in the log. See [script permissions](../../../developer-guides/scripting/#script-permissions). Default: the policies of the user who adds the entry, limited to `ftp`, `reboot`, `read`, `write`, `policy`, `test`, `password`, `sniff`, `sensitive` and `romon`.</ArgTableRow>
 </ArgTable>
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">

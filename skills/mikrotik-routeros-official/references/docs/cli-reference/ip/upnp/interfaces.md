@@ -7,7 +7,7 @@
 ## ip/upnp/interfaces 
 **Type:** Directory
 
-Interface assignments for the UPnP service: which interface connects to the Internet (`external`) and which interfaces the local UPnP clients are connected to (`internal`). Each external interface gets its own WANConnectionDevice service, so several external interfaces can be active at the same time. See the [UPnP guide page](../../../firewall-and-quality-of-service/upnp).
+Interface assignments for the UPnP service: which interface connects to the Internet (`external`) and which interfaces the local UPnP clients are connected to (`internal`). Each external interface gets its own WANConnectionDevice service, so several external interfaces can be active at the same time. See the [UPnP guide page](../../../../firewall-and-quality-of-service/upnp/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">disabled. The interface is not used by UPnP. New entries are created enabled.</ArgTableRow>

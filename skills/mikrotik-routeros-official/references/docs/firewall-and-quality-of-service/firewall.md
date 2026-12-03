@@ -6,7 +6,7 @@
 
 ![A local network behind a router with a firewall: authorized access to and from the internet passes, unauthorized access from the internet is stopped](img/firewall-01.webp)
 
-The firewall manages the data flow to the router, from the router and through the router. It filters packets with and without regard to their connection: [connection tracking](../connection-tracking) gives the firewall the state of each connection. Together with network address translation (NAT), it prevents unauthorized access to the networks behind the router and to the router itself, and it can filter outgoing traffic.
+The firewall manages the data flow to the router, from the router and through the router. It filters packets with and without regard to their connection: [connection tracking](../connection-tracking/) gives the firewall the state of each connection. Together with network address translation (NAT), it prevents unauthorized access to the networks behind the router and to the router itself, and it can filter outgoing traffic.
 
 Whenever networks are joined, someone from outside can try to break into your network, to steal, change or destroy data. A firewall prevents or reduces the security risks of connecting to other networks.
 
@@ -29,23 +29,23 @@ The RouterOS firewall can classify traffic by:
 
 The firewall has four tables. Each is a menu in `/ip/firewall` for IPv4 and in `/ipv6/firewall` for IPv6:
 
-- [Filter](./filter) accepts or drops packets according to your policies.
-- [RAW](./raw) drops packets or excludes them from connection tracking before connection tracking processes them, which saves resources.
-- [Mangle](./mangle) marks packets, connections and routing decisions, sets priorities and changes fields of the IP header.
-- [NAT](./nat) translates addresses, redirects connections and forwards ports.
+- [Filter](filter/) accepts or drops packets according to your policies.
+- [RAW](raw/) drops packets or excludes them from connection tracking before connection tracking processes them, which saves resources.
+- [Mangle](mangle/) marks packets, connections and routing decisions, sets priorities and changes fields of the IP header.
+- [NAT](nat/) translates addresses, redirects connections and forwards ports.
 
-[Address lists](./address-lists) hold groups of addresses that the rules of all tables can match. [Common Firewall Matchers and Actions](./common-firewall-matchers-and-actions) describes what the tables have in common: the rule counters and the order of the matchers.
+[Address lists](address-lists/) hold groups of addresses that the rules of all tables can match. [Common Firewall Matchers and Actions](common-firewall-matchers-and-actions/) describes what the tables have in common: the rule counters and the order of the matchers.
 
 ## Chains
 
-The rules of each table are grouped in chains. Each table has predefined chains, which process the packets at fixed points of the [packet flow](../packet-flow-in-routeros):
+The rules of each table are grouped in chains. Each table has predefined chains, which process the packets at fixed points of the [packet flow](../packet-flow-in-routeros/):
 
 - **raw**: `prerouting`, `output`.
 - **filter**: `input`, `forward`, `output`.
 - **mangle**: `prerouting`, `input`, `forward`, `output`, `postrouting`.
 - **nat**: `srcnat`, `dstnat`, `input`, `output`.
 
-The router takes the rules of a chain in the order in which they are listed, from top to bottom. When a packet matches a rule, the router applies the action of the rule and processes no more rules of the chain. The exceptions are the `passthrough` action and other actions that do not end the processing, such as `fasttrack-connection` in the filter table and some [mangle](./mangle) actions: after them, the router continues with the next rule. A packet that matches no rule of a chain is accepted.
+The router takes the rules of a chain in the order in which they are listed, from top to bottom. When a packet matches a rule, the router applies the action of the rule and processes no more rules of the chain. The exceptions are the `passthrough` action and other actions that do not end the processing, such as `fasttrack-connection` in the filter table and some [mangle](mangle/) actions: after them, the router continues with the next rule. A packet that matches no rule of a chain is accepted.
 
 ### Chains of your own
 

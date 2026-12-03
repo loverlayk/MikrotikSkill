@@ -7,7 +7,7 @@
 ## tool/profile 
 **Type:** Command
 
-Show CPU usage per RouterOS process type, summed for all cores or per core. See the [Profiler](../../diagnostics-monitoring-and-troubleshooting/profiler) guide.
+Show CPU usage per RouterOS process type, summed for all cores or per core. See the [Profiler](../../../diagnostics-monitoring-and-troubleshooting/profiler/) guide.
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="cpu" typ="enum (all | total) { all:0xfffffffe, total:0xfffffffd }" syscap="smp">Selects the CPU view on multi-core systems: `total` (default) sums the usage of all cores, `all` shows separate rows per core, and an integer (`0` .. number of cores minus one) shows only that core.</ArgTableRow>

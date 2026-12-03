@@ -4,7 +4,7 @@
 
 # Securing your router
 
-The following steps are recommendations on how to additionally protect your device with already configured [strong firewall rules](../firewall-and-quality-of-service/firewall/filter).
+The following steps are recommendations on how to additionally protect your device with already configured [strong firewall rules](../../firewall-and-quality-of-service/firewall/filter/).
 
 ## RouterOS Version
 
@@ -43,13 +43,13 @@ Enforce the length and character categories on the router, so a weak password is
 
 ## User accounts and groups
 
-Create one account per administrator instead of sharing a single account, and give each account a custom group with only the required policies. The built-in `read` group can reboot the router and see sensitive configuration, so it is not a safe account for monitoring. For key-based login, import each administrator's public SSH key. When a user has a key assigned, SSH password login is disabled for that user. See [User](../authentication-authorization-accounting/user).
+Create one account per administrator instead of sharing a single account, and give each account a custom group with only the required policies. The built-in `read` group can reboot the router and see sensitive configuration, so it is not a safe account for monitoring. For key-based login, import each administrator's public SSH key. When a user has a key assigned, SSH password login is disabled for that user. See [User](../../authentication-authorization-accounting/user/).
 
 ## Securing access to the device
 
 The pre-configured firewall of MikroTik home and office routers blocks all management access from the WAN (internet-facing) interface. **This is intentional — do not remove these rules unless you fully understand the consequences.**
 
-Check the firewall first. A router installed without the default configuration, such as CHR, x86, or a device installed with Netinstall and no defaults, has no firewall at all, and its management services listen on every interface. Run `/ip/firewall/filter/print`. An empty list means nothing filters input traffic, and you need the complete input chain from [Build an IPv4 firewall](../firewall-and-quality-of-service/firewall/filter#build-an-ipv4-firewall).
+Check the firewall first. A router installed without the default configuration, such as CHR, x86, or a device installed with Netinstall and no defaults, has no firewall at all, and its management services listen on every interface. Run `/ip/firewall/filter/print`. An empty list means nothing filters input traffic, and you need the complete input chain from [Build an IPv4 firewall](../../firewall-and-quality-of-service/firewall/filter/#build-an-ipv4-firewall).
 
 :::danger[Do not expose management services to the internet]
 Network devices with management interfaces open to the internet are constantly scanned and targeted by automated attacks. Exposing WinBox, SSH, or other management services directly to the internet can lead to:
@@ -58,12 +58,12 @@ Network devices with management interfaces open to the internet are constantly s
 - **Exploitation of known vulnerabilities** in unpatched RouterOS versions.
 - **Complete device compromise** — attackers can intercept traffic, redirect DNS, install malware, or use the router as a proxy for further attacks.
 
-If you need remote access to your device, **use a VPN** such as [WireGuard](../virtual-private-networks/wireguard) to create an encrypted tunnel. This keeps management traffic off the public internet entirely.
+If you need remote access to your device, **use a VPN** such as [WireGuard](../../virtual-private-networks/wireguard/) to create an encrypted tunnel. This keeps management traffic off the public internet entirely.
 :::
 
 ### Remote access from the internet (advanced)
 
-Do not open WinBox, WebFig or SSH to the internet. Expose only the port of one authenticated service, for example WireGuard, and manage the router through its tunnel. WireGuard answers only a peer with a configured key, so the open UDP port stays silent for everyone else. The key and peer configuration is in [RoadWarrior WireGuard tunnel](../virtual-private-networks/wireguard#roadwarrior-wireguard-tunnel).
+Do not open WinBox, WebFig or SSH to the internet. Expose only the port of one authenticated service, for example WireGuard, and manage the router through its tunnel. WireGuard answers only a peer with a configured key, so the open UDP port stays silent for everyone else. The key and peer configuration is in [RoadWarrior WireGuard tunnel](../../virtual-private-networks/wireguard/#roadwarrior-wireguard-tunnel).
 
 :::note
 The rules on this page are examples. They open WireGuard on UDP port 13231. Replace the protocol and the port with those of the service you expose.
@@ -178,7 +178,7 @@ The bandwidth server is used to test throughput between two MikroTik routers. Di
 
 DNS cache improves performance by storing resolved DNS query results locally on the router, reducing the time needed to resolve DNS requests from client devices to remote servers.
 
-When the router is the DNS server for your network, as in the [default configurations](configuration-management/default-configurations) of home and office routers, keep `allow-remote-requests=yes` so that local devices can use it. The default firewall drops DNS queries from the internet. If you use your own firewall rules, drop these queries as well. See [Use the router as the DNS server for your network](../network-management/dns#use-the-router-as-the-dns-server-for-your-network).
+When the router is the DNS server for your network, as in the [default configurations](../configuration-management/default-configurations/) of home and office routers, keep `allow-remote-requests=yes` so that local devices can use it. The default firewall drops DNS queries from the internet. If you use your own firewall rules, drop these queries as well. See [Use the router as the DNS server for your network](../../network-management/dns/#use-the-router-as-the-dns-server-for-your-network).
 
 If the router does not need to answer DNS queries from other devices—for example, if another device on your network handles DNS—turn off remote requests. The router then resolves names only for itself, and it cannot answer DNS queries from the internet even if a firewall rule lets them through:
 
@@ -192,7 +192,7 @@ Send the router's own queries to a trusted upstream server over HTTPS, so the qu
 /ip/dns/set use-doh-server=https://cloudflare-dns.com/dns-query verify-doh-cert=yes
 ```
 
-The router looks up the DoH server name through its current `servers`, so leave at least one working server in the list. Details are in [DNS over HTTPS](../network-management/dns#dns-over-https).
+The router looks up the DoH server name through its current `servers`, so leave at least one working server in the list. Details are in [DNS over HTTPS](../../network-management/dns/#dns-over-https).
 
 ## Additional Services
 
@@ -244,13 +244,13 @@ Each service can also be restricted to specific source addresses, although enfor
 
 ## More Secure SSH Access
 
-The SSH server uses an ed25519 host key and, by default, also offers 128-bit, CBC and 3DES ciphers, the SHA-1 and MD5 MACs, SHA-1 key exchanges and the `none` cipher. The following command removes all of them and grows the Diffie-Hellman group from 1024 to 2048 bits:
+The SSH server uses an ed25519 host key and, by default, also offers 128-bit, CBC and 3DES ciphers, the SHA-1 and MD5 MACs, SHA-1 key exchanges, the `none` cipher and the `ssh-rsa` host key signature. The following command removes all of them, offers RSA host keys only with the `rsa-sha2-512` and `rsa-sha2-256` signatures, and grows the Diffie-Hellman group from 1024 to 2048 bits:
 
 ```ros
 /ip/ssh/set strong-crypto=yes
 ```
 
-Older SSH clients that do not offer the stronger algorithms then fail to connect. For access control that does not depend on the client, import your public key first, as described in [Log in with a public key](../management-tools/ssh#log-in-with-a-public-key), and then turn off password logins:
+Older SSH clients that do not offer the stronger algorithms then fail to connect. For access control that does not depend on the client, import your public key first, as described in [Log in with a public key](../../management-tools/ssh/#log-in-with-a-public-key), and then turn off password logins:
 
 ```ros
 /ip/ssh/set password-authentication=no

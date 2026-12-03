@@ -7,7 +7,7 @@
 ## ipv6/dhcp-client/option 
 **Type:** Directory
 
-Options the DHCPv6 client can send to the DHCPv6 server. A client sends the options listed in its `dhcp-options` property. For details, see [DHCPv6 Client](../../../network-management/dhcp/dhcpv6-client).
+Options the DHCPv6 client can send to the DHCPv6 server. A client sends the options listed in its `dhcp-options` property. For details, see [DHCPv6 Client](../../../../network-management/dhcp/dhcpv6-client/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="*" typ="default">Predefined option.</ArgTableRow>

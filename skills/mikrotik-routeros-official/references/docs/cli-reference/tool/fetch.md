@@ -7,7 +7,7 @@
 ## tool/fetch 
 **Type:** Command
 
-Download and upload files and make HTTP requests from the console or scripts. See the [Fetch](../../system-information-and-utilities/fetch) guide.
+Download and upload files and make HTTP requests from the console or scripts. See the [Fetch](../../../system-information-and-utilities/fetch/) guide.
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="url" typ="string">Full URL of the resource, for example https://download.mikrotik.com/routeros/7.19/CHANGELOG or ftp://user:password@192.168.88.2/conf.rsc. The scheme selects the mode, and ftp/sftp URLs may carry the credentials. Can replace the separate address and src-path parameters. A VRF cannot be given inside the URL: in http://192.168.88.2@vrf1/ the part after @ is treated as the host name. Use the address parameter for VRF.</ArgTableRow>

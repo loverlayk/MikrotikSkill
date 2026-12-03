@@ -16,7 +16,7 @@
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="remote-address" typ="multi { array-id, address: string
- }" mandatory="1">IP address of the remote RouterOS device to synchronize with. The remote device must have the rsync daemon enabled ([`rsync-daemon`](../rsync-daemon)).</ArgTableRow>
+ }" mandatory="1">IP address of the remote RouterOS device to synchronize with. The remote device must have the rsync daemon enabled ([`rsync-daemon`](../rsync-daemon/)).</ArgTableRow>
 <ArgTableRow arg="mode" typ="enum (upload | download)" mandatory="1">
 Direction of the synchronization:
 - `upload` - send the `local-path` file or folder to the remote device.

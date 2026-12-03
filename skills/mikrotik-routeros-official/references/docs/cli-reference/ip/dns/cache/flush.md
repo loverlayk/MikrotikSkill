@@ -7,4 +7,4 @@
 ## ip/dns/cache/flush 
 **Type:** Command
 
-Empties the DNS cache. Static entries from [`/ip/dns/static`](../static) stay available. For an overview, see [DNS](../../../../network-management/dns).
+Empties the DNS cache. Static entries from [`/ip/dns/static`](../../static/) stay available. For an overview, see [DNS](../../../../../network-management/dns/).

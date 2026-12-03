@@ -7,4 +7,4 @@
 ## ip/kid-control/device/reset-counters 
 **Type:** Command
 
-Sets the `bytes-down` and `bytes-up` counters of the selected devices back to zero. See [Kid Control](../../../../firewall-and-quality-of-service/kid-control).
+Sets the `bytes-down` and `bytes-up` counters of the selected devices back to zero. See [Kid Control](../../../../../firewall-and-quality-of-service/kid-control/).

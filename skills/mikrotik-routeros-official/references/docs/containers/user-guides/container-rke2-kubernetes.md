@@ -14,8 +14,8 @@ The image is published for testing. The container runs with `privileged=yes`. Ru
 
 - A [ROSE Data Server](https://mikrotik.com/product/rds2216). RKE2 has its own [hardware requirements](https://docs.rke2.io/install/requirements#hardware) for processor and memory.
 - Two U.2 NVMe disks of at least 100 GB each, inserted in the first two slots. The guide deletes all data on them.
-- The `container` and `rose-storage` [packages](../../getting-started/installation-and-upgrade/packages).
-- Container mode enabled in [device-mode](../../system-information-and-utilities/device-mode).
+- The `container` and `rose-storage` [packages](../../../getting-started/installation-and-upgrade/packages/).
+- Container mode enabled in [device-mode](../../../system-information-and-utilities/device-mode/).
 - Access from the router to Docker Hub, or to a private container registry.
 
 The examples use these values. Replace them with the values of your network:
@@ -87,7 +87,7 @@ Create a RAID 1 array from the two disks and format it. All data of the containe
 Wiping and formatting delete all data on both disks.
 :::
 
-See [RAID](../../storage/raid) for the RAID types and for other disk layouts.
+See [RAID](../../../storage/raid/) for the RAID types and for other disk layouts.
 
 ### Network
 
@@ -486,7 +486,7 @@ See the [Rancher documentation](https://ranchermanager.docs.rancher.com/how-to-g
 
 ## Read more
 
-- [Container](../) - the container package, its settings and limits.
-- [VETH](../veth) - virtual Ethernet interfaces for containers.
-- [RAID](../../storage/raid) - disk arrays.
+- [Container](../../) - the container package, its settings and limits.
+- [VETH](../../veth/) - virtual Ethernet interfaces for containers.
+- [RAID](../../../storage/raid/) - disk arrays.
 - [RKE2 documentation](https://docs.rke2.io/).

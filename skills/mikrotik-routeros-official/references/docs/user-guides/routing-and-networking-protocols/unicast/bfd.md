@@ -26,7 +26,7 @@ Standards and Technologies:
 
 ## Configuration
 
-Allowing or forbidding **BFD** sessions can be done from the [`/routing/bfd/configuration`](../../../cli-reference/routing/bfd/configuration) menu. For example:
+Allowing or forbidding **BFD** sessions can be done from the [`/routing/bfd/configuration`](../../../../cli-reference/routing/bfd/configuration/) menu. For example:
 
 ```ros
 /routing bfd configuration
@@ -34,9 +34,9 @@ add interfaces=sfp12 forbid-bfd=yes
 add interfaces=static
 ```
 
-Configuration entries are order sensitive, which means that in the example above we are forbidding BFD sessions explicitly on the "sfp12" interface (using [`forbid-bfd`](../../../cli-reference/routing/bfd/configuration#forbid-bfd)) and allowing on the rest of the interfaces belonging to the "static" interface list.
+Configuration entries are order sensitive, which means that in the example above we are forbidding BFD sessions explicitly on the "sfp12" interface (using [`forbid-bfd`](../../../../cli-reference/routing/bfd/configuration/#forbid-bfd)) and allowing on the rest of the interfaces belonging to the "static" interface list.
 
-To be able to filter multi-hop sessions, [`addresses`](../../../cli-reference/routing/bfd/configuration#addresses) or [`address-list`](../../../cli-reference/routing/bfd/configuration#address-list) properties can be used to match the destination, as well as the appropriate [`vrf`](../../../cli-reference/routing/bfd/configuration#vrf), if a session is not running in the "main" VRF.
+To be able to filter multi-hop sessions, [`addresses`](../../../../cli-reference/routing/bfd/configuration/#addresses) or [`address-list`](../../../../cli-reference/routing/bfd/configuration/#address-list) properties can be used to match the destination, as well as the appropriate [`vrf`](../../../../cli-reference/routing/bfd/configuration/#vrf), if a session is not running in the "main" VRF.
 
 ```ros
 /ip firewall address-list
@@ -50,11 +50,11 @@ add address-list=bgp_allow_bfd
 
 Anything not explicitly listed in the configuration is forbidden by default.
 
-On a router with the default firewall, also accept BFD control packets (UDP port 3784) on the BFD interfaces, see [Allow routing protocols](../../../firewall-and-quality-of-service/firewall/filter#allow-routing-protocols).
+On a router with the default firewall, also accept BFD control packets (UDP port 3784) on the BFD interfaces, see [Allow routing protocols](../../../../firewall-and-quality-of-service/firewall/filter/#allow-routing-protocols).
 
 ### BFD with BGP
 
-To enable BFD for [BGP](./bgp/) sessions, set [`use-bfd`](../../../cli-reference/routing/bgp/connection#use-bfd) on the required entries in the [`/routing/bgp/connection`](../../../cli-reference/routing/bgp/connection) menu.
+To enable BFD for [BGP](../bgp/) sessions, set [`use-bfd`](../../../../cli-reference/routing/bgp/connection/#use-bfd) on the required entries in the [`/routing/bgp/connection`](../../../../cli-reference/routing/bgp/connection/) menu.
 
 The BGP session output shows when the associated BFD session is down:
 
@@ -76,11 +76,11 @@ Flags: E - established
 
 ### BFD with OSPF
 
-To enable BFD for [OSPF](./ospf/) neighbors, set [`use-bfd`](../../../cli-reference/routing/ospf/interface-template#use-bfd) on the required entries in the [`/routing/ospf/interface-template`](../../../cli-reference/routing/ospf/interface-template) menu.
+To enable BFD for [OSPF](../ospf/) neighbors, set [`use-bfd`](../../../../cli-reference/routing/ospf/interface-template/#use-bfd) on the required entries in the [`/routing/ospf/interface-template`](../../../../cli-reference/routing/ospf/interface-template/) menu.
 
 ## Session Status
 
-View the status of current sessions in the [`/routing/bfd/session`](../../../cli-reference/routing/bfd/session) menu:
+View the status of current sessions in the [`/routing/bfd/session`](../../../../cli-reference/routing/bfd/session/) menu:
 
 ```ros
 [admin@dr_02_BGP_MUM] /routing/bfd/session> print 

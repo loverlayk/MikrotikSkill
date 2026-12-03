@@ -6,7 +6,7 @@
 
 The REST API gives HTTP access to the RouterOS command line. Every menu is a URL under `/rest`: the `/ip/address` menu is `https://192.168.88.1/rest/ip/address`. JSON requests read, create, change and delete configuration and run any console command. Scripts, monitoring systems, automation tools and web dashboards use it to manage routers without WinBox or SSH.
 
-The REST API is a JSON wrapper of the [API](api): the web server logs in to the API as the authenticated user and runs each request as an API command. The REST API therefore offers the same menus, parameters and permissions as the console, and the [CLI reference](../cli-reference/) describes them. The web server serves the REST API over HTTPS through the `www-ssl` service (`https://<router>/rest`) and over HTTP through the `www` service (`http://<router>/rest`).
+The REST API is a JSON wrapper of the [API](../api/): the web server logs in to the API as the authenticated user and runs each request as an API command. The REST API therefore offers the same menus, parameters and permissions as the console, and the [CLI reference](../../cli-reference/) describes them. The web server serves the REST API over HTTPS through the `www-ssl` service (`https://<router>/rest`) and over HTTP through the `www` service (`http://<router>/rest`).
 
 A first request with cURL. It uses the `rest-ca.crt` file from [Set up HTTPS](#set-up-https) and asks for the password of the `monitoring` user from [Create a REST user](#create-a-rest-user):
 
@@ -20,7 +20,7 @@ curl --cacert rest-ca.crt -u monitoring -G \
 {"board-name":"hAP ax^2","cpu-load":"7","free-memory":"687116288","uptime":"1d7h44m20s"}
 ```
 
-Any HTTP client works: cURL, wget, a programming language's HTTP library, and [`/tool/fetch`](../system-information-and-utilities/fetch) on another RouterOS device.
+Any HTTP client works: cURL, wget, a programming language's HTTP library, and [`/tool/fetch`](../../system-information-and-utilities/fetch/) on another RouterOS device.
 
 ## Enable REST access
 
@@ -49,9 +49,9 @@ A signed certificate becomes available to other commands a moment after `sign` r
 
 Copy `rest-ca.crt` from the router's files to the client (for example with `scp admin@192.168.88.1:rest-ca.crt .`) and let the client trust it: `--cacert rest-ca.crt` in cURL, `verify="rest-ca.crt"` in Python. Address the router in URLs the way the certificate names it, here `192.168.88.1`; the client refuses a certificate issued for another name or address. The server certificate is valid for a year (`days-valid=365`); create a new one before it expires.
 
-For a router with a public DNS name, you can use a Let's Encrypt certificate instead; see [Certificates](../authentication-authorization-accounting/certificates). For a quick test, `-k` in cURL and `--no-check-certificate` in wget skip the check, and with it the protection that the certificate gives.
+For a router with a public DNS name, you can use a Let's Encrypt certificate instead; see [Certificates](../../authentication-authorization-accounting/certificates/). For a quick test, `-k` in cURL and `--no-check-certificate` in wget skip the check, and with it the protection that the certificate gives.
 
-`www-ssl` accepts TLS 1.0, 1.1 and 1.2. Set `tls-version=only-1.2` to refuse the older versions. Without a certificate (`certificate=none`), `www-ssl` offers only anonymous ciphers, which browsers and cURL do not accept, so HTTPS requests fail. For all service settings, see [`/ip/service`](../cli-reference/ip/service/).
+`www-ssl` accepts TLS 1.0, 1.1 and 1.2. Set `tls-version=only-1.2` to refuse the older versions. Without a certificate (`certificate=none`), `www-ssl` offers only anonymous ciphers, which browsers and cURL do not accept, so HTTPS requests fail. For all service settings, see [`/ip/service`](../../cli-reference/ip/service/).
 
 ### Create a REST user
 
@@ -67,11 +67,11 @@ Give each client its own user with only the policies it needs. A monitoring syst
 
 The examples on this page that change the configuration use `admin`. For a script, create a user with the policies of its task, for example `read,write,api,rest-api` to block addresses, or `read,write,ftp,test,api,rest-api` for the configuration backup.
 
-`/user/group/add` revokes every policy it does not list. `/user/group/set` changes only the policies it lists, so revoke a policy with `!`, for example `policy=!write`. For all policies, see [`/user/group`](../cli-reference/user/group) and [User](../authentication-authorization-accounting/user).
+`/user/group/add` revokes every policy it does not list. `/user/group/set` changes only the policies it lists, so revoke a policy with `!`, for example `policy=!write`. For all policies, see [`/user/group`](../../cli-reference/user/group/) and [User](../../authentication-authorization-accounting/user/).
 
 ### Restrict access
 
-The default firewall drops connections to the router that do not come from the `LAN` interface list, which also keeps the REST API off the internet. Keep it that way: reach remote routers through a VPN such as [WireGuard](../virtual-private-networks/wireguard) instead of opening the web service to the internet. See [Securing your router](../getting-started/securing-your-router). The REST API does not use the `api` service: disabling `api` or limiting its `available-from` does not affect REST.
+The default firewall drops connections to the router that do not come from the `LAN` interface list, which also keeps the REST API off the internet. Keep it that way: reach remote routers through a VPN such as [WireGuard](../../virtual-private-networks/wireguard/) instead of opening the web service to the internet. See [Securing your router](../../getting-started/securing-your-router/). The REST API does not use the `api` service: disabling `api` or limiting its `available-from` does not affect REST.
 
 Limit which clients can use the service (include the addresses of your VPN clients if they use REST), and turn off the REST API over HTTP:
 
@@ -84,7 +84,7 @@ Limit which clients can use the service (include the addresses of your VPN clien
 - `rest-plain=no` turns off the REST API over HTTP (the reply is `403 Forbidden`), and WebFig over HTTP keeps working. To turn off HTTP entirely, disable the `www` service.
 - To serve only the REST API over HTTPS, also set `index-secure=no webfig-secure=no graphs-secure=no`. The home page, WebFig, graphs and static files over HTTPS then answer `403 Forbidden`.
 
-For the web server settings, see [`/ip/service/webserver`](../cli-reference/ip/service/webserver).
+For the web server settings, see [`/ip/service/webserver`](../../cli-reference/ip/service/webserver/).
 
 ## Read data
 
@@ -229,7 +229,7 @@ POST https://192.168.88.1/rest/password
 {"old-password":"old","new-password":"N3w","confirm-new-password":"N3w"}
 ```
 
-The reply has the same structure as an [API](api) reply:
+The reply has the same structure as an [API](../api/) reply:
 
 - A command that returns records (`print`, `ping`, `monitor-traffic`) returns a list of objects, one per record (`!re` sentence).
 - A command that returns data in the `!done` sentence returns an object with that data, usually a value in `ret`: the ID of a new record for `add`, the number of records for `print count-only`, the output of `execute` with `as-string`.
@@ -262,7 +262,7 @@ curl --cacert rest-ca.crt -u monitoring -X POST \
 ?#|!
 ```
 
-The [API queries](api#queries) section explains the query words and operators. The following request returns the interfaces that are neither Ethernet nor VLAN interfaces:
+The [API queries](../api/#queries) section explains the query words and operators. The following request returns the interfaces that are neither Ethernet nor VLAN interfaces:
 
 ```bash
 curl --cacert rest-ca.crt -u monitoring -X POST \
@@ -392,7 +392,7 @@ The list blocks nothing by itself: a firewall rule drops its addresses. Add the 
     comment="drop blocked addresses"
 ```
 
-A blocked address cannot reach the router or the network behind it from the internet for the whole timeout, so check what the reporting system sends before you automate it. See [Address lists](../firewall-and-quality-of-service/firewall/address-lists).
+A blocked address cannot reach the router or the network behind it from the internet for the whole timeout, so check what the reporting system sends before you automate it. See [Address lists](../../firewall-and-quality-of-service/firewall/address-lists/).
 
 Another RouterOS device can send such a request with `/tool/fetch`; this one adds an entry without a timeout. The calling router needs `rest-ca.crt` imported (`/certificate/import`) to check the certificate; without it, the fetch fails with `no trusted CA certificate found`:
 
@@ -421,9 +421,9 @@ curl --cacert rest-ca.crt -u admin -X DELETE \
     https://192.168.88.1/rest/file/backup.rsc
 ```
 
-For a file larger than 32768 bytes, repeat the read with `offset` increased by the number of bytes received, until the reply holds no data (`[{"data":""}]` at the end of the file; an offset past the end fails with `failure: chunk out of file bounds`). See [`/file/read`](../cli-reference/file/read).
+For a file larger than 32768 bytes, repeat the read with `offset` increased by the number of bytes received, until the reply holds no data (`[{"data":""}]` at the end of the file; an offset past the end fails with `failure: chunk out of file bounds`). See [`/file/read`](../../cli-reference/file/read/).
 
-The export leaves out passwords and private keys. To include them, add `"show-sensitive":""` and give the user the `sensitive` policy as well; without that policy the file still leaves them out. Keep such a file as safe as the router's password. For a binary backup of the whole configuration, see [Backup](../getting-started/configuration-management/backup).
+The export leaves out passwords and private keys. To include them, add `"show-sensitive":""` and give the user the `sensitive` policy as well; without that policy the file still leaves them out. Keep such a file as safe as the router's password. For a binary backup of the whole configuration, see [Backup](../../getting-started/configuration-management/backup/).
 
 ### Run a script and write to the log
 
@@ -527,7 +527,7 @@ for port in traffic.json():
 ether2: rx 0.1 Mbit/s, tx 0.0 Mbit/s
 ```
 
-For the binary [API](api), see the [Python 3 example](api/python3-example).
+For the binary [API](../api/), see the [Python 3 example](../api/python3-example/).
 
 ## Build a dashboard or integration
 
@@ -539,7 +539,7 @@ A web dashboard, a status page or an integration with another system can read th
 - **Its own user, and short requests.** Requests of one user run one at a time, so a dashboard that polls many values at once waits for each. Use `monitor` commands with `once`, `ping` with `count`, and `.proplist` to keep replies small.
 - **Strings in replies.** Every value arrives as a string: convert numbers before calculating. Traffic rates are in bits per second, memory and disk sizes in bytes, `cpu-load` in percent, and durations such as `uptime` in the RouterOS format, for example `1d7h44m20s`.
 - **One connection.** Reuse an HTTP connection (keep-alive) for the polls to save the TCP and TLS setup. The router keeps the user's login for 10 minutes on any connection, so frequent polls do not log in every time.
-- **The menus and parameters.** The [CLI reference](../cli-reference/) describes every menu and parameter. The router also describes itself through [`/console/inspect`](./scripting/console-inspect), which lists the commands and parameters of a menu:
+- **The menus and parameters.** The [CLI reference](../../cli-reference/) describes every menu and parameter. The router also describes itself through [`/console/inspect`](../scripting/console-inspect/), which lists the commands and parameters of a menu:
 
 ```bash
 curl --cacert rest-ca.crt -u monitoring -X POST \
@@ -621,7 +621,7 @@ curl --cacert rest-ca.crt -u monitoring -X POST \
 
 Without `.json` the same reply reads `[{"disabled":"false","mtu":"1500","name":"ether1"},{"disabled":"false","mtu":"65536","name":"lo"}]`.
 
-The [API](api#json-replies) page explains the attribute, its options, and which commands honor it. Over REST it goes in the request body and needs a command that returns records, so the URL ends in the command name. `GET` cannot set it: `GET /rest/interface?.json=` returns `[]`. `POST /rest/ip/address` answers `no such command`, where `POST /rest/ip/address/print` works.
+The [API](../api/#json-replies) page explains the attribute, its options, and which commands honor it. Over REST it goes in the request body and needs a command that returns records, so the URL ends in the command name. `GET` cannot set it: `GET /rest/interface?.json=` returns `[]`. `POST /rest/ip/address` answers `no such command`, where `POST /rest/ip/address/print` works.
 
 ### HTTP
 

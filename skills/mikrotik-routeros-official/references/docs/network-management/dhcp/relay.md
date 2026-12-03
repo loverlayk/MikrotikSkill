@@ -4,7 +4,7 @@
 
 # DHCP Relay
 
-A DHCP relay forwards requests from DHCP clients on one network to a DHCP server on another network, and delivers the replies back to the clients. Use it when one central DHCP server serves several networks it is not directly connected to. For how a relay and the DHCP server work together, see [DHCP concepts](./).
+A DHCP relay forwards requests from DHCP clients on one network to a DHCP server on another network, and delivers the replies back to the clients. Use it when one central DHCP server serves several networks it is not directly connected to. For how a relay and the DHCP server work together, see [DHCP concepts](../).
 
 ## DHCPv4 Relay
 
@@ -12,7 +12,7 @@ A DHCP relay forwards requests from DHCP clients on one network to a DHCP server
 
 The DHCP relay listens for DHCP requests on its interface and forwards each request to every DHCP server listed in `dhcp-server`; it does not choose one of them. It writes `local-address`, or an address of its interface when `local-address` is not set, into the gateway address field (`giaddr`) of the forwarded request. The DHCP server sends its replies to that address and uses it to tell relays apart: set the server's `relay` property to the relay's address, as shown in the following example. New relays are created disabled, so enable them after adding.
 
-All relay properties are described in the [`/ip/dhcp-relay`](../../cli-reference/ip/dhcp-relay/) CLI reference.
+All relay properties are described in the [`/ip/dhcp-relay`](../../../cli-reference/ip/dhcp-relay/) CLI reference.
 
 ### Relay agent information (option 82)
 
@@ -113,7 +113,7 @@ The DHCPv6 relay forwards the DHCPv6 messages that clients on its interface send
 
 The relay receives client messages on UDP port 547. If the router filters incoming traffic, allow UDP port 547 on the client-side interface: the default firewall configuration of RouterOS drops it on interfaces that are not in the `LAN` interface list. The replies of the servers are accepted as part of the same connection. To route the clients' traffic, the router also needs IPv6 forwarding, which is enabled by default.
 
-All relay properties are described in the [`/ipv6/dhcp-relay`](../../cli-reference/ipv6/dhcp-relay/) CLI reference.
+All relay properties are described in the [`/ipv6/dhcp-relay`](../../../cli-reference/ipv6/dhcp-relay/) CLI reference.
 
 ### Routes to delegated prefixes
 

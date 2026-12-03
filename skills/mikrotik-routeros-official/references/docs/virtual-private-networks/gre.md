@@ -6,11 +6,11 @@
 
 Generic Routing Encapsulation (GRE) is a tunneling protocol originally developed by Cisco to encapsulate a wide variety of network layer protocols over an IP network. It creates a virtual point-to-point link between tunnel endpoints, allowing different protocol traffic to be carried across routed infrastructure.
 
-In RouterOS, GRE is implemented as virtual interfaces in the [`/interface/gre`](../cli-reference/interface/gre) (over IPv4) and [`/interface/gre6`](../cli-reference/interface/gre6) (over IPv6) menus. The interfaces are routed (Layer 3) tunnels: a GRE tunnel carries only IP and IPv6 packets between the two endpoints. For Layer 2 connectivity over an IP network (bridging Ethernet frames), use [EoIP](./eoip) instead.
+In RouterOS, GRE is implemented as virtual interfaces in the [`/interface/gre`](../../cli-reference/interface/gre/) (over IPv4) and [`/interface/gre6`](../../cli-reference/interface/gre6/) (over IPv6) menus. The interfaces are routed (Layer 3) tunnels: a GRE tunnel carries only IP and IPv6 packets between the two endpoints. For Layer 2 connectivity over an IP network (bridging Ethernet frames), use [EoIP](../eoip/) instead.
 
 ## How the tunnel works
 
-GRE is a stateless tunnel, similar in behavior to [IPIP](./ipip) and EoIP. No session state is maintained between the endpoints: the router keeps forwarding packets toward the remote endpoint even if it becomes unreachable, and the tunneled traffic is dropped until connectivity is restored or the tunnel is reconfigured.
+GRE is a stateless tunnel, similar in behavior to [IPIP](../ipip/) and EoIP. No session state is maintained between the endpoints: the router keeps forwarding packets toward the remote endpoint even if it becomes unreachable, and the tunneled traffic is dropped until connectivity is restored or the tunnel is reconfigured.
 
 The router considers the tunnel **running** (the `R` flag) after the remote end has responded at least once. Keepalive monitors the remote end from then on: the router sends GRE echo probes to the remote-address every keepalive interval and answers the remote end's probes while the tunnel is up. Keepalive is enabled by default (`10s,10` — interval 10 seconds, 10 retries) and the interval can be as short as 1 second for faster detection (a 0-second setting is rejected). If the remote end stops answering the probes, the router removes the running flag after the configured time and retries — about 100 s with the default, faster with a shorter interval — and the tunneled traffic is dropped until the remote end answers again. Without keepalive (unset) nothing removes the running flag, so a tunnel to an unreachable remote end stays running. If an automated failover must react to a dead tunnel, watch the running flag (its removal follows the keepalive timeouts) or probe the remote end directly.
 
@@ -18,7 +18,7 @@ The router considers the tunnel **running** (the `R` flag) after the remote end 
 A GRE tunnel adds per-packet overhead: over IPv4 24 bytes (4-byte GRE header + 20-byte IP header), over IPv6 44 bytes (4-byte GRE header + 40-byte IPv6 header). With the default `mtu=auto` the router sets the tunnel MTU accordingly — `actual-mtu` is 1476 on a 1500-byte interface for GRE over IPv4 and 1456 for GRE over IPv6. The tunnel carries only IP and IPv6 packets (EtherType 0x0800 and 0x86DD). Do not use the "Check gateway" option `arp` when a GRE tunnel is used as a route gateway.
 :::
 
-All GRE properties are described in the [`/interface/gre`](../cli-reference/interface/gre) and [`/interface/gre6`](../cli-reference/interface/gre6) CLI references.
+All GRE properties are described in the [`/interface/gre`](../../cli-reference/interface/gre/) and [`/interface/gre6`](../../cli-reference/interface/gre6/) CLI references.
 
 ## Example: connect two sites
 
@@ -135,4 +135,4 @@ If the ISP can change a site's IPv6 address, set `remote-address` to a DNS name 
 - **Traffic through the tunnel is lost.** GRE is stateless: when the remote end is unreachable, the router keeps sending tunneled traffic into the tunnel and it is dropped. Check the reachability of `remote-address`, and compare the tunnel's `actual-mtu` against the path MTU between the sites (an MTU mismatch drops oversized packets).
 - **The tunnel is up but no traffic passes between the sites.** The WAN firewalls between the sites must allow GRE (IP protocol 47) between the two tunnel endpoints — and the IPsec ports if the tunnel has an `ipsec-secret` — and the tunneled traffic must not be NATed.
 - **The remote end's address changed.** Update `remote-address` on the other end, or set it to a DNS name that follows the address. The router resolves the name and shows the address in `current-remote-address`.
-- **Non-IP traffic does not go through.** GRE is a routed tunnel and carries only IP and IPv6 packets. To bridge Ethernet frames over an IP network, use [EoIP](./eoip).
+- **Non-IP traffic does not go through.** GRE is a routed tunnel and carries only IP and IPv6 packets. To bridge Ethernet frames over an IP network, use [EoIP](../eoip/).

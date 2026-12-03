@@ -16,7 +16,7 @@ The image is [eclipse-mosquitto on Docker Hub](https://hub.docker.com/_/eclipse-
 
 ## Summary
 
-Read the [container](../) guide first, especially the [disclaimer](../#disclaimer) and the [requirements](../#requirements): the `container` package must be installed and containers enabled in device-mode.
+Read the [container](../../) guide first, especially the [disclaimer](../../#disclaimer) and the [requirements](../../#requirements): the `container` package must be installed and containers enabled in device-mode.
 
 The example uses the router's own storage. The mosquitto image is small, so a device with 128 MB of storage, such as the [RB1100AHx4](https://mikrotik.com/product/rb1100ahx4), has room for it.
 
@@ -67,7 +67,7 @@ The broker reads its configuration from `/mosquitto/config/mosquitto.conf`. Moun
 
 ### Image
 
-This example downloads the image from Docker Hub (see [Registry](../#registry)); you can also import it from a [.tar](../#option-b-import-image-from-pc) file. Set the directory where the downloaded image is extracted:
+This example downloads the image from Docker Hub (see [Registry](../../#registry)); you can also import it from a [.tar](../../#option-b-import-image-from-pc) file. Set the directory where the downloaded image is extracted:
 
 ```routeros
 /container/config/set tmpdir=pull
@@ -297,4 +297,4 @@ If the router does not trust the CA, the connection fails, and the router logs:
  2026-11-23 14:52:20 mqtt,error ssl failure [ssl: no trusted CA certificate found]
 ```
 
-For the commands used in this guide, see [`/container`](../../cli-reference/container/container.md), [`/container/mounts`](../../cli-reference/container/mounts) and [`/container/config`](../../cli-reference/container/config).
+For the commands used in this guide, see [`/container`](../../cli-reference/container/container.md), [`/container/mounts`](../../../cli-reference/container/mounts/) and [`/container/config`](../../../cli-reference/container/config/).

@@ -7,7 +7,7 @@
 ## ip/proxy/monitor 
 **Type:** Command
 
-Shows the state and the counters of the web proxy. Add `once` for a single reading, for example `/ip/proxy/monitor once`. For an overview, see [Web Proxy](../../../network-management/proxy/web-proxy).
+Shows the state and the counters of the web proxy. Add `once` for a single reading, for example `/ip/proxy/monitor once`. For an overview, see [Web Proxy](../../../../network-management/proxy/web-proxy/).
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
 <ArgTableRow arg="status" typ="enum (stopped | running | invalid-address | building-cache | passthrough) { stopped:0, running:1, invalid-address:4, building-cache:5 }">

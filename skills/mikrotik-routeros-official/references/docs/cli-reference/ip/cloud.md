@@ -7,7 +7,7 @@
 ## ip/cloud 
 **Type:** Settings Directory
 
-Settings of the MikroTik cloud services: the DDNS name, the time update at startup and Back To Home. The router sends its requests to `cloud2.mikrotik.com` on UDP port 15252. For an overview and examples, see [Cloud](../../../network-management/cloud/) and [Back To Home](../../../network-management/cloud/back-to-home).
+Settings of the MikroTik cloud services: the DDNS name, the time update at startup and Back To Home. The router sends its requests to `cloud2.mikrotik.com` on UDP port 15252. For an overview and examples, see [Cloud](../../../network-management/cloud/) and [Back To Home](../../../network-management/cloud/back-to-home/).
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="ddns-enabled" typ="enum (auto | yes)">
@@ -30,7 +30,7 @@ Whether Back To Home runs.
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
 <ArgTableRow arg="public-address" typ="ipAddr">Public IPv4 address of the router as the cloud server sees it, that is, the source address of the router's requests. Behind NAT, this is the address of the NAT device. Shown after the first reply from the cloud server, also when only the time update runs.</ArgTableRow>
 <ArgTableRow arg="public-address-ipv6" typ="ip6Addr">Public IPv6 address of the router as the cloud server sees it. Shown when the router reaches the cloud server over IPv6.</ArgTableRow>
-<ArgTableRow arg="dns-name" typ="string">DNS name of the router: its serial number in lower case followed by `.sn.mynetname.net`. Shown after the name is registered. It resolves to `public-address`, or to the router's local address with `use-local-address=yes` in [`advanced`](advanced), with a time to live of 60 seconds.</ArgTableRow>
+<ArgTableRow arg="dns-name" typ="string">DNS name of the router: its serial number in lower case followed by `.sn.mynetname.net`. Shown after the name is registered. It resolves to `public-address`, or to the router's local address with `use-local-address=yes` in [`advanced`](advanced/), with a time to live of 60 seconds.</ArgTableRow>
 <ArgTableRow arg="status" typ="string">
 State of the last request to the cloud server, for example:
 - `updating...` - The router sent a request and is waiting for the reply. Without a reply, it keeps retrying with growing intervals.

@@ -117,7 +117,7 @@ To mount the block device on a Linux **Client**, see the [Linux client](#linux-c
 
 ### Mount a RAID array
 
-In this example, the **Host** exports a [RAID](./raid/) array, so the **Client** gets a single disk with data redundancy.
+In this example, the **Host** exports a [RAID](../raid/) array, so the **Client** gets a single disk with data redundancy.
 
 1. Set up a RAID array on the **Host** and export it, for example:
 

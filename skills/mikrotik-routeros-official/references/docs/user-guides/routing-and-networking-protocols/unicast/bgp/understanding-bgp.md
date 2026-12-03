@@ -77,7 +77,7 @@ The route is evaluated by the algorithm only if it is valid. In general, the rou
 
 - The **NEXT_HOP** of the route is valid and reachable
 - The **AS_PATH** received from external peers does not contain the local AS
-- The route is not rejected by [routing filters](../../../../cli-reference/routing/filter/rule)
+- The route is not rejected by [routing filters](../../../../../cli-reference/routing/filter/rule/)
 
 For more information read [nexthop selection and validation](./nexthop-selection.md).
 

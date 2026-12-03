@@ -6,7 +6,7 @@
 
 Torch shows the traffic that passes one interface right now. It groups the packets into flows, one row for each combination of addresses, protocol, ports and DSCP value, and shows the rate of each flow in both directions. Use it to find out who uses a link, which protocols run over it, or whether the packets of a connection arrive at all.
 
-Torch sees received packets before the firewall filters them, so traffic that a firewall rule drops still appears on the interface it arrives on. Packets the router sends are counted as they leave, so traffic dropped in the forward chain does not appear on the outgoing interface. While Torch runs, the router turns IP fast path and FastTrack off, as it does for the [packet sniffer](packet-sniffer); on a busy router the CPU load rises for that time. To see the contents of packets or save them to a file, use the packet sniffer instead.
+Torch sees received packets before the firewall filters them, so traffic that a firewall rule drops still appears on the interface it arrives on. Packets the router sends are counted as they leave, so traffic dropped in the forward chain does not appear on the outgoing interface. While Torch runs, the router turns IP fast path and FastTrack off, as it does for the [packet sniffer](../packet-sniffer/); on a busy router the CPU load rises for that time. To see the contents of packets or save them to a file, use the packet sniffer instead.
 
 Torch runs until you stop it with <kbd>Control</kbd>+<kbd>C</kbd>. To stop it after a set time, add `duration`, for example `duration=10s`.
 
@@ -98,7 +98,7 @@ ip            icmp            0  203.0.113.1  203.0.113.2  165.6kbps  0bps      
 ip            icmp           46  203.0.113.1  203.0.113.2  0bps       165.6kbps           0          50
 ```
 
-Torch does not show the VLAN priority (PCP) of the frames; use the [packet sniffer](packet-sniffer) to check it.
+Torch does not show the VLAN priority (PCP) of the frames; use the [packet sniffer](../packet-sniffer/) to check it.
 
 ## See traffic that the firewall drops
 
@@ -114,7 +114,7 @@ MAC-PROTOCOL  IP-PROTOCOL  DSCP  SRC-ADDRESS    DST-ADDRESS   TX    RX         T
 ip            icmp            0  192.168.88.21  192.168.88.1  0bps  197.3kbps           0          48
 ```
 
-The requests arrive (`RX`), and the router sends nothing back (`TX` is 0). The same picture, with traffic in one direction only, also shows a connection whose replies take another path or never come, so check the counters of the rule itself to confirm that it drops the traffic: `/ip/firewall/filter/print stats` (see [Filter](../firewall-and-quality-of-service/firewall/filter)).
+The requests arrive (`RX`), and the router sends nothing back (`TX` is 0). The same picture, with traffic in one direction only, also shows a connection whose replies take another path or never come, so check the counters of the rule itself to confirm that it drops the traffic: `/ip/firewall/filter/print stats` (see [Filter](../../firewall-and-quality-of-service/firewall/filter/)).
 
 ## See which CPU handles the traffic
 
@@ -145,10 +145,10 @@ While Torch runs, the router turns IP fast path and FastTrack off for all traffi
 
 Torch sees the packets that reach the router's CPU on the watched interface:
 
-- On a bridge with hardware offloading, the switch chip forwards traffic between ports without the CPU, so Torch does not see it. Unknown unicast, broadcast and some multicast traffic still reach the CPU and remain visible. See [Packet flow with hardware offloading and MAC learning](../bridging-and-switching/user-guides/layer2-misconfiguration#packet-flow-with-hardware-offloading-and-mac-learning).
-- With [L3 hardware offloading](../bridging-and-switching/l3-hardware-offloading), routed traffic that the switch chip forwards does not reach the CPU either.
+- On a bridge with hardware offloading, the switch chip forwards traffic between ports without the CPU, so Torch does not see it. Unknown unicast, broadcast and some multicast traffic still reach the CPU and remain visible. See [Packet flow with hardware offloading and MAC learning](../../bridging-and-switching/user-guides/layer2-misconfiguration/#packet-flow-with-hardware-offloading-and-mac-learning).
+- With [L3 hardware offloading](../../bridging-and-switching/l3-hardware-offloading/), routed traffic that the switch chip forwards does not reach the CPU either.
 - Unicast traffic between wireless clients with client-to-client forwarding enabled is not visible to Torch.
 
-Torch shows protocols and IP addresses, not MAC addresses. To find the MAC address of a host, see its lease in the [DHCP server](../network-management/dhcp/server#leases).
+Torch shows protocols and IP addresses, not MAC addresses. To find the MAC address of a host, see its lease in the [DHCP server](../../network-management/dhcp/server/#leases).
 
-For all parameters, see [`/tool/torch`](../cli-reference/tool/torch) in the CLI reference.
+For all parameters, see [`/tool/torch`](../../cli-reference/tool/torch/) in the CLI reference.

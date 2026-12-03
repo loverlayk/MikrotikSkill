@@ -198,6 +198,6 @@ The command requires read access to the menus and commands you inspect. It does 
 
 ## See also
 
-- [CLI reference: console/inspect](../../cli-reference/console/inspect)
-- [Console](../../management-tools/console)
-- [REST API](../rest-api)
+- [CLI reference: console/inspect](../../../cli-reference/console/inspect/)
+- [Console](../../../management-tools/console/)
+- [REST API](../../rest-api/)

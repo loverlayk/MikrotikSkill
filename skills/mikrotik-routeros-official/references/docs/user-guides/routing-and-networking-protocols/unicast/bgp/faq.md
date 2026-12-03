@@ -14,11 +14,11 @@ BGP will not announce the network unless there is a matching active IGP or conne
 
 ## How to hide my own AS?
 
-Peer's own AS is removed from **AS_PATH** if [`output.default-prepend`](../../../../cli-reference/routing/bgp/connection.md#output.default-prepend) in [`/routing/bgp/connection`](../../../../cli-reference/routing/bgp/connection.md) configuration is set to 0 or `bgp-path-prepend` is set to 0 in output [routing filters](../../../../cli-reference/routing/filter/rule).
+Peer's own AS is removed from **AS_PATH** if [`output.default-prepend`](../../../../cli-reference/routing/bgp/connection.md#output.default-prepend) in [`/routing/bgp/connection`](../../../../cli-reference/routing/bgp/connection.md) configuration is set to 0 or `bgp-path-prepend` is set to 0 in output [routing filters](../../../../../cli-reference/routing/filter/rule/).
 
 ## Remote peer prepends its AS several times. How to override the prepend?
 
-Remote peers prepend can be removed by setting `bgp-path-peer-prepend 1` in BGP input [routing filter](../../../../cli-reference/routing/filter/rule).
+Remote peers prepend can be removed by setting `bgp-path-peer-prepend 1` in BGP input [routing filter](../../../../../cli-reference/routing/filter/rule/).
 
 ## BGP does not pick route with shortest AS path or other metrics are ignored
 
@@ -28,7 +28,7 @@ BGP best path selection works only on routes received by the same [BGP instance]
 
 Most common misconfiguration:
 
-- Output [filter](../../../../cli-reference/routing/filter/rule) is blocking redistribution.
+- Output [filter](../../../../../cli-reference/routing/filter/rule/) is blocking redistribution.
 - Both peers are not running on the same [BGP instance](../../../../cli-reference/routing/bgp/instance.md).
 
 ## Why does SNMP monitoring degrade performance with a full BGP feed?
@@ -41,4 +41,4 @@ When a tool does not need routing-table data, deny the OID for the community tha
 /snmp/community/set [find name=public] denied-oids=1.3.6.1.2.1.4.24.4
 ```
 
-A denied OID returns no-such-object and a walk skips the blocked subtree, so the rest of the monitoring continues to work. The setting is per [community](../../../../cli-reference/snmp/community#denied-oids); set it on every community that can be used to poll the routing table.
+A denied OID returns no-such-object and a walk skips the blocked subtree, so the rest of the monitoring continues to work. The setting is per [community](../../../../../cli-reference/snmp/community/#denied-oids); set it on every community that can be used to poll the routing table.

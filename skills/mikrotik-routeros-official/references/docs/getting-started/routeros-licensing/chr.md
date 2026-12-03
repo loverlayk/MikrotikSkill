@@ -12,10 +12,10 @@ This section covers CHR installation, deployment, and licensing.
 
 Explains System ID based licensing, CHR activation, and licensing options for virtual environments.
 
-[CHR Licensing Guide](./chr-licensing)
+[CHR Licensing Guide](chr-licensing/)
 
 ### CHR Installation
 
 Covers CHR deployment and installation on supported virtualization platforms.
 
-[CHR Installation Guide](../../installation-and-upgrade/install/chr-installation)
+[CHR Installation Guide](../../installation-and-upgrade/install/chr-installation/)

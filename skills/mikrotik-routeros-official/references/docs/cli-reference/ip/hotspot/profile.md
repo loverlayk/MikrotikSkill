@@ -7,7 +7,7 @@
 ## ip/hotspot/profile 
 **Type:** Directory
 
-The `/ip/hotspot/profile` menu lists the server profiles. A profile holds the settings that HotSpot servers share: the address and DNS name of the login page, the login methods, the HTML directory, and the RADIUS settings. See the [HotSpot](../../../authentication-authorization-accounting/hotspot-captive-portal) guide.
+The `/ip/hotspot/profile` menu lists the server profiles. A profile holds the settings that HotSpot servers share: the address and DNS name of the login page, the login methods, the HTML directory, and the RADIUS settings. See the [HotSpot](../../../../authentication-authorization-accounting/hotspot-captive-portal/) guide.
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="*" typ="default">The default profile. It cannot be removed.</ArgTableRow>

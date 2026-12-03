@@ -6,22 +6,22 @@
 
 This page describes what works differently in RouterOS v7 routing compared with v6, and how the v7
 configuration looks. To upgrade a router and to see what the upgrade converts automatically, read
-[Upgrading to RouterOS v7](../../getting-started/upgrading-to-v7).
+[Upgrading to RouterOS v7](../../../getting-started/upgrading-to-v7/).
 
-Routes go to the `main` routing table, as in v6. The [`/routing/route`](../../cli-reference/routing/route)
+Routes go to the `main` routing table, as in v6. The [`/routing/route`](../../../cli-reference/routing/route/)
 menu shows the routes of all address families, including routes that a filter rejected, with all their
-attributes. The [`/ip/route`](../../cli-reference/ip/route/) and `/ipv6/route` menus add static
-routes and show only the basic attributes. The [IP Routing](../../getting-started/networking-fundamentals/)
+attributes. The [`/ip/route`](../../../cli-reference/ip/route/) and `/ipv6/route` menus add static
+routes and show only the basic attributes. The [IP Routing](../../../getting-started/networking-fundamentals/)
 page explains routing in general.
 
 ## Routing tables and policy routing
 
-A routing table must exist in [`/routing/table`](../../cli-reference/routing/table) before a route, a
+A routing table must exist in [`/routing/table`](../../../cli-reference/routing/table/) before a route, a
 rule or a mangle rule can refer to it. A route that names a table that does not exist fails with
 `input does not match any value of routing-table`. Set `fib` on the table when its routes should be used
 for forwarding.
 
-Routing rules are in [`/routing/rule`](../../cli-reference/routing/rule) (in v6, `/ip route rule`). The
+Routing rules are in [`/routing/rule`](../../../cli-reference/routing/rule/) (in v6, `/ip route rule`). The
 following example sends traffic to 8.8.8.8 to the gateway 10.0.12.2 on ether4 instead of the default
 route. The `@main` suffix resolves the gateway in the `main` table:
 
@@ -124,7 +124,7 @@ Columns: DST-ADDRESS, GATEWAY, ROUTING-TABLE, DISTANCE
 
 ## OSPF
 
-OSPFv2 and OSPFv3 are configured in one menu, [`/routing/ospf`](../../cli-reference/routing/ospf/instance).
+OSPFv2 and OSPFv3 are configured in one menu, [`/routing/ospf`](../../../cli-reference/routing/ospf/instance/).
 A new router has no OSPF instance or area. Create an instance for each version and an area in each
 instance, then interface templates that put interfaces into the areas. A template selects interfaces by
 name (`interfaces=`) or by network (`networks=`):
@@ -168,21 +168,21 @@ add chain=ospf_out \
     rule="if (protocol static && dst in 192.168.0.0/16) {accept}"
 ```
 
-The [OSPF](./unicast/ospf/) section has a complete configuration, the default route, area types and
+The [OSPF](../unicast/ospf/) section has a complete configuration, the default route, area types and
 troubleshooting.
 
 ## BGP
 
 BGP is configured in four menus instead of the v6 `instance` and `peer` menus:
 
-- [`/routing/bgp/instance`](../../cli-reference/routing/bgp/instance) holds the AS number and the router
+- [`/routing/bgp/instance`](../../../cli-reference/routing/bgp/instance/) holds the AS number and the router
   ID. Without `router-id`, the instance uses the ID of the `main` entry in
-  [`/routing/id`](../../cli-reference/routing/id), which is one of the router's addresses.
-- [`/routing/bgp/connection`](../../cli-reference/routing/bgp/connection) holds the peer address, the
+  [`/routing/id`](../../../cli-reference/routing/id/), which is one of the router's addresses.
+- [`/routing/bgp/connection`](../../../cli-reference/routing/bgp/connection/) holds the peer address, the
   role and the settings of one connection.
-- [`/routing/bgp/template`](../../cli-reference/routing/bgp/template) holds settings that several
+- [`/routing/bgp/template`](../../../cli-reference/routing/bgp/template/) holds settings that several
   connections share. A new router has the template `default`, without an AS number.
-- [`/routing/bgp/session`](../../cli-reference/routing/bgp/session/) shows the running sessions.
+- [`/routing/bgp/session`](../../../cli-reference/routing/bgp/session/) shows the running sessions.
 
 A connection needs at least an instance, the remote address and the local role. A connection without
 `instance` or `local.role` fails with `missing value(s) of argument(s) instance local.role`. The remote
@@ -222,10 +222,10 @@ set default templates=myAsTemplate
 
 `input.affinity` and `output.affinity` decide which routing process handles the input and output of a
 session, for example `alone` (a process for each session, for routers with many cores and many peers) or
-`main`. The [connection](../../cli-reference/routing/bgp/connection) reference lists the values.
+`main`. The [connection](../../../cli-reference/routing/bgp/connection/) reference lists the values.
 
 On a router with the default firewall, accept TCP port 179 from the neighbor when the neighbor opens
-the connection. See [Allow routing protocols](../../firewall-and-quality-of-service/firewall/filter#allow-routing-protocols).
+the connection. See [Allow routing protocols](../../../firewall-and-quality-of-service/firewall/filter/#allow-routing-protocols).
 
 ### Routing filters for BGP
 
@@ -297,7 +297,7 @@ Each connection can advertise its own list of networks.
 ### Monitor BGP
 
 `/routing/bgp/session/print` shows the state of each session. The routes a connection advertises are
-listed, with the session name in the `PEER` column, in [`/routing/bgp/advertisements`](../../cli-reference/routing/bgp/advertisements):
+listed, with the session name in the `PEER` column, in [`/routing/bgp/advertisements`](../../../cli-reference/routing/bgp/advertisements/):
 
 ```ros
 [admin@MikroTik] > /routing/bgp/advertisements/print
@@ -325,7 +325,7 @@ file in `/file`:
 dump-saved-advertisements [find] save-to=bgp-out.pcap
 ```
 
-[`/routing/stats/process`](../../cli-reference/routing/stats/process/) shows the routing processes and
+[`/routing/stats/process`](../../../cli-reference/routing/stats/process/) shows the routing processes and
 their memory use, including the BGP sessions:
 
 ```ros
@@ -354,7 +354,7 @@ The `bgp-IP-10.0.12.2` and `bgp-output-10.0.12.2` lines belong to the session wi
 
 ## Routing filters
 
-Routing filter rules in [`/routing/filter/rule`](../../cli-reference/routing/filter/rule) use a
+Routing filter rules in [`/routing/filter/rule`](../../../cli-reference/routing/filter/rule/) use a
 script-like syntax. A rule can have the form "if .. then", which sets attributes or applies an action
 when the condition matches. A rule that does not accept or reject the route passes it to the next rule of
 the chain, so the changes of several rules add up in order, like firewall rules. Writing one `set` per rule
@@ -400,9 +400,9 @@ add chain=bgp_in rule="set bgp-large-communities 200001:200001:10"
 ```
 
 When many rules use the same communities, define them once in a list
-([`community-list`](../../cli-reference/routing/filter/community-list),
-[`community-large-list`](../../cli-reference/routing/filter/community-large-list) or
-[`community-ext-list`](../../cli-reference/routing/filter/community-ext-list)) and use the list name:
+([`community-list`](../../../cli-reference/routing/filter/community-list/),
+[`community-large-list`](../../../cli-reference/routing/filter/community-large-list/) or
+[`community-ext-list`](../../../cli-reference/routing/filter/community-ext-list/)) and use the list name:
 
 ```ros
 /routing/filter/community-large-list
@@ -418,13 +418,13 @@ The route target is an extended community, so match or change it through the ext
 add chain=bgp_in rule="set bgp-ext-communities rt:327824:20"
 ```
 
-The [Route Selection and Filtering](./route-selection-and-filtering) page describes the rule syntax.
+The [Route Selection and Filtering](../route-selection-and-filtering/) page describes the rule syntax.
 
 ## RPKI
 
 RouterOS is an RTR client: it connects to an RPKI validator and receives route origin data. A routing
 filter checks routes against an RPKI group with `rpki-verify` and matches the result with `rpki`, for
-example `if (rpki invalid) { reject }`. The [RPKI](./unicast/rpki) page has the configuration.
+example `if (rpki invalid) { reject }`. The [RPKI](../unicast/rpki/) page has the configuration.
 
 ## RIP
 
@@ -439,6 +439,6 @@ add interfaces=ether1 instance=instance1
 ```
 
 Configure the neighbor router in the same way. On a router with the default firewall, accept UDP port
-520 on the RIP interface, see [Allow routing protocols](../../firewall-and-quality-of-service/firewall/filter#allow-routing-protocols).
+520 on the RIP interface, see [Allow routing protocols](../../../firewall-and-quality-of-service/firewall/filter/#allow-routing-protocols).
 
 v7 has no prefix lists. Filter RIP routes with routing filters.

@@ -328,7 +328,7 @@ Columns: INTERFACE, MAC-ADDRESS, AP, SIGNAL-STRENGTH, TX-RATE, UPTIME
 | **comment** (*string*; Default: ) | Short description of an entry |
 | **disabled** (*yes \| no*; Default: **no**) |  |
 | **forwarding** (*yes \| no*; Default: **yes**) | *no* - Client cannot send frames to other stations that are connected to the same access point.*yes* - Client can send frames to other stations on the same access point. |
-| **interface** (*string \| any \| all*; Default: **any**) | Rules with **interface**=*any* are used for any wireless interface and the **interface**=*all* defines [interface list](../../cli-reference/interface/list) “all” name. To make rule that applies only to one wireless interface, specify that interface as a value of this property. |
+| **interface** (*string \| any \| all*; Default: **any**) | Rules with **interface**=*any* are used for any wireless interface and the **interface**=*all* defines [interface list](../../../cli-reference/interface/list/) “all” name. To make rule that applies only to one wireless interface, specify that interface as a value of this property. |
 | **mac-address** (*MAC*; Default: **00:00:00:00:00:00**) | Rule matches client with the specified MAC address. Value *00:00:00:00:00:00* matches always. |
 | **management-protection-key** (*string*; Default: **""**) *[sensitive](../../getting-started/configuration-management/list-of-menus-with-sensitive-parameters.md)* |  |
 | **private-algo** (*104bit-wep \| 40bit-wep \| aes-ccm \| none \| tkip*; Default: **none**) | Only for WEP modes. |

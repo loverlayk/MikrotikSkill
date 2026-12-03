@@ -30,15 +30,15 @@ Review the following terms to understand how OSPF operates. You will encounter t
 - **LSA**: Link State Advertisement, a data packet with link-state and routing information shared among OSPF neighbors.
 - **DR**: Designated Router, a router chosen to minimize the number of adjacencies formed. OSPF uses this option in broadcast networks.
 - **BDR**: Backup Designated Router, a hot standby for the DR. The BDR receives all routing updates from adjacent routers but does not flood LSA updates.
-- **[Area](./areas-and-virtual-links)**: A logical grouping to establish a hierarchical network.
+- **[Area](../areas-and-virtual-links/)**: A logical grouping to establish a hierarchical network.
 - **ABR**: Area Border Router, a router connected to multiple areas. ABRs are responsible for summarization and update suppression between connected areas.
 - **ASBR**: Autonomous System Boundary Router, a router connected to an external network (in a different AS). A router becomes an ASBR when you import routes from other protocols into OSPF on that router.
 - **NBMA**: Non-broadcast multi-access networks. These networks allow multi-access but have no broadcast capability. You must configure OSPF neighbors manually on these networks.
 - **Broadcast**: A network with broadcast capability. For example, Ethernet.
 - **Point-to-point**: A network type where DRs and BDRs are not required.
-- **Router-ID**: A 32-bit number written like an IPv4 address that identifies the OSPF router. Every router in the OSPF domain needs a unique Router ID. By default, the OSPF [`router-id`](../../../../cli-reference/routing/ospf/instance#router-id) is `main`, which takes the ID of the `main` entry in `/routing/id`, one of the router's own IP addresses. Set a fixed address, for example the address of a loopback interface, so that the ID does not change when addresses change.
+- **Router-ID**: A 32-bit number written like an IPv4 address that identifies the OSPF router. Every router in the OSPF domain needs a unique Router ID. By default, the OSPF [`router-id`](../../../../../cli-reference/routing/ospf/instance/#router-id) is `main`, which takes the ID of the `main` entry in `/routing/id`, one of the router's own IP addresses. Set a fixed address, for example the address of a loopback interface, so that the ID does not change when addresses change.
 - **Link State**: The status of a link between two routers. It defines the relationship between a router's interface and its neighboring routers.
-- **Cost**: A value assigned to each link by link-state protocols. Each router interface has an associated [`cost`](../../../../cli-reference/routing/ospf/interface-template#cost) on its output side, referred to as the interface output cost. In RouterOS, it is 1 on every interface unless you set it.
+- **Cost**: A value assigned to each link by link-state protocols. Each router interface has an associated [`cost`](../../../../../cli-reference/routing/ospf/interface-template/#cost) on its output side, referred to as the interface output cost. In RouterOS, it is 1 on every interface unless you set it.
 - **Autonomous System**: A group of routers that use a common routing protocol to exchange routing information.
 
 ## Supported standards

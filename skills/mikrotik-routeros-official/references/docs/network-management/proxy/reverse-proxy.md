@@ -10,7 +10,7 @@ The reverse proxy makes web servers behind the router reachable over HTTPS by ho
 
 RouterOS also adds rules for container apps automatically.
 
-All rule properties are described in the [`/ip/reverse-proxy`](../../cli-reference/ip/reverse-proxy) CLI reference.
+All rule properties are described in the [`/ip/reverse-proxy`](../../../cli-reference/ip/reverse-proxy/) CLI reference.
 
 :::info
 The reverse proxy is not supported on SMIPS devices (hAP lite, hAP lite TC and hAP mini).
@@ -45,7 +45,7 @@ The default firewall configuration drops connections to the router that do not c
 /ip/firewall/filter/add chain=input protocol=tcp dst-port=443 in-interface-list=WAN action=accept comment="reverse proxy" place-before=[find comment="defconf: drop all not coming from LAN"]
 ```
 
-For more about input rules, see [Filter](../../firewall-and-quality-of-service/firewall/filter).
+For more about input rules, see [Filter](../../../firewall-and-quality-of-service/firewall/filter/).
 
 ## Rule selection
 
@@ -53,7 +53,7 @@ The router compares the server name the client sends in the TLS handshake (Serve
 
 ## Certificates
 
-The router presents the certificate of the matching rule to the client. When a rule has `certificate=none`, the router presents the certificate of the `reverse-proxy` service in [`/ip/service`](../../system-information-and-utilities/services) instead. Set the service certificate when one certificate, for example a wildcard certificate, covers the host names of several rules. When neither the rule nor the service has a certificate, the TLS handshake fails.
+The router presents the certificate of the matching rule to the client. When a rule has `certificate=none`, the router presents the certificate of the `reverse-proxy` service in [`/ip/service`](../../../system-information-and-utilities/services/) instead. Set the service certificate when one certificate, for example a wildcard certificate, covers the host names of several rules. When neither the rule nor the service has a certificate, the TLS handshake fails.
 
 ## Requests to the server
 
@@ -68,13 +68,13 @@ The router keeps the `Host` header of the request and adds headers that tell the
 
 ### Servers in a VRF
 
-The router connects to the server in the VRF of the rule, `main` by default. When the server is reachable only through a [VRF](../../user-guides/routing-and-networking-protocols/vrf), set the `vrf` of the rule to that VRF. When the server is not reachable in the VRF of the rule, the client receives a `502 Bad Gateway` response.
+The router connects to the server in the VRF of the rule, `main` by default. When the server is reachable only through a [VRF](../../../user-guides/routing-and-networking-protocols/vrf/), set the `vrf` of the rule to that VRF. When the server is not reachable in the VRF of the rule, the client receives a `502 Bad Gateway` response.
 
-The `vrf` of a rule does not change where the reverse proxy accepts clients. The reverse proxy listens in the VRF of the `reverse-proxy` service in [`/ip/service`](../../system-information-and-utilities/services). The two settings are independent: a client that connects in one VRF can be forwarded to a server in another.
+The `vrf` of a rule does not change where the reverse proxy accepts clients. The reverse proxy listens in the VRF of the `reverse-proxy` service in [`/ip/service`](../../../system-information-and-utilities/services/). The two settings are independent: a client that connects in one VRF can be forwarded to a server in another.
 
 ## Service port
 
-The reverse proxy listens on the port of the `reverse-proxy` service in [`/ip/service`](../../system-information-and-utilities/services), 443 by default. The port is open only while at least one enabled rule exists.
+The reverse proxy listens on the port of the `reverse-proxy` service in [`/ip/service`](../../../system-information-and-utilities/services/), 443 by default. The port is open only while at least one enabled rule exists.
 
 :::warning
 The HTTPS web service `www-ssl` also uses port 443 by default. When both services are enabled on the same port, the one that starts first gets the port, and the other one shows `cannot bind to port 443: Address in use`. After a reboot, `www-ssl` gets the port, so the reverse proxy stops working even if it worked before the reboot.
@@ -89,7 +89,7 @@ Keep `www-ssl` disabled, which is the default, or move it to another port:
 
 ## Container apps
 
-[Container apps](../../containers/apps) with `use-https=yes`, the default, and a web interface get a dynamic reverse proxy rule, shown with the `D` flag. The `sni` of the rule is the host name of the app URL (`ui-url`), and the rule forwards to the web port of the app. The rule uses the certificate set in `/app/settings`.
+[Container apps](../../../containers/apps/) with `use-https=yes`, the default, and a web interface get a dynamic reverse proxy rule, shown with the `D` flag. The `sni` of the rule is the host name of the app URL (`ui-url`), and the rule forwards to the web port of the app. The rule uses the certificate set in `/app/settings`.
 
 ## Troubleshooting
 

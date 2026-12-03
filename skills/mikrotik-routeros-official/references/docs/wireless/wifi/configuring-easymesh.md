@@ -15,9 +15,9 @@
 
 :::
 
-EasyMesh is a Wi-Fi Alliance standard for managing Wi-Fi APs and wireless extenders from different vendors as one coordinated network. A controller distributes fronthaul (client SSID) and backhaul (agent SSID) settings to managed APs (agents), which bridge their fronthaul interfaces to a wireless or Ethernet backhaul interface via Layer 2, preserving client MAC addresses during client traffic forwarding. The result is one Layer 2 network under a single controller. For all settings, see the [EasyMesh CLI reference](../../cli-reference/interface/wifi/easymesh/).
+EasyMesh is a Wi-Fi Alliance standard for managing Wi-Fi APs and wireless extenders from different vendors as one coordinated network. A controller distributes fronthaul (client SSID) and backhaul (agent SSID) settings to managed APs (agents), which bridge their fronthaul interfaces to a wireless or Ethernet backhaul interface via Layer 2, preserving client MAC addresses during client traffic forwarding. The result is one Layer 2 network under a single controller. For all settings, see the [EasyMesh CLI reference](../../../cli-reference/interface/wifi/easymesh/).
 
-[CAPsMAN](./capsman) provides similar centralized management for MikroTik devices, but it is primarily intended for access points connected to the network with Ethernet. It does not provide the standardized wireless backhaul and WPS onboarding. EasyMesh certification allows a controller to manage certified agents from different vendors. Interoperability still depends on the devices, so test the controller and agent combination before deployment.
+[CAPsMAN](../capsman/) provides similar centralized management for MikroTik devices, but it is primarily intended for access points connected to the network with Ethernet. It does not provide the standardized wireless backhaul and WPS onboarding. EasyMesh certification allows a controller to manage certified agents from different vendors. Interoperability still depends on the devices, so test the controller and agent combination before deployment.
 
 ## Topology
 
@@ -96,7 +96,7 @@ set [find default-name=wifi1] configuration.manager=easymesh
 set [find default-name=wifi2] configuration.manager=easymesh
 ```
 
-Configure the bridge and the management IP address as described in [Configuring standalone access point](./configuring-standalone-access-point). The bridge must include the Ethernet port used for a wired backhaul.
+Configure the bridge and the management IP address as described in [Configuring standalone access point](../configuring-standalone-access-point/). The bridge must include the Ethernet port used for a wired backhaul.
 
 ### Enable the agent
 

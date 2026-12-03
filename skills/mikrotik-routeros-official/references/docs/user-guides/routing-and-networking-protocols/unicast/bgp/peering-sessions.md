@@ -5,17 +5,17 @@
 # Peering Sessions
 
 The purpose of an **eBGP** session is to exchange routing information between Autonomous Systems (ASes). Typically, an eBGP session is established on a directly connected physical or logical network (on a single‑hop link) at network exit points, and with default parameters it will fail to connect if the peer is multiple hops away.  
-In an EVPN setup, operators typically run eBGP sessions on loopback addresses routed by an IGP. This means that the connection is no longer on a connected network and will fail unless [`multihop`](../../../../cli-reference/routing/bgp/connection#multihop)`=yes` is configured.
+In an EVPN setup, operators typically run eBGP sessions on loopback addresses routed by an IGP. This means that the connection is no longer on a connected network and will fail unless [`multihop`](../../../../../cli-reference/routing/bgp/connection/#multihop)`=yes` is configured.
 
-The AS_PATH attribute is used to prevent routing loops. If the list contains its own AS number (ASN), the route is discarded; but in some specific setups this is not desired behavior. For example, MPLS L3VPN setups need to override the default loop‑prevention mechanism with the [`input.allow-as`](../../../../cli-reference/routing/bgp/connection#input.allow-as) parameter to allow a CE router to accept routes that contain its own ASN from multi‑homed or interconnected sites.
+The AS_PATH attribute is used to prevent routing loops. If the list contains its own AS number (ASN), the route is discarded; but in some specific setups this is not desired behavior. For example, MPLS L3VPN setups need to override the default loop‑prevention mechanism with the [`input.allow-as`](../../../../../cli-reference/routing/bgp/connection/#input.allow-as) parameter to allow a CE router to accept routes that contain its own ASN from multi‑homed or interconnected sites.
 
-The next hop, by default, is changed to itself for obvious reasons, but again this behavior is not desirable in some setups, for example an EVPN overlay. To override the default behavior, set the [`nexthop-choice`](../../../../cli-reference/routing/bgp/connection#nexthop-choice) parameter to `propagate`.
+The next hop, by default, is changed to itself for obvious reasons, but again this behavior is not desirable in some setups, for example an EVPN overlay. To override the default behavior, set the [`nexthop-choice`](../../../../../cli-reference/routing/bgp/connection/#nexthop-choice) parameter to `propagate`.
 
 ## Internal BGP (iBGP) peering
 
 Contrary to **eBGP**, **iBGP** is used to exchange routing information within an Autonomous System. It propagates external routes learned from eBGP peers across an internal network.
 
-By default, **iBGP** sessions are considered multihop and run on top of an Interior Gateway Protocol (IGP), like [OSPF](../ospf/areas-and-virtual-links) or ISIS, which provides reachability between the loopback addresses. Next hops of external routes are propagated and the IGP is responsible for the next‑hop resolution. In smaller setups, to reduce configuration complexity, iBGP can be used without an underlying IGP by setting the [`nexthop-choice`](../../../../cli-reference/routing/bgp/connection#nexthop-choice) parameter to `force-self` and running iBGP sessions on directly connected networks.
+By default, **iBGP** sessions are considered multihop and run on top of an Interior Gateway Protocol (IGP), like [OSPF](../../ospf/areas-and-virtual-links/) or ISIS, which provides reachability between the loopback addresses. Next hops of external routes are propagated and the IGP is responsible for the next‑hop resolution. In smaller setups, to reduce configuration complexity, iBGP can be used without an underlying IGP by setting the [`nexthop-choice`](../../../../../cli-reference/routing/bgp/connection/#nexthop-choice) parameter to `force-self` and running iBGP sessions on directly connected networks.
 
 The own AS number is not added to the AS Path list when routes are propagated between iBGP peers; instead, split‑horizon is used for loop protection, which dictates that a route learned from an iBGP peer is not advertised to another iBGP peer. To overcome the split‑horizon limitation, every iBGP router must connect to every other iBGP router, creating a **full mesh**.
 
@@ -38,7 +38,7 @@ Introduction of RR breaks the standard split-horizon rule to enable route reflec
 
 ## Session configuration
 
-The [`/routing/bgp/connection`](../../../../cli-reference/routing/bgp/connection) menu defines BGP outgoing connections as well as acts as a template matcher for incoming BGP connections.
+The [`/routing/bgp/connection`](../../../../../cli-reference/routing/bgp/connection/) menu defines BGP outgoing connections as well as acts as a template matcher for incoming BGP connections.
 
 A very basic BGP configuration example follows. Assume Router1's IP is 192.168.1.1 with AS 65531, and Router2's IP is 192.168.1.2 with AS 65532:
 
@@ -60,11 +60,11 @@ add name=myInstance as=65532
 add name=toR1 remote.address=192.168.1.1 instance=myInstance local.role=ebgp
 ```
 
-[`local.role`](../../../../cli-reference/routing/bgp/connection#local.role) is a mandatory parameter and describes the nature of the session, whether it is an **eBGP** session (as in our example), an [**iBGP**](#internal-bgp-ibgp-peering) session, or if it will act as an iBGP **route-reflector**. In addition, there are other modes for **route leak prevention and detection** from [RFC 9234](https://datatracker.ietf.org/doc/rfc9234/).
+[`local.role`](../../../../../cli-reference/routing/bgp/connection/#local.role) is a mandatory parameter and describes the nature of the session, whether it is an **eBGP** session (as in our example), an [**iBGP**](#internal-bgp-ibgp-peering) session, or if it will act as an iBGP **route-reflector**. In addition, there are other modes for **route leak prevention and detection** from [RFC 9234](https://datatracker.ietf.org/doc/rfc9234/).
 
 The connection does not require a remote AS number to be specified; RouterOS determines it dynamically from the first received **OPEN** message.
 
-The parameter equivalent to other vendors and older RouterOS `update-source` is [`local.address`](../../../../cli-reference/routing/bgp/connection#local.address). In most cases, it can be left unconfigured and the router will determine the address.
+The parameter equivalent to other vendors and older RouterOS `update-source` is [`local.address`](../../../../../cli-reference/routing/bgp/connection/#local.address). In most cases, it can be left unconfigured and the router will determine the address.
 
 When a local address is not specified, BGP will try to guess it depending on the current setup:
 
@@ -95,14 +95,14 @@ This menu also exposes template-specific parameters directly, which makes config
 :::warning
 Listening on subnets should not be enabled in unsafe environments; denial of service (DoS) is possible with such a configuration.  
 Firewall must be configured to protect the router.  
-See the [`listen`](../../../../cli-reference/routing/bgp/connection#listen) parameter for more details.
+See the [`listen`](../../../../../cli-reference/routing/bgp/connection/#listen) parameter for more details.
 :::
 
-On a router with the default firewall, accept TCP port 179 from the neighbor when the neighbor opens the connection, see [Allow routing protocols](../../../../firewall-and-quality-of-service/firewall/filter#allow-routing-protocols).
+On a router with the default firewall, accept TCP port 179 from the neighbor when the neighbor opens the connection, see [Allow routing protocols](../../../../../firewall-and-quality-of-service/firewall/filter/#allow-routing-protocols).
 
 ### Active session list
 
-Check the [`/routing/bgp/session`](../../../../cli-reference/routing/bgp/session/) menu to see if the session is established:
+Check the [`/routing/bgp/session`](../../../../../cli-reference/routing/bgp/session/) menu to see if the session is established:
 
 ```ros
 [admin@MikroTik] /routing/bgp/session> print 
@@ -129,7 +129,7 @@ If BGP tries to establish a session for the first time and the TCP connection fa
 If you noticed, most of the parameters are grouped in the `output`, `input`, `local`, and `remote` sections, making the configuration more readable and easier to understand whether the option is applied to `input` or `output`, or if it influences values local to the router or tries to match parameters of the remote peer.  
 For example:
 
-- To specify the output selection chain, you set [`output.filter-chain`](../../../../cli-reference/routing/bgp/connection#output.filter-chain)`=myBgpChain`.
+- To specify the output selection chain, you set [`output.filter-chain`](../../../../../cli-reference/routing/bgp/connection/#output.filter-chain)`=myBgpChain`.
 - `local.bytes` in the session list indicates how many bytes have been sent.
 - `remote.messages` indicates how many packets the remote peer has sent.
 - and so on.
@@ -138,7 +138,7 @@ For example:
 
 RouterOS is capable of establishing a BGP session dynamically without a global IPv6 address on an interface and without specifying a remote link-local address (BGP Unnumbered connection). The mechanism relies on IPv6 neighbor discovery ([RFC 4861](https://datatracker.ietf.org/doc/html/rfc4861)) to get the neighbor's link-local address and [RFC5549](https://datatracker.ietf.org/doc/html/rfc5549) to advertise IPv4 NLRIs with IPv6 nexthops.
 
-An unnumbered connection is configured if [`remote.address`](../../../../cli-reference/routing/bgp/connection#remote.address) is empty and [`local.address`](../../../../cli-reference/routing/bgp/connection#local.address) is an interface. In this mode, only one connection per interface is accepted.
+An unnumbered connection is configured if [`remote.address`](../../../../../cli-reference/routing/bgp/connection/#remote.address) is empty and [`local.address`](../../../../../cli-reference/routing/bgp/connection/#local.address) is an interface. In this mode, only one connection per interface is accepted.
 It is useful in setups with a lot of point-to-point links, for example, if eBGP is used as an EVPN underlay.
 
 For a router without configured global addresses to send replies for RAs, apply the following ND config:
@@ -258,4 +258,4 @@ add as=65000 name=bgp_inst
 add instance=bgp_inst local.role=ibgp name=to_rr remote.address=203.0.255.1
 ```
 
-For further use cases, see EVPN, where this method is used in the [EVPN Overlay](../evpn#bgp-evpn-overlay) setup.
+For further use cases, see EVPN, where this method is used in the [EVPN Overlay](../../evpn/#bgp-evpn-overlay) setup.

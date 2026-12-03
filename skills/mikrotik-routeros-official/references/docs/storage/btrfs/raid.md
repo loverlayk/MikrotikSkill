@@ -5,10 +5,10 @@
 # Btrfs RAID
 
 :::info
-This feature requires the `rose-storage` package; see [Storage](../).
+This feature requires the `rose-storage` package; see [Storage](../../).
 :::
 
-A Btrfs file system can span multiple disks with different *storage profiles* per data kind (`data`, `meta`, `system`). Converting a one-disk file system into RAID1 or RAID10 takes two steps: add the disks with [`add-device`](../../cli-reference/disk/btrfs/filesystem/add-device), then convert the profiles with [`balance-start`](../../cli-reference/disk/btrfs/filesystem/balance-start) - all without unmounting and without losing data.
+A Btrfs file system can span multiple disks with different *storage profiles* per data kind (`data`, `meta`, `system`). Converting a one-disk file system into RAID1 or RAID10 takes two steps: add the disks with [`add-device`](../../../cli-reference/disk/btrfs/filesystem/add-device/), then convert the profiles with [`balance-start`](../../../cli-reference/disk/btrfs/filesystem/balance-start/) - all without unmounting and without losing data.
 
 ## Two disk Btrfs-RAID (RAID1)
 
@@ -56,7 +56,7 @@ In case you want to create a reliable data storage solution with just two disks 
    /disk/btrfs/filesystem/balance-start [find where label=BtrfsRAID] data-profile=raid1 metadata-profile=raid1 system-profile=raid1
    ```
 
-   Progress is reported under `balance-status` in `/disk/btrfs/filesystem/print detail`; the finished state is `done`. Cancel a running balance with [`balance-cancel`](../../cli-reference/disk/btrfs/filesystem/balance-cancel).
+   Progress is reported under `balance-status` in `/disk/btrfs/filesystem/print detail`; the finished state is `done`. Cancel a running balance with [`balance-cancel`](../../../cli-reference/disk/btrfs/filesystem/balance-cancel/).
 7. **IMPORTANT:** Double check that all Btrfs profiles for the disks match. In this case, you need to make sure that the `data` , `meta`  and `system` profiles are `raid1` in the `spaces` column.  
 
    ```routeros
@@ -107,13 +107,13 @@ In case you want to create a reliable data storage solution with just two disks 
 
 With a reliable storage solution such as Btrfs-RAID, consider adding useful features to your RouterOS device by following the suggested guides below:
 
-- running your own [Containers](../../containers/)
-- [DLNA Media Server](../dlna)
-- [SMB server](../smb)
-- [NFS server](../nfs)
+- running your own [Containers](../../../containers/)
+- [DLNA Media Server](../../dlna/)
+- [SMB server](../../smb/)
+- [NFS server](../../nfs/)
 
 :::warning
-When regular [RAID](../raid/) is used with Btrfs filesystem, then your RAID array will not be able to heal itself from Bitrot, your RAID array can only detect Bitrot with regular RAID. It is recommended to use Btrfs-RAID (the configuration described in this section) when possible.
+When regular [RAID](../../raid/) is used with Btrfs filesystem, then your RAID array will not be able to heal itself from Bitrot, your RAID array can only detect Bitrot with regular RAID. It is recommended to use Btrfs-RAID (the configuration described in this section) when possible.
 :::
 
 ## Four disk Btrfs-RAID (RAID10)
@@ -170,7 +170,7 @@ In case you want to create a redundant and high capacity RAID10 array using Btrf
    :::
 
    :::danger
-   Btrfs RAID5 and RAID6 is not supported. Use [regular RAID](../raid/) if you need such RAID configurations. Be aware that when using [regular RAID](../raid/) with Btrfs you will not have bit-rot protection.
+   Btrfs RAID5 and RAID6 is not supported. Use [regular RAID](../../raid/) if you need such RAID configurations. Be aware that when using [regular RAID](../../raid/) with Btrfs you will not have bit-rot protection.
    :::
 
    :::warning
@@ -250,7 +250,7 @@ In case of a disk failure or you need to replace a disk in your existing Btrfs R
    :::
 
    :::info
-   [`replace-device`](../../cli-reference/disk/btrfs/filesystem/replace-device) works on a missing (ejected) or unmounted device. If the source disk is healthy and still mounted, unmount it first (`/disk/set <disk> mount-filesystem=no`), otherwise the command fails with `could not unmount <disk>`. Track it under `replace-status`; stop it with [`replace-cancel`](../../cli-reference/disk/btrfs/filesystem/replace-cancel).
+   [`replace-device`](../../../cli-reference/disk/btrfs/filesystem/replace-device/) works on a missing (ejected) or unmounted device. If the source disk is healthy and still mounted, unmount it first (`/disk/set <disk> mount-filesystem=no`), otherwise the command fails with `could not unmount <disk>`. Track it under `replace-status`; stop it with [`replace-cancel`](../../../cli-reference/disk/btrfs/filesystem/replace-cancel/).
    :::
 9. Check the replace status and make sure that `REPLACE-STATUS` is marked as `done` .  
 
@@ -289,7 +289,7 @@ Btrfs is a live filesystem which can be expanded easily by adding additional mem
 
 Adding disks increases both capacity and redundancy. For example, you can expand the two-disk RAID1 array from the [first section](#two-disk-btrfs-raid-raid1) into a four-disk RAID10 array. Data stays online throughout the process:
 
-1. Add the new disks to the file system. [`add-device`](../../cli-reference/disk/btrfs/filesystem/add-device) registers each disk at its full size, but does not move any data to it yet:  
+1. Add the new disks to the file system. [`add-device`](../../../cli-reference/disk/btrfs/filesystem/add-device/) registers each disk at its full size, but does not move any data to it yet:  
 
    ```routeros
    /disk/btrfs/filesystem/add-device [find where label=BtrfsRAID] device=<disk-name-3>

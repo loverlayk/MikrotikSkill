@@ -8,7 +8,7 @@ Dot1X is the RouterOS implementation of IEEE 802.1X, port-based network access c
 
 - The supplicant is the device that connects, the client. RouterOS can be a supplicant: `/interface/dot1x/client`.
 - The authenticator is the switch or router with the port. RouterOS can be an authenticator: `/interface/dot1x/server`.
-- The authentication server is a [RADIUS](radius) server that checks the credentials. RouterOS can be one with the [User Manager](user-manager) package.
+- The authentication server is a [RADIUS](../radius/) server that checks the credentials. RouterOS can be one with the [User Manager](../user-manager/) package.
 
 :::note
 Dot1X is not available on SMIPS devices (hAP lite, hAP lite TC and hAP mini).
@@ -23,7 +23,7 @@ Add the RADIUS server for the `dot1x` service, and add the port to the Dot1X ser
 /interface/dot1x/server/add interface=ether2
 ```
 
-- The RADIUS server does not have to be in the same network as the authenticator, but the authenticator must reach it. When the path to the server is not trusted, use RadSec: see [RADIUS](radius).
+- The RADIUS server does not have to be in the same network as the authenticator, but the authenticator must reach it. When the path to the server is not trusted, use RadSec: see [RADIUS](../radius/).
 - `interface` is an Ethernet interface or an interface list. For many ports, use a list (the example follows).
 - From now on the port passes only EAPOL frames until a device authenticates. Do not add the port that you manage the router through.
 
@@ -66,7 +66,7 @@ While the port waits for authentication, its bridge port is inactive and both `/
 
 ## Assign a VLAN from RADIUS
 
-The RADIUS server can put the port of a device into a VLAN. The port must be in a bridge with VLAN filtering. On a router that already has a bridge, read [Bridge VLAN table](../bridging-and-switching/user-guides/bridge-vlan-table) before you turn VLAN filtering on: a wrong order of the steps can cut your access to the router.
+The RADIUS server can put the port of a device into a VLAN. The port must be in a bridge with VLAN filtering. On a router that already has a bridge, read [Bridge VLAN table](../../bridging-and-switching/user-guides/bridge-vlan-table/) before you turn VLAN filtering on: a wrong order of the steps can cut your access to the router.
 
 ```ros
 /interface/bridge/add name=bridge1 vlan-filtering=yes
@@ -90,7 +90,7 @@ vlanuser  Cleartext-Password := "Example-pass-1"
           Tunnel-Private-Group-Id = "12"
 ```
 
-With the `radius,debug` [log](../diagnostics-monitoring-and-troubleshooting/log/) topics, the attributes are in the log of the authenticator:
+With the `radius,debug` [log](../../diagnostics-monitoring-and-troubleshooting/log/) topics, the attributes are in the log of the authenticator:
 
 ```ros
 /system/logging/add topics=radius,debug action=memory
@@ -196,10 +196,10 @@ A MAC address is easy to copy from another device. Give MAC-authenticated device
 
 ## Add switch rules for a device
 
-The RADIUS server can limit what an authenticated device can reach. It sends rules in the Mikrotik-Switching-Filter attribute, and the authenticator adds them as dynamic [switch rules](../bridging-and-switching/switch-chip-features) on the port of the device. The rules exist while the session is active and the interface is running.
+The RADIUS server can limit what an authenticated device can reach. It sends rules in the Mikrotik-Switching-Filter attribute, and the authenticator adds them as dynamic [switch rules](../../bridging-and-switching/switch-chip-features/) on the port of the device. The rules exist while the session is active and the interface is running.
 
 :::warning
-Dynamic switch rules need a switch chip with rule support: MikroTik devices with a Marvell Prestera switch chip, and the QCA8337, Atheros8327 and Atheros8316 switch chips. CRS1xx and CRS2xx series switches do not support them. Each device has a maximum number of rules: see [MikroTik devices with Marvell Prestera switch](../bridging-and-switching/marvell-prestera-switch-chip-features) and the [switch chip table](../bridging-and-switching/switch-chip-features).
+Dynamic switch rules need a switch chip with rule support: MikroTik devices with a Marvell Prestera switch chip, and the QCA8337, Atheros8327 and Atheros8316 switch chips. CRS1xx and CRS2xx series switches do not support them. Each device has a maximum number of rules: see [MikroTik devices with Marvell Prestera switch](../../bridging-and-switching/marvell-prestera-switch-chip-features/) and the [switch chip table](../../bridging-and-switching/switch-chip-features/).
 :::
 
 The format of the attribute:
@@ -301,7 +301,7 @@ With a name and a password:
     eap-methods=eap-peap identity=tst password=Example-pass-1
 ```
 
-- EAP-PEAP, EAP-TTLS and EAP-TLS check the certificate of the RADIUS server. Import the certificate authority that signed it as a trusted [certificate](certificates) first. Without it the authentication is refused, and the log has `rejected: ssl: no trusted CA certificate found`.
+- EAP-PEAP, EAP-TTLS and EAP-TLS check the certificate of the RADIUS server. Import the certificate authority that signed it as a trusted [certificate](../certificates/) first. Without it the authentication is refused, and the log has `rejected: ssl: no trusted CA certificate found`.
 - EAP-MSCHAPv2 needs no certificate, but it does not check the server.
 - `check-certificate` decides how the client treats the server certificate. The default is `yes`. With `no`, the client accepts any server certificate, and the authentication works with an authority the client does not trust. With `yes`, the signer must be trusted, and a revoked certificate is refused when revocation checking is on. `yes-without-crl` checks the signer and skips the revocation list.
 - `anon-identity` is the name that EAP-PEAP and EAP-TTLS show outside the encrypted tunnel. Without it, `identity` is used. With it, the authenticator lists the session with the outer name.
@@ -337,15 +337,15 @@ EAP-TLS uses a client certificate in place of the password. Import the certifica
 | The port stays `un-authorized`. | The device has no supplicant. For such devices, use `guest-vlan-id` or `auth-types=dot1x,mac-auth`. |
 | The port is `rejected-holding`, the client is `rejected`. | The RADIUS server refused the name, the password or the certificate. Check the log of the server. |
 | The client is `rejected`, and its log has `no trusted CA certificate found`. | Import the certificate authority of the RADIUS server on the client as a trusted certificate, or set `check-certificate=no` to accept any server certificate. |
-| The client stays `authenticating` and the RADIUS server gets no request. | The authenticator cannot reach the server. Check the `/radius` entry: it needs `service=dot1x`, the address and the secret. See [RADIUS](radius). |
+| The client stays `authenticating` and the RADIUS server gets no request. | The authenticator cannot reach the server. Check the `/radius` entry: it needs `service=dot1x`, the address and the secret. See [RADIUS](../radius/). |
 | The device is authenticated but not in the VLAN. | The bridge needs `vlan-filtering=yes`, and the Access-Accept must have the three tunnel attributes. Check them with the `radius,debug` log topics. |
 
 Keep RSTP or MSTP enabled on a bridge that has Dot1X ports: without a spanning tree protocol, EAP packets from the device may not be accepted. A bridge has `protocol-mode=rstp` by default. For a port that must not send BPDUs or must ignore received BPDUs, set `edge=yes` on the bridge port.
 
 ## Read more
 
-- [`/interface/dot1x/server`](../cli-reference/interface/dot1x/server/), [`/interface/dot1x/server/active`](../cli-reference/interface/dot1x/server/active), [`/interface/dot1x/server/state`](../cli-reference/interface/dot1x/server/state), [`/interface/dot1x/client`](../cli-reference/interface/dot1x/client)
-- [RADIUS](radius)
-- [User Manager](user-manager)
-- [Certificates](certificates)
-- [Switch chip features](../bridging-and-switching/switch-chip-features)
+- [`/interface/dot1x/server`](../../cli-reference/interface/dot1x/server/), [`/interface/dot1x/server/active`](../../cli-reference/interface/dot1x/server/active/), [`/interface/dot1x/server/state`](../../cli-reference/interface/dot1x/server/state/), [`/interface/dot1x/client`](../../cli-reference/interface/dot1x/client/)
+- [RADIUS](../radius/)
+- [User Manager](../user-manager/)
+- [Certificates](../certificates/)
+- [Switch chip features](../../bridging-and-switching/switch-chip-features/)

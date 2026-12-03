@@ -7,7 +7,7 @@
 ## ip/proxy/connections 
 **Type:** Directory
 
-Open connections of the web proxy. Each connection from a client and each connection to a server is a row. The proxy keeps connections to servers open after a response and uses them for later requests. For an overview, see [Web Proxy](../../../network-management/proxy/web-proxy).
+Open connections of the web proxy. Each connection from a client and each connection to a server is a row. The proxy keeps connections to servers open after a response and uses them for later requests. For an overview, see [Web Proxy](../../../../network-management/proxy/web-proxy/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="S" typ="server">server. A connection from the proxy to a server.</ArgTableRow>

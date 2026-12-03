@@ -178,4 +178,4 @@ A disabled profile (`disabled=yes`) does not restrict its devices.
 
 When you remove a profile, remove its devices from `/ip/kid-control/device` too: the router keeps the device entries, and they no longer belong to a profile.
 
-All properties are described in the CLI reference of [`/ip/kid-control`](../cli-reference/ip/kid-control) and [`/ip/kid-control/device`](../cli-reference/ip/kid-control/device).
+All properties are described in the CLI reference of [`/ip/kid-control`](../../cli-reference/ip/kid-control/) and [`/ip/kid-control/device`](../../cli-reference/ip/kid-control/device/).

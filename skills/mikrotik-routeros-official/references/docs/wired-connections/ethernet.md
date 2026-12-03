@@ -12,29 +12,32 @@ For additional information about MikroTik SFP and QSFP type of interfaces and th
 
 ## Auto-negotiation and Forced Link Mode
 
-Auto-negotiation is a communication method and a set of steps employed by Ethernet devices connected via twisted pair cables. It enables these devices to agree on key transmission settings, including speed, duplex mode, and flow control. During this process, the connected devices initially exchange information about their capabilities concerning these settings. Afterward, they mutually select the best possible transmission mode that both devices can support effectively.
+Auto-negotiation lets the two ends of a link agree on a link mode: the speed and the duplex mode, and on some links also flow control and forward error correction (FEC). The `advertise` property lists the link modes that an interface offers. With `auto-negotiation=no` (forced mode), the interface uses only the link mode set in `speed`, and the other end must use the same link mode.
 
-However, in RouterOS auto-negotiation behaves differently on SFP/QSFP ports compared to standard RJ45 Ethernet ports. In the case of SFP/QSFP interfaces, the negotiation process does not involve the exchange of advertised capabilities (no advertisement bits are shared). Instead, RouterOS attempts to bring up the link using the highest supported mode on each side. For a successful connection, both devices must advertise the same highest common mode.
+How the two ends agree depends on the interface and on the cable or module:
 
-## For example
+- **Ethernet over twisted pair (RJ45):** both ends exchange the link modes they advertise and use the fastest mode that both support.
+- **Direct attach copper (DAC) cables at 25 Gbit/s and faster on CRS8xx switches:** the ports use IEEE 802.3 Clause 73 auto-negotiation. Both ends exchange the link modes and FEC modes they advertise, use the fastest link mode that both advertise, and then tune the link with link training. The two ends do not need the same fastest mode. With `fec-mode=auto`, they also agree on the FEC mode. These ports negotiate only link modes of 25 Gbit/s and faster: for a 10 Gbit/s link, use forced mode on both ends (see [Forced Mode](#forced-mode)).
+- **Other SFP and QSFP links, and optical modules:** the two ends exchange no advertised link modes. Each end tries its fastest advertised link mode, so the link comes up only when both ends have the same fastest advertised mode.
 
-- Device A advertises `10G-baseCR` and `25G-baseCR`.
-- Device B advertises only `10G-baseCR`.
+On a CRS8xx DAC link, negotiation and link training take a few seconds, longer for link modes with 50 Gbit/s per lane, such as `200G-baseCR4`. When no link follows, the port starts auto-negotiation again by itself.
 
-In this case, the link will not establish, because Device A prioritizes 25G while Device B advertises only 10G.
+### Auto-negotiation examples
 
-## To ensure a successful link
+A CRS804 port connects to the 200 Gbit/s network adapter of a server with a 200G DAC. The adapter advertises all its link modes up to `200G-baseCR4`. To run the link at 100 Gbit/s, advertise only slower modes on the switch port:
 
-- Both Device A and Device B must have the same highest advertised mode.  
-  So if Device B advertises `25G-baseCR`, and Device A also includes `25G-baseCR` as its highest advertisement, the link will be established.
+```routeros
+/interface/ethernet
+set qsfp56-dd-1-1 advertise=25G-baseCR,100G-baseCR4
+```
 
-In summary, when configuring SFP/QSFP interfaces, make sure that the highest supported mode matches on both ends to ensure proper link establishment.
+The link comes up in `100G-baseCR4`, the fastest mode that both ends advertise. `/interface/ethernet/monitor qsfp56-dd-1-1` shows `auto-negotiation: done`, `rate: 100Gbps` and `fec: fec91`.
+
+On an SFP28 interface of a switch without Clause 73 auto-negotiation, device A advertises `10G-baseCR` and `25G-baseCR`, and device B advertises only `10G-baseCR`. The link does not come up: device A tries 25 Gbit/s, device B only 10 Gbit/s. Give both ends the same fastest advertised mode, for example `25G-baseCR` on device B too, or only `10G-baseCR` on device A.
 
 ### Advertise
 
-Prior to RouterOS version 7.12, when auto-negotiation was enabled, interfaces attempted to guess the maximum available speed of the interface on the other end (making the advertise setting inapplicable for SFP/QSFP interfaces).
-
-After RouterOS version 7.12, you can now manually set the advertise bits to specify the desired link modes you want to use. The speed arguments have also been revised to provide clearer representation, as the previous values were too ambiguous. Additionally, the full-duplex setting has been removed because the new link modes already encompass the duplex options (see table below).
+With auto-negotiation enabled, the `advertise` property sets the link modes that the interface offers. With auto-negotiation disabled, the `speed` property sets the one link mode that the interface uses. Each link mode includes the duplex mode, as the following table shows.
 
 | Link Modes (for advertise and speed properties) | Description |
 | :-- | :-- |
@@ -131,13 +134,15 @@ IEEE 802.3az Energy Efficient Ethernet (EEE) capabilities are disabled on all ou
 
 ### Forced Mode
 
+With `auto-negotiation=no`, the interface uses only the link mode set in `speed` and the FEC mode set in `fec-mode`. Set the same link mode and FEC mode on both ends. Use forced mode when the two ends cannot negotiate a link mode, for example for a 10 Gbit/s DAC link on a CRS8xx switch port, or when the automatic configuration fails because of the cable or module.
+
 In the situation when a warning message appears in the log records after connecting the DAC cable or optical module, as an example:
 
 ```ros
 10:20:47 interface,warning sfp-sfpplus1 module auto-initialization failed, try forced-mode
 ```
 
-This may indicate that the connected cable or module has a corrupted or bad EEPROM checksum, which causes the automatic connection configuration to fail. This functionality was introduced in RouterOS version 7.12 and may affect some links that worked in the past by mistake with wrongly assumed module/cable attributes, which could lead to various problems related to link connection and device functionality.
+This may indicate that the connected cable or module has a corrupted or bad EEPROM checksum, which causes the automatic connection configuration to fail.
 
 In such cases, you can attempt to set the link mode manually, and this might help establish a working link. The following forced port setting examples are provided:
 
@@ -173,7 +178,7 @@ Modules with bad EEPROM checksum do not output any EEPROM information to the Eth
 
 FEC (Forward Error Correction) is a digital signal processing method that improves the bit error rate of SFP28, QSFP+, and QSFP28 links by adding information (parity bits) to the data at the transmitter side. The receiver side then uses this information to detect and correct errors that may have been introduced during transmission.
 
-To ensure a successful link, the same *fec-mode* should be used on both ends of the link. RouterOS uses a disabled *fec-mode* as the default setting, but it can be changed to *fec74* (also known as FC-FEC) or *fec91* (also known as RS-FEC). For more information on FEC mode options, refer to the [property](./ethernet.md#properties) description. The table below shows link modes and supported FEC modes:
+To ensure a successful link, the same *fec-mode* should be used on both ends of the link. The default, *auto*, disables FEC, except where the two ends negotiate the FEC mode: on DAC links at 25 Gbit/s and faster on CRS8xx switches (see [Auto-negotiation and Forced Link Mode](#auto-negotiation-and-forced-link-mode)). It can be changed to *fec74* (also known as FC-FEC) or *fec91* (also known as RS-FEC). For more information on FEC mode options, refer to the [property](./ethernet.md#properties) description. The table below shows link modes and supported FEC modes:
 
 | Link Modes (for advertise and speed properties) | Supported FEC modes |
 | :-- | :-- |
@@ -206,20 +211,19 @@ This section describes the Ethernet interface configuration options.
 
 | Property | Description |
 | :-- | :-- |
-| **advertise** (since RouterOS v7.12: *10M-baseT-half \| 10M-baseT-full\| 100M-baseT-half \| 100M-baseT-full \| 1G-baseT-half \| 1G-baseT-full \| 1G-baseX \| 2.5G-baseT \| 2.5G-baseX \| 5G-baseT \| 10G-baseT \| 10G-baseSR-LR \| 10G-baseCR \| 40G-baseSR4-LR4 \| 40G-baseCR4 \| 25G-baseSR-LR \| 25G-baseCR \| 50G-baseSR2-LR2 \| 50G-baseCR2 \| 100G-baseSR4-LR4 \| 100G-baseCR4;* Default: )  (older RouterOS: *10M-full \| 10M-half \| 100M-full \| 100M-half \| 1000M-full \| 1000M-half \| 2500M-full \| 5000M-full \| 10000M-full*; Default: ) | Advertised link modes, only applies when auto-negotiation is enabled. Advertising higher speeds than the actual interface supported speed can result in undefined behavior. Multiple options are allowed. |
+| **advertise** (*link modes, see [Advertise](#advertise)*; Default: ) | Link modes that the interface offers, only applies when auto-negotiation is enabled. How the two ends use them depends on the interface and the cable or module (see [Auto-negotiation and Forced Link Mode](#auto-negotiation-and-forced-link-mode)). Advertising higher speeds than the actual interface supported speed can result in undefined behavior. Multiple options are allowed. |
 | **arp** (*disabled \| enabled \| local-proxy-arp \| proxy-arp \| reply-only*; Default: **enabled**) | Address Resolution Protocol mode:disabled - the interface will not use ARPenabled - the interface will use ARPlocal-proxy-arp - the router performs proxy ARP on the interface and sends replies to the same interfaceproxy-arp - the router performs proxy ARP on the interface and sends replies to other interfacesreply-only - the interface will only reply to requests originated from matching IP address/MAC address combinations which are entered as static entries in the ARP table. No dynamic entries will be automatically stored in the ARP table. Therefore for communications to be successful, a valid static entry must already exist. |
 | **arp-timeout** (*auto \| integer*; Default: **auto**) | How long the ARP record is kept in the ARP table after no packets are received from IP. Value `auto` equals the value of `arp-timeout` in IP/Settings, default is 30s. |
 | **arp-accept** (*yes \| no*; Default: **no**) | Defines the behavior for accepting gratuitous ARP (GARP) frames received from devices that are not already present in the ARP table:no - new entries are not created in the ARP tableyes - new entries are created in the ARP table The setting is available since RouterOS version 7.25.1. |
-| **auto-negotiation** (*yes \| no*; Default: **yes**) | When enabled, the interface "advertises" its maximum capabilities to achieve the best connection possible.Note1: Auto-negotiation should not be disabled on one end only, otherwise Ethernet Interfaces may not work properly.Note2: Gigabit Ethernet and NBASE-T Ethernet links cannot work with auto-negotiation disabled. |
+| **auto-negotiation** (*yes \| no*; Default: **yes**) | When enabled, the interface agrees on a link mode with the other end from the modes in `advertise` (see [Auto-negotiation and Forced Link Mode](#auto-negotiation-and-forced-link-mode)). When disabled, the interface uses only the link mode set in `speed`.Note1: Auto-negotiation should not be disabled on one end only, otherwise Ethernet Interfaces may not work properly.Note2: Gigabit Ethernet and NBASE-T Ethernet links cannot work with auto-negotiation disabled. |
 | **bandwidth** (*integer/integer*; Default: **unlimited/unlimited**) | Sets max rx/tx bandwidth in kbps that will be handled by an interface. TX limit is supported on all Atheros [switch-chip](../bridging-and-switching/switch-chip-features.md) ports. RX limit is supported only on Atheros8327/QCA8337 switch-chip ports. |
 | **cable-setting** (*default \| short \| standard*; Default: **default**) | Changes the cable length setting (only applicable to NS DP83815/6 cards) |
 | **combo-mode** (*auto \| copper \| sfp*; Default: **auto**) | When auto mode is selected, the port that was first connected will establish the link. In case this link fails, the other port will try to establish a new link. In case of a reboot, any of the two ports can be running, it depends on which port will successfully establish the link first. When sfp mode is selected, the interface will only work through SFP/SFP+ cage. When copper mode is selected, the interface will only work through RJ45 Ethernet port. |
 | **comment** (*string*; Default: ) | Descriptive name of an item |
 | **disable-running-check** (*yes \| no*; Default: **yes**) | Disable running check. If this value is set to 'no', the router automatically detects whether the NIC is connected with a device in the network or not. The default value is 'yes' because older NICs do not support it. (relevant only to CHR and x86) |
-| **fec-mode**(*auto \| fec74 \| fec91 \| off;* Default: **auto**) | Changes Forward Error Correction (FEC) mode for SFP28, QSFP+ and QSFP28 interfaces. The same mode should be used on both link ends, otherwise FEC mismatch could result in non-working link or even false link-ups.  **It is recommended to enable FEC, particularly when creating a link between CRS3xx, CRS5xx series switches. Some optical modules might rely on FEC functionality in MACs.** auto - same as offfec74 - enables IEEE 802.3 clause 74 FEC (aka FC-FEC), can be used with 25Gbps, 40Gbps and 50Gbps link modesfec91 - enables IEEE 802.3 clause 91 FEC (aka RS-FEC), can be used with 25Gbps, 50Gbps, 100Gbps, 200Gbps and 400Gbps link modesoff - disables FEC. |
+| **fec-mode**(*auto \| fec74 \| fec91 \| off;* Default: **auto**) | Changes Forward Error Correction (FEC) mode for SFP28, QSFP+ and QSFP28 interfaces. The same mode should be used on both link ends, otherwise FEC mismatch could result in non-working link or even false link-ups.  **It is recommended to enable FEC, particularly when creating a link between CRS3xx, CRS5xx series switches. Some optical modules might rely on FEC functionality in MACs.** auto - the two ends negotiate the FEC mode on DAC links at 25 Gbit/s and faster on CRS8xx switches. Elsewhere, the same as offfec74 - enables IEEE 802.3 clause 74 FEC (aka FC-FEC), can be used with 25Gbps, 40Gbps and 50Gbps link modesfec91 - enables IEEE 802.3 clause 91 FEC (aka RS-FEC), can be used with 25Gbps, 50Gbps, 100Gbps, 200Gbps and 400Gbps link modesoff - disables FEC. |
 | **tx-flow-control** (*on \| off \| auto*; Default: **off**) | When set to on, the port will generate pause frames to the upstream device to temporarily stop the packet transmission. Pause frames are only generated when some router's output interface is congested and packets cannot be transmitted anymore. **auto** is the same as **on** except when auto-negotiation=yes flow control status is resolved by taking into account what the other end advertises. |
 | **rx-flow-control** (*on \| off \| auto*; Default: **off**) | When set to on, the port will process received pause frames and suspend transmission if required. **auto** is the same as **on** except when auto-negotiation=yes flow control status is resolved by taking into account what other end advertises. |
-| **full-duplex** (*yes \| no*; Default: **yes**) | Defines whether the transmission of data appears in two directions simultaneously, only applies when auto-negotiation is disabled. Since RouterOS v7.12, the setting is replaced with new speed link modes. |
 | **l2mtu** (*integer [0..65536]*; Default: ) | Layer2 Maximum transmission unit. [Read more](../hardware/mtu-in-routeros.md). |
 | **mac-address** (*MAC*; Default: ) | Media Access Control number of an interface. |
 | **mdix-enable** (*yes \| no*; Default: **yes**) | Whether the MDI/X auto cross over cable correction feature is enabled for the port (Hardware specific, e.g. ether1 on RB500 can be set to yes/no. Fixed to 'yes' on other hardware.) |
@@ -231,7 +235,7 @@ This section describes the Ethernet interface configuration options.
 | **poe-priority** (*integer [0..99]*; Default: ) | Poe Out settings. [`Read more`](../hardware/poe-out.mdx). |
 | **sfp-shutdown-temperature** (*integer*; Default: **95** \| **80**) | The temperature in Celsius at which the interface will be temporarily turned off due to too high detected SFP module temperature (introduced v6.48). The default value for SFP/SFP+/SFP28 interfaces is 95, and for QSFP+/QSFP28 interfaces 80 (introduced v7.6). |
 | **sfp-rate-select**(*high \| low*; Default: **high**) | Allows control of the rate select pin for SFP ports. |
-| **speed** (since RouterOS v7.12: *10M-baseT-half \| 10M-baseT-full\| 100M-baseT-half \| 100M-baseT-full \| 1G-baseT-half \| 1G-baseT-full \| 1G-baseX \| 2.5G-baseT \| 2.5G-baseX \| 5G-baseT \| 10G-baseT \| 10G-baseSR-LR \| 10G-baseCR \| 40G-baseSR4-LR4 \| 40G-baseCR4 \| 25G-baseSR-LR \| 25G-baseCR \| 50G-baseSR2-LR2 \| 50G-baseCR2 \| 100G-baseSR4-LR4 \| 100G-baseCR4;* Default: )  (older RouterOS: *10Mbps \| 10Gbps \| 100Mbps \| 1Gbps \| 2.5Gbps \| 5Gbps \| 25Gbps \| 40Gbps \| 100Gbps*; Default: ) | Sets interface data transmission speed which takes effect only when auto-negotiation is disabled. Setting higher speeds than the actual interface supported speed can result in undefined behavior. Single option is allowed. |
+| **speed** (*link mode, see [Advertise](#advertise)*; Default: ) | Sets the link mode of the interface, only applies when auto-negotiation is disabled. Setting higher speeds than the actual interface supported speed can result in undefined behavior. Single option is allowed. |
 
 **Read-only properties**
 
@@ -259,12 +263,12 @@ To print out the current link rate and other Ethernet-related properties or to s
 
 | Property | Description |
 | :-- | :-- |
-| **advertising** (since RouterOS v7.12: *10M-baseT-half \| 10M-baseT-full\| 100M-baseT-half \| 100M-baseT-full \| 1G-baseT-half \| 1G-baseT-full \| 1G-baseX \| 2.5G-baseT \| 2.5G-baseX \| 5G-baseT \| 10G-baseT \| 10G-baseSR-LR \| 10G-baseCR \| 40G-baseSR4-LR4 \| 40G-baseCR4 \| 25G-baseSR-LR \| 25G-baseCR \| 50G-baseSR2-LR2 \| 50G-baseCR2 \| 100G-baseSR4-LR4 \| 100G-baseCR4*) (older RouterOS: *10M-full \| 10M-half \| 100M-full \| 100M-half \| 1000M-full \| 1000M-half \| 2500M-full \| 5000M-full \| 10000M-full*) | Advertised link modes only apply when auto-negotiation is enabled |
+| **advertising** (*link modes*) | Link modes that the interface advertises. They apply only when auto-negotiation is enabled. |
 | **auto-negotiation** (*disabled \| done \| failed \| incomplete*) | Current auto-negotiation status:disabled - negotiation disableddone - negotiation completedfailed - negotiation failedincomplete - negotiation not completed yet |
 | **default-cable-settings** (*short \| standard*) | Default cable length setting (only applicable to NS DP83815/6 cards)short - supports short cablesstandard - supports standard cables |
 | **fec** (*fec74 \| fec91 \| off*) | Current FEC mode. |
 | **full-duplex** (*yes \| no*) | Whether transmission of data occurs in two directions simultaneously |
-| **link-partner-advertising** (since RouterOS v7.12: *10M-baseT-half \| 10M-baseT-full\| 100M-baseT-half \| 100M-baseT-full \| 1G-baseT-half \| 1G-baseT-full \| 1G-baseX \| 2.5G-baseT \| 2.5G-baseX \| 5G-baseT \| 10G-baseT \| 10G-baseSR-LR \| 10G-baseCR \| 40G-baseSR4-LR4 \| 40G-baseCR4 \| 25G-baseSR-LR \| 25G-baseCR \| 50G-baseSR2-LR2 \| 50G-baseCR2 \| 100G-baseSR4-LR4 \| 100G-baseCR4*) (older RouterOS: *10M-full \| 10M-half \| 100M-full \| 100M-half \| 1000M-full \| 1000M-half \| 2500M-full \| 5000M-full \| 10000M-full*) | Link partner advertised link modes only apply when auto-negotiation is enabled |
+| **link-partner-advertising** (*link modes*) | Link modes that the link partner advertises. They apply only when auto-negotiation is enabled. |
 | **rate** (*10Mbps \| 100Mbps \| 1Gbps \| 2.5Gbps \| 5Gbps \| 10Gbps \| 25Gbps \| 40Gbps \| 50Gbps \| 100Gbps \| 200Gbps \| 400Gbps*) | Actual data rate of the connection. |
 | **status** (*link-ok \| no-link \| unknown*) | Current link status of an interfacelink-ok - the card is connected to the networkno-link - the card is not connected to the networkunknown - the connection is not recognized (if the card does not report connection status) |
 | **tx-flow-control** (*yes \| no*) | Whether TX flow control is used |

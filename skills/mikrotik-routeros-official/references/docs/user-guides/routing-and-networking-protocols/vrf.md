@@ -123,8 +123,8 @@ Below is the list of supported services.
 | **[L2TP-ether](../../virtual-private-networks/l2tp/index.md)** | + | `/interface/l2tp-ether/add connect-to=192.168.2.2@vrf` |
 | **[VXLAN](../../bridging-and-switching/vxlan.md)** | + | `/interface/vxlan/add vni=10 vtep-vrf=vrf1` |
 | **[Fetch](../../system-information-and-utilities/fetch.md)** | + | `/tool/fetch address=10.155.28.236@vrf1 mode=ftp src-path=my_file.pcap user=admin password=""` |
-| **[DNS](../../network-management/dns)** | +  Starting from RouterOS v7.21 | Specifies in which VRF the router will listen for DNS queries.`/ip/dns/set vrf=vrf1`Specifies which VRF is used to contact upstream servers.`/ip/dns/set servers=8.8.8.8@vrf1` |
-| **[DHCP-Relay](../../network-management/dhcp/relay)** | +  Starting from RouterOS v7.15 | `/ip/dhcp-relay/set dhcp-server-vrf=vrf1`*If the DHCP client is in the same VRF, a special parameter in the "ip dhcp-relay" configuration is not needed.* |
+| **[DNS](../../../network-management/dns/)** | +  Starting from RouterOS v7.21 | Specifies in which VRF the router will listen for DNS queries.`/ip/dns/set vrf=vrf1`Specifies which VRF is used to contact upstream servers.`/ip/dns/set servers=8.8.8.8@vrf1` |
+| **[DHCP-Relay](../../../network-management/dhcp/relay/)** | +  Starting from RouterOS v7.15 | `/ip/dhcp-relay/set dhcp-server-vrf=vrf1`*If the DHCP client is in the same VRF, a special parameter in the "ip dhcp-relay" configuration is not needed.* |
 | **[Remote logging](../../diagnostics-monitoring-and-troubleshooting/log/index.md)** | +  Starting from RouterOS v7.19 | `/system/logging/action add name=remote1 remote=192.168.1.1 target=remote vrf=vrf1` |
 
 ## VRF interfaces in firewall

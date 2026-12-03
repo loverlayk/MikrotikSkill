@@ -202,4 +202,4 @@ Software MACsec consumes CPU but requires no special MACsec hardware. Offload is
 
 The `H` flag indicates active hardware offload; its absence does not prevent software forwarding. Do not infer offload support from the device family alone or assume that offloaded forwarding is always faster.
 
-For all interface, profile, monitor and counter-reset details, see the [MACsec CLI reference](../cli-reference/interface/macsec/).
+For all interface, profile, monitor and counter-reset details, see the [MACsec CLI reference](../../cli-reference/interface/macsec/).

@@ -7,7 +7,7 @@
 The link-state database describes the routers and links that interconnect them and are appropriate for forwarding. It also contains the cost (metric) of each link. This metric is used to calculate the shortest path to the destination network.
 
 Each router can advertise a different cost for its own link direction. This creates asymmetric links where packets to the destination travel over one path, but the response travels a different path. Asymmetric paths complicate troubleshooting.
-Change the cost value in the [`/routing/ospf/interface-template`](../../../../cli-reference/routing/ospf/interface-template) menu, or create a static OSPF interface in the [`/routing/ospf/interface`](../../../../cli-reference/routing/ospf/interface) menu. For example, to match an ether2 interface and set a cost of 100:
+Change the cost value in the [`/routing/ospf/interface-template`](../../../../../cli-reference/routing/ospf/interface-template/) menu, or create a static OSPF interface in the [`/routing/ospf/interface`](../../../../../cli-reference/routing/ospf/interface/) menu. For example, to match an ether2 interface and set a cost of 100:
 
 ```ros
 /routing/ospf/interface-template
@@ -48,7 +48,7 @@ graph LR
     classDef N1,N2,N3 stroke:#4682b4,stroke-width:3px,rx:50%,ry:30%
 ```
 
-Multiple shortest paths have been found to the 172.16.1.0 network. This allows load balancing of the traffic to the destination. Such routes are known as [equal-cost multipath (ECMP)](../../routing-decision#multipath-ecmp-routes). After the shortest-path tree is built, the router builds the routing table accordingly. Networks are reached according to the cost calculated in the tree.
+Multiple shortest paths have been found to the 172.16.1.0 network. This allows load balancing of the traffic to the destination. Such routes are known as [equal-cost multipath (ECMP)](../../../routing-decision/#multipath-ecmp-routes). After the shortest-path tree is built, the router builds the routing table accordingly. Networks are reached according to the cost calculated in the tree.
 
 ```mermaid
 graph 

@@ -7,7 +7,7 @@
 Bonding joins several Ethernet-like interfaces into one virtual interface. The traffic is spread over the links, and when a link fails the others carry it.
 
 :::warning
-A bonding interface does not have a larger link speed. It balances traffic over its links, so one connection is not faster than one link in most modes. See [LAG interfaces and load balancing](../bridging-and-switching/user-guides/layer2-misconfiguration).
+A bonding interface does not have a larger link speed. It balances traffic over its links, so one connection is not faster than one link in most modes. See [LAG interfaces and load balancing](../../bridging-and-switching/user-guides/layer2-misconfiguration/).
 :::
 
 ## Join two links between two routers
@@ -164,11 +164,11 @@ MikroTik devices with a Marvell Prestera switch chip and with the 88E6393X, 88E6
 - Only the modes `802.3ad`, `balance-xor` and `active-backup` are hardware offloaded. The other modes use the CPU.
 - Devices with a Marvell Prestera switch chip always use the layer 2, 3 and 4 fields for the transmit hash. The 88E6393X, 88E6191X and 88E6190 chips use layer 2 only. A change of `transmit-hash-policy` has no effect while hardware offloading is used.
 
-See [Marvell Prestera switch chip features](../bridging-and-switching/marvell-prestera-switch-chip-features), which also has an example of VLANs with bonds.
+See [Marvell Prestera switch chip features](../../bridging-and-switching/marvell-prestera-switch-chip-features/), which also has an example of VLANs with bonds.
 
 ## Read more
 
-- [`/interface/bonding`](../cli-reference/interface/bonding/)
-- [Bonding Examples](user-guides/bonding-examples)
-- [Multi-chassis Link Aggregation Group](multi-chassis-link-aggregation-group)
-- [Layer 2 misconfiguration](../bridging-and-switching/user-guides/layer2-misconfiguration)
+- [`/interface/bonding`](../../cli-reference/interface/bonding/)
+- [Bonding Examples](../user-guides/bonding-examples/)
+- [Multi-chassis Link Aggregation Group](../multi-chassis-link-aggregation-group/)
+- [Layer 2 misconfiguration](../../bridging-and-switching/user-guides/layer2-misconfiguration/)

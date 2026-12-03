@@ -16,7 +16,7 @@ Source-specific multicast forwarding is not supported for IGMPv3 and MLDv2.
 
 ![IGMP/MLD querier router sends queries through a snooping bridge to three clients, which answer with membership reports (join, leave)](./img/bridge-igmp-mld-snooping-01.webp)
 
-The bridge processes IGMP/MLD messages only when [`igmp-snooping`](../../cli-reference/interface/bridge/#igmp-snooping) is enabled. Additionally, the bridge must have an active IPv6 address to process MLD packets. Initially, the bridge does not restrict any multicast traffic and floods all multicast packets. Once an IGMP/MLD querier is detected—by receiving an IGMP/MLD query message (either from an external multicast router or locally from the bridge interface with `multicast-querier` enabled)—the bridge begins restricting unknown IP multicast traffic and forwards only known multicast streams from the Multicast Database (MDB). IGMP and MLD querier detection operate independently; detecting an IGMP querier does not affect IPv6 multicast forwarding, and vice versa. Querier detection also does not restrict the forwarding of non-IP multicast and the subnet and all-nodes groups 224.0.0.0/24 and ff02::1.
+The bridge processes IGMP/MLD messages only when [`igmp-snooping`](../../../cli-reference/interface/bridge/#igmp-snooping) is enabled. Additionally, the bridge must have an active IPv6 address to process MLD packets. Initially, the bridge does not restrict any multicast traffic and floods all multicast packets. Once an IGMP/MLD querier is detected—by receiving an IGMP/MLD query message (either from an external multicast router or locally from the bridge interface with `multicast-querier` enabled)—the bridge begins restricting unknown IP multicast traffic and forwards only known multicast streams from the Multicast Database (MDB). IGMP and MLD querier detection operate independently; detecting an IGMP querier does not affect IPv6 multicast forwarding, and vice versa. Querier detection also does not restrict the forwarding of non-IP multicast and the subnet and all-nodes groups 224.0.0.0/24 and ff02::1.
 
 :::danger
 CRS3xx series devices with Marvell-98DX3236, Marvell-98DX224S, or Marvell-98DX226S switch chips cannot distinguish between non-IP, IPv4, and IPv6 multicast packets once an IGMP or MLD querier is detected. This means the switch will stop forwarding all unknown multicast traffic (regardless of protocol) when a querier is detected. This limitation does not apply to certain link-local multicast address ranges, such as 224.0.0.0/24 or ff02::1.
@@ -28,7 +28,7 @@ CRS3xx series devices with Marvell-98DX3236, Marvell-98DX224S, or Marvell-98DX22
 
 This section describes the IGMP and MLD snooping bridge configuration options.
 
-The [`fast-leave`](../../cli-reference/interface/bridge/port/#fast-leave), [`multicast-router`](../../cli-reference/interface/bridge/port/#multicast-router) and [`unknown-multicast-flood`](../../cli-reference/interface/bridge/port/#unknown-multicast-flood) properties are described in the [bridge port CLI reference](../../cli-reference/interface/bridge/port/).
+The [`fast-leave`](../../../cli-reference/interface/bridge/port/#fast-leave), [`multicast-router`](../../../cli-reference/interface/bridge/port/#multicast-router) and [`unknown-multicast-flood`](../../../cli-reference/interface/bridge/port/#unknown-multicast-flood) properties are described in the [bridge port CLI reference](../../../cli-reference/interface/bridge/port/).
 
 ## Monitoring and troubleshooting
 
@@ -76,7 +76,7 @@ To monitor the current status of a bridge interface, use the `monitor` command.
 
 To monitor the current status of bridge ports, use the `monitor` command.
 
-The [`multicast-router`](../../cli-reference/interface/bridge/port/monitor.md#multicast-router) field is described in the [bridge port monitor CLI reference](../../cli-reference/interface/bridge/port/monitor).
+The [`multicast-router`](../../cli-reference/interface/bridge/port/monitor.md#multicast-router) field is described in the [bridge port monitor CLI reference](../../../cli-reference/interface/bridge/port/monitor/).
 
 ```ros
 [admin@MikroTik] > /interface/bridge/port/monitor [find]
@@ -107,7 +107,7 @@ The first example consists only of a single IGMP snooping bridge, a single multi
 
 ![IGMP snooping bridge with a multicast server on ether2 and IGMP clients on ether3, ether4 and ether5](./img/bridge-igmp-mld-snooping-02.webp)
 
-First, create a bridge interface with enabled IGMP snooping. In this example, there is no active IGMP querier (no multicast router or proxy), so a local IGMP querier must be enabled on the same bridge. This can be done with a [`multicast-querier`](../../cli-reference/interface/bridge/#multicast-querier) setting. If there is no active IGMP querier in the LAN, the unregistered IP multicast will be flooded and multicast entries will always timeout from the multicast database.
+First, create a bridge interface with enabled IGMP snooping. In this example, there is no active IGMP querier (no multicast router or proxy), so a local IGMP querier must be enabled on the same bridge. This can be done with a [`multicast-querier`](../../../cli-reference/interface/bridge/#multicast-querier) setting. If there is no active IGMP querier in the LAN, the unregistered IP multicast will be flooded and multicast entries will always timeout from the multicast database.
 
 ```ros
 /interface/bridge
@@ -124,7 +124,7 @@ add bridge=bridge1 interface=ether4
 add bridge=bridge1 interface=ether5
 ```
 
-The basic IGMP snooping configuration is finished. Use "`/interface/bridge/mdb/print"` command to monitor the active multicast groups. If necessary, you can configure an IP address and [DHCP server](../../network-management/dhcp/server#configuration-examples) on the same bridge interface.
+The basic IGMP snooping configuration is finished. Use "`/interface/bridge/mdb/print"` command to monitor the active multicast groups. If necessary, you can configure an IP address and [DHCP server](../../../network-management/dhcp/server/#configuration-examples) on the same bridge interface.
 
 ### IGMP snooping configuration with VLANs
 
@@ -161,7 +161,7 @@ add bridge=bridge1 interface=sfp-sfpplus1 pvid=10
 Bridge IGMP querier implementation can only send untagged IGMP queries. In case tagged IGMP queries should be sent or IGMP queries should be generated in multiple VLANs, you can configure VLAN interfaces alongside [IGMP Proxy](../../user-guides/routing-and-networking-protocols/multicast/igmp-proxy.md) or [PIM-SM](../../user-guides/routing-and-networking-protocols/multicast/pim-sm.md). The downstream interfaces of the IGMP Proxy, as well as PIM-SM interfaces, can operate as IGMP queriers.
 :::
 
-Make sure to configure [management access](../#management-access-configuration) for devices. It is essential when configuring a bridge with VLAN filtering. In this example, a VLAN 99 interface with an IP address is added to the bridge. This VLAN will be allowed on the tagged sfp-sfpplus1 port. Below are configuration commands for the Bridge1:
+Make sure to configure [management access](../../#management-access-configuration) for devices. It is essential when configuring a bridge with VLAN filtering. In this example, a VLAN 99 interface with an IP address is added to the bridge. This VLAN will be allowed on the tagged sfp-sfpplus1 port. Below are configuration commands for the Bridge1:
 
 ```ros
 /interface/vlan

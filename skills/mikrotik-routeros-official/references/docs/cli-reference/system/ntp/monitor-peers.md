@@ -7,7 +7,7 @@
 ## system/ntp/monitor-peers 
 **Type:** Command
 
-Continuously prints the client's view of its time sources, updating in place. Includes the local reference clock (127.127.1.0) when `use-local-clock` is enabled. See the [NTP](../../../system-information-and-utilities/ntp) guide.
+Continuously prints the client's view of its time sources, updating in place. Includes the local reference clock (127.127.1.0) when `use-local-clock` is enabled. See the [NTP](../../../../system-information-and-utilities/ntp/) guide.
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
 <ArgTableRow arg="type" typ="string">Association type, for example `ucast-client` for a unicast server.</ArgTableRow>

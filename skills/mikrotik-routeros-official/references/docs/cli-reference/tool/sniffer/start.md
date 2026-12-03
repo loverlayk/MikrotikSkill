@@ -7,7 +7,7 @@
 ## tool/sniffer/start 
 **Type:** Command
 
-Starts the sniffer with the settings in [`/tool/sniffer`](.). The filter arguments are the `filter-*` settings without the `filter-` prefix (`interface`, `ip-address`, `port`, `ip-protocol`), and `vlan-id` for `filter-vlan`. With filter arguments, the run uses only the filters given; the saved filters do not apply and do not change. While the sniffer runs, the router turns off IPv4 fast path, and with it FastTrack. The captured packets stay in memory after [`stop`](stop), for [`packet`](packet), [`protocol`](protocol), [`host`](host) and [`connection`](connection), for 10 minutes or until the next start. See [Packet sniffer](../../../diagnostics-monitoring-and-troubleshooting/packet-sniffer).
+Starts the sniffer with the settings in [`/tool/sniffer`](../). The filter arguments are the `filter-*` settings without the `filter-` prefix (`interface`, `ip-address`, `port`, `ip-protocol`), and `vlan-id` for `filter-vlan`. With filter arguments, the run uses only the filters given; the saved filters do not apply and do not change. While the sniffer runs, the router turns off IPv4 fast path, and with it FastTrack. The captured packets stay in memory after [`stop`](../stop/), for [`packet`](../packet/), [`protocol`](../protocol/), [`host`](../host/) and [`connection`](../connection/), for 10 minutes or until the next start. See [Packet sniffer](../../../../diagnostics-monitoring-and-troubleshooting/packet-sniffer/).
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="interface" typ="object { interface: iface_enum

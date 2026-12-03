@@ -6,7 +6,7 @@
 
 Neighbor Discovery protocols allow you to find devices compatible with MNDP (MikroTik Neighbor Discovery Protocol), CDP (Cisco Discovery Protocol), or LLDP (Link Layer Discovery Protocol) in the Layer 2 broadcast domain. They can be used to map out your network.
 
-`/ip/neighbor` lists all discovered neighbors, whichever of the protocols announced them (the `discovered-by` value shows which), with the common summary fields. The read-only [`/ip/neighbor/lldp`](../cli-reference/ip/neighbor/lldp) menu shows only LLDP-discovered entries and the LLDP-specific fields, named after the LLDP standard. The read-only parameters of `/ip/neighbor` are described in its [`/ip/neighbor`](../cli-reference/ip/neighbor) CLI reference:
+`/ip/neighbor` lists all discovered neighbors, whichever of the protocols announced them (the `discovered-by` value shows which), with the common summary fields. The read-only [`/ip/neighbor/lldp`](../../cli-reference/ip/neighbor/lldp/) menu shows only LLDP-discovered entries and the LLDP-specific fields, named after the LLDP standard. The read-only parameters of `/ip/neighbor` are described in its [`/ip/neighbor`](../../cli-reference/ip/neighbor/) CLI reference:
 
 ```ros
 [admin@MikroTik] > /ip/neighbor/print where identity="Router-A"
@@ -31,13 +31,13 @@ The screenshot shows an existing configuration. Choose the interface list for yo
 
 ## Choose which interfaces participate
 
-Discovery settings are configured in the [`/ip/neighbor/discovery-settings`](../cli-reference/ip/neighbor/discovery-settings) menu:
+Discovery settings are configured in the [`/ip/neighbor/discovery-settings`](../../cli-reference/ip/neighbor/discovery-settings/) menu:
 
 ```ros
 /ip/neighbor/discovery-settings/print
 ```
 
-Discovery runs on the interfaces of the `discover-interface-list` [interface list](../cli-reference/interface/list) (`static` by default). An interface in the list both announces the router (sends discovery packets) and accepts neighbors heard on it. Removing an interface from the list disables discovery on it in both directions: the router no longer announces itself there and stops accepting neighbors heard on it. Setting the list to `none` switches discovery off altogether: announcements stop (on other devices this router's entries age out — their `age` value keeps growing until the entries disappear) and this router's own neighbor list empties. To only stop announcing but keep seeing neighbors (for example on a WAN), set `mode=rx-only`.
+Discovery runs on the interfaces of the `discover-interface-list` [interface list](../../cli-reference/interface/list/) (`static` by default). An interface in the list both announces the router (sends discovery packets) and accepts neighbors heard on it. Removing an interface from the list disables discovery on it in both directions: the router no longer announces itself there and stops accepting neighbors heard on it. Setting the list to `none` switches discovery off altogether: announcements stop (on other devices this router's entries age out — their `age` value keeps growing until the entries disappear) and this router's own neighbor list empties. To only stop announcing but keep seeing neighbors (for example on a WAN), set `mode=rx-only`.
 
 Neighbor discovery works on individual slave interfaces. When a master interface (bonding or bridge) is included in the discovery interface list, all its slave interfaces participate automatically. The neighbor list shows both the master interface and the slave interface on which the announcement arrived (see the `ether2` + `bridge` entry in the example above). To allow neighbor discovery only on some slave interfaces, include only those slave interfaces in the list and make sure the master interface is not included:
 
@@ -125,8 +125,8 @@ Depending on RouterOS configuration, different type-length-values (TLVs) can be 
 - Devices announce every `discover-interval` (30s by default); on the receiving side an entry is removed when no announcement arrives in time. CDP and LLDP announcements carry a TTL of `(discover-interval * 4) + 1`.
 - MNDP sends an IPv6 announcement alongside the IPv4 one whenever IPv6 is enabled. An interface does not need an IPv6 address of its own to send it, so a bridge or bonding slave port still announces over IPv6 when only the master has an address.
 - The announcement is sent from the address of the top master interface (the outermost bridge or bonding), preferring a link-local address, then a global one, then the unspecified address `::`. The IPv6-Address TLV carries only valid unicast addresses of that master, and none when it has no such address. IP-in-IP (IPIP) tunnels do not send MNDP over IPv6.
-- The announcement contents and optional TLVs are controlled by the [`/ip/neighbor/discovery-settings`](../cli-reference/ip/neighbor/discovery-settings) parameters, including PoE TLVs (`lldp-poe-power`, `lldp-poe-in-power`) and DCBX (`lldp-dcbx`).
+- The announcement contents and optional TLVs are controlled by the [`/ip/neighbor/discovery-settings`](../../cli-reference/ip/neighbor/discovery-settings/) parameters, including PoE TLVs (`lldp-poe-power`, `lldp-poe-in-power`) and DCBX (`lldp-dcbx`).
 - `dying-gasp` sends a discovery packet with TTL=0 before a graceful reboot, shutdown or upgrade so neighbors remove the entry immediately.
-- `add-dns-entries` creates dynamic DNS entries for discovered neighbors by identity; see [DNS](../network-management/dns).
+- `add-dns-entries` creates dynamic DNS entries for discovered neighbors by identity; see [DNS](../../network-management/dns/).
 
-For all parameters and read-only values, see the [`/ip/neighbor`](../cli-reference/ip/neighbor), [`/ip/neighbor/discovery-settings`](../cli-reference/ip/neighbor/discovery-settings) and [`/ip/neighbor/lldp`](../cli-reference/ip/neighbor/lldp) CLI reference pages.
+For all parameters and read-only values, see the [`/ip/neighbor`](../../cli-reference/ip/neighbor/), [`/ip/neighbor/discovery-settings`](../../cli-reference/ip/neighbor/discovery-settings/) and [`/ip/neighbor/lldp`](../../cli-reference/ip/neighbor/lldp/) CLI reference pages.

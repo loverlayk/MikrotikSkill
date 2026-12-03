@@ -258,7 +258,7 @@ PoE out can be configured per port in this menu. Each port can be controlled ind
 | **poe-priority** (*integer: 0..99*; Default: **10**) | poe-priority specifies the importance of PoE out ports, in cases when a total PoE out limit is reached, the interface with the lowest port priority will be powered off first. Highest priority is 0, the lowest priority is 99. If there are 2 or more ports with the same priority then the port with the smallest port number will have a higher priority. Every 6 seconds ports will be checked for a possibility to provide PoE out if it was turned off due to port priority. |
 | **poe-voltage** (*auto \| low \| high*; Default: **auto**) | A feature that allows to manually switch between two voltage outputs on PoE out ports. It will take effect only on PSEs with switchable voltage modes ([CRS112-8P-4S-IN](https://mikrotik.com/product/crs112_8p_4s_in), [CRS328-24P-4S+RM](https://mikrotik.com/product/crs328_24p_4s_rm), [netPower 16P](https://mikrotik.com/product/netpower_16p), [CRS354-48P-4S+2Q+RM](https://mikrotik.com/product/crs354_48p_4s_2q_rm)). |
 
-Starting from RouterOS 7.15, the old **poe-lldp-enabled** port property was removed. LLDP power negotiation between a PSE and a PD is configured with the [Neighbor Discovery](../cli-reference/ip/neighbor/discovery-settings) `lldp-poe-power` property.
+Starting from RouterOS 7.15, the old **poe-lldp-enabled** port property was removed. LLDP power negotiation between a PSE and a PD is configured with the [Neighbor Discovery](../../cli-reference/ip/neighbor/discovery-settings/) `lldp-poe-power` property.
 
 #### Power-cycle settings
 
@@ -343,7 +343,7 @@ When powering a device with PoE in, the power source must match the device input
 - Passive PoE in on MikroTik devices uses Mode B polarity (pins 4,5 (+) and 7,8 (-)), except devices with 802.3bt PoE in, which accept power over all four pairs.
 - Powering devices that support PoE out and 802.3bt (PoE++) PoE in with an 802.3af/at PSE or a passive 2-pair injector is not considered a valid power source: PoE out will not work and the monitor shows the `no-valid-PSU` status on the PoE out ports. Use an 802.3bt PSE or a 4-pair passive injector instead.
 
-When the device itself is powered with PoE and LLDP power negotiation is used (see [Neighbor Discovery](../cli-reference/ip/neighbor/discovery-settings) `lldp-poe-power`), the device communicates its requested power to the upstream PSE, which approves power accordingly. If the approved power is below the requested power, the monitor displays the `power-limiting port` message (see [PoE in ports](#poe-in-ports)) and some PoE out ports may not be powered.
+When the device itself is powered with PoE and LLDP power negotiation is used (see [Neighbor Discovery](../../cli-reference/ip/neighbor/discovery-settings/) `lldp-poe-power`), the device communicates its requested power to the upstream PSE, which approves power accordingly. If the approved power is below the requested power, the monitor displays the `power-limiting port` message (see [PoE in ports](#poe-in-ports)) and some PoE out ports may not be powered.
 
 ## Examples
 
@@ -455,4 +455,4 @@ If a PD does not power up or restarts unexpectedly when powered with PoE out, wo
 7. **Update RouterOS.** PoE functionality receives regular fixes and updates, make sure you are running the latest [RouterOS version](https://mikrotik.com/download).
 8. **Isolate the PD.** Power it from a matching passive PoE injector. If it works from the injector but not from the PSE port, the problem is the port or its configuration.
 
-If none of these steps solve the issue, collect the monitor output and logs, generate a [supout.rif file](../cli-reference/system/sup-output), and contact MikroTik support.
+If none of these steps solve the issue, collect the monitor output and logs, generate a [supout.rif file](../../cli-reference/system/sup-output/), and contact MikroTik support.

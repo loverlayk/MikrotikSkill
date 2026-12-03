@@ -42,7 +42,7 @@ RouterOS uses RADVD to periodically advertise information about the link to all 
 - Default router link-local address.
 - Other parameters that may be optional are: link MTU, default hop limit, and router lifetime.
 
-Host uses the advertisement to configure the global IPv6 address and the default router. The global IPv6 address is generated from the advertised [subnet prefix](./ipv6-addresses) and the EUI-64 [interface identifier](./ipv6-addresses#interface-identifier).
+Host uses the advertisement to configure the global IPv6 address and the default router. The global IPv6 address is generated from the advertised [subnet prefix](../ipv6-addresses/) and the EUI-64 [interface identifier](../ipv6-addresses/#interface-identifier).
 
 You can request an advertisement by sending an ICMPv6 router solicitation packet. On Linux, the **rtsol** utility sends router solicitations. Mobile nodes should transmit router solicitations periodically.
 
@@ -88,16 +88,16 @@ Nodes use ND to:
 - Resolve the link-layer address of a neighboring node to which an IPv6 packet is being forwarded and determine when that address changes.
 - Determine whether IPv6 packets can be sent to and received from a neighbor.
 
-RFC 4861 defines five ND message types: Router Solicitation (RS), Router Advertisement (RA), Neighbor Solicitation (NS), Neighbor Advertisement (NA), and Redirect. Adding an interface to [`/ipv6/nd`](../../cli-reference/ipv6/nd) activates only the router-side messages:
+RFC 4861 defines five ND message types: Router Solicitation (RS), Router Advertisement (RA), Neighbor Solicitation (NS), Neighbor Advertisement (NA), and Redirect. Adding an interface to [`/ipv6/nd`](../../../cli-reference/ipv6/nd/) activates only the router-side messages:
 
 - Router Solicitation (RS) – The router listens for an RS sent by hosts and replies with a Router Advertisement.
-- Router Advertisement (RA) – The router sends periodic unsolicited RAs and also responds to any RS it receives. The content of the RA (prefixes, flag bitmaps, lifetime, MTU, timer values) is taken from the per‑interface [`/ipv6/nd`](../../cli-reference/ipv6/nd) settings and any [`/ipv6/nd/prefix`](../../cli-reference/ipv6/nd/prefix) entries. The [`/ipv6/nd`](../../cli-reference/ipv6/nd) list has interface option 'all' which has lower priority than entry configured for a particular interface.
+- Router Advertisement (RA) – The router sends periodic unsolicited RAs and also responds to any RS it receives. The content of the RA (prefixes, flag bitmaps, lifetime, MTU, timer values) is taken from the per‑interface [`/ipv6/nd`](../../../cli-reference/ipv6/nd/) settings and any [`/ipv6/nd/prefix`](../../../cli-reference/ipv6/nd/prefix/) entries. The [`/ipv6/nd`](../../../cli-reference/ipv6/nd/) list has interface option 'all' which has lower priority than entry configured for a particular interface.
 - Neighbor Solicitation (NS) – The router replies with a Neighbor Advertisement when it receives an NS for any of its own addresses on that interface (link‑local, SLAAC, or static). This also covers Duplicate Address Detection (DAD) for the router's own address.
 - Neighbor Advertisement (NA) – Sent in response to an NS (as above). Unsolicited NAs are not sent unless explicitly enabled.
 
-Host‑to‑host NS/NA between end devices is handled automatically by the host stack and is not controlled by the [`/ipv6/nd`](../../cli-reference/ipv6/nd) menu. Redirect generation is optional and disabled by default (`redirect=no`).
+Host‑to‑host NS/NA between end devices is handled automatically by the host stack and is not controlled by the [`/ipv6/nd`](../../../cli-reference/ipv6/nd/) menu. Redirect generation is optional and disabled by default (`redirect=no`).
 
-A router advertisement carries more than the prefix. Besides the prefix, the message carries the hop limit, the managed address and other configuration flags, the router lifetime and preference, the reachable time and retransmit timer, the source link-layer address, the MTU, the DNS servers and the NAT64 prefix. All of them are set per interface in [`/ipv6/nd`](../../cli-reference/ipv6/nd), and the advertised prefixes in [`/ipv6/nd/prefix`](../../cli-reference/ipv6/nd/prefix).
+A router advertisement carries more than the prefix. Besides the prefix, the message carries the hop limit, the managed address and other configuration flags, the router lifetime and preference, the reachable time and retransmit timer, the source link-layer address, the MTU, the DNS servers and the NAT64 prefix. All of them are set per interface in [`/ipv6/nd`](../../../cli-reference/ipv6/nd/), and the advertised prefixes in [`/ipv6/nd/prefix`](../../../cli-reference/ipv6/nd/prefix/).
 
 ## Examples
 
@@ -111,7 +111,7 @@ Flags: X - disabled, I - invalid, D - dynamic, G - global, L - link-local
 
 ```
 
-In this example, the [`advertise`](../../cli-reference/ipv6/address#advertise_) flag is enabled, which indicates that a dynamic [`/ipv6/nd/prefix`](../../cli-reference/ipv6/nd/prefix) entry was added.
+In this example, the [`advertise`](../../../cli-reference/ipv6/address/#advertise_) flag is enabled, which indicates that a dynamic [`/ipv6/nd/prefix`](../../../cli-reference/ipv6/nd/prefix/) entry was added.
 
 ```ros
 [admin@MikroTik] > /ipv6/nd/prefix/print
@@ -175,7 +175,7 @@ on whatever arrived.
 
 ### Advertising DNS servers
 
-You can also redistribute [DNS](../../network-management/dns) server information by using RADVD:
+You can also redistribute [DNS](../../../network-management/dns/) server information by using RADVD:
 
 ```ros
 [admin@MikroTik] > /ipv6/nd/set [find where interface=all] dns=2001:db8::2 advertise-dns=yes

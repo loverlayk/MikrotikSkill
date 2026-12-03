@@ -12,14 +12,14 @@ This guide builds the Wi-Fi of an office with several access points that one rou
 - `Office-Guest` is the guest SSID. Guests get addresses in VLAN 20, `192.168.20.0/24`, cannot reach each other on the same access point, and cannot reach the office LAN or the staff VLAN.
 - Every access point sends both SSIDs on 5 GHz and 2.4 GHz. The access points connect only to the office router.
 
-The router keeps all Wi-Fi settings. An access point gets its settings when it connects, and a change on the router reaches all access points at once. For how CAPsMAN works, see [WiFi CAPsMAN](./).
+The router keeps all Wi-Fi settings. An access point gets its settings when it connects, and a change on the router reaches all access points at once. For how CAPsMAN works, see [WiFi CAPsMAN](../).
 
 ## Before you begin
 
 - The office router has the default configuration: the LAN bridge `bridge`, the `LAN` interface list and the default firewall. The router does not need a Wi-Fi radio. In this guide, the office LAN is `192.168.99.0/24` and the router is `192.168.99.1`; with the default `192.168.88.0/24`, use `192.168.88.1` in `caps-man-addresses`.
-- The access points use the `wifi-qcom` package (802.11ax access points, such as the cAP ax). Access points with the `wifi-qcom-ac` package need the extra steps in the section for them later in this guide; an 802.11ac access point that still runs the `wireless` package needs the `wifi-qcom-ac` package first, see [Replacing the wireless package](../#replacing-wireless-package).
+- The access points use the `wifi-qcom` package (802.11ax access points, such as the cAP ax). Access points with the `wifi-qcom-ac` package need the extra steps in the section for them later in this guide; an 802.11ac access point that still runs the `wireless` package needs the `wifi-qcom-ac` package first, see [Replacing the wireless package](../../#replacing-wireless-package).
 - Each access point is in CAP mode with its own identity, and has an address in `192.168.99.0/24` (from the router's DHCP server or set by hand). To put an access point in CAP mode, reset it with `/system/reset-configuration caps-mode=yes`. In CAP mode, the access point bridges all its ports in `bridgeLocal`, runs a DHCP client on it, and leaves its radios to CAPsMAN. Find its address in the router's DHCP leases or in the neighbor list (`/ip/neighbor`).
-- The switches between the router and the access points pass VLAN 10 and VLAN 20 tagged on the ports to the router and to the access points; the management traffic of the access points and the office PCs stay untagged. See [VLAN example: trunk and access ports](../../../bridging-and-switching/#vlan-example-trunk-and-access-ports). If the switches cannot carry VLANs, or you are not sure, process the client traffic on CAPsMAN instead, as described later in this guide.
+- The switches between the router and the access points pass VLAN 10 and VLAN 20 tagged on the ports to the router and to the access points; the management traffic of the access points and the office PCs stay untagged. See [VLAN example: trunk and access ports](../../../../bridging-and-switching/#vlan-example-trunk-and-access-ports). If the switches cannot carry VLANs, or you are not sure, process the client traffic on CAPsMAN instead, as described later in this guide.
 
 ## Create the VLANs on the router
 
@@ -45,7 +45,7 @@ add address=192.168.20.0/24 gateway=192.168.20.1 dns-server=192.168.20.1
 set allow-remote-requests=yes
 ```
 
-With VLAN filtering off in the LAN bridge (the default), the router takes VLAN 10 and VLAN 20 frames from every LAN port: a device on any LAN port that tags its traffic with VLAN 10 gets a staff address. Turn on VLAN filtering, and let the two VLANs through only on the bridge itself and on every port that leads to an access point or to a switch with access points, here `ether2`. Untagged LAN traffic is not affected. Turn on [Safe Mode](../../../getting-started/configuration-management/#work-safely-with-safe-mode) first, so that a mistake that cuts your connection is undone:
+With VLAN filtering off in the LAN bridge (the default), the router takes VLAN 10 and VLAN 20 frames from every LAN port: a device on any LAN port that tags its traffic with VLAN 10 gets a staff address. Turn on VLAN filtering, and let the two VLANs through only on the bridge itself and on every port that leads to an access point or to a switch with access points, here `ether2`. Untagged LAN traffic is not affected. Turn on [Safe Mode](../../../../getting-started/configuration-management/#work-safely-with-safe-mode) first, so that a mistake that cuts your connection is undone:
 
 ```ros
 /interface/bridge/vlan
@@ -490,6 +490,6 @@ The same steps connect an access point that lost its certificate, for example af
 
 ## Related pages
 
-- [WiFi CAPsMAN](./): how CAPsMAN works, provisioning and traffic processing in detail.
-- [Steering clients between access points](../configuring-steering), [Per-device passphrases and VLANs on one SSID](../configuring-ppsk), [Enterprise Wi-Fi and MAC authentication with User Manager](../configuring-enterprise-and-mac-authentication): more settings for the same network.
-- CLI reference: [`/interface/wifi/capsman`](../../../cli-reference/interface/wifi/capsman/), [`/interface/wifi/capsman/remote-cap`](../../../cli-reference/interface/wifi/capsman/remote-cap/), [`/interface/wifi/provisioning`](../../../cli-reference/interface/wifi/provisioning), [`/interface/wifi/cap`](../../../cli-reference/interface/wifi/cap), [`/interface/wifi/datapath`](../../../cli-reference/interface/wifi/datapath).
+- [WiFi CAPsMAN](../): how CAPsMAN works, provisioning and traffic processing in detail.
+- [Steering clients between access points](../../configuring-steering/), [Per-device passphrases and VLANs on one SSID](../../configuring-ppsk/), [Enterprise Wi-Fi and MAC authentication with User Manager](../../configuring-enterprise-and-mac-authentication/): more settings for the same network.
+- CLI reference: [`/interface/wifi/capsman`](../../../../cli-reference/interface/wifi/capsman/), [`/interface/wifi/capsman/remote-cap`](../../../../cli-reference/interface/wifi/capsman/remote-cap/), [`/interface/wifi/provisioning`](../../../../cli-reference/interface/wifi/provisioning/), [`/interface/wifi/cap`](../../../../cli-reference/interface/wifi/cap/), [`/interface/wifi/datapath`](../../../../cli-reference/interface/wifi/datapath/).

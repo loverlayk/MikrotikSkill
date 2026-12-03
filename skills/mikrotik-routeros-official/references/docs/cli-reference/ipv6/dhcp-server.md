@@ -7,7 +7,7 @@
 ## ipv6/dhcp-server 
 **Type:** Directory
 
-The DHCPv6 server delegates IPv6 prefixes (DHCPv6-PD) and assigns IPv6 addresses to clients. Prefixes and addresses come from IPv6 pools or from static bindings (`/ipv6/dhcp-server/binding`). For an overview and configuration examples, see [DHCPv6 Server](../../../network-management/dhcp/dhcpv6-server).
+The DHCPv6 server delegates IPv6 prefixes (DHCPv6-PD) and assigns IPv6 addresses to clients. Prefixes and addresses come from IPv6 pools or from static bindings (`/ipv6/dhcp-server/binding`). For an overview and configuration examples, see [DHCPv6 Server](../../../network-management/dhcp/dhcpv6-server/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="D" typ="dynamic">The DHCPv6 server was created dynamically.</ArgTableRow>

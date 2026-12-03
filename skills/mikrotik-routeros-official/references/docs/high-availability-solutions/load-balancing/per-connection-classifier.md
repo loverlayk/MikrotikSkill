@@ -117,7 +117,7 @@ add gateway=10.10.4.1 distance=1 check-gateway=ping
 add gateway=10.10.5.1 distance=2 check-gateway=ping
 ```
 
-The routes of the main table give failover. When a provider gateway does not answer, `check-gateway` makes the route of its table inactive. The traffic with that routing mark then uses the [main routing table](../../user-guides/routing-and-networking-protocols/routing-decision), where the route through the other provider is active.
+The routes of the main table give failover. When a provider gateway does not answer, `check-gateway` makes the route of its table inactive. The traffic with that routing mark then uses the [main routing table](../../../user-guides/routing-and-networking-protocols/routing-decision/), where the route through the other provider is active.
 
 The routes of the main table need `check-gateway=ping` too. Without it, the route through a failed gateway stays active there, and connections of that group are lost. Connections that are open when a gateway fails or comes back can break and must be opened again.
 
@@ -206,7 +206,7 @@ add gateway=10.10.5.1 routing-table=ISP3_table distance=2 check-gateway=ping
 
 Each table carries its traffic through its own provider first. When the gateway of a table stops answering, the two `distance=2` routes join into one ECMP route (flag `+` in `/ip/route/print`), and the share of the failed link leaves equally through the two remaining links. In the three-link setup, every link carries a third of the connections, and each remaining link ends up with half of the full flow.
 
-The split between the remaining links follows the ECMP hash policy. By default, the Layer3 policy hashes each connection by its addresses and keeps it on one link. With [L3 hardware offloading](../../bridging-and-switching/l3-hardware-offloading.md), the switch uses its own hash mask, and the configured hash policy is ignored; [Multipath (ECMP) routes](../../user-guides/routing-and-networking-protocols/routing-decision#multipath-ecmp-routes) describes the details. Connections that are open when a link fails or comes back follow the two-link rule: they break and must be opened again.
+The split between the remaining links follows the ECMP hash policy. By default, the Layer3 policy hashes each connection by its addresses and keeps it on one link. With [L3 hardware offloading](../../bridging-and-switching/l3-hardware-offloading.md), the switch uses its own hash mask, and the configured hash policy is ignored; [Multipath (ECMP) routes](../../../user-guides/routing-and-networking-protocols/routing-decision/#multipath-ecmp-routes) describes the details. Connections that are open when a link fails or comes back follow the two-link rule: they break and must be opened again.
 
 If the failed share should move in a known order instead of spreading equally, give each fallback route in a table a different `distance`. Every table then sends its traffic to the lowest active distance, and each table keeps its own preference order.
 

@@ -6,7 +6,7 @@
 
 ## system/resource 
 **Type:** Settings Directory
-Overall resource usage and identity of the router: uptime, memory, disk, version, board. See the [Resource](../../../diagnostics-monitoring-and-troubleshooting/resource) guide.
+Overall resource usage and identity of the router: uptime, memory, disk, version, board. See the [Resource](../../../diagnostics-monitoring-and-troubleshooting/resource/) guide.
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
 <ArgTableRow arg="uptime" typ="time">Time interval passed since boot-up</ArgTableRow>
@@ -18,7 +18,7 @@ Overall resource usage and identity of the router: uptime, memory, disk, version
 <ArgTableRow arg="cpu" typ="string">CPU model that is on the board</ArgTableRow>
 <ArgTableRow arg="cpu-count" typ="num">Number of CPUs present on the system; each core is a separate CPU, Intel HT also counts as one CPU</ArgTableRow>
 <ArgTableRow arg="cpu-frequency" typ="num">Current CPU frequency</ArgTableRow>
-<ArgTableRow arg="cpu-load" typ="num">Percentage of used CPU resources, combined for all CPUs; per-core values are in [`/system/resource/cpu`](cpu)</ArgTableRow>
+<ArgTableRow arg="cpu-load" typ="num">Percentage of used CPU resources, combined for all CPUs; per-core values are in [`/system/resource/cpu`](cpu/)</ArgTableRow>
 <ArgTableRow arg="free-hdd-space" typ="num">Free space on the hard drive or NAND</ArgTableRow>
 <ArgTableRow arg="total-hdd-space" typ="num">Size of the hard drive or NAND</ArgTableRow>
 <ArgTableRow arg="write-sect-since-reboot" typ="num">The number of sector writes to the drive/NAND since the router was last rebooted</ArgTableRow>

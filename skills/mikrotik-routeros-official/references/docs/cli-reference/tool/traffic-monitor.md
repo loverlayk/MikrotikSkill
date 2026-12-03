@@ -7,7 +7,7 @@
 ## tool/traffic-monitor 
 **Type:** Directory
 
-Threshold trigger: run a [script](../../developer-guides/scripting/) (`on-event`) when an interface's transmit or receive rate crosses a threshold.
+Threshold trigger: run a [script](../../../developer-guides/scripting/) (`on-event`) when an interface's transmit or receive rate crosses a threshold.
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">disabled</ArgTableRow>

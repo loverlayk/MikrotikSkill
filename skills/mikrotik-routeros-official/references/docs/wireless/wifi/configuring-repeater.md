@@ -166,9 +166,9 @@ That is, of course, if you have proper firewall and access restrictions added on
 add interface=bridge
 ```
 
-Apply [DHCP-client](../../network-management/dhcp/client#configuration-examples) on top of the bridge interface, so that the repeater itself and all its connected clients get IP addresses from the main router.
+Apply [DHCP-client](../../../network-management/dhcp/client/#configuration-examples) on top of the bridge interface, so that the repeater itself and all its connected clients get IP addresses from the main router.
 
-Disable [DHCP-server](../../network-management/dhcp/server) functionality.
+Disable [DHCP-server](../../../network-management/dhcp/server/) functionality.
 
 ### Address
 

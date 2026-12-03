@@ -10,7 +10,7 @@ Configuration can be done in various ways. An example file is available for down
 
 ### Importing a WireGuard configuration
 
-[`/interface/wireguard/wg-import`](../cli-reference/interface/wireguard/wg-import) accepts configurations in the standard WireGuard format (`[Interface]` / `[Peer]` sections). A minimal working file:
+[`/interface/wireguard/wg-import`](../../cli-reference/interface/wireguard/wg-import/) accepts configurations in the standard WireGuard format (`[Interface]` / `[Peer]` sections). A minimal working file:
 
 ```ini
 [Interface]  
@@ -43,9 +43,9 @@ PersistentKeepalive = 25"
 
 ### Exporting client configurations
 
-Client-side configurations (for phones, laptops and other peer devices) are generated per peer with [`/interface/wireguard/peers/show-client-config`](../cli-reference/interface/wireguard/peers/show-client-config) — either as text (`conf` output, or saved to a file with the `file` argument), or as a QR code (`qr` output) that a WireGuard client application can scan.
+Client-side configurations (for phones, laptops and other peer devices) are generated per peer with [`/interface/wireguard/peers/show-client-config`](../../cli-reference/interface/wireguard/peers/show-client-config/) — either as text (`conf` output, or saved to a file with the `file` argument), or as a QR code (`qr` output) that a WireGuard client application can scan.
 
-The generated configuration is built from the peer's `client-*` properties (see [`/interface/wireguard/peers`](../cli-reference/interface/wireguard/peers/)). If the peer's `client-address` is left empty, the default address `192.168.177.2/24` is used in the generated configuration.
+The generated configuration is built from the peer's `client-*` properties (see [`/interface/wireguard/peers`](../../cli-reference/interface/wireguard/peers/)). If the peer's `client-address` is left empty, the default address `192.168.177.2/24` is used in the generated configuration.
 
 :::note
 The "**AllowedIPs**" value in the generated client configuration is `0.0.0.0/0, ::/0`. Since RouterOS 7.21 it can be adjusted with the peer's `client-allowed-address` property; on older versions the value is fixed and can only be changed in the remote peer software.
@@ -53,7 +53,7 @@ The "**AllowedIPs**" value in the generated client configuration is `0.0.0.0/0, 
 
 ### Exporting a WireGuard interface
 
-[`/interface/wireguard/wg-export`](../cli-reference/interface/wireguard/wg-export) writes the selected interface and its peers in standard WireGuard configuration format:
+[`/interface/wireguard/wg-export`](../../cli-reference/interface/wireguard/wg-export/) writes the selected interface and its peers in standard WireGuard configuration format:
 
 ```ros
 /interface/wireguard/wg-export [find name=wireguard1] \
@@ -337,7 +337,7 @@ Below is a configuration example that addresses this behavior and ensures the "s
 
 ### Configuration example
 
-This example does not include WireGuard interface configuration as it is applicable to both [RoadWarrior](./wireguard#roadwarrior-wireguard-tunnel) and [Site to Site](./wireguard#site-to-site-wireguard-tunnel) setups with two WAN connections such as [PCC](../high-availability-solutions/load-balancing/per-connection-classifier) setup.
+This example does not include WireGuard interface configuration as it is applicable to both [RoadWarrior](./#roadwarrior-wireguard-tunnel) and [Site to Site](./#site-to-site-wireguard-tunnel) setups with two WAN connections such as [PCC](../../high-availability-solutions/load-balancing/per-connection-classifier/) setup.
 The `wan2` and `wan3` routing tables must already exist, each with a route to the peer through its corresponding WAN. Replace the interface and table names to match your configuration. The output rules match the local WireGuard source port, because a remote peer can use a different port.
 
 For these rules to work as intended, you need to enable the "responder" option in WireGuard peer settings, as the "server" could send handshakes via the incorrect interface because routing was not marked.
@@ -388,7 +388,7 @@ This rule set ensures the WireGuard tunnel is established on the interface that 
 
 ## 2FA setup
 
-[HotSpot](../authentication-authorization-accounting/hotspot-captive-portal/) services can be bound to WireGuard interfaces in RouterOS v7. This allows administrators to combine WireGuard's high-performance encryption with the HotSpot's captive portal features, supporting additional user-level authentication through a local database, User Manager, or RADIUS. The OTP feature strengthens security further.
+[HotSpot](../../authentication-authorization-accounting/hotspot-captive-portal/) services can be bound to WireGuard interfaces in RouterOS v7. This allows administrators to combine WireGuard's high-performance encryption with the HotSpot's captive portal features, supporting additional user-level authentication through a local database, User Manager, or RADIUS. The OTP feature strengthens security further.
 
 ### Configuration example
 

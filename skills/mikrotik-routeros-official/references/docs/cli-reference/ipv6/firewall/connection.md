@@ -7,7 +7,7 @@
 ## ipv6/firewall/connection 
 **Type:** Directory
 
-List of the IPv6 connections that connection tracking holds. All properties are read-only. See [Connection tracking](../../../firewall-and-quality-of-service/connection-tracking).
+List of the IPv6 connections that connection tracking holds. All properties are read-only. See [Connection tracking](../../../../firewall-and-quality-of-service/connection-tracking/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="E" typ="expected">The connection was expected by a connection helper (`/ip/firewall/service-port`), for example the data connection of an FTP session.</ArgTableRow>

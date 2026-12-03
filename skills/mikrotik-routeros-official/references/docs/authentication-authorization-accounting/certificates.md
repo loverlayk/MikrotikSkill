@@ -83,7 +83,7 @@ Columns: NAME, PORT, PROTO, CERTIFICATE, VRF, MAX-SESSIONS
 0 www-ssl   443  tcp    router       main            20
 ```
 
-Other services refer to certificates in the same way. For browser access to the router, see [WebFig](../management-tools/webfig#enable-https).
+Other services refer to certificates in the same way. For browser access to the router, see [WebFig](../../management-tools/webfig/#enable-https).
 
 ## Export certificates
 
@@ -111,7 +111,7 @@ Columns: NAME, TYPE, SIZE, LAST-MODIFIED
 - With `type=pkcs12`, the command writes one `.p12` file with the certificate, its private key and the certificate of the authority, encrypted with the passphrase (AES-256).
 - Without `file-name`, the files are named `cert_export_<certificate name>`.
 
-The `export-certificate` command requires the `sensitive` user policy. Download the files with one of the methods in [Files](../system-information-and-utilities/files), and delete them from the router afterwards.
+The `export-certificate` command requires the `sensitive` user policy. Download the files with one of the methods in [Files](../../system-information-and-utilities/files/), and delete them from the router afterwards.
 
 ## Trust a certificate authority
 
@@ -455,7 +455,7 @@ The ACME client gets a certificate from a public certificate authority and renew
 
 The `add-acme` command requests the certificate. Without `directory-url`, the client uses Let's Encrypt.
 
-For the [IP Cloud](../network-management/cloud/#ddns) name of the router, the client proves the ownership of the name through DNS, so no port has to be open from the internet. Enable the IP Cloud DDNS service first, then request the certificate:
+For the [IP Cloud](../../network-management/cloud/#ddns) name of the router, the client proves the ownership of the name through DNS, so no port has to be open from the internet. Enable the IP Cloud DDNS service first, then request the certificate:
 
 ```ros
 /certificate
@@ -496,7 +496,7 @@ An open TCP port 80 also makes the WebFig login page of the router reachable fro
 
 ## Built-in trust store authorities
 
-RouterOS contains a list of public root certificate authorities. Services use the list to verify public servers without importing a certificate, for example [Fetch](../system-information-and-utilities/fetch) with `check-certificate=yes` or [DNS over HTTPS](../network-management/dns).
+RouterOS contains a list of public root certificate authorities. Services use the list to verify public servers without importing a certificate, for example [Fetch](../../system-information-and-utilities/fetch/) with `check-certificate=yes` or [DNS over HTTPS](../../network-management/dns/).
 
 The authorities are listed in `/certificate/builtin`.
 
@@ -560,6 +560,6 @@ SMIPS devices have a reduced built-in CA trust store:
 - An imported certificate is trusted unless the `import` command has `trusted=no`.
 - The `import` command reports how many certificates and private keys it imported.
 - A certificate with a weak RSA public exponent (7 or lower) continues to work. It is marked with the comment `key uses insecure RSA public exponent!` in `/certificate/print`. Replace such a certificate with one that has a stronger key.
-- Certificate checks compare the validity dates with the clock of the device. Set the clock, for example with the [NTP client](../system-information-and-utilities/ntp), before you rely on them.
+- Certificate checks compare the validity dates with the clock of the device. Set the clock, for example with the [NTP client](../../system-information-and-utilities/ntp/), before you rely on them.
 
-For all properties and commands, see [`/certificate`](../cli-reference/certificate/), [`/certificate/settings`](../cli-reference/certificate/settings), [`/certificate/crl`](../cli-reference/certificate/crl/), [`/certificate/builtin`](../cli-reference/certificate/builtin) and [`/certificate/scep-server`](../cli-reference/certificate/scep-server/) in the CLI reference.
+For all properties and commands, see [`/certificate`](../../cli-reference/certificate/), [`/certificate/settings`](../../cli-reference/certificate/settings/), [`/certificate/crl`](../../cli-reference/certificate/crl/), [`/certificate/builtin`](../../cli-reference/certificate/builtin/) and [`/certificate/scep-server`](../../cli-reference/certificate/scep-server/) in the CLI reference.

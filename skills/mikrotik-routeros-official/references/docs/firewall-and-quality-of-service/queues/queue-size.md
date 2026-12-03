@@ -6,11 +6,11 @@
 
 The maximum permissible queue size could be specified as a maximum memory limit, but a lot of algorithms simplify it to a maximum number of packets, so the actual memory used varies depending on the size of the packets.
 
-The queue size is a property of the [queue type](./queue-types). The `pfifo`, `mq-pfifo` and `red` kinds count packets (`pfifo-limit`, `mq-pfifo-limit`, `red-limit`). The `bfifo` and `pcq` kinds count bytes (`bfifo-limit`, `pcq-limit`). The smallest value is 1 for `pfifo-limit` and `pcq-limit`, and 1000 for `bfifo-limit`.
+The queue size is a property of the [queue type](../queue-types/). The `pfifo`, `mq-pfifo` and `red` kinds count packets (`pfifo-limit`, `mq-pfifo-limit`, `red-limit`). The `bfifo` and `pcq` kinds count bytes (`bfifo-limit`, `pcq-limit`). The smallest value is 1 for `pfifo-limit` and `pcq-limit`, and 1000 for `bfifo-limit`.
 
 The rest of this page shows the effect of the queue size with a queue that counts packets.
 
-CAKE is different: it controls its memory use with [`cake-memlimit`](./queue-types/cake#memory-limit) on the CAKE queue type, not with the packet-count queue size settings described on this page.
+CAKE is different: it controls its memory use with [`cake-memlimit`](../queue-types/cake/#memory-limit) on the CAKE queue type, not with the packet-count queue size settings described on this page.
 
 ## Example
 

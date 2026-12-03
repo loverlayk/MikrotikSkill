@@ -4,7 +4,7 @@
 
 # User
 
-The router user facility in `/user` manages the accounts that access the router with management tools: WinBox, WebFig, the console over SSH or Telnet, the API and the REST API. RouterOS authenticates users against the local user database or a RADIUS server. Each user belongs to exactly one user group, and the group's policies define what the user can do on the router. For hardening recommendations (per-administrator accounts, key login, service restrictions), see [Securing your router](../getting-started/securing-your-router).
+The router user facility in `/user` manages the accounts that access the router with management tools: WinBox, WebFig, the console over SSH or Telnet, the API and the REST API. RouterOS authenticates users against the local user database or a RADIUS server. Each user belongs to exactly one user group, and the group's policies define what the user can do on the router. For hardening recommendations (per-administrator accounts, key login, service restrictions), see [Securing your router](../../getting-started/securing-your-router/).
 
 ## Create a user
 
@@ -32,7 +32,7 @@ Set `address` to an IP prefix to allow the user to log in only from matching sou
 
 User names accept letters, digits and the characters `_` `.` `#` `-` `@`, must end with a letter or a digit, and cannot start with `.` or `-`.
 
-For all user properties, see [`/user`](../cli-reference/user/) in the CLI reference.
+For all user properties, see [`/user`](../../cli-reference/user/) in the CLI reference.
 
 ## Change a password
 
@@ -66,11 +66,11 @@ Columns: NAME, GROUP, ADDRESS, INACTIVITY-POLICY
 
 At the next interactive login the router asks the user for a new password; a new password set by an administrator also clears the `E` flag.
 
-Require stronger passwords with the complexity settings in [`/user/settings`](../cli-reference/user/settings): `minimum-password-length` and `minimum-categories` (how many of the groups digits, lowercase letters, uppercase letters and symbols the password must contain).
+Require stronger passwords with the complexity settings in [`/user/settings`](../../cli-reference/user/settings/): `minimum-password-length` and `minimum-categories` (how many of the groups digits, lowercase letters, uppercase letters and symbols the password must contain).
 
 ## User groups
 
-Groups assign access rights to users. The full list of policies and what each one grants is in [`/user/group`](../cli-reference/user/group).
+Groups assign access rights to users. The full list of policies and what each one grants is in [`/user/group`](../../cli-reference/user/group/).
 
 RouterOS has three default groups which cannot be deleted:
 
@@ -118,7 +118,7 @@ Set `inactivity-timeout` (range 1 minute to 24 hours) and `inactivity-policy` on
 The `/user/ssh-keys` menu stores public SSH keys assigned to users, and `/user/ssh-keys/private` stores the private keys that identify the router itself when it connects to other devices with SSH, for example with `/system/ssh` or `/tool/fetch`.
 
 :::warning
-When a user has an SSH key assigned, SSH no longer accepts password authentication for that user. See the [SSH](../management-tools/ssh) page for the supported configurations.
+When a user has an SSH key assigned, SSH no longer accepts password authentication for that user. See the [SSH](../../management-tools/ssh/) page for the supported configurations.
 :::
 
 Upload the key file to the router and import it for a user:
@@ -134,15 +134,17 @@ Columns: USER, KEY-TYPE, BITS, INFO
 1  john  ed25519    256  john laptop
 ```
 
-Public key import accepts OpenSSH one-line, PKCS#1 PEM (`BEGIN RSA PUBLIC KEY`) and PKCS#8/SPKI PEM (`BEGIN PUBLIC KEY`) files. You can also paste an OpenSSH-format key directly with `/user/ssh-keys/add key="ssh-ed25519 AAAA..." user=john`; a comment at the end of the key string becomes the key's `info`.
+Public key import accepts OpenSSH one-line, PKCS#1 PEM (`BEGIN RSA PUBLIC KEY`) and PKCS#8/SPKI PEM (`BEGIN PUBLIC KEY`) files. RSA, Ed25519 and the ECDSA curves P-256, P-384 and P-521 are supported. You can also paste an OpenSSH-format key directly with `/user/ssh-keys/add key="ssh-ed25519 AAAA..." user=john`; a comment at the end of the key string becomes the key's `info`.
 
-Private key import accepts PKCS#1 PEM (`BEGIN RSA PRIVATE KEY`) and PKCS#8 files, plain (`BEGIN PRIVATE KEY`) and encrypted (`BEGIN ENCRYPTED PRIVATE KEY`, requires the `passphrase` argument):
+For ECDSA keys, `KEY-TYPE` shows the curve name (`secp256r1`, `secp384r1` or `secp521r1`) and `BITS` stays empty.
+
+Private key import accepts PKCS#1 PEM (`BEGIN RSA PRIVATE KEY`) and PKCS#8 files, plain (`BEGIN PRIVATE KEY`) and encrypted (`BEGIN ENCRYPTED PRIVATE KEY`, requires the `passphrase` argument). PKCS#8 files may hold RSA, Ed25519 or an ECDSA key on the P-256, P-384 or P-521 curve:
 
 ```ros
 /user/ssh-keys/private/import private-key-file=routerkey.pem user=john passphrase=keypass
 ```
 
-OpenSSH-format private keys (`BEGIN OPENSSH PRIVATE KEY`) are not accepted. For all properties, see [`/user/ssh-keys`](../cli-reference/user/ssh-keys/) and [`/user/ssh-keys/private`](../cli-reference/user/ssh-keys/private/) in the CLI reference.
+OpenSSH-format private keys (`BEGIN OPENSSH PRIVATE KEY`) are not accepted. For all properties, see [`/user/ssh-keys`](../../cli-reference/user/ssh-keys/) and [`/user/ssh-keys/private`](../../cli-reference/user/ssh-keys/private/) in the CLI reference.
 
 :::info
 RSA keys with a weak public exponent (7 or lower) continue to work, but are flagged with the comment `key uses insecure RSA public exponent!` in the print output of `/user/ssh-keys` and `/user/ssh-keys/private`. Replace such a key pair with a stronger one.
@@ -150,7 +152,7 @@ RSA keys with a weak public exponent (7 or lower) continue to work, but are flag
 
 ## RADIUS authentication
 
-Router user remote AAA authenticates management logins against a RADIUS server and sends it accounting records. Configure the RADIUS client first: add a [`/radius`](../cli-reference/radius/) entry with `service=login`, then enable [`/user/aaa`](../cli-reference/user/aaa). For the RADIUS server, any RouterOS with the [User Manager](user-manager) package works:
+Router user remote AAA authenticates management logins against a RADIUS server and sends it accounting records. Configure the RADIUS client first: add a [`/radius`](../../cli-reference/radius/) entry with `service=login`, then enable [`/user/aaa`](../../cli-reference/user/aaa/). For the RADIUS server, any RouterOS with the [User Manager](../user-manager/) package works:
 
 ```ros
 # on the RADIUS server
@@ -187,7 +189,7 @@ Close a session with `/user/active/remove`:
 /user/active/remove [find name=john-remote]
 ```
 
-For the session properties, including the `M` (by-romon) flag and the full `via` list, see [`/user/active`](../cli-reference/user/active).
+For the session properties, including the `M` (by-romon) flag and the full `via` list, see [`/user/active`](../../cli-reference/user/active/).
 
 ## Technical details
 
@@ -203,7 +205,7 @@ For the session properties, including the `M` (by-romon) flag and the full `via`
 
 ## Read more
 
-- [`/user`](../cli-reference/user/), [`/user/settings`](../cli-reference/user/settings), [`/user/group`](../cli-reference/user/group), [`/user/active`](../cli-reference/user/active), [`/user/aaa`](../cli-reference/user/aaa), [`/user/ssh-keys`](../cli-reference/user/ssh-keys/) in the CLI reference
-- [RADIUS client](radius)
-- [User Manager](user-manager)
-- [SSH](../management-tools/ssh)
+- [`/user`](../../cli-reference/user/), [`/user/settings`](../../cli-reference/user/settings/), [`/user/group`](../../cli-reference/user/group/), [`/user/active`](../../cli-reference/user/active/), [`/user/aaa`](../../cli-reference/user/aaa/), [`/user/ssh-keys`](../../cli-reference/user/ssh-keys/) in the CLI reference
+- [RADIUS client](../radius/)
+- [User Manager](../user-manager/)
+- [SSH](../../management-tools/ssh/)

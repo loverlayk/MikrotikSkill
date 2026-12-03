@@ -48,7 +48,7 @@ The examples on this page use four units on a CRS504 or CRS804. The table lists 
 - **Network capacity:** a 200 Gbit/s link gives twice the capacity for model loading, storage traffic and long prompts. How much faster a task finishes depends on the workload. NVIDIA's switched DGX Spark setup specifies 200 Gbit/s per unit.
 - **Other devices:** count a port for a storage server or a link to another switch. Four units use all four QSFP ports of a CRS504.
 - **Cables:** one QSFP cable from each unit to the switch, at the speed of the switch port (see [Cables and links](#cables-and-links)). The breakout options in the table split one 400 Gbit/s switch port into two 200 Gbit/s connections, one per unit. Also allow for each unit's separate Ethernet connection to the office network and access to the switch's management port.
-- **Shared traffic:** both the CRS504 and CRS804 support Priority-based Flow Control (PFC), which protects model traffic on a network shared with bulk transfers. A 100 Gbit/s network for the cluster alone needs no flow control, as in the CRS504 example. The CRS804 example uses PFC. The CRS812 has the same switch chip as the CRS804 (98DX7335). See [QoS device support](../quality-of-service#qos-device-support) for support across switch models.
+- **Shared traffic:** both the CRS504 and CRS804 support Priority-based Flow Control (PFC), which protects model traffic on a network shared with bulk transfers. A 100 Gbit/s network for the cluster alone needs no flow control, as in the CRS504 example. The CRS804 example uses PFC. The CRS812 has the same switch chip as the CRS804 (98DX7335). See [QoS device support](../../quality-of-service/#qos-device-support) for support across switch models.
 
 ## What performance to expect
 
@@ -133,7 +133,7 @@ A team runs a coding assistant on four DGX Spark units, with one 100 Gbit/s cabl
 
 ### Configure the switch
 
-Add the four ports that connect to the units to one bridge. Hardware offloading forwards their traffic at line rate. Keep all ports of the cluster in this one bridge: on this switch, only one bridge is hardware offloaded (see [Bridges on a single switch chip](./layer2-misconfiguration#bridges-on-a-single-switch-chip)). If the switch already has a bridge with these ports, skip this step.
+Add the four ports that connect to the units to one bridge. Hardware offloading forwards their traffic at line rate. Keep all ports of the cluster in this one bridge: on this switch, only one bridge is hardware offloaded (see [Bridges on a single switch chip](../layer2-misconfiguration/#bridges-on-a-single-switch-chip)). If the switch already has a bridge with these ports, skip this step.
 
 ```routeros
 /interface/bridge/add name=bridge1
@@ -151,6 +151,8 @@ Set the L2MTU for jumbo frames, and turn on Reed-Solomon forward error correctio
 set [find name~"qsfp28-"] l2mtu=9500
 set [find name~"qsfp28-.-1"] fec-mode=fec91
 ```
+
+The bridge forwards the units' frames in hardware, and `l2mtu` sets the largest frame that a port accepts. The ports keep the default `mtu` of 1500, which applies only to packets that the switch routes or sends itself.
 
 With the default `fec-mode=auto`, a 100 Gbit/s port runs without forward error correction. The units connect that way too, but the link then corrupts some packets, so set `fec91` on the switch; the units follow it by themselves. At 200 Gbit/s, as on the CRS804, the switch and the units agree on RS-FEC by themselves.
 
@@ -194,7 +196,7 @@ The same team also copies model files between the units and runs a second job on
 
 PFC works in both directions. The switch pauses the units that send to a busy port, and a receiving unit pauses the switch: each of its two network interfaces takes about 100 Gbit/s, so it cannot always take a 200 Gbit/s burst on one interface. Without PFC, for example with ECN alone, the receiving unit drops packets in its network adapter. Use ECN together with PFC, not instead of it.
 
-Other devices on the fabric bridge, such as a router or a storage server, send their traffic in the default class. A few Gbit/s of such traffic has little effect on text generation. If these devices send multicast, enable IGMP snooping, so that the bridge does not flood it to every unit and to the switch CPU (see [Bridge IGMP/MLD snooping](./bridge-igmp-mld-snooping)).
+Other devices on the fabric bridge, such as a router or a storage server, send their traffic in the default class. A few Gbit/s of such traffic has little effect on text generation. If these devices send multicast, enable IGMP snooping, so that the bridge does not flood it to every unit and to the switch CPU (see [Bridge IGMP/MLD snooping](../bridge-igmp-mld-snooping/)).
 
 ### Configure the switch
 
@@ -211,7 +213,7 @@ add bridge=bridge1 interface=qsfp56-dd-4-1
 set [find name~"qsfp56-dd-"] l2mtu=9500
 ```
 
-Map RoCEv2 traffic (DSCP 26) to traffic class 3 and congestion notification packets (DSCP 48) to traffic class 6. Create a PFC profile for traffic class 3 with a pause threshold of 10% and a resume threshold of 5%, and apply it to the four ports. The ports trust the DSCP value of the packets (`trust-l3=keep`). Turn on ECN marking for traffic class 3, with the high WRED threshold.
+Map RoCEv2 traffic (DSCP 26) to traffic class 3 and congestion notification packets (DSCP 48) to traffic class 6. Create a PFC profile for traffic class 3 with a pause threshold of 10% and a resume threshold of 5%, and apply it to the four ports. The ports trust the DSCP value of the packets (`trust-l3=keep`). Turn on ECN marking for traffic class 3, and set `wred-threshold=high` so that the switch marks as early as the configuration allows. The switch marks packets with its WRED mechanism, where WRED would drop them, so the WRED threshold applies to ECN marking too. No queue here drops packets with WRED. With the 10% pause threshold of this example, the CRS804 marks at the same level for every `wred-threshold` value. Where the values map to different fill levels, `high` marks the earliest.
 
 ```routeros
 /interface/ethernet/switch/qos/profile
@@ -229,6 +231,8 @@ set wred-threshold=high
 ```
 
 When the queue of traffic class 3 grows, the switch marks its packets with ECN. The receiving unit answers with congestion notification packets, and the senders slow down before their data reaches the pause threshold. PFC pauses a unit that sends to a busy port only when a burst comes faster: at 10% of the free lossless buffer, and it lets the unit send again 5% below that. The other units keep sending. PFC receive also needs the egress rate of queue 3, which the switch sets on these ports by itself. See [PFC thresholds and ECN](#pfc-thresholds-and-ecn) for other values.
+
+The queue schedule stays at its default, which sends traffic class 3 before the default class and gives traffic class 6 strict priority (see [Traffic classes](#traffic-classes)).
 
 ### Configure the units
 
@@ -924,11 +928,13 @@ The following examples use the same tests as the walkthrough's results, on the C
 
 The IP traffic class is the whole IP header byte: DSCP 26 shifted by two bits (104) plus the ECN-capable bits (2).
 
+The default queue schedule of the switch sends traffic class 3, in the high-priority group, before the default class 1, in the low-priority group, and traffic class 6 with strict priority. The CRS804 example keeps this schedule, so inference traffic goes first when other traffic shares a port. On a network where other traffic must keep a share of the bandwidth under RDMA load, ETS can split it instead, as in the RoCE example of [Quality of Service](../../quality-of-service/#rdma-over-converged-ethernet-roce).
+
 ### PFC thresholds and ECN
 
 A pause threshold is set in bytes, for example `pause-threshold=128KiB`, or as a share of the free lossless buffer, as in the CRS804 example. With the default, `auto`, RouterOS chooses thresholds that work in most configurations; the thresholds and ECN of the CRS804 example are tuned for the traffic of these units. On the CRS804, the switch rounds the value to one of a few steps, so close values behave the same. The resume threshold is the distance below the pause threshold at which a paused unit can send again.
 
-Every threshold keeps the class lossless. The switch pauses only the units that send to a busy port, unless its whole lossless buffer reaches a global limit: then it pauses every unit (see [PFC](../quality-of-service#priority-based-flow-control-pfc)). On the CRS504, keep the pause threshold at 25% or less: it has no dynamic buffers, and at 50% two units sending to a third can make it pause all four. The CRS804 reaches its global limit only at a much higher fill level. Without ECN, the switch holds the paused units' data up to the threshold, and inference traffic that shares the class with a bulk transfer waits behind it. With ECN, the senders slow down before they reach the threshold, the queues stay short, and the threshold matters much less. ECN does not replace PFC: without PFC, packets are lost under congestion.
+Every threshold keeps the class lossless. The switch pauses only the units that send to a busy port, unless its whole lossless buffer reaches a global limit: then it pauses every unit (see [PFC](../../quality-of-service/#priority-based-flow-control-pfc)). On the CRS504, keep the pause threshold at 25% or less: it has no dynamic buffers, and at 50% two units sending to a third can make it pause all four. The CRS804 reaches its global limit only at a much higher fill level. Without ECN, the switch holds the paused units' data up to the threshold, and inference traffic that shares the class with a bulk transfer waits behind it. With ECN, the senders slow down before they reach the threshold, the queues stay short, and the threshold matters much less. ECN does not replace PFC: without PFC, packets are lost under congestion.
 
 The size of the lossless buffer (`lossless-buffers` in `/interface/ethernet/switch/qos/settings`) and cut-through forwarding can stay at their defaults.
 
@@ -945,7 +951,7 @@ This example uses a 27-billion-parameter model on four units connected to a CRS8
 | Marked (traffic class 3) | PFC 25% / 12%, no ECN | 87% | 85% | None |
 | Marked (traffic class 3) | PFC 128 KiB / 64 KiB, no ECN | 89% | 87% | None |
 | Marked (traffic class 3) | ECN, no PFC | 92% | 87% | Yes, recovered by the senders |
-| Unmarked (default class) | PFC | 92% | 65% | Yes, recovered by the senders |
+| Unmarked (default class) | PFC | 90% | 69% | Yes, recovered by the senders |
 
 - With PFC and ECN as in the CRS804 example, marked bulk traffic loses nothing and costs text generation the least: the senders slow down before the switch pauses them, so the inference traffic does not wait behind bulk data. The default thresholds work about as well; a low fixed threshold such as 128 KiB costs eight users more.
 - With PFC alone, the switch pauses the senders, and their inference traffic waits behind their own bulk traffic. Text generation then keeps 85–90% of its speed, whatever the threshold.
@@ -977,8 +983,8 @@ With `lldp-dcbx=yes`, the default, the switch announces its PFC, ETS and RoCEv2 
 
 ## Read more
 
-- [Quality of Service](../quality-of-service)
-- [Bridges on a single switch chip](./layer2-misconfiguration#bridges-on-a-single-switch-chip)
-- [MTU in RouterOS](../../hardware/mtu-in-routeros)
+- [Quality of Service](../../quality-of-service/)
+- [Bridges on a single switch chip](../layer2-misconfiguration/#bridges-on-a-single-switch-chip)
+- [MTU in RouterOS](../../../hardware/mtu-in-routeros/)
 
-For all properties, see the CLI reference for [`/interface/ethernet/switch/qos/priority-flow-control`](../../cli-reference/interface/ethernet/switch/qos/priority-flow-control), [`/interface/ethernet/switch/qos/port`](../../cli-reference/interface/ethernet/switch/qos/port/) and [`/interface/ethernet/switch/qos/profile`](../../cli-reference/interface/ethernet/switch/qos/profile).
+For all properties, see the CLI reference for [`/interface/ethernet/switch/qos/priority-flow-control`](../../../cli-reference/interface/ethernet/switch/qos/priority-flow-control/), [`/interface/ethernet/switch/qos/port`](../../../cli-reference/interface/ethernet/switch/qos/port/) and [`/interface/ethernet/switch/qos/profile`](../../../cli-reference/interface/ethernet/switch/qos/profile/).

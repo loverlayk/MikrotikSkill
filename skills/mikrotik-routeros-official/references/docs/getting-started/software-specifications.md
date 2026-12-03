@@ -25,23 +25,23 @@ RouterOS 7 with default configuration requires at least 32 MB of RAM, but for mo
 
 ## Installation
 
-- [Netinstall](../installation-and-upgrade/netinstall): Full network-based installation from PXE- or EtherBoot-enabled network card.
-- [CHR](../installation-and-upgrade/install/chr-installation): RouterOS version intended for running as a virtual machine.
+- [Netinstall](../installation-and-upgrade/netinstall/): Full network-based installation from PXE- or EtherBoot-enabled network card.
+- [CHR](../installation-and-upgrade/install/chr-installation/): RouterOS version intended for running as a virtual machine.
 - CD-based installation.
 
 ## Configuration
 
 - MAC-based access for initial configuration.
-- [WinBox](../../management-tools/winbox) – standalone Windows GUI configuration tool.
-- [WebFig](../../management-tools/webfig) - advanced web-based configuration interface.
-- MikroTik - [Android and iOS-based configuration tool](../../management-tools/mikrotik-mobile-app).
+- [WinBox](../../management-tools/winbox/) – standalone Windows GUI configuration tool.
+- [WebFig](../../management-tools/webfig/) - advanced web-based configuration interface.
+- MikroTik - [Android and iOS-based configuration tool](../../management-tools/mikrotik-mobile-app/).
 - Powerful command-line configuration interface with integrated scripting capabilities, accessible by using local terminal, serial console, telnet and ssh.
 - API - the way to create your own configuration and monitoring applications.
 
 ## Backup/Restore
 
-- Binary configuration [backup](../../getting-started/configuration-management/backup) saving and loading.
-- [Configuration export and import](../../getting-started/configuration-management#export-the-configuration) in human-readable text format.
+- Binary configuration [backup](../configuration-management/backup/) saving and loading.
+- [Configuration export and import](../configuration-management/#export-the-configuration) in human-readable text format.
 
 ## Firewall
 

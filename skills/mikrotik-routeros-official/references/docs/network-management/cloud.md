@@ -12,11 +12,11 @@ MikroTik runs free cloud services for RouterOS devices. They give the router a D
 | :-- | :-- | :-- | :-- |
 | DDNS | `/ip/cloud` | No | Get a DNS name that follows the router's public IP address. |
 | Time update | `/ip/cloud`, `/system/clock` | Yes | Set the clock and time zone when the router starts. |
-| [Cloud backup](./cloud-backup) | `/system/backup/cloud` | No | Store an encrypted backup on the MikroTik servers. |
-| [Back To Home](./back-to-home) | `/ip/cloud` | No | Reach your home network over a WireGuard VPN from a phone or computer. |
-| [File Share](./file-share) | `/ip/cloud/back-to-home-file` | No | Share files from the router's storage through an HTTPS link. |
+| [Cloud backup](cloud-backup/) | `/system/backup/cloud` | No | Store an encrypted backup on the MikroTik servers. |
+| [Back To Home](back-to-home/) | `/ip/cloud` | No | Reach your home network over a WireGuard VPN from a phone or computer. |
+| [File Share](file-share/) | `/ip/cloud/back-to-home-file` | No | Share files from the router's storage through an HTTPS link. |
 
-[Communication with MikroTik Cloud Services](./communication-mikrotik-cloud-servers) lists every connection RouterOS makes to MikroTik servers and how to turn each one off.
+[Communication with MikroTik Cloud Services](communication-mikrotik-cloud-servers/) lists every connection RouterOS makes to MikroTik servers and how to turn each one off.
 
 :::info
 Cloud services work on MikroTik devices and on Cloud Hosted Router (CHR) with a paid perpetual license. They are not available in RouterOS for x86.
@@ -46,7 +46,7 @@ The name stays the same for the device, and the router keeps it up to date by it
 /ip/cloud/force-update
 ```
 
-The name only makes the router easier to find. It does not open any access: the default firewall drops connections to the router from the internet. To reach the router remotely, use [Back To Home](./back-to-home), or [open remote access through a VPN](../../getting-started/securing-your-router#remote-access-from-the-internet-advanced). You can also get a [Let's Encrypt certificate](../../authentication-authorization-accounting/certificates#lets-encrypt-certificate) for the name.
+The name only makes the router easier to find. It does not open any access: the default firewall drops connections to the router from the internet. To reach the router remotely, use [Back To Home](back-to-home/), or [open remote access through a VPN](../../getting-started/securing-your-router/#remote-access-from-the-internet-advanced). You can also get a [Let's Encrypt certificate](../../authentication-authorization-accounting/certificates/#lets-encrypt-certificate) for the name.
 
 To make the name resolve to the router's own address instead of the public one, for example to reach the router by name inside your network:
 
@@ -64,7 +64,7 @@ The router then asks the cloud server to delete the name. With `auto`, DDNS stay
 
 ## Time update
 
-When the router starts, it sets its clock and time zone from the cloud server, unless the [NTP client](../../system-information-and-utilities/ntp) is enabled. This does not need DDNS. The cloud time is approximate: for an accurate clock, use the NTP client.
+When the router starts, it sets its clock and time zone from the cloud server, unless the [NTP client](../../system-information-and-utilities/ntp/) is enabled. This does not need DDNS. The cloud time is approximate: for an accurate clock, use the NTP client.
 
 To stop the router from asking the cloud for the time and time zone:
 
@@ -102,4 +102,4 @@ When the router cannot be reached from the internet directly, Back To Home and F
 
 - For `time-zone-autodetect`, the cloud server looks up the location of the router's public IP address, and the router applies that time zone, including daylight saving time.
 
-For all properties, see [`/ip/cloud`](../../cli-reference/ip/cloud/) and [`/ip/cloud/advanced`](../../cli-reference/ip/cloud/advanced) in the CLI reference.
+For all properties, see [`/ip/cloud`](../../cli-reference/ip/cloud/) and [`/ip/cloud/advanced`](../../cli-reference/ip/cloud/advanced/) in the CLI reference.

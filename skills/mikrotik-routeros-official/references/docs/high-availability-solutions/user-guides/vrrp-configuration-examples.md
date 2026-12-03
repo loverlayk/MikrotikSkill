@@ -9,7 +9,7 @@ These examples configure a redundant gateway with two RouterOS routers, R1 and R
 LAN. The routers share the VRID, the virtual address and the advertisement interval, and both run the
 same RouterOS version.
 
-See [VRRP](../vrrp) for the protocol, the virtual MAC address, master election and preemption.
+See [VRRP](../../vrrp/) for the protocol, the virtual MAC address, master election and preemption.
 
 ## Basic setup
 

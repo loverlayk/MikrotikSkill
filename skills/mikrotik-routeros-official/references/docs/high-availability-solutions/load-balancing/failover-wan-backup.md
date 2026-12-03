@@ -42,7 +42,7 @@ add distance=1 gateway=10.111.0.1 check-gateway=ping
 add distance=2 gateway=10.112.0.1 check-gateway=ping
 ```
 
-With `check-gateway=ping`, the router pings the gateway of the route. When the gateway does not answer, the route becomes inactive, and the route with the next distance takes over. When the gateway answers again, the first route becomes active again. [Routing decision](../../user-guides/routing-and-networking-protocols/routing-decision) describes the timing of the check.
+With `check-gateway=ping`, the router pings the gateway of the route. When the gateway does not answer, the route becomes inactive, and the route with the next distance takes over. When the gateway answers again, the first route becomes active again. [Routing decision](../../../user-guides/routing-and-networking-protocols/routing-decision/) describes the timing of the check.
 
 In `/ip/route/print`, the route of ISP1 has the flag `A` (active). After the gateway of ISP1 stops answering, this route gets the flag `I` (inactive) and the route of ISP2 becomes active. The router pings the gateway every 10 seconds and needs three failed checks in a row, so this takes about 20 seconds with the default timing.
 
@@ -64,7 +64,7 @@ add distance=2 gateway=8.8.4.4 target-scope=11 check-gateway=ping
 
 These are recursive routes: the gateway of a default route is not directly connected, and the router finds the way to it through another route. `scope` and `target-scope` decide which routes may be used for this: a route resolves its gateway through routes whose `scope` is not greater than its `target-scope`. The host routes have `scope=10`, and the default routes have `target-scope=11`.
 
-The `scope=10` counts. A static route has the default scope of 30, and a host route that kept the default could not resolve the gateway of the route with `target-scope=11`: the default route would then have no valid next hop and stays inactive. [Routing decision](../../user-guides/routing-and-networking-protocols/routing-decision) lists the default `scope` and `target-scope` of connected, IGP, static and BGP routes.
+The `scope=10` counts. A static route has the default scope of 30, and a host route that kept the default could not resolve the gateway of the route with `target-scope=11`: the default route would then have no valid next hop and stays inactive. [Routing decision](../../../user-guides/routing-and-networking-protocols/routing-decision/) lists the default `scope` and `target-scope` of connected, IGP, static and BGP routes.
 
 The detail output shows the real next hop of each default route in `immediate-gw`:
 
@@ -112,11 +112,11 @@ The two routes with the distance 1 are one ECMP route (flag `+`) while both host
 
 A connection that is open when the route changes can break. The devices open it again. New connections use the link of the active route.
 
-To use both links at the same time, see [Per connection classifier](per-connection-classifier).
+To use both links at the same time, see [Per connection classifier](../per-connection-classifier/).
 
 ## Read more
 
-- [`/ip/route`](../../cli-reference/ip/route)
-- [Routing decision](../../user-guides/routing-and-networking-protocols/routing-decision)
-- [Load Balancing](./)
-- [Per connection classifier](per-connection-classifier)
+- [`/ip/route`](../../../cli-reference/ip/route/)
+- [Routing decision](../../../user-guides/routing-and-networking-protocols/routing-decision/)
+- [Load Balancing](../)
+- [Per connection classifier](../per-connection-classifier/)

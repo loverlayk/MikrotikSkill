@@ -8,7 +8,7 @@
 **Package:** wireless-rep
 **Type:** Settings Directory
 
-Settings of the CAPsMAN of the `wireless` package. See [How CAPsMAN works](../../../wireless/abgn/capsman/ap-controller-capsman).
+Settings of the CAPsMAN of the `wireless` package. See [How CAPsMAN works](../../../wireless/abgn/capsman/ap-controller-capsman/).
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="enabled" typ="bool">Whether CAPsMAN runs on this router. Default: no.</ArgTableRow>

@@ -12,11 +12,11 @@ RouterOS implements DHCP for IPv4 according to RFC 2131 and DHCPv6 according to 
 
 | Component | Menu | Use it to |
 | :-- | :-- | :-- |
-| [DHCP client](./client) | `/ip/dhcp-client` | Get an IPv4 address and network settings for an interface, for example from an ISP. |
-| [DHCP server](./server) | `/ip/dhcp-server` | Assign IPv4 addresses and network settings to hosts on a local network. |
-| [DHCP relay](./relay) | `/ip/dhcp-relay`, `/ipv6/dhcp-relay` | Forward client requests to a DHCP or DHCPv6 server in another network. |
-| [DHCPv6 client](./dhcpv6-client) | `/ipv6/dhcp-client` | Get IPv6 addresses or a delegated IPv6 prefix, for example from an ISP. |
-| [DHCPv6 server](./dhcpv6-server) | `/ipv6/dhcp-server` | Delegate IPv6 prefixes or assign IPv6 addresses to clients. |
+| [DHCP client](client/) | `/ip/dhcp-client` | Get an IPv4 address and network settings for an interface, for example from an ISP. |
+| [DHCP server](server/) | `/ip/dhcp-server` | Assign IPv4 addresses and network settings to hosts on a local network. |
+| [DHCP relay](relay/) | `/ip/dhcp-relay`, `/ipv6/dhcp-relay` | Forward client requests to a DHCP or DHCPv6 server in another network. |
+| [DHCPv6 client](dhcpv6-client/) | `/ipv6/dhcp-client` | Get IPv6 addresses or a delegated IPv6 prefix, for example from an ISP. |
+| [DHCPv6 server](dhcpv6-server/) | `/ipv6/dhcp-server` | Delegate IPv6 prefixes or assign IPv6 addresses to clients. |
 
 ## How a client gets an address
 
@@ -87,7 +87,7 @@ Apart from the IP address itself, all settings are carried in options, each iden
 
 A client lists the options it wants in the parameter request list (option 55), and the server replies with values for those options. When the server sends classless static routes (option 121), the client ignores the router option (option 3), so the default route must also be included in option 121 (RFC 3442). The RouterOS DHCP client follows this rule by default; with `add-default-route=special-classless` it installs both the classless routes and the default route from option 3.
 
-The RouterOS DHCP server sends the settings of the matching network (`/ip/dhcp-server/network`), and you can define additional custom options, see [DHCP options](./server#dhcp-options).
+The RouterOS DHCP server sends the settings of the matching network (`/ip/dhcp-server/network`), and you can define additional custom options, see [DHCP options](server/#dhcp-options).
 
 ## DHCP relay
 
@@ -95,7 +95,7 @@ DHCP broadcasts do not cross routers, so a DHCP server only hears clients on the
 
 The relay writes its own address on the client's network into the gateway address field (`giaddr`) of each forwarded message, and the server sends its reply back to that address. A relay can also add the relay agent information option (option 82, RFC 3046) to tell the server which port or circuit the request came from.
 
-In RouterOS, the relay writes its `local-address`, or an address of its interface when `local-address` is not set, into `giaddr`. A DHCP server answers relayed requests when its `relay` property matches that address, or is set to `255.255.255.255` to accept any relay, and assigns addresses from its own address pool. For a complete example, see [DHCP relay](./relay).
+In RouterOS, the relay writes its `local-address`, or an address of its interface when `local-address` is not set, into `giaddr`. A DHCP server answers relayed requests when its `relay` property matches that address, or is set to `255.255.255.255` to accept any relay, and assigns addresses from its own address pool. For a complete example, see [DHCP relay](relay/).
 
 ## DHCPv6
 
@@ -107,4 +107,4 @@ DHCPv6 (RFC 8415) serves the same purpose for IPv6, but works differently in sev
 - A client can request addresses (IA_NA) and delegated prefixes (IA_PD). With prefix delegation, a router receives a whole prefix, for example a /56 or /60 from an ISP, and uses it to number its own networks.
 - DHCPv6 does not provide a default gateway. Hosts learn their default router from router advertisements (RFC 4861). The managed (M) and other configuration (O) flags in the router advertisements tell hosts whether to use DHCPv6 for addresses or only for other settings. In RouterOS, these flags are the `managed-address-configuration` and `other-configuration` properties of [`/ipv6/nd`](../../cli-reference/ipv6/nd/). The RouterOS DHCPv6 client can optionally add a default route towards the server with `add-default-route`.
 
-For address autoconfiguration without DHCPv6, see [IPv6 Neighbor Discovery](../../getting-started/networking-fundamentals/ipv6-neighbor-discovery). For prefix delegation over PPPoE, see [IPv6 PD over PPP](../../virtual-private-networks/pppoe/ipv6-pd-over-ppp).
+For address autoconfiguration without DHCPv6, see [IPv6 Neighbor Discovery](../../getting-started/networking-fundamentals/ipv6-neighbor-discovery/). For prefix delegation over PPPoE, see [IPv6 PD over PPP](../../virtual-private-networks/pppoe/ipv6-pd-over-ppp/).

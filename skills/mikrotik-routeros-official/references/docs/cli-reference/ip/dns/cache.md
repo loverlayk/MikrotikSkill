@@ -7,10 +7,10 @@
 ## ip/dns/cache 
 **Type:** Directory
 
-Answers the router can give from its cache: upstream answers and the static entries. For a complete list, including the PTR records made for static entries, see [`all`](all). For an overview, see [DNS](../../../../network-management/dns).
+Answers the router can give from its cache: upstream answers and the static entries. For a complete list, including the PTR records made for static entries, see [`all`](all/). For an overview, see [DNS](../../../../network-management/dns/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
-<ArgTableRow arg="S" typ="static">The record comes from a static entry in [`/ip/dns/static`](../static). Static records show a TTL of 0s here.</ArgTableRow>
+<ArgTableRow arg="S" typ="static">The record comes from a static entry in [`/ip/dns/static`](../static/). Static records show a TTL of 0s here.</ArgTableRow>
 </ArgTable>
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">

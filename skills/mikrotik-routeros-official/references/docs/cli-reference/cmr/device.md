@@ -8,7 +8,7 @@
 **Package:** cmr
 **Type:** Directory
 
-Devices managed by this CMR server. A device appears in the list as soon as it connects to the server, with the **P** flag until the pairing is approved. The server itself is shown as the device with the **L** flag. Use the commands in this menu to operate on the fleet, for example `run-script`, `upgrade`, `reboot`, or `pair`. See [CMR](../../../management-tools/cmr) for how devices connect and pair.
+Devices managed by this CMR server. A device appears in the list as soon as it connects to the server, with the **P** flag until the pairing is approved. The server itself is shown as the device with the **L** flag. Use the commands in this menu to operate on the fleet, for example `run-script`, `upgrade`, `reboot`, or `pair`. See [CMR](../../../management-tools/cmr/) for how devices connect and pair.
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="P" typ="pending">Pairing pending.</ArgTableRow>
@@ -48,7 +48,7 @@ Devices managed by this CMR server. A device appears in the list as soon as it c
 <ArgTableRow arg="packages" typ="multi { array-id, label: string
  }" unset="1">Installed packages.</ArgTableRow>
 <ArgTableRow arg="state" typ="string">Device state.</ArgTableRow>
-<ArgTableRow arg="upgrade-rule" typ="enum">Upgrade rule covering this device. The first rule in the [`/cmr/upgrade`](../upgrade) rule list that covers the device claims it, so a `labels=all` rule placed at the top covers every device.</ArgTableRow>
+<ArgTableRow arg="upgrade-rule" typ="enum">Upgrade rule covering this device. The first rule in the [`/cmr/upgrade`](../upgrade/) rule list that covers the device claims it, so a `labels=all` rule placed at the top covers every device.</ArgTableRow>
 <ArgTableRow arg="channel" typ="alt">Current upgrade channel/version.</ArgTableRow>
 <ArgTableRow arg="available-version" typ="string">Newest available upgrade.</ArgTableRow>
 <ArgTableRow arg="connected-time" typ="time" unset="1">Time the device has been connected.</ArgTableRow>

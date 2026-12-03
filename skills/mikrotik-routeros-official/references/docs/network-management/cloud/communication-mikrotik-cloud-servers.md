@@ -8,17 +8,17 @@ RouterOS connects to MikroTik servers only for the services in the following tab
 
 | Menu | Server | On by default | How to turn it off |
 | :-- | :-- | :-- | :-- |
-| `/system/clock` `time-zone-autodetect` | `cloud2.mikrotik.com` | Yes | `/system/clock/set time-zone-autodetect=no` (see [Clock](../../system-information-and-utilities/clock)) |
-| `/ip/cloud` `update-time` | `cloud2.mikrotik.com` | Yes | `/ip/cloud/set update-time=no` (see [Time update](./#time-update)) |
-| `/ip/cloud` `ddns-enabled` | `cloud2.mikrotik.com` | No | `/ip/cloud/set ddns-enabled=auto`, with Back To Home off (see [DDNS](./#ddns)) |
-| `/ip/cloud` `back-to-home-vpn` | `cloud2.mikrotik.com` and relay servers | No | `/ip/cloud/set back-to-home-vpn=revoked-and-disabled` (see [Back To Home](./back-to-home)) |
-| `/ip/cloud/back-to-home-file` | `cloud2.mikrotik.com` and relay servers | No | Remove all file shares (see [File Share](./file-share)) |
-| `/system/backup/cloud` | `cloud2.mikrotik.com` | No | Runs only for the `print`, `upload-file`, `download-file` and `remove-file` commands (see [Cloud backup](./cloud-backup)) |
-| `/system/license` | `licence.mikrotik.com` | Only on CHR | Cannot be turned off on CHR (see [CHR licensing](../../getting-started/routeros-licensing/chr/chr-licensing)) |
-| `/interface/lte` `firmware-upgrade` | `upgrade.mikrotik.com` | No | Runs only for the `firmware-upgrade` command (see [LTE firmware upgrade](../../mobile-networking/lte-5g#modem-firmware-upgrade-command)) |
-| `/interface/detect-internet` | `cloud.mikrotik.com` | No | `/interface/detect-internet/set detect-interface-list=none` (see [Detect Internet](../../diagnostics-monitoring-and-troubleshooting/detect-internet)) |
-| `/system/package/update` | `upgrade.mikrotik.com` | No | Runs only for the `check-for-updates` command and package downloads (see [Packages](../../getting-started/installation-and-upgrade/packages)) |
-| `/system/swos` `upgrade` | `upgrade.mikrotik.com` | No | Runs only for the `upgrade` command (see [SwOS upgrade](../../bridging-and-switching/marvell-prestera-switch-chip-features#configuring-swos-using-routeros)) |
+| `/system/clock` `time-zone-autodetect` | `cloud2.mikrotik.com` | Yes | `/system/clock/set time-zone-autodetect=no` (see [Clock](../../../system-information-and-utilities/clock/)) |
+| `/ip/cloud` `update-time` | `cloud2.mikrotik.com` | Yes | `/ip/cloud/set update-time=no` (see [Time update](../#time-update)) |
+| `/ip/cloud` `ddns-enabled` | `cloud2.mikrotik.com` | No | `/ip/cloud/set ddns-enabled=auto`, with Back To Home off (see [DDNS](../#ddns)) |
+| `/ip/cloud` `back-to-home-vpn` | `cloud2.mikrotik.com` and relay servers | No | `/ip/cloud/set back-to-home-vpn=revoked-and-disabled` (see [Back To Home](../back-to-home/)) |
+| `/ip/cloud/back-to-home-file` | `cloud2.mikrotik.com` and relay servers | No | Remove all file shares (see [File Share](../file-share/)) |
+| `/system/backup/cloud` | `cloud2.mikrotik.com` | No | Runs only for the `print`, `upload-file`, `download-file` and `remove-file` commands (see [Cloud backup](../cloud-backup/)) |
+| `/system/license` | `licence.mikrotik.com` | Only on CHR | Cannot be turned off on CHR (see [CHR licensing](../../../getting-started/routeros-licensing/chr/chr-licensing/)) |
+| `/interface/lte` `firmware-upgrade` | `upgrade.mikrotik.com` | No | Runs only for the `firmware-upgrade` command (see [LTE firmware upgrade](../../../mobile-networking/lte-5g/#modem-firmware-upgrade-command)) |
+| `/interface/detect-internet` | `cloud.mikrotik.com` | No | `/interface/detect-internet/set detect-interface-list=none` (see [Detect Internet](../../../diagnostics-monitoring-and-troubleshooting/detect-internet/)) |
+| `/system/package/update` | `upgrade.mikrotik.com` | No | Runs only for the `check-for-updates` command and package downloads (see [Packages](../../../getting-started/installation-and-upgrade/packages/)) |
+| `/system/swos` `upgrade` | `upgrade.mikrotik.com` | No | Runs only for the `upgrade` command (see [SwOS upgrade](../../../bridging-and-switching/marvell-prestera-switch-chip-features/#configuring-swos-using-routeros)) |
 
 ## Technical details
 

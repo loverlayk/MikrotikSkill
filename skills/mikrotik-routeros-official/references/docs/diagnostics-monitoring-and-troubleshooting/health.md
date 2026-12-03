@@ -89,7 +89,7 @@ Routers that support temperature monitoring display a temperature reading. In CL
 
 ### Power supply states
 
-Devices with redundant power supplies report the state of each power supply. For battery-backed devices, see the [UPS](../system-information-and-utilities/ups) page. Possible values are:
+Devices with redundant power supplies report the state of each power supply. For battery-backed devices, see the [UPS](../../system-information-and-utilities/ups/) page. Possible values are:
 
 | Value | Description |
 | :-- | :-- |
@@ -109,7 +109,7 @@ x86 (legacy PC hardware) based devices use a different set of reading names, for
 
 ## Fan control and behavior
 
-The [/system/health/settings](../cli-reference/system/health/settings) menu controls fan behavior on devices with fans.
+The [/system/health/settings](../../cli-reference/system/health/settings/) menu controls fan behavior on devices with fans.
 
 Three parameters can start the fans: PoE-out consumption, SFP temperature and CPU temperature. When one of the parameters exceeds the optimal value, the fans start.
 
@@ -131,7 +131,7 @@ For devices with **PWM** fans, the speed will linearly increase or decrease from
 
 Manual fan-control is available for CRS3xx, CRS5xx and CCR2xxx devices, and for the revised CCR1036-8G-2S+-r2, CCR1036-12G-4S-r2 and CCR1016-12S-1S+-r2 devices.
 
-Set them in [`/system/health/settings`](../cli-reference/system/health/settings) — every parameter, including the manual fan-control options `fan-mode`, `use-fan`, `use-fan2`, `fan-switch` and `fan-on-threshold`, and the read-only `active-fan`/`active-fan2` states, is described in the CLI reference. Devices with main and auxiliary fans, such as RB1100, CCR1016 and CCR1036 devices, also support manual fan-control.
+Set them in [`/system/health/settings`](../../cli-reference/system/health/settings/) — every parameter, including the manual fan-control options `fan-mode`, `use-fan`, `use-fan2`, `fan-switch` and `fan-on-threshold`, and the read-only `active-fan`/`active-fan2` states, is described in the CLI reference. Devices with main and auxiliary fans, such as RB1100, CCR1016 and CCR1036 devices, also support manual fan-control.
 
 For example, to keep the fans running at least at a quarter of their maximum speed:
 
@@ -160,7 +160,7 @@ All readings are approximate. Their purpose is to inform users about possible or
 
 ### SNMP trap
 
-For SNMP-based monitoring, enable the `temp-exception` trap generator. The router then sends an SNMP trap when the temperature reaches 100 C or the value set with `cpu-overtemp-threshold`. See the [SNMP](./snmp) page for details.
+For SNMP-based monitoring, enable the `temp-exception` trap generator. The router then sends an SNMP trap when the temperature reaches 100 C or the value set with `cpu-overtemp-threshold`. See the [SNMP](../snmp/) page for details.
 
 ### SNMP OIDs
 
@@ -200,11 +200,11 @@ With the REST API you can read the same readings as JSON:
 curl -k -u admin https://192.168.88.1/rest/system/health
 ```
 
-See the [REST API](../developer-guides/rest-api) page for details.
+See the [REST API](../../developer-guides/rest-api/) page for details.
 
 ### Send an email alert
 
-With a script you can check the readings periodically by using the scheduler and send an email when a limit is exceeded. First configure the [E-mail](../system-information-and-utilities/e-mail) settings, then add the script and a scheduler entry:
+With a script you can check the readings periodically by using the scheduler and send an email when a limit is exceeded. First configure the [E-mail](../../system-information-and-utilities/e-mail/) settings, then add the script and a scheduler entry:
 
 ```ros
 /system/script/add name=temp-alert source={
@@ -217,4 +217,4 @@ With a script you can check the readings periodically by using the scheduler and
 
 In scripts the values are plain numbers as printed by the CLI (54 for 54 C), so the example compares against 65.
 
-For all parameters, see the [`/system/health`](../cli-reference/system/health) and [`/system/health/settings`](../cli-reference/system/health/settings) CLI reference pages.
+For all parameters, see the [`/system/health`](../../cli-reference/system/health/) and [`/system/health/settings`](../../cli-reference/system/health/settings/) CLI reference pages.

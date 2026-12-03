@@ -7,7 +7,7 @@
 ## tool/sniffer/quick 
 **Type:** Command
 
-Shows the matching packets live, until you stop it with <kbd>Q</kbd> or for the time given in `duration`. The filter arguments are the `filter-*` settings of [`/tool/sniffer`](.) without the `filter-` prefix, and `vlan-id` for `filter-vlan`. Without filter arguments, the saved filters apply; with filter arguments, only the filters given apply, and the saved settings do not change. `quick` cannot run while the sniffer runs (`already running`). `proplist` selects the columns, for example `proplist=interface,time,dir,src-address,dst-address,protocol,size`. See [Packet sniffer](../../../diagnostics-monitoring-and-troubleshooting/packet-sniffer).
+Shows the matching packets live, until you stop it with <kbd>Q</kbd> or for the time given in `duration`. The filter arguments are the `filter-*` settings of [`/tool/sniffer`](../) without the `filter-` prefix, and `vlan-id` for `filter-vlan`. Without filter arguments, the saved filters apply; with filter arguments, only the filters given apply, and the saved settings do not change. `quick` cannot run while the sniffer runs (`already running`). `proplist` selects the columns, for example `proplist=interface,time,dir,src-address,dst-address,protocol,size`. See [Packet sniffer](../../../../diagnostics-monitoring-and-troubleshooting/packet-sniffer/).
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="rows" typ="num">Maximum number of packets displayed in the output. Default: the `quick-rows` setting (20).</ArgTableRow>

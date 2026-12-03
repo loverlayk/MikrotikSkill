@@ -7,4 +7,4 @@
 ## tool/sniffer/stop 
 **Type:** Command
 
-Stops the sniffer. The captured packets stay in memory for 10 minutes, or until the next [`start`](start): list them in [`packet`](packet), [`protocol`](protocol), [`host`](host) and [`connection`](connection), or write them to a file with [`save`](save).
+Stops the sniffer. The captured packets stay in memory for 10 minutes, or until the next [`start`](../start/): list them in [`packet`](../packet/), [`protocol`](../protocol/), [`host`](../host/) and [`connection`](../connection/), or write them to a file with [`save`](../save/).

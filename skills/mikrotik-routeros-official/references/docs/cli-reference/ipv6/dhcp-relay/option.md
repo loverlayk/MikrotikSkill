@@ -7,7 +7,7 @@
 ## ipv6/dhcp-relay/option 
 **Type:** Directory
 
-Options a DHCPv6 relay can add to the Relay-Forward messages it sends. A relay adds the options listed in its `dhcp-options` property. For details, see [DHCP Relay](../../../network-management/dhcp/relay).
+Options a DHCPv6 relay can add to the Relay-Forward messages it sends. A relay adds the options listed in its `dhcp-options` property. For details, see [DHCP Relay](../../../../network-management/dhcp/relay/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="*" typ="default">Predefined option.</ArgTableRow>

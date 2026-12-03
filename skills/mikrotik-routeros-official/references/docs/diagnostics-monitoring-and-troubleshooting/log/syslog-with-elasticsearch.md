@@ -456,7 +456,7 @@ Some steps might change over time. Refer to Elastic's manual to find the most up
 
 ### RouterOS
 
-1. Configure the [remote logging action](../log/#send-the-log-to-a-syslog-server) on your RouterOS device (10.0.0.1):
+1. Configure the [remote logging action](../#send-the-log-to-a-syslog-server) on your RouterOS device (10.0.0.1):
 
    ```ros
    /system/logging/action
@@ -464,7 +464,7 @@ Some steps might change over time. Refer to Elastic's manual to find the most up
        remote=10.0.0.2 remote-port=5514 syslog-facility=syslog
    ```
 
-2. Add a rule for each of the [topics](../log/#topics) you want to receive from your RouterOS device (10.0.0.1), for example:
+2. Add a rule for each of the [topics](../#topics) you want to receive from your RouterOS device (10.0.0.1), for example:
 
    ```ros
    /system/logging

@@ -10,9 +10,9 @@ Back To Home works on devices with an ARM, ARM64 or TILE CPU, in RouterOS 7.12 a
 
 Back To Home turns the router into a WireGuard VPN server that you can reach from anywhere, even when the router has no public IP address or is behind NAT. You set it up with the Back To Home app ([Android](https://play.google.com/store/apps/details?id=com.mikrotik.android.freevpn), [iPhone](https://apps.apple.com/lv/app/mikrotik-back-to-home/id6450679198)), and the app can also share access with other people and computers.
 
-When the router has a public IP address, the phone connects to it directly. Otherwise, the connection goes through a MikroTik relay server. The connection is end-to-end encrypted in both cases, and the relay cannot read the traffic (see [How the router reaches the cloud](./#how-the-router-reaches-the-cloud)). Through the relay, the speed can be lower. Your traffic leaves to the internet from your router, so websites see your home address.
+When the router has a public IP address, the phone connects to it directly. Otherwise, the connection goes through a MikroTik relay server. The connection is end-to-end encrypted in both cases, and the relay cannot read the traffic (see [How the router reaches the cloud](../#how-the-router-reaches-the-cloud)). Through the relay, the speed can be lower. Your traffic leaves to the internet from your router, so websites see your home address.
 
-Back To Home is meant for simple access to your home network, not for anonymity. For finer control over VPN access, configure [WireGuard](../../virtual-private-networks/wireguard) yourself.
+Back To Home is meant for simple access to your home network, not for anonymity. For finer control over VPN access, configure [WireGuard](../../../virtual-private-networks/wireguard/) yourself.
 
 ## Set up Back To Home with the app
 
@@ -146,7 +146,7 @@ Revoking removes the `back-to-home-vpn` interface with its peers, addresses and 
 
 ### Direct and relayed connections
 
-`vpn-relay-ipv4-status` and `vpn-relay-ipv6-status` in `/ip/cloud` show how clients reach the router. With `reachable directly`, the `vpn.mynetname.net` name resolves to the router's public address, and clients connect to the router itself. With `reachable via relay`, the name resolves to the relay, and the relay forwards the encrypted traffic. File Share decides separately: it can use the relay while Back To Home connects directly, for example when `www-ssl` uses TCP port 443 (see [File Share](./file-share)).
+`vpn-relay-ipv4-status` and `vpn-relay-ipv6-status` in `/ip/cloud` show how clients reach the router. With `reachable directly`, the `vpn.mynetname.net` name resolves to the router's public address, and clients connect to the router itself. With `reachable via relay`, the name resolves to the relay, and the relay forwards the encrypted traffic. File Share decides separately: it can use the relay while Back To Home connects directly, for example when `www-ssl` uses TCP port 443 (see [File Share](../file-share/)).
 
 Tunnels that the Back To Home app creates are users in `/ip/cloud/back-to-home-user`. The app sets `name` to the model identifier of the phone, for example `iPhone18,1`, and the comment to the tunnel name shown in the app.
 
@@ -164,4 +164,4 @@ Enabling Back To Home takes a few seconds while the router contacts the cloud se
 
 Revoking removes everything on the router right away, also when the cloud server does not answer (`status` in `/ip/cloud` shows `failed to connect`). The `vpn.mynetname.net` and `sn.mynetname.net` names then stay registered until the cloud server receives a delete request. To delete them, enable Back To Home and revoke it again while the router can reach the cloud server.
 
-For all properties, see [`/ip/cloud`](../../cli-reference/ip/cloud/) and [`/ip/cloud/back-to-home-user`](../../cli-reference/ip/cloud/back-to-home-user/) in the CLI reference.
+For all properties, see [`/ip/cloud`](../../../cli-reference/ip/cloud/) and [`/ip/cloud/back-to-home-user`](../../../cli-reference/ip/cloud/back-to-home-user/) in the CLI reference.

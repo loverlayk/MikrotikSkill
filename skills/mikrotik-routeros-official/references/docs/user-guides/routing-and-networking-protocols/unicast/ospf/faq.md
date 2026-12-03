@@ -20,7 +20,7 @@ A working adjacency is in the `Full` state.
 | `TwoWay` | Correct between two routers that are both `dr-other` on a broadcast or NBMA network. They exchange routes through the DR and BDR, so check that both are `Full` with the DR and BDR. |
 | `Init` | This router receives the neighbor's Hellos, but the neighbor does not receive this router's Hellos. Check the firewall and the link in the other direction. |
 | `ExStart` | The routers see each other, but the database exchange does not start: MTU mismatch or a duplicate Router ID. |
-| `Full`, but routes are missing | The prefix is not in OSPF (no interface template matches the interface or network), the area type filters it (stub, NSSA), an area range or routing filter suppresses it, the network type differs at the two ends of a link (for example `broadcast` and `ptp`), or the area is not attached to the backbone (it needs a [virtual link](./areas-and-virtual-links)). |
+| `Full`, but routes are missing | The prefix is not in OSPF (no interface template matches the interface or network), the area type filters it (stub, NSSA), an area range or routing filter suppresses it, the network type differs at the two ends of a link (for example `broadcast` and `ptp`), or the area is not attached to the backbone (it needs a [virtual link](../areas-and-virtual-links/)). |
 
 ## Read the OSPF log
 
@@ -33,17 +33,17 @@ warning names the reason, so read it first:
 
 | Log message | Cause |
 | :-- | :-- |
-| `dropping Hello from <address> - hello interval mismatch` | [`hello-interval`](../../../../cli-reference/routing/ospf/interface-template#hello-interval) differs. |
-| `dropping Hello from <address> - dead interval mismatch` | [`dead-interval`](../../../../cli-reference/routing/ospf/interface-template#dead-interval) differs. |
+| `dropping Hello from <address> - hello interval mismatch` | [`hello-interval`](../../../../../cli-reference/routing/ospf/interface-template/#hello-interval) differs. |
+| `dropping Hello from <address> - dead interval mismatch` | [`dead-interval`](../../../../../cli-reference/routing/ospf/interface-template/#dead-interval) differs. |
 | `dropping Hello from <address> - network mask mismatch` | The addresses on a broadcast or NBMA link have different prefix lengths. |
-| `dropping Hello from <address> - external capability mismatch` | The area types differ, for example a stub area on one router and a standard area on the other. Set the same area [`type`](../../../../cli-reference/routing/ospf/area/#type) on all routers of the area. |
+| `dropping Hello from <address> - external capability mismatch` | The area types differ, for example a stub area on one router and a standard area on the other. Set the same area [`type`](../../../../../cli-reference/routing/ospf/area/#type) on all routers of the area. |
 | `dropping DD from <address> - mtu size too large` | The interface MTU differs. The neighbor stays in `ExStart`. |
 | `authentication failed from <address> message has no authentication` | Authentication is configured on one router only. |
-| `authentication failed from <address> wrong SA ID` | [`auth-id`](../../../../cli-reference/routing/ospf/interface-template#auth-id) differs. |
+| `authentication failed from <address> wrong SA ID` | [`auth-id`](../../../../../cli-reference/routing/ospf/interface-template/#auth-id) differs. |
 
 An area ID mismatch produces no warning. The neighbor disappears from the list, and the log shows only that
 the neighbor timed out. Compare the
-[`area-id`](../../../../cli-reference/routing/ospf/area/#area-id) on both routers.
+[`area-id`](../../../../../cli-reference/routing/ospf/area/#area-id) on both routers.
 
 ## Allow OSPF in the firewall
 
@@ -68,12 +68,12 @@ add chain=input protocol=ospf in-interface=ether2 action=accept \
     place-before=[find comment="defconf: drop everything else not coming from LAN"]
 ```
 
-For BFD and the other routing protocols, see [Allow routing protocols](../../../../firewall-and-quality-of-service/firewall/filter#allow-routing-protocols).
+For BFD and the other routing protocols, see [Allow routing protocols](../../../../../firewall-and-quality-of-service/firewall/filter/#allow-routing-protocols).
 
 ## Use a unique Router ID
 
 Every router in the OSPF domain needs its own Router ID. Two neighbors with the same Router ID stay in
-`ExStart`. Set [`router-id`](../../../../cli-reference/routing/ospf/instance#router-id) explicitly, for
+`ExStart`. Set [`router-id`](../../../../../cli-reference/routing/ospf/instance/#router-id) explicitly, for
 example to a loopback address, instead of relying on the address RouterOS picks.
 
 ## Links that lose multicast
@@ -91,4 +91,4 @@ add area=area1 address=10.0.12.2%ether4
 ```
 
 Both routers need the `nbma` type and a static neighbor that points to the other router. See
-[Discovery on NBMA subnets](./neighbour-relationship#discovery-on-nbma-subnets).
+[Discovery on NBMA subnets](../neighbour-relationship/#discovery-on-nbma-subnets).

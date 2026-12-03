@@ -7,7 +7,7 @@
 ## interface/wifi/provisioning 
 **Type:** Directory
 
-Rules that give the radios of CAPs their interfaces. CAPsMAN uses the first rule that matches a radio. See [Provisioning in WiFi CAPsMAN](../../../wireless/wifi/capsman/).
+Rules that give the radios of CAPs their interfaces. CAPsMAN uses the first rule that matches a radio. See [Provisioning in WiFi CAPsMAN](../../../../wireless/wifi/capsman/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">disabled</ArgTableRow>

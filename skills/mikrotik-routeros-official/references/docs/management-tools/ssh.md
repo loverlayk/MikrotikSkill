@@ -4,13 +4,13 @@
 
 # SSH
 
-RouterOS provides an SSH (SSH v2) server for managing the router remotely, and an SSH client for connecting from the router to other devices. It has two client commands: [`/system/ssh`](../cli-reference/system/ssh) for interactive sessions and manual commands, and [`/system/ssh-exec`](../cli-reference/system/ssh-exec) for non-interactive use in scripts and the scheduler.
+RouterOS provides an SSH (SSH v2) server for managing the router remotely, and an SSH client for connecting from the router to other devices. It has two client commands: [`/system/ssh`](../../cli-reference/system/ssh/) for interactive sessions and manual commands, and [`/system/ssh-exec`](../../cli-reference/system/ssh-exec/) for non-interactive use in scripts and the scheduler.
 
 ## SSH server
 
-The SSH server is enabled by default and listens for incoming connections on port TCP/22. You can change the port and disable the server under the [Services](../system-information-and-utilities/services) menu.
+The SSH server is enabled by default and listens for incoming connections on port TCP/22. You can change the port and disable the server under the [Services](../../system-information-and-utilities/services/) menu.
 
-See the [`/ip/ssh`](../cli-reference/ip/ssh) CLI reference for parameter descriptions.
+See the [`/ip/ssh`](../../cli-reference/ip/ssh/) CLI reference for parameter descriptions.
 
 ### Server host key
 
@@ -39,9 +39,9 @@ ssh,critical host key uses insecure RSA public exponent! Host key will be regene
 
 :::
 
-The default host key type is Ed25519 on new installations; routers upgraded from older RouterOS versions keep their RSA key.
+The default host key type is Ed25519 on new installations; routers upgraded from older RouterOS versions keep their RSA key. Set `host-key-type` to `rsa`, `ed25519`, `secp256r1`, `secp384r1` or `secp521r1` to use another type. The ECDSA values are the curve names, the generic value `ecdsa` is not accepted, and `host-key-size` applies only to RSA keys.
 
-Move the host key to another router (for example when replacing hardware) with [`export-host-key`](../cli-reference/ip/ssh/export-host-key) and [`import-host-key`](../cli-reference/ip/ssh/import-host-key). Exported files are named after `key-file-prefix`, for example `bbu_rsa.pem` and `bbu_rsa_pub.pem` for an RSA key with `key-file-prefix=bbu`.
+Move the host key to another router (for example when replacing hardware) with [`export-host-key`](../../cli-reference/ip/ssh/export-host-key/) and [`import-host-key`](../../cli-reference/ip/ssh/import-host-key/). Exported files are named after `key-file-prefix`, for example `bbu_rsa.pem` and `bbu_rsa_pub.pem` for an RSA key with `key-file-prefix=bbu`, or `bbu_ecdsa.pem` and `bbu_ecdsa_pub.pem` for any ECDSA curve.
 
 ### Log in with a public key
 
@@ -51,11 +51,11 @@ To enable PKI authentication for incoming connections, import the public key of 
 /user/ssh-keys/import public-key-file=id_rsa.pub user=admin
 ```
 
-When at least one key is assigned to a user, password login is refused for that user (with the default `password-authentication=yes-if-no-key`). More about supported key formats in the [User SSH keys](../authentication-authorization-accounting/user#ssh-keys) section.
+When at least one key is assigned to a user, password login is refused for that user (with the default `password-authentication=yes-if-no-key`). More about supported key formats in the [User SSH keys](../../authentication-authorization-accounting/user/#ssh-keys) section.
 
 ## SSH client
 
-The interactive [`/system/ssh`](../cli-reference/system/ssh) command connects the router to a remote host over SSH. It is used from the console; for scripts and the scheduler, use [`ssh-exec`](#run-remote-commands-from-scripts).
+The interactive [`/system/ssh`](../../cli-reference/system/ssh/) command connects the router to a remote host over SSH. It is used from the console; for scripts and the scheduler, use [`ssh-exec`](#run-remote-commands-from-scripts).
 
 ### Log in to a remote host
 
@@ -86,7 +86,7 @@ In this case, the SSH client binds to the specified address and then initiates t
 
 ### Log in with an SSH key
 
-RouterOS cannot generate user key pairs on its own, so the key pair has to come from elsewhere. Either generate an RSA or Ed25519 key pair on your management device, or reuse the router's own host key pair: export it with [`/ip/ssh/export-host-key`](../cli-reference/ip/ssh/export-host-key) and import the exported private key file.
+RouterOS cannot generate user key pairs on its own, so the key pair has to come from elsewhere. Either generate an RSA, Ed25519 or ECDSA key pair on your management device, or reuse the router's own host key pair: export it with [`/ip/ssh/export-host-key`](../../cli-reference/ip/ssh/export-host-key/) and import the exported private key file.
 
 Upload the private key file to the router (with the Files menu in WinBox or over SFTP) and import it for the user that makes the outgoing connection:
 
@@ -96,7 +96,7 @@ Upload the private key file to the router (with the Files menu in WinBox or over
 
 Only a user with full rights on the router can change the `user` attribute value under `/user/ssh-keys/private`.
 
-The key file must be in PEM format (PKCS#1, PKCS#8, or encrypted PKCS#8). Keys in the OpenSSH private key format ("BEGIN OPENSSH PRIVATE KEY") are rejected; generate the key with `ssh-keygen -m PEM` or convert an existing one with `ssh-keygen -p -m PEM`.
+The key file must be in PEM format (PKCS#1, PKCS#8, or encrypted PKCS#8) and may hold an RSA, Ed25519 or ECDSA key. Keys in the OpenSSH private key format ("BEGIN OPENSSH PRIVATE KEY") are rejected; generate the key with `ssh-keygen -m PEM` or convert an existing one with `ssh-keygen -p -m PEM`.
 
 The corresponding public key must be installed on the SSH server side (for RouterOS servers, see [Log in with a public key](#log-in-with-a-public-key)). With the private key imported, SSH sessions log in without a password:
 
@@ -108,9 +108,9 @@ Watch how to log in with an [RSA key](http://youtube.com/watch?v=8tt7fSvdFRM) or
 
 ### Verify remote host keys
 
-Without verification, the SSH client accepts any host key, which makes the connection vulnerable to an on-path attacker. Client host key verification is controlled by `known-hosts-validation` in [`/ip/ssh`](../cli-reference/ip/ssh/): it is enabled by default on new installations; routers upgraded from older RouterOS versions keep the previous setting, so validation stays off there until you enable it.
+Without verification, the SSH client accepts any host key, which makes the connection vulnerable to an on-path attacker. Client host key verification is controlled by `known-hosts-validation` in [`/ip/ssh`](../../cli-reference/ip/ssh/): it is enabled by default on new installations; routers upgraded from older RouterOS versions keep the previous setting, so validation stays off there until you enable it.
 
-Trusted server keys are kept in [`/ip/ssh/known-hosts`](../cli-reference/ip/ssh/known-hosts).
+Trusted server keys are kept in [`/ip/ssh/known-hosts`](../../cli-reference/ip/ssh/known-hosts/).
 
 With validation enabled, the interactive client asks on the first connection to a new server and pins the key on confirmation:
 
@@ -130,7 +130,7 @@ do you want to update the host key? <y/n>
 
 Non-interactive commands cannot ask: `ssh-exec` (and fetch over SFTP) fails with `host key not trusted` for an unknown or mismatched server. For scripted connections, pin the server key in advance, pass `known-hosts-ignore=yes` to skip validation for that one command, or set `known-hosts-trusted-subnets` to skip validation for whole subnets, for example a management network.
 
-Pin a server's key in advance with its public key. The key is one OpenSSH-format line, `<type> <base64>`: the server's `ssh_host_ed25519_key.pub` file, or the output of `ssh-keyscan -t ed25519 192.168.88.3` on a workstation without the leading address. Ed25519 and RSA keys are accepted; ECDSA keys are not, and neither is a line that still starts with the host address (`failure: key import failed!`). A trailing comment after the key is allowed. Add it:
+Pin a server's key in advance with its public key. The key is one OpenSSH-format line, `<type> <base64>`: the server's `ssh_host_ed25519_key.pub` file, or the output of `ssh-keyscan -t ed25519 192.168.88.3` on a workstation without the leading address. RSA, Ed25519 and ECDSA keys are accepted, and a line that still starts with the host address fails with `failure: key import failed!`. A trailing comment after the key is allowed. Add it:
 
 ```ros
 /ip/ssh/known-hosts/add host=192.168.88.3 comment="backup server" \
@@ -160,11 +160,11 @@ To execute a remote command, supply it at the end of the log-in line:
 The MikroTik SSH server does not provide pseudo-tty (the `ssh -T` mode in OpenSSH). Multiline commands, for example `"/ip/address \n add address=1.1.1.1/24"`, fail on older RouterOS versions; RouterOS 7.25 and later execute them.
 :::
 
-If you wish to execute remote commands through **scripts** or **scheduler**, use the [`ssh-exec`](../cli-reference/system/ssh-exec) command.
+If you wish to execute remote commands through **scripts** or **scheduler**, use the [`ssh-exec`](../../cli-reference/system/ssh-exec/) command.
 
 ## Run remote commands from scripts
 
-The `ssh-exec` command is a non-interactive SSH command, allowing you to execute commands on a remote device through scripts and the scheduler. See the [`ssh-exec`](../cli-reference/system/ssh-exec) CLI reference for parameter descriptions.
+The `ssh-exec` command is a non-interactive SSH command, allowing you to execute commands on a remote device through scripts and the scheduler. See the [`ssh-exec`](../../cli-reference/system/ssh-exec/) CLI reference for parameter descriptions.
 
 ### Retrieve information
 
@@ -190,4 +190,4 @@ The user group and script policy executing the command require **test** permissi
 
 Watch how to [execute commands through SSH](http://youtube.com/watch?v=JfGfPSicTzs).
 
-See the [`/ip/ssh`](../cli-reference/ip/ssh/), [`/system/ssh`](../cli-reference/system/ssh) and [`/system/ssh-exec`](../cli-reference/system/ssh-exec) CLI references for all parameters.
+See the [`/ip/ssh`](../../cli-reference/ip/ssh/), [`/system/ssh`](../../cli-reference/system/ssh/) and [`/system/ssh-exec`](../../cli-reference/system/ssh-exec/) CLI references for all parameters.

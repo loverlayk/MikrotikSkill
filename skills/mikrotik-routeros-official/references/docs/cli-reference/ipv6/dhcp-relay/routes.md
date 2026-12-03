@@ -7,7 +7,7 @@
 ## ipv6/dhcp-relay/routes 
 **Type:** Directory
 
-Bindings found in the servers' replies by DHCPv6 relays with `store-relayed-bindings=yes`. The relay adds a route to each delegated prefix through the client. For details, see [DHCP Relay](../../../network-management/dhcp/relay).
+Bindings found in the servers' replies by DHCPv6 relays with `store-relayed-bindings=yes`. The relay adds a route to each delegated prefix through the client. For details, see [DHCP Relay](../../../../network-management/dhcp/relay/).
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
 <ArgTableRow arg="relay" typ="enum">DHCPv6 relay that saw the binding.</ArgTableRow>

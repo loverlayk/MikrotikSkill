@@ -7,7 +7,7 @@
 ## tool/bandwidth-server/session 
 **Type:** Directory
 
-Tests that are running on this router's bandwidth test server ([`/tool/bandwidth-server`](.)), from the server's point of view: `send` means that the server sends. A session disappears when its test ends. See [Bandwidth test](../../../diagnostics-monitoring-and-troubleshooting/bandwidth-test).
+Tests that are running on this router's bandwidth test server ([`/tool/bandwidth-server`](../)), from the server's point of view: `send` means that the server sends. A session disappears when its test ends. See [Bandwidth test](../../../../diagnostics-monitoring-and-troubleshooting/bandwidth-test/).
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
 <ArgTableRow arg="client" typ="alt { ip: ipAddr

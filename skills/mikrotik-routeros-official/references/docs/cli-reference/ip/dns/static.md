@@ -7,7 +7,7 @@
 ## ip/dns/static 
 **Type:** Directory
 
-Static DNS entries. The router answers queries for these names itself, without asking an upstream server, and applies them also to the targets of CNAME answers from upstream. For a name with a static entry, queries for other record types go to the upstream server, and the router passes the answer on; when the upstream server has no such record, the router answers NOERROR with no records. Create only one entry that matches a given name and record type: when several entries match, the list order does not decide which one answers. For examples, see [DNS](../../../network-management/dns).
+Static DNS entries. The router answers queries for these names itself, without asking an upstream server, and applies them also to the targets of CNAME answers from upstream. For a name with a static entry, queries for other record types go to the upstream server, and the router passes the answer on; when the upstream server has no such record, the router answers NOERROR with no records. Create only one entry that matches a given name and record type: when several entries match, the list order does not decide which one answers. For examples, see [DNS](../../../../network-management/dns/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="D" typ="dynamic">The entry was added by another service, not by a user.</ArgTableRow>
@@ -33,7 +33,7 @@ Type of the entry.
 , ip: ipAddr
 , ipv6: ip6Addr
 , host: string
- }">Where the router forwards queries of a `FWD` entry: an IPv4 or IPv6 address or a DNS name of a server, or the name of a forwarder in [`/ip/dns/forwarders`](forwarders). Without `forward-to`, the query goes to the normal servers (`servers`, `dynamic-servers` or the DoH server), and the name is exempt from adlists. When the server does not answer within `query-total-timeout`, the client gets a SERVFAIL answer.</ArgTableRow>
+ }">Where the router forwards queries of a `FWD` entry: an IPv4 or IPv6 address or a DNS name of a server, or the name of a forwarder in [`/ip/dns/forwarders`](../forwarders/). Without `forward-to`, the query goes to the normal servers (`servers`, `dynamic-servers` or the DoH server), and the name is exempt from adlists. When the server does not answer within `query-total-timeout`, the client gets a SERVFAIL answer.</ArgTableRow>
 <ArgTableRow arg="address" typ="alt { ip: ipAddr
 , ipv6: ip6Addr
  }">IPv4 address of an `A` entry or IPv6 address of an `AAAA` entry. For entries with `name`, the router also answers reverse (PTR) queries for the address.</ArgTableRow>
@@ -46,7 +46,7 @@ Type of the entry.
 <ArgTableRow arg="srv-weight" typ="num">Weight of an `SRV` entry among entries with the same priority.</ArgTableRow>
 <ArgTableRow arg="srv-port" typ="num">TCP or UDP port of the service of an `SRV` entry.</ArgTableRow>
 <ArgTableRow arg="srv-target" typ="string">Host name that provides the service of an `SRV` entry.</ArgTableRow>
-<ArgTableRow arg="ttl" typ="time">Time to live in the answers for this entry. `cache-max-ttl` in [`/ip/dns`](./) does not shorten it. Default: 1d.</ArgTableRow>
+<ArgTableRow arg="ttl" typ="time">Time to live in the answers for this entry. `cache-max-ttl` in [`/ip/dns`](../) does not shorten it. Default: 1d.</ArgTableRow>
 <ArgTableRow arg="match-subdomain" typ="bool">Whether the entry also matches every name below `name`, at any depth. With `yes`, an entry for `example.com` also answers `www.example.com` and `a.b.example.com`. Default: no.</ArgTableRow>
-<ArgTableRow arg="address-list" typ="string">Firewall address list the router adds the answered addresses to, as dynamic entries with the comment `created for <name>.`. For a `FWD` entry, these are the addresses in the upstream answer. The router removes an entry when the TTL of the answer and `address-list-extra-time` in [`/ip/dns`](./) have passed.</ArgTableRow>
+<ArgTableRow arg="address-list" typ="string">Firewall address list the router adds the answered addresses to, as dynamic entries with the comment `created for <name>.`. For a `FWD` entry, these are the addresses in the upstream answer. The router removes an entry when the TTL of the answer and `address-list-extra-time` in [`/ip/dns`](../) have passed.</ArgTableRow>
 </ArgTable>

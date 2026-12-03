@@ -6,13 +6,13 @@
 
 This example builds a complete firewall for a router that connects a local network to the Internet. It uses as many firewall features as possible to show how they work together: interface lists, address lists, connection states, FastTrack, NAT, user-defined chains and RAW rules, for IPv4 and for IPv6.
 
-Most of the filtering is done in the [RAW](../firewall/raw) table, before connection tracking. The [filter](../firewall/filter) table has only a basic rule set: it accepts established, related and untracked connections and drops everything else that does not come from the LAN.
+Most of the filtering is done in the [RAW](../../firewall/raw/) table, before connection tracking. The [filter](../../firewall/filter/) table has only a basic rule set: it accepts established, related and untracked connections and drops everything else that does not come from the LAN.
 
 ## Before you start
 
 - The example is a complete rule set for a router that has no firewall rules. The default configuration has its own firewall rules, which do a part of the same work. On such a router, the rules of this example replace the default filter, NAT and IPv6 firewall rules; rules that are added after the default ones are duplicates.
 - The LAN network of the example is 192.168.88.0/24 on the interface `bridge`, and the WAN interface is `ether1`. Two RAW rules contain the LAN network. Replace it with your network before you add the rules: the rule "drop local if not from default IP range" drops everything that a LAN device with another address sends, your own session included.
-- Add the rules from a device in the LAN network, and use [Safe Mode](../../management-tools/console#safe-mode). The rules do not accept management access from the WAN side.
+- Add the rules from a device in the LAN network, and use [Safe Mode](../../../management-tools/console/#safe-mode). The rules do not accept management access from the WAN side.
 - Every interface must be in the `WAN` or the `LAN` list. The last RAW rule drops all packets that arrive on an interface that is in neither list, for example a PPPoE client, a VPN or a VLAN interface that is added later.
 - Add the blocks in the order of the page, the address lists of a section before its rules. A rule that uses an address list without entries is added without an error.
 - The IPv6 blocks are needed only if the router uses IPv6.
@@ -166,11 +166,11 @@ add chain=forward action=drop in-interface-list=!LAN \
 
 Note the IPsec policy matcher rule of the IPv4 forward chain. IPsec traffic must not be FastTracked. For this reason, a disabled rule that accepts the traffic that matches an IPsec policy is placed before the FastTrack rule. Enable this rule when the router uses IPsec tunnels. The IPv6 rules of this example do not use FastTrack, so they do not need this.
 
-Another way to keep IPsec traffic out of FastTrack is a RAW rule, see [IPsec](../../virtual-private-networks/ipsec).
+Another way to keep IPsec traffic out of FastTrack is a RAW rule, see [IPsec](../../../virtual-private-networks/ipsec/).
 
 ## Masquerade the local network
 
-The devices of the local network need source NAT to reach the Internet. The example uses `masquerade`, which works with a WAN address that changes. See [NAT](../firewall/nat) for the difference between `masquerade` and `src-nat`.
+The devices of the local network need source NAT to reach the Internet. The example uses `masquerade`, which works with a WAN address that changes. See [NAT](../../firewall/nat/) for the difference between `masquerade` and `src-nat`.
 
 ```ros
 /ip/firewall/nat

@@ -7,7 +7,7 @@
 ## file/tail 
 **Type:** Command
 
-Prints the last lines of a file's contents. With `as-value`, the lines are returned as an array of strings in `lines`. See the [Files](../../system-information-and-utilities/files#head-or-tail-a-file) guide.
+Prints the last lines of a file's contents. With `as-value`, the lines are returned as an array of strings in `lines`. See the [Files](../../../system-information-and-utilities/files/#head-or-tail-a-file) guide.
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="n" typ="num" unset="1">Number of lines to output from the end of the file. Range: 1..1000. Default: 10.</ArgTableRow>

@@ -6,7 +6,7 @@
 
 ## tool/traffic-generator/raw-packet-template 
 **Type:** Directory
-Builds packet content from a raw header string. Use this when you need low-level packets that the packet-template builder cannot express. See the [Traffic Generator](../../../diagnostics-monitoring-and-troubleshooting/traffic-generator) guide.
+Builds packet content from a raw header string. Use this when you need low-level packets that the packet-template builder cannot express. See the [Traffic Generator](../../../../diagnostics-monitoring-and-troubleshooting/traffic-generator/) guide.
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="D" typ="dynamic">dynamic</ArgTableRow>

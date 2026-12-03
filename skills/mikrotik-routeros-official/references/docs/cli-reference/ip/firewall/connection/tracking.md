@@ -7,7 +7,7 @@
 ## ip/firewall/connection/tracking 
 **Type:** Settings Directory
 
-Settings and state of connection tracking. See [Connection tracking](../../../../firewall-and-quality-of-service/connection-tracking).
+Settings and state of connection tracking. See [Connection tracking](../../../../../firewall-and-quality-of-service/connection-tracking/).
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="enabled" typ="enum (auto | yes | no) { auto:0, yes:1, no:2 }">

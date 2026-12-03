@@ -9,7 +9,7 @@ Please be advised that development of Dude has been officially discontinued, and
 ## Run the Dude server
 
 The Dude server runs on the router and comes in the `dude` extra package (see
-[Packages](../getting-started/installation-and-upgrade/packages)). After installing the package,
+[Packages](../../getting-started/installation-and-upgrade/packages/)). After installing the package,
 enable the server and choose the folder for its database:
 
 ```routeros

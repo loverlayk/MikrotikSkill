@@ -6,7 +6,7 @@
 
 ## tool/traffic-generator/inject-pcap 
 **Type:** Command
-Replays packets from a PCAP or PCAPNG file on an interface. PCAPNG is the format the [sniffer tool](../../../diagnostics-monitoring-and-troubleshooting/packet-sniffer) saves captures in.
+Replays packets from a PCAP or PCAPNG file on an interface. PCAPNG is the format the [sniffer tool](../../../../diagnostics-monitoring-and-troubleshooting/packet-sniffer/) saves captures in.
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="interface" typ="iface_enum">Interface the captured packets are replayed on.</ArgTableRow>

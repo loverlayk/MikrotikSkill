@@ -35,7 +35,7 @@ Open your web browser and enter the IP address of your device (192.168.88.1 by d
 
 SwOS default IP address: **192.168.88.1**, user name: **admin** and there is no password.
 
-[MikroTik Neighbor Discovery](../../system-information-and-utilities/neighbor-discovery) can be used to discover the IP address of the Mikrotik switch. LLDP is not supported.
+[MikroTik Neighbor Discovery](../../../system-information-and-utilities/neighbor-discovery/) can be used to discover the IP address of the Mikrotik switch. LLDP is not supported.
 
 ---
 

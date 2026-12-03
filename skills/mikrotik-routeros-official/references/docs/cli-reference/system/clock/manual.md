@@ -7,7 +7,7 @@
 ## system/clock/manual 
 **Type:** Settings Directory
 
-Manual GMT offset and daylight saving settings, applied while `time-zone-name` in [`/system/clock`](.) is `manual`. See the [Clock](../../../system-information-and-utilities/clock) guide.
+Manual GMT offset and daylight saving settings, applied while `time-zone-name` in [`/system/clock`](../) is `manual`. See the [Clock](../../../../system-information-and-utilities/clock/) guide.
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="time-zone" typ="timezone">GMT offset while daylight saving time is not active. Has an effect only when `time-zone-name` is `manual`. Default: +00:00.</ArgTableRow>

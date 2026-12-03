@@ -7,7 +7,7 @@
 CMR is a centralized monitoring platform for fleets of RouterOS devices, allowing updates, monitoring, and alert management across the whole fleet.
 
 :::info
-The `cmr` [package](../../getting-started/installation-and-upgrade/packages#extra-packages) is supported only on devices with the **arm**, **arm64**, and **x86** architectures. The CMR client is part of RouterOS, so every device can be a CMR client, except devices with the **smips** and **powerpc** architectures.
+The `cmr` [package](../../getting-started/installation-and-upgrade/packages/#extra-packages) is supported only on devices with the **arm**, **arm64**, and **x86** architectures. The CMR client is part of RouterOS, so every device can be a CMR client, except devices with the **smips** and **powerpc** architectures.
 :::
 
 ## Overview
@@ -50,9 +50,9 @@ CMR works best with devices that run their default configuration, or a configura
 4. Assign labels to the devices, for example by site and by role, so that rules can select groups of devices.
 5. Create upgrade rules and alert rules for the labels.
 
-The [`CMR CLI Reference`](../../cli-reference/cmr) provides detailed descriptions for every parameter and command in the [`/cmr`](../../cli-reference/cmr) menu on the server. The [`CMR-Client`](./client) guide describes the client side, and the [`CMR-Client CLI Reference`](../../cli-reference/cmr/client) provides detailed descriptions for every parameter and command in the [`/cmr/client`](../../cli-reference/cmr/client) menu on the managed devices.
+The [`CMR CLI Reference`](../../cli-reference/cmr/) provides detailed descriptions for every parameter and command in the [`/cmr`](../../cli-reference/cmr/) menu on the server. The [`CMR-Client`](client/) guide describes the client side, and the [`CMR-Client CLI Reference`](../../cli-reference/cmr/client/) provides detailed descriptions for every parameter and command in the [`/cmr/client`](../../cli-reference/cmr/client/) menu on the managed devices.
 
-The CMR server is configured from the [`/cmr`](../../cli-reference/cmr) menu.
+The CMR server is configured from the [`/cmr`](../../cli-reference/cmr/) menu.
 
 ## Enable the CMR server
 
@@ -64,11 +64,11 @@ Enable the server:
 [admin@MikroTik] > /cmr set enabled=yes
 ```
 
-After you enable the server, the router is the management controller for the connected CMR clients. The device list, including the server itself, is shown in the [`/cmr/device`](../../cli-reference/cmr/device) menu.
+After you enable the server, the router is the management controller for the connected CMR clients. The device list, including the server itself, is shown in the [`/cmr/device`](../../cli-reference/cmr/device/) menu.
 
 ### Server settings
 
-The [`/cmr`](../../cli-reference/cmr) menu also controls how the clients find the server and what the server collects from them:
+The [`/cmr`](../../cli-reference/cmr/) menu also controls how the clients find the server and what the server collects from them:
 
 - `controller-addresses` - server IP addresses sent to the devices when they cannot discover the server automatically through neighbor discovery (MNDP) or DNS.
 - `track-topology` - fetches routes, the WiFi registration table, the ARP table, neighbors, DHCP state, and interface states from the clients. The automatic links of network topology layouts depend on this data. Default: `yes`.
@@ -109,11 +109,11 @@ The requirements on the two devices are independent. The client accepts pairing 
 - CMR server: **confirm**, client: **none** - the client accepts automatically, but the `pair` command must be run on the server.
 - CMR server: **confirm**, client: **password** - the client accepts when the server gives the credentials of a user on the client, but the `pair` command must also be run on the server.
 
-Each `pair` command takes the username and password of the **other** device: on the server, [`/cmr/device/pair`](../../cli-reference/cmr/device/pair) takes a user of the device being paired, and on the client, [`/cmr/client/pair`](../../cli-reference/cmr/client/pair) takes a user of the server. Running `pair` without credentials approves this device's side, and that satisfies both sides when the remote side's requirement is `none`. Pairing can usually be completed from one console: at the server, `/cmr/device/pair` already approves the server's side, so the server's own `password` is only ever typed at the client's console, never at the server. The server's `password` requirement matters only when pairing is started from the client. `confirm` is the one requirement that forces action on a device's own console: set on the server, pairing cannot complete from the client alone, and set on the client, it cannot complete from the server alone.
+Each `pair` command takes the username and password of the **other** device: on the server, [`/cmr/device/pair`](../../cli-reference/cmr/device/pair/) takes a user of the device being paired, and on the client, [`/cmr/client/pair`](../../cli-reference/cmr/client/pair/) takes a user of the server. Running `pair` without credentials approves this device's side, and that satisfies both sides when the remote side's requirement is `none`. Pairing can usually be completed from one console: at the server, `/cmr/device/pair` already approves the server's side, so the server's own `password` is only ever typed at the client's console, never at the server. The server's `password` requirement matters only when pairing is started from the client. `confirm` is the one requirement that forces action on a device's own console: set on the server, pairing cannot complete from the client alone, and set on the client, it cannot complete from the server alone.
 
-Pairing by password also finds the device for you: the server presents the `username` and `password` to every selected device, so you do not need to know which device has which password. When the devices of a site each carry a different stock password and you have their boxes in front of you, run [`/cmr/device/pair`](../../cli-reference/cmr/device/pair) `username=admin password=<password from one box>` once per box: each run pairs the device that has that password, and the others stay pending. Use `labels` instead of `all` to limit a pairing run to part of the fleet.
+Pairing by password also finds the device for you: the server presents the `username` and `password` to every selected device, so you do not need to know which device has which password. When the devices of a site each carry a different stock password and you have their boxes in front of you, run [`/cmr/device/pair`](../../cli-reference/cmr/device/pair/) `username=admin password=<password from one box>` once per box: each run pairs the device that has that password, and the others stay pending. Use `labels` instead of `all` to limit a pairing run to part of the fleet.
 
-To start the pairing, run the `pair` command on one of the devices: [`/cmr/device/pair`](../../cli-reference/cmr/device/pair) on the CMR server or [`/cmr/client/pair`](../../cli-reference/cmr/client/pair) on the client. Pairing can also be performed by using the physical reset button: [`/cmr/push-button`](../../cli-reference/cmr/push-button) on the server or [`/cmr/client/push-button`](../../cli-reference/cmr/client/push-button) on the client.
+To start the pairing, run the `pair` command on one of the devices: [`/cmr/device/pair`](../../cli-reference/cmr/device/pair/) on the CMR server or [`/cmr/client/pair`](../../cli-reference/cmr/client/pair/) on the client. Pairing can also be performed by using the physical reset button: [`/cmr/push-button`](../../cli-reference/cmr/push-button/) on the server or [`/cmr/client/push-button`](../../cli-reference/cmr/client/push-button/) on the client.
 
 ### After pairing
 
@@ -127,7 +127,7 @@ Running `/cmr/client/forget` on the client does not revoke the device on the ser
 
 ## Managing devices
 
-The [`/cmr/device`](../../cli-reference/cmr/device) menu lists the devices managed by the server. A device appears in the list as soon as it connects to the server; until the pairing is approved it is marked with the **P** (pending) flag. The server itself is shown as the device with the **L** flag. Each entry shows the device identity, board, RouterOS version, labels, and uptime. For connected devices, the list also shows the connection address. A narrow console leaves out the columns that do not fit, so the address can be missing there, and `print detail` shows every value:
+The [`/cmr/device`](../../cli-reference/cmr/device/) menu lists the devices managed by the server. A device appears in the list as soon as it connects to the server; until the pairing is approved it is marked with the **P** (pending) flag. The server itself is shown as the device with the **L** flag. Each entry shows the device identity, board, RouterOS version, labels, and uptime. For connected devices, the list also shows the connection address. A narrow console leaves out the columns that do not fit, so the address can be missing there, and `print detail` shows every value:
 
 ```ros
 [admin@MikroTik] > /cmr/device/print where labels~"Group2"
@@ -141,7 +141,7 @@ Columns: IDENTITY, BOARD, VERSION, LABELS, UPTIME, ADDRESS
 
 The `address` of a device is the source address of its connection to the server. For a client behind NAT, it is the translated address, so several clients can show the same address.
 
-The flags mark the device state: `L` the server itself, `P` pairing pending, `C` connected, `S` stale (no connection), and `U` a different version available on the device's upgrade channel. The `U` version can also be earlier than the installed version, for example when the device runs a testing build and its upgrade rule uses the `stable` channel. The [`/cmr/device`](../../cli-reference/cmr/device) CLI reference lists every flag and every read-only value, such as the board, serial, installed packages, alert counts, and the upgrade rule that covers the device.
+The flags mark the device state: `L` the server itself, `P` pairing pending, `C` connected, `S` stale (no connection), and `U` a different version available on the device's upgrade channel. The `U` version can also be earlier than the installed version, for example when the device runs a testing build and its upgrade rule uses the `stable` channel. The [`/cmr/device`](../../cli-reference/cmr/device/) CLI reference lists every flag and every read-only value, such as the board, serial, installed packages, alert counts, and the upgrade rule that covers the device.
 
 ### Set device properties
 
@@ -182,13 +182,13 @@ WiFi items can also select the radios of one band with a band label, and VLAN ru
 
 The device menu provides commands that operate on the selected devices, together with the read-only values they report:
 
-- [`run-script`](../../cli-reference/cmr/device/run-script) - run a single-line RouterOS script on each selected device and show its output. The script runs with limited permissions: commands that need the `policy` permission, for example adding a user, fail with "not enough permissions (9)".
-- [`upgrade`](../../cli-reference/cmr/device/upgrade) - start an upgrade job for the selected devices, regardless of the schedule of their upgrade rule.
-- [`reboot`](../../cli-reference/cmr/device/reboot) - reboot the selected devices. The command returns right away. When a device has restarted, the `rebooted` example alert rule logs `<device> rebooted`, where `<device>` is `identity@address`.
-- [`pair`](../../cli-reference/cmr/device/pair) - start pairing with the selected devices.
-- [`wifi-logs`](../../cli-reference/cmr/device/wifi-logs) - monitor the WiFi logs of the selected devices. Filter the entries by `event` (`connected`, `disconnected`, or `failed`), by client MAC address (`address`), by `bssid`, or by a time range (`time-start` and `time-end`). The events of access points managed by CAPsMAN are logged by the CAPsMAN device and appear under it. Without a device selection, the entries of all devices that log WiFi events are shown. Select the devices with `labels` to show only their entries. Press `c` to switch to the clients view, which lists each client with its last access point, its connect, disconnect, and failure counts, its IP address, SSID, and signal, and `l` to return to the log entries.
-- [`apptraffic`](../../cli-reference/cmr/device/apptraffic) - application traffic monitor for the selected devices.
-- [`dashboard`](../../cli-reference/cmr/device/dashboard) - a live view of the selected devices.
+- [`run-script`](../../cli-reference/cmr/device/run-script/) - run a single-line RouterOS script on each selected device and show its output. The script runs with limited permissions: commands that need the `policy` permission, for example adding a user, fail with "not enough permissions (9)".
+- [`upgrade`](../../cli-reference/cmr/device/upgrade/) - start an upgrade job for the selected devices, regardless of the schedule of their upgrade rule.
+- [`reboot`](../../cli-reference/cmr/device/reboot/) - reboot the selected devices. The command returns right away. When a device has restarted, the `rebooted` example alert rule logs `<device> rebooted`, where `<device>` is `identity@address`.
+- [`pair`](../../cli-reference/cmr/device/pair/) - start pairing with the selected devices.
+- [`wifi-logs`](../../cli-reference/cmr/device/wifi-logs/) - monitor the WiFi logs of the selected devices. Filter the entries by `event` (`connected`, `disconnected`, or `failed`), by client MAC address (`address`), by `bssid`, or by a time range (`time-start` and `time-end`). The events of access points managed by CAPsMAN are logged by the CAPsMAN device and appear under it. Without a device selection, the entries of all devices that log WiFi events are shown. Select the devices with `labels` to show only their entries. Press `c` to switch to the clients view, which lists each client with its last access point, its connect, disconnect, and failure counts, its IP address, SSID, and signal, and `l` to return to the log entries.
+- [`apptraffic`](../../cli-reference/cmr/device/apptraffic/) - application traffic monitor for the selected devices.
+- [`dashboard`](../../cli-reference/cmr/device/dashboard/) - a live view of the selected devices.
 
 Each command selects its devices by `labels` (or `numbers`) and reports the result per device. For example, run a command on all devices with the `Group2` label:
 
@@ -211,7 +211,7 @@ The command first lists the selected devices as `running`, then shows each devic
 
 #### run-script permissions
 
-Scripts sent with [`/cmr/device/run-script`](../../cli-reference/cmr/device/run-script) run on each client with the `read`, `write`, `test`, and `reboot` policies, without a user session. Commands that need other policies fail with "not enough permissions (9)", for example `/user add` needs the `policy` policy, and `/tool sniffer` needs the `sniff` policy. `/system backup save`, `/system reset-configuration` and `/file copy` fail with the same error. `/export` works: it returns the configuration of the client in the output, so `run-script` can collect configuration exports from the fleet. Sensitive values are not readable: `/export` leaves them out, `/export show-sensitive` does not show their values either, and `get` shows them as `*`. They can still be set, for example the PPP secret password.
+Scripts sent with [`/cmr/device/run-script`](../../cli-reference/cmr/device/run-script/) run on each client with the `read`, `write`, `test`, and `reboot` policies, without a user session. Commands that need other policies fail with "not enough permissions (9)", for example `/user add` needs the `policy` policy, and `/tool sniffer` needs the `sniff` policy. `/system backup save`, `/system reset-configuration` and `/file copy` fail with the same error. `/export` works: it returns the configuration of the client in the output, so `run-script` can collect configuration exports from the fleet. Sensitive values are not readable: `/export` leaves them out, `/export show-sensitive` does not show their values either, and `get` shows them as `*`. They can still be set, for example the PPP secret password.
 
 Scripts and scheduler entries created by `run-script` are saved with the same four policies, shown as `policy=reboot,read,write,test`. The `owner` is the system user (`*sys`), not the controller user. The policy set cannot be changed on the client: a script that tries to grant a wider policy has its `policy` reduced to the four policies. The table shows what each policy can do under `run-script`:
 
@@ -238,7 +238,7 @@ system,info device added by cmr:admin@192.168.1.2 (*E = /interface bridge add co
 
 ## Dashboard
 
-The [`/cmr/device/dashboard`](../../cli-reference/cmr/device/dashboard) command opens a live view of the selected devices: how many are connected, the CPU, memory, and disk usage, the interface state, the traffic throughput, and the access points and their stations. The view repeats every few seconds until you stop it. Press `m`, `l`, `a`, `p`, `w`, or `s` to switch between the main, alerts, devices, ports, WiFi, and resources views, `D` to write the current view to the `console-dump.txt` file, <kbd>Control</kbd>+<kbd>Z</kbd> to pause it, and `Q` to quit. In the devices view, `m` returns to the main view:
+The [`/cmr/device/dashboard`](../../cli-reference/cmr/device/dashboard/) command opens a live view of the selected devices: how many are connected, the CPU, memory, and disk usage, the interface state, the traffic throughput, and the access points and their stations. The view repeats every few seconds until you stop it. Press `m`, `l`, `a`, `p`, `w`, or `s` to switch between the main, alerts, devices, ports, WiFi, and resources views, `D` to write the current view to the `console-dump.txt` file, <kbd>Control</kbd>+<kbd>Z</kbd> to pause it, and `Q` to quit. In the devices view, `m` returns to the main view:
 
 ```ros
 [admin@MikroTik] > /cmr/device/dashboard labels=Group2
@@ -266,7 +266,7 @@ ACCESS POINTS ------------------------  STATIONS -----------------------------
 3      N        ============----------
 ```
 
-The `labels` argument accepts the same label syntax as the rest of CMR, so `labels=Group2` shows the devices with the `Group2` label, and `labels=house,-ap` shows the devices with the `house` label except those with the `ap` label. The [`/cmr/device/dashboard`](../../cli-reference/cmr/device/dashboard) CLI reference lists all its arguments.
+The `labels` argument accepts the same label syntax as the rest of CMR, so `labels=Group2` shows the devices with the `Group2` label, and `labels=house,-ap` shows the devices with the `house` label except those with the `ap` label. The [`/cmr/device/dashboard`](../../cli-reference/cmr/device/dashboard/) CLI reference lists all its arguments.
 
 The same live view is shown in the WebFig GUI:
 
@@ -289,7 +289,7 @@ The dashboard is split into eight sections:
 
 ## Fleet upgrades
 
-CMR manages software upgrades for the whole fleet with upgrade rules in the [`/cmr/upgrade`](../../cli-reference/cmr/upgrade) menu. An upgrade rule selects the devices it covers by `labels`, schedules when the upgrade runs, and defines which channel or version to install.
+CMR manages software upgrades for the whole fleet with upgrade rules in the [`/cmr/upgrade`](../../cli-reference/cmr/upgrade/) menu. An upgrade rule selects the devices it covers by `labels`, schedules when the upgrade runs, and defines which channel or version to install.
 
 ### Upgrade rules
 
@@ -329,30 +329,30 @@ A weekly rule is created the same way. For example, this rule upgrades two label
 <center>**The image shows the weekly rule as configured in the WinBox GUI.**</center>
 
 :::info
-The order of the rules defines precedence. When several rules select overlapping devices (for example a `labels=all` rule and rules with specific labels), the first rule in the list matching a device claims the device. A `labels=all` rule placed first therefore covers every device, and the later rules show no devices in [`/cmr/upgrade/show-devices`](../../cli-reference/cmr/upgrade/show-devices). List the specific-label rules before the `labels=all` rule when each label group needs its own rule, and verify the per-device assignment with `show-devices`.
+The order of the rules defines precedence. When several rules select overlapping devices (for example a `labels=all` rule and rules with specific labels), the first rule in the list matching a device claims the device. A `labels=all` rule placed first therefore covers every device, and the later rules show no devices in [`/cmr/upgrade/show-devices`](../../cli-reference/cmr/upgrade/show-devices/). List the specific-label rules before the `labels=all` rule when each label group needs its own rule, and verify the per-device assignment with `show-devices`.
 :::
 
 After you enable the server, the rule list contains a dynamic rule named `default` (flag `D`, `labels=all`, `channel=stable`). It is listed after your own rules and covers the devices that no other rule claims. The rule has no schedule: it sets the channel that these devices are checked against for the `U` flag and `available-version`. If your devices run testing or development builds, create rules that cover them, so that `stable` is not offered to them as an upgrade.
 
-To change the position of a rule, use [`move`](../../cli-reference/cmr/upgrade), for example `/cmr/upgrade/move [find name=weekly] 0`. For now, the `place-before` argument of `add` adds the new rule at the end of the list.
+To change the position of a rule, use [`move`](../../cli-reference/cmr/upgrade/), for example `/cmr/upgrade/move [find name=weekly] 0`. For now, the `place-before` argument of `add` adds the new rule at the end of the list.
 
 ### Running an upgrade
 
 After you create a rule, a job is scheduled according to its `schedule-time`. You can start an upgrade without waiting for the schedule:
 
-- [`/cmr/upgrade/trigger`](../../cli-reference/cmr/upgrade/trigger) - start the job of a chosen rule right away and upgrade its covered devices early, without waiting for the schedule-time.
-- [`/cmr/upgrade/job/run-next`](../../cli-reference/cmr/upgrade/job/run-next) - run a scheduled job right away. For a job of an upgrade rule, the scheduled job remains scheduled and the run is added as a new job. A job scheduled with `/cmr/device/upgrade` has no schedule to keep, so `run-next` starts that job itself.
-- [`/cmr/device/upgrade`](../../cli-reference/cmr/device/upgrade) - upgrade selected devices regardless of the schedule of their rule: right away, or at the next occurrence of `schedule-time`. Without `channel`, each device upgrades on its own upgrade channel, the `channel` value shown in `/cmr/device`.
+- [`/cmr/upgrade/trigger`](../../cli-reference/cmr/upgrade/trigger/) - start the job of a chosen rule right away and upgrade its covered devices early, without waiting for the schedule-time.
+- [`/cmr/upgrade/job/run-next`](../../cli-reference/cmr/upgrade/job/run-next/) - run a scheduled job right away. For a job of an upgrade rule, the scheduled job remains scheduled and the run is added as a new job. A job scheduled with `/cmr/device/upgrade` has no schedule to keep, so `run-next` starts that job itself.
+- [`/cmr/device/upgrade`](../../cli-reference/cmr/device/upgrade/) - upgrade selected devices regardless of the schedule of their rule: right away, or at the next occurrence of `schedule-time`. Without `channel`, each device upgrades on its own upgrade channel, the `channel` value shown in `/cmr/device`.
 
-On the console, `/cmr/device/upgrade` shows the devices of the job it starts and their states until you press <kbd>Control</kbd>+<kbd>C</kbd> or the time given in `duration` ends. Stopping the output does not stop the job, which continues on the server. Follow it later with [`/cmr/upgrade/job/show-devices`](../../cli-reference/cmr/upgrade/job/show-devices).
+On the console, `/cmr/device/upgrade` shows the devices of the job it starts and their states until you press <kbd>Control</kbd>+<kbd>C</kbd> or the time given in `duration` ends. Stopping the output does not stop the job, which continues on the server. Follow it later with [`/cmr/upgrade/job/show-devices`](../../cli-reference/cmr/upgrade/job/show-devices/).
 
-Only one upgrade job runs at a time. Triggering a second job while another one is in progress places the new job in the `queued` state until the running job finishes. Use [`/cmr/upgrade/version-check`](../../cli-reference/cmr/upgrade/version-check) to see the newest version available for the channels configured in your upgrade rules.
+Only one upgrade job runs at a time. Triggering a second job while another one is in progress places the new job in the `queued` state until the running job finishes. Use [`/cmr/upgrade/version-check`](../../cli-reference/cmr/upgrade/version-check/) to see the newest version available for the channels configured in your upgrade rules.
 
 ### Upgrade sources
 
-The server checks the MikroTik update servers for the newest version of each channel used by an upgrade rule. [`/cmr/upgrade/version-check`](../../cli-reference/cmr/upgrade/version-check) shows the result, and a connected device shows the newest available version in the read-only `available-version` parameter of the [`/cmr/device`](../../cli-reference/cmr/device) menu. The `upgrade-check-interval` setting in the [`/cmr`](../../cli-reference/cmr) menu controls how often the check runs.
+The server checks the MikroTik update servers for the newest version of each channel used by an upgrade rule. [`/cmr/upgrade/version-check`](../../cli-reference/cmr/upgrade/version-check/) shows the result, and a connected device shows the newest available version in the read-only `available-version` parameter of the [`/cmr/device`](../../cli-reference/cmr/device/) menu. The `upgrade-check-interval` setting in the [`/cmr`](../../cli-reference/cmr/) menu controls how often the check runs.
 
-The server downloads the package files when an upgrade runs and the needed version is not already available locally, stores them, and sends them to the devices; the periodic version check only looks up which versions are available. The [`/cmr`](../../cli-reference/cmr) menu has the cache settings: `packages-cache-type` selects whether downloaded packages are stored on the server's storage (`directory`, in a `cmrcache` subdirectory of `packages-directory`) or in RAM (`memory`), and `packages-cache-limit` sets the maximum cache size in megabytes. When the cache is full, the server evicts older entries to make room for a newly downloaded package.
+The server downloads the package files when an upgrade runs and the needed version is not already available locally, stores them, and sends them to the devices; the periodic version check only looks up which versions are available. The [`/cmr`](../../cli-reference/cmr/) menu has the cache settings: `packages-cache-type` selects whether downloaded packages are stored on the server's storage (`directory`, in a `cmrcache` subdirectory of `packages-directory`) or in RAM (`memory`), and `packages-cache-limit` sets the maximum cache size in megabytes. When the cache is full, the server evicts older entries to make room for a newly downloaded package.
 
 To let the server serve packages of your own, place the `.npk` files in a directory on the server's file system and set `packages-directory` to that directory. Packages are resolved individually: a package already in the directory for the required version is served from there without redownloading, and only the missing packages are downloaded into the cache.
 
@@ -381,9 +381,9 @@ A version set as the channel is installed even when it is earlier than the insta
 
 ### Job states and results
 
-Jobs are listed in the [`/cmr/upgrade/job`](../../cli-reference/cmr/upgrade/job) menu and represent a single upgrade run. A job goes through the states `scheduled`, `queued`, `waiting devices`, `version check`, `processing`, and finally `done` or `cancelled`. The `success` counter is `upgraded/total`, for example `6/7`. A job that an upgrade rule starts is marked with the `R` flag.
+Jobs are listed in the [`/cmr/upgrade/job`](../../cli-reference/cmr/upgrade/job/) menu and represent a single upgrade run. A job goes through the states `scheduled`, `queued`, `waiting devices`, `version check`, `processing`, and finally `done` or `cancelled`. The `success` counter is `upgraded/total`, for example `6/7`. A job that an upgrade rule starts is marked with the `R` flag.
 
-A job that `/cmr/device/upgrade` starts for devices selected by number has no `labels`, and it shows a `channel` only when a version was given. Its devices are listed by [`/cmr/upgrade/job/show-devices`](../../cli-reference/cmr/upgrade/job/show-devices).
+A job that `/cmr/device/upgrade` starts for devices selected by number has no `labels`, and it shows a `channel` only when a version was given. Its devices are listed by [`/cmr/upgrade/job/show-devices`](../../cli-reference/cmr/upgrade/job/show-devices/).
 
 :::note
 The `success` counter counts only the devices the job actually upgraded. A covered device that the job cannot upgrade is left `pending` with an error: **no upgrade available** when it is already on the target version or disabled, or when the packages for a pinned version are neither in `packages-directory` nor on the update servers, and **disconnected** when it is not connected to the server.
@@ -393,7 +393,7 @@ Such a device counts as a failure. With `fail-policy=stop`, it stops the job bef
 
 When the server upgrades itself, its job ends as `done` with `0/1`, and `show-devices` keeps the server in the `rebooting` state, even when the upgrade succeeded: the server restarts before it records the result. Check the installed version in `/system/resource` or in the `version` of the server's own entry in `/cmr/device`. For now, the `start-time` of such a job is shown in UTC.
 
-A job can be removed to cancel it. Remove a job with [`/cmr/upgrade/job/remove`](../../cli-reference/cmr/upgrade/job). Removing a scheduled or queued job marks it `cancelled`, and the job stays in the list. Removing a processing job stops the run and marks the remaining devices `cancelled`. An interrupted install is still able to finish when the device reboots. Removing a `cancelled` job deletes it from the list.
+A job can be removed to cancel it. Remove a job with [`/cmr/upgrade/job/remove`](../../cli-reference/cmr/upgrade/job/). Removing a scheduled or queued job marks it `cancelled`, and the job stays in the list. Removing a processing job stops the run and marks the remaining devices `cancelled`. An interrupted install is still able to finish when the device reboots. Removing a `cancelled` job deletes it from the list.
 
 ### Strategy and failure handling
 
@@ -429,12 +429,12 @@ Upgrade the CMR server itself after the job of the fleet is done, with a rule of
 ### Notes
 
 - Removing an upgrade rule does not cancel its already-started or queued jobs. Cancel a job explicitly with `/cmr/upgrade/job/remove`.
-- Both [`/cmr/upgrade/show-devices`](../../cli-reference/cmr/upgrade/show-devices) and [`/cmr/upgrade/job/show-devices`](../../cli-reference/cmr/upgrade/job/show-devices) list the per-device coverage and state of a rule or job. They show per-device notes such as the "upgrade available" and "no upgrade available" states described in the previous sections.
+- Both [`/cmr/upgrade/show-devices`](../../cli-reference/cmr/upgrade/show-devices/) and [`/cmr/upgrade/job/show-devices`](../../cli-reference/cmr/upgrade/job/show-devices/) list the per-device coverage and state of a rule or job. They show per-device notes such as the "upgrade available" and "no upgrade available" states described in the previous sections.
 - The example alert rules write the result of each device upgrade to the log with the `cmr` topic, for example `<device> has successfully upgraded to version <version>` or `<device> failed to upgrade from <version> to <version>, error: <reason>`, and log `<device> has new version available` when the upgrade channel of a device offers it a new version. The Example rules section of Alert rules describes them.
 
 ## Alert rules
 
-An alert rule defines conditions (when to fire) and actions (what to do): write a log message, run a RouterOS script, send an HTTP request, or combine these actions. Rules select devices by `labels` and run their actions on the CMR server. Manage rules in the [`/cmr/alert`](../../cli-reference/cmr/alert) menu.
+An alert rule defines conditions (when to fire) and actions (what to do): write a log message, run a RouterOS script, send an HTTP request, or combine these actions. Rules select devices by `labels` and run their actions on the CMR server. Manage rules in the [`/cmr/alert`](../../cli-reference/cmr/alert/) menu.
 
 The configured conditions determine whether a rule is a **state alert** or an **event alert**. A state alert stays active while its conditions are satisfied. An event alert runs its actions for each matching occurrence and never stays active.
 
@@ -469,7 +469,7 @@ The `devices` value counts the devices selected by the rule's labels. The `devic
 
 ### Conditions
 
-A rule selects the devices it applies to with `labels`, the same labels used across CMR. The [`/cmr/alert`](../../cli-reference/cmr/alert) CLI reference lists every condition and parameter.
+A rule selects the devices it applies to with `labels`, the same labels used across CMR. The [`/cmr/alert`](../../cli-reference/cmr/alert/) CLI reference lists every condition and parameter.
 
 #### State alerts
 
@@ -574,15 +574,15 @@ Every rule has a `severity` (`critical`, `high`, `medium`, or `low`, default `me
 
 ### Test and inspect a rule
 
-- [`test`](../../cli-reference/cmr/alert/test) runs the actions of a rule immediately and replaces the placeholders with `[placeholder]` values, which verifies that the actions work. For now, each test run also counts in the rule's `fired` value.
-- [`show-devices`](../../cli-reference/cmr/alert/show-devices) lists the devices on which the rule's state alert is active. An event alert never stays active, so `show-devices` lists no devices for it, and its `fired` value counts the occurrences instead.
+- [`test`](../../cli-reference/cmr/alert/test/) runs the actions of a rule immediately and replaces the placeholders with `[placeholder]` values, which verifies that the actions work. For now, each test run also counts in the rule's `fired` value.
+- [`show-devices`](../../cli-reference/cmr/alert/show-devices/) lists the devices on which the rule's state alert is active. An event alert never stays active, so `show-devices` lists no devices for it, and its `fired` value counts the occurrences instead.
 - Messages written by `action.log` appear in the router log under the topics set in the rule, so read them with `/log/print where topics~"cmr"`.
 
-The [`/cmr/alert`](../../cli-reference/cmr/alert) CLI reference describes every parameter and read-only value in detail.
+The [`/cmr/alert`](../../cli-reference/cmr/alert/) CLI reference describes every parameter and read-only value in detail.
 
 ## Network topology
 
-The [`/cmr/layout`](../../cli-reference/cmr/layout) menu stores network topologies. A topology is composed of nodes and links: [`node`](../../cli-reference/cmr/layout/node) maps a device or another layout to a position, and [`link`](../../cli-reference/cmr/layout/link) connects two nodes. Links can be generated automatically from port data with [`rebuild-links`](../../cli-reference/cmr/layout/rebuild-links), and devices can be added in bulk with [`add-devices`](../../cli-reference/cmr/layout/add-devices). The topology itself is displayed only in the GUI.
+The [`/cmr/layout`](../../cli-reference/cmr/layout/) menu stores network topologies. A topology is composed of nodes and links: [`node`](../../cli-reference/cmr/layout/node/) maps a device or another layout to a position, and [`link`](../../cli-reference/cmr/layout/link/) connects two nodes. Links can be generated automatically from port data with [`rebuild-links`](../../cli-reference/cmr/layout/rebuild-links/), and devices can be added in bulk with [`add-devices`](../../cli-reference/cmr/layout/add-devices/). The topology itself is displayed only in the GUI.
 
 Automatic links are built from the data that `track-topology` fetches from the clients, so keep `track-topology=yes` when you use `rebuild-links`. `rebuild-links` creates links only between devices that are directly connected. Add other connections, for example through a VPN or a switch that is not a CMR client, as links of your own. An automatic link shows the connected ports on both devices with their traffic counters and PoE state. A node can represent another layout (`target-layout`), so an overview layout can show and link site or building layouts that each contain their own devices. Node names must be unique across all layouts.
 
@@ -632,7 +632,7 @@ In the GUI, right-click a free spot in the topology map to create a node:
 Right-click an existing node to create a link to another node. The same can be done from the CLI with the `add`, `node`, and `link` commands.
 :::
 
-A link connects two nodes of a layout. Links created by [`rebuild-links`](../../cli-reference/cmr/layout/rebuild-links) also show the connected ports on both devices with their traffic counters and PoE state:
+A link connects two nodes of a layout. Links created by [`rebuild-links`](../../cli-reference/cmr/layout/rebuild-links/) also show the connected ports on both devices with their traffic counters and PoE state:
 
 ```ros
 [admin@MikroTik] > /cmr/layout/link/print detail where layout=Example
@@ -651,7 +651,7 @@ Node coordinates are relative to the layout center, so `x=0, y=0` marks the cent
 
 ### WiFi links
 
-A link between an access point and a device connected to it over WiFi, for example a CMR client in station mode, is built from [neighbor discovery](../../system-information-and-utilities/neighbor-discovery) between the two devices. On the access point, discovery must run on the interface where the traffic of the device arrives. This interface depends on the `vlan-id` of the CMR WiFi network, which `/cmr/wifi/print` on the server shows. On the access point, `/ip/neighbor/discovery-settings/print` shows the interface list that discovery uses in `discover-interface-list`.
+A link between an access point and a device connected to it over WiFi, for example a CMR client in station mode, is built from [neighbor discovery](../../system-information-and-utilities/neighbor-discovery/) between the two devices. On the access point, discovery must run on the interface where the traffic of the device arrives. This interface depends on the `vlan-id` of the CMR WiFi network, which `/cmr/wifi/print` on the server shows. On the access point, `/ip/neighbor/discovery-settings/print` shows the interface list that discovery uses in `discover-interface-list`.
 
 A CMR WiFi network without `vlan-id` makes the WiFi interfaces of the access point dynamic. A discovery list with only static interfaces, such as `LAN` of the default configuration or the built-in `static` list, does not contain them. The clients of such a network have no network access (see the Bridge and VLAN section of WiFi configuration), but the access point and a CMR client in station mode still discover each other when the list contains the right interfaces:
 
@@ -678,7 +678,7 @@ After a discovery interval, 30 seconds by default, `/ip/neighbor/print` on the a
 
 ## Application traffic
 
-CMR can collect application traffic statistics from selected devices. Select the devices by labels with the `apptraffic-devices` setting in the [`/cmr`](../../cli-reference/cmr) menu, which by default selects the devices with the `gateway` label; the server then enables the application traffic classifier (`/tool/apptraffic`) on the selected devices:
+CMR can collect application traffic statistics from selected devices. Select the devices by labels with the `apptraffic-devices` setting in the [`/cmr`](../../cli-reference/cmr/) menu, which by default selects the devices with the `gateway` label; the server then enables the application traffic classifier (`/tool/apptraffic`) on the selected devices:
 
 ```ros
 [admin@MikroTik] > /cmr set apptraffic-devices=gateway
@@ -686,13 +686,13 @@ CMR can collect application traffic statistics from selected devices. Select the
 
 The classifier sees the traffic that the device routes. An access point that bridges its clients' traffic in the bridge fast path sees only its own traffic, such as its DNS queries and management sessions. Select the routers that route the network's traffic, for example the gateway, to see the applications of the clients.
 
-The statistics are shown in the GUI under **CMR > Traffic**, per application or per category, with the traffic in and out for the last minute, hour, day, and week. The CLI view ([`/cmr/device/apptraffic`](../../cli-reference/cmr/device/apptraffic)) lists each detected application with its traffic for the last minute, hour, day, and week. A narrow console leaves out the columns that do not fit.
+The statistics are shown in the GUI under **CMR > Traffic**, per application or per category, with the traffic in and out for the last minute, hour, day, and week. The CLI view ([`/cmr/device/apptraffic`](../../cli-reference/cmr/device/apptraffic/)) lists each detected application with its traffic for the last minute, hour, day, and week. A narrow console leaves out the columns that do not fit.
 
 The classifier is not available on devices with the **mmips**, **smips**, and **powerpc** architectures.
 
 ## WiFi configuration
 
-The [`/cmr/wifi`](../../cli-reference/cmr/wifi) menu defines the WiFi networks of the fleet, and the [`/cmr/wifi/radio`](../../cli-reference/cmr/wifi/radio) menu defines the radio configuration. An item is applied to the devices that match its `labels`, the same label selection used by the upgrade and alert rules. The arguments continue the [`/interface/wifi`](../../wireless/wifi) configuration: a network item holds the connectivity and `security` settings, and a radio item holds the `configuration` and `channel` settings. Items have no name; the `labels` select the target devices and the `numbers` select an item for editing.
+The [`/cmr/wifi`](../../cli-reference/cmr/wifi/) menu defines the WiFi networks of the fleet, and the [`/cmr/wifi/radio`](../../cli-reference/cmr/wifi/radio/) menu defines the radio configuration. An item is applied to the devices that match its `labels`, the same label selection used by the upgrade and alert rules. The arguments continue the [`/interface/wifi`](../../wireless/wifi/) configuration: a network item holds the connectivity and `security` settings, and a radio item holds the `configuration` and `channel` settings. Items have no name; the `labels` select the target devices and the `numbers` select an item for editing.
 
 ### Define a WiFi network
 
@@ -711,7 +711,7 @@ The network appears in the list. The settings of a group have dotted names. In t
    .authentication-types=wpa2-psk vlan-id=10
 ```
 
-The arguments of a network mirror the [`/interface/wifi`](../../wireless/wifi) network:
+The arguments of a network mirror the [`/interface/wifi`](../../wireless/wifi/) network:
 
 - `labels` - the devices the network is applied to.
 - `ssid` - the network name broadcast to clients.
@@ -734,7 +734,7 @@ Flags: X - DISABLED
 
 ### Configure the radio
 
-The [`/cmr/wifi/radio`](../../cli-reference/cmr/wifi/radio) menu sets the radio parameters of the selected devices. A radio item applies to every radio of the devices it selects, so limit channel settings to one band with a band label, for example `+5ghz`. Without the band label, a 5 GHz frequency is also applied to the 2.4 GHz radio, which then stays inactive with "no available channels". Set the regulatory domain, radio chains, and channel of the 5 GHz radios of the devices with the `Group2` label:
+The [`/cmr/wifi/radio`](../../cli-reference/cmr/wifi/radio/) menu sets the radio parameters of the selected devices. A radio item applies to every radio of the devices it selects, so limit channel settings to one band with a band label, for example `+5ghz`. Without the band label, a 5 GHz frequency is also applied to the 2.4 GHz radio, which then stays inactive with "no available channels". Set the regulatory domain, radio chains, and channel of the 5 GHz radios of the devices with the `Group2` label:
 
 ```ros
 [admin@MikroTik] > /cmr/wifi/radio/add labels=Group2,+5ghz configuration.country=Latvia configuration.chains=0,1 channel.band=5ghz-ax channel.frequency=5180 channel.width=20mhz comment=office-radio
@@ -747,9 +747,9 @@ The [`/cmr/wifi/radio`](../../cli-reference/cmr/wifi/radio) menu sets the radio 
    channel.frequency=5180 .band=5ghz-ax .width=20mhz
 ```
 
-The `configuration` and `channel` groups mirror the radio parameters of [`/interface/wifi`](../../wireless/wifi): `configuration.country` sets the regulatory domain, `configuration.chains` the radio chains, and `channel.band`, `channel.frequency`, and `channel.width` the channel selection.
+The `configuration` and `channel` groups mirror the radio parameters of [`/interface/wifi`](../../wireless/wifi/): `configuration.country` sets the regulatory domain, `configuration.chains` the radio chains, and `channel.band`, `channel.frequency`, and `channel.width` the channel selection.
 
-The [`/cmr/wifi`](../../cli-reference/cmr/wifi) and [`/cmr/wifi/radio`](../../cli-reference/cmr/wifi/radio) CLI reference lists every argument of both menus.
+The [`/cmr/wifi`](../../cli-reference/cmr/wifi/) and [`/cmr/wifi/radio`](../../cli-reference/cmr/wifi/radio/) CLI reference lists every argument of both menus.
 
 ### How the configuration is applied
 
@@ -787,7 +787,7 @@ When the uplink of an access point joins `cmr-bridge`, it leaves the access poin
 
 ## VLAN provisioning
 
-The [`/cmr/vlan`](../../cli-reference/cmr/vlan) menu creates bridge and VLAN configuration on the selected CMR clients. A rule selects the devices by `labels`, selects the ports by `port-labels` (an interface name of a device, for example `ether1`, or a port label assigned to the port in `/cmr/device`, for example `uplink`), defines the `vlan-ids` (a comma-separated list or a range, for example `10,20` or `10-20`), and assigns each port a `role`: `access` (default) or `trunk`. The `port-labels` argument is required, so a rule always names the ports it configures and cannot apply to every port of a device by accident.
+The [`/cmr/vlan`](../../cli-reference/cmr/vlan/) menu creates bridge and VLAN configuration on the selected CMR clients. A rule selects the devices by `labels`, selects the ports by `port-labels` (an interface name of a device, for example `ether1`, or a port label assigned to the port in `/cmr/device`, for example `uplink`), defines the `vlan-ids` (a comma-separated list or a range, for example `10,20` or `10-20`), and assigns each port a `role`: `access` (default) or `trunk`. The `port-labels` argument is required, so a rule always names the ports it configures and cannot apply to every port of a device by accident.
 
 On a selected device the rule adds the selected ports to a bridge. The bridge depends on the configuration of the device:
 
@@ -829,7 +829,7 @@ Provisioning replaces the bridge port configuration of the selected ports with t
 
 Clients are paired with the CMR identity of the server, not with its address or hardware. This identity is the server's `local-id`. The server creates it when CMR is enabled and keeps it in its configuration. The `ids` value of a paired device ends with the first half of the server's `local-id`. A replacement server with the same `local-id` and the same device list takes over the paired clients, and no client needs to be paired again.
 
-A binary backup made with [`/system/backup`](../../getting-started/configuration-management/backup) does not keep `local-id` when it is restored on another device: the replacement server creates a new one, and its clients stay `paired,disconnected`. Save the CMR configuration with `export show-sensitive` instead. A plain `export` leaves out `local-id`. Keep the file as safely as other files that contain passwords.
+A binary backup made with [`/system/backup`](../../getting-started/configuration-management/backup/) does not keep `local-id` when it is restored on another device: the replacement server creates a new one, and its clients stay `paired,disconnected`. Save the CMR configuration with `export show-sensitive` instead. A plain `export` leaves out `local-id`. Keep the file as safely as other files that contain passwords.
 
 ### Prepare for a replacement
 

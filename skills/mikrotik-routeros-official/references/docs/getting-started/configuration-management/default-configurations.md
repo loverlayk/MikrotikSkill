@@ -329,8 +329,8 @@ List of routers using this type of configuration:
 
 ## CAP
 
-This configuration type is used when a device needs to operate as a wireless client device controlled by [CAPsMAN](../../wireless/abgn/capsman/).
+This configuration type is used when a device needs to operate as a wireless client device controlled by [CAPsMAN](../../../wireless/abgn/capsman/).
 
 When the CAP default configuration is loaded, ether1 is the management port with a DHCP client configured. All other Ethernet interfaces are bridged, and wlan1 is managed by CAPsMAN.
 
-To load the CAP configuration, see [RouterOS configuration reset](./routeros-configuration-reset).
+To load the CAP configuration, see [RouterOS configuration reset](../routeros-configuration-reset/).

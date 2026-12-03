@@ -30,7 +30,7 @@ Columns: RADIO-MAC, ML-GROUP, INTERFACE
 
 ## Set up MLO with the network menu
 
-A network in `/interface/wifi/network` uses MLO by default (`mlo=yes`): RouterOS joins the interfaces of the network on all matching radios of one `ml-group` in an MLD interface. This is the network of [First steps with the hAP be³ Media](./first-steps-hap-be3-media):
+A network in `/interface/wifi/network` uses MLO by default (`mlo=yes`): RouterOS joins the interfaces of the network on all matching radios of one `ml-group` in an MLD interface. This is the network of [First steps with the hAP be³ Media](../first-steps-hap-be3-media/):
 
 ```ros
 /interface/wifi/network
@@ -97,7 +97,7 @@ With CAPsMAN, `multi-link-mode` in the provisioning rule decides which interface
 - `master`: only the master interfaces.
 - `disabled` (the default): no MLD interfaces.
 
-On the CAP, `mld-datapath` in `/interface/wifi/cap` adds the MLD interfaces to a bridge; CAP mode sets it to `capdp`. MLD interfaces stay on the CAP: their traffic is processed on the CAP also when the configuration sets `traffic-processing` to CAPsMAN. For an example, see [WiFi CAPsMAN](./capsman/).
+On the CAP, `mld-datapath` in `/interface/wifi/cap` adds the MLD interfaces to a bridge; CAP mode sets it to `capdp`. MLD interfaces stay on the CAP: their traffic is processed on the CAP also when the configuration sets `traffic-processing` to CAPsMAN. For an example, see [WiFi CAPsMAN](../capsman/).
 
 ## Check a client
 
@@ -112,6 +112,6 @@ On the CAP, `mld-datapath` in `/interface/wifi/cap` adds the MLD interfaces to a
 
 ## Related pages
 
-- [First steps with the hAP be³ Media](./first-steps-hap-be3-media)
-- [WiFi](./): the Network section and the MLD properties of `/interface/wifi`.
-- [WiFi CAPsMAN](./capsman/)
+- [First steps with the hAP be³ Media](../first-steps-hap-be3-media/)
+- [WiFi](../): the Network section and the MLD properties of `/interface/wifi`.
+- [WiFi CAPsMAN](../capsman/)

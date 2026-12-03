@@ -8,7 +8,7 @@
 **Conditions:** !smips
 **Syscap:** ptp
 **Type:** Directory
-PTP (IEEE 1588-2008, PTPv2) instance configuration. Each entry is one PTP profile instance; ports join it in [`/system/ptp/port`](port). Supported only on specific switch/router hardware (see the [Precision Time Protocol](../../../system-information-and-utilities/precision-time-protocol) guide).
+PTP (IEEE 1588-2008, PTPv2) instance configuration. Each entry is one PTP profile instance; ports join it in [`/system/ptp/port`](port/). Supported only on specific switch/router hardware (see the [Precision Time Protocol](../../../system-information-and-utilities/precision-time-protocol/) guide).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="I" typ="inactive">inactive</ArgTableRow>

@@ -4,6 +4,8 @@
 
 ![](./img/mt_logo_arrow.png)
 
+![](./img/placeholder-70x36.png)
+
 ## EN - English - Quick Guide
 
 :::warning
@@ -1497,6 +1499,6 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 2 AC inputs (100 - 240 V AC)
 IP20
-±0°..+60°C
+-20°..+60°C
 
-\#74143
+\#92976

@@ -42,5 +42,5 @@ Before submitting a device for warranty repair (RMA), work through the checks be
 | Case is bent or damaged | Inspect the packaging for damage. Shipping damage should be reported to the shipping company. |
 
 :::info
-If none of the above steps resolve the issue, contact [MikroTik support](https://mikrotik.com/support) with a description of the problem and a [support output file (`supout.rif`)](../getting-started/supout-rif).
+If none of the above steps resolve the issue, contact [MikroTik support](https://mikrotik.com/support) with a description of the problem and a [support output file (`supout.rif`)](../../getting-started/supout-rif/).
 :::

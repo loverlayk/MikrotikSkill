@@ -81,8 +81,8 @@ In case you already have a DHCP-server in the topology that is responsible for p
 ![Internet connected to a gateway router with a DHCP server, the AP as a DHCP client behind it and a station linked to the AP](./img/configuring-outdoor-cpe-to-ap-links-01.webp)
 
 1. Ensure that the AP has a [bridge interface](../../bridging-and-switching/index.md#example) added and that all Ethernet and WiFi ports [are a part of it](../../bridging-and-switching/index.md#example-1).
-2. Set up [DHCP-client](../../network-management/dhcp/client) on that bridge or, statically, add an [IP address](../../getting-started/networking-fundamentals/index.md#address-configuration) and a [default route](../../user-guides/routing-and-networking-protocols/routing-decision.md#default-route), instead.
-3. Change [interface list members](../../cli-reference/interface/list/member) roles if required.
+2. Set up [DHCP-client](../../../network-management/dhcp/client/) on that bridge or, statically, add an [IP address](../../getting-started/networking-fundamentals/index.md#address-configuration) and a [default route](../../user-guides/routing-and-networking-protocols/routing-decision.md#default-route), instead.
+3. Change [interface list members](../../../cli-reference/interface/list/member/) roles if required.
 
 #### Scenario #2
 
@@ -90,8 +90,8 @@ In case you want to have the AP itself act as a DHCP-server for stations:
 
 ![Internet connected directly to the AP, which is the gateway router and DHCP server for the station](./img/configuring-outdoor-cpe-to-ap-links-02.webp)
 
-1. Configure an ethernet port as an uplink/WAN port, i.e. set up a [DHCP-client](../../network-management/dhcp/client) or [static IP](../../getting-started/networking-fundamentals/index.md#address-configuration) for the ethernet interface, set up a default [route](../../user-guides/routing-and-networking-protocols/routing-decision.md) and categorize the port as a "WAN" port in the [interface list](../../cli-reference/interface/list) settings.
-2. Set up a [DHCP-server](../../network-management/dhcp/server) on top of the WiFi interface (or on top of the bridge, which WiFi port is a part of) and add a respective  [IP address](../../getting-started/networking-fundamentals/index.md#address-configuration) to that interface.
+1. Configure an ethernet port as an uplink/WAN port, i.e. set up a [DHCP-client](../../../network-management/dhcp/client/) or [static IP](../../getting-started/networking-fundamentals/index.md#address-configuration) for the ethernet interface, set up a default [route](../../user-guides/routing-and-networking-protocols/routing-decision.md) and categorize the port as a "WAN" port in the [interface list](../../../cli-reference/interface/list/) settings.
+2. Set up a [DHCP-server](../../../network-management/dhcp/server/) on top of the WiFi interface (or on top of the bridge, which WiFi port is a part of) and add a respective  [IP address](../../getting-started/networking-fundamentals/index.md#address-configuration) to that interface.
 
 ## Station setup
 
@@ -129,9 +129,9 @@ An example of such a topology:
 
 This type of setup requires the CPE to have:
 
-1. The WiFi interface categorized as "WAN" port in the [interface list members](../../cli-reference/interface/list/member) menu.
-2. a [DHCP-server](../../network-management/dhcp/server) running on the "other/ethernet" interfaces (it is suggested to ensure that AP's DHCP server and Station's DHCP server networks do not use the same subnet, as it can lead to layer3/routing issues).
-3. a [DHCP-client](../../network-management/dhcp/client) or a [static IP](../../getting-started/networking-fundamentals/index.md#address-configuration) applied to the WiFi interface and a [default route](../../user-guides/routing-and-networking-protocols/routing-decision.md) configured.
+1. The WiFi interface categorized as "WAN" port in the [interface list members](../../../cli-reference/interface/list/member/) menu.
+2. a [DHCP-server](../../../network-management/dhcp/server/) running on the "other/ethernet" interfaces (it is suggested to ensure that AP's DHCP server and Station's DHCP server networks do not use the same subnet, as it can lead to layer3/routing issues).
+3. a [DHCP-client](../../../network-management/dhcp/client/) or a [static IP](../../getting-started/networking-fundamentals/index.md#address-configuration) applied to the WiFi interface and a [default route](../../user-guides/routing-and-networking-protocols/routing-decision.md) configured.
 4. [`mode=station`](../user-guides/wireless-station-modes.md#mode-station) configured in the WiFi settings.
 
 #### Scenario #2
@@ -145,9 +145,9 @@ An example of such a topology:
 This type of setup requires the CPE to have:
 
 1. All ports (WiFi and Ethernet) are added into the same [bridge interface](../../bridging-and-switching/index.md#example).
-2. The bridge is categorized as a "LAN" interface in the [interface list members](../../cli-reference/interface/list/member) menu.
-3. A [DHCP-server](../../network-management/dhcp/server) is disabled.
-4. A [DHCP-client](../../network-management/dhcp/client) or a [static IP](../../getting-started/networking-fundamentals/index.md#address-configuration) is applied to the bridge interface.
+2. The bridge is categorized as a "LAN" interface in the [interface list members](../../../cli-reference/interface/list/member/) menu.
+3. A [DHCP-server](../../../network-management/dhcp/server/) is disabled.
+4. A [DHCP-client](../../../network-management/dhcp/client/) or a [static IP](../../getting-started/networking-fundamentals/index.md#address-configuration) is applied to the bridge interface.
 5. [`mode=station-bridge`](../user-guides/wireless-station-modes.md#mode-station-bridge) is configured in the WiFi settings:
 
 ```ros

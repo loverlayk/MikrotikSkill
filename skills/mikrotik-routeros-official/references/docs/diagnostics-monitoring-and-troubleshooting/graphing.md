@@ -45,7 +45,7 @@ To graph every interface, add a rule with `interface=all`.
 
 ## Graph simple queues
 
-If you limit each customer with a [simple queue](../firewall-and-quality-of-service/queues/simple-queue), you can graph every queue and let each customer see the graph of their own queue. For example, with these customer queues:
+If you limit each customer with a [simple queue](../../firewall-and-quality-of-service/queues/simple-queue/), you can graph every queue and let each customer see the graph of their own queue. For example, with these customer queues:
 
 ```ros
 /queue/simple/add name=customer-12 target=192.168.88.12/32 \
@@ -95,9 +95,9 @@ The graph pages need no login. A client sees a graph when its address is in the 
 - A disabled rule does not show its graphs.
 - The `interface` or `simple-queue` of a rule cannot be changed: remove the rule and add a new one.
 
-The graphs are served by the router's web server, on HTTP by the `www` service and on HTTPS by `www-ssl`, which needs a certificate. The firewall of the default configuration drops connections to the router from the internet, so the graphs are reachable only from the LAN. To limit which addresses can reach the web server at all (WebFig and the REST API included), set `available-from` of these services in [Services](../system-information-and-utilities/services).
+The graphs are served by the router's web server, on HTTP by the `www` service and on HTTPS by `www-ssl`, which needs a certificate. The firewall of the default configuration drops connections to the router from the internet, so the graphs are reachable only from the LAN. To limit which addresses can reach the web server at all (WebFig and the REST API included), set `available-from` of these services in [Services](../../system-information-and-utilities/services/).
 
-To show the graphs to customers without the WebFig login page, turn off WebFig in [`/ip/service/webserver`](../cli-reference/ip/service/webserver) and manage the router with WinBox or SSH:
+To show the graphs to customers without the WebFig login page, turn off WebFig in [`/ip/service/webserver`](../../cli-reference/ip/service/webserver/) and manage the router with WinBox or SSH:
 
 ```ros
 /ip/service/webserver/set webfig-plain=no webfig-secure=no
@@ -163,4 +163,4 @@ The index links the names URL-encoded, for example `/graphs/queue/customer%2D12/
 - `interface=all` graphs every interface, also disabled ones and the loopback interface `lo`.
 - Graphing rules have no comment: a `comment` given to `add` is not kept.
 
-For all settings, see [`/tool/graphing`](../cli-reference/tool/graphing/) in the CLI reference.
+For all settings, see [`/tool/graphing`](../../cli-reference/tool/graphing/) in the CLI reference.

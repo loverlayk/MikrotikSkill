@@ -8,7 +8,7 @@
 **Syscap:** cloud-vpn
 **Type:** Settings Directory
 
-State of the File Share service: its DNS name, certificate and connection to the relay servers. The service starts with the first share in [`/ip/cloud/back-to-home-file`](../) and stops when the last one is removed. For an explanation, see [How File Share works](../../../../../network-management/cloud/file-share#how-file-share-works).
+State of the File Share service: its DNS name, certificate and connection to the relay servers. The service starts with the first share in [`/ip/cloud/back-to-home-file`](../) and stops when the last one is removed. For an explanation, see [How File Share works](../../../../../network-management/cloud/file-share/#how-file-share-works).
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="prefer-relay-code" typ="string">Code of the relay region to prefer, from `relay-regions`, for example `EUR1`. When it is empty, the router picks a relay by its round-trip time (`relay-rtts`). Default: empty.</ArgTableRow>

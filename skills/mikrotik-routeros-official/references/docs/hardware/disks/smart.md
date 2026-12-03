@@ -4,12 +4,12 @@
 
 # S.M.A.R.T. info
 
-[*S.M.A.R.T. info CLI Reference*](../../cli-reference/disk/smart-info)
+[*S.M.A.R.T. info CLI Reference*](../../../cli-reference/disk/smart-info/)
 
 S.M.A.R.T. (Self-Monitoring, Analysis and Reporting Technology) is a monitoring system built into modern storage drives. It lets you read diagnostics of the drive: overall health, temperature, use, error counters and, for NVMe drives, the SMART/Health attributes.
 
 :::info
-S.M.A.R.T. information requires the [Storage](../../storage/) package.
+S.M.A.R.T. information requires the [Storage](../../../storage/) package.
 :::
 
 For any attached storage device that supports S.M.A.R.T., read the diagnostics with the `/disk/smart-info` command:
@@ -97,4 +97,4 @@ Some USB enclosures cannot pass S.M.A.R.T. information through. If the drive is 
 
 ## Related
 
-- [Disks](./)  -  formatting, mounting and managing drives.
+- [Disks](../)  -  formatting, mounting and managing drives.

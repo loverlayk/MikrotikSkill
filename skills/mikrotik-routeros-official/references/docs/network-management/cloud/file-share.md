@@ -4,7 +4,7 @@
 
 # File Share
 
-File Share makes a directory or a single file on the router's storage, for example a USB drive, available on the internet through a link. The router serves each share over HTTPS at `https://<serial>.routingthecloud.net/s/<key>`, where `<serial>` is the router's serial number and `<key>` is the random key of the share. The router gets a Let's Encrypt certificate for the name by itself. When the router cannot be reached from the internet directly, the connection goes through a MikroTik relay server (see [How the router reaches the cloud](./#how-the-router-reaches-the-cloud)). Visitors need only the link, and you can let them upload files as well.
+File Share makes a directory or a single file on the router's storage, for example a USB drive, available on the internet through a link. The router serves each share over HTTPS at `https://<serial>.routingthecloud.net/s/<key>`, where `<serial>` is the router's serial number and `<key>` is the random key of the share. The router gets a Let's Encrypt certificate for the name by itself. When the router cannot be reached from the internet directly, the connection goes through a MikroTik relay server (see [How the router reaches the cloud](../#how-the-router-reaches-the-cloud)). Visitors need only the link, and you can let them upload files as well.
 
 ## Share a directory or file
 
@@ -83,7 +83,7 @@ When you add the first share, the router creates a private key and requests a Le
 
 The router asks the relay server to test whether the router can be reached from the internet directly. When it cannot, for example behind NAT, the router keeps a connection to a relay open, and the name resolves to the relay. The relay forwards the encrypted connections of visitors to the router, and the router does not listen on TCP port 443 on its own addresses. When another service, such as `www-ssl` (WebFig over HTTPS), already uses TCP port 443 on the router, File Share also uses the relay. `relay-ipv4-status` and `relay-ipv6-status` in `/ip/cloud/back-to-home-file/settings` show the connection to the relay.
 
-[Back To Home](./back-to-home) users with `file-access` use the same service. Adding such a user also makes the router request the certificate.
+[Back To Home](../back-to-home/) users with `file-access` use the same service. Adding such a user also makes the router request the certificate.
 
 ### What changes on the router
 
@@ -91,4 +91,4 @@ The router asks the relay server to test whether the router can be reached from 
 - The certificate is stored in `/certificate` as `fileshare-<serial>.routingthecloud.net`. It is managed by the ACME client, and the router schedules its renewal; the `certificate,info` log shows when it was created, imported and when the next update is due.
 - After the last share is removed, `enabled` in `/ip/cloud/back-to-home-file/settings` is `no`, but `dns-name` stays in the settings.
 
-For all properties, see [`/ip/cloud/back-to-home-file`](../../cli-reference/ip/cloud/back-to-home-file/) and [`/ip/cloud/back-to-home-file/settings`](../../cli-reference/ip/cloud/back-to-home-file/settings/) in the CLI reference.
+For all properties, see [`/ip/cloud/back-to-home-file`](../../../cli-reference/ip/cloud/back-to-home-file/) and [`/ip/cloud/back-to-home-file/settings`](../../../cli-reference/ip/cloud/back-to-home-file/settings/) in the CLI reference.

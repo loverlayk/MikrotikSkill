@@ -6,7 +6,7 @@
 
 The scheduler runs RouterOS commands, or a script from `/system/script`, at a set time, repeatedly at an interval, every time the router starts, or on selected weekdays. Use it for tasks such as nightly backups, switching interfaces or bandwidth limits by time of day, and notifications. Each entry in `/system/scheduler` holds the schedule and the commands to run in `on-event`.
 
-The scheduler is not available when the [device mode](device-mode) is `home`, and entries cannot be created or enabled while the device is flagged.
+The scheduler is not available when the [device mode](../device-mode/) is `home`, and entries cannot be created or enabled while the device is flagged.
 
 ## Run a script every day
 
@@ -41,7 +41,7 @@ When `start-date` is not given, the entry starts on the day it is added. `next-r
    run-count=0 next-run=2026-09-26 03:00:00
 ```
 
-To pause an entry without removing it, disable it with `/system/scheduler/disable nightly-backup`. To encrypt the backup file, add `password=` to `/system/backup/save`. See [Backup](../getting-started/configuration-management/backup) for restoring the files.
+To pause an entry without removing it, disable it with `/system/scheduler/disable nightly-backup`. To encrypt the backup file, add `password=` to `/system/backup/save`. See [Backup](../../getting-started/configuration-management/backup/) for restoring the files.
 
 ## Run commands without a script
 
@@ -77,7 +77,7 @@ An entry with `start-time=startup` runs every time the router starts. It runs ea
 /system/scheduler/add name=boot-notify start-time=startup on-event=boot-notify
 ```
 
-The email examples on this page need a working email server configuration in `/tool/e-mail`. See [E-mail](e-mail).
+The email examples on this page need a working email server configuration in `/tool/e-mail`. See [E-mail](../e-mail/).
 
 With a non-zero `interval`, a `startup` entry does not run at startup itself: the first run comes one interval after startup, and the entry then runs every interval. To run a script at startup and also at regular intervals, create two entries.
 
@@ -110,7 +110,7 @@ On a Friday evening, the next runs are on Friday at 18:00 and on Monday at 08:00
 ```
 
 :::tip
-To allow or block traffic by time of day, use the `time` matcher of the [firewall filter](../cli-reference/ip/firewall/filter/) instead of enabling and disabling rules with the scheduler, for example `time=08:00:00-18:00:00,mon,tue,wed,thu,fri`. The rule then applies by itself, without scheduler entries.
+To allow or block traffic by time of day, use the `time` matcher of the [firewall filter](../../cli-reference/ip/firewall/filter/) instead of enabling and disabling rules with the scheduler, for example `time=08:00:00-18:00:00,mon,tue,wed,thu,fri`. The rule then applies by itself, without scheduler entries.
 :::
 
 ## How the schedule is calculated
@@ -135,13 +135,13 @@ Entries due at the same moment start together, in no fixed order. When tasks mus
 
 ### Reboots and the clock
 
-A reboot resets `run-count` to 0. Schedules follow the router's local time and time zone, see [Clock](clock). Keep the clock synchronized, for example with [NTP](ntp); after a startup, the clock can differ from the real time until it is synchronized.
+A reboot resets `run-count` to 0. Schedules follow the router's local time and time zone, see [Clock](../clock/). Keep the clock synchronized, for example with [NTP](../ntp/); after a startup, the clock can differ from the real time until it is synchronized.
 
 ## Permissions
 
 Each entry runs its commands with the policies in `policy`. By default, these are the policies of the user who adds the entry, limited to the policies that apply to scripts. `owner` shows that user. Commands that need a policy the entry does not have fail, and the log shows `not enough permissions (9)` with the name of the entry.
 
-When `on-event` is the name of a script, the script also runs with the entry's policies. RouterOS refuses to run a script whose own policy includes rights the entry does not have. To run a script with only its own policies, use `/system/script/run <name> use-script-permissions` in `on-event`. See [Script permissions](../developer-guides/scripting/#script-permissions).
+When `on-event` is the name of a script, the script also runs with the entry's policies. RouterOS refuses to run a script whose own policy includes rights the entry does not have. To run a script with only its own policies, use `/system/script/run <name> use-script-permissions` in `on-event`. See [Script permissions](../../developer-guides/scripting/#script-permissions).
 
 ## More examples
 
@@ -184,11 +184,11 @@ The following script checks for a new RouterOS version every morning at 09:00. W
     on-event=update-check
 ```
 
-The script only reports the new version; install it at a time you choose, see [Upgrade](../getting-started/installation-and-upgrade/upgrade).
+The script only reports the new version; install it at a time you choose, see [Upgrade](../../getting-started/installation-and-upgrade/upgrade/).
 
 ### Change the guest Wi-Fi password every week
 
-The following script sets a new random password for the [WiFi](../wireless/wifi/) security profile `guest` every Monday at 06:00 and sends it by email, for example to the reception desk. The character set leaves out characters that are easy to confuse, such as `0`, `O`, `1` and `l`:
+The following script sets a new random password for the [WiFi](../../wireless/wifi/) security profile `guest` every Monday at 06:00 and sends it by email, for example to the reception desk. The character set leaves out characters that are easy to confuse, such as `0`, `O`, `1` and `l`:
 
 ```ros
 /system/script/add name=guest-password source={
@@ -206,7 +206,7 @@ Guests need the new password to connect after the change.
 
 ### Limit guest bandwidth during business hours
 
-The following [simple queue](../firewall-and-quality-of-service/queues/) limits a guest network to 50 Mbps. On working days from 08:00 to 18:00 the limit drops to 10 Mbps, so guests do not slow down the office connection:
+The following [simple queue](../../firewall-and-quality-of-service/queues/) limits a guest network to 50 Mbps. On working days from 08:00 to 18:00 the limit drops to 10 Mbps, so guests do not slow down the office connection:
 
 ```ros
 /queue/simple/add name=guest target=10.0.20.0/24 max-limit=50M/50M
@@ -237,4 +237,4 @@ script,error,debug (scheduler:email-backup) failure: error connecting to server 
 
 `/system/scheduler/reset` clears `on-event` and sets `interval` to `0s`. It does not reset `run-count`.
 
-For all properties, see [`/system/scheduler`](../cli-reference/system/scheduler) in the CLI reference.
+For all properties, see [`/system/scheduler`](../../cli-reference/system/scheduler/) in the CLI reference.

@@ -4,7 +4,7 @@
 
 # Road warrior with EAP and User Manager
 
-With EAP, the users of an IKEv2 server log in with a user name and a password. The router passes the authentication to a RADIUS server. This page uses [User Manager](../../authentication-authorization-accounting/user-manager), the RADIUS server of RouterOS, on the same router. The computers and phones of the users need no client certificate, and their built-in IKEv2 clients work.
+With EAP, the users of an IKEv2 server log in with a user name and a password. The router passes the authentication to a RADIUS server. This page uses [User Manager](../../../authentication-authorization-accounting/user-manager/), the RADIUS server of RouterOS, on the same router. The computers and phones of the users need no client certificate, and their built-in IKEv2 clients work.
 
 ```mermaid
 graph LR
@@ -14,13 +14,13 @@ graph LR
 
 ## What you need
 
-1. A DNS name for the public address of the router. [IP Cloud](../../network-management/cloud/) gives one.
+1. A DNS name for the public address of the router. [IP Cloud](../../../network-management/cloud/) gives one.
 2. TCP port 80 of the router reachable from the internet, for the certificate. If the router is behind NAT, forward the port.
 3. The `user-manager` package on the router.
 
 ## Get a certificate
 
-EAP-MSCHAPv2 needs a TLS handshake, so the server needs a certificate that the clients can check. A Let's Encrypt certificate is checked by most systems without any setup on the client. Get one with [`/certificate/add-acme`](../../cli-reference/certificate/add-acme) for the DNS name of the router: [Certificates](../../authentication-authorization-accounting/certificates) describes the command. The certificate authority checks the name through TCP port 80 of the router, so this port must be open from the internet while the certificate is made and renewed, and it is the port of the `www` service: do not leave management access open to the internet on it.
+EAP-MSCHAPv2 needs a TLS handshake, so the server needs a certificate that the clients can check. A Let's Encrypt certificate is checked by most systems without any setup on the client. Get one with [`/certificate/add-acme`](../../../cli-reference/certificate/add-acme/) for the DNS name of the router: [Certificates](../../../authentication-authorization-accounting/certificates/) describes the command. The certificate authority checks the name through TCP port 80 of the router, so this port must be open from the internet while the certificate is made and renewed, and it is the port of the `www` service: do not leave management access open to the internet on it.
 
 The certificate then exists in the certificate store:
 
@@ -72,7 +72,7 @@ The identity uses `auth-method=eap-radius` and the certificate of the server:
     policy-template-group=ike2-policies
 ```
 
-In the firewall, accept IKE and ESP from the internet: see [Firewall and routing for IPsec](firewall-and-routing) for the rules.
+In the firewall, accept IKE and ESP from the internet: see [Firewall and routing for IPsec](../firewall-and-routing/) for the rules.
 
 When a user is connected, the server shows the user name and the address of the client. In this output the user is `tst`:
 
@@ -84,11 +84,11 @@ Columns: ID, STATE, UPTIME, PH2-TOTAL, REMOTE-ADDRESS, DYNAMIC-ADDRESS
 0 R tst  established  5s              1  203.0.113.2     192.168.77.253 
 ```
 
-For a split tunnel and DNS servers, see [Road warrior with certificates](road-warrior-ikev2-certificates): the mode config settings are the same.
+For a split tunnel and DNS servers, see [Road warrior with certificates](../road-warrior-ikev2-certificates/): the mode config settings are the same.
 
 ## Connect a RouterOS client
 
-A RouterOS router can also be the client. It needs the CA that signed the server certificate as a trusted [certificate](../../authentication-authorization-accounting/certificates); in this example the CA certificate has the name `ca` on the client. The profile, the proposal, the policy group, the template, the mode config and the peer are the same as for a client with a certificate; the identity has the user name and the password:
+A RouterOS router can also be the client. It needs the CA that signed the server certificate as a trusted [certificate](../../../authentication-authorization-accounting/certificates/); in this example the CA certificate has the name `ca` on the client. The profile, the proposal, the policy group, the template, the mode config and the peer are the same as for a client with a certificate; the identity has the user name and the password:
 
 ```ros
 /ip/ipsec/identity/add peer=office auth-method=eap \
@@ -123,8 +123,8 @@ The router sends RADIUS accounting for IPsec users by default. To also record th
 
 ## Read more
 
-- [IPsec](./): how IKE works, the menus, the algorithms
-- [Road warrior with certificates](road-warrior-ikev2-certificates): split tunnel, DNS, clients of other systems
-- [User Manager](../../authentication-authorization-accounting/user-manager)
-- [RADIUS](../../authentication-authorization-accounting/radius)
-- [Troubleshooting](troubleshooting)
+- [IPsec](../): how IKE works, the menus, the algorithms
+- [Road warrior with certificates](../road-warrior-ikev2-certificates/): split tunnel, DNS, clients of other systems
+- [User Manager](../../../authentication-authorization-accounting/user-manager/)
+- [RADIUS](../../../authentication-authorization-accounting/radius/)
+- [Troubleshooting](../troubleshooting/)

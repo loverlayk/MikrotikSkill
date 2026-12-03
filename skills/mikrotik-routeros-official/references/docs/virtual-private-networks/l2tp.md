@@ -6,7 +6,7 @@
 
 The Layer Two Tunneling Protocol (L2TP, [RFC 2661](https://tools.ietf.org/html/rfc2661)) carries a PPP link over an IP network. RouterOS uses it in two ways:
 
-- An L2TP server gives remote users and remote routers a PPP connection into the network. The users and their settings are in the PPP user database or on a RADIUS server: see [PPP AAA](../../authentication-authorization-accounting/ppp-aaa).
+- An L2TP server gives remote users and remote routers a PPP connection into the network. The users and their settings are in the PPP user database or on a RADIUS server: see [PPP AAA](../../authentication-authorization-accounting/ppp-aaa/).
 - L2TP Ether connects two sites at layer 2: it carries Ethernet frames with L2TPv3 ([RFC 3931](https://tools.ietf.org/html/rfc3931)).
 
 L2TP runs over IPv4 and IPv6. It uses UDP port 1701 for both the control and the data packets, so it passes most firewalls and NAT.
@@ -122,7 +122,7 @@ All three rules are needed: the client connects only when the last one is in pla
 
 For L2TP without IPsec, one rule accepts UDP port 1701, without `ipsec-policy`.
 
-A connected user can reach the devices of the LAN, but not the services of the router. [PPP AAA](../../authentication-authorization-accounting/ppp-aaa) shows how to limit what the users reach.
+A connected user can reach the devices of the LAN, but not the services of the router. [PPP AAA](../../authentication-authorization-accounting/ppp-aaa/) shows how to limit what the users reach.
 
 ## Connect a branch office
 
@@ -146,7 +146,7 @@ On the branch router, add the client and a route to the office LAN through it:
 ```
 
 - The two LANs must use different networks.
-- For a tunnel between two routers with static addresses, [IPsec](../ipsec/site-to-site) or [WireGuard](../wireguard) needs no PPP users.
+- For a tunnel between two routers with static addresses, [IPsec](../ipsec/site-to-site/) or [WireGuard](../wireguard/) needs no PPP users.
 
 ## Send large packets and bridge Ethernet
 
@@ -268,7 +268,7 @@ Log the `l2tp` topic on the passive side to see why a tunnel does not come up:
 
 ## Read more
 
-- [`/interface/l2tp-server/server`](../../cli-reference/interface/l2tp-server/server), [`/interface/l2tp-server`](../../cli-reference/interface/l2tp-server/), [`/interface/l2tp-client`](../../cli-reference/interface/l2tp-client/), [`/interface/l2tp-ether`](../../cli-reference/interface/l2tp-ether/)
-- [PPP AAA](../../authentication-authorization-accounting/ppp-aaa)
+- [`/interface/l2tp-server/server`](../../cli-reference/interface/l2tp-server/server/), [`/interface/l2tp-server`](../../cli-reference/interface/l2tp-server/), [`/interface/l2tp-client`](../../cli-reference/interface/l2tp-client/), [`/interface/l2tp-ether`](../../cli-reference/interface/l2tp-ether/)
+- [PPP AAA](../../authentication-authorization-accounting/ppp-aaa/)
 - [IPsec](../ipsec/)
-- [LAC and LNS setup with Cisco as LAC](lac-and-lns-setup-with-cisco-as-lac)
+- [LAC and LNS setup with Cisco as LAC](lac-and-lns-setup-with-cisco-as-lac/)

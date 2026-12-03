@@ -7,10 +7,10 @@
 ## tool/traceroute 
 **Type:** Command
 
-Traces the path to a host: sends probes with a growing TTL and lists the routers that answer, with loss and round-trip statistics for each hop. The trace repeats every second until you stop it, until `count` rounds are done or until `duration` ends. For examples and how to read the results, see [Traceroute](../../diagnostics-monitoring-and-troubleshooting/traceroute).
+Traces the path to a host: sends probes with a growing TTL and lists the routers that answer, with loss and round-trip statistics for each hop. The trace repeats every second until you stop it, until `count` rounds are done or until `duration` ends. For examples and how to read the results, see [Traceroute](../../../diagnostics-monitoring-and-troubleshooting/traceroute/).
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
-<ArgTableRow arg="address" typ="address (flags=46viD)">IP or IPv6 address, or DNS name, of the destination. A name is resolved by the router's DNS resolver. See [address flags](../../cli-reference/#address-flags).</ArgTableRow>
+<ArgTableRow arg="address" typ="address (flags=46viD)">IP or IPv6 address, or DNS name, of the destination. A name is resolved by the router's DNS resolver. See [address flags](../../#address-flags).</ArgTableRow>
 <ArgTableRow arg="port" typ="num">Destination UDP port of the probes with `protocol=udp`. Every probe uses the same port. Default: 33434.</ArgTableRow>
 <ArgTableRow arg="size" typ="num">Size of each probe as a whole IP packet, in bytes, including the IP header. Default: 28, which is an IPv4 probe without payload.</ArgTableRow>
 <ArgTableRow arg="dscp" typ="num">DSCP value set in the IP header of the probes.</ArgTableRow>

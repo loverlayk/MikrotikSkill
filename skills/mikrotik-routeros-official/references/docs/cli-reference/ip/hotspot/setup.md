@@ -7,7 +7,7 @@
 ## ip/hotspot/setup 
 **Type:** Command
 
-The `/ip/hotspot/setup` command asks the questions below and creates a HotSpot server, its server profile, the first user, and, where they are missing, the IP address, the IP pool, the DHCP server, and the masquerade rule. See the [HotSpot](../../../authentication-authorization-accounting/hotspot-captive-portal) guide.
+The `/ip/hotspot/setup` command asks the questions below and creates a HotSpot server, its server profile, the first user, and, where they are missing, the IP address, the IP pool, the DHCP server, and the masquerade rule. See the [HotSpot](../../../../authentication-authorization-accounting/hotspot-captive-portal/) guide.
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
 <ArgTableRow arg="interface" typ="alt { interface1: iface_enum

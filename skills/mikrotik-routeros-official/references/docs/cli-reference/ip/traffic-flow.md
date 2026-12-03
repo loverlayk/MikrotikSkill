@@ -6,7 +6,7 @@
 
 ## ip/traffic-flow 
 **Type:** Settings Directory
-Traffic-Flow (NetFlow/IPFIX-compatible) configuration. Turn it on with `enabled=yes` and add export destinations under [`target`](target). Flows pass only through the CPU path of the router, so HW-offloaded traffic cannot be exported. See the [Traffic Flow](../../../diagnostics-monitoring-and-troubleshooting/traffic-flow) guide.
+Traffic-Flow (NetFlow/IPFIX-compatible) configuration. Turn it on with `enabled=yes` and add export destinations under [`target`](target/). Flows pass only through the CPU path of the router, so HW-offloaded traffic cannot be exported. See the [Traffic Flow](../../../diagnostics-monitoring-and-troubleshooting/traffic-flow/) guide.
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="enabled" typ="bool">Enable or disable the Traffic-Flow service</ArgTableRow>

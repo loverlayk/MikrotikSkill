@@ -7,7 +7,7 @@
 ## radius/incoming/monitor 
 **Type:** Command
 
-Shows the counters of the Disconnect and CoA requests. See [RADIUS](../../../authentication-authorization-accounting/radius) for the full guide.
+Shows the counters of the Disconnect and CoA requests. See [RADIUS](../../../../authentication-authorization-accounting/radius/) for the full guide.
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
 <ArgTableRow arg="requests" typ="num">Valid requests received.</ArgTableRow>

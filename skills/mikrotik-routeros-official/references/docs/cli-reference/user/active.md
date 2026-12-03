@@ -7,16 +7,16 @@
 ## user/active 
 **Type:** Directory
 
-Currently logged-in management sessions. All properties are read-only. Terminate a session with `/user/active/remove`. See [User](../../authentication-authorization-accounting/user) for the full guide.
+Currently logged-in management sessions. All properties are read-only. Terminate a session with `/user/active/remove`. See [User](../../../authentication-authorization-accounting/user/) for the full guide.
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
-<ArgTableRow arg="R" typ="radius">User authenticated through RADIUS (see [`/user/aaa`](aaa)).</ArgTableRow>
+<ArgTableRow arg="R" typ="radius">User authenticated through RADIUS (see [`/user/aaa`](../aaa/)).</ArgTableRow>
 <ArgTableRow arg="M" typ="by-romon">Session came through RoMON; `by-romon` holds the MAC address of the RoMON agent.</ArgTableRow>
 </ArgTable>
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
 <ArgTableRow arg="when" typ="date">Date and time the session logged in.</ArgTableRow>
-<ArgTableRow arg="name" typ="string">Name of the logged-in user from [`/user`](.).</ArgTableRow>
+<ArgTableRow arg="name" typ="string">Name of the logged-in user from [`/user`](../).</ArgTableRow>
 <ArgTableRow arg="address" typ="alt { ip: ipAddr
 , ip6: ip6Addr
 , address: macAddr

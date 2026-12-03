@@ -7,7 +7,7 @@
 ## ppp/l2tp-secret 
 **Type:** Directory
 
-Secrets of L2TP tunnels, by client address. See [PPP AAA](../../authentication-authorization-accounting/ppp-aaa) for the full guide.
+Secrets of L2TP tunnels, by client address. See [PPP AAA](../../../authentication-authorization-accounting/ppp-aaa/) for the full guide.
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="address" typ="alt { address: ipPrefix

@@ -18,7 +18,7 @@ WebFig supports three primary functions:
 
 ## Connecting to a Router
 
-As described in the [First Time Configuration](../getting-started/first-time-configuration) section, the device is accessible by default using the username **admin** and either no password or a default password provided on the device label (depending on the model). Open a web browser and enter the device IP address in the address bar; by default this is `192.168.88.1`. Ensure the management device is configured with an IP address in the same subnet (for example, `192.168.88.2`), otherwise Layer 3 connectivity does not work.
+As described in the [First Time Configuration](../../getting-started/first-time-configuration/) section, the device is accessible by default using the username **admin** and either no password or a default password provided on the device label (depending on the model). Open a web browser and enter the device IP address in the address bar; by default this is `192.168.88.1`. Ensure the management device is configured with an IP address in the same subnet (for example, `192.168.88.2`), otherwise Layer 3 connectivity does not work.
 
 ![WebFig login page with Login and Password fields and links to Apps, Graphs, License and Help](./img/webfig_01.png)
 
@@ -98,7 +98,7 @@ Before choosing this option, note how it interacts with a LAN-only setup:
 
 - Public CAs do not issue certificates for private IP addresses, so this does **not** remove the warning when you open WebFig at `https://192.168.88.1`.
 - The certificate is valid only for its domain name, so you must browse to WebFig by that name. For the name to resolve to the router inside the LAN, you generally need a local (split-horizon) DNS entry pointing it at the LAN address.
-- The DNS-01 challenge — used for [IP Cloud](../network-management/cloud/#ddns) `<id>.sn.mynetname.net` names — needs no inbound WAN port, so it still works even though the firewall blocks WebFig from the WAN.
+- The DNS-01 challenge — used for [IP Cloud](../../network-management/cloud/#ddns) `<id>.sn.mynetname.net` names — needs no inbound WAN port, so it still works even though the firewall blocks WebFig from the WAN.
 
 Request a certificate for the router's IP Cloud DDNS name:
 

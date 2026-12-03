@@ -111,4 +111,4 @@ You should specify routes to specific internal subnets in the [ZeroTier cloud co
 
 ## Self-hosted controller
 
-A RouterOS router can host a ZeroTier network itself: the controller of the `zerotier` package admits the members and gives them their addresses and routes, without ZeroTier Central. The members still reach the controller through ZeroTier's root servers, so they need internet access. For a configuration example, see [Self-hosted ZeroTier controller on a hAP ax³](zerotier-controller).
+A RouterOS router can host a ZeroTier network itself: the controller of the `zerotier` package admits the members and gives them their addresses and routes, without ZeroTier Central. The members still reach the controller through ZeroTier's root servers, so they need internet access. For a configuration example, see [Self-hosted ZeroTier controller on a hAP ax³](../zerotier-controller/).

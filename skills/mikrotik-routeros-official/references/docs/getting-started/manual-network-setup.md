@@ -4,7 +4,7 @@
 
 # Manual Network Setup (No Default Configuration)
 
-Most MikroTik routers ship with a [default configuration](./configuration-management/default-configurations) that already provides a bridge, a LAN IP address, a DHCP server, and a basic firewall. If you keep the default configuration, you can skip this page.
+Most MikroTik routers ship with a [default configuration](../configuration-management/default-configurations/) that already provides a bridge, a LAN IP address, a DHCP server, and a basic firewall. If you keep the default configuration, you can skip this page.
 
 Follow the steps below only if your device has **no default configuration**, or if you have reset it to a clean state.
 
@@ -12,7 +12,7 @@ Follow the steps below only if your device has **no default configuration**, or 
 
 1. Connect the Internet cable to the router's **ether1** port.
 2. Connect your computer to any other **Ethernet** port.
-3. Open WinBox and locate the router using Neighbor Discovery. For detailed instructions, see the [WinBox article](../management-tools/winbox).
+3. Open WinBox and locate the router using Neighbor Discovery. For detailed instructions, see the [WinBox article](../../management-tools/winbox/).
 4. Select the router's MAC address and click **Connect**.
 
 To start with a completely clean configuration, run the following command:
@@ -100,7 +100,7 @@ lease time: 1800 [enter]
 </TabItem>
 <TabItem value="winbox" label="WinBox / WebFig">
 
-The DHCP Server Setup wizard is also available in [WinBox](../management-tools/winbox) and [WebFig](../management-tools/webfig):
+The DHCP Server Setup wizard is also available in [WinBox](../../management-tools/winbox/) and [WebFig](../../management-tools/webfig/):
 
 - Navigate to the **IP → DHCP Server** window, ensuring the **DHCP** tab is selected.
 - Click the <kbd>**DHCP Setup**</kbd> button to open a new dialog.

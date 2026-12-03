@@ -7,7 +7,7 @@
 ## ip/socks/users 
 **Type:** Directory
 
-Users for SOCKS5 username/password authentication, used when [`/ip/socks`](.) has `auth-method=password`. New users are created enabled. For more information, see [SOCKS](../../../network-management/socks).
+Users for SOCKS5 username/password authentication, used when [`/ip/socks`](../) has `auth-method=password`. New users are created enabled. For more information, see [SOCKS](../../../../network-management/socks/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">disabled. The user cannot authenticate. New users are created enabled.</ArgTableRow>

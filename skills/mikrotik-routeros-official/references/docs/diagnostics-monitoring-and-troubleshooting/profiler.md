@@ -15,7 +15,7 @@ Processes are grouped by type (classifiers), for example `wireless`, `bridging` 
 On multi-core systems, the `cpu` parameter selects the view: `cpu=total` (the default) averages the usage across all cores, so one fully busy core of four shows as 25%, `cpu=all` shows every core separately with per-core `cpuN` summary rows, and `cpu=<number>` shows only that core. Both views are demonstrated in the example below.
 Without a `duration`, the profile keeps refreshing until you stop it; `freeze-frame-interval` (in seconds) sets how often a new frame is printed, and each frame shows the usage measured since the previous frame. With `duration`, the tool stops after the given number of seconds. The first one or two frames show only the `total` row before the sampled data arrives.
 
-For a plain per-core load summary without the process split (for example for scripts), use [`/system/resource/cpu/print`](../cli-reference/system/resource/cpu).
+For a plain per-core load summary without the process split (for example for scripts), use [`/system/resource/cpu/print`](../../cli-reference/system/resource/cpu/).
 
 ## Find a busy process
 
@@ -135,4 +135,4 @@ RouterOS processes are classified by type and the CPU usage of each type is disp
 | www | Webfig HTTP service |
 | zerotier | ZeroTier |
 
-For all parameters, see the [`/tool/profile`](../cli-reference/tool/profile) CLI reference.
+For all parameters, see the [`/tool/profile`](../../cli-reference/tool/profile/) CLI reference.

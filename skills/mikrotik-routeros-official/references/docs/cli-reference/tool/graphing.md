@@ -7,7 +7,7 @@
 ## tool/graphing 
 **Type:** Settings Directory
 
-General graphing settings: how often the collected data is written to the system storage and how often the graph web pages reload. What is graphed, and who can see it, is set by the rules in [`interface`](interface), [`queue`](queue) and [`resource`](resource); the router has no rules by default. See [Graphing](../../../diagnostics-monitoring-and-troubleshooting/graphing).
+General graphing settings: how often the collected data is written to the system storage and how often the graph web pages reload. What is graphed, and who can see it, is set by the rules in [`interface`](interface/), [`queue`](queue/) and [`resource`](resource/); the router has no rules by default. See [Graphing](../../../diagnostics-monitoring-and-troubleshooting/graphing/).
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="store-every" typ="enum (5min | hour | 24hours) { 5min:1, hour:2, 24hours:3 }">

@@ -6,7 +6,7 @@
 
 **Sub-menu:** `/ip/dhcp-server`
 
-The DHCP server assigns IPv4 addresses and network settings to clients on the networks the router serves. It leases addresses from an IP pool and sends the settings of the matching DHCP network: gateway, DNS servers, domain name, NTP and WINS servers, and other options. It can also hand out static leases bound to specific clients, and get leases from a RADIUS server. For how the DHCP exchange, leases and renewal work, see [DHCP concepts](./).
+The DHCP server assigns IPv4 addresses and network settings to clients on the networks the router serves. It leases addresses from an IP pool and sends the settings of the matching DHCP network: gateway, DNS servers, domain name, NTP and WINS servers, and other options. It can also hand out static leases bound to specific clients, and get leases from a RADIUS server. For how the DHCP exchange, leases and renewal work, see [DHCP concepts](../).
 
 A DHCP server needs:
 
@@ -114,7 +114,7 @@ In an IPv6-mostly network, devices that can work without IPv4 use only IPv6, and
 Prerequisites:
 
 - The clients get IPv6 addresses and an IPv6 default route on this network.
-- The network has a NAT64 translator, through which the IPv6-only clients reach IPv4 destinations. RouterOS does not support NAT64 (see [NAT](../../firewall-and-quality-of-service/firewall/nat)), so the translator is another device.
+- The network has a NAT64 translator, through which the IPv6-only clients reach IPv4 destinations. RouterOS does not support NAT64 (see [NAT](../../../firewall-and-quality-of-service/firewall/nat/)), so the translator is another device.
 
 Enable the option on the DHCP server, here the `defconf` server of the default configuration:
 
@@ -122,7 +122,7 @@ Enable the option on the DHCP server, here the `defconf` server of the default c
 /ip/dhcp-server/set defconf ipv6-only-preferred=yes
 ```
 
-The clients also need the prefix of the NAT64 translator. The router sends it in its router advertisements when `pref64` is set in [`/ipv6/nd`](../../cli-reference/ipv6/nd). This example uses the well-known NAT64 prefix; set the prefix of your translator:
+The clients also need the prefix of the NAT64 translator. The router sends it in its router advertisements when `pref64` is set in [`/ipv6/nd`](../../../cli-reference/ipv6/nd/). This example uses the well-known NAT64 prefix; set the prefix of your translator:
 
 ```ros
 /ipv6/nd/set [find default=yes] pref64=64:ff9b::/96
@@ -163,7 +163,7 @@ This example watches `ether2`, the interface your DHCP server runs on. Do not ad
    }
    ```
 
-   To get an email message too, configure [email](../../system-information-and-utilities/e-mail) and add this line to the script after the `:log` line:
+   To get an email message too, configure [email](../../../system-information-and-utilities/e-mail/) and add this line to the script after the `:log` line:
 
    ```ros
    /tool/e-mail/send to=it@example.com subject="Rogue DHCP" body=$text
@@ -216,7 +216,7 @@ If the network has another legitimate DHCP server, the alert reports it too. Add
 
 ## Properties
 
-All properties of the DHCP server are described in the [`/ip/dhcp-server`](../../cli-reference/ip/dhcp-server/) CLI reference. The following behavior needs more explanation.
+All properties of the DHCP server are described in the [`/ip/dhcp-server`](../../../cli-reference/ip/dhcp-server/) CLI reference. The following behavior needs more explanation.
 
 ### Requests for unknown addresses
 
@@ -226,7 +226,7 @@ To let another server answer first, for example a primary server with this route
 
 ### Clients behind a DHCP relay
 
-A server answers relayed requests only when its `relay` property is set: to the address of the relay, which is the relay's `local-address`, or to `255.255.255.255` for any relay. Several servers can then run on the same interface, one for each relay. For a complete example, see [DHCP Relay](./relay).
+A server answers relayed requests only when its `relay` property is set: to the address of the relay, which is the relay's `local-address`, or to `255.255.255.255` for any relay. Several servers can then run on the same interface, one for each relay. For a complete example, see [DHCP Relay](../relay/).
 
 ### DNS entries for clients
 
@@ -236,13 +236,13 @@ With `add-dns-entries=yes`, the server adds a dynamic DNS entry (type A) for eac
 
 **Sub-menu:** `/ip/dhcp-server/network`
 
-A network entry holds the settings sent to clients whose address is in that network: gateway, DNS and NTP servers, domain name, options and network boot settings. When `dns-server` or `ntp-server` is not set, the server sends the DNS or NTP servers the router itself uses; set `dns-none` or `ntp-none` to send none. All properties are described in the [`/ip/dhcp-server/network`](../../cli-reference/ip/dhcp-server/network) CLI reference.
+A network entry holds the settings sent to clients whose address is in that network: gateway, DNS and NTP servers, domain name, options and network boot settings. When `dns-server` or `ntp-server` is not set, the server sends the DNS or NTP servers the router itself uses; set `dns-none` or `ntp-none` to send none. All properties are described in the [`/ip/dhcp-server/network`](../../../cli-reference/ip/dhcp-server/network/) CLI reference.
 
 ## Leases
 
 **Sub-menu:** `/ip/dhcp-server/lease`
 
-The lease menu shows the leases the server has given out, as dynamic entries, and the static leases you add to give a client a fixed address, an address from a specific pool, or its own settings. All lease properties, status values and commands are described in the [`/ip/dhcp-server/lease`](../../cli-reference/ip/dhcp-server/lease/) CLI reference.
+The lease menu shows the leases the server has given out, as dynamic entries, and the static leases you add to give a client a fixed address, an address from a specific pool, or its own settings. All lease properties, status values and commands are described in the [`/ip/dhcp-server/lease`](../../../cli-reference/ip/dhcp-server/lease/) CLI reference.
 
 When a client asks for an address, the server picks one:
 
@@ -257,7 +257,7 @@ The server can add the address of each bound lease to firewall address lists wit
 
 ### Lease storage
 
-The server saves its leases to disk periodically, every 5 minutes by default, to reduce writes to the flash storage. This interval and the RADIUS accounting settings are set in `/ip/dhcp-server/config`, see the [`/ip/dhcp-server/config`](../../cli-reference/ip/dhcp-server/config) CLI reference.
+The server saves its leases to disk periodically, every 5 minutes by default, to reduce writes to the flash storage. This interval and the RADIUS accounting settings are set in `/ip/dhcp-server/config`, see the [`/ip/dhcp-server/config`](../../../cli-reference/ip/dhcp-server/config/) CLI reference.
 
 ### Rate limiting
 
@@ -375,7 +375,7 @@ Do not use the DHCP alert on a router that is a DHCP client on the same interfac
 
 **Sub-menu:** `/ip/dhcp-server/alert`
 
-New alerts are created disabled; enable them after adding. All alert properties are described in the [`/ip/dhcp-server/alert`](../../cli-reference/ip/dhcp-server/alert/) CLI reference.
+New alerts are created disabled; enable them after adding. All alert properties are described in the [`/ip/dhcp-server/alert`](../../../cli-reference/ip/dhcp-server/alert/) CLI reference.
 
 ## DHCP Options
 
@@ -394,7 +394,7 @@ The server sends an option only when the client asks for it in its parameter req
 /ip/dhcp-server/option/set [find name=auto-proxy-config] force=yes
 ```
 
-All option properties, including how option values are written and which variables they can contain, are described in the [`/ip/dhcp-server/option`](../../cli-reference/ip/dhcp-server/option/) CLI reference.
+All option properties, including how option values are written and which variables they can contain, are described in the [`/ip/dhcp-server/option`](../../../cli-reference/ip/dhcp-server/option/) CLI reference.
 
 ### DHCP Option Sets
 
@@ -462,7 +462,7 @@ Clients with a static lease keep their static address, even when a matcher match
 
 :::
 
-All matcher properties are described in the [`/ip/dhcp-server/matcher`](../../cli-reference/ip/dhcp-server/matcher) CLI reference.
+All matcher properties are described in the [`/ip/dhcp-server/matcher`](../../../cli-reference/ip/dhcp-server/matcher/) CLI reference.
 
 ### Option matcher examples
 

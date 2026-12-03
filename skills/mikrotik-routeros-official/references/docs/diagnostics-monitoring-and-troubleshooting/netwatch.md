@@ -127,9 +127,9 @@ The same probe in WinBox:
 
 ## HTTPS-GET probe
 
-The `https-get` probe type is identical to `http-get`, but uses HTTPS instead of HTTP, and adds the `check-certificate` and `certificate` parameters for [TLS certificate](../authentication-authorization-accounting/certificates) validation.
+The `https-get` probe type is identical to `http-get`, but uses HTTPS instead of HTTP, and adds the `check-certificate` and `certificate` parameters for [TLS certificate](../../authentication-authorization-accounting/certificates/) validation.
 
-Monitor the router's own `www-ssl` service, which provides HTTPS access through [WebFig](../management-tools/webfig):
+Monitor the router's own `www-ssl` service, which provides HTTPS access through [WebFig](../../management-tools/webfig/):
 
 ```ros
 /tool/netwatch/add host=127.0.0.1 type=https-get \
@@ -151,9 +151,9 @@ The same probe in WinBox:
 
 ## DNS probe
 
-The `dns` probe type resolves the `host` name and checks that the requested `record-type` (A, AAAA, MX or NS) is returned. With `dns-server` you can choose which server to query; otherwise the servers configured in [`/ip/dns`](../network-management/dns) are used. The results are stored in the read-only `ip`, `ip6`, `mail-servers` and `name-servers` values.
+The `dns` probe type resolves the `host` name and checks that the requested `record-type` (A, AAAA, MX or NS) is returned. With `dns-server` you can choose which server to query; otherwise the servers configured in [`/ip/dns`](../../network-management/dns/) are used. The results are stored in the read-only `ip`, `ip6`, `mail-servers` and `name-servers` values.
 
-`dns-server` takes a plain IPv4 or IPv6 address and does not accept a VRF suffix such as `8.8.8.8@vrf1`. A VRF suffix on the `host` name does not help either: the query's VRF comes from the upstream server, not from `host` or `dns-server`. To query a server inside a VRF, add the VRF-qualified address to the upstream servers in [`/ip/dns`](../network-management/dns#vrf) and leave `dns-server` unset. The probe then uses the router's resolver with those upstream servers. That changes the upstream servers for all of the router's DNS lookups, not only for this probe. With `dns-server` set, the query follows the main routing table.
+`dns-server` takes a plain IPv4 or IPv6 address and does not accept a VRF suffix such as `8.8.8.8@vrf1`. A VRF suffix on the `host` name does not help either: the query's VRF comes from the upstream server, not from `host` or `dns-server`. To query a server inside a VRF, add the VRF-qualified address to the upstream servers in [`/ip/dns`](../../network-management/dns/#vrf) and leave `dns-server` unset. The probe then uses the router's resolver with those upstream servers. That changes the upstream servers for all of the router's DNS lookups, not only for this probe. With `dns-server` set, the query follows the main routing table.
 
 Resolve mikrotik.com with Google's public DNS server and log the address:
 
@@ -176,7 +176,7 @@ The same probe in WinBox:
 
 ## Scripts
 
-Netwatch runs scripts on probe state changes so RouterOS can react automatically: switch to a backup route, restart a tunnel, send an [email](../system-information-and-utilities/e-mail) or write a log entry (see the [scripting documentation](../developer-guides/scripting)):
+Netwatch runs scripts on probe state changes so RouterOS can react automatically: switch to a backup route, restart a tunnel, send an [email](../../system-information-and-utilities/e-mail/) or write a log entry (see the [scripting documentation](../../developer-guides/scripting/)):
 
 - `up-script` runs when the state changes to `up` from `down`, or from `unknown` (unless `ignore-initial-up=yes` suppresses the first transition, for example after a reboot);
 - `down-script` runs when the state changes to `down` from `up`, or from `unknown` (unless `ignore-initial-down=yes`);
@@ -184,15 +184,15 @@ Netwatch runs scripts on probe state changes so RouterOS can react automatically
 
 Inside a script, the probe's values are available as variables, for example `host`, `type`, `status` (already the new state) and `done-tests`. Names containing `-` must be quoted with `$"..."`, for example `$"rtt-avg"`; round-trip values are reported in microseconds.
 
-Scripts run as the internal `*sys` user in their own environment, separate from other users, the [scheduler](../system-information-and-utilities/scheduler) and other probes: global variables set in a Netwatch script are not visible anywhere else.
+Scripts run as the internal `*sys` user in their own environment, separate from other users, the [scheduler](../../system-information-and-utilities/scheduler/) and other probes: global variables set in a Netwatch script are not visible anywhere else.
 
 :::warning
-Netwatch scripts are limited to the `read`, `write`, `test` and `reboot` policies. See [script permissions](../developer-guides/scripting/#script-permissions) for more information.
+Netwatch scripts are limited to the `read`, `write`, `test` and `reboot` policies. See [script permissions](../../developer-guides/scripting/#script-permissions) for more information.
 :::
 
-To run such a command anyway, put it in a script with its own `policy` and `dont-require-permissions=yes` under `/system/script`, and call it with `/system/script/run <name>` from the Netwatch script: it then runs with the script's policies instead of Netwatch's. This switches the permission check off for that script, so keep it short and give it only the policies it needs (see [dont-require-permissions](../developer-guides/scripting/scripting-tips-and-tricks#be-careful-when-using-dont-require-permissions)).
+To run such a command anyway, put it in a script with its own `policy` and `dont-require-permissions=yes` under `/system/script`, and call it with `/system/script/run <name>` from the Netwatch script: it then runs with the script's policies instead of Netwatch's. This switches the permission check off for that script, so keep it short and give it only the policies it needs (see [dont-require-permissions](../../developer-guides/scripting/scripting-tips-and-tricks/#be-careful-when-using-dont-require-permissions)).
 
-State changes are logged with the `netwatch,info` topic. Probes with a `name` log it (`event up [ my-probe ]`), unnamed probes log their type and host (`event up [ type: icmp, host: 198.51.100.1 ]`). For per-test details, add a logging rule with the `netwatch,debug` topic (see [logging](../diagnostics-monitoring-and-troubleshooting/log)).
+State changes are logged with the `netwatch,info` topic. Probes with a `name` log it (`event up [ my-probe ]`), unnamed probes log their type and host (`event up [ type: icmp, host: 198.51.100.1 ]`). For per-test details, add a logging rule with the `netwatch,debug` topic (see [logging](../log/)).
 
 ## Check and troubleshoot
 
@@ -217,6 +217,6 @@ Common causes for an unexpected `down` state:
 - Log lines spell the probe types with underscores: a `tcp-conn` probe logs `type: tcp_conn`, an `http-get` probe logs `http_get`.
 - With `src-address` the probes are sent from a specific router address; when that address is no longer on the router (for example a disconnected PPP link), the probe reports `down`, which scripts can use to react to usable uplinks instead of merely reachable hosts.
 - When the ICMP packet train does not fit into the probe's timing (`interval < (packet-count - 1) * packet-interval + timeout`), RouterOS logs a "packet train not fitting in interval" warning and extends the used interval internally.
-- Simple, ICMP, TCP-conn and HTTP/HTTPS-GET probes are sent with the "don't fragment" flag set. An `icmp` probe with an increased `packet-size` therefore answers only when the whole path carries packets of that size, which helps with [path MTU problems](../hardware/mtu-in-routeros).
+- Simple, ICMP, TCP-conn and HTTP/HTTPS-GET probes are sent with the "don't fragment" flag set. An `icmp` probe with an increased `packet-size` therefore answers only when the whole path carries packets of that size, which helps with [path MTU problems](../../hardware/mtu-in-routeros/).
 
-For all properties, read-only values and their defaults, see [`/tool/netwatch`](../cli-reference/tool/netwatch) in the CLI reference.
+For all properties, read-only values and their defaults, see [`/tool/netwatch`](../../cli-reference/tool/netwatch/) in the CLI reference.

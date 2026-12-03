@@ -7,7 +7,7 @@
 ## tool/speed-test 
 **Type:** Command
 
-Measures the link to another MikroTik router in one run: ping round-trip time, jitter and loss, then TCP and UDP throughput in both directions, through the bandwidth test server of the remote router (`/tool/bandwidth-server`). The test runs five parts of `test-duration` each, with a pause of about a second between them, and shows the CPU load of the routers next to the throughput results. The remote router needs the server enabled, a user in a group with the `test` and `winbox` policies, and a firewall that accepts TCP port 2000 and the server's UDP ports. Needs the `bandwidth-test` device-mode feature. For examples, see [Speed Test](../../diagnostics-monitoring-and-troubleshooting/speed-test).
+Measures the link to another MikroTik router in one run: ping round-trip time, jitter and loss, then TCP and UDP throughput in both directions, through the bandwidth test server of the remote router (`/tool/bandwidth-server`). The test runs five parts of `test-duration` each, with a pause of about a second between them, and shows the CPU load of the routers next to the throughput results. The remote router needs the server enabled, a user in a group with the `test` and `winbox` policies, and a firewall that accepts TCP port 2000 and the server's UDP ports. Needs the `bandwidth-test` device-mode feature. For examples, see [Speed Test](../../../diagnostics-monitoring-and-troubleshooting/speed-test/).
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="address" typ="address (flags=46viD)">IPv4 or IPv6 address of the remote router, which runs the bandwidth test server. Use its address on the path you want to measure, for example its tunnel address to test a VPN.</ArgTableRow>

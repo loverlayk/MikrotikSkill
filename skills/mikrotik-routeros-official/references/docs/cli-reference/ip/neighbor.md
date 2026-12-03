@@ -7,7 +7,7 @@
 ## ip/neighbor 
 **Type:** Directory
 
-The neighbor list shows all discovered neighbors in the Layer 2 broadcast domain, the interface each one is connected to, its IP and MAC addresses, and other related parameters. Neighbors found by MNDP, CDP and LLDP appear here together. For the full LLDP details of LLDP-discovered neighbors, use the [`/ip/neighbor/lldp`](./lldp) menu.
+The neighbor list shows all discovered neighbors in the Layer 2 broadcast domain, the interface each one is connected to, its IP and MAC addresses, and other related parameters. Neighbors found by MNDP, CDP and LLDP appear here together. For the full LLDP details of LLDP-discovered neighbors, use the [`/ip/neighbor/lldp`](lldp/) menu.
 
 The number of neighbor entries is limited to (total RAM in megabytes) * 16 per interface to avoid memory exhaustion.
 
@@ -34,7 +34,7 @@ The number of neighbor entries is limited to (total RAM in megabytes) * 16 per i
 <ArgTableRow arg="identity" typ="string">Configured system identity of the discovered device.</ArgTableRow>
 <ArgTableRow arg="platform" typ="string">Name of the platform, e.g. "MikroTik", "cisco".</ArgTableRow>
 <ArgTableRow arg="version" typ="string">Version number of installed software on the remote device.</ArgTableRow>
-<ArgTableRow arg="unpack" typ="enum (none | simple | uncompress-headers | uncompress-all) { none:0x00, simple:0x01, uncompress-headers:0x03, uncompress-all:0x07 }">The [IP packing](../../../system-information-and-utilities/ip-packing) unpacking setting that the neighbor announces. A router packs toward the neighbor only when it announces unpacking. `simple`, `uncompress-headers` and `uncompress-all` correspond to the `unpacking` values `simple`, `compress-headers` and `compress-all`.</ArgTableRow>
+<ArgTableRow arg="unpack" typ="enum (none | simple | uncompress-headers | uncompress-all) { none:0x00, simple:0x01, uncompress-headers:0x03, uncompress-all:0x07 }">The [IP packing](../../../system-information-and-utilities/ip-packing/) unpacking setting that the neighbor announces. A router packs toward the neighbor only when it announces unpacking. `simple`, `uncompress-headers` and `uncompress-all` correspond to the `unpacking` values `simple`, `compress-headers` and `compress-all`.</ArgTableRow>
 <ArgTableRow arg="age" typ="time">Time interval since the last discovery packet was received.</ArgTableRow>
 <ArgTableRow arg="uptime" typ="time">Uptime of the remote device. Shown only for devices with RouterOS installed.</ArgTableRow>
 <ArgTableRow arg="software-id" typ="string">RouterOS software ID on the remote device. Applies only to devices with RouterOS installed.</ArgTableRow>

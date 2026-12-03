@@ -18,7 +18,7 @@ The default queue types `default`, `ethernet-default` and `default-small` are `p
 
 A simple queue and a queue tree use `default-small`, which holds 10 packets. This example gives the rate limit of one server a queue of 100 packets.
 
-Simple queues do not limit FastTracked connections, and the default configuration has a FastTrack rule for established connections. The first two lines of the example disable this rule. See [Simple queue](../simple-queue) for other ways to take traffic off FastTrack.
+Simple queues do not limit FastTracked connections, and the default configuration has a FastTrack rule for established connections. The first two lines of the example disable this rule. See [Simple queue](../../simple-queue/) for other ways to take traffic off FastTrack.
 
 ```ros
 /ip/firewall/filter
@@ -68,7 +68,7 @@ A full queue adds delay to every packet that passes it. The delay is the queue s
 
 The default type `default-small` holds 10 packets, which is 6 ms at 20 Mbps. The type `default` holds 50 packets, which is 30 ms at 20 Mbps.
 
-A short queue drops more packets when traffic arrives in bursts. A long queue drops fewer packets and delays them longer. See [Queue size](../queue-size) for how the queue size changes the shape of the traffic.
+A short queue drops more packets when traffic arrives in bursts. A long queue drops fewer packets and delays them longer. See [Queue size](../../queue-size/) for how the queue size changes the shape of the traffic.
 
 ## FIFO types on interfaces
 
@@ -101,6 +101,6 @@ Columns: INTERFACE, QUEUE, ACTIVE-QUEUE
 
 ## Read more
 
-- [Queue types](./) - all kinds and the default queue types.
-- [Queue size](../queue-size) - the effect of the queue size on a rate limit.
-- [`/queue/type` CLI reference](../../../cli-reference/queue/type) - all properties.
+- [Queue types](../) - all kinds and the default queue types.
+- [Queue size](../../queue-size/) - the effect of the queue size on a rate limit.
+- [`/queue/type` CLI reference](../../../../cli-reference/queue/type/) - all properties.

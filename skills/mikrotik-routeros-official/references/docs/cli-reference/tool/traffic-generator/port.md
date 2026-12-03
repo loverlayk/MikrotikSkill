@@ -6,7 +6,7 @@
 
 ## tool/traffic-generator/port 
 **Type:** Directory
-Ports bind an interface to the traffic generator for transmitting and receiving generated packets. See the [Traffic Generator](../../../diagnostics-monitoring-and-troubleshooting/traffic-generator) guide.
+Ports bind an interface to the traffic generator for transmitting and receiving generated packets. See the [Traffic Generator](../../../../diagnostics-monitoring-and-troubleshooting/traffic-generator/) guide.
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">disabled</ArgTableRow>

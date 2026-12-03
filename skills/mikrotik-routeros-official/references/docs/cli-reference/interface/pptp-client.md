@@ -7,7 +7,7 @@
 ## interface/pptp-client 
 **Type:** Directory
 
-[PPTP](../../../virtual-private-networks/pptp) client interfaces connect to a remote PPTP server. The client entry is disabled by default; enable it to dial.
+[PPTP](../../../virtual-private-networks/pptp/) client interfaces connect to a remote PPTP server. The client entry is disabled by default; enable it to dial.
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">Whether an item is disabled. New client entries are disabled; set `disabled=no` to start the connection.</ArgTableRow>

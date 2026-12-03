@@ -12,13 +12,13 @@ adds 20 bytes of overhead over an IPv4 path, or 40 bytes over an IPv6 path.
 An IPIP interface is a virtual interface: assign it an address and create routes through it, as with a
 physical link. IPIP has no encryption, authentication or integrity protection. Protect the tunnel
 with IPsec, or use it only on a trusted path. For a tunnel that also carries IPv6, use
-[GRE](./gre); to extend a Layer 2 segment, use [EoIP](./eoip); for an encrypted tunnel without IPsec,
-use [WireGuard](./wireguard).
+[GRE](../gre/); to extend a Layer 2 segment, use [EoIP](../eoip/); for an encrypted tunnel without IPsec,
+use [WireGuard](../wireguard/).
 
 RouterOS has two IPIP menus:
 
-- [`/interface/ipip`](../cli-reference/interface/ipip) carries IPv4 inside IPv4.
-- [`/interface/ipipv6`](../cli-reference/interface/ipipv6) carries IPv4 inside IPv6.
+- [`/interface/ipip`](../../cli-reference/interface/ipip/) carries IPv4 inside IPv4.
+- [`/interface/ipipv6`](../../cli-reference/interface/ipipv6/) carries IPv4 inside IPv6.
 
 Both menus share most properties; `/interface/ipip` has `allow-fast-path` and `/interface/ipipv6`
 does not. Before you begin, make sure `local-address` is an address already assigned to the router,
@@ -182,7 +182,7 @@ not have that default rule, add the accept rule at the top of the input chain in
 With `allow-fast-path=yes` (the default), packets of an established flow can bypass the firewall,
 so the rule counters do not show every packet. Set `allow-fast-path=no` on the tunnel if every
 packet must pass the firewall; see
-[Packet flow in RouterOS](../firewall-and-quality-of-service/packet-flow-in-routeros).
+[Packet flow in RouterOS](../../firewall-and-quality-of-service/packet-flow-in-routeros/).
 
 ## Protect the tunnel with IPsec
 
@@ -332,5 +332,5 @@ tunnel does not fragment the inner packet: packets above the tunnel MTU rely on 
 or on the sender reducing its packet size.
 
 The IPv4 encapsulation is defined in [RFC 2003](https://www.rfc-editor.org/rfc/rfc2003). The menus
-and every property are described in the [`/interface/ipip`](../cli-reference/interface/ipip) and
-[`/interface/ipipv6`](../cli-reference/interface/ipipv6) CLI references.
+and every property are described in the [`/interface/ipip`](../../cli-reference/interface/ipip/) and
+[`/interface/ipipv6`](../../cli-reference/interface/ipipv6/) CLI references.

@@ -20,7 +20,7 @@ The default queue type `synchronous-default` is a RED type.
 
 This example creates a RED queue type with a queue of 120 packets and uses it for a rate limit on the whole LAN.
 
-Simple queues do not limit FastTracked connections, and the default configuration has a FastTrack rule for established connections. The first two lines of the example disable this rule. See [Simple queue](../simple-queue) for other ways to take traffic off FastTrack.
+Simple queues do not limit FastTracked connections, and the default configuration has a FastTrack rule for established connections. The first two lines of the example disable this rule. See [Simple queue](../../simple-queue/) for other ways to take traffic off FastTrack.
 
 ```ros
 /ip/firewall/filter
@@ -44,5 +44,5 @@ Columns: NAME, TARGET, BYTES, TOTAL-BYTES
 
 ## Read more
 
-- [Queue types](./) - all kinds and the default queue types.
-- [`/queue/type` CLI reference](../../../cli-reference/queue/type) - all properties.
+- [Queue types](../) - all kinds and the default queue types.
+- [`/queue/type` CLI reference](../../../../cli-reference/queue/type/) - all properties.

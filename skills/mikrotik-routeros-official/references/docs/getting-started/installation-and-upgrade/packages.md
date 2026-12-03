@@ -20,13 +20,13 @@ On devices with Wi-Fi, the Wi-Fi drivers are in a separate package:
 - Earlier Wi-Fi devices (up to 802.11ac) and 60 GHz devices use the `wireless` package or, on some
   802.11ac devices, `wifi-qcom-ac`.
 
-See the [Wireless manual](../../wireless/) for which package your device uses. Other packages are
+See the [Wireless manual](../../../wireless/) for which package your device uses. Other packages are
 optional: install them only for the feature they add.
 
 ## Install a package from the router
 
 The router can download and install extra packages from the MikroTik download server. The router
-itself needs access to the server (HTTPS by default, see the `mode` setting in [Upgrade](./upgrade)).
+itself needs access to the server (HTTPS by default, see the `mode` setting in [Upgrade](../upgrade/)).
 
 1. Check for updates. The packages that exist for the router's architecture and version appear in
    the list with the `X` (disabled) and `A` (available) flags.
@@ -179,11 +179,11 @@ of all installed extra packages (for example `wifi-qcom`), then run `/system/pac
 If an installed extra package is missing, the router reboots, logs `missing package`, and keeps the
 installed version. On a router whose device-mode limits the installable versions, a version outside
 the allowed list cannot be installed, see
-[Device-mode](../../system-information-and-utilities/device-mode). The router asks
+[Device-mode](../../../system-information-and-utilities/device-mode/). The router asks
 `Router will be rebooted. Continue? [y/N]:` and installs the older packages during the reboot. A
 plain reboot does not install older packages: the log shows `omitting package ... newer package
 ... is already installed`. To downgrade from the router without files, see
-[Upgrade](./upgrade).
+[Upgrade](../upgrade/).
 
 ## System packages
 
@@ -208,27 +208,27 @@ The x86 packages are also used on CHR.
 | Package (architectures) | Description |
 | :--- | :--- |
 | **calea** (*arm, arm64, mipsbe, mmips, tile, ppc, x86*) | Data gathering tool for specific use due to "Communications Assistance for Law Enforcement Act" in the USA. |
-| **cmr** (*arm, arm64, x86*) | [CMR](../../management-tools/cmr) is a centralized monitoring platform for fleets of RouterOS devices. |
-| **container** (*arm, arm64, x86*) | [Container](../../containers/) implementation of Linux containers, allowing users to run containerized environments in RouterOS. Containers also need to be enabled in device-mode. |
-| **dude** (*arm, arm64, mmips, tile, x86*) | [Dude](../../management-tools/dude) tool that allows monitoring of the network environment. |
+| **cmr** (*arm, arm64, x86*) | [CMR](../../../management-tools/cmr/) is a centralized monitoring platform for fleets of RouterOS devices. |
+| **container** (*arm, arm64, x86*) | [Container](../../../containers/) implementation of Linux containers, allowing users to run containerized environments in RouterOS. Containers also need to be enabled in device-mode. |
+| **dude** (*arm, arm64, mmips, tile, x86*) | [Dude](../../../management-tools/dude/) tool that allows monitoring of the network environment. |
 | **extra-nic** (*arm64*) | ARM64 CPU architecture Network Interface Card (NIC) support, recommended for UEFI installation on non-MikroTik boards. |
-| **gps** (*arm, arm64, mipsbe, mmips, tile, ppc, x86*) | [Global Positioning System](../../mobile-networking/gps/) device support. |
-| **hotspot** (*smips*) | [HotSpot](../../authentication-authorization-accounting/hotspot-captive-portal/) for smips devices. |
-| **iot** (*arm, arm64, mipsbe, mmips, tile, ppc, x86*) | Enables [MQTT](../../internet-of-things/mqtt/), [LoRa](../../internet-of-things/lora/general-properties) (for devices with LR8/9/2 miniPCIe cards), [Bluetooth](../../internet-of-things/bluetooth/) (for devices with a Bluetooth chip), [GPIO](../../internet-of-things/gpio) (for devices with GPIO pins) and [Modbus](../../internet-of-things/modbus) (for devices with an RS485 port). |
+| **gps** (*arm, arm64, mipsbe, mmips, tile, ppc, x86*) | [Global Positioning System](../../../mobile-networking/gps/) device support. |
+| **hotspot** (*smips*) | [HotSpot](../../../authentication-authorization-accounting/hotspot-captive-portal/) for smips devices. |
+| **iot** (*arm, arm64, mipsbe, mmips, tile, ppc, x86*) | Enables [MQTT](../../../internet-of-things/mqtt/), [LoRa](../../../internet-of-things/lora/general-properties/) (for devices with LR8/9/2 miniPCIe cards), [Bluetooth](../../../internet-of-things/bluetooth/) (for devices with a Bluetooth chip), [GPIO](../../../internet-of-things/gpio/) (for devices with GPIO pins) and [Modbus](../../../internet-of-things/modbus/) (for devices with an RS485 port). |
 | **iot-bt-extra** (*arm, arm64*) | USB Bluetooth adapter support (LE 4.0 or newer). Not every adapter is tested. |
-| **netinstall** (*arm, arm64, mipsbe, mmips, tile, ppc, x86*) | [Netinstall package](./netinstall/netinstall-package): reinstalls RouterOS on other MikroTik devices from this router. |
-| **openflow** (*arm, arm64, mipsbe, mmips, tile, ppc, x86*) | [OpenFlow](../../network-management/openflow) support. |
-| **rose-storage** (*arm, arm64, tile, x86*) | Additional [enterprise data center functionality](../../storage/) in RouterOS, supporting disk monitoring, improved formatting, RAIDs, rsync, iSCSI, NVMe over TCP, NFS, and improved SMB. |
+| **netinstall** (*arm, arm64, mipsbe, mmips, tile, ppc, x86*) | [Netinstall package](../netinstall/netinstall-package/): reinstalls RouterOS on other MikroTik devices from this router. |
+| **openflow** (*arm, arm64, mipsbe, mmips, tile, ppc, x86*) | [OpenFlow](../../../network-management/openflow/) support. |
+| **rose-storage** (*arm, arm64, tile, x86*) | Additional [enterprise data center functionality](../../../storage/) in RouterOS, supporting disk monitoring, improved formatting, RAIDs, rsync, iSCSI, NVMe over TCP, NFS, and improved SMB. |
 | **switch-marvell** (*arm64*) | Required driver package for CRS8xx series switches. |
-| **tr069-client** (*arm, arm64, mipsbe, mmips, smips, tile, ppc, x86*) | [TR-069](../../management-tools/tr-069) client. |
-| **ups** (*arm, arm64, mipsbe, mmips, tile, ppc, x86*) | [APC UPS management](../../system-information-and-utilities/ups) interface. |
-| **user-manager** (*arm, arm64, mipsbe, mmips, tile, ppc, x86*) | [MikroTik User Manager](../../authentication-authorization-accounting/user-manager) server for controlling HotSpot and other service users. |
+| **tr069-client** (*arm, arm64, mipsbe, mmips, smips, tile, ppc, x86*) | [TR-069](../../../management-tools/tr-069/) client. |
+| **ups** (*arm, arm64, mipsbe, mmips, tile, ppc, x86*) | [APC UPS management](../../../system-information-and-utilities/ups/) interface. |
+| **user-manager** (*arm, arm64, mipsbe, mmips, tile, ppc, x86*) | [MikroTik User Manager](../../../authentication-authorization-accounting/user-manager/) server for controlling HotSpot and other service users. |
 | **wifi-halow-mm** (*arm*) | Wi-Fi HaLow (802.11ah) driver for supported hardware. |
 | **wifi-mediatek** (*arm*) | Required MediaTek Wi-Fi driver for supported MediaTek wireless hardware. |
-| **wifi-qcom** (*arm, arm64*) | Required driver package for 802.11ax interfaces. [WiFi CAPsMAN](../../wireless/wifi/#wifi-capsman) support comes with the system package. |
-| **wifi-qcom-ac** (*arm*) | Optional [WiFi](../../wireless/wifi/) driver package for compatible 802.11ac interfaces. |
+| **wifi-qcom** (*arm, arm64*) | Required driver package for 802.11ax interfaces. [WiFi CAPsMAN](../../../wireless/wifi/#wifi-capsman) support comes with the system package. |
+| **wifi-qcom-ac** (*arm*) | Optional [WiFi](../../../wireless/wifi/) driver package for compatible 802.11ac interfaces. |
 | **wifi-qcom-be** (*arm64*) | Required driver package for Wi-Fi 7 802.11be hardware. |
 | **wireless** (*arm, arm64, mipsbe, mmips, smips, tile, ppc, x86*) | Utilities and drivers for managing Wi-Fi (up to 802.11ac) and 60 GHz wireless interfaces. The **wireless** package conflicts with the **wifi-qcom** and **wifi-qcom-ac** packages: they cannot be active at the same time. |
-| **zerotier** (*arm, arm64*) | Enables [ZeroTier](../../virtual-private-networks/zerotier) functionality. |
+| **zerotier** (*arm, arm64*) | Enables [ZeroTier](../../../virtual-private-networks/zerotier/) functionality. |
 
-For all `/system/package` commands, see the [CLI reference](../../cli-reference/system/package/).
+For all `/system/package` commands, see the [CLI reference](../../../cli-reference/system/package/).

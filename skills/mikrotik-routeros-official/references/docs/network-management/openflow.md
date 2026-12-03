@@ -16,12 +16,12 @@ RouterOS supports OpenFlow fast path in simple setups where "goto table" flows a
 
 OpenFlow overrides regular packet processing. Packets received on interfaces that are OpenFlow switch ports do not pass through the regular networking stack unless the OpenFlow controller sets up flows that enable this; for example, an IP address on such a port does not answer. Be careful not to disable access to the device when configuring OpenFlow: manage the router and reach the controller through a port that is not an OpenFlow port.
 
-OpenFlow support is in the `openflow` extra package (see [Packages](../getting-started/installation-and-upgrade/packages)).
+OpenFlow support is in the `openflow` extra package (see [Packages](../../getting-started/installation-and-upgrade/packages/)).
 
 When the connection to the controller is lost, the router keeps the installed flows and forwards by
 them; it does not fall back to regular forwarding. The router connects to the controllers in
 `controllers`, or listens on `passive-port` for a controller to connect; TLS connections use
-`certificate` and `verify-peer` (see the [CLI reference](../cli-reference/openflow/)).
+`certificate` and `verify-peer` (see the [CLI reference](../../cli-reference/openflow/)).
 
 ## Supported basic capabilities
 

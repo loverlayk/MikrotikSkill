@@ -7,7 +7,7 @@
 ## tool/sniffer/packet 
 **Type:** Directory
 
-The packets that the last run of [`start`](start) captured, kept in memory for 10 minutes after the sniffer stops, or until the next start. `time` counts seconds from the start of the capture, shown with microseconds. See [Packet sniffer](../../../diagnostics-monitoring-and-troubleshooting/packet-sniffer).
+The packets that the last run of [`start`](../start/) captured, kept in memory for 10 minutes after the sniffer stops, or until the next start. `time` counts seconds from the start of the capture, shown with microseconds. See [Packet sniffer](../../../../diagnostics-monitoring-and-troubleshooting/packet-sniffer/).
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
 <ArgTableRow arg="time" typ="num">Time offset of the packet relative to the start of the capture, in seconds with microsecond precision.</ArgTableRow>

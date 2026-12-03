@@ -72,7 +72,7 @@ Each chain contains several facilities. The diagram shows their order:
 ![Diagram of the facilities in the prerouting, routing decision, input, forward, output and postrouting stages, in processing order](./img/packet-flow-in-routeros-chains.svg#gh-light-mode-only)![Diagram of the facilities in the prerouting, routing decision, input, forward, output and postrouting stages, in processing order](./img/packet-flow-in-routeros-chains_dark.svg#gh-dark-mode-only)
 
 - **Hotspot-in** - lets the Hotspot capture traffic that connection tracking would otherwise discard. This way the Hotspot can serve clients whose network settings are wrong.
-- **RAW prerouting**, **RAW output** - the [RAW](./firewall/raw) table chains.
+- **RAW prerouting**, **RAW output** - the [RAW](../firewall/raw/) table chains.
 - **Connection tracking** - connection tracking processes the packet.
 - **Mangle prerouting**, **Mangle input**, **Mangle forward**, **Mangle output**, **Mangle postrouting** - the mangle chains.
 - **Dst-NAT** - the `dstnat` chain of the NAT table.
@@ -80,7 +80,7 @@ Each chain contains several facilities. The diagram shows their order:
 - **Filter input**, **Filter forward**, **Filter output** - the filter chains.
 - **Src-NAT** - the `srcnat` chain of the NAT table.
 - **Src-NAT (NAT input)** - the `input` chain of the NAT table.
-- **Traffic Flow** - the packet is counted for [Traffic Flow](../diagnostics-monitoring-and-troubleshooting/traffic-flow). A packet that the firewall drops in the RAW or filter rules before this point is not counted.
+- **Traffic Flow** - the packet is counted for [Traffic Flow](../../diagnostics-monitoring-and-troubleshooting/traffic-flow/). A packet that the firewall drops in the RAW or filter rules before this point is not counted.
 - **HTB global** - the queue tree with `parent=global`.
 - **Simple queues** - the simple queues.
 - **TTL** - the place where the Time To Live (TTL) of a routed packet is reduced by 1. If the TTL becomes 0, the router discards the packet. The TTL of a bridged packet is not reduced.
@@ -149,7 +149,7 @@ A packet that the router itself sends passes these steps:
 
 ## Flow of a bridged packet
 
-This section describes the general bridging process. Some configurations, for example VLAN filtering, horizon, STP, DHCP snooping or IGMP snooping, process some packets differently. See the [bridging manual](../bridging-and-switching/) for details.
+This section describes the general bridging process. Some configurations, for example VLAN filtering, horizon, STP, DHCP snooping or IGMP snooping, process some packets differently. See the [bridging manual](../../bridging-and-switching/) for details.
 
 The steps refer to the bridging part of the detailed diagram.
 

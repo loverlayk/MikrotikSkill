@@ -7,7 +7,7 @@
 ## system/history 
 **Type:** Directory
 
-List of configuration changes, made from any session (CLI, GUI or API). `/undo` and `/redo` take back or reapply the last change; each further `/undo` takes back the change before it. The list keeps the last 100 changes and is cleared when the router reboots. Changes made while safe mode is on are kept with the `F` flag and undone if the safe mode session ends without releasing safe mode. See [Configuration Management](../../getting-started/configuration-management/#undo-and-redo-changes).
+List of configuration changes, made from any session (CLI, GUI or API). `/undo` and `/redo` take back or reapply the last change; each further `/undo` takes back the change before it. The list keeps the last 100 changes and is cleared when the router reboots. Changes made while safe mode is on are kept with the `F` flag and undone if the safe mode session ends without releasing safe mode. See [Configuration Management](../../../getting-started/configuration-management/#undo-and-redo-changes).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="U" typ="undoable">The change can be undone with `/undo`.</ArgTableRow>

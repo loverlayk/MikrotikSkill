@@ -51,9 +51,9 @@ The negotiated roles are visible in the session monitoring output:
 
 ## Configuration
 
-The `local.role` parameter is configured in the [`/routing/bgp/connection`](../../../../cli-reference/routing/bgp/connection) menu.
+The `local.role` parameter is configured in the [`/routing/bgp/connection`](../../../../../cli-reference/routing/bgp/connection/) menu.
 
-If the session is established, negotiated capabilites and selected roles can be monitored in [`/rouring/bgp/session`](../../../../cli-reference/routing/bgp/session) menu.
+If the session is established, negotiated capabilites and selected roles can be monitored in [`/rouring/bgp/session`](../../../../../cli-reference/routing/bgp/session/) menu.
 
 The `remote.capabilities` field includes `role` when the remote peer supports the BGP Role capability. The `remote.role` field shows the actual role received from the remote peer.
 

@@ -7,7 +7,7 @@
 ## user/group 
 **Type:** Directory
 
-User groups define the rights (policies) granted to the group members. The built-in groups `read`, `write` and `full` cannot be removed. See [User](../../authentication-authorization-accounting/user) for the full guide.
+User groups define the rights (policies) granted to the group members. The built-in groups `read`, `write` and `full` cannot be removed. See [User](../../../authentication-authorization-accounting/user/) for the full guide.
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="name" typ="string">Group name.</ArgTableRow>

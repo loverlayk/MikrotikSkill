@@ -7,7 +7,7 @@
 ## ppp/active 
 **Type:** Directory
 
-Connected PPP users. Remove an entry to disconnect the user. See [PPP AAA](../../authentication-authorization-accounting/ppp-aaa) for the full guide.
+Connected PPP users. Remove an entry to disconnect the user. See [PPP AAA](../../../authentication-authorization-accounting/ppp-aaa/) for the full guide.
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="R" typ="radius">A RADIUS server authenticated the user.</ArgTableRow>

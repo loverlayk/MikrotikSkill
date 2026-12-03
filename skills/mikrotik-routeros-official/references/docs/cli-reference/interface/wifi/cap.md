@@ -7,7 +7,7 @@
 ## interface/wifi/cap 
 **Type:** Settings Directory
 
-CAP settings of an access point managed by CAPsMAN. See [WiFi CAPsMAN](../../../wireless/wifi/capsman/).
+CAP settings of an access point managed by CAPsMAN. See [WiFi CAPsMAN](../../../../wireless/wifi/capsman/).
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="enabled" typ="enum (yes | no)">Whether the access point works as a CAP. CAP mode (`/system/reset-configuration caps-mode=yes`) turns it on. Default: no.</ArgTableRow>

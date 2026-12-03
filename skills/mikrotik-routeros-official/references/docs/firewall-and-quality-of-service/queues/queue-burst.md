@@ -14,7 +14,7 @@ The burst mechanism is simple - if a burst is allowed, the **max-limit** value i
 - `burst-time`: period of time, in seconds, over which the average data rate is calculated. This is not the time of the actual burst.
 - `burst-threshold`: the value of the burst on/off switch.
 
-[Simple queues](./simple-queue) and [queue trees](./queue-tree) have these properties. The [bucket size](./htb-hierarchical-token-bucket#bucket-size-in-action) of a queue also lets traffic pass above `max-limit` for a short time. The examples on this page also use two values that are not properties of a queue:
+[Simple queues](../simple-queue/) and [queue trees](../queue-tree/) have these properties. The [bucket size](../htb-hierarchical-token-bucket/#bucket-size-in-action) of a queue also lets traffic pass above `max-limit` for a short time. The examples on this page also use two values that are not properties of a queue:
 
 - average rate - every 1/16 part of the **burst-time**, the router calculates the average data rate of each class over the last **burst-time** seconds. The queue statistics do not show this value.
 - actual rate - the actual traffic transfer rate of the queue. The queue statistics show it as `rate`.
@@ -32,7 +32,7 @@ add name=burst target=192.168.88.101/32 limit-at=1M/1M \
     burst-threshold=1500k/1500k burst-time=16s/16s
 ```
 
-Simple queues do not limit FastTracked connections, and a queue matches only the traffic that no earlier queue has matched. See [Simple queue](./simple-queue) for both.
+Simple queues do not limit FastTracked connections, and a queue matches only the traffic that no earlier queue has matched. See [Simple queue](../simple-queue/) for both.
 
 The client will try to download two 4MB (32Mb) blocks of data, the first download will start at zero seconds, and the second download will start at the 17th second. There was no traffic during the last minute.
 

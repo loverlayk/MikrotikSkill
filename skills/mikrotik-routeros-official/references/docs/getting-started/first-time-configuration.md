@@ -28,7 +28,7 @@ Before starting the configuration process, make sure you have the following:
 
 This guide explains how to configure RouterOS using either:
 
-- A graphical interface with [WinBox](../management-tools/winbox) or [WebFig](../management-tools/webfig)
+- A graphical interface with [WinBox](../../management-tools/winbox/) or [WebFig](../../management-tools/webfig/)
 - The command-line interface (CLI)
 
 Which to choose:
@@ -90,7 +90,7 @@ Available packages:
    - Linux: make the binary executable and run it
    - macOS: open the `.dmg` and start WinBox
 
-No installation is required. For more details, see the [WinBox manual](../management-tools/winbox).
+No installation is required. For more details, see the [WinBox manual](../../management-tools/winbox/).
 
 ### Step 3: Find Your Router Using Neighbor Discovery
 
@@ -151,7 +151,7 @@ Best practice is to create a new administrator user with a strong password, veri
 
 ## Understanding Default Configuration
 
-When you first connect to your MikroTik router, you may see a prompt about the [default configuration](./configuration-management/default-configurations). Here is what you need to know:
+When you first connect to your MikroTik router, you may see a prompt about the [default configuration](../configuration-management/default-configurations/). Here is what you need to know:
 
 - **For beginners:** It is recommended to keep the default configuration, as it provides basic security and essential functionality.
 - **The default setup includes:** A basic firewall, a DHCP server, and default wireless security settings (if applicable).

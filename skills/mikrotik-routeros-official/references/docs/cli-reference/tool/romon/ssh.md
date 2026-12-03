@@ -8,7 +8,7 @@
 **Syscap:** security
 **Type:** Command
 
-Open an SSH session to a router over the [RoMON](../../../management-tools/romon) overlay, without any IP connectivity.
+Open an SSH session to a router over the [RoMON](../../../../management-tools/romon/) overlay, without any IP connectivity.
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="address" typ="macAddr">RoMON ID (MAC address) of the router to connect to</ArgTableRow>

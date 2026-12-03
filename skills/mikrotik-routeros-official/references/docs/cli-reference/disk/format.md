@@ -14,8 +14,8 @@ What filesystem to format the disk.
 - `ext4` - Format with ext4; the default for most use cases.
 - `fat32` - Format with FAT32, readable by almost any device.
 - `exfat` - Format with exFAT, for large files on memory cards and USB drives.
-- `btrfs` - Format with Btrfs (data checksums, snapshots, RAID); needs the [Storage](../../storage/) package.
-- `xfs` - Format with XFS; needs the [Storage](../../storage/) package.
+- `btrfs` - Format with Btrfs (data checksums, snapshots, RAID); needs the [Storage](../../../storage/) package.
+- `xfs` - Format with XFS; needs the [Storage](../../../storage/) package.
 - `discard` - Discard all blocks of the disk (the equivalent of `blkdiscard`) without writing a file system.
 - `discard-secure` - Same, but with a secure discard that also erases the underlying data.
 - `wipe` - Overwrite all data on the disk so it cannot be recovered.

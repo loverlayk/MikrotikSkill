@@ -7,7 +7,7 @@
 ## ip/dhcp-server/config 
 **Type:** Settings Directory
 
-Settings shared by all DHCP servers: how often leases are saved, and RADIUS accounting. For details, see [DHCP Server](../../../network-management/dhcp/server).
+Settings shared by all DHCP servers: how often leases are saved, and RADIUS accounting. For details, see [DHCP Server](../../../../network-management/dhcp/server/).
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="store-leases-disk" typ="alt { symbolic-names: enum (immediately | never) { immediately:0, never:0xffffffff }

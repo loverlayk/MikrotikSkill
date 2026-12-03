@@ -8,23 +8,23 @@ A queue type is a named set of settings for one queuing algorithm. The algorithm
 
 Queue types are in `/queue/type`. A queue type processes no traffic until a queue uses it. Three places use queue types:
 
-- A [simple queue](../simple-queue): the `queue` property takes two types, for upload and for download.
-- A [queue tree](../queue-tree): the `queue` property takes one type.
+- A [simple queue](../simple-queue/): the `queue` property takes two types, for upload and for download.
+- A [queue tree](../queue-tree/): the `queue` property takes one type.
 - An [interface queue](../#interface-queue): the `queue` property of `/queue/interface` takes one type for the packets that the interface transmits.
 
 ## Kinds
 
 | Kind | How it queues packets | Page |
 | :-- | :-- | :-- |
-| `pfifo`, `bfifo` | One queue, first in, first out. The size is in packets or in bytes. | [FIFO queue types](./pfifo-bfifo) |
-| `mq-pfifo` | One `pfifo` queue for each transmit queue of the interface. | [FIFO queue types](./pfifo-bfifo) |
-| `none` | No software queue. | [FIFO queue types](./pfifo-bfifo) |
-| `red` | One queue that drops packets at random before it is full. | [RED](./red) |
-| `sfq` | A separate queue for each flow. The flows take turns. | [SFQ](./sfq) |
-| `pcq` | A separate queue and a separate rate limit for each address or port. | [PCQ](./pcq) |
-| `codel` | One queue that drops packets when they wait too long. | [CoDel and FQ-CoDel](./codel-fq-codel) |
-| `fq-codel` | A separate CoDel queue for each flow. | [CoDel and FQ-CoDel](./codel-fq-codel) |
-| `cake` | A separate queue for each flow and each host, with its own shaper. | [CAKE](./cake) |
+| `pfifo`, `bfifo` | One queue, first in, first out. The size is in packets or in bytes. | [FIFO queue types](pfifo-bfifo/) |
+| `mq-pfifo` | One `pfifo` queue for each transmit queue of the interface. | [FIFO queue types](pfifo-bfifo/) |
+| `none` | No software queue. | [FIFO queue types](pfifo-bfifo/) |
+| `red` | One queue that drops packets at random before it is full. | [RED](red/) |
+| `sfq` | A separate queue for each flow. The flows take turns. | [SFQ](sfq/) |
+| `pcq` | A separate queue and a separate rate limit for each address or port. | [PCQ](pcq/) |
+| `codel` | One queue that drops packets when they wait too long. | [CoDel and FQ-CoDel](codel-fq-codel/) |
+| `fq-codel` | A separate CoDel queue for each flow. | [CoDel and FQ-CoDel](codel-fq-codel/) |
+| `cake` | A separate queue for each flow and each host, with its own shaper. | [CAKE](cake/) |
 
 ## Default queue types
 
@@ -69,7 +69,7 @@ A simple queue or a queue tree that you create without the `queue` property uses
 
 This example creates an FQ-CoDel queue type with the default settings and uses it for both directions of a simple queue.
 
-Simple queues do not limit FastTracked connections, and the default configuration has a FastTrack rule for established connections. The first two lines of the example disable this rule. See [Simple queue](../simple-queue) for other ways to take traffic off FastTrack.
+Simple queues do not limit FastTracked connections, and the default configuration has a FastTrack rule for established connections. The first two lines of the example disable this rule. See [Simple queue](../simple-queue/) for other ways to take traffic off FastTrack.
 
 ```ros
 /ip/firewall/filter
@@ -102,7 +102,7 @@ The delay of a FIFO queue follows from its size: 50 packets of 1500 bytes at 20 
 
 When the router translates the addresses of the devices with NAT, PCQ still classifies by the address of the device. CAKE does the same when `cake-nat=yes` is set.
 
-For the properties of each kind, see the [`/queue/type` CLI reference](../../../cli-reference/queue/type).
+For the properties of each kind, see the [`/queue/type` CLI reference](../../../cli-reference/queue/type/).
 
 ## Related topics
 

@@ -6,7 +6,7 @@
 
 Policy-based IPsec selects traffic by the source and destination addresses of the policies. An XFRM interface adds a route-based mode: a policy group is bound to a virtual interface, and the traffic that is routed into this interface uses the policies of the group. The routing table then decides which traffic enters the tunnel, and dynamic routing protocols can run over it.
 
-An XFRM interface behaves like other interfaces: it has an IP address, an MTU and a running state. It is configured in [`/interface/xfrm`](../../cli-reference/interface/xfrm).
+An XFRM interface behaves like other interfaces: it has an IP address, an MTU and a running state. It is configured in [`/interface/xfrm`](../../../cli-reference/interface/xfrm/).
 
 Use it for:
 
@@ -172,7 +172,7 @@ Both routers must have the same MTU on the XFRM interface. With different values
 
 ## Read more
 
-- [IPsec](./): how IKE works, the menus, the algorithms
-- [Site-to-site tunnel](site-to-site)
-- [OSPF](../../user-guides/routing-and-networking-protocols/unicast/ospf/)
-- [Troubleshooting](troubleshooting)
+- [IPsec](../): how IKE works, the menus, the algorithms
+- [Site-to-site tunnel](../site-to-site/)
+- [OSPF](../../../user-guides/routing-and-networking-protocols/unicast/ospf/)
+- [Troubleshooting](../troubleshooting/)

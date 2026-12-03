@@ -8,7 +8,7 @@
 **Package:** zerotier
 **Type:** Directory
 
-The [ZeroTier](../../virtual-private-networks/zerotier.md) network hypervisor is a self-contained network virtualization engine that implements an Ethernet virtualization layer on top of a peer-to-peer network. To host your own network, see [Self-hosted ZeroTier controller on a hAP ax³](../../virtual-private-networks/zerotier-controller).
+The [ZeroTier](../../virtual-private-networks/zerotier.md) network hypervisor is a self-contained network virtualization engine that implements an Ethernet virtualization layer on top of a peer-to-peer network. To host your own network, see [Self-hosted ZeroTier controller on a hAP ax³](../../virtual-private-networks/zerotier-controller/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">Whether an item is disabled.</ArgTableRow>

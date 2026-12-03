@@ -15,13 +15,13 @@ graph LR
     s --- lan["Office network10.1.202.0/24"]
 ```
 
-To let users log in with a user name and a password in place of a certificate for each device, see [Road warrior with EAP and User Manager](road-warrior-ikev2-eap).
+To let users log in with a user name and a password in place of a certificate for each device, see [Road warrior with EAP and User Manager](../road-warrior-ikev2-eap/).
 
 ## Server
 
 ### Certificates
 
-The server needs a certificate, and each client needs one. This example makes them on the router with its own certificate authority (CA); you can also use a separate CA. [Certificates](../../authentication-authorization-accounting/certificates) explains the commands.
+The server needs a certificate, and each client needs one. This example makes them on the router with its own certificate authority (CA); you can also use a separate CA. [Certificates](../../../authentication-authorization-accounting/certificates/) explains the commands.
 
 The server certificate must meet these conditions, or some clients do not connect:
 
@@ -75,7 +75,7 @@ Add a peer that listens for all IKEv2 connections, and an identity that accepts 
     mode-config=ike2-conf policy-template-group=ike2-policies
 ```
 
-In the firewall, accept IKE and ESP from the internet: see [Firewall and routing for IPsec](firewall-and-routing) for the rules.
+In the firewall, accept IKE and ESP from the internet: see [Firewall and routing for IPsec](../firewall-and-routing/) for the rules.
 
 When a client is connected, the server shows it with the name of its certificate and the address that it got:
 
@@ -109,7 +109,7 @@ Add an identity that matches the certificate:
 ```
 
 :::warning
-If the ID that a client sends (ID\_i) does not match its certificate, the server finds no identity for it. See `remote-id` in the [identity reference](../../cli-reference/ip/ipsec/identity).
+If the ID that a client sends (ID\_i) does not match its certificate, the server finds no identity for it. See `remote-id` in the [identity reference](../../../cli-reference/ip/ipsec/identity/).
 :::
 
 ### Split tunnel and DNS
@@ -147,7 +147,7 @@ Most clients take a PKCS12 file, which has the certificate and its private key:
     export-passphrase=Example-p12-pass-1 file-name=rw-client1
 ```
 
-The file `rw-client1.p12` is now in the [files](../../system-information-and-utilities/files) of the router. A PKCS12 file also has the CA certificate, but some systems do not install it from there. Export the CA certificate separately for them:
+The file `rw-client1.p12` is now in the [files](../../../system-information-and-utilities/files/) of the router. A PKCS12 file also has the CA certificate, but some systems do not install it from there. Export the CA certificate separately for them:
 
 ```ros
 /certificate/export-certificate ca file-name=ca
@@ -442,7 +442,7 @@ RouterOS does not support IKEv2 reauthentication (RFC 4478). If strongSwan shows
 
 ## Read more
 
-- [IPsec](./): how IKE works, the menus, the algorithms
-- [Road warrior with EAP and User Manager](road-warrior-ikev2-eap)
-- [Certificates](../../authentication-authorization-accounting/certificates)
-- [Troubleshooting](troubleshooting)
+- [IPsec](../): how IKE works, the menus, the algorithms
+- [Road warrior with EAP and User Manager](../road-warrior-ikev2-eap/)
+- [Certificates](../../../authentication-authorization-accounting/certificates/)
+- [Troubleshooting](../troubleshooting/)

@@ -103,7 +103,7 @@ For example, two routers run an IPv6 routing protocol over link-local addresses 
 
 The `/ipv6/address/print` output then shows the manual address with the `L` flag and no dynamic `DL` entry for `vlan10`. Update any configuration that refers to the old automatic address. Remove the manual address to restore the automatic one.
 
-To disable automatic link-local generation on all non-VPN interfaces, set [`disable-link-local-address`](../../cli-reference/ipv6/settings#ipv6-settings) in `/ipv6/settings`. Use this when you assign a manual link-local address to every interface.
+To disable automatic link-local generation on all non-VPN interfaces, set [`disable-link-local-address`](../../../cli-reference/ipv6/settings/#ipv6-settings) in `/ipv6/settings`. Use this when you assign a manual link-local address to every interface.
 
 ### Unique Local Address
 
@@ -278,7 +278,7 @@ HOST                                     SIZE TTL TIME  STATUS
 
 ### SLAAC IPv6 Address
 
-If the `accept-router-advertisements` option is enabled under the [`/ipv6/settings`](../../cli-reference/ipv6/settings) menu and the router receives a Router Advertisement packet, then the SLAAC IPv6 address is automatically assigned to the interface on which the advertisements were received. This address has DG flags meaning that the address is dynamic and global. Such addresses show valid and lifetime parameters.
+If the `accept-router-advertisements` option is enabled under the [`/ipv6/settings`](../../../cli-reference/ipv6/settings/) menu and the router receives a Router Advertisement packet, then the SLAAC IPv6 address is automatically assigned to the interface on which the advertisements were received. This address has DG flags meaning that the address is dynamic and global. Such addresses show valid and lifetime parameters.
 
 ```text
 [admin@R1] /ipv6/address/print detail where dynamic && global 

@@ -12,13 +12,13 @@ This guide builds the Wi-Fi of an office with access points that run the `wirele
 - `Office-Guest` is the guest SSID, in VLAN 20, `192.168.20.0/24`. Guests cannot reach the office LAN or the staff VLAN.
 - Every access point sends both SSIDs on 5 GHz and 2.4 GHz and connects only to the office router.
 
-For how CAPsMAN works, see [How CAPsMAN works](./ap-controller-capsman). For access points with the `wifi-qcom` or `wifi-qcom-ac` package, see [Wi-Fi for an office with CAPsMAN](../../wifi/capsman/office-network) instead.
+For how CAPsMAN works, see [How CAPsMAN works](../ap-controller-capsman/). For access points with the `wifi-qcom` or `wifi-qcom-ac` package, see [Wi-Fi for an office with CAPsMAN](../../../wifi/capsman/office-network/) instead.
 
 ## Before you begin
 
-- The office router has the default configuration: the LAN bridge `bridge`, the `LAN` interface list and the default firewall. In this guide, the office LAN is `192.168.99.0/24` and the router is `192.168.99.1`. The router needs the `wireless` package for `/caps-man`, also without a Wi-Fi radio; see [Packages](../../../getting-started/installation-and-upgrade/packages) to install it.
-- The access points run the `wireless` package (`/system/package/print` shows it; access points with the `wifi-qcom` or `wifi-qcom-ac` package use [WiFi CAPsMAN](../../wifi/capsman/office-network)). They are in CAP mode (`/system/reset-configuration caps-mode=yes`): the access point bridges all its ports in `bridgeLocal`, runs a DHCP client on it, manages all its wireless interfaces with CAPsMAN and uses `bridgeLocal` for local forwarding. Find its address in the router's DHCP leases or in `/ip/neighbor`.
-- The switches between the router and the access points pass VLAN 10 and VLAN 20 tagged on the ports to the router and to the access points; the management traffic of the access points and the office PCs stay untagged. See [VLAN example: trunk and access ports](../../../bridging-and-switching/#vlan-example-trunk-and-access-ports). If the switches cannot carry VLANs, or you are not sure, use manager forwarding, as described later in this guide.
+- The office router has the default configuration: the LAN bridge `bridge`, the `LAN` interface list and the default firewall. In this guide, the office LAN is `192.168.99.0/24` and the router is `192.168.99.1`. The router needs the `wireless` package for `/caps-man`, also without a Wi-Fi radio; see [Packages](../../../../getting-started/installation-and-upgrade/packages/) to install it.
+- The access points run the `wireless` package (`/system/package/print` shows it; access points with the `wifi-qcom` or `wifi-qcom-ac` package use [WiFi CAPsMAN](../../../wifi/capsman/office-network/)). They are in CAP mode (`/system/reset-configuration caps-mode=yes`): the access point bridges all its ports in `bridgeLocal`, runs a DHCP client on it, manages all its wireless interfaces with CAPsMAN and uses `bridgeLocal` for local forwarding. Find its address in the router's DHCP leases or in `/ip/neighbor`.
+- The switches between the router and the access points pass VLAN 10 and VLAN 20 tagged on the ports to the router and to the access points; the management traffic of the access points and the office PCs stay untagged. See [VLAN example: trunk and access ports](../../../../bridging-and-switching/#vlan-example-trunk-and-access-ports). If the switches cannot carry VLANs, or you are not sure, use manager forwarding, as described later in this guide.
 
 ## Create the VLANs on the router
 
@@ -44,7 +44,7 @@ add address=192.168.20.0/24 gateway=192.168.20.1 dns-server=192.168.20.1
 set allow-remote-requests=yes
 ```
 
-Turn on VLAN filtering, and let the two VLANs through only on the bridge itself and on every port that leads to an access point or to a switch with access points, here `ether2`. Without VLAN filtering, a device on any LAN port that tags its traffic with VLAN 10 gets a staff address. Untagged LAN traffic, including the management of the access points, is not affected. Turn on [Safe Mode](../../../getting-started/configuration-management/#work-safely-with-safe-mode) first:
+Turn on VLAN filtering, and let the two VLANs through only on the bridge itself and on every port that leads to an access point or to a switch with access points, here `ether2`. Without VLAN filtering, a device on any LAN port that tags its traffic with VLAN 10 gets a staff address. Untagged LAN traffic, including the management of the access points, is not affected. Turn on [Safe Mode](../../../../getting-started/configuration-management/#work-safely-with-safe-mode) first:
 
 ```ros
 /interface/bridge/vlan
@@ -272,7 +272,7 @@ Inside the quotes, `\$` is a literal `$` (the end of the identity). In the same 
 
 ## Related pages
 
-- [How CAPsMAN works](./ap-controller-capsman)
-- [WiFi CAPsMAN](../../wifi/capsman/) and its [office guide](../../wifi/capsman/office-network), for `wifi-qcom` and `wifi-qcom-ac` access points.
-- [VLAN example: trunk and access ports](../../../bridging-and-switching/#vlan-example-trunk-and-access-ports)
-- CLI reference: [`/caps-man/manager`](../../../cli-reference/caps-man/manager/) and the other `/caps-man` menus.
+- [How CAPsMAN works](../ap-controller-capsman/)
+- [WiFi CAPsMAN](../../../wifi/capsman/) and its [office guide](../../../wifi/capsman/office-network/), for `wifi-qcom` and `wifi-qcom-ac` access points.
+- [VLAN example: trunk and access ports](../../../../bridging-and-switching/#vlan-example-trunk-and-access-ports)
+- CLI reference: [`/caps-man/manager`](../../../../cli-reference/caps-man/manager/) and the other `/caps-man` menus.

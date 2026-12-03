@@ -16,7 +16,7 @@ Clients use the proxy in one of two ways. A regular proxy client, for example a 
 
 HTTPS content is encrypted between the client and the server, so the proxy only relays it. The router can allow or deny an HTTPS connection by host name, address and port, but it cannot see the path of the request or cache the content, and it cannot take HTTPS connections in transparent mode. Filtering by path and caching work for plain HTTP only.
 
-The web proxy is disabled by default. It is not available in the `home` and `basic` [device modes](../../system-information-and-utilities/device-mode).
+The web proxy is disabled by default. It is not available in the `home` and `basic` [device modes](../../../system-information-and-utilities/device-mode/).
 
 ## Set up a regular proxy
 
@@ -307,4 +307,4 @@ Regular proxy clients can also request `ftp://` URLs. The proxy fetches them fro
 
 `max-client-connections` limits the number of client connections, 600 by default. When the limit is reached, new requests wait until a connection is free.
 
-All properties are described in the [`/ip/proxy`](../../cli-reference/ip/proxy/) CLI reference.
+All properties are described in the [`/ip/proxy`](../../../cli-reference/ip/proxy/) CLI reference.

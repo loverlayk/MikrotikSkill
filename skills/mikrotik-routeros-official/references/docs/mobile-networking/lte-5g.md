@@ -344,7 +344,7 @@ https://box.mikrotik.com/d/bfa49081454e4da1972d/
 You can use these FOTA files for offline updates or in setups where MikroTik upgrade server is not accessible for standard modem FW upgrade.
 
 :::warning
-Before attempting an LTE modem firmware upgrade, upgrade RouterOS to the latest release. [How to upgrade RouterOS](../getting-started/installation-and-upgrade/upgrade)
+Before attempting an LTE modem firmware upgrade, upgrade RouterOS to the latest release. [How to upgrade RouterOS](../../getting-started/installation-and-upgrade/upgrade/)
 
 LTE modems are designed to reject incompatible FOTA/DFOTA firmware packages whenever possible. However, manual firmware upgrades always carry a risk. Installing an incorrect firmware image may result in modem malfunction, loss of functionality, or permanent damage that could require modem replacement.
 

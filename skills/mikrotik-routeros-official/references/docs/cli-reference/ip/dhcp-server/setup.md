@@ -7,7 +7,7 @@
 ## ip/dhcp-server/setup 
 **Type:** Command
 
-Interactive setup that creates an IP pool, a DHCP network and a DHCP server in one step. It asks for each value in turn, and suggests the network, gateway and address range from the address of the interface and the lease time from the server default. For an example, see [DHCP Server](../../../network-management/dhcp/server).
+Interactive setup that creates an IP pool, a DHCP network and a DHCP server in one step. It asks for each value in turn, and suggests the network, gateway and address range from the address of the interface and the lease time from the server default. For an example, see [DHCP Server](../../../../network-management/dhcp/server/).
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
 <ArgTableRow arg="interface" typ="iface_enum">Interface to run the DHCP server on.</ArgTableRow>

@@ -6,7 +6,7 @@
 
 Universal Plug and Play (UPnP) lets applications on the local network request port mappings from the router. When a client requests a mapping, RouterOS creates a dynamic destination NAT rule that forwards the requested external port to the client. Applications that accept incoming connections, for example games, peer-to-peer clients and voice or video calls, can then work behind NAT without manual port forwarding.
 
-RouterOS implements the UPnP Internet Gateway Device (IGD) profile for IPv4. Clients discover the router with SSDP and request mappings over the WANIPConnection service. The UPnP service is disabled by default. RouterOS also supports [NAT-PMP](nat-pmp), a similar protocol common on Apple devices.
+RouterOS implements the UPnP Internet Gateway Device (IGD) profile for IPv4. Clients discover the router with SSDP and request mappings over the WANIPConnection service. The UPnP service is disabled by default. RouterOS also supports [NAT-PMP](../nat-pmp/), a similar protocol common on Apple devices.
 
 UPnP only takes care of the destination NAT side. The external interface still needs the usual source-NAT (masquerade) rule so that reply traffic reaches the client.
 
@@ -18,7 +18,7 @@ Any client that can reach the UPnP service on an internal interface can create a
 Set `allow-disable-external-interface` to `yes` only if your network requires it: any local client can then disable the router's external interface without authentication, and its port mappings are removed.
 :::
 
-Keep the UPnP service disabled when you do not use it, as described in [Securing your router](../getting-started/securing-your-router).
+Keep the UPnP service disabled when you do not use it, as described in [Securing your router](../../getting-started/securing-your-router/).
 
 ## Configuration example
 
@@ -71,4 +71,4 @@ Both ports appear as dynamic entries in `/ip/service` while the service is enabl
 - By default the service reports an inactive placeholder mapping as the first entry when a client enumerates mappings, which works around client applications that misbehave when no mappings exist. Disable this with `show-dummy-rule=no`.
 - Each external interface is advertised as its own WAN connection device, so several external interfaces can serve mappings at the same time.
 
-For all properties, see [`/ip/upnp`](../cli-reference/ip/upnp/) and [`/ip/upnp/interfaces`](../cli-reference/ip/upnp/interfaces) in the CLI reference.
+For all properties, see [`/ip/upnp`](../../cli-reference/ip/upnp/) and [`/ip/upnp/interfaces`](../../cli-reference/ip/upnp/interfaces/) in the CLI reference.

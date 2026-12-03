@@ -6,7 +6,7 @@
 
 ## tool/traffic-generator/stream 
 **Type:** Directory
-Defines the generated traffic flows: rate, packet size, packet template and CPU core binding. See the [Traffic Generator](../../../diagnostics-monitoring-and-troubleshooting/traffic-generator) guide.
+Defines the generated traffic flows: rate, packet size, packet template and CPU core binding. See the [Traffic Generator](../../../../diagnostics-monitoring-and-troubleshooting/traffic-generator/) guide.
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">disabled</ArgTableRow>

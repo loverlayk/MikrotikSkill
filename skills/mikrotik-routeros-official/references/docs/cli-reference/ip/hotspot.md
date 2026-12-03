@@ -7,7 +7,7 @@
 ## ip/hotspot 
 **Type:** Directory
 
-The `/ip/hotspot` menu lists the HotSpot servers of the router. One server runs on one interface. Use [`/ip/hotspot/setup`](./setup) to create a server together with the configuration that it needs. See the [HotSpot](../../../authentication-authorization-accounting/hotspot-captive-portal) guide.
+The `/ip/hotspot` menu lists the HotSpot servers of the router. One server runs on one interface. Use [`/ip/hotspot/setup`](setup/) to create a server together with the configuration that it needs. See the [HotSpot](../../../authentication-authorization-accounting/hotspot-captive-portal/) guide.
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">The server is disabled.</ArgTableRow>

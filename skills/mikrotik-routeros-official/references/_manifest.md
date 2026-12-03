@@ -1,47 +1,47 @@
 # MikroTik RouterOS Official Manual — Sync Manifest
 
 Source: https://manual.mikrotik.com/llms.txt
-Index SHA-256: `49c43adae81375a4890f5e661e8d8822b090bd1f0d448e750952d11f780e17cd`
-Pages in current index: 1898
-Pages changed/written: 199
-Pages removed: 4
+Index SHA-256: `a2097c17b0ee11fda11dea218caeec026915f0f298f6e1f23a2be810f8b5b196`
+Pages in current index: 1911
+Pages changed/written: 621
+Pages removed: 0
 Pages failed: 0
 
-- [AAA and User Management](docs/authentication-authorization-accounting.md) `1369d6987464`
-- [Certificates](docs/authentication-authorization-accounting/certificates.md) `da247ac1e3c3`
-- [Dot1X](docs/authentication-authorization-accounting/dot1x.md) `9dcfa5187f9d`
-- [HotSpot - Captive portal](docs/authentication-authorization-accounting/hotspot-captive-portal.md) `22ddbfbe3c00`
-- [Hotspot customisation](docs/authentication-authorization-accounting/hotspot-captive-portal/hotspot-customisation.md) `dfd3c1dda6f7`
-- [PPP AAA](docs/authentication-authorization-accounting/ppp-aaa.md) `49a49d7e96fc`
-- [RADIUS](docs/authentication-authorization-accounting/radius.md) `0866a055fd45`
-- [User Manager](docs/authentication-authorization-accounting/user-manager.md) `c88238f7d0da`
-- [User](docs/authentication-authorization-accounting/user.md) `814cf3ee0a6c`
-- [Bridging and Switching](docs/bridging-and-switching.md) `26f9415d6596`
-- [L3 Hardware Offloading](docs/bridging-and-switching/l3-hardware-offloading.md) `8f97a56eb531`
-- [MACsec](docs/bridging-and-switching/macsec.md) `e052a85e99dd`
-- [MACVLAN](docs/bridging-and-switching/macvlan.md) `8135bf84fc73`
-- [Marvell Prestera switch chip features](docs/bridging-and-switching/marvell-prestera-switch-chip-features.md) `e0524d54aa2a`
-- [Quality of Service](docs/bridging-and-switching/quality-of-service.md) `b6940057852c`
-- [Switch Chip Features](docs/bridging-and-switching/switch-chip-features.md) `7922ce54d6d3`
+- [AAA and User Management](docs/authentication-authorization-accounting.md) `1320a8501dc9`
+- [Certificates](docs/authentication-authorization-accounting/certificates.md) `a11fd003f169`
+- [Dot1X](docs/authentication-authorization-accounting/dot1x.md) `ae28b340cbfc`
+- [HotSpot - Captive portal](docs/authentication-authorization-accounting/hotspot-captive-portal.md) `179fbb60b225`
+- [Hotspot customisation](docs/authentication-authorization-accounting/hotspot-captive-portal/hotspot-customisation.md) `6d352376f8f6`
+- [PPP AAA](docs/authentication-authorization-accounting/ppp-aaa.md) `83a004e13e6b`
+- [RADIUS](docs/authentication-authorization-accounting/radius.md) `82e9c4796c7c`
+- [User Manager](docs/authentication-authorization-accounting/user-manager.md) `4c8af60f8409`
+- [User](docs/authentication-authorization-accounting/user.md) `a654c7193269`
+- [Bridging and Switching](docs/bridging-and-switching.md) `74410f0e9bd2`
+- [L3 Hardware Offloading](docs/bridging-and-switching/l3-hardware-offloading.md) `212afe1f7cf3`
+- [MACsec](docs/bridging-and-switching/macsec.md) `c6280a2c6547`
+- [MACVLAN](docs/bridging-and-switching/macvlan.md) `38c2b8aa3690`
+- [Marvell Prestera switch chip features](docs/bridging-and-switching/marvell-prestera-switch-chip-features.md) `fcf2d0004d41`
+- [Quality of Service](docs/bridging-and-switching/quality-of-service.md) `97c32e0f0048`
+- [Switch Chip Features](docs/bridging-and-switching/switch-chip-features.md) `96d6ffc60e21`
 - [Introduction to SwitchOS (SwOS)](docs/bridging-and-switching/swos.md) `bd048884231e`
 - [CRS3xx and CSS3xx Series Manual](docs/bridging-and-switching/swos/crs3.md) `581fad6f6a17`
-- [CSS106 (RB260) series Manual](docs/bridging-and-switching/swos/css106.md) `8101fbc475de`
-- [CSS610 series Manual](docs/bridging-and-switching/swos/css610.md) `7278f059f5fd`
-- [GPEN21 series Manual](docs/bridging-and-switching/swos/gpen21.md) `5dfc84921f42`
+- [CSS106 (RB260) series Manual](docs/bridging-and-switching/swos/css106.md) `fc71a1cad841`
+- [CSS610 series Manual](docs/bridging-and-switching/swos/css610.md) `911a79e4d3c0`
+- [GPEN21 series Manual](docs/bridging-and-switching/swos/gpen21.md) `04a9ac0e8fd0`
 - [Cannot upgrade SwOS](docs/bridging-and-switching/swos/troubleshooting.md) `5879a5f026d2`
 - [Bridging and Switching Case Studies](docs/bridging-and-switching/user-guides.md) `90b544599351`
-- [Basic VLAN switching](docs/bridging-and-switching/user-guides/basic-vlan-switching.md) `d8faae377eaf`
-- [Bridge IGMP/MLD snooping](docs/bridging-and-switching/user-guides/bridge-igmp-mld-snooping.md) `556a7613fd24`
-- [Bridge VLAN Table](docs/bridging-and-switching/user-guides/bridge-vlan-table.md) `cf1e054f0645`
-- [CRS1xx/2xx series switch examples](docs/bridging-and-switching/user-guides/crs1xx-2xx-series-switches-examples.md) `be52875f5fa7`
-- [Layer2 misconfiguration](docs/bridging-and-switching/user-guides/layer2-misconfiguration.md) `5ca5a30203f1`
+- [Basic VLAN switching](docs/bridging-and-switching/user-guides/basic-vlan-switching.md) `11fb51f80a1c`
+- [Bridge IGMP/MLD snooping](docs/bridging-and-switching/user-guides/bridge-igmp-mld-snooping.md) `6d56a5be5bee`
+- [Bridge VLAN Table](docs/bridging-and-switching/user-guides/bridge-vlan-table.md) `4d72883fb9d7`
+- [CRS1xx/2xx series switch examples](docs/bridging-and-switching/user-guides/crs1xx-2xx-series-switches-examples.md) `4f546c01790b`
+- [Layer2 misconfiguration](docs/bridging-and-switching/user-guides/layer2-misconfiguration.md) `f21973a61234`
 - [Loop Protect](docs/bridging-and-switching/user-guides/loop-protect.md) `665b83800f64`
-- [NVIDIA DGX Spark clusters](docs/bridging-and-switching/user-guides/nvidia-dgx-spark.md) `d83428f3b554`
+- [NVIDIA DGX Spark clusters](docs/bridging-and-switching/user-guides/nvidia-dgx-spark.md) `c2eab2ce231e`
 - [Spanning Tree Protocol](docs/bridging-and-switching/user-guides/spanning-tree-protocol.md) `80475a1f34da`
 - [Wireless VLAN Trunk](docs/bridging-and-switching/user-guides/wireless-vlan-trunk.md) `ca5b1f0cac99`
-- [WMM and VLAN priority](docs/bridging-and-switching/user-guides/wmm-and-vlan-priority.md) `ae443add1044`
-- [VLAN](docs/bridging-and-switching/vlan.md) `670eea913665`
-- [VXLAN](docs/bridging-and-switching/vxlan.md) `3209fc9affc6`
+- [WMM and VLAN priority](docs/bridging-and-switching/user-guides/wmm-and-vlan-priority.md) `7ce80b1baca4`
+- [VLAN](docs/bridging-and-switching/vlan.md) `aabc633ea1ce`
+- [VXLAN](docs/bridging-and-switching/vxlan.md) `1edec601e877`
 - [/address-flags](docs/cli-reference.md) `8049423092b3`
 - [/app](docs/cli-reference/app.md) `7391a7b8a073`
 - [/app/check-update](docs/cli-reference/app/check-update.md) `0fe2eb18e406`
@@ -66,7 +66,7 @@ Pages failed: 0
 - [/caps-man/interface/possible-channels](docs/cli-reference/caps-man/interface/possible-channels.md) `4120602e93a5`
 - [/caps-man/interface/reselect-channel](docs/cli-reference/caps-man/interface/reselect-channel.md) `c051ea9837c5`
 - [/caps-man/interface/scan](docs/cli-reference/caps-man/interface/scan.md) `204ec4521490`
-- [/caps-man/manager](docs/cli-reference/caps-man/manager.md) `cf2c70b5ff18`
+- [/caps-man/manager](docs/cli-reference/caps-man/manager.md) `7fc59d276844`
 - [/caps-man/manager/interface](docs/cli-reference/caps-man/manager/interface.md) `4db571a3cac0`
 - [/caps-man/provisioning](docs/cli-reference/caps-man/provisioning.md) `92e55f1f315f`
 - [/caps-man/radio](docs/cli-reference/caps-man/radio.md) `3964759164f2`
@@ -105,21 +105,21 @@ Pages failed: 0
 - [/certificate/settings](docs/cli-reference/certificate/settings.md) `021fc374602c`
 - [/certificate/sign-certificate-request](docs/cli-reference/certificate/sign-certificate-request.md) `ec618921057a`
 - [/certificate/sign](docs/cli-reference/certificate/sign.md) `ff7493fd2d39`
-- [/cmr](docs/cli-reference/cmr.md) `69f0791d3a2f`
+- [/cmr](docs/cli-reference/cmr.md) `b29f6ab31f93`
 - [/cmr/alert](docs/cli-reference/cmr/alert.md) `9bcbba72797c`
 - [/cmr/alert/show-devices](docs/cli-reference/cmr/alert/show-devices.md) `76ed47a16b29`
 - [/cmr/alert/test](docs/cli-reference/cmr/alert/test.md) `aec0c2de4359`
-- [/cmr/client](docs/cli-reference/cmr/client.md) `822a9d191b7c`
+- [/cmr/client](docs/cli-reference/cmr/client.md) `e527ee9b96df`
 - [/cmr/client/forget](docs/cli-reference/cmr/client/forget.md) `de4ac204fd7e`
 - [/cmr/client/pair](docs/cli-reference/cmr/client/pair.md) `db8b123aefc1`
 - [/cmr/client/push-button](docs/cli-reference/cmr/client/push-button.md) `4561e83c189f`
-- [/cmr/device](docs/cli-reference/cmr/device.md) `1dfe40d5a796`
+- [/cmr/device](docs/cli-reference/cmr/device.md) `929dbe071a23`
 - [/cmr/device/apptraffic](docs/cli-reference/cmr/device/apptraffic.md) `981c333b43b3`
 - [/cmr/device/dashboard](docs/cli-reference/cmr/device/dashboard.md) `fa18a928abf5`
 - [/cmr/device/pair](docs/cli-reference/cmr/device/pair.md) `597fec745dd9`
 - [/cmr/device/reboot](docs/cli-reference/cmr/device/reboot.md) `88476556b9f0`
 - [/cmr/device/run-script](docs/cli-reference/cmr/device/run-script.md) `05e0b11ea30b`
-- [/cmr/device/upgrade](docs/cli-reference/cmr/device/upgrade.md) `875b8b5bd620`
+- [/cmr/device/upgrade](docs/cli-reference/cmr/device/upgrade.md) `4d4f6da010e0`
 - [/cmr/device/wifi-logs](docs/cli-reference/cmr/device/wifi-logs.md) `a573aabbd2bf`
 - [/cmr/layout](docs/cli-reference/cmr/layout.md) `7eac06dd3424`
 - [/cmr/layout/add-devices](docs/cli-reference/cmr/layout/add-devices.md) `114ef5bad32f`
@@ -132,17 +132,17 @@ Pages failed: 0
 - [/cmr/upgrade/job/run-next](docs/cli-reference/cmr/upgrade/job/run-next.md) `f131349a7216`
 - [/cmr/upgrade/job/show-devices](docs/cli-reference/cmr/upgrade/job/show-devices.md) `844583121589`
 - [/cmr/upgrade/show-devices](docs/cli-reference/cmr/upgrade/show-devices.md) `933346c15fe1`
-- [/cmr/upgrade/trigger](docs/cli-reference/cmr/upgrade/trigger.md) `2ccc4c29a6a5`
+- [/cmr/upgrade/trigger](docs/cli-reference/cmr/upgrade/trigger.md) `04e47a101585`
 - [/cmr/upgrade/version-check](docs/cli-reference/cmr/upgrade/version-check.md) `d620c8d89df7`
-- [/cmr/vlan](docs/cli-reference/cmr/vlan.md) `81f372cd22a4`
+- [/cmr/vlan](docs/cli-reference/cmr/vlan.md) `b0d22d05e743`
 - [/cmr/wifi](docs/cli-reference/cmr/wifi.md) `70c4e120199e`
 - [/cmr/wifi/radio](docs/cli-reference/cmr/wifi/radio.md) `37c28ee29d72`
 - [/compare-versions](docs/cli-reference/compare-versions.md) `4eac1a1b6193`
-- [/console/inspect](docs/cli-reference/console/inspect.md) `5f04509e8fea`
+- [/console/inspect](docs/cli-reference/console/inspect.md) `2b93fd6c7108`
 - [/console/settings](docs/cli-reference/console/settings.md) `2410b7e18f57`
-- [/container](docs/cli-reference/container.md) `caff484d99f5`
+- [/container](docs/cli-reference/container.md) `20936580598b`
 - [/container/check-update](docs/cli-reference/container/check-update.md) `772c230050fa`
-- [/container/config](docs/cli-reference/container/config.md) `711351a5275e`
+- [/container/config](docs/cli-reference/container/config.md) `4b1381640731`
 - [/container/envs](docs/cli-reference/container/envs.md) `bd259135a854`
 - [/container/kill](docs/cli-reference/container/kill.md) `396d9de299d5`
 - [/container/layers](docs/cli-reference/container/layers.md) `1b11ee4215b3`
@@ -150,29 +150,29 @@ Pages failed: 0
 - [/container/mounts](docs/cli-reference/container/mounts.md) `6c0419df1801`
 - [/container/repull](docs/cli-reference/container/repull.md) `721c2d5ec623`
 - [/container/restart](docs/cli-reference/container/restart.md) `75d6af70aeaf`
-- [/container/save](docs/cli-reference/container/save.md) `70521e1ec9d8`
+- [/container/save](docs/cli-reference/container/save.md) `4deb01cf52a9`
 - [/container/start](docs/cli-reference/container/start.md) `61f362d13995`
 - [/container/stop](docs/cli-reference/container/stop.md) `72738a585a3b`
 - [/container/update](docs/cli-reference/container/update.md) `35150a4fccd7`
-- [/disk](docs/cli-reference/disk.md) `4c390ac28e31`
+- [/disk](docs/cli-reference/disk.md) `d4572301a08e`
 - [/disk/blink](docs/cli-reference/disk/blink.md) `4908dacfe9de`
 - [/disk/btrfs](docs/cli-reference/disk/btrfs.md) `96de6ced890f`
-- [/disk/btrfs/filesystem](docs/cli-reference/disk/btrfs/filesystem.md) `5e78088cf634`
-- [/disk/btrfs/filesystem/add-device](docs/cli-reference/disk/btrfs/filesystem/add-device.md) `27569702a2cb`
+- [/disk/btrfs/filesystem](docs/cli-reference/disk/btrfs/filesystem.md) `55f060452d73`
+- [/disk/btrfs/filesystem/add-device](docs/cli-reference/disk/btrfs/filesystem/add-device.md) `2138688c490c`
 - [/disk/btrfs/filesystem/balance-cancel](docs/cli-reference/disk/btrfs/filesystem/balance-cancel.md) `678c561ab2f1`
-- [/disk/btrfs/filesystem/balance-start](docs/cli-reference/disk/btrfs/filesystem/balance-start.md) `90a8fda22cf0`
-- [/disk/btrfs/filesystem/remove-device](docs/cli-reference/disk/btrfs/filesystem/remove-device.md) `05c6efb55478`
+- [/disk/btrfs/filesystem/balance-start](docs/cli-reference/disk/btrfs/filesystem/balance-start.md) `1bbbc5586083`
+- [/disk/btrfs/filesystem/remove-device](docs/cli-reference/disk/btrfs/filesystem/remove-device.md) `7cee376fc81d`
 - [/disk/btrfs/filesystem/replace-cancel](docs/cli-reference/disk/btrfs/filesystem/replace-cancel.md) `77b79061ec29`
 - [/disk/btrfs/filesystem/replace-device](docs/cli-reference/disk/btrfs/filesystem/replace-device.md) `3c49299e6bbd`
 - [/disk/btrfs/filesystem/reset-counters](docs/cli-reference/disk/btrfs/filesystem/reset-counters.md) `5ce7563b18fd`
 - [/disk/btrfs/filesystem/scrub-cancel](docs/cli-reference/disk/btrfs/filesystem/scrub-cancel.md) `f5c645faf55b`
 - [/disk/btrfs/filesystem/scrub-start](docs/cli-reference/disk/btrfs/filesystem/scrub-start.md) `76dcb1311a8c`
-- [/disk/btrfs/subvolume](docs/cli-reference/disk/btrfs/subvolume.md) `c37ed712673e`
-- [/disk/btrfs/transfer](docs/cli-reference/disk/btrfs/transfer.md) `47c67b7dfeaf`
+- [/disk/btrfs/subvolume](docs/cli-reference/disk/btrfs/subvolume.md) `4fdf84ff3aa1`
+- [/disk/btrfs/transfer](docs/cli-reference/disk/btrfs/transfer.md) `06b69020ce98`
 - [/disk/check](docs/cli-reference/disk/check.md) `eeab6df9b046`
 - [/disk/copy](docs/cli-reference/disk/copy.md) `a4a52b62b9a5`
 - [/disk/eject](docs/cli-reference/disk/eject.md) `da807f641aca`
-- [/disk/format](docs/cli-reference/disk/format.md) `8a7911de3347`
+- [/disk/format](docs/cli-reference/disk/format.md) `942312736298`
 - [/disk/monitor-traffic](docs/cli-reference/disk/monitor-traffic.md) `618ab93a04f5`
 - [/disk/nvme-discover](docs/cli-reference/disk/nvme-discover.md) `ac30a886f49a`
 - [/disk/raid-scrub-cancel](docs/cli-reference/disk/raid-scrub-cancel.md) `b569b056da80`
@@ -208,22 +208,22 @@ Pages failed: 0
 - [/dude/settings](docs/cli-reference/dude/settings.md) `1af1cd6fd6b8`
 - [/dude/vacuum-db](docs/cli-reference/dude/vacuum-db.md) `4014774e22d9`
 - [/environment](docs/cli-reference/environment.md) `329c6858a74d`
-- [/file](docs/cli-reference/file.md) `c564eecac59e`
-- [/file/copy](docs/cli-reference/file/copy.md) `7da0de2fc56e`
-- [/file/head](docs/cli-reference/file/head.md) `7a02c599cc24`
-- [/file/read](docs/cli-reference/file/read.md) `ac03c4f90233`
-- [/file/rsync-daemon](docs/cli-reference/file/rsync-daemon.md) `dec81ac39972`
-- [/file/sync](docs/cli-reference/file/sync.md) `6f3a536e5fff`
+- [/file](docs/cli-reference/file.md) `ee65a53752ab`
+- [/file/copy](docs/cli-reference/file/copy.md) `559ea355cc22`
+- [/file/head](docs/cli-reference/file/head.md) `9305ada10c92`
+- [/file/read](docs/cli-reference/file/read.md) `194023cdc02c`
+- [/file/rsync-daemon](docs/cli-reference/file/rsync-daemon.md) `12a84f91c614`
+- [/file/sync](docs/cli-reference/file/sync.md) `836263d4e89b`
 - [/file/sync/monitor](docs/cli-reference/file/sync/monitor.md) `c750fc089462`
-- [/file/tail](docs/cli-reference/file/tail.md) `a84c30b31b28`
-- [/import](docs/cli-reference/import.md) `e9138931f7f3`
+- [/file/tail](docs/cli-reference/file/tail.md) `ffe9c3d04d45`
+- [/import](docs/cli-reference/import.md) `80f9c781996e`
 - [/interface](docs/cli-reference/interface.md) `fa7f820562d8`
 - [/interface/6to4](docs/cli-reference/interface/6to4.md) `9aef6ed36dcb`
 - [/interface/blink](docs/cli-reference/interface/blink.md) `4c30ae93519b`
 - [/interface/bonding](docs/cli-reference/interface/bonding.md) `c9b4eaed019a`
 - [/interface/bonding/monitor-slaves](docs/cli-reference/interface/bonding/monitor-slaves.md) `9ec8962033f3`
 - [/interface/bonding/monitor](docs/cli-reference/interface/bonding/monitor.md) `90a842e2f15d`
-- [/interface/bridge](docs/cli-reference/interface/bridge.md) `e431607ff2ff`
+- [/interface/bridge](docs/cli-reference/interface/bridge.md) `6c49908a57c2`
 - [/interface/bridge/calea](docs/cli-reference/interface/bridge/calea.md) `690afd5316d1`
 - [/interface/bridge/calea/reset-counters-all](docs/cli-reference/interface/bridge/calea/reset-counters-all.md) `6a246b19e505`
 - [/interface/bridge/calea/reset-counters](docs/cli-reference/interface/bridge/calea/reset-counters.md) `6bfdd8a9ee4e`
@@ -238,15 +238,15 @@ Pages failed: 0
 - [/interface/bridge/nat](docs/cli-reference/interface/bridge/nat.md) `5282df0aca8d`
 - [/interface/bridge/nat/reset-counters-all](docs/cli-reference/interface/bridge/nat/reset-counters-all.md) `53df5f643fb4`
 - [/interface/bridge/nat/reset-counters](docs/cli-reference/interface/bridge/nat/reset-counters.md) `0258a6b38c78`
-- [/interface/bridge/port](docs/cli-reference/interface/bridge/port.md) `342a0ef32b4d`
+- [/interface/bridge/port](docs/cli-reference/interface/bridge/port.md) `9962a4e8ee2c`
 - [/interface/bridge/port/monitor](docs/cli-reference/interface/bridge/port/monitor.md) `b074dc450107`
 - [/interface/bridge/port/mst-override](docs/cli-reference/interface/bridge/port/mst-override.md) `12ceaa2f542c`
 - [/interface/bridge/port/mst-override/monitor](docs/cli-reference/interface/bridge/port/mst-override/monitor.md) `08ac95032b89`
 - [/interface/bridge/settings](docs/cli-reference/interface/bridge/settings.md) `6628ee993406`
 - [/interface/bridge/vlan](docs/cli-reference/interface/bridge/vlan.md) `65cc2802dc0e`
 - [/interface/bridge/vlan/mvrp](docs/cli-reference/interface/bridge/vlan/mvrp.md) `daab79b9c721`
-- [/interface/detect-internet](docs/cli-reference/interface/detect-internet.md) `de165f9934d6`
-- [/interface/detect-internet/state](docs/cli-reference/interface/detect-internet/state.md) `435dd45b3521`
+- [/interface/detect-internet](docs/cli-reference/interface/detect-internet.md) `03d690bc2899`
+- [/interface/detect-internet/state](docs/cli-reference/interface/detect-internet/state.md) `91292fbbc239`
 - [/interface/dot1x](docs/cli-reference/interface/dot1x.md) `654e75415860`
 - [/interface/dot1x/client](docs/cli-reference/interface/dot1x/client.md) `79dbaa6a6fd6`
 - [/interface/dot1x/server](docs/cli-reference/interface/dot1x/server.md) `03027a1c294e`
@@ -254,7 +254,7 @@ Pages failed: 0
 - [/interface/dot1x/server/state](docs/cli-reference/interface/dot1x/server/state.md) `997e1fa76e26`
 - [/interface/eoip](docs/cli-reference/interface/eoip.md) `293dc75b8362`
 - [/interface/eoipv6](docs/cli-reference/interface/eoipv6.md) `9063111f0e09`
-- [/interface/ethernet](docs/cli-reference/interface/ethernet.md) `9f1fbfdde76c`
+- [/interface/ethernet](docs/cli-reference/interface/ethernet.md) `6d112f2ceada`
 - [/interface/ethernet/blink](docs/cli-reference/interface/ethernet/blink.md) `f982fa71b065`
 - [/interface/ethernet/cable-test](docs/cli-reference/interface/ethernet/cable-test.md) `09be9a785a62`
 - [/interface/ethernet/monitor](docs/cli-reference/interface/ethernet/monitor.md) `84c81fa7f965`
@@ -276,8 +276,8 @@ Pages failed: 0
 - [/interface/ethernet/switch/host](docs/cli-reference/interface/ethernet/switch/host.md) `28d9d1c6d880`
 - [/interface/ethernet/switch/ingress-port-policer](docs/cli-reference/interface/ethernet/switch/ingress-port-policer.md) `246a6467ba67`
 - [/interface/ethernet/switch/ingress-vlan-translation](docs/cli-reference/interface/ethernet/switch/ingress-vlan-translation.md) `d3e23216489e`
-- [/interface/ethernet/switch/l3hw-settings](docs/cli-reference/interface/ethernet/switch/l3hw-settings.md) `eef2870b03bf`
-- [/interface/ethernet/switch/l3hw-settings/advanced](docs/cli-reference/interface/ethernet/switch/l3hw-settings/advanced.md) `ea5bb8f4bf09`
+- [/interface/ethernet/switch/l3hw-settings](docs/cli-reference/interface/ethernet/switch/l3hw-settings.md) `e9f49f9f4ed6`
+- [/interface/ethernet/switch/l3hw-settings/advanced](docs/cli-reference/interface/ethernet/switch/l3hw-settings/advanced.md) `26d10fb13373`
 - [/interface/ethernet/switch/l3hw-settings/advanced/monitor](docs/cli-reference/interface/ethernet/switch/l3hw-settings/advanced/monitor.md) `3ea31418521c`
 - [/interface/ethernet/switch/l3hw-settings/monitor](docs/cli-reference/interface/ethernet/switch/l3hw-settings/monitor.md) `164575a5b252`
 - [/interface/ethernet/switch/mac-based-vlan](docs/cli-reference/interface/ethernet/switch/mac-based-vlan.md) `15cea1146c2b`
@@ -294,15 +294,15 @@ Pages failed: 0
 - [/interface/ethernet/switch/qos/map](docs/cli-reference/interface/ethernet/switch/qos/map.md) `276b60f26cbf`
 - [/interface/ethernet/switch/qos/map/ip](docs/cli-reference/interface/ethernet/switch/qos/map/ip.md) `52604afa7045`
 - [/interface/ethernet/switch/qos/map/vlan](docs/cli-reference/interface/ethernet/switch/qos/map/vlan.md) `656b60233ab7`
-- [/interface/ethernet/switch/qos/monitor](docs/cli-reference/interface/ethernet/switch/qos/monitor.md) `45beb81831e1`
-- [/interface/ethernet/switch/qos/port](docs/cli-reference/interface/ethernet/switch/qos/port.md) `4e34eabaf570`
+- [/interface/ethernet/switch/qos/monitor](docs/cli-reference/interface/ethernet/switch/qos/monitor.md) `7382659577c5`
+- [/interface/ethernet/switch/qos/port](docs/cli-reference/interface/ethernet/switch/qos/port.md) `1e3c163a0f7d`
 - [/interface/ethernet/switch/qos/port/reset-counters](docs/cli-reference/interface/ethernet/switch/qos/port/reset-counters.md) `ac1f1738b444`
-- [/interface/ethernet/switch/qos/priority-flow-control](docs/cli-reference/interface/ethernet/switch/qos/priority-flow-control.md) `ea812db95063`
+- [/interface/ethernet/switch/qos/priority-flow-control](docs/cli-reference/interface/ethernet/switch/qos/priority-flow-control.md) `b8bfc08f9374`
 - [/interface/ethernet/switch/qos/profile](docs/cli-reference/interface/ethernet/switch/qos/profile.md) `5f8fd037706f`
 - [/interface/ethernet/switch/qos/reset-counters](docs/cli-reference/interface/ethernet/switch/qos/reset-counters.md) `e98135dcb4b4`
-- [/interface/ethernet/switch/qos/settings](docs/cli-reference/interface/ethernet/switch/qos/settings.md) `fde7fdf6b142`
+- [/interface/ethernet/switch/qos/settings](docs/cli-reference/interface/ethernet/switch/qos/settings.md) `75e6d7314fff`
 - [/interface/ethernet/switch/qos/tx-manager](docs/cli-reference/interface/ethernet/switch/qos/tx-manager.md) `72f0b5aca15a`
-- [/interface/ethernet/switch/qos/tx-manager/queue](docs/cli-reference/interface/ethernet/switch/qos/tx-manager/queue.md) `5807b7ea3c33`
+- [/interface/ethernet/switch/qos/tx-manager/queue](docs/cli-reference/interface/ethernet/switch/qos/tx-manager/queue.md) `0808df9d733b`
 - [/interface/ethernet/switch/reserved-fdb](docs/cli-reference/interface/ethernet/switch/reserved-fdb.md) `4f24831add5c`
 - [/interface/ethernet/switch/reset-counters](docs/cli-reference/interface/ethernet/switch/reset-counters.md) `8fc1444335dd`
 - [/interface/ethernet/switch/rule](docs/cli-reference/interface/ethernet/switch/rule.md) `87f125805432`
@@ -346,10 +346,10 @@ Pages failed: 0
 - [/interface/lte/scan](docs/cli-reference/interface/lte/scan.md) `1f778a290af0`
 - [/interface/lte/settings](docs/cli-reference/interface/lte/settings.md) `6fed8d6fefe3`
 - [/interface/lte/show-capabilities](docs/cli-reference/interface/lte/show-capabilities.md) `0cc4c69eeb1d`
-- [/interface/macsec](docs/cli-reference/interface/macsec.md) `70f0c07a592a`
-- [/interface/macsec/monitor](docs/cli-reference/interface/macsec/monitor.md) `cc731c6c3ab7`
-- [/interface/macsec/profile](docs/cli-reference/interface/macsec/profile.md) `dbb8ffe978d3`
-- [/interface/macsec/reset-counters](docs/cli-reference/interface/macsec/reset-counters.md) `7876bfdf414e`
+- [/interface/macsec](docs/cli-reference/interface/macsec.md) `cc23508d92e4`
+- [/interface/macsec/monitor](docs/cli-reference/interface/macsec/monitor.md) `0b863eb66bc1`
+- [/interface/macsec/profile](docs/cli-reference/interface/macsec/profile.md) `94aff88c26fe`
+- [/interface/macsec/reset-counters](docs/cli-reference/interface/macsec/reset-counters.md) `d181a0a77e9f`
 - [/interface/macvlan](docs/cli-reference/interface/macvlan.md) `33557d0aa7ec`
 - [/interface/mesh](docs/cli-reference/interface/mesh.md) `715a3eef6843`
 - [/interface/mesh/fdb](docs/cli-reference/interface/mesh/fdb.md) `abd06562903b`
@@ -377,11 +377,11 @@ Pages failed: 0
 - [/interface/pppoe-server](docs/cli-reference/interface/pppoe-server.md) `c46545356f0a`
 - [/interface/pppoe-server/monitor](docs/cli-reference/interface/pppoe-server/monitor.md) `63b4f40a9dbf`
 - [/interface/pppoe-server/server](docs/cli-reference/interface/pppoe-server/server.md) `85d8e9a4f5d1`
-- [/interface/pptp-client](docs/cli-reference/interface/pptp-client.md) `cfdf3749e829`
+- [/interface/pptp-client](docs/cli-reference/interface/pptp-client.md) `e1d2514c9726`
 - [/interface/pptp-client/monitor](docs/cli-reference/interface/pptp-client/monitor.md) `2b1cffd0ace5`
-- [/interface/pptp-server](docs/cli-reference/interface/pptp-server.md) `63bc1e3a6a38`
+- [/interface/pptp-server](docs/cli-reference/interface/pptp-server.md) `429d5f8794b3`
 - [/interface/pptp-server/monitor](docs/cli-reference/interface/pptp-server/monitor.md) `3428bac1c2e1`
-- [/interface/pptp-server/server](docs/cli-reference/interface/pptp-server/server.md) `460dc5dfc242`
+- [/interface/pptp-server/server](docs/cli-reference/interface/pptp-server/server.md) `979b13d4578f`
 - [/interface/pwr-line](docs/cli-reference/interface/pwr-line.md) `479b37f4ece7`
 - [/interface/pwr-line/blink](docs/cli-reference/interface/pwr-line/blink.md) `ea846149fdf7`
 - [/interface/pwr-line/configure](docs/cli-reference/interface/pwr-line/configure.md) `d6f7c23612ac`
@@ -397,14 +397,14 @@ Pages failed: 0
 - [/interface/sstp-server](docs/cli-reference/interface/sstp-server.md) `f5b21b22fe4c`
 - [/interface/sstp-server/monitor](docs/cli-reference/interface/sstp-server/monitor.md) `d22e942d12ff`
 - [/interface/sstp-server/server](docs/cli-reference/interface/sstp-server/server.md) `03b308e6b01e`
-- [/interface/veth](docs/cli-reference/interface/veth.md) `d2965e53f5ee`
+- [/interface/veth](docs/cli-reference/interface/veth.md) `3df9a416fe9c`
 - [/interface/vlan](docs/cli-reference/interface/vlan.md) `756fc14b6a41`
 - [/interface/vpls](docs/cli-reference/interface/vpls.md) `b51b597ecf6b`
 - [/interface/vpls/monitor](docs/cli-reference/interface/vpls/monitor.md) `9b57bb6933b7`
-- [/interface/vrrp](docs/cli-reference/interface/vrrp.md) `3f37781dc343`
-- [/interface/vxlan](docs/cli-reference/interface/vxlan.md) `0bcee0c15408`
-- [/interface/vxlan/fdb](docs/cli-reference/interface/vxlan/fdb.md) `d5849fc6dbb3`
-- [/interface/vxlan/vteps](docs/cli-reference/interface/vxlan/vteps.md) `28cb523fc9e5`
+- [/interface/vrrp](docs/cli-reference/interface/vrrp.md) `80fcd105a17e`
+- [/interface/vxlan](docs/cli-reference/interface/vxlan.md) `a12fba1ba6dd`
+- [/interface/vxlan/fdb](docs/cli-reference/interface/vxlan/fdb.md) `0209d7182ecd`
+- [/interface/vxlan/vteps](docs/cli-reference/interface/vxlan/vteps.md) `4232fd773784`
 - [/interface/w60g](docs/cli-reference/interface/w60g.md) `8d1e15c36739`
 - [/interface/w60g/align](docs/cli-reference/interface/w60g/align.md) `2b78f9af8ed9`
 - [/interface/w60g/monitor](docs/cli-reference/interface/w60g/monitor.md) `c7198bcbf971`
@@ -412,11 +412,11 @@ Pages failed: 0
 - [/interface/w60g/scan](docs/cli-reference/interface/w60g/scan.md) `dbe87c55bdd3`
 - [/interface/w60g/station](docs/cli-reference/interface/w60g/station.md) `80611779d550`
 - [/interface/w60g/station/monitor](docs/cli-reference/interface/w60g/station/monitor.md) `e609915c8f03`
-- [/interface/wifi](docs/cli-reference/interface/wifi.md) `0e1f16c1ea93`
+- [/interface/wifi](docs/cli-reference/interface/wifi.md) `105a18f42529`
 - [/interface/wifi/aaa](docs/cli-reference/interface/wifi/aaa.md) `d2423784986f`
 - [/interface/wifi/access-list](docs/cli-reference/interface/wifi/access-list.md) `7f06f6c98bda`
-- [/interface/wifi/cap](docs/cli-reference/interface/wifi/cap.md) `1baa7dfc173b`
-- [/interface/wifi/capsman](docs/cli-reference/interface/wifi/capsman.md) `b1b4a5a89ab0`
+- [/interface/wifi/cap](docs/cli-reference/interface/wifi/cap.md) `63f55f0f7c0d`
+- [/interface/wifi/capsman](docs/cli-reference/interface/wifi/capsman.md) `66dee2970689`
 - [/interface/wifi/capsman/remote-cap](docs/cli-reference/interface/wifi/capsman/remote-cap.md) `06ae2d0d8193`
 - [/interface/wifi/capsman/remote-cap/provision](docs/cli-reference/interface/wifi/capsman/remote-cap/provision.md) `24e2abcc4a29`
 - [/interface/wifi/capsman/remote-cap/set-identity](docs/cli-reference/interface/wifi/capsman/remote-cap/set-identity.md) `b7ad762e2c89`
@@ -427,7 +427,7 @@ Pages failed: 0
 - [/interface/wifi/dashboard/show-clients](docs/cli-reference/interface/wifi/dashboard/show-clients.md) `f41ecf4d691f`
 - [/interface/wifi/dashboard/show-logs](docs/cli-reference/interface/wifi/dashboard/show-logs.md) `3aea811829a0`
 - [/interface/wifi/dashboard/show](docs/cli-reference/interface/wifi/dashboard/show.md) `e2d57913d29b`
-- [/interface/wifi/datapath](docs/cli-reference/interface/wifi/datapath.md) `11b07851a13e`
+- [/interface/wifi/datapath](docs/cli-reference/interface/wifi/datapath.md) `dbf1a879d03c`
 - [/interface/wifi/devel](docs/cli-reference/interface/wifi/devel.md) `c192c065c8bb`
 - [/interface/wifi/easymesh](docs/cli-reference/interface/wifi/easymesh.md) `cbc4e620f197`
 - [/interface/wifi/easymesh/bss](docs/cli-reference/interface/wifi/easymesh/bss.md) `7dc9540b4853`
@@ -441,9 +441,9 @@ Pages failed: 0
 - [/interface/wifi/liberate](docs/cli-reference/interface/wifi/liberate.md) `1540eb1b4cca`
 - [/interface/wifi/meshpoint-paths](docs/cli-reference/interface/wifi/meshpoint-paths.md) `a2e8a0b034f7`
 - [/interface/wifi/monitor](docs/cli-reference/interface/wifi/monitor.md) `d98e3911113e`
-- [/interface/wifi/network](docs/cli-reference/interface/wifi/network.md) `c652b9206059`
+- [/interface/wifi/network](docs/cli-reference/interface/wifi/network.md) `1940cae69016`
 - [/interface/wifi/network/radio](docs/cli-reference/interface/wifi/network/radio.md) `38ae712f9928`
-- [/interface/wifi/provisioning](docs/cli-reference/interface/wifi/provisioning.md) `21389f10b871`
+- [/interface/wifi/provisioning](docs/cli-reference/interface/wifi/provisioning.md) `267c271d0114`
 - [/interface/wifi/radio](docs/cli-reference/interface/wifi/radio.md) `1f238b69e587`
 - [/interface/wifi/radio/provision](docs/cli-reference/interface/wifi/radio/provision.md) `ca117f568581`
 - [/interface/wifi/radio/reg-info](docs/cli-reference/interface/wifi/radio/reg-info.md) `3c35ce8430a9`
@@ -461,10 +461,10 @@ Pages failed: 0
 - [/interface/wifi/trigger-radar](docs/cli-reference/interface/wifi/trigger-radar.md) `4a3b1504f087`
 - [/interface/wifi/wps-client](docs/cli-reference/interface/wifi/wps-client.md) `95939213a396`
 - [/interface/wifi/wps-push-button](docs/cli-reference/interface/wifi/wps-push-button.md) `4e2454d19b43`
-- [/interface/wireguard](docs/cli-reference/interface/wireguard.md) `70ca998996e7`
+- [/interface/wireguard](docs/cli-reference/interface/wireguard.md) `9001343e11a0`
 - [/interface/wireguard/peers](docs/cli-reference/interface/wireguard/peers.md) `8d6385f205c5`
 - [/interface/wireguard/peers/show-client-config](docs/cli-reference/interface/wireguard/peers/show-client-config.md) `18e5209bb3bf`
-- [/interface/wireguard/wg-export](docs/cli-reference/interface/wireguard/wg-export.md) `85c16ebd8ef0`
+- [/interface/wireguard/wg-export](docs/cli-reference/interface/wireguard/wg-export.md) `ed3d64e3d1b6`
 - [/interface/wireguard/wg-import](docs/cli-reference/interface/wireguard/wg-import.md) `5bcd6b8dc260`
 - [/interface/wireless](docs/cli-reference/interface/wireless.md) `098240e36910`
 - [/interface/wireless/access-list](docs/cli-reference/interface/wireless/access-list.md) `f929dd95bf5c`
@@ -508,7 +508,7 @@ Pages failed: 0
 - [/interface/wireless/wds/monitor](docs/cli-reference/interface/wireless/wds/monitor.md) `e296e77bfad5`
 - [/interface/wireless/wps-client](docs/cli-reference/interface/wireless/wps-client.md) `68d93e68c1dc`
 - [/interface/wireless/wps-push-button](docs/cli-reference/interface/wireless/wps-push-button.md) `a970689ebef9`
-- [/interface/xfrm](docs/cli-reference/interface/xfrm.md) `e27ac1eaa73d`
+- [/interface/xfrm](docs/cli-reference/interface/xfrm.md) `1c25a4366061`
 - [/iot/bluetooth](docs/cli-reference/iot/bluetooth.md) `5e3cd2fb0250`
 - [/iot/bluetooth/advertisers](docs/cli-reference/iot/bluetooth/advertisers.md) `512eb7e5775f`
 - [/iot/bluetooth/advertisers/ad-structures](docs/cli-reference/iot/bluetooth/advertisers/ad-structures.md) `67a32bd143a8`
@@ -572,79 +572,79 @@ Pages failed: 0
 - [/iot/wiliot/servers/defaults](docs/cli-reference/iot/wiliot/servers/defaults.md) `7f822edf269d`
 - [/ip/address](docs/cli-reference/ip/address.md) `da7b0f8d6e9d`
 - [/ip/arp](docs/cli-reference/ip/arp.md) `134be778776e`
-- [/ip/cloud](docs/cli-reference/ip/cloud.md) `5117c899bcbb`
-- [/ip/cloud/advanced](docs/cli-reference/ip/cloud/advanced.md) `1d383738699d`
-- [/ip/cloud/back-to-home-file](docs/cli-reference/ip/cloud/back-to-home-file.md) `484f331c6c1a`
-- [/ip/cloud/back-to-home-file/settings](docs/cli-reference/ip/cloud/back-to-home-file/settings.md) `ef250c300c23`
-- [/ip/cloud/back-to-home-file/settings/remove-certificate](docs/cli-reference/ip/cloud/back-to-home-file/settings/remove-certificate.md) `5592a6a50499`
-- [/ip/cloud/back-to-home-user](docs/cli-reference/ip/cloud/back-to-home-user.md) `d1e29aff2671`
+- [/ip/cloud](docs/cli-reference/ip/cloud.md) `0dc5c1480a06`
+- [/ip/cloud/advanced](docs/cli-reference/ip/cloud/advanced.md) `2c1ff4a035d0`
+- [/ip/cloud/back-to-home-file](docs/cli-reference/ip/cloud/back-to-home-file.md) `f24c966050e1`
+- [/ip/cloud/back-to-home-file/settings](docs/cli-reference/ip/cloud/back-to-home-file/settings.md) `637cfd8f272c`
+- [/ip/cloud/back-to-home-file/settings/remove-certificate](docs/cli-reference/ip/cloud/back-to-home-file/settings/remove-certificate.md) `726e7e05f8df`
+- [/ip/cloud/back-to-home-user](docs/cli-reference/ip/cloud/back-to-home-user.md) `532a28955f36`
 - [/ip/cloud/back-to-home-user/show-client-config](docs/cli-reference/ip/cloud/back-to-home-user/show-client-config.md) `5ae11da31c17`
 - [/ip/cloud/force-update](docs/cli-reference/ip/cloud/force-update.md) `e218e024f63a`
-- [/ip/dhcp-client](docs/cli-reference/ip/dhcp-client.md) `f4b4a310822b`
-- [/ip/dhcp-client/option](docs/cli-reference/ip/dhcp-client/option.md) `388965d0c033`
+- [/ip/dhcp-client](docs/cli-reference/ip/dhcp-client.md) `c2a3e880a1a4`
+- [/ip/dhcp-client/option](docs/cli-reference/ip/dhcp-client/option.md) `d5f059c215ed`
 - [/ip/dhcp-client/release](docs/cli-reference/ip/dhcp-client/release.md) `1fb161a145fd`
 - [/ip/dhcp-client/renew](docs/cli-reference/ip/dhcp-client/renew.md) `5aa3ef975587`
-- [/ip/dhcp-relay](docs/cli-reference/ip/dhcp-relay.md) `05974300cbdf`
+- [/ip/dhcp-relay](docs/cli-reference/ip/dhcp-relay.md) `8e4e90f74f5c`
 - [/ip/dhcp-relay/monitor](docs/cli-reference/ip/dhcp-relay/monitor.md) `e55796e0324a`
 - [/ip/dhcp-relay/reset-counters](docs/cli-reference/ip/dhcp-relay/reset-counters.md) `c402c0cb77e9`
-- [/ip/dhcp-server](docs/cli-reference/ip/dhcp-server.md) `90792dd87d1d`
-- [/ip/dhcp-server/alert](docs/cli-reference/ip/dhcp-server/alert.md) `a8d267c2cf1b`
+- [/ip/dhcp-server](docs/cli-reference/ip/dhcp-server.md) `432085f24c80`
+- [/ip/dhcp-server/alert](docs/cli-reference/ip/dhcp-server/alert.md) `bfda2422f434`
 - [/ip/dhcp-server/alert/reset-alert](docs/cli-reference/ip/dhcp-server/alert/reset-alert.md) `cb5cc0bedec8`
-- [/ip/dhcp-server/config](docs/cli-reference/ip/dhcp-server/config.md) `c98999f54563`
-- [/ip/dhcp-server/lease](docs/cli-reference/ip/dhcp-server/lease.md) `0121d728110d`
+- [/ip/dhcp-server/config](docs/cli-reference/ip/dhcp-server/config.md) `5bcd805e10da`
+- [/ip/dhcp-server/lease](docs/cli-reference/ip/dhcp-server/lease.md) `c08682e8aa57`
 - [/ip/dhcp-server/lease/check-status](docs/cli-reference/ip/dhcp-server/lease/check-status.md) `737c9e643078`
 - [/ip/dhcp-server/lease/make-static](docs/cli-reference/ip/dhcp-server/lease/make-static.md) `1959282d6446`
 - [/ip/dhcp-server/lease/send-reconfigure](docs/cli-reference/ip/dhcp-server/lease/send-reconfigure.md) `87e6a55dc836`
-- [/ip/dhcp-server/matcher](docs/cli-reference/ip/dhcp-server/matcher.md) `27455460f798`
-- [/ip/dhcp-server/network](docs/cli-reference/ip/dhcp-server/network.md) `bbf2fd076e6e`
-- [/ip/dhcp-server/option](docs/cli-reference/ip/dhcp-server/option.md) `b1a7c71fa2a2`
-- [/ip/dhcp-server/option/sets](docs/cli-reference/ip/dhcp-server/option/sets.md) `343f0cdc35e8`
-- [/ip/dhcp-server/setup](docs/cli-reference/ip/dhcp-server/setup.md) `eb7dc04113fd`
-- [/ip/dns](docs/cli-reference/ip/dns.md) `dd2e666d8040`
-- [/ip/dns/adlist](docs/cli-reference/ip/dns/adlist.md) `04fc33ffd055`
+- [/ip/dhcp-server/matcher](docs/cli-reference/ip/dhcp-server/matcher.md) `4c4d13429fee`
+- [/ip/dhcp-server/network](docs/cli-reference/ip/dhcp-server/network.md) `d7f70f5ef956`
+- [/ip/dhcp-server/option](docs/cli-reference/ip/dhcp-server/option.md) `40638d753602`
+- [/ip/dhcp-server/option/sets](docs/cli-reference/ip/dhcp-server/option/sets.md) `8f5c4d11c5fd`
+- [/ip/dhcp-server/setup](docs/cli-reference/ip/dhcp-server/setup.md) `edb5a12cd604`
+- [/ip/dns](docs/cli-reference/ip/dns.md) `dd2fb621d497`
+- [/ip/dns/adlist](docs/cli-reference/ip/dns/adlist.md) `a048174f393c`
 - [/ip/dns/adlist/pause](docs/cli-reference/ip/dns/adlist/pause.md) `4f0f9b0d8586`
 - [/ip/dns/adlist/reload](docs/cli-reference/ip/dns/adlist/reload.md) `2995f713a9c9`
-- [/ip/dns/cache](docs/cli-reference/ip/dns/cache.md) `9b84e1aafba2`
-- [/ip/dns/cache/all](docs/cli-reference/ip/dns/cache/all.md) `6da5836588c5`
-- [/ip/dns/cache/flush](docs/cli-reference/ip/dns/cache/flush.md) `8aa1067f41c5`
-- [/ip/dns/forwarders](docs/cli-reference/ip/dns/forwarders.md) `4dfd0ead6d89`
-- [/ip/dns/static](docs/cli-reference/ip/dns/static.md) `47baa7ac33b0`
-- [/ip/firewall/address-list](docs/cli-reference/ip/firewall/address-list.md) `27cc7f94dd91`
+- [/ip/dns/cache](docs/cli-reference/ip/dns/cache.md) `92cd5f9155a6`
+- [/ip/dns/cache/all](docs/cli-reference/ip/dns/cache/all.md) `8a8902eb2fee`
+- [/ip/dns/cache/flush](docs/cli-reference/ip/dns/cache/flush.md) `5a9055633e16`
+- [/ip/dns/forwarders](docs/cli-reference/ip/dns/forwarders.md) `75778f95c2d1`
+- [/ip/dns/static](docs/cli-reference/ip/dns/static.md) `d79df49df61f`
+- [/ip/firewall/address-list](docs/cli-reference/ip/firewall/address-list.md) `9832f9c255b6`
 - [/ip/firewall/calea](docs/cli-reference/ip/firewall/calea.md) `01ef35fdd794`
 - [/ip/firewall/calea/reset-counters-all](docs/cli-reference/ip/firewall/calea/reset-counters-all.md) `d6ef845b6b27`
 - [/ip/firewall/calea/reset-counters](docs/cli-reference/ip/firewall/calea/reset-counters.md) `3c9d194ab33c`
-- [/ip/firewall/connection](docs/cli-reference/ip/firewall/connection.md) `ef45328be4d2`
-- [/ip/firewall/connection/tracking](docs/cli-reference/ip/firewall/connection/tracking.md) `0514d2cd6153`
+- [/ip/firewall/connection](docs/cli-reference/ip/firewall/connection.md) `54e91f2250cd`
+- [/ip/firewall/connection/tracking](docs/cli-reference/ip/firewall/connection/tracking.md) `df21b752d3b3`
 - [/ip/firewall/filter](docs/cli-reference/ip/firewall/filter.md) `418ddda05555`
-- [/ip/firewall/filter/reset-counters-all](docs/cli-reference/ip/firewall/filter/reset-counters-all.md) `7cfcae22ea44`
-- [/ip/firewall/filter/reset-counters](docs/cli-reference/ip/firewall/filter/reset-counters.md) `368856a7c7bd`
+- [/ip/firewall/filter/reset-counters-all](docs/cli-reference/ip/firewall/filter/reset-counters-all.md) `de18dbc51fff`
+- [/ip/firewall/filter/reset-counters](docs/cli-reference/ip/firewall/filter/reset-counters.md) `d0037d0b9cb8`
 - [/ip/firewall/layer7-protocol](docs/cli-reference/ip/firewall/layer7-protocol.md) `7262419a750c`
 - [/ip/firewall/mangle](docs/cli-reference/ip/firewall/mangle.md) `dfeecdb98ca7`
-- [/ip/firewall/mangle/reset-counters-all](docs/cli-reference/ip/firewall/mangle/reset-counters-all.md) `40451aa110c0`
-- [/ip/firewall/mangle/reset-counters](docs/cli-reference/ip/firewall/mangle/reset-counters.md) `2f1bae93cf45`
+- [/ip/firewall/mangle/reset-counters-all](docs/cli-reference/ip/firewall/mangle/reset-counters-all.md) `314215b9f84d`
+- [/ip/firewall/mangle/reset-counters](docs/cli-reference/ip/firewall/mangle/reset-counters.md) `8174e1cd996f`
 - [/ip/firewall/nat](docs/cli-reference/ip/firewall/nat.md) `ab9fa8426bc4`
-- [/ip/firewall/nat/reset-counters-all](docs/cli-reference/ip/firewall/nat/reset-counters-all.md) `15594b76161b`
-- [/ip/firewall/nat/reset-counters](docs/cli-reference/ip/firewall/nat/reset-counters.md) `de132504939a`
+- [/ip/firewall/nat/reset-counters-all](docs/cli-reference/ip/firewall/nat/reset-counters-all.md) `de00fac78e3a`
+- [/ip/firewall/nat/reset-counters](docs/cli-reference/ip/firewall/nat/reset-counters.md) `98dd2b634b23`
 - [/ip/firewall/raw](docs/cli-reference/ip/firewall/raw.md) `988bdb3fa16e`
-- [/ip/firewall/raw/reset-counters-all](docs/cli-reference/ip/firewall/raw/reset-counters-all.md) `a16d1ebe726a`
-- [/ip/firewall/raw/reset-counters](docs/cli-reference/ip/firewall/raw/reset-counters.md) `8125f01d181e`
+- [/ip/firewall/raw/reset-counters-all](docs/cli-reference/ip/firewall/raw/reset-counters-all.md) `cbc15b644157`
+- [/ip/firewall/raw/reset-counters](docs/cli-reference/ip/firewall/raw/reset-counters.md) `7f802eb2bdec`
 - [/ip/firewall/service-port](docs/cli-reference/ip/firewall/service-port.md) `23144d6ab52a`
-- [/ip/hotspot](docs/cli-reference/ip/hotspot.md) `5760ca5e2af6`
+- [/ip/hotspot](docs/cli-reference/ip/hotspot.md) `74d6333994c8`
 - [/ip/hotspot/active](docs/cli-reference/ip/hotspot/active.md) `c6c5526df6d7`
 - [/ip/hotspot/active/login](docs/cli-reference/ip/hotspot/active/login.md) `d3e6ead7198e`
 - [/ip/hotspot/cookie](docs/cli-reference/ip/hotspot/cookie.md) `1420103e9c56`
 - [/ip/hotspot/host](docs/cli-reference/ip/hotspot/host.md) `511750740798`
 - [/ip/hotspot/host/make-binding](docs/cli-reference/ip/hotspot/host/make-binding.md) `56f4a9eb7838`
-- [/ip/hotspot/ip-binding](docs/cli-reference/ip/hotspot/ip-binding.md) `33d8ccea253f`
-- [/ip/hotspot/profile](docs/cli-reference/ip/hotspot/profile.md) `d83b353818b3`
-- [/ip/hotspot/reset-html](docs/cli-reference/ip/hotspot/reset-html.md) `a606a26f84d6`
+- [/ip/hotspot/ip-binding](docs/cli-reference/ip/hotspot/ip-binding.md) `136b5b3a1dcd`
+- [/ip/hotspot/profile](docs/cli-reference/ip/hotspot/profile.md) `860d0e1c2782`
+- [/ip/hotspot/reset-html](docs/cli-reference/ip/hotspot/reset-html.md) `e5bd65ec2be9`
 - [/ip/hotspot/service-port](docs/cli-reference/ip/hotspot/service-port.md) `a061542bb357`
-- [/ip/hotspot/setup](docs/cli-reference/ip/hotspot/setup.md) `48d9240cce7c`
-- [/ip/hotspot/user](docs/cli-reference/ip/hotspot/user.md) `9f8630170c4b`
-- [/ip/hotspot/user/profile](docs/cli-reference/ip/hotspot/user/profile.md) `0ccb3240036f`
+- [/ip/hotspot/setup](docs/cli-reference/ip/hotspot/setup.md) `5efceac83acc`
+- [/ip/hotspot/user](docs/cli-reference/ip/hotspot/user.md) `2df22e0499fd`
+- [/ip/hotspot/user/profile](docs/cli-reference/ip/hotspot/user/profile.md) `95a5cc3cc27d`
 - [/ip/hotspot/user/reset-counters](docs/cli-reference/ip/hotspot/user/reset-counters.md) `1b4c71d491a9`
-- [/ip/hotspot/walled-garden](docs/cli-reference/ip/hotspot/walled-garden.md) `43363543fd2b`
-- [/ip/hotspot/walled-garden/ip](docs/cli-reference/ip/hotspot/walled-garden/ip.md) `274ea5e815e6`
+- [/ip/hotspot/walled-garden](docs/cli-reference/ip/hotspot/walled-garden.md) `4f568ba6181d`
+- [/ip/hotspot/walled-garden/ip](docs/cli-reference/ip/hotspot/walled-garden/ip.md) `2f2b821b4bfa`
 - [/ip/hotspot/walled-garden/reset-counters-all](docs/cli-reference/ip/hotspot/walled-garden/reset-counters-all.md) `ce3a74f160eb`
 - [/ip/hotspot/walled-garden/reset-counters](docs/cli-reference/ip/hotspot/walled-garden/reset-counters.md) `626f4383dad4`
 - [/ip/ipsec/active-peers](docs/cli-reference/ip/ipsec/active-peers.md) `3a15eb301db1`
@@ -667,97 +667,97 @@ Pages failed: 0
 - [/ip/ipsec/proposal](docs/cli-reference/ip/ipsec/proposal.md) `dbf8588c617b`
 - [/ip/ipsec/settings](docs/cli-reference/ip/ipsec/settings.md) `369de8d2916e`
 - [/ip/ipsec/statistics](docs/cli-reference/ip/ipsec/statistics.md) `cf06f83f8210`
-- [/ip/kid-control](docs/cli-reference/ip/kid-control.md) `55e8e958d5a7`
-- [/ip/kid-control/device](docs/cli-reference/ip/kid-control/device.md) `fa663ba53c97`
-- [/ip/kid-control/device/reset-counters](docs/cli-reference/ip/kid-control/device/reset-counters.md) `3523e144be56`
-- [/ip/kid-control/pause](docs/cli-reference/ip/kid-control/pause.md) `9be0eb30c4aa`
-- [/ip/kid-control/resume](docs/cli-reference/ip/kid-control/resume.md) `515c1075af63`
-- [/ip/media](docs/cli-reference/ip/media.md) `7850670ab51a`
-- [/ip/media/settings](docs/cli-reference/ip/media/settings.md) `32731d81c48c`
-- [/ip/nat-pmp](docs/cli-reference/ip/nat-pmp.md) `8226b991db68`
-- [/ip/nat-pmp/interfaces](docs/cli-reference/ip/nat-pmp/interfaces.md) `cef39aacff66`
-- [/ip/neighbor](docs/cli-reference/ip/neighbor.md) `b0a1a9947bd1`
-- [/ip/neighbor/discovery-settings](docs/cli-reference/ip/neighbor/discovery-settings.md) `2f970d1747d5`
-- [/ip/neighbor/lldp](docs/cli-reference/ip/neighbor/lldp.md) `69be00381684`
-- [/ip/packing](docs/cli-reference/ip/packing.md) `c1121497ed87`
+- [/ip/kid-control](docs/cli-reference/ip/kid-control.md) `02b3a009dcf6`
+- [/ip/kid-control/device](docs/cli-reference/ip/kid-control/device.md) `5bc968a10387`
+- [/ip/kid-control/device/reset-counters](docs/cli-reference/ip/kid-control/device/reset-counters.md) `59e51fbd0154`
+- [/ip/kid-control/pause](docs/cli-reference/ip/kid-control/pause.md) `c561239e7059`
+- [/ip/kid-control/resume](docs/cli-reference/ip/kid-control/resume.md) `29c76868a14c`
+- [/ip/media](docs/cli-reference/ip/media.md) `6a3de1558168`
+- [/ip/media/settings](docs/cli-reference/ip/media/settings.md) `743c5fd7b09b`
+- [/ip/nat-pmp](docs/cli-reference/ip/nat-pmp.md) `68815edf1b97`
+- [/ip/nat-pmp/interfaces](docs/cli-reference/ip/nat-pmp/interfaces.md) `fe93f6e4093d`
+- [/ip/neighbor](docs/cli-reference/ip/neighbor.md) `3a27c2f1f42b`
+- [/ip/neighbor/discovery-settings](docs/cli-reference/ip/neighbor/discovery-settings.md) `c3f8448dfcd5`
+- [/ip/neighbor/lldp](docs/cli-reference/ip/neighbor/lldp.md) `39bd71ea76df`
+- [/ip/packing](docs/cli-reference/ip/packing.md) `6ff87b26f9ac`
 - [/ip/pool](docs/cli-reference/ip/pool.md) `0b547eab9eff`
 - [/ip/pool/used](docs/cli-reference/ip/pool/used.md) `b82c1b969c50`
-- [/ip/proxy](docs/cli-reference/ip/proxy.md) `4134eb45aa53`
-- [/ip/proxy/access](docs/cli-reference/ip/proxy/access.md) `64408411a5e2`
-- [/ip/proxy/access/reset-counters-all](docs/cli-reference/ip/proxy/access/reset-counters-all.md) `b349f6dff2dd`
-- [/ip/proxy/access/reset-counters](docs/cli-reference/ip/proxy/access/reset-counters.md) `f075bcbe0aec`
-- [/ip/proxy/cache-contents](docs/cli-reference/ip/proxy/cache-contents.md) `7d3626d480b8`
-- [/ip/proxy/cache](docs/cli-reference/ip/proxy/cache.md) `6abb9d6538d3`
-- [/ip/proxy/cache/reset-counters-all](docs/cli-reference/ip/proxy/cache/reset-counters-all.md) `32dd7fbb1328`
-- [/ip/proxy/cache/reset-counters](docs/cli-reference/ip/proxy/cache/reset-counters.md) `dbc475437deb`
-- [/ip/proxy/clear-cache](docs/cli-reference/ip/proxy/clear-cache.md) `e5150afe4d04`
-- [/ip/proxy/connections](docs/cli-reference/ip/proxy/connections.md) `5e6b36ffab6c`
-- [/ip/proxy/direct](docs/cli-reference/ip/proxy/direct.md) `c30b35e350f8`
-- [/ip/proxy/direct/reset-counters-all](docs/cli-reference/ip/proxy/direct/reset-counters-all.md) `609e7509323f`
-- [/ip/proxy/direct/reset-counters](docs/cli-reference/ip/proxy/direct/reset-counters.md) `1a897d48df76`
-- [/ip/proxy/inserts](docs/cli-reference/ip/proxy/inserts.md) `683964d918dc`
-- [/ip/proxy/lookups](docs/cli-reference/ip/proxy/lookups.md) `5aa7707a3e6f`
-- [/ip/proxy/monitor](docs/cli-reference/ip/proxy/monitor.md) `7cee1697b0b3`
-- [/ip/proxy/refreshes](docs/cli-reference/ip/proxy/refreshes.md) `b8aa456106fb`
-- [/ip/proxy/reset-html](docs/cli-reference/ip/proxy/reset-html.md) `9320cddf223b`
-- [/ip/reverse-proxy](docs/cli-reference/ip/reverse-proxy.md) `791e7758167d`
+- [/ip/proxy](docs/cli-reference/ip/proxy.md) `c8f662da5f11`
+- [/ip/proxy/access](docs/cli-reference/ip/proxy/access.md) `bb082e64ab10`
+- [/ip/proxy/access/reset-counters-all](docs/cli-reference/ip/proxy/access/reset-counters-all.md) `1fd6bd941c4b`
+- [/ip/proxy/access/reset-counters](docs/cli-reference/ip/proxy/access/reset-counters.md) `51e468332af2`
+- [/ip/proxy/cache-contents](docs/cli-reference/ip/proxy/cache-contents.md) `2b745127f2bc`
+- [/ip/proxy/cache](docs/cli-reference/ip/proxy/cache.md) `d4956ef3cde6`
+- [/ip/proxy/cache/reset-counters-all](docs/cli-reference/ip/proxy/cache/reset-counters-all.md) `7f4acdfb3fda`
+- [/ip/proxy/cache/reset-counters](docs/cli-reference/ip/proxy/cache/reset-counters.md) `744fc654a993`
+- [/ip/proxy/clear-cache](docs/cli-reference/ip/proxy/clear-cache.md) `84ba84d1deba`
+- [/ip/proxy/connections](docs/cli-reference/ip/proxy/connections.md) `8def6d361a60`
+- [/ip/proxy/direct](docs/cli-reference/ip/proxy/direct.md) `cf72bfc6a101`
+- [/ip/proxy/direct/reset-counters-all](docs/cli-reference/ip/proxy/direct/reset-counters-all.md) `b88a032a1dd3`
+- [/ip/proxy/direct/reset-counters](docs/cli-reference/ip/proxy/direct/reset-counters.md) `33acaa7df754`
+- [/ip/proxy/inserts](docs/cli-reference/ip/proxy/inserts.md) `21f4716fd00a`
+- [/ip/proxy/lookups](docs/cli-reference/ip/proxy/lookups.md) `96e348482c0d`
+- [/ip/proxy/monitor](docs/cli-reference/ip/proxy/monitor.md) `4ac6b0d5f9ff`
+- [/ip/proxy/refreshes](docs/cli-reference/ip/proxy/refreshes.md) `3a5637bf3094`
+- [/ip/proxy/reset-html](docs/cli-reference/ip/proxy/reset-html.md) `b7d329d18e29`
+- [/ip/reverse-proxy](docs/cli-reference/ip/reverse-proxy.md) `f18c2a48e914`
 - [/ip/route](docs/cli-reference/ip/route.md) `7d527fa548ad`
 - [/ip/route/check](docs/cli-reference/ip/route/check.md) `1441ead60ef8`
-- [/ip/service](docs/cli-reference/ip/service.md) `93a010f1c457`
-- [/ip/service/webserver](docs/cli-reference/ip/service/webserver.md) `d9cc5f0307c4`
-- [/ip/settings](docs/cli-reference/ip/settings.md) `d95b83fc5e8a`
-- [/ip/smb](docs/cli-reference/ip/smb.md) `e77bc7937030`
-- [/ip/smb/shares](docs/cli-reference/ip/smb/shares.md) `677b85728e34`
+- [/ip/service](docs/cli-reference/ip/service.md) `8b59d47fce0c`
+- [/ip/service/webserver](docs/cli-reference/ip/service/webserver.md) `31101866c6fc`
+- [/ip/settings](docs/cli-reference/ip/settings.md) `7b1a45223443`
+- [/ip/smb](docs/cli-reference/ip/smb.md) `0dbca6b91ee0`
+- [/ip/smb/shares](docs/cli-reference/ip/smb/shares.md) `ec3ff4e11c2b`
 - [/ip/smb/users](docs/cli-reference/ip/smb/users.md) `57b8b2e9c17e`
-- [/ip/socks](docs/cli-reference/ip/socks.md) `e1052190b864`
-- [/ip/socks/access](docs/cli-reference/ip/socks/access.md) `b30788d91fa9`
-- [/ip/socks/connections](docs/cli-reference/ip/socks/connections.md) `3ebe840cfe6f`
-- [/ip/socks/users](docs/cli-reference/ip/socks/users.md) `bfb7d81be78b`
-- [/ip/socksify](docs/cli-reference/ip/socksify.md) `3016730ba0a8`
-- [/ip/ssh](docs/cli-reference/ip/ssh.md) `181a0e92e2ab`
-- [/ip/ssh/export-host-key](docs/cli-reference/ip/ssh/export-host-key.md) `712cca89d3e6`
-- [/ip/ssh/import-host-key](docs/cli-reference/ip/ssh/import-host-key.md) `8075bace72a7`
-- [/ip/ssh/known-hosts](docs/cli-reference/ip/ssh/known-hosts.md) `3e2651b17ccc`
-- [/ip/ssh/regenerate-host-key](docs/cli-reference/ip/ssh/regenerate-host-key.md) `55054cdff109`
-- [/ip/tftp](docs/cli-reference/ip/tftp.md) `b24a9bdc848f`
-- [/ip/tftp/settings](docs/cli-reference/ip/tftp/settings.md) `b87e65cd8de8`
-- [/ip/traffic-flow](docs/cli-reference/ip/traffic-flow.md) `fe0099fd5456`
+- [/ip/socks](docs/cli-reference/ip/socks.md) `d20af220b4ec`
+- [/ip/socks/access](docs/cli-reference/ip/socks/access.md) `cd69a4fadee3`
+- [/ip/socks/connections](docs/cli-reference/ip/socks/connections.md) `3e560d1d182c`
+- [/ip/socks/users](docs/cli-reference/ip/socks/users.md) `7900035f6fcc`
+- [/ip/socksify](docs/cli-reference/ip/socksify.md) `e159fa623477`
+- [/ip/ssh](docs/cli-reference/ip/ssh.md) `593ed2ea4158`
+- [/ip/ssh/export-host-key](docs/cli-reference/ip/ssh/export-host-key.md) `ab4a4522bb64`
+- [/ip/ssh/import-host-key](docs/cli-reference/ip/ssh/import-host-key.md) `abe835d59218`
+- [/ip/ssh/known-hosts](docs/cli-reference/ip/ssh/known-hosts.md) `962e0023bccc`
+- [/ip/ssh/regenerate-host-key](docs/cli-reference/ip/ssh/regenerate-host-key.md) `5cc4e6708252`
+- [/ip/tftp](docs/cli-reference/ip/tftp.md) `3685315972cb`
+- [/ip/tftp/settings](docs/cli-reference/ip/tftp/settings.md) `e28324c77ce7`
+- [/ip/traffic-flow](docs/cli-reference/ip/traffic-flow.md) `3b65c2a8c784`
 - [/ip/traffic-flow/ipfix](docs/cli-reference/ip/traffic-flow/ipfix.md) `22db29095ed2`
 - [/ip/traffic-flow/monitor](docs/cli-reference/ip/traffic-flow/monitor.md) `060fbf5240dd`
 - [/ip/traffic-flow/target](docs/cli-reference/ip/traffic-flow/target.md) `d4eb7fb3ff89`
-- [/ip/upnp](docs/cli-reference/ip/upnp.md) `12dd0df47440`
-- [/ip/upnp/interfaces](docs/cli-reference/ip/upnp/interfaces.md) `15b99ea88203`
+- [/ip/upnp](docs/cli-reference/ip/upnp.md) `3ac76fad1fce`
+- [/ip/upnp/interfaces](docs/cli-reference/ip/upnp/interfaces.md) `dbc2ffcdbacc`
 - [/ip/vrf](docs/cli-reference/ip/vrf.md) `a5def64b14cf`
 - [/ipv6/address](docs/cli-reference/ipv6/address.md) `fa68ada45a1b`
-- [/ipv6/dhcp-client](docs/cli-reference/ipv6/dhcp-client.md) `27d2edd4052e`
-- [/ipv6/dhcp-client/option](docs/cli-reference/ipv6/dhcp-client/option.md) `3e4e72bf7c9f`
+- [/ipv6/dhcp-client](docs/cli-reference/ipv6/dhcp-client.md) `a281d5dde7a8`
+- [/ipv6/dhcp-client/option](docs/cli-reference/ipv6/dhcp-client/option.md) `8fabaa72cd0e`
 - [/ipv6/dhcp-client/release](docs/cli-reference/ipv6/dhcp-client/release.md) `8f14b4b0e685`
 - [/ipv6/dhcp-client/renew](docs/cli-reference/ipv6/dhcp-client/renew.md) `4b14799d0008`
-- [/ipv6/dhcp-relay](docs/cli-reference/ipv6/dhcp-relay.md) `04108f21c036`
+- [/ipv6/dhcp-relay](docs/cli-reference/ipv6/dhcp-relay.md) `b4ce890cc4d2`
 - [/ipv6/dhcp-relay/monitor](docs/cli-reference/ipv6/dhcp-relay/monitor.md) `675c5a8301ac`
-- [/ipv6/dhcp-relay/option](docs/cli-reference/ipv6/dhcp-relay/option.md) `ed82bb853ca1`
+- [/ipv6/dhcp-relay/option](docs/cli-reference/ipv6/dhcp-relay/option.md) `5a0491718864`
 - [/ipv6/dhcp-relay/reset-counters](docs/cli-reference/ipv6/dhcp-relay/reset-counters.md) `7a040e9a96a5`
-- [/ipv6/dhcp-relay/routes](docs/cli-reference/ipv6/dhcp-relay/routes.md) `0714e75861e3`
-- [/ipv6/dhcp-server](docs/cli-reference/ipv6/dhcp-server.md) `a6f2c9035d91`
-- [/ipv6/dhcp-server/binding](docs/cli-reference/ipv6/dhcp-server/binding.md) `bca2e8a1d103`
+- [/ipv6/dhcp-relay/routes](docs/cli-reference/ipv6/dhcp-relay/routes.md) `4077cd2977de`
+- [/ipv6/dhcp-server](docs/cli-reference/ipv6/dhcp-server.md) `eb4e8a2c4fb7`
+- [/ipv6/dhcp-server/binding](docs/cli-reference/ipv6/dhcp-server/binding.md) `2d2a3b5b25c5`
 - [/ipv6/dhcp-server/binding/make-static](docs/cli-reference/ipv6/dhcp-server/binding/make-static.md) `41a515bd6891`
 - [/ipv6/dhcp-server/binding/send-reconfigure](docs/cli-reference/ipv6/dhcp-server/binding/send-reconfigure.md) `7e75b85b54ee`
-- [/ipv6/dhcp-server/option](docs/cli-reference/ipv6/dhcp-server/option.md) `6fa1d7e46004`
-- [/ipv6/dhcp-server/option/sets](docs/cli-reference/ipv6/dhcp-server/option/sets.md) `2b41be7cbf71`
-- [/ipv6/firewall/address-list](docs/cli-reference/ipv6/firewall/address-list.md) `18555893b7ce`
-- [/ipv6/firewall/connection](docs/cli-reference/ipv6/firewall/connection.md) `250c7743d3a5`
+- [/ipv6/dhcp-server/option](docs/cli-reference/ipv6/dhcp-server/option.md) `6bb2dee3a560`
+- [/ipv6/dhcp-server/option/sets](docs/cli-reference/ipv6/dhcp-server/option/sets.md) `6e47d5a64580`
+- [/ipv6/firewall/address-list](docs/cli-reference/ipv6/firewall/address-list.md) `8cbd47ed1393`
+- [/ipv6/firewall/connection](docs/cli-reference/ipv6/firewall/connection.md) `18866224c4a8`
 - [/ipv6/firewall/filter](docs/cli-reference/ipv6/firewall/filter.md) `676abca3eee2`
-- [/ipv6/firewall/filter/reset-counters-all](docs/cli-reference/ipv6/firewall/filter/reset-counters-all.md) `a9b4167b0bfc`
-- [/ipv6/firewall/filter/reset-counters](docs/cli-reference/ipv6/firewall/filter/reset-counters.md) `cc40ed3aed1a`
+- [/ipv6/firewall/filter/reset-counters-all](docs/cli-reference/ipv6/firewall/filter/reset-counters-all.md) `3c960921f1b0`
+- [/ipv6/firewall/filter/reset-counters](docs/cli-reference/ipv6/firewall/filter/reset-counters.md) `7b5898ee1369`
 - [/ipv6/firewall/mangle](docs/cli-reference/ipv6/firewall/mangle.md) `fc07ddcf361e`
-- [/ipv6/firewall/mangle/reset-counters-all](docs/cli-reference/ipv6/firewall/mangle/reset-counters-all.md) `fc8c3dd62ef7`
-- [/ipv6/firewall/mangle/reset-counters](docs/cli-reference/ipv6/firewall/mangle/reset-counters.md) `b574f17c7ab3`
+- [/ipv6/firewall/mangle/reset-counters-all](docs/cli-reference/ipv6/firewall/mangle/reset-counters-all.md) `49b1c26f7646`
+- [/ipv6/firewall/mangle/reset-counters](docs/cli-reference/ipv6/firewall/mangle/reset-counters.md) `6a473f179898`
 - [/ipv6/firewall/nat](docs/cli-reference/ipv6/firewall/nat.md) `1748555e941d`
-- [/ipv6/firewall/nat/reset-counters-all](docs/cli-reference/ipv6/firewall/nat/reset-counters-all.md) `5ce054951ada`
-- [/ipv6/firewall/nat/reset-counters](docs/cli-reference/ipv6/firewall/nat/reset-counters.md) `11d0991f3612`
+- [/ipv6/firewall/nat/reset-counters-all](docs/cli-reference/ipv6/firewall/nat/reset-counters-all.md) `dc56843bbaf8`
+- [/ipv6/firewall/nat/reset-counters](docs/cli-reference/ipv6/firewall/nat/reset-counters.md) `df06ee7c8aa3`
 - [/ipv6/firewall/raw](docs/cli-reference/ipv6/firewall/raw.md) `1373708ee436`
-- [/ipv6/firewall/raw/reset-counters-all](docs/cli-reference/ipv6/firewall/raw/reset-counters-all.md) `04e38775df19`
-- [/ipv6/firewall/raw/reset-counters](docs/cli-reference/ipv6/firewall/raw/reset-counters.md) `c8003f912fe3`
+- [/ipv6/firewall/raw/reset-counters-all](docs/cli-reference/ipv6/firewall/raw/reset-counters-all.md) `0540f548aced`
+- [/ipv6/firewall/raw/reset-counters](docs/cli-reference/ipv6/firewall/raw/reset-counters.md) `b575d4ecb14b`
 - [/ipv6/nd](docs/cli-reference/ipv6/nd.md) `6ef2122ff4ec`
 - [/ipv6/nd/prefix](docs/cli-reference/ipv6/nd/prefix.md) `5f87acf00feb`
 - [/ipv6/nd/prefix/default](docs/cli-reference/ipv6/nd/prefix/default.md) `24a4f6f38961`
@@ -767,7 +767,7 @@ Pages failed: 0
 - [/ipv6/pool](docs/cli-reference/ipv6/pool.md) `8b736f2df093`
 - [/ipv6/pool/used](docs/cli-reference/ipv6/pool/used.md) `068ed3edc289`
 - [/ipv6/route](docs/cli-reference/ipv6/route.md) `d50d9e3c79bb`
-- [/ipv6/settings](docs/cli-reference/ipv6/settings.md) `785ef5c252ad`
+- [/ipv6/settings](docs/cli-reference/ipv6/settings.md) `2903bf66717b`
 - [/lcd](docs/cli-reference/lcd.md) `266000d508d9`
 - [/lcd/backlight](docs/cli-reference/lcd/backlight.md) `fea609705953`
 - [/lcd/interface](docs/cli-reference/lcd/interface.md) `b3b33e443caf`
@@ -779,7 +779,7 @@ Pages failed: 0
 - [/lcd/screen](docs/cli-reference/lcd/screen.md) `68d3cad1d30c`
 - [/lcd/show](docs/cli-reference/lcd/show.md) `a328c8524e83`
 - [/lcd/take-screenshot](docs/cli-reference/lcd/take-screenshot.md) `fd38fab689c0`
-- [/log](docs/cli-reference/log.md) `c152b0af4e41`
+- [/log](docs/cli-reference/log.md) `ebb20ace6e32`
 - [/mpls/forwarding-table](docs/cli-reference/mpls/forwarding-table.md) `8d2b1443a077`
 - [/mpls/interface](docs/cli-reference/mpls/interface.md) `afce568ce433`
 - [/mpls/ldp](docs/cli-reference/mpls/ldp.md) `e2e68bd68472`
@@ -799,7 +799,7 @@ Pages failed: 0
 - [/mpls/traffic-eng/path](docs/cli-reference/mpls/traffic-eng/path.md) `9e38e20118d6`
 - [/mpls/traffic-eng/tunnel](docs/cli-reference/mpls/traffic-eng/tunnel.md) `e873ead3cb69`
 - [/mpls/traffic-eng/tunnel/reoptimize](docs/cli-reference/mpls/traffic-eng/tunnel/reoptimize.md) `642b5cca7bee`
-- [/openflow](docs/cli-reference/openflow.md) `dbde06388cb4`
+- [/openflow](docs/cli-reference/openflow.md) `eaeb9a7cfc63`
 - [/openflow/flow](docs/cli-reference/openflow/flow.md) `00db02a2b243`
 - [/openflow/group](docs/cli-reference/openflow/group.md) `cc732be21c7b`
 - [/openflow/meter](docs/cli-reference/openflow/meter.md) `ed2026a39585`
@@ -813,26 +813,26 @@ Pages failed: 0
 - [/password](docs/cli-reference/password.md) `0d9b7abe2edd`
 - [/port](docs/cli-reference/port.md) `49e865c6c178`
 - [/port/remote-access](docs/cli-reference/port/remote-access.md) `b5a5100ad370`
-- [/ppp/aaa](docs/cli-reference/ppp/aaa.md) `a82ed62672ae`
-- [/ppp/active](docs/cli-reference/ppp/active.md) `5708a88e10d9`
-- [/ppp/l2tp-secret](docs/cli-reference/ppp/l2tp-secret.md) `91e8f2db273a`
-- [/ppp/profile](docs/cli-reference/ppp/profile.md) `f9c756362853`
-- [/ppp/secret](docs/cli-reference/ppp/secret.md) `7066f111b20d`
+- [/ppp/aaa](docs/cli-reference/ppp/aaa.md) `20d96e53c674`
+- [/ppp/active](docs/cli-reference/ppp/active.md) `137a3765697d`
+- [/ppp/l2tp-secret](docs/cli-reference/ppp/l2tp-secret.md) `64210da051e8`
+- [/ppp/profile](docs/cli-reference/ppp/profile.md) `9245c82bdffb`
+- [/ppp/secret](docs/cli-reference/ppp/secret.md) `4b7f65dbf4c1`
 - [/queue/interface](docs/cli-reference/queue/interface.md) `4b6a0ef359f5`
 - [/queue/monitor](docs/cli-reference/queue/monitor.md) `d2b5eeb63b98`
-- [/queue/simple](docs/cli-reference/queue/simple.md) `b3af9d90c614`
+- [/queue/simple](docs/cli-reference/queue/simple.md) `bb4edd7ea2d7`
 - [/queue/simple/reset-counters-all](docs/cli-reference/queue/simple/reset-counters-all.md) `bdaba52dd969`
 - [/queue/simple/reset-counters](docs/cli-reference/queue/simple/reset-counters.md) `4d5040062098`
-- [/queue/tree](docs/cli-reference/queue/tree.md) `bf353a92529b`
+- [/queue/tree](docs/cli-reference/queue/tree.md) `788e9c34a0c3`
 - [/queue/tree/reset-counters-all](docs/cli-reference/queue/tree/reset-counters-all.md) `f9a8dab18e79`
 - [/queue/tree/reset-counters](docs/cli-reference/queue/tree/reset-counters.md) `8584a4ccb3d5`
-- [/queue/type](docs/cli-reference/queue/type.md) `c1e89430e17f`
+- [/queue/type](docs/cli-reference/queue/type.md) `91c467435689`
 - [/quit](docs/cli-reference/quit.md) `dce55e7a1e7e`
-- [/radius](docs/cli-reference/radius.md) `a3c0e3073ba1`
-- [/radius/incoming](docs/cli-reference/radius/incoming.md) `2d5918847934`
-- [/radius/incoming/monitor](docs/cli-reference/radius/incoming/monitor.md) `667e6317eefd`
+- [/radius](docs/cli-reference/radius.md) `9dc5d07c2584`
+- [/radius/incoming](docs/cli-reference/radius/incoming.md) `eed8cdeebf28`
+- [/radius/incoming/monitor](docs/cli-reference/radius/incoming/monitor.md) `b72320ded495`
 - [/radius/incoming/reset-counters](docs/cli-reference/radius/incoming/reset-counters.md) `9cf682f51823`
-- [/radius/monitor](docs/cli-reference/radius/monitor.md) `6b95d079f581`
+- [/radius/monitor](docs/cli-reference/radius/monitor.md) `1b1eedad1c99`
 - [/radius/reset-counters](docs/cli-reference/radius/reset-counters.md) `2fd99f0c83cc`
 - [/redo](docs/cli-reference/redo.md) `7f9e0426397e`
 - [/root/terminal](docs/cli-reference/root/terminal.md) `aa21ab7e0597`
@@ -891,9 +891,9 @@ Pages failed: 0
 - [/routing/pimsm/bsr/candidate](docs/cli-reference/routing/pimsm/bsr/candidate.md) `a91d21370dfa`
 - [/routing/pimsm/bsr/rp-candidate](docs/cli-reference/routing/pimsm/bsr/rp-candidate.md) `2790b131e9c2`
 - [/routing/pimsm/bsr/rp-set](docs/cli-reference/routing/pimsm/bsr/rp-set.md) `ad3dca755974`
-- [/routing/pimsm/igmp-interface-template](docs/cli-reference/routing/pimsm/igmp-interface-template.md) `19182e6daaf2`
+- [/routing/pimsm/igmp-interface-template](docs/cli-reference/routing/pimsm/igmp-interface-template.md) `732879d815c5`
 - [/routing/pimsm/instance](docs/cli-reference/routing/pimsm/instance.md) `2b4dc09e1a6d`
-- [/routing/pimsm/interface-template](docs/cli-reference/routing/pimsm/interface-template.md) `b4f90f2504a8`
+- [/routing/pimsm/interface-template](docs/cli-reference/routing/pimsm/interface-template.md) `7fdfd9542401`
 - [/routing/pimsm/interface](docs/cli-reference/routing/pimsm/interface.md) `82d307fa6247`
 - [/routing/pimsm/neighbor](docs/cli-reference/routing/pimsm/neighbor.md) `0fe05c17aad4`
 - [/routing/pimsm/static-rp](docs/cli-reference/routing/pimsm/static-rp.md) `3b855a107c88`
@@ -920,11 +920,11 @@ Pages failed: 0
 - [/routing/stats/step](docs/cli-reference/routing/stats/step.md) `7e59f256874f`
 - [/routing/table](docs/cli-reference/routing/table.md) `4bc71be2e7a6`
 - [/safe-mode](docs/cli-reference/safe-mode.md) `370b1bceb1ee`
-- [/snmp](docs/cli-reference/snmp.md) `ea8f5c07c93f`
-- [/snmp/community](docs/cli-reference/snmp/community.md) `d52b172992e1`
-- [/snmp/send-trap](docs/cli-reference/snmp/send-trap.md) `65e4e0012cf8`
+- [/snmp](docs/cli-reference/snmp.md) `c1d0a4f895f5`
+- [/snmp/community](docs/cli-reference/snmp/community.md) `3852d32d4024`
+- [/snmp/send-trap](docs/cli-reference/snmp/send-trap.md) `b360ab966010`
 - [/special-login](docs/cli-reference/special-login.md) `58d417a0ddc8`
-- [/system/backup/cloud](docs/cli-reference/system/backup/cloud.md) `6423febfd6f5`
+- [/system/backup/cloud](docs/cli-reference/system/backup/cloud.md) `5e3a6fc83a37`
 - [/system/backup/cloud/download-file](docs/cli-reference/system/backup/cloud/download-file.md) `2473d70be2f7`
 - [/system/backup/cloud/remove-file](docs/cli-reference/system/backup/cloud/remove-file.md) `e1e914e72383`
 - [/system/backup/cloud/upload-file](docs/cli-reference/system/backup/cloud/upload-file.md) `59ffd56b0d82`
@@ -932,8 +932,8 @@ Pages failed: 0
 - [/system/backup/save](docs/cli-reference/system/backup/save.md) `3f9fd2e7d367`
 - [/system/check-disk](docs/cli-reference/system/check-disk.md) `8db136fa642b`
 - [/system/check-installation](docs/cli-reference/system/check-installation.md) `445d503e3977`
-- [/system/clock](docs/cli-reference/system/clock.md) `23d47a37869d`
-- [/system/clock/manual](docs/cli-reference/system/clock/manual.md) `121658c731e2`
+- [/system/clock](docs/cli-reference/system/clock.md) `f443fd028926`
+- [/system/clock/manual](docs/cli-reference/system/clock/manual.md) `3d0f5ef95308`
 - [/system/console](docs/cli-reference/system/console.md) `162d14d87d22`
 - [/system/console/screen](docs/cli-reference/system/console/screen.md) `678076c73202`
 - [/system/dashboard/settings](docs/cli-reference/system/dashboard/settings.md) `2d8d0d70af6f`
@@ -943,15 +943,15 @@ Pages failed: 0
 - [/system/default-configuration/custom-script](docs/cli-reference/system/default-configuration/custom-script.md) `73d183848483`
 - [/system/default-configuration/script](docs/cli-reference/system/default-configuration/script.md) `9439389f0538`
 - [/system/default-configuration/wps-sync-mode-script](docs/cli-reference/system/default-configuration/wps-sync-mode-script.md) `f54b91378288`
-- [/system/device-mode](docs/cli-reference/system/device-mode.md) `c16c214bd7a5`
-- [/system/device-mode/update](docs/cli-reference/system/device-mode/update.md) `2fb3bd9573e0`
+- [/system/device-mode](docs/cli-reference/system/device-mode.md) `1668685d6348`
+- [/system/device-mode/update](docs/cli-reference/system/device-mode/update.md) `4e776afd56be`
 - [/system/gps](docs/cli-reference/system/gps.md) `8f8fed59f131`
 - [/system/gps/monitor](docs/cli-reference/system/gps/monitor.md) `403a982bce5f`
 - [/system/health](docs/cli-reference/system/health.md) `adca4b3c64c4`
 - [/system/health/settings](docs/cli-reference/system/health/settings.md) `318323236799`
 - [/system/health/settings/detect-fans](docs/cli-reference/system/health/settings/detect-fans.md) `8863817a1424`
-- [/system/history](docs/cli-reference/system/history.md) `85556496fe0c`
-- [/system/identity](docs/cli-reference/system/identity.md) `e8b081373727`
+- [/system/history](docs/cli-reference/system/history.md) `dc824940b584`
+- [/system/identity](docs/cli-reference/system/identity.md) `1375cd966dfd`
 - [/system/keymat-provider](docs/cli-reference/system/keymat-provider.md) `3cae65eb767f`
 - [/system/keymat-provider/qkd-get-key-with-ids](docs/cli-reference/system/keymat-provider/qkd-get-key-with-ids.md) `10b7803edf44`
 - [/system/keymat-provider/qkd-get-key](docs/cli-reference/system/keymat-provider/qkd-get-key.md) `1ddc56a95290`
@@ -963,15 +963,15 @@ Pages failed: 0
 - [/system/license/output](docs/cli-reference/system/license/output.md) `d988924b9dd5`
 - [/system/license/renew](docs/cli-reference/system/license/renew.md) `1637c4f414ed`
 - [/system/logging](docs/cli-reference/system/logging.md) `f7e6da4076cf`
-- [/system/logging/action](docs/cli-reference/system/logging/action.md) `9b8249a0a68d`
-- [/system/logging/action/clear](docs/cli-reference/system/logging/action/clear.md) `b969b980f94f`
-- [/system/note](docs/cli-reference/system/note.md) `3fabbab23d33`
-- [/system/ntp/client](docs/cli-reference/system/ntp/client.md) `bdd170a4b769`
-- [/system/ntp/client/reset-freq-drift](docs/cli-reference/system/ntp/client/reset-freq-drift.md) `fe73dff7bd0b`
-- [/system/ntp/client/servers](docs/cli-reference/system/ntp/client/servers.md) `9e9ba2f3ac08`
-- [/system/ntp/key](docs/cli-reference/system/ntp/key.md) `7596bb288612`
-- [/system/ntp/monitor-peers](docs/cli-reference/system/ntp/monitor-peers.md) `12553c7a7407`
-- [/system/ntp/server](docs/cli-reference/system/ntp/server.md) `2158747cb9c1`
+- [/system/logging/action](docs/cli-reference/system/logging/action.md) `3060d4dfb758`
+- [/system/logging/action/clear](docs/cli-reference/system/logging/action/clear.md) `618bf9f3c5da`
+- [/system/note](docs/cli-reference/system/note.md) `1fbb3101545f`
+- [/system/ntp/client](docs/cli-reference/system/ntp/client.md) `9cca70a087fd`
+- [/system/ntp/client/reset-freq-drift](docs/cli-reference/system/ntp/client/reset-freq-drift.md) `c5823d3e6bd7`
+- [/system/ntp/client/servers](docs/cli-reference/system/ntp/client/servers.md) `6b779e01e462`
+- [/system/ntp/key](docs/cli-reference/system/ntp/key.md) `bbfe11929e8d`
+- [/system/ntp/monitor-peers](docs/cli-reference/system/ntp/monitor-peers.md) `e95776df8fee`
+- [/system/ntp/server](docs/cli-reference/system/ntp/server.md) `5e2c0a346c5a`
 - [/system/package](docs/cli-reference/system/package.md) `a64b720946ca`
 - [/system/package/apply-changes](docs/cli-reference/system/package/apply-changes.md) `aabbe4e86b70`
 - [/system/package/disable](docs/cli-reference/system/package/disable.md) `f7387651ecfc`
@@ -986,19 +986,19 @@ Pages failed: 0
 - [/system/package/local-update/update-package-source](docs/cli-reference/system/package/local-update/update-package-source.md) `899ed20c61ea`
 - [/system/package/uninstall](docs/cli-reference/system/package/uninstall.md) `e2c6b5d35803`
 - [/system/package/unschedule](docs/cli-reference/system/package/unschedule.md) `59c9d422cc23`
-- [/system/package/update](docs/cli-reference/system/package/update.md) `ae2fcde2ee7f`
+- [/system/package/update](docs/cli-reference/system/package/update.md) `666a42415fa1`
 - [/system/package/update/cancel](docs/cli-reference/system/package/update/cancel.md) `98661128dba4`
 - [/system/package/update/check-for-updates](docs/cli-reference/system/package/update/check-for-updates.md) `a1ee0aad0846`
 - [/system/package/update/download](docs/cli-reference/system/package/update/download.md) `480d9f619597`
 - [/system/package/update/install](docs/cli-reference/system/package/update/install.md) `e67d2ba60a3b`
-- [/system/ptp](docs/cli-reference/system/ptp.md) `db73e2e0d678`
+- [/system/ptp](docs/cli-reference/system/ptp.md) `6910cb0fb38a`
 - [/system/ptp/monitor](docs/cli-reference/system/ptp/monitor.md) `0f0b4e6a08be`
-- [/system/ptp/port](docs/cli-reference/system/ptp/port.md) `8348118b7c13`
+- [/system/ptp/port](docs/cli-reference/system/ptp/port.md) `6d3cf360a959`
 - [/system/ptp/status](docs/cli-reference/system/ptp/status.md) `b479f6a5dee5`
 - [/system/reboot](docs/cli-reference/system/reboot.md) `7c0dac4cb6f0`
 - [/system/regulatory](docs/cli-reference/system/regulatory.md) `b2fec9e67ae9`
-- [/system/reset-configuration](docs/cli-reference/system/reset-configuration.md) `1e8d40a3652d`
-- [/system/resource](docs/cli-reference/system/resource.md) `2dc5cf2bc2e1`
+- [/system/reset-configuration](docs/cli-reference/system/reset-configuration.md) `2cfaace06aff`
+- [/system/resource](docs/cli-reference/system/resource.md) `7676bc3993cc`
 - [/system/resource/cpu](docs/cli-reference/system/resource/cpu.md) `7038f713f4cf`
 - [/system/resource/hardware](docs/cli-reference/system/resource/hardware.md) `440a6fb100e1`
 - [/system/resource/hardware/authorize](docs/cli-reference/system/resource/hardware/authorize.md) `0cd222914e26`
@@ -1008,28 +1008,28 @@ Pages failed: 0
 - [/system/resource/hardware/usb-power-reset](docs/cli-reference/system/resource/hardware/usb-power-reset.md) `9a945c863719`
 - [/system/resource/hardware/usb-settings](docs/cli-reference/system/resource/hardware/usb-settings.md) `257fed6f1bcd`
 - [/system/resource/irq](docs/cli-reference/system/resource/irq.md) `3056b01bad21`
-- [/system/resource/irq/rps](docs/cli-reference/system/resource/irq/rps.md) `1296b0aba1c1`
+- [/system/resource/irq/rps](docs/cli-reference/system/resource/irq/rps.md) `f1a2012e71aa`
 - [/system/resource/monitor](docs/cli-reference/system/resource/monitor.md) `1defd61836aa`
 - [/system/routerboard](docs/cli-reference/system/routerboard.md) `16370c3684d3`
-- [/system/routerboard/mode-button](docs/cli-reference/system/routerboard/mode-button.md) `dd7fe8f121ad`
-- [/system/routerboard/reset-button](docs/cli-reference/system/routerboard/reset-button.md) `62ab8a93514e`
+- [/system/routerboard/mode-button](docs/cli-reference/system/routerboard/mode-button.md) `d5353841af2b`
+- [/system/routerboard/reset-button](docs/cli-reference/system/routerboard/reset-button.md) `9250397273da`
 - [/system/routerboard/settings](docs/cli-reference/system/routerboard/settings.md) `48248c6438ba`
 - [/system/routerboard/upgrade](docs/cli-reference/system/routerboard/upgrade.md) `5c39a5eed501`
 - [/system/routerboard/usb](docs/cli-reference/system/routerboard/usb.md) `1a436ecd77ae`
 - [/system/routerboard/usb/power-reset](docs/cli-reference/system/routerboard/usb/power-reset.md) `4806eccfc8bb`
-- [/system/routerboard/wps-button](docs/cli-reference/system/routerboard/wps-button.md) `f02ef9e1bd9c`
+- [/system/routerboard/wps-button](docs/cli-reference/system/routerboard/wps-button.md) `705c94205888`
 - [/system/rtrace](docs/cli-reference/system/rtrace.md) `c13b2ce23071`
 - [/system/rtrace/start](docs/cli-reference/system/rtrace/start.md) `3fe7d3837781`
 - [/system/rtrace/stop](docs/cli-reference/system/rtrace/stop.md) `8dfd9fe06659`
-- [/system/scheduler](docs/cli-reference/system/scheduler.md) `234ac0fc2a0d`
+- [/system/scheduler](docs/cli-reference/system/scheduler.md) `33a91c3075da`
 - [/system/script](docs/cli-reference/system/script.md) `785ae141cac6`
 - [/system/script/environment](docs/cli-reference/system/script/environment.md) `da6c23e2cdf4`
 - [/system/script/job](docs/cli-reference/system/script/job.md) `631100894afa`
 - [/system/serial-terminal](docs/cli-reference/system/serial-terminal.md) `78c7e667a04e`
 - [/system/shutdown](docs/cli-reference/system/shutdown.md) `e4c2467635d7`
-- [/system/ssh-exec](docs/cli-reference/system/ssh-exec.md) `4767f27eb519`
-- [/system/ssh](docs/cli-reference/system/ssh.md) `022839cca7ac`
-- [/system/sup-output](docs/cli-reference/system/sup-output.md) `68b8e9493ac2`
+- [/system/ssh-exec](docs/cli-reference/system/ssh-exec.md) `4c3450b7de50`
+- [/system/ssh](docs/cli-reference/system/ssh.md) `3eb85810f7e5`
+- [/system/sup-output](docs/cli-reference/system/sup-output.md) `140438716ad6`
 - [/system/swos](docs/cli-reference/system/swos.md) `cad9f838dec6`
 - [/system/swos/load-config](docs/cli-reference/system/swos/load-config.md) `b542bb16e422`
 - [/system/swos/password](docs/cli-reference/system/swos/password.md) `d55c3f5bbff2`
@@ -1042,7 +1042,7 @@ Pages failed: 0
 - [/system/ups/monitor](docs/cli-reference/system/ups/monitor.md) `d9128ccff3d1`
 - [/system/ups/rtc](docs/cli-reference/system/ups/rtc.md) `48b8e102440f`
 - [/system/ups/self-test](docs/cli-reference/system/ups/self-test.md) `b270037cf352`
-- [/system/watchdog](docs/cli-reference/system/watchdog.md) `26b992bfaa74`
+- [/system/watchdog](docs/cli-reference/system/watchdog.md) `3e063288f0c3`
 - [/task](docs/cli-reference/task.md) `9a2a04717baf`
 - [/task/add](docs/cli-reference/task/add.md) `b5ddf3544eaf`
 - [/task/next](docs/cli-reference/task/next.md) `8c529f12b1a9`
@@ -1051,76 +1051,76 @@ Pages failed: 0
 - [/tool/apptraffic/stats](docs/cli-reference/tool/apptraffic/stats.md) `839e52e8e443`
 - [/tool/apptraffic/stats/categories](docs/cli-reference/tool/apptraffic/stats/categories.md) `89f3cc55ed27`
 - [/tool/apptraffic/stats/clear](docs/cli-reference/tool/apptraffic/stats/clear.md) `c5f10479c932`
-- [/tool/bandwidth-server](docs/cli-reference/tool/bandwidth-server.md) `ee826ce259ed`
-- [/tool/bandwidth-server/session](docs/cli-reference/tool/bandwidth-server/session.md) `7d0241db0b2f`
-- [/tool/bandwidth-test](docs/cli-reference/tool/bandwidth-test.md) `062e5c5c51db`
+- [/tool/bandwidth-server](docs/cli-reference/tool/bandwidth-server.md) `33d34d94d41b`
+- [/tool/bandwidth-server/session](docs/cli-reference/tool/bandwidth-server/session.md) `1495e6c486c3`
+- [/tool/bandwidth-test](docs/cli-reference/tool/bandwidth-test.md) `aeb1fd1bccdd`
 - [/tool/calea](docs/cli-reference/tool/calea.md) `a0da6a9ad441`
-- [/tool/dns-update](docs/cli-reference/tool/dns-update.md) `23e3b03d89ef`
-- [/tool/e-mail](docs/cli-reference/tool/e-mail.md) `c48a54e029c7`
-- [/tool/e-mail/send](docs/cli-reference/tool/e-mail/send.md) `0193c1c981c5`
-- [/tool/fetch](docs/cli-reference/tool/fetch.md) `3d60baf9a2c7`
-- [/tool/flood-ping](docs/cli-reference/tool/flood-ping.md) `1b212e2b16d1`
-- [/tool/graphing](docs/cli-reference/tool/graphing.md) `a4fc368b88be`
-- [/tool/graphing/interface](docs/cli-reference/tool/graphing/interface.md) `95dc70ad6258`
-- [/tool/graphing/queue](docs/cli-reference/tool/graphing/queue.md) `af44b8e87786`
-- [/tool/graphing/resource](docs/cli-reference/tool/graphing/resource.md) `4659e7c99d10`
-- [/tool/ip-scan](docs/cli-reference/tool/ip-scan.md) `86827b6c33b3`
-- [/tool/mac-scan](docs/cli-reference/tool/mac-scan.md) `741876c1f6fa`
-- [/tool/mac-server](docs/cli-reference/tool/mac-server.md) `568a654bf393`
-- [/tool/mac-server/mac-winbox](docs/cli-reference/tool/mac-server/mac-winbox.md) `f59e47a2fb78`
-- [/tool/mac-server/ping](docs/cli-reference/tool/mac-server/ping.md) `9061dd693936`
-- [/tool/mac-server/sessions](docs/cli-reference/tool/mac-server/sessions.md) `40890a5f1282`
-- [/tool/mac-telnet](docs/cli-reference/tool/mac-telnet.md) `3f22130478b2`
-- [/tool/netwatch](docs/cli-reference/tool/netwatch.md) `a22c961d6768`
+- [/tool/dns-update](docs/cli-reference/tool/dns-update.md) `223773cef2d5`
+- [/tool/e-mail](docs/cli-reference/tool/e-mail.md) `c2730bc2d48e`
+- [/tool/e-mail/send](docs/cli-reference/tool/e-mail/send.md) `65b633a452aa`
+- [/tool/fetch](docs/cli-reference/tool/fetch.md) `018a7a616b4b`
+- [/tool/flood-ping](docs/cli-reference/tool/flood-ping.md) `0f846880bf84`
+- [/tool/graphing](docs/cli-reference/tool/graphing.md) `49dbf5d1670b`
+- [/tool/graphing/interface](docs/cli-reference/tool/graphing/interface.md) `a0adba14951f`
+- [/tool/graphing/queue](docs/cli-reference/tool/graphing/queue.md) `1a0b983c6fd4`
+- [/tool/graphing/resource](docs/cli-reference/tool/graphing/resource.md) `e17ad0003ec9`
+- [/tool/ip-scan](docs/cli-reference/tool/ip-scan.md) `1f258f9492fd`
+- [/tool/mac-scan](docs/cli-reference/tool/mac-scan.md) `a570b29c8f53`
+- [/tool/mac-server](docs/cli-reference/tool/mac-server.md) `c08ff13738d3`
+- [/tool/mac-server/mac-winbox](docs/cli-reference/tool/mac-server/mac-winbox.md) `49ea5d069d66`
+- [/tool/mac-server/ping](docs/cli-reference/tool/mac-server/ping.md) `5b11096cc236`
+- [/tool/mac-server/sessions](docs/cli-reference/tool/mac-server/sessions.md) `abee9c9e25ec`
+- [/tool/mac-telnet](docs/cli-reference/tool/mac-telnet.md) `b58df1a972d0`
+- [/tool/netwatch](docs/cli-reference/tool/netwatch.md) `1c213cda381a`
 - [/tool/ping-speed](docs/cli-reference/tool/ping-speed.md) `a9642af639ea`
-- [/tool/ping](docs/cli-reference/tool/ping.md) `548e44db9d7c`
-- [/tool/profile](docs/cli-reference/tool/profile.md) `5bcb9eadbffd`
-- [/tool/romon](docs/cli-reference/tool/romon.md) `cf39c3e9e03a`
-- [/tool/romon/discover](docs/cli-reference/tool/romon/discover.md) `c9ca9abedafd`
-- [/tool/romon/ping](docs/cli-reference/tool/romon/ping.md) `bdb381285573`
-- [/tool/romon/port](docs/cli-reference/tool/romon/port.md) `ee13e0d112eb`
-- [/tool/romon/ssh](docs/cli-reference/tool/romon/ssh.md) `4c6441caf389`
+- [/tool/ping](docs/cli-reference/tool/ping.md) `e1ee3ed7aeee`
+- [/tool/profile](docs/cli-reference/tool/profile.md) `ac2270dc6423`
+- [/tool/romon](docs/cli-reference/tool/romon.md) `bd874008586b`
+- [/tool/romon/discover](docs/cli-reference/tool/romon/discover.md) `c8d639326db8`
+- [/tool/romon/ping](docs/cli-reference/tool/romon/ping.md) `d51d90161c59`
+- [/tool/romon/port](docs/cli-reference/tool/romon/port.md) `ebbab86c63c4`
+- [/tool/romon/ssh](docs/cli-reference/tool/romon/ssh.md) `af4eb31e72f5`
 - [/tool/sms](docs/cli-reference/tool/sms.md) `40b577cb55ff`
 - [/tool/sms/inbox](docs/cli-reference/tool/sms/inbox.md) `567bb47495de`
 - [/tool/sms/send](docs/cli-reference/tool/sms/send.md) `cbc23ef7c6e5`
-- [/tool/sniffer](docs/cli-reference/tool/sniffer.md) `b4bf81e2db99`
-- [/tool/sniffer/connection](docs/cli-reference/tool/sniffer/connection.md) `f8c59fd505d0`
-- [/tool/sniffer/host](docs/cli-reference/tool/sniffer/host.md) `2de93b5a505e`
-- [/tool/sniffer/packet](docs/cli-reference/tool/sniffer/packet.md) `0359eac69dfd`
-- [/tool/sniffer/protocol](docs/cli-reference/tool/sniffer/protocol.md) `ff0ed90f60d1`
-- [/tool/sniffer/quick](docs/cli-reference/tool/sniffer/quick.md) `3ae667013ac1`
-- [/tool/sniffer/save](docs/cli-reference/tool/sniffer/save.md) `643c32bc0af6`
-- [/tool/sniffer/start](docs/cli-reference/tool/sniffer/start.md) `1740e0acea1c`
-- [/tool/sniffer/stop](docs/cli-reference/tool/sniffer/stop.md) `bd9c318f24fa`
-- [/tool/snmp-get](docs/cli-reference/tool/snmp-get.md) `6769b6c761b2`
+- [/tool/sniffer](docs/cli-reference/tool/sniffer.md) `445ff1f1c5bc`
+- [/tool/sniffer/connection](docs/cli-reference/tool/sniffer/connection.md) `6a52e6192fb5`
+- [/tool/sniffer/host](docs/cli-reference/tool/sniffer/host.md) `9b9bd859a2b7`
+- [/tool/sniffer/packet](docs/cli-reference/tool/sniffer/packet.md) `dde35b300c84`
+- [/tool/sniffer/protocol](docs/cli-reference/tool/sniffer/protocol.md) `9be41b41a347`
+- [/tool/sniffer/quick](docs/cli-reference/tool/sniffer/quick.md) `8543b9bef37b`
+- [/tool/sniffer/save](docs/cli-reference/tool/sniffer/save.md) `9626e5fe84b8`
+- [/tool/sniffer/start](docs/cli-reference/tool/sniffer/start.md) `55173da7a60b`
+- [/tool/sniffer/stop](docs/cli-reference/tool/sniffer/stop.md) `cbda5cebb497`
+- [/tool/snmp-get](docs/cli-reference/tool/snmp-get.md) `4f9a4fb677f0`
 - [/tool/snmp-walk](docs/cli-reference/tool/snmp-walk.md) `5fcee358cacd`
-- [/tool/speed-test](docs/cli-reference/tool/speed-test.md) `af925141f480`
-- [/tool/torch](docs/cli-reference/tool/torch.md) `9434224495ba`
-- [/tool/traceroute](docs/cli-reference/tool/traceroute.md) `960be20bd575`
-- [/tool/traffic-generator](docs/cli-reference/tool/traffic-generator.md) `da0f327a36a3`
-- [/tool/traffic-generator/inject-pcap](docs/cli-reference/tool/traffic-generator/inject-pcap.md) `c3e79953350a`
+- [/tool/speed-test](docs/cli-reference/tool/speed-test.md) `7772911eef38`
+- [/tool/torch](docs/cli-reference/tool/torch.md) `ae89401789ec`
+- [/tool/traceroute](docs/cli-reference/tool/traceroute.md) `b129acb39449`
+- [/tool/traffic-generator](docs/cli-reference/tool/traffic-generator.md) `cc67d4efc374`
+- [/tool/traffic-generator/inject-pcap](docs/cli-reference/tool/traffic-generator/inject-pcap.md) `6bd021212dc0`
 - [/tool/traffic-generator/inject](docs/cli-reference/tool/traffic-generator/inject.md) `c2a180fc8134`
-- [/tool/traffic-generator/packet-template](docs/cli-reference/tool/traffic-generator/packet-template.md) `98f4bd13a6f0`
-- [/tool/traffic-generator/port](docs/cli-reference/tool/traffic-generator/port.md) `cfee775d4c41`
+- [/tool/traffic-generator/packet-template](docs/cli-reference/tool/traffic-generator/packet-template.md) `90a485292ddb`
+- [/tool/traffic-generator/port](docs/cli-reference/tool/traffic-generator/port.md) `f0fae0c3e124`
 - [/tool/traffic-generator/quick](docs/cli-reference/tool/traffic-generator/quick.md) `37761b00ad31`
-- [/tool/traffic-generator/raw-packet-template](docs/cli-reference/tool/traffic-generator/raw-packet-template.md) `bbd4e9227dd4`
+- [/tool/traffic-generator/raw-packet-template](docs/cli-reference/tool/traffic-generator/raw-packet-template.md) `2bb89978ed9a`
 - [/tool/traffic-generator/start](docs/cli-reference/tool/traffic-generator/start.md) `cd7c1bdd93c7`
-- [/tool/traffic-generator/stats/latency-distribution](docs/cli-reference/tool/traffic-generator/stats/latency-distribution.md) `55052ec1e492`
-- [/tool/traffic-generator/stats/port](docs/cli-reference/tool/traffic-generator/stats/port.md) `807fe30673ef`
-- [/tool/traffic-generator/stats/raw](docs/cli-reference/tool/traffic-generator/stats/raw.md) `7407a9d512b9`
-- [/tool/traffic-generator/stats/stream](docs/cli-reference/tool/traffic-generator/stats/stream.md) `95aef25cfbe9`
-- [/tool/traffic-generator/stop](docs/cli-reference/tool/traffic-generator/stop.md) `b0be62a2dcfb`
-- [/tool/traffic-generator/stream](docs/cli-reference/tool/traffic-generator/stream.md) `f826c8ac65d8`
-- [/tool/traffic-monitor](docs/cli-reference/tool/traffic-monitor.md) `6434e3f7f998`
-- [/tool/wol](docs/cli-reference/tool/wol.md) `1f14fc2d2f5a`
-- [/tr069-client](docs/cli-reference/tr069-client.md) `26cfabc6a16b`
+- [/tool/traffic-generator/stats/latency-distribution](docs/cli-reference/tool/traffic-generator/stats/latency-distribution.md) `fcb145b1cf41`
+- [/tool/traffic-generator/stats/port](docs/cli-reference/tool/traffic-generator/stats/port.md) `821c32f417a4`
+- [/tool/traffic-generator/stats/raw](docs/cli-reference/tool/traffic-generator/stats/raw.md) `f026fad1c10b`
+- [/tool/traffic-generator/stats/stream](docs/cli-reference/tool/traffic-generator/stats/stream.md) `58c2dfe3eb0e`
+- [/tool/traffic-generator/stop](docs/cli-reference/tool/traffic-generator/stop.md) `1f3982d503b7`
+- [/tool/traffic-generator/stream](docs/cli-reference/tool/traffic-generator/stream.md) `d48e4db756ac`
+- [/tool/traffic-monitor](docs/cli-reference/tool/traffic-monitor.md) `2d5024db0e45`
+- [/tool/wol](docs/cli-reference/tool/wol.md) `dec93b07054d`
+- [/tr069-client](docs/cli-reference/tr069-client.md) `a5dea8bd77ff`
 - [/undo](docs/cli-reference/undo.md) `c657ae47abdc`
 - [/user-manager](docs/cli-reference/user-manager.md) `c2a7d550677d`
 - [/user-manager/advanced](docs/cli-reference/user-manager/advanced.md) `ab672d485893`
 - [/user-manager/attribute](docs/cli-reference/user-manager/attribute.md) `022214c78c88`
 - [/user-manager/database](docs/cli-reference/user-manager/database.md) `a812016d2263`
 - [/user-manager/database/load](docs/cli-reference/user-manager/database/load.md) `94bbfe420b7e`
-- [/user-manager/database/migrate-legacy-db](docs/cli-reference/user-manager/database/migrate-legacy-db.md) `e0ae938564f7`
+- [/user-manager/database/migrate-legacy-db](docs/cli-reference/user-manager/database/migrate-legacy-db.md) `9ba0d07c0e33`
 - [/user-manager/database/optimize-db](docs/cli-reference/user-manager/database/optimize-db.md) `3549b0e14cff`
 - [/user-manager/database/save](docs/cli-reference/user-manager/database/save.md) `1b6c4d4c2e28`
 - [/user-manager/generate-report](docs/cli-reference/user-manager/generate-report.md) `2957213438b4`
@@ -1141,111 +1141,111 @@ Pages failed: 0
 - [/user-manager/user/generate-voucher](docs/cli-reference/user-manager/user/generate-voucher.md) `386e1cbeeaca`
 - [/user-manager/user/group](docs/cli-reference/user-manager/user/group.md) `02ad803a3948`
 - [/user-manager/user/monitor](docs/cli-reference/user-manager/user/monitor.md) `e0ef024ba1bf`
-- [/user](docs/cli-reference/user.md) `5cf8ebbb38b0`
-- [/user/aaa](docs/cli-reference/user/aaa.md) `56bc134b8afd`
-- [/user/active](docs/cli-reference/user/active.md) `60fda5842d54`
-- [/user/expire-password](docs/cli-reference/user/expire-password.md) `e16bbf9602fd`
-- [/user/group](docs/cli-reference/user/group.md) `57cd4e9da8df`
-- [/user/settings](docs/cli-reference/user/settings.md) `8dd866c9469e`
-- [/user/ssh-keys](docs/cli-reference/user/ssh-keys.md) `a04eb39ce6ac`
-- [/user/ssh-keys/import](docs/cli-reference/user/ssh-keys/import.md) `59a016593824`
-- [/user/ssh-keys/private](docs/cli-reference/user/ssh-keys/private.md) `998d6183f1f5`
-- [/user/ssh-keys/private/import](docs/cli-reference/user/ssh-keys/private/import.md) `5458de277e9c`
-- [/zerotier](docs/cli-reference/zerotier.md) `d25c6db5323a`
-- [/zerotier/controller](docs/cli-reference/zerotier/controller.md) `ee714d1aae79`
+- [/user](docs/cli-reference/user.md) `c2ec7e4c9ca8`
+- [/user/aaa](docs/cli-reference/user/aaa.md) `6b1e9d8b96ef`
+- [/user/active](docs/cli-reference/user/active.md) `b116c02643e2`
+- [/user/expire-password](docs/cli-reference/user/expire-password.md) `4c2c5e633dc2`
+- [/user/group](docs/cli-reference/user/group.md) `5d7c0a4b8458`
+- [/user/settings](docs/cli-reference/user/settings.md) `706b59a9f8a4`
+- [/user/ssh-keys](docs/cli-reference/user/ssh-keys.md) `bdcaac81ba0b`
+- [/user/ssh-keys/import](docs/cli-reference/user/ssh-keys/import.md) `b0cc6e4902b9`
+- [/user/ssh-keys/private](docs/cli-reference/user/ssh-keys/private.md) `96eed5a68d9c`
+- [/user/ssh-keys/private/import](docs/cli-reference/user/ssh-keys/private/import.md) `d448a00d34a6`
+- [/zerotier](docs/cli-reference/zerotier.md) `e739bfd8b2b4`
+- [/zerotier/controller](docs/cli-reference/zerotier/controller.md) `413cdbd61956`
 - [/zerotier/controller/member](docs/cli-reference/zerotier/controller/member.md) `9224f8c490a7`
 - [/zerotier/interface](docs/cli-reference/zerotier/interface.md) `60f970a40438`
 - [/zerotier/peer](docs/cli-reference/zerotier/peer.md) `b0a980eca26b`
 - [/zerotier/peer/hint](docs/cli-reference/zerotier/peer/hint.md) `e7651d2f1df5`
-- [Container](docs/containers.md) `15d5bd6189ee`
-- [Apps](docs/containers/apps.md) `20e5d7fbea15`
-- [List of available Apps](docs/containers/apps/available-apps.md) `350422dccc86`
-- [Pair Claire with Home Assistant on hAP beÂ³ Media](docs/containers/user-guides/claire-homeassistant.md) `fa1f01ea8765`
-- [Container - FreeRADIUS server](docs/containers/user-guides/container-freeradius-server.md) `c1066a4e67a4`
-- [Container - HAProxy](docs/containers/user-guides/container-haproxy.md) `b872c79348a3`
-- [Container - HomeAssistant](docs/containers/user-guides/container-homeassistant.md) `cdf81bacc3de`
-- [Container - Matrix (Synapse)](docs/containers/user-guides/container-matrix-synapse.md) `29a946c3d05b`
-- [Container - mosquitto MQTT server](docs/containers/user-guides/container-mosquitto-mqtt-server.md) `a854b8587dd9`
-- [Container - Postgres](docs/containers/user-guides/container-postgres.md) `3dfe3fd28388`
-- [Container - Kubernetes (RKE2) single-node cluster](docs/containers/user-guides/container-rke2-kubernetes.md) `d684674bca4d`
-- [Container - ThingsBoard MQTT/HTTP server](docs/containers/user-guides/container-thingsboard-mqtt-http-server.md) `6f454257a061`
-- [VETH](docs/containers/veth.md) `188f661131f7`
+- [Container](docs/containers.md) `2152a88f37d9`
+- [Apps](docs/containers/apps.md) `e6d9ec37b0b8`
+- [List of available Apps](docs/containers/apps/available-apps.md) `a47097c864ee`
+- [Pair Claire with Home Assistant on hAP beÂ³ Media](docs/containers/user-guides/claire-homeassistant.md) `2f023ff0baa7`
+- [Container - FreeRADIUS server](docs/containers/user-guides/container-freeradius-server.md) `a9d62fff9974`
+- [Container - HAProxy](docs/containers/user-guides/container-haproxy.md) `23a426faad07`
+- [Container - HomeAssistant](docs/containers/user-guides/container-homeassistant.md) `22e79cc21f74`
+- [Container - Matrix (Synapse)](docs/containers/user-guides/container-matrix-synapse.md) `ee8ac28c5666`
+- [Container - mosquitto MQTT server](docs/containers/user-guides/container-mosquitto-mqtt-server.md) `34ed48b2eb77`
+- [Container - Postgres](docs/containers/user-guides/container-postgres.md) `abe880bbc18c`
+- [Container - Kubernetes (RKE2) single-node cluster](docs/containers/user-guides/container-rke2-kubernetes.md) `660859dcde24`
+- [Container - ThingsBoard MQTT/HTTP server](docs/containers/user-guides/container-thingsboard-mqtt-http-server.md) `0c790390fc94`
+- [VETH](docs/containers/veth.md) `38067ae4f082`
 - [Developer Guides](docs/developer-guides.md) `e69d65dac54c`
-- [API](docs/developer-guides/api.md) `e90a1f42c740`
+- [API](docs/developer-guides/api.md) `ab5a7d43740a`
 - [Python3 Example](docs/developer-guides/api/python3-example.md) `e056b7f9eda6`
-- [REST API](docs/developer-guides/rest-api.md) `973f791592b1`
+- [REST API](docs/developer-guides/rest-api.md) `5542ab79f3a1`
 - [Scripting](docs/developer-guides/scripting.md) `027c7acff3e6`
-- [Console inspect](docs/developer-guides/scripting/console-inspect.md) `5de9990159ed`
+- [Console inspect](docs/developer-guides/scripting/console-inspect.md) `1c9fc1cd3fb5`
 - [Scripting examples](docs/developer-guides/scripting/scripting-examples.md) `87a15948365a`
 - [Scripting Tips and Tricks](docs/developer-guides/scripting/scripting-tips-and-tricks.md) `8b61e0af2544`
 - [Diagnostics and Monitoring](docs/diagnostics-monitoring-and-troubleshooting.md) `33cff6ba0fed`
-- [Bandwidth test](docs/diagnostics-monitoring-and-troubleshooting/bandwidth-test.md) `dfaa622f1121`
-- [Detect Internet](docs/diagnostics-monitoring-and-troubleshooting/detect-internet.md) `9b696cc29f53`
-- [Downgrading RouterOS](docs/diagnostics-monitoring-and-troubleshooting/downgrading-routeros.md) `e8c7956d3aa0`
-- [DNS update](docs/diagnostics-monitoring-and-troubleshooting/dynamic-dns.md) `cc242fcb4e80`
-- [Flood Ping](docs/diagnostics-monitoring-and-troubleshooting/flood-ping.md) `b1fb343ac184`
-- [Graphing](docs/diagnostics-monitoring-and-troubleshooting/graphing.md) `f3267fa48ce5`
-- [Health](docs/diagnostics-monitoring-and-troubleshooting/health.md) `0f8c187b8c36`
-- [Interface stats and monitor-traffic](docs/diagnostics-monitoring-and-troubleshooting/interface-stats-and-monitor-traffic.md) `be652eb45d63`
-- [IP Scan](docs/diagnostics-monitoring-and-troubleshooting/ip-scan.md) `ab6a0f31c67d`
-- [Log](docs/diagnostics-monitoring-and-troubleshooting/log.md) `d62896292514`
-- [CEF with Elasticsearch](docs/diagnostics-monitoring-and-troubleshooting/log/cef-with-elasticsearch.md) `30167d95d10c`
-- [Syslog with Elasticsearch](docs/diagnostics-monitoring-and-troubleshooting/log/syslog-with-elasticsearch.md) `ce5cf956e416`
-- [Netwatch](docs/diagnostics-monitoring-and-troubleshooting/netwatch.md) `d685d0c2104e`
-- [Packet Sniffer](docs/diagnostics-monitoring-and-troubleshooting/packet-sniffer.md) `a584a222becf`
-- [Ping](docs/diagnostics-monitoring-and-troubleshooting/ping.md) `9f6fbd6b69de`
-- [Profiler](docs/diagnostics-monitoring-and-troubleshooting/profiler.md) `925e2de93d53`
-- [Resource](docs/diagnostics-monitoring-and-troubleshooting/resource.md) `7eddda8813f3`
-- [SNMP](docs/diagnostics-monitoring-and-troubleshooting/snmp.md) `eac85c7720e4`
-- [Speed Test](docs/diagnostics-monitoring-and-troubleshooting/speed-test.md) `368f5f7d902e`
-- [Torch](docs/diagnostics-monitoring-and-troubleshooting/torch.md) `cb819e03c33b`
-- [Traceroute](docs/diagnostics-monitoring-and-troubleshooting/traceroute.md) `d2b5a069d3d5`
-- [Traffic Flow](docs/diagnostics-monitoring-and-troubleshooting/traffic-flow.md) `06da1fd5bad9`
-- [NetFlow analysis with Elasticsearch](docs/diagnostics-monitoring-and-troubleshooting/traffic-flow/netflow-analysis-with-elasticsearch.md) `69bb33b21559`
-- [Traffic Generator](docs/diagnostics-monitoring-and-troubleshooting/traffic-generator.md) `655b9ccaecf2`
-- [Watchdog](docs/diagnostics-monitoring-and-troubleshooting/watchdog.md) `cfa0097ec733`
+- [Bandwidth test](docs/diagnostics-monitoring-and-troubleshooting/bandwidth-test.md) `adbd8b02647b`
+- [Detect Internet](docs/diagnostics-monitoring-and-troubleshooting/detect-internet.md) `494b423d7b11`
+- [Downgrading RouterOS](docs/diagnostics-monitoring-and-troubleshooting/downgrading-routeros.md) `babeb70b0b82`
+- [DNS update](docs/diagnostics-monitoring-and-troubleshooting/dynamic-dns.md) `f300ebcc6fb5`
+- [Flood Ping](docs/diagnostics-monitoring-and-troubleshooting/flood-ping.md) `f4d2e3ad9414`
+- [Graphing](docs/diagnostics-monitoring-and-troubleshooting/graphing.md) `38eefd9187b2`
+- [Health](docs/diagnostics-monitoring-and-troubleshooting/health.md) `29cb1ada2b80`
+- [Interface stats and monitor-traffic](docs/diagnostics-monitoring-and-troubleshooting/interface-stats-and-monitor-traffic.md) `9e89b8cc0186`
+- [IP Scan](docs/diagnostics-monitoring-and-troubleshooting/ip-scan.md) `c4298fbfca4c`
+- [Log](docs/diagnostics-monitoring-and-troubleshooting/log.md) `90ce2f733af6`
+- [CEF with Elasticsearch](docs/diagnostics-monitoring-and-troubleshooting/log/cef-with-elasticsearch.md) `aa74001673ee`
+- [Syslog with Elasticsearch](docs/diagnostics-monitoring-and-troubleshooting/log/syslog-with-elasticsearch.md) `e730948cf460`
+- [Netwatch](docs/diagnostics-monitoring-and-troubleshooting/netwatch.md) `4f2c499da483`
+- [Packet Sniffer](docs/diagnostics-monitoring-and-troubleshooting/packet-sniffer.md) `5da4078e16f4`
+- [Ping](docs/diagnostics-monitoring-and-troubleshooting/ping.md) `b44e47d0ac3a`
+- [Profiler](docs/diagnostics-monitoring-and-troubleshooting/profiler.md) `6e270451de59`
+- [Resource](docs/diagnostics-monitoring-and-troubleshooting/resource.md) `157b1c58e889`
+- [SNMP](docs/diagnostics-monitoring-and-troubleshooting/snmp.md) `226f6a74a73d`
+- [Speed Test](docs/diagnostics-monitoring-and-troubleshooting/speed-test.md) `5d0958198096`
+- [Torch](docs/diagnostics-monitoring-and-troubleshooting/torch.md) `b0fe2cb3e1ab`
+- [Traceroute](docs/diagnostics-monitoring-and-troubleshooting/traceroute.md) `feb9e95d4817`
+- [Traffic Flow](docs/diagnostics-monitoring-and-troubleshooting/traffic-flow.md) `4950162d62fe`
+- [NetFlow analysis with Elasticsearch](docs/diagnostics-monitoring-and-troubleshooting/traffic-flow/netflow-analysis-with-elasticsearch.md) `44fc39324b09`
+- [Traffic Generator](docs/diagnostics-monitoring-and-troubleshooting/traffic-generator.md) `7e9649e6c868`
+- [Watchdog](docs/diagnostics-monitoring-and-troubleshooting/watchdog.md) `29a862f8f983`
 - [Firewall and Quality of Service](docs/firewall-and-quality-of-service.md) `0aaff9f56453`
-- [Connection tracking](docs/firewall-and-quality-of-service/connection-tracking.md) `ed2c4a21d27a`
-- [Firewall](docs/firewall-and-quality-of-service/firewall.md) `73f30893430c`
-- [Address lists](docs/firewall-and-quality-of-service/firewall/address-lists.md) `a7bceeae3dff`
-- [Common Firewall Matchers and Actions](docs/firewall-and-quality-of-service/firewall/common-firewall-matchers-and-actions.md) `9ddb4f68781e`
-- [Filter](docs/firewall-and-quality-of-service/firewall/filter.md) `f9088d848f77`
-- [Layer7](docs/firewall-and-quality-of-service/firewall/layer7.md) `9579a02f2389`
-- [Mangle](docs/firewall-and-quality-of-service/firewall/mangle.md) `7c042ac0cb64`
-- [NAT](docs/firewall-and-quality-of-service/firewall/nat.md) `c539a7edab89`
-- [RAW](docs/firewall-and-quality-of-service/firewall/raw.md) `9e5bdde0f9b3`
-- [Kid Control](docs/firewall-and-quality-of-service/kid-control.md) `2e7ff454645a`
-- [NAT-PMP](docs/firewall-and-quality-of-service/nat-pmp.md) `83e91fef935d`
-- [Packet Flow in RouterOS](docs/firewall-and-quality-of-service/packet-flow-in-routeros.md) `0d4af6ccf6e1`
-- [Queues](docs/firewall-and-quality-of-service/queues.md) `6f47b5d9643c`
-- [HTB (Hierarchical Token Bucket)](docs/firewall-and-quality-of-service/queues/htb-hierarchical-token-bucket.md) `7f9b6fd2acdf`
-- [PCQ example](docs/firewall-and-quality-of-service/queues/pcq-example.md) `e007b267005f`
-- [Queue Burst](docs/firewall-and-quality-of-service/queues/queue-burst.md) `4dc07b036e20`
-- [Queue size](docs/firewall-and-quality-of-service/queues/queue-size.md) `1be566997b7f`
-- [Queue tree](docs/firewall-and-quality-of-service/queues/queue-tree.md) `93cd372f4db2`
-- [Queue types](docs/firewall-and-quality-of-service/queues/queue-types.md) `ee22bcc31332`
-- [CAKE](docs/firewall-and-quality-of-service/queues/queue-types/cake.md) `37ac19e5f2a6`
-- [CoDel and FQ-CoDel](docs/firewall-and-quality-of-service/queues/queue-types/codel-fq-codel.md) `b197979c7d81`
-- [PCQ](docs/firewall-and-quality-of-service/queues/queue-types/pcq.md) `1df0829f0837`
-- [FIFO queue types](docs/firewall-and-quality-of-service/queues/queue-types/pfifo-bfifo.md) `aaf58d3e090b`
-- [RED](docs/firewall-and-quality-of-service/queues/queue-types/red.md) `f6e14c47254e`
-- [SFQ](docs/firewall-and-quality-of-service/queues/queue-types/sfq.md) `1bb4610ea269`
-- [Simple queue](docs/firewall-and-quality-of-service/queues/simple-queue.md) `03795a322539`
-- [UPnP](docs/firewall-and-quality-of-service/upnp.md) `f54adefa8b3d`
+- [Connection tracking](docs/firewall-and-quality-of-service/connection-tracking.md) `f5533d00f9e5`
+- [Firewall](docs/firewall-and-quality-of-service/firewall.md) `ae9d95de89e6`
+- [Address lists](docs/firewall-and-quality-of-service/firewall/address-lists.md) `6953e29fbaf1`
+- [Common Firewall Matchers and Actions](docs/firewall-and-quality-of-service/firewall/common-firewall-matchers-and-actions.md) `e6cc183b3ed8`
+- [Filter](docs/firewall-and-quality-of-service/firewall/filter.md) `60ecc42a35dc`
+- [Layer7](docs/firewall-and-quality-of-service/firewall/layer7.md) `ff63932dd5f8`
+- [Mangle](docs/firewall-and-quality-of-service/firewall/mangle.md) `14609f95cff6`
+- [NAT](docs/firewall-and-quality-of-service/firewall/nat.md) `f84d2dec3f18`
+- [RAW](docs/firewall-and-quality-of-service/firewall/raw.md) `50a028a0b4b8`
+- [Kid Control](docs/firewall-and-quality-of-service/kid-control.md) `2fd6fbe9f1e5`
+- [NAT-PMP](docs/firewall-and-quality-of-service/nat-pmp.md) `7cffc17dd12b`
+- [Packet Flow in RouterOS](docs/firewall-and-quality-of-service/packet-flow-in-routeros.md) `36e32f3e4002`
+- [Queues](docs/firewall-and-quality-of-service/queues.md) `b0577c60d1dc`
+- [HTB (Hierarchical Token Bucket)](docs/firewall-and-quality-of-service/queues/htb-hierarchical-token-bucket.md) `6ef3fcbf39d0`
+- [PCQ example](docs/firewall-and-quality-of-service/queues/pcq-example.md) `63a4a1a255ce`
+- [Queue Burst](docs/firewall-and-quality-of-service/queues/queue-burst.md) `4a975013a6f9`
+- [Queue size](docs/firewall-and-quality-of-service/queues/queue-size.md) `ca1df5786311`
+- [Queue tree](docs/firewall-and-quality-of-service/queues/queue-tree.md) `208c53a8772f`
+- [Queue types](docs/firewall-and-quality-of-service/queues/queue-types.md) `5f2d04d3e017`
+- [CAKE](docs/firewall-and-quality-of-service/queues/queue-types/cake.md) `db5ba0c3cdd0`
+- [CoDel and FQ-CoDel](docs/firewall-and-quality-of-service/queues/queue-types/codel-fq-codel.md) `e5f290785d7a`
+- [PCQ](docs/firewall-and-quality-of-service/queues/queue-types/pcq.md) `4fbb62e39466`
+- [FIFO queue types](docs/firewall-and-quality-of-service/queues/queue-types/pfifo-bfifo.md) `be631c0225d9`
+- [RED](docs/firewall-and-quality-of-service/queues/queue-types/red.md) `fa11bfee1fda`
+- [SFQ](docs/firewall-and-quality-of-service/queues/queue-types/sfq.md) `acea4547e1d4`
+- [Simple queue](docs/firewall-and-quality-of-service/queues/simple-queue.md) `6517b876d5d2`
+- [UPnP](docs/firewall-and-quality-of-service/upnp.md) `125274177881`
 - [Firewall and QoS Case Studies](docs/firewall-and-quality-of-service/user-guides.md) `a57a8b67940d`
-- [SSH brute-force protection](docs/firewall-and-quality-of-service/user-guides/bruteforce-prevention.md) `a6cf6d928e29`
-- [Building Advanced Firewall](docs/firewall-and-quality-of-service/user-guides/building-advanced-firewall.md) `80f69ebf1ebf`
-- [Connection rate](docs/firewall-and-quality-of-service/user-guides/connection-rate.md) `39ad19731ca3`
-- [DDoS protection](docs/firewall-and-quality-of-service/user-guides/ddos-protection.md) `8095f2d4b529`
-- [Port knocking](docs/firewall-and-quality-of-service/user-guides/port-knocking.md) `ccddbaad2f80`
+- [SSH brute-force protection](docs/firewall-and-quality-of-service/user-guides/bruteforce-prevention.md) `306ec9622a16`
+- [Building Advanced Firewall](docs/firewall-and-quality-of-service/user-guides/building-advanced-firewall.md) `56571adaa6c8`
+- [Connection rate](docs/firewall-and-quality-of-service/user-guides/connection-rate.md) `4673963bc9e6`
+- [DDoS protection](docs/firewall-and-quality-of-service/user-guides/ddos-protection.md) `2fcc3a07a28d`
+- [Port knocking](docs/firewall-and-quality-of-service/user-guides/port-knocking.md) `182167e19b6e`
 - [Getting Started](docs/getting-started.md) `2de4665c77fe`
-- [Configuration Management](docs/getting-started/configuration-management.md) `56a476c8d7fd`
-- [Backup](docs/getting-started/configuration-management/backup.md) `67d94b5d459e`
-- [Default Configuration Passwords](docs/getting-started/configuration-management/default-configuration-passwords.md) `ee72052ed4f1`
-- [Default configurations](docs/getting-started/configuration-management/default-configurations.md) `f6f588ab4a96`
-- [List of menus with sensitive parameters](docs/getting-started/configuration-management/list-of-menus-with-sensitive-parameters.md) `a7f55d1cbd1b`
-- [RouterOS configuration reset](docs/getting-started/configuration-management/routeros-configuration-reset.md) `e965f32de02c`
-- [First Time Configuration](docs/getting-started/first-time-configuration.md) `4285d02ab78d`
+- [Configuration Management](docs/getting-started/configuration-management.md) `d00cec3aaf4a`
+- [Backup](docs/getting-started/configuration-management/backup.md) `0cbaeb6ad8af`
+- [Default Configuration Passwords](docs/getting-started/configuration-management/default-configuration-passwords.md) `151748138329`
+- [Default configurations](docs/getting-started/configuration-management/default-configurations.md) `72f429246b75`
+- [List of menus with sensitive parameters](docs/getting-started/configuration-management/list-of-menus-with-sensitive-parameters.md) `c54c8753fa41`
+- [RouterOS configuration reset](docs/getting-started/configuration-management/routeros-configuration-reset.md) `584710352b03`
+- [First Time Configuration](docs/getting-started/first-time-configuration.md) `e65c7ce89098`
 - [Installation and Upgrade](docs/getting-started/installation-and-upgrade.md) `c7e3eaaaea09`
 - [CHR: Installation](docs/getting-started/installation-and-upgrade/install/chr-installation.md) `2540a9148985`
 - [CHR: AWS Installation](docs/getting-started/installation-and-upgrade/install/chr-installation/aws.md) `ff6c30635ce0`
@@ -1261,47 +1261,47 @@ Pages failed: 0
 - [Netinstall for Linux](docs/getting-started/installation-and-upgrade/netinstall/netinstall-linux.md) `cfc6053b2f03`
 - [Netinstall package](docs/getting-started/installation-and-upgrade/netinstall/netinstall-package.md) `83d76c780e49`
 - [Netinstall for Windows](docs/getting-started/installation-and-upgrade/netinstall/netinstall-windows.md) `421f7a5465e8`
-- [Packages](docs/getting-started/installation-and-upgrade/packages.md) `94a84735f02e`
+- [Packages](docs/getting-started/installation-and-upgrade/packages.md) `82d12a5083a1`
 - [RouterBOOT](docs/getting-started/installation-and-upgrade/routerboot.md) `4421c390ae2b`
-- [Upgrade](docs/getting-started/installation-and-upgrade/upgrade.md) `a7c6dad62db1`
-- [Manual Network Setup (No Default Configuration)](docs/getting-started/manual-network-setup.md) `b81f9c607125`
-- [Networking Fundamentals](docs/getting-started/networking-fundamentals.md) `917b5ac55299`
-- [IPv6 Addresses](docs/getting-started/networking-fundamentals/ipv6-addresses.md) `f867db77e373`
-- [IPv6 Neighbor Discovery](docs/getting-started/networking-fundamentals/ipv6-neighbor-discovery.md) `4349c8be6058`
-- [RouterOS License Keys](docs/getting-started/routeros-licensing.md) `de36dbf8ce17`
-- [Cloud Hosted Router, CHR](docs/getting-started/routeros-licensing/chr.md) `0bcd31a4cd70`
-- [CHR: Licensing](docs/getting-started/routeros-licensing/chr/chr-licensing.md) `e0eb272d014f`
-- [MikroTik Hardware Licensing](docs/getting-started/routeros-licensing/mikrotik-hardware.md) `e49cea0c6f0b`
-- [x86 Licensing](docs/getting-started/routeros-licensing/x86.md) `6a05ba586215`
-- [Securing your router](docs/getting-started/securing-your-router.md) `d587ebf6783b`
-- [Software Specifications](docs/getting-started/software-specifications.md) `7959c9095d45`
+- [Upgrade](docs/getting-started/installation-and-upgrade/upgrade.md) `864a408f8c48`
+- [Manual Network Setup (No Default Configuration)](docs/getting-started/manual-network-setup.md) `d9aba217966b`
+- [Networking Fundamentals](docs/getting-started/networking-fundamentals.md) `48a7a5641c8a`
+- [IPv6 Addresses](docs/getting-started/networking-fundamentals/ipv6-addresses.md) `f73c108a86af`
+- [IPv6 Neighbor Discovery](docs/getting-started/networking-fundamentals/ipv6-neighbor-discovery.md) `3bfc8cd9bbe4`
+- [RouterOS License Keys](docs/getting-started/routeros-licensing.md) `30425ad892ca`
+- [Cloud Hosted Router, CHR](docs/getting-started/routeros-licensing/chr.md) `5dd7d1d56e74`
+- [CHR: Licensing](docs/getting-started/routeros-licensing/chr/chr-licensing.md) `19514f43d692`
+- [MikroTik Hardware Licensing](docs/getting-started/routeros-licensing/mikrotik-hardware.md) `29fe319bc147`
+- [x86 Licensing](docs/getting-started/routeros-licensing/x86.md) `08db1856831d`
+- [Securing your router](docs/getting-started/securing-your-router.md) `44aaa3362a78`
+- [Software Specifications](docs/getting-started/software-specifications.md) `a1aec5daaf6f`
 - [Feature support based on architecture](docs/getting-started/software-specifications/feature-support-based-on-architecture.md) `6f63c766792f`
-- [Supout.rif](docs/getting-started/supout-rif.md) `61208d6eb52c`
-- [Upgrading to v7](docs/getting-started/upgrading-to-v7.md) `3e3209da4a7f`
+- [Supout.rif](docs/getting-started/supout-rif.md) `2620a02c0438`
+- [Upgrading to v7](docs/getting-started/upgrading-to-v7.md) `68ca5d2f504c`
 - [Hardware](docs/hardware.md) `dc40fe2dedcc`
-- [Disks](docs/hardware/disks.md) `d7605362042a`
-- [S.M.A.R.T. info](docs/hardware/disks/smart.md) `5e49180ccb83`
+- [Disks](docs/hardware/disks.md) `3a38ee28033c`
+- [S.M.A.R.T. info](docs/hardware/disks/smart.md) `fc1bdada752a`
 - [Grounding](docs/hardware/grounding.md) `db88ceb6857c`
 - [LCD Touchscreen](docs/hardware/lcd-touchscreen.md) `0815e06cfe11`
 - [LEDs](docs/hardware/leds.md) `1f3ef930b395`
 - [MTU in RouterOS](docs/hardware/mtu-in-routeros.md) `8ef59a7182d1`
 - [Peripherals](docs/hardware/peripherals.md) `449d8eb09ad5`
-- [PoE](docs/hardware/poe-out.md) `5e0f32b66608`
+- [PoE](docs/hardware/poe-out.md) `63ea318a264f`
 - [Ports](docs/hardware/ports.md) `57be74b6b121`
 - [Product Naming](docs/hardware/product-naming.md) `146063d0b48b`
-- [RouterBOARD](docs/hardware/routerboard.md) `1a64026467ba`
+- [RouterBOARD](docs/hardware/routerboard.md) `27c979517df1`
 - [S+RJ10 general guidance](docs/hardware/s-plus-rj10-general-guidance.md) `8ee401bde01e`
-- [Try Before RMA](docs/hardware/try-before-rma.md) `720e1b72cbd9`
+- [Try Before RMA](docs/hardware/try-before-rma.md) `e6b209101864`
 - [USB Features](docs/hardware/usb-features.md) `ebadd3a1ed08`
-- [High Availability Solutions](docs/high-availability-solutions.md) `cb0e33a4fe00`
-- [Bonding](docs/high-availability-solutions/bonding.md) `d41a76ab3e50`
-- [Load Balancing](docs/high-availability-solutions/load-balancing.md) `a4a109246c8d`
-- [Failover (WAN Backup)](docs/high-availability-solutions/load-balancing/failover-wan-backup.md) `3375894b21b7`
-- [Per connection classifier](docs/high-availability-solutions/load-balancing/per-connection-classifier.md) `0ec4f907370c`
+- [High Availability Solutions](docs/high-availability-solutions.md) `e138f563afd7`
+- [Bonding](docs/high-availability-solutions/bonding.md) `a133271ed1f8`
+- [Load Balancing](docs/high-availability-solutions/load-balancing.md) `ec663d60bea8`
+- [Failover (WAN Backup)](docs/high-availability-solutions/load-balancing/failover-wan-backup.md) `9057c8c179ca`
+- [Per connection classifier](docs/high-availability-solutions/load-balancing/per-connection-classifier.md) `733f7e514666`
 - [Multi-chassis Link Aggregation Group](docs/high-availability-solutions/multi-chassis-link-aggregation-group.md) `f70db174fccb`
-- [Bonding Examples](docs/high-availability-solutions/user-guides/bonding-examples.md) `bb4cdf98c2f6`
-- [VRRP Configuration Examples](docs/high-availability-solutions/user-guides/vrrp-configuration-examples.md) `567ce371eb6a`
-- [VRRP](docs/high-availability-solutions/vrrp.md) `3b4e61b21baa`
+- [Bonding Examples](docs/high-availability-solutions/user-guides/bonding-examples.md) `5faeee2dfd28`
+- [VRRP Configuration Examples](docs/high-availability-solutions/user-guides/vrrp-configuration-examples.md) `114b4285b6d2`
+- [VRRP](docs/high-availability-solutions/vrrp.md) `da444231a3ee`
 - [Internet of Things](docs/internet-of-things.md) `345029d5fceb`
 - [Bluetooth](docs/internet-of-things/bluetooth.md) `d699afba1d02`
 - [MikroTik Beacon Manager](docs/internet-of-things/bluetooth/mikrotik-beacon-manager.md) `d2eb11a878b9`
@@ -1316,7 +1316,7 @@ Pages failed: 0
 - [MQTT and Azure configuration](docs/internet-of-things/bluetooth/user-guides/mqtt-and-azure-configuration.md) `7411b0aa3be5`
 - [MQTT/HTTPS and AWS configuration](docs/internet-of-things/bluetooth/user-guides/mqtt-https-and-aws-configuration.md) `8ccd4c71c94d`
 - [Sending temperature readings from the TG-BT5-OUT tag to ThingsBoard](docs/internet-of-things/bluetooth/user-guides/sending-temperature-readings-from-tg.md) `fde82d83751c`
-- [GPIO](docs/internet-of-things/gpio.md) `17a1f8c38974`
+- [GPIO](docs/internet-of-things/gpio.md) `9e6b28ffe962`
 - [Using the GPIO as pulse input from a meter device](docs/internet-of-things/gpio/using-gpio-as-pulse-input-from-meter.md) `ebcdd683bf3f`
 - [Lora](docs/internet-of-things/lora.md) `4024fd7ea0e8`
 - [General Properties](docs/internet-of-things/lora/general-properties.md) `24df2be70ca5`
@@ -1330,24 +1330,24 @@ Pages failed: 0
 - [Kaa IoT setup](docs/internet-of-things/mqtt/kaa-iot-setup.md) `ce400fcb5fed`
 - [MQTT and ThingsBoard configuration](docs/internet-of-things/mqtt/mqtt-and-thingsboard-configuration.md) `3a672eceb2a9`
 - [Wiliot](docs/internet-of-things/wiliot.md) `5352c1b01bbe`
-- [Introduction](docs/introduction.md) `42e56c0faaa8`
+- [Introduction](docs/introduction.md) `5d393a4c251a`
 - [Management Tools](docs/management-tools.md) `b5508836446b`
 - [Branding](docs/management-tools/branding.md) `220dac68d633`
-- [CMR](docs/management-tools/cmr.md) `6617803772ba`
-- [CMR-Client](docs/management-tools/cmr/client.md) `3ae6d4044112`
-- [Console](docs/management-tools/console.md) `18e3be2a2073`
-- [Dude](docs/management-tools/dude.md) `4b42a1e53db5`
-- [FlashFig](docs/management-tools/flashfig.md) `9afa63887954`
-- [MAC server](docs/management-tools/mac-server.md) `d2d84ca5b3ab`
+- [CMR](docs/management-tools/cmr.md) `55de545ce5d7`
+- [CMR-Client](docs/management-tools/cmr/client.md) `75beeaba8628`
+- [Console](docs/management-tools/console.md) `52210d90c965`
+- [Dude](docs/management-tools/dude.md) `a016c3c4957e`
+- [FlashFig](docs/management-tools/flashfig.md) `d4a2ced6c448`
+- [MAC server](docs/management-tools/mac-server.md) `3b8f1a582c0e`
 - [MikroTik mobile app](docs/management-tools/mikrotik-mobile-app.md) `8b1b15eca82a`
-- [Quick Set](docs/management-tools/quick-set.md) `368f6e5304a6`
-- [RoMON](docs/management-tools/romon.md) `8eab6f0e2235`
-- [Serial Console](docs/management-tools/serial-console.md) `c46a4075068a`
-- [SSH](docs/management-tools/ssh.md) `1920f1c04d0f`
-- [TR-069](docs/management-tools/tr-069.md) `1f8d60ed7edd`
-- [WebFig](docs/management-tools/webfig.md) `9a9f9c7728c5`
+- [Quick Set](docs/management-tools/quick-set.md) `eaeee91774c1`
+- [RoMON](docs/management-tools/romon.md) `67531f62f536`
+- [Serial Console](docs/management-tools/serial-console.md) `3d766fb45c88`
+- [SSH](docs/management-tools/ssh.md) `31bbce498194`
+- [TR-069](docs/management-tools/tr-069.md) `aab958ab2b43`
+- [WebFig](docs/management-tools/webfig.md) `7ed5fa8c220f`
 - [WinBox v3 (Legacy)](docs/management-tools/winbox-legacy.md) `e14eb8b27dd1`
-- [WinBox](docs/management-tools/winbox.md) `f9d4526735a0`
+- [WinBox](docs/management-tools/winbox.md) `705d3ca7d07e`
 - [Mobile Networking](docs/mobile-networking.md) `57faec629ff5`
 - [BG77 modem AT commands](docs/mobile-networking/bg77-modem-at-commands.md) `9a1290367d49`
 - [WWAN and GNSS priority automatization](docs/mobile-networking/bg77-modem-at-commands/wwan-and-gnss-priority-automatization.md) `5dbf2cee94a0`
@@ -1355,69 +1355,69 @@ Pages failed: 0
 - [GPS](docs/mobile-networking/gps.md) `900a51942f5a`
 - [GPS-tracking using HTTP POST](docs/mobile-networking/gps/gps-tracking-using-http-post.md) `465ccd56b5a6`
 - [GPS-tracking using MQTT and ThingsBoard](docs/mobile-networking/gps/gps-tracking-using-mqtt-and-thingsboard.md) `0b73ad750e45`
-- [LTE/5G](docs/mobile-networking/lte-5g.md) `bb1a262c90d6`
-- [MikroTik Connectivity](docs/mobile-networking/mikrotik-connectivity.md) `4772ef2dd43c`
+- [LTE/5G](docs/mobile-networking/lte-5g.md) `e6047be84a07`
+- [MikroTik Connectivity](docs/mobile-networking/mikrotik-connectivity.md) `0633c1219ec7`
 - [PPP](docs/mobile-networking/ppp.md) `a6b8a3a1f7b9`
 - [SMS](docs/mobile-networking/sms.md) `89ba0073e173`
 - [Network Services](docs/network-management.md) `1ec129b3ecc8`
-- [Cloud](docs/network-management/cloud.md) `2bc9f6470d75`
-- [Back To Home](docs/network-management/cloud/back-to-home.md) `46780cfe3708`
-- [Cloud backup](docs/network-management/cloud/cloud-backup.md) `3c437b2ca22b`
-- [Communication with MikroTik Cloud Services](docs/network-management/cloud/communication-mikrotik-cloud-servers.md) `308563d86640`
-- [File Share](docs/network-management/cloud/file-share.md) `85800eebd9f1`
-- [DHCP](docs/network-management/dhcp.md) `be0cc5da9940`
-- [DHCP Client](docs/network-management/dhcp/client.md) `7afe334746f5`
-- [DHCPv6 Client](docs/network-management/dhcp/dhcpv6-client.md) `657ac123be0f`
-- [DHCPv6 Server](docs/network-management/dhcp/dhcpv6-server.md) `03a41c8695a0`
-- [DHCP Relay](docs/network-management/dhcp/relay.md) `37f71db53f72`
-- [DHCP Server](docs/network-management/dhcp/server.md) `cf1066d76d9e`
-- [DNS](docs/network-management/dns.md) `68e6af0386e7`
-- [OpenFlow](docs/network-management/openflow.md) `1c9101182783`
-- [Proxy](docs/network-management/proxy.md) `9a6f70829eef`
-- [Reverse Proxy](docs/network-management/proxy/reverse-proxy.md) `f635359bb90f`
-- [Web Proxy](docs/network-management/proxy/web-proxy.md) `05ea31f73eb0`
-- [SOCKS](docs/network-management/socks.md) `5088b70b47d3`
+- [Cloud](docs/network-management/cloud.md) `9ba410d45c0f`
+- [Back To Home](docs/network-management/cloud/back-to-home.md) `054e6ff4179e`
+- [Cloud backup](docs/network-management/cloud/cloud-backup.md) `1bbe8aad8a20`
+- [Communication with MikroTik Cloud Services](docs/network-management/cloud/communication-mikrotik-cloud-servers.md) `44df17eb51be`
+- [File Share](docs/network-management/cloud/file-share.md) `3ab0b2defc32`
+- [DHCP](docs/network-management/dhcp.md) `7401452946ef`
+- [DHCP Client](docs/network-management/dhcp/client.md) `194799feee1f`
+- [DHCPv6 Client](docs/network-management/dhcp/dhcpv6-client.md) `996a8d656685`
+- [DHCPv6 Server](docs/network-management/dhcp/dhcpv6-server.md) `fc4ba583288e`
+- [DHCP Relay](docs/network-management/dhcp/relay.md) `f53a3daf66f4`
+- [DHCP Server](docs/network-management/dhcp/server.md) `22c3cbce9dc3`
+- [DNS](docs/network-management/dns.md) `f283437a2ed6`
+- [OpenFlow](docs/network-management/openflow.md) `d0d344bc7ebc`
+- [Proxy](docs/network-management/proxy.md) `3ddd36aa08e6`
+- [Reverse Proxy](docs/network-management/proxy/reverse-proxy.md) `6eea824644bb`
+- [Web Proxy](docs/network-management/proxy/web-proxy.md) `667cefa9b3cf`
+- [SOCKS](docs/network-management/socks.md) `9bb775b79f22`
 - [Socksify](docs/network-management/socks/socksify.md) `05ede0211b0a`
-- [Storage](docs/storage.md) `acf9c9ed0ad1`
-- [Btrfs](docs/storage/btrfs.md) `52989554142d`
-- [Btrfs maintenance](docs/storage/btrfs/maintenance.md) `e208405a8325`
-- [Btrfs RAID](docs/storage/btrfs/raid.md) `3f301ea8e5f9`
-- [Btrfs subvolumes and snapshots](docs/storage/btrfs/snapshots.md) `83a4de4bbbc2`
-- [DLNA Media Server](docs/storage/dlna.md) `d3f657dad9fb`
+- [Storage](docs/storage.md) `7625d049beaa`
+- [Btrfs](docs/storage/btrfs.md) `9751a6347817`
+- [Btrfs maintenance](docs/storage/btrfs/maintenance.md) `19381e2ee13a`
+- [Btrfs RAID](docs/storage/btrfs/raid.md) `d52d01895369`
+- [Btrfs subvolumes and snapshots](docs/storage/btrfs/snapshots.md) `16c2958d757a`
+- [DLNA Media Server](docs/storage/dlna.md) `895f3fb11ad0`
 - [Encrypted storage (dm-crypt)](docs/storage/encrypted-storage.md) `f1861aa2058c`
 - [iSCSI](docs/storage/iscsi.md) `8d1f68898dd2`
 - [NFS](docs/storage/nfs.md) `111c662d0f79`
-- [NVMe over TCP](docs/storage/nvme-over-tcp.md) `c6a46dd679fe`
+- [NVMe over TCP](docs/storage/nvme-over-tcp.md) `0a4e1838fa81`
 - [RAID](docs/storage/raid.md) `5877660b13df`
 - [Set a hot spare disk](docs/storage/raid/hot-spare.md) `3dc239cd93b9`
 - [Moving your RAID array to a different device](docs/storage/raid/moving-array.md) `0dacbe7a8447`
-- [Ramdisk](docs/storage/ramdisk.md) `5acef2166bb5`
+- [Ramdisk](docs/storage/ramdisk.md) `ecad8d123ad4`
 - [Rsync](docs/storage/rsync.md) `6eb63b63a0d0`
 - [Self-encrypting drives (SED)](docs/storage/self-encrypting-drives.md) `87af90024211`
-- [SMB](docs/storage/smb.md) `5973ef630afe`
+- [SMB](docs/storage/smb.md) `ff8b21d670ab`
 - [SSHFS](docs/storage/sshfs.md) `7a3c9717a21c`
-- [Tmpfs](docs/storage/tmpfs.md) `9bf0010a7fb9`
+- [Tmpfs](docs/storage/tmpfs.md) `82086a172b44`
 - [System Information and Utilities](docs/system-information-and-utilities.md) `caef2ea86a02`
-- [Clock](docs/system-information-and-utilities/clock.md) `22039c2ecacd`
-- [Device mode](docs/system-information-and-utilities/device-mode.md) `aa925f309c58`
-- [Email](docs/system-information-and-utilities/e-mail.md) `972cec5ff49a`
-- [Fetch](docs/system-information-and-utilities/fetch.md) `e89233b353ab`
-- [Files](docs/system-information-and-utilities/files.md) `7099fe2d1c68`
-- [Identity](docs/system-information-and-utilities/identity.md) `8406769474c7`
-- [IP Packing](docs/system-information-and-utilities/ip-packing.md) `79d0bcf364cb`
-- [Neighbor Discovery](docs/system-information-and-utilities/neighbor-discovery.md) `e185ac8aac1b`
-- [Note](docs/system-information-and-utilities/note.md) `f1122d17ff24`
-- [NTP](docs/system-information-and-utilities/ntp.md) `3e7505149649`
+- [Clock](docs/system-information-and-utilities/clock.md) `42070b7cc22c`
+- [Device mode](docs/system-information-and-utilities/device-mode.md) `2b6513c6aa30`
+- [Email](docs/system-information-and-utilities/e-mail.md) `0d33d9ac6a50`
+- [Fetch](docs/system-information-and-utilities/fetch.md) `51a64c11acbd`
+- [Files](docs/system-information-and-utilities/files.md) `bd7391189167`
+- [Identity](docs/system-information-and-utilities/identity.md) `a167c6bb5045`
+- [IP Packing](docs/system-information-and-utilities/ip-packing.md) `897c78d9fb73`
+- [Neighbor Discovery](docs/system-information-and-utilities/neighbor-discovery.md) `ebea26756920`
+- [Note](docs/system-information-and-utilities/note.md) `e1a729b497f5`
+- [NTP](docs/system-information-and-utilities/ntp.md) `6942a8b9e176`
 - [Partitions](docs/system-information-and-utilities/partitions.md) `befa6fd378db`
-- [Precision Time Protocol](docs/system-information-and-utilities/precision-time-protocol.md) `196e264c3219`
-- [Scheduler](docs/system-information-and-utilities/scheduler.md) `6513db728392`
-- [Services](docs/system-information-and-utilities/services.md) `ce019f5f214e`
-- [TFTP](docs/system-information-and-utilities/tftp.md) `b041c0b21f8f`
+- [Precision Time Protocol](docs/system-information-and-utilities/precision-time-protocol.md) `e19548a9be9a`
+- [Scheduler](docs/system-information-and-utilities/scheduler.md) `e1be3df586c1`
+- [Services](docs/system-information-and-utilities/services.md) `2e602383ad25`
+- [TFTP](docs/system-information-and-utilities/tftp.md) `9540ccf70293`
 - [UPS](docs/system-information-and-utilities/ups.md) `5a0cf860051f`
-- [Wake on LAN](docs/system-information-and-utilities/wake-on-lan.md) `4279f55c9cd3`
+- [Wake on LAN](docs/system-information-and-utilities/wake-on-lan.md) `eb521799a39c`
 - [User Guides](docs/user-guides.md) `6ef0c2245008`
 - [Routing and Networking Protocols](docs/user-guides/routing-and-networking-protocols.md) `2d1e920b63dd`
-- [Moving from ROSv6 to ROSv7](docs/user-guides/routing-and-networking-protocols/moving-from-rosv6-to-rosv7.md) `af20f76c1114`
+- [Moving from ROSv6 to ROSv7](docs/user-guides/routing-and-networking-protocols/moving-from-rosv6-to-rosv7.md) `2f222e93e162`
 - [MPLS](docs/user-guides/routing-and-networking-protocols/mpls.md) `c5cd03d99a97`
 - [EXP bit and MPLS Queuing](docs/user-guides/routing-and-networking-protocols/mpls/exp-bit-and-mpls-queuing.md) `967a733c250c`
 - [LDP](docs/user-guides/routing-and-networking-protocols/mpls/ldp.md) `295abc5bab9f`
@@ -1428,73 +1428,73 @@ Pages failed: 0
 - [Group Management Protocol](docs/user-guides/routing-and-networking-protocols/multicast/group-management-protocol.md) `9ceca20dc562`
 - [IGMP Proxy](docs/user-guides/routing-and-networking-protocols/multicast/igmp-proxy.md) `ab5099d4ac78`
 - [PIM-SM](docs/user-guides/routing-and-networking-protocols/multicast/pim-sm.md) `e49ffc552e9e`
-- [Policy Routing](docs/user-guides/routing-and-networking-protocols/policy-routing.md) `df9ec28c1e98`
+- [Policy Routing](docs/user-guides/routing-and-networking-protocols/policy-routing.md) `269573d43d04`
 - [Route Distinguisher and Route Target](docs/user-guides/routing-and-networking-protocols/route-distinguisher-and-route-target.md) `dfd6c662f0c6`
 - [Route Selection and Filtering](docs/user-guides/routing-and-networking-protocols/route-selection-and-filtering.md) `1d2449e30e3f`
 - [Routing Decision](docs/user-guides/routing-and-networking-protocols/routing-decision.md) `9a5a17e8fd11`
 - [Routing Protocol Multi-core Support](docs/user-guides/routing-and-networking-protocols/routing-protocol-multi-core-support.md) `569856e98d6d`
 - [Unicast routing protocols](docs/user-guides/routing-and-networking-protocols/unicast.md) `3797cce0f171`
-- [BFD](docs/user-guides/routing-and-networking-protocols/unicast/bfd.md) `bb0e3bb89b2a`
+- [BFD](docs/user-guides/routing-and-networking-protocols/unicast/bfd.md) `8c5a20070d19`
 - [BGP](docs/user-guides/routing-and-networking-protocols/unicast/bgp.md) `ed7536e2f509`
-- [FAQ](docs/user-guides/routing-and-networking-protocols/unicast/bgp/faq.md) `6f391a61ff4d`
-- [Nexthop Selection](docs/user-guides/routing-and-networking-protocols/unicast/bgp/nexthop-selection.md) `6c9215f28770`
-- [Peering Sessions](docs/user-guides/routing-and-networking-protocols/unicast/bgp/peering-sessions.md) `ecc68a3e1d80`
-- [Route Leak Prevention](docs/user-guides/routing-and-networking-protocols/unicast/bgp/route-leak-prevention.md) `06c810956201`
-- [Understanding BGP](docs/user-guides/routing-and-networking-protocols/unicast/bgp/understanding-bgp.md) `a582d7ee7746`
-- [EVPN](docs/user-guides/routing-and-networking-protocols/unicast/evpn.md) `db5edeef35e3`
+- [FAQ](docs/user-guides/routing-and-networking-protocols/unicast/bgp/faq.md) `a3ac6f4177eb`
+- [Nexthop Selection](docs/user-guides/routing-and-networking-protocols/unicast/bgp/nexthop-selection.md) `5d8b277a52ec`
+- [Peering Sessions](docs/user-guides/routing-and-networking-protocols/unicast/bgp/peering-sessions.md) `c35eecbf59a1`
+- [Route Leak Prevention](docs/user-guides/routing-and-networking-protocols/unicast/bgp/route-leak-prevention.md) `d23f3d2cb792`
+- [Understanding BGP](docs/user-guides/routing-and-networking-protocols/unicast/bgp/understanding-bgp.md) `dd053de32cfb`
+- [EVPN](docs/user-guides/routing-and-networking-protocols/unicast/evpn.md) `8c9714fc6a46`
 - [IS-IS](docs/user-guides/routing-and-networking-protocols/unicast/is-is.md) `62c2c7e3c4df`
-- [OSPF](docs/user-guides/routing-and-networking-protocols/unicast/ospf.md) `8a12aab7e0d9`
-- [Areas and Virtual Links](docs/user-guides/routing-and-networking-protocols/unicast/ospf/areas-and-virtual-links.md) `5406214a5801`
-- [Troubleshooting](docs/user-guides/routing-and-networking-protocols/unicast/ospf/faq.md) `fc46216b4f23`
-- [Neighbor Relationship](docs/user-guides/routing-and-networking-protocols/unicast/ospf/neighbour-relationship.md) `9ce2cadcf69c`
-- [Routing Table Calculation](docs/user-guides/routing-and-networking-protocols/unicast/ospf/routing-calculation.md) `f96259b7fa62`
-- [Understanding OSPF](docs/user-guides/routing-and-networking-protocols/unicast/ospf/understanding-ospf.md) `a9218fe0c642`
-- [RIP](docs/user-guides/routing-and-networking-protocols/unicast/rip.md) `ee15956af6a2`
+- [OSPF](docs/user-guides/routing-and-networking-protocols/unicast/ospf.md) `14ba35c9b693`
+- [Areas and Virtual Links](docs/user-guides/routing-and-networking-protocols/unicast/ospf/areas-and-virtual-links.md) `c3b364fefd6d`
+- [Troubleshooting](docs/user-guides/routing-and-networking-protocols/unicast/ospf/faq.md) `89ec3ddc3893`
+- [Neighbor Relationship](docs/user-guides/routing-and-networking-protocols/unicast/ospf/neighbour-relationship.md) `e5580df7765e`
+- [Routing Table Calculation](docs/user-guides/routing-and-networking-protocols/unicast/ospf/routing-calculation.md) `26c2d1b57675`
+- [Understanding OSPF](docs/user-guides/routing-and-networking-protocols/unicast/ospf/understanding-ospf.md) `f5abd5fc8698`
+- [RIP](docs/user-guides/routing-and-networking-protocols/unicast/rip.md) `ebdf4ba5195d`
 - [RPKI](docs/user-guides/routing-and-networking-protocols/unicast/rpki.md) `8985d50209a9`
-- [VRF](docs/user-guides/routing-and-networking-protocols/vrf.md) `f73f51782db6`
-- [Virtual Private Networks](docs/virtual-private-networks.md) `9be5673d87e8`
-- [6to4](docs/virtual-private-networks/6to4.md) `910f30192248`
-- [EoIP](docs/virtual-private-networks/eoip.md) `b857959f3e6d`
-- [GRE](docs/virtual-private-networks/gre.md) `c4603c5028e2`
-- [IPIP](docs/virtual-private-networks/ipip.md) `41297150b5c6`
-- [IPsec](docs/virtual-private-networks/ipsec.md) `74db890f8e59`
-- [Firewall and routing for IPsec](docs/virtual-private-networks/ipsec/firewall-and-routing.md) `9df2c40d2cd6`
+- [VRF](docs/user-guides/routing-and-networking-protocols/vrf.md) `852ac660b470`
+- [Virtual Private Networks](docs/virtual-private-networks.md) `aece81241469`
+- [6to4](docs/virtual-private-networks/6to4.md) `79f84ed583f6`
+- [EoIP](docs/virtual-private-networks/eoip.md) `54a1c6a9b0a2`
+- [GRE](docs/virtual-private-networks/gre.md) `445e1de06774`
+- [IPIP](docs/virtual-private-networks/ipip.md) `f13addbb0f28`
+- [IPsec](docs/virtual-private-networks/ipsec.md) `c9228231d4ea`
+- [Firewall and routing for IPsec](docs/virtual-private-networks/ipsec/firewall-and-routing.md) `fce0b81b9a05`
 - [IKEv2 EAP between NordVPN and RouterOS](docs/virtual-private-networks/ipsec/ikev2-eap-between-nordvpn-and-routeros.md) `9fd7c06ab7bf`
 - [QKD Integration in RouterOS IPsec (PPK)](docs/virtual-private-networks/ipsec/qkd-integration-in-routeros-ipsec-ppk.md) `8c24ee335038`
-- [Road warrior with certificates](docs/virtual-private-networks/ipsec/road-warrior-ikev2-certificates.md) `c82bc00806ea`
-- [Road warrior with EAP and User Manager](docs/virtual-private-networks/ipsec/road-warrior-ikev2-eap.md) `850434c846cf`
-- [Route-based IPsec with XFRM](docs/virtual-private-networks/ipsec/route-based-ipsec-xfrm.md) `375fd28422a0`
-- [Site-to-site tunnel](docs/virtual-private-networks/ipsec/site-to-site.md) `6a88598329b3`
-- [Troubleshooting](docs/virtual-private-networks/ipsec/troubleshooting.md) `2be0ee1ca3ff`
-- [L2TP](docs/virtual-private-networks/l2tp.md) `ed6683e9809d`
+- [Road warrior with certificates](docs/virtual-private-networks/ipsec/road-warrior-ikev2-certificates.md) `6043f35963d7`
+- [Road warrior with EAP and User Manager](docs/virtual-private-networks/ipsec/road-warrior-ikev2-eap.md) `93e7a8a85a31`
+- [Route-based IPsec with XFRM](docs/virtual-private-networks/ipsec/route-based-ipsec-xfrm.md) `f535429501d5`
+- [Site-to-site tunnel](docs/virtual-private-networks/ipsec/site-to-site.md) `45694522c18c`
+- [Troubleshooting](docs/virtual-private-networks/ipsec/troubleshooting.md) `57603f6c25c9`
+- [L2TP](docs/virtual-private-networks/l2tp.md) `eddf11e3df5b`
 - [LAC and LNS setup with Cisco as LAC](docs/virtual-private-networks/l2tp/lac-and-lns-setup-with-cisco-as-lac.md) `ed49da94e4a9`
-- [OpenVPN](docs/virtual-private-networks/openvpn.md) `585383d33a55`
-- [PPPoE](docs/virtual-private-networks/pppoe.md) `dcf595f891f6`
-- [IPv6 PD over PPP](docs/virtual-private-networks/pppoe/ipv6-pd-over-ppp.md) `a0c0aa43f9c3`
-- [MLPPP over single and multiple links](docs/virtual-private-networks/pppoe/mlppp-over-single-and-multiple-links.md) `55f68bfebd8e`
-- [PPTP](docs/virtual-private-networks/pptp.md) `3582192f410d`
-- [SSTP](docs/virtual-private-networks/sstp.md) `93a5de6889eb`
-- [WireGuard](docs/virtual-private-networks/wireguard.md) `dae1f955b845`
-- [Self-hosted ZeroTier controller on a hAP axÂ³](docs/virtual-private-networks/zerotier-controller.md) `91cb27168689`
-- [ZeroTier](docs/virtual-private-networks/zerotier.md) `69ca2961000e`
+- [OpenVPN](docs/virtual-private-networks/openvpn.md) `6ce409343545`
+- [PPPoE](docs/virtual-private-networks/pppoe.md) `179ba6cd92f0`
+- [IPv6 PD over PPP](docs/virtual-private-networks/pppoe/ipv6-pd-over-ppp.md) `40ba9b408e8a`
+- [MLPPP over single and multiple links](docs/virtual-private-networks/pppoe/mlppp-over-single-and-multiple-links.md) `1a2ef3cd03e1`
+- [PPTP](docs/virtual-private-networks/pptp.md) `dec9f29db44d`
+- [SSTP](docs/virtual-private-networks/sstp.md) `a367734c9caa`
+- [WireGuard](docs/virtual-private-networks/wireguard.md) `1f92ea291b64`
+- [Self-hosted ZeroTier controller on a hAP axÂ³](docs/virtual-private-networks/zerotier-controller.md) `3cfbf2e0686d`
+- [ZeroTier](docs/virtual-private-networks/zerotier.md) `f72ff2647d92`
 - [Wired Connections](docs/wired-connections.md) `5e4863bfb3b0`
-- [Ethernet](docs/wired-connections/ethernet.md) `76e955bc0597`
+- [Ethernet](docs/wired-connections/ethernet.md) `1e900e694746`
 - [MikroTik wired interface compatibility](docs/wired-connections/mikrotik-wired-interface-compatibility.md) `159b25cd461a`
 - [PWR Line](docs/wired-connections/pwr-line.md) `58ee0fea0f6a`
-- [Wireless](docs/wireless.md) `380efd0d48fe`
+- [Wireless](docs/wireless.md) `f54b2a75cc9d`
 - [802.11 a/b/g/n](docs/wireless/abgn.md) `e9f66d51ea82`
 - [CAPsMAN for the wireless package](docs/wireless/abgn/capsman.md) `a1767e090050`
-- [How CAPsMAN works (wireless package)](docs/wireless/abgn/capsman/ap-controller-capsman.md) `ce744c781677`
-- [Wi-Fi for an office with CAPsMAN (wireless package)](docs/wireless/abgn/capsman/capsman-with-vlans.md) `c5637b9d387d`
-- [HWMPplus mesh](docs/wireless/abgn/hwmpplus-mesh.md) `4e430b1ad960`
+- [How CAPsMAN works (wireless package)](docs/wireless/abgn/capsman/ap-controller-capsman.md) `38e881edc995`
+- [Wi-Fi for an office with CAPsMAN (wireless package)](docs/wireless/abgn/capsman/capsman-with-vlans.md) `e8d65f25ec72`
+- [HWMPplus mesh](docs/wireless/abgn/hwmpplus-mesh.md) `04fe29f2389a`
 - [Interworking Profiles](docs/wireless/abgn/interworking-profiles.md) `851189bccf63`
 - [Nv2](docs/wireless/abgn/nv2.md) `6dfdf788d737`
 - [Spectral scan](docs/wireless/abgn/spectral-scan.md) `9827aec927e6`
 - [VLANs on Wireless](docs/wireless/abgn/vlans-on-wireless.md) `2e046be545c5`
-- [Wireless Interface](docs/wireless/abgn/wireless-interface.md) `dd48f247bc2e`
+- [Wireless Interface](docs/wireless/abgn/wireless-interface.md) `ac891c037009`
 - [Wireless Troubleshooting](docs/wireless/abgn/wireless-troubleshooting.md) `8ff4b7750c81`
 - [Case studies](docs/wireless/user-guides.md) `1d0504001873`
-- [Enterprise wireless security with User Manager v5](docs/wireless/user-guides/enterprise-wireless-security-user.md) `ba03815ac5db`
+- [Enterprise wireless security with User Manager v5](docs/wireless/user-guides/enterprise-wireless-security-user.md) `a02c15ac7e8b`
 - [Wireless Station Modes](docs/wireless/user-guides/wireless-station-modes.md) `bb21b77476d2`
 - [W60G](docs/wireless/w60g.md) `d25db07f3d8f`
 - [Distance guide](docs/wireless/w60g/distance-guide.md) `4d75e2d4b661`
@@ -1504,47 +1504,50 @@ Pages failed: 0
 - [PtP CLI example](docs/wireless/w60g/ptp-cli-example.md) `6d4129b1d34f`
 - [PtP GUI example](docs/wireless/w60g/ptp-gui-example.md) `50f986be775a`
 - [Wi-Fi 5 (802.11ac)](docs/wireless/wifi-ac.md) `638f2bdf1206`
-- [Wi-Fi](docs/wireless/wifi.md) `89c1dc8223e1`
-- [WiFi CAPsMAN](docs/wireless/wifi/capsman.md) `35f282b6970d`
-- [Wi-Fi for an office with CAPsMAN](docs/wireless/wifi/capsman/office-network.md) `dadb47fe4f57`
-- [Configuring EasyMesh](docs/wireless/wifi/configuring-easymesh.md) `767369a9fa58`
-- [Enterprise Wi-Fi and MAC authentication with User Manager](docs/wireless/wifi/configuring-enterprise-and-mac-authentication.md) `da4d958a13bc`
+- [Wi-Fi](docs/wireless/wifi.md) `7b80feaf0ffa`
+- [WiFi CAPsMAN](docs/wireless/wifi/capsman.md) `2a8f880faf8c`
+- [Wi-Fi for an office with CAPsMAN](docs/wireless/wifi/capsman/office-network.md) `fe9b132ff778`
+- [Configuring EasyMesh](docs/wireless/wifi/configuring-easymesh.md) `505058fc587b`
+- [Enterprise Wi-Fi and MAC authentication with User Manager](docs/wireless/wifi/configuring-enterprise-and-mac-authentication.md) `789d4bfa00e5`
 - [Configuring MeshPoint](docs/wireless/wifi/configuring-meshpoint.md) `ad5c094bb37b`
-- [Configuring outdoor CPE to AP links](docs/wireless/wifi/configuring-outdoor-cpe-to-ap-links.md) `1835f1d488a8`
-- [Per-device passphrases and VLANs on one SSID](docs/wireless/wifi/configuring-ppsk.md) `987c06f26a11`
-- [Configuring a wireless repeater](docs/wireless/wifi/configuring-repeater.md) `5e4c7dee3cb5`
-- [Configuring standalone access point](docs/wireless/wifi/configuring-standalone-access-point.md) `d6ea0bfa3246`
-- [Steering clients between access points](docs/wireless/wifi/configuring-steering.md) `148c46806a39`
-- [First steps with the hAP beÂ³ Media](docs/wireless/wifi/first-steps-hap-be3-media.md) `2e4ecb22c5b6`
+- [Configuring outdoor CPE to AP links](docs/wireless/wifi/configuring-outdoor-cpe-to-ap-links.md) `21a85ef85731`
+- [Per-device passphrases and VLANs on one SSID](docs/wireless/wifi/configuring-ppsk.md) `8e1acafaaf8d`
+- [Configuring a wireless repeater](docs/wireless/wifi/configuring-repeater.md) `307aa0bebcfb`
+- [Configuring standalone access point](docs/wireless/wifi/configuring-standalone-access-point.md) `5f17c3d5a307`
+- [Steering clients between access points](docs/wireless/wifi/configuring-steering.md) `2b18c5946947`
+- [First steps with the hAP beÂ³ Media](docs/wireless/wifi/first-steps-hap-be3-media.md) `645ea7332330`
 - [Interworking for WiFi6](docs/wireless/wifi/interworking-for-wifi6.md) `91b5e01a4356`
-- [Multi-Link Operation (MLO)](docs/wireless/wifi/multi-link-operation.md) `883cc9edf2b8`
-- [Hardware Guides](hardware.md) `864892387386`
+- [Multi-Link Operation (MLO)](docs/wireless/wifi/multi-link-operation.md) `fe24fa5026d5`
+- [Hardware Guides](hardware.md) `1db39c2dff3f`
+- [60 GHz products](hardware/60-ghz-products.md) `c6920103063b`
+- [Accessories](hardware/accessories.md) `df99e7cafda9`
+- [Antennas](hardware/antennas.md) `d2a863864c54`
 - [APA-1](hardware/apa-1.md) `0f832ea870f6`
 - [ATLGM&EG18-EA](hardware/atlgm-and-eg18-ea.md) `f350ef6534a2`
 - [ATLGM&RG520F-EU](hardware/atlgm-and-rg520f-eu.md) `2c0381f3a089`
 - [Audience LTE6 kit](hardware/audience-lte6-kit.md) `8b15caeea82b`
-- [Audience](hardware/audience.md) `a35b1ee2b105`
+- [Audience](hardware/audience.md) `d082841267c5`
 - [BaseBox-series](hardware/basebox-series.md) `b518a20d1396`
-- [cAP ac](hardware/cap-ac.md) `78890113f54e`
-- [cAP ax](hardware/cap-ax.md) `952ab2052c9c`
-- [cAP lite](hardware/cap-lite.md) `9c610c5db0fe`
+- [cAP ac](hardware/cap-ac.md) `209810519cd6`
+- [cAP ax](hardware/cap-ax.md) `90f2391fb952`
+- [cAP lite](hardware/cap-lite.md) `5759b300bfcb`
 - [cAP LTE12 ax](hardware/cap-lte12-ax.md) `2a2be3719744`
-- [cAP XL ac](hardware/cap-xl-ac.md) `cf5318a0dea5`
-- [cAP](hardware/cap.md) `d888159277e4`
-- [CCR1009-7G-1C-1S+PC](hardware/ccr1009-7g-1c-1s-plus-pc.md) `c9dfe842e1c7`
-- [CCR1009-7G-1C-1S+](hardware/ccr1009-7g-1c-1s-plus.md) `1f0b07a1e9e3`
-- [CCR1009-7G-1C-PC](hardware/ccr1009-7g-1c-pc.md) `d8daca86c8c0`
-- [CCR1016-12G](hardware/ccr1016-12g.md) `06e162d8fa64`
-- [CCR1016-12S-1S+](hardware/ccr1016-12s-1s-plus.md) `f637593737cf`
-- [CCR1036-12G-4S-series](hardware/ccr1036-12g-4s-series.md) `7dff0842cc17`
-- [CCR1036-8G-2S+-series](hardware/ccr1036-8g-2s-plus-series.md) `5eda7a88cc0a`
-- [CCR1072-1G-8S+](hardware/ccr1072-1g-8s-plus.md) `3448109c3523`
-- [CCR2004-16G-2S+PC](hardware/ccr2004-16g-2s-plus-pc.md) `af58569a9d98`
-- [CCR2004-16G-2S+](hardware/ccr2004-16g-2s-plus.md) `0aa51eb4c99c`
-- [CCR2004-1G-12S+2XS](hardware/ccr2004-1g-12s-plus-2xs.md) `deff3580d232`
+- [cAP XL ac](hardware/cap-xl-ac.md) `c85b2456bb8a`
+- [cAP](hardware/cap.md) `f7d02b3458a2`
+- [CCR1009-7G-1C-1S+PC](hardware/ccr1009-7g-1c-1s-plus-pc.md) `abaae684b2b5`
+- [CCR1009-7G-1C-1S+](hardware/ccr1009-7g-1c-1s-plus.md) `f86797adadec`
+- [CCR1009-7G-1C-PC](hardware/ccr1009-7g-1c-pc.md) `9faf01a09abe`
+- [CCR1016-12G](hardware/ccr1016-12g.md) `f54b00c70671`
+- [CCR1016-12S-1S+](hardware/ccr1016-12s-1s-plus.md) `a9696f775a0d`
+- [CCR1036-12G-4S-series](hardware/ccr1036-12g-4s-series.md) `eb79cbaa4523`
+- [CCR1036-8G-2S+-series](hardware/ccr1036-8g-2s-plus-series.md) `063953ccd319`
+- [CCR1072-1G-8S+](hardware/ccr1072-1g-8s-plus.md) `12ab82fefaf9`
+- [CCR2004-16G-2S+PC](hardware/ccr2004-16g-2s-plus-pc.md) `4c6557b9c5f1`
+- [CCR2004-16G-2S+](hardware/ccr2004-16g-2s-plus.md) `85969061daf7`
+- [CCR2004-1G-12S+2XS](hardware/ccr2004-1g-12s-plus-2xs.md) `1bc00c014900`
 - [CCR2004-1G-2XS-PCIe](hardware/ccr2004-1g-2xs-pcie.md) `cc3609afefb5`
-- [CCR2116-12G-4S+](hardware/ccr2116-12g-4s-plus.md) `291aeb570c87`
-- [CCR2216-1G-12XS-2XQ](hardware/ccr2216-1g-12xs-2xq.md) `000653d2509e`
+- [CCR2116-12G-4S+](hardware/ccr2116-12g-4s-plus.md) `e553fa3cd7dc`
+- [CCR2216-1G-12XS-2XQ](hardware/ccr2216-1g-12xs-2xq.md) `869112291953`
 - [Chateau 5G ax](hardware/chateau-5g-ax.md) `7ee18ec47c4a`
 - [Chateau 5G R16](hardware/chateau-5g-r16.md) `477fe996bef8`
 - [Chateau 5G R17 ax](hardware/chateau-5g-r17-ax.md) `e5000784c4b0`
@@ -1556,7 +1559,7 @@ Pages failed: 0
 - [Chateau LTE6](hardware/chateau-lte6.md) `1dde9992d8af`
 - [Chateau LTE7 ax](hardware/chateau-lte7-ax.md) `4ec5966c5ec0`
 - [Chateau LTE7](hardware/chateau-lte7.md) `4ee1f69e483d`
-- [Chateau PRO ax](hardware/chateau-pro-ax.md) `f58047032304`
+- [Chateau PRO ax](hardware/chateau-pro-ax.md) `316c9f9aab18`
 - [CME22-2n-BG77](hardware/cme22-2n-bg77.md) `8ba1526a2bfe`
 - [CRS-series](hardware/crs-series.md) `5b74c75e80a3`
 - [CRS106-1C-5S](hardware/crs106-1c-5s.md) `fe067cb55d46`
@@ -1567,7 +1570,7 @@ Pages failed: 0
 - [CRS305-1G-4S+IN](hardware/crs305-1g-4s-plus-in.md) `ccb96c0b01fe`
 - [CRS309-1G-8S+IN](hardware/crs309-1g-8s-plus-in.md) `9878c53480d4`
 - [CRS310-1G-5S-4S+IN](hardware/crs310-1g-5s-4s-plus-in.md) `bf0ab5010953`
-- [CRS310-8G+2S+IN](hardware/crs310-8g-plus-2s-plus-in.md) `9e566f2069cc`
+- [CRS310-8G+2S+IN](hardware/crs310-8g-plus-2s-plus-in.md) `56bbacfe0e96`
 - [CRS312-4C+8XG-RM](hardware/crs312-4c-plus-8xg-rm.md) `3c1110a17416`
 - [CRS317-1G-16S+RM](hardware/crs317-1g-16s-plus-rm.md) `2ff111a6517e`
 - [CRS320-8P-8B-4S+RM](hardware/crs320-8p-8b-4s-plus-rm.md) `ebc12791290c`
@@ -1594,10 +1597,12 @@ Pages failed: 0
 - [CSS610-8P-2S+IN](hardware/css610-8p-2s-plus-in.md) `3d4697c13f9f`
 - [Cube 60G ac](hardware/cube-60g-ac.md) `5e9cd53c8bb7`
 - [Cube Lite60](hardware/cube-lite60.md) `ac2c1e49bf40`
+- [Data over Powerlines](hardware/data-over-powerlines.md) `6e064074a8bf`
 - [Disc Lite5 ac](hardware/disc-lite5-ac.md) `8f6ab9a3475d`
 - [Disc Lite5](hardware/disc-lite5.md) `74b467e236de`
 - [DynaDish 5](hardware/dynadish-5.md) `9e83db1c964e`
 - [DynaDish 6](hardware/dynadish-6.md) `ed9e0ee71b40`
+- [Ethernet routers](hardware/ethernet-routers.md) `aae586e84009`
 - [FiberBox Plus](hardware/fiberbox-plus.md) `d83600b88ea6`
 - [FiberBox](hardware/fiberbox.md) `e5ea26dac2e0`
 - [FTC11XG](hardware/ftc11xg.md) `3504bb232326`
@@ -1611,23 +1616,23 @@ Pages failed: 0
 - [GPeRx4](hardware/gperx4.md) `462f9bb40194`
 - [GPERx6](hardware/gperx6.md) `e393aaa57371`
 - [Groove-series](hardware/groove-series.md) `f99efa178330`
-- [hAP acÂ²](hardware/hap-ac-2.md) `f7ef0a560b2a`
-- [hAP ac lite TC](hardware/hap-ac-lite-tc.md) `749b5be09609`
-- [hAP ac lite](hardware/hap-ac-lite.md) `e2dd975ddb00`
-- [hAP ac](hardware/hap-ac.md) `543e2cdc8f2d`
+- [hAP acÂ²](hardware/hap-ac-2.md) `72c20fd49ce3`
+- [hAP ac lite TC](hardware/hap-ac-lite-tc.md) `465617d38c65`
+- [hAP ac lite](hardware/hap-ac-lite.md) `ebcc4ddf693d`
+- [hAP ac](hardware/hap-ac.md) `e22b542ebd4b`
 - [hAP ac3 LTE6 kit](hardware/hap-ac3-lte6-kit.md) `dbc6d4e3ec0a`
-- [hAP ac3](hardware/hap-ac3.md) `d6165889db51`
-- [hAP axÂ²](hardware/hap-ax-2.md) `b9d3395e147a`
-- [hAP axÂ³](hardware/hap-ax-3.md) `34d7b900da03`
-- [hAP ax lite LTE6](hardware/hap-ax-lite-lte6.md) `8ded8421e3ab`
-- [hAP ax lite](hardware/hap-ax-lite.md) `d6f9bd917ba7`
-- [hAP ax S](hardware/hap-ax-s.md) `72dd8a685f25`
-- [hAP be lite](hardware/hap-be-lite.md) `d7bfbd13d1a4`
-- [hAP beÂ³ Media](hardware/hap-be-media.md) `0e97ed269b76`
-- [hAP lite TC](hardware/hap-lite-tc.md) `757baeff200c`
-- [hAP lite](hardware/hap-lite.md) `7bd6323c7486`
-- [hAP mini](hardware/hap-mini.md) `5744a84a3493`
-- [hAP](hardware/hap.md) `74a92e0d6f4f`
+- [hAP ac3](hardware/hap-ac3.md) `9e6bf5b4d477`
+- [hAP axÂ²](hardware/hap-ax-2.md) `93dea8a4521f`
+- [hAP axÂ³](hardware/hap-ax-3.md) `36160a4cf880`
+- [hAP ax lite LTE6](hardware/hap-ax-lite-lte6.md) `7855a92597c9`
+- [hAP ax lite](hardware/hap-ax-lite.md) `68c69465bdd8`
+- [hAP ax S](hardware/hap-ax-s.md) `38170c7f2cd5`
+- [hAP be lite](hardware/hap-be-lite.md) `c626b7c75496`
+- [hAP beÂ³ Media](hardware/hap-be-media.md) `9eabdf791574`
+- [hAP lite TC](hardware/hap-lite-tc.md) `98f9016e3ac6`
+- [hAP lite](hardware/hap-lite.md) `da895397474c`
+- [hAP mini](hardware/hap-mini.md) `a5b18ccb3f16`
+- [hAP](hardware/hap.md) `e66b72defa09`
 - [hEX lite](hardware/hex-lite.md) `7acb8100d153`
 - [hEX PoE lite](hardware/hex-poe-lite.md) `78f7faf3f0d8`
 - [hEX PoE](hardware/hex-poe.md) `8f6ce2a59968`
@@ -1636,19 +1641,22 @@ Pages failed: 0
 - [hEX S](hardware/hex-s.md) `4f49927fbbe7`
 - [hEX](hardware/hex.md) `161c171524b2`
 - [IAQM-THC2PV-W and IAQM-THC2PV-G](hardware/iaqm-thc2pv-w-and-iaqm-thc2pv-g.md) `5a7dd75ce7da`
-- [Intercell](hardware/intercell.md) `6ead09e8a283`
+- [Indoor wireless](hardware/indoor-wireless.md) `e49f7831ff77`
+- [Intercell](hardware/intercell.md) `830733280f28`
+- [Interfaces](hardware/interfaces.md) `62a2426d41fb`
+- [IoT products](hardware/iot-products.md) `8fd8f7488ede`
 - [KNOT Embedded LTE4 EC25-EU&KNe](hardware/knot-embedded-lte4-ec25-eu-and-kne.md) `6e5cfc980497`
 - [KNOT Embedded LTE4 Global EG25-G&KNe](hardware/knot-embedded-lte4-global-eg25-g-and-kne.md) `7763e85834bf`
-- [KNOT LR8 kit](hardware/knot-lr8-kit.md) `956957d1a749`
-- [KNOT LR8G kit](hardware/knot-lr8g-kit.md) `0e770a0b3906`
-- [KNOT LR9 kit](hardware/knot-lr9-kit.md) `f21143b5f3b9`
-- [KNOT LR9G kit](hardware/knot-lr9g-kit.md) `6a1385e0febe`
-- [KNOT](hardware/knot.md) `705b594e52ae`
-- [L009UiGS-2HaxD-IN](hardware/l009uigs-2haxd-in.md) `8e5685971190`
+- [KNOT LR8 kit](hardware/knot-lr8-kit.md) `52b97437a439`
+- [KNOT LR8G kit](hardware/knot-lr8g-kit.md) `dd2d0aad530b`
+- [KNOT LR9 kit](hardware/knot-lr9-kit.md) `096e04cae094`
+- [KNOT LR9G kit](hardware/knot-lr9g-kit.md) `f2fbdba909be`
+- [KNOT](hardware/knot.md) `ea3a7d6a39c6`
+- [L009UiGS-2HaxD-IN](hardware/l009uigs-2haxd-in.md) `7842a8971521`
 - [L009UiGS-RM](hardware/l009uigs-rm.md) `71c929ee0bad`
 - [L11UG-5HaxD](hardware/l11ug-5haxd.md) `d485c2bf400f`
-- [L14G-2ax-BT5-HL9&EG800Q (KNOT Gateway HL9)](hardware/l14g-2ax-bt5-hl9-and-eg800q.md) `5df00523e8ef`
-- [L14G-2ax-BT5-LR8&EG800K (KNOT Gateway LR8)](hardware/l14g-2ax-bt5-lr8-and-eg800k.md) `9312e7bee2f0`
+- [L14G-2ax-BT5-HL9&EG800Q (KNOT Gateway HL9)](hardware/l14g-2ax-bt5-hl9-and-eg800q.md) `55a13f201df7`
+- [L14G-2ax-BT5-LR8&EG800K (KNOT Gateway LR8)](hardware/l14g-2ax-bt5-lr8-and-eg800k.md) `4d1769560961`
 - [L23UGSR-5HaxD2HaxD](hardware/l23ugsr-5haxd2haxd.md) `3c5586484de4`
 - [LAMP 5G R16](hardware/lamp-5g-r16.md) `ff72c79d7420`
 - [LDF 2](hardware/ldf-2.md) `9195978f893a`
@@ -1672,16 +1680,17 @@ Pages failed: 0
 - [LtAP LR8 LTE kit](hardware/ltap-lr8-lte-kit.md) `7e878662385c`
 - [LtAP LR8 LTE6 kit](hardware/ltap-lr8-lte6-kit.md) `0cc5154ad917`
 - [LtAP LR8G LTE6 kit](hardware/ltap-lr8g-lte6-kit.md) `5cabf32635c2`
-- [LtAP LTE12 ax](hardware/ltap-lte12-ax.md) `d86116c9f158`
+- [LtAP LTE12 ax](hardware/ltap-lte12-ax.md) `cc8f10d129e9`
 - [LtAP mini kit-series](hardware/ltap-mini-kit-series.md) `a4bc03b17a3d`
 - [LtAP mini](hardware/ltap-mini.md) `cf4c305e60c6`
 - [LtAP](hardware/ltap.md) `0f434e2a887c`
+- [LTE products](hardware/lte-products.md) `178d5aeacb0a`
 - [mANT-series](hardware/mant-series.md) `57c80b203897`
 - [MANTBox 52 15s](hardware/mantbox-52-15s.md) `e07fb3661858`
 - [mANTBox ax 15s](hardware/mantbox-ax-15s.md) `20b754b61e4f`
 - [mANTBox-series](hardware/mantbox-series.md) `6cce72637850`
-- [mAP lite](hardware/map-lite.md) `5039eae0b082`
-- [mAP](hardware/map.md) `9123e82dda7d`
+- [mAP lite](hardware/map-lite.md) `a61e3a16ac05`
+- [mAP](hardware/map.md) `aca7eb588fe4`
 - [Metal 52 ac](hardware/metal-52-ac.md) `41483939a9da`
 - [MQS](hardware/mqs.md) `f8623c27ae3e`
 - [MTP250 series](hardware/mtp250-series.md) `a919121e38eb`
@@ -1710,12 +1719,12 @@ Pages failed: 0
 - [Quick Guide - Audience series](hardware/quick-guide-audience-series.md) `a3f2a1fd6b73`
 - [Quick Guide - cAP ax](hardware/quick-guide-cap-ax.md) `9d8fc057582c`
 - [Quick Guide - cAP XL ac](hardware/quick-guide-cap-xl-ac.md) `f2922fa313b8`
-- [Quick Guide - CCR2004-16G-2S+PC](hardware/quick-guide-ccr2004-16g-2s-plus-pc.md) `7cda835c9fa0`
+- [Quick Guide - CCR2004-16G-2S+PC](hardware/quick-guide-ccr2004-16g-2s-plus-pc.md) `b49d0ccfebc7`
 - [Quick Guide - CCR2004-16G-2S+](hardware/quick-guide-ccr2004-16g-2s-plus.md) `499790dd637d`
 - [Quick Guide - CCR2004-1G-12S+2XS](hardware/quick-guide-ccr2004-1g-12s-plus-2xs.md) `42f7ff349d8f`
 - [Quick Guide - CCR2004-1G-2XS-PCIe](hardware/quick-guide-ccr2004-1g-2xs-pcie.md) `7fc8a7311c60`
 - [Quick Guide - CCR2116-12G-4S+](hardware/quick-guide-ccr2116-12g-4s-plus.md) `3e5dcc13e48e`
-- [Quick Guide - CCR2216-1G-12XS-2XQ](hardware/quick-guide-ccr2216-1g-12xs-2xq.md) `0ee0b31407bc`
+- [Quick Guide - CCR2216-1G-12XS-2XQ](hardware/quick-guide-ccr2216-1g-12xs-2xq.md) `ef561fb2296e`
 - [Quick Guide - Chateau 5G ax](hardware/quick-guide-chateau-5g-ax.md) `2f97b1b6c2d4`
 - [Quick Guide - Chateau 5G R16](hardware/quick-guide-chateau-5g-r16.md) `cf8c81ef56a7`
 - [Quick Guide - Chateau 5G](hardware/quick-guide-chateau-5g.md) `0f40216b7d2a`
@@ -1751,7 +1760,7 @@ Pages failed: 0
 - [Quick Guide - G1 CSS106 series](hardware/quick-guide-g1-css106-series.md) `ded9d7bec2ec`
 - [Quick Guide G1-d](hardware/quick-guide-g1-d.md) `59794dd4858a`
 - [Quick Guide - G1 M series](hardware/quick-guide-g1-m-series.md) `51d9e7fbee34`
-- [Quick Guide G10a](hardware/quick-guide-g10a.md) `c48eb79a9d51`
+- [Quick Guide G10a](hardware/quick-guide-g10a.md) `3fd49757214e`
 - [Quick Guide G10b](hardware/quick-guide-g10b.md) `42ff45a47a8d`
 - [Quick Guide G11](hardware/quick-guide-g11.md) `477e0d16e5ab`
 - [Quick Guide G12-a](hardware/quick-guide-g12-a.md) `ee1b683b57b0`
@@ -1827,6 +1836,7 @@ Pages failed: 0
 - [Quick Guide - wAP ac series](hardware/quick-guide-wap-ac-series.md) `4d7fb56edee6`
 - [Quick Guide - wAP LR2 kit](hardware/quick-guide-wap-lr2-kit.md) `7524448fddee`
 - [Quick Guide - wAP R ac series](hardware/quick-guide-wap-r-ac-series.md) `8d3bf4112261`
+- [Quick Guides](hardware/quick-guides.md) `2befd236da4e`
 - [R11e-LR2](hardware/r11e-lr2.md) `5039049c9207`
 - [R11e-LR8](hardware/r11e-lr8.md) `999e1d4f18a4`
 - [R11e-LR8G](hardware/r11e-lr8g.md) `465dcd7f18a8`
@@ -1837,12 +1847,12 @@ Pages failed: 0
 - [RB2011iL-IN](hardware/rb2011il-in.md) `36b2418090f7`
 - [RB2011iL-RM](hardware/rb2011il-rm.md) `5c80ba5ff8c6`
 - [RB2011iLS-IN](hardware/rb2011ils-in.md) `3ca87aa9f9b9`
-- [RB2011UiAS-2HnD-IN](hardware/rb2011uias-2hnd-in.md) `0c97fa76ec52`
+- [RB2011UiAS-2HnD-IN](hardware/rb2011uias-2hnd-in.md) `5f509deb90b2`
 - [RB2011UiAS-IN](hardware/rb2011uias-in.md) `d2934d47c2d9`
 - [RB2011UiAS-RM](hardware/rb2011uias-rm.md) `3c340af7775e`
 - [RB260-series](hardware/rb260-series.md) `aeda8e8eb897`
 - [RB3011UiAS-RM](hardware/rb3011uias-rm.md) `afc4224a6436`
-- [RB4011iGS+5HacQ2HnD-IN](hardware/rb4011igs-plus-5hacq2hnd-in.md) `406679712963`
+- [RB4011iGS+5HacQ2HnD-IN](hardware/rb4011igs-plus-5hacq2hnd-in.md) `2575054f80f7`
 - [RB4011iGS+RM](hardware/rb4011igs-plus-rm.md) `e90ebd1738f1`
 - [RB450Gx4](hardware/rb450gx4.md) `8bbc57824b85`
 - [RB5009UG+S+IN](hardware/rb5009ug-plus-s-plus-in.md) `0c06df6041d9`
@@ -1851,11 +1861,12 @@ Pages failed: 0
 - [RB911-series](hardware/rb911-series.md) `2a3bf4a02658`
 - [RB912UAG-series](hardware/rb912uag-series.md) `6ac7ef925a06`
 - [RB922UAGS-5HPacD](hardware/rb922uags-5hpacd.md) `8aa55d915c10`
-- [RB951-series](hardware/rb951-series.md) `6b40630a8dd5`
+- [RB951-series](hardware/rb951-series.md) `c7b3bb0244fa`
 - [RBFTC11](hardware/rbftc11.md) `204d46419dce`
 - [RBM11G](hardware/rbm11g.md) `e6a7b5953b15`
 - [RBM33G](hardware/rbm33g.md) `b79066c7ef99`
-- [ROSE Data Server](hardware/rose-data-server.md) `1fe4bb0dd093`
+- [ROSE Data Server](hardware/rose-data-server.md) `b349de0fb7bb`
+- [RouterBOARD](hardware/routerboard.md) `bb9a5741cf90`
 - [S-3553LC20D](hardware/s-3553lc20d.md) `653d6a340d25`
 - [Safety and regulatory information - wAP ax](hardware/safety-and-regulatory-information-wap-ax.md) `59e997f2ad49`
 - [Safety and regulatory information - Chateau Pro ax](hardware/safety-regulatory-information-chateau-2.md) `20a30801bd82`
@@ -1871,6 +1882,7 @@ Pages failed: 0
 - [Safety and Regulatory information - SXTR&FG621-EA](hardware/safety-regulatory-information-sxtr.md) `10e3ec5c24a3`
 - [Safety and regulatory information - wAP LTE kit](hardware/safety-regulatory-information-wap-lte.md) `dcf7a07d1b43`
 - [SEXTANT G](hardware/sextant-g.md) `39a0588c2f1a`
+- [Switches](hardware/switches.md) `056e81ec7c7a`
 - [SXT 2](hardware/sxt-2.md) `099f8839d35b`
 - [SXT 6](hardware/sxt-6.md) `ed7eaff61277`
 - [SXT kit-series](hardware/sxt-kit-series.md) `a5b8620f4d91`
@@ -1888,9 +1900,9 @@ Pages failed: 0
 - [UP1302C-12](hardware/up1302c-12.md) `25cca035dbe3`
 - [wAP 60G series](hardware/wap-60g-series.md) `1afda5a59818`
 - [wAP ac kit-series](hardware/wap-ac-kit-series.md) `e2b8b99dd3b2`
-- [wAP ac](hardware/wap-ac.md) `6520108d3184`
-- [wAP ax LTE7 kit](hardware/wap-ax-lte7-kit.md) `7278f3f56da7`
-- [wAP ax](hardware/wap-ax.md) `ff876f9f79eb`
+- [wAP ac](hardware/wap-ac.md) `4329b17833f9`
+- [wAP ax LTE7 kit](hardware/wap-ax-lte7-kit.md) `cfc015bcb1e2`
+- [wAP ax](hardware/wap-ax.md) `a1264a06f0e4`
 - [wAP kit-series](hardware/wap-kit-series.md) `d17f50d5b26f`
 - [wAP LR2 kit](hardware/wap-lr2-kit.md) `401aadcf2735`
 - [wAP LR8G kit](hardware/wap-lr8g-kit.md) `1f6e716a9413`
@@ -1899,16 +1911,10 @@ Pages failed: 0
 - [wAP LTE kit (2024)](hardware/wap-lte-kit-2024.md) `bb5ec782163b`
 - [wAP R ac](hardware/wap-r-ac.md) `faac16cb409d`
 - [wAP R](hardware/wap-r.md) `a61b64b78d9f`
-- [wAP-series](hardware/wap-series.md) `3d72dd24b9fc`
+- [wAP-series](hardware/wap-series.md) `4b900bb8a47b`
+- [Wireless systems](hardware/wireless-systems.md) `9cc9defe9356`
 - [Wireless Wire Cube Pro, Cube 60Pro ac](hardware/wireless-wire-cube-pro-cube-60pro-ac.md) `3cac3e360df4`
 - [Wireless Wire Cube](hardware/wireless-wire-cube.md) `b4d7e0ae7b0f`
 - [Wireless Wire Dish](hardware/wireless-wire-dish.md) `69127e27342d`
 - [Woobm-USB](hardware/woobm-usb.md) `90a7c6a71c07`
-- [wsAP ac lite](hardware/wsap-ac-lite.md) `0589c5252ed0`
-
-## Removed pages
-
-- `docs/cli-reference/system/sync-e.md`
-- `docs/cli-reference/system/sync-e/monitor.md`
-- `docs/cli-reference/system/sync-e/port.md`
-- `docs/cli-reference/tr069-client/reset-tr069-config.md`
+- [wsAP ac lite](hardware/wsap-ac-lite.md) `6c9eeda103cd`

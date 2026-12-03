@@ -24,7 +24,7 @@ On an Internet connection that several devices share, one upload or download fil
 
 This example limits the LAN to 20 Mbps upload and 100 Mbps download. Set the limits a little less than the real rates of the Internet connection, so that the queue builds up in the router.
 
-Simple queues do not limit FastTracked connections, and the default configuration has a FastTrack rule for established connections. The first two lines of the example disable this rule. See [Simple queue](../simple-queue) for other ways to take traffic off FastTrack.
+Simple queues do not limit FastTracked connections, and the default configuration has a FastTrack rule for established connections. The first two lines of the example disable this rule. See [Simple queue](../../simple-queue/) for other ways to take traffic off FastTrack.
 
 ```ros
 /ip/firewall/filter
@@ -101,6 +101,6 @@ Columns: NAME, TARGET, BYTES, TOTAL-BYTES
 
 ## Read more
 
-- [CAKE](./cake) - flow and host fairness with a built-in shaper.
-- [Queue types](./) - all kinds and the default queue types.
-- [`/queue/type` CLI reference](../../../cli-reference/queue/type) - all properties.
+- [CAKE](../cake/) - flow and host fairness with a built-in shaper.
+- [Queue types](../) - all kinds and the default queue types.
+- [`/queue/type` CLI reference](../../../../cli-reference/queue/type/) - all properties.

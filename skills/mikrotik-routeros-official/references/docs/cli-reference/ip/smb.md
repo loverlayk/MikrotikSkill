@@ -12,7 +12,7 @@
 <ArgTableRow arg="enabled" typ="enum (no | auto | yes)">
 Whether the built-in SMB server runs:
 - `no` - the server is disabled.
-- `auto` (default) - the server starts automatically when the first non-disabled share is configured in [`shares`](shares).
+- `auto` (default) - the server starts automatically when the first non-disabled share is configured in [`shares`](shares/).
 - `yes` - the server is enabled.
 </ArgTableRow>
 <ArgTableRow arg="domain" typ="string">Name of the Windows workgroup the SMB server belongs to. Default: MSHOME.</ArgTableRow>

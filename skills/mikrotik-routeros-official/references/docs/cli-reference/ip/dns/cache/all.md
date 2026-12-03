@@ -7,10 +7,10 @@
 ## ip/dns/cache/all 
 **Type:** Directory
 
-All records in the DNS cache, including the PTR records the router creates for static entries and records the resolver keeps internally. For an overview, see [DNS](../../../../network-management/dns).
+All records in the DNS cache, including the PTR records the router creates for static entries and records the resolver keeps internally. For an overview, see [DNS](../../../../../network-management/dns/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
-<ArgTableRow arg="S" typ="static">The record comes from a static entry in [`/ip/dns/static`](../static), for example the PTR record made for a static `A` or `AAAA` entry.</ArgTableRow>
+<ArgTableRow arg="S" typ="static">The record comes from a static entry in [`/ip/dns/static`](../../static/), for example the PTR record made for a static `A` or `AAAA` entry.</ArgTableRow>
 <ArgTableRow arg="N" typ="negative">A cached negative answer: the name or the record type does not exist.</ArgTableRow>
 </ArgTable>
 

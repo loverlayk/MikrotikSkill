@@ -8,7 +8,7 @@ OpenVPN is a VPN protocol that uses TLS. Clients exist for Linux, Windows, macOS
 
 - A tunnel carries routed IP traffic (`mode=ip`, known as `tun`) or Ethernet frames (`mode=ethernet`, known as `tap`).
 - It runs over TCP or UDP, on port 1194 by default, with IPv4 and IPv6.
-- The users and their settings are in the PPP user database or on a RADIUS server: see [PPP AAA](../authentication-authorization-accounting/ppp-aaa).
+- The users and their settings are in the PPP user database or on a RADIUS server: see [PPP AAA](../../authentication-authorization-accounting/ppp-aaa/).
 
 In the examples, the office router has the public address 203.0.113.1, the address 10.0.0.1 inside the tunnels and the office network 192.168.88.0/24. The clients get addresses from the pool 10.0.0.10-10.0.0.100:
 
@@ -31,7 +31,7 @@ A password can have up to 1000 characters.
 
 ## Set up a server
 
-The server needs a certificate. [Certificates](../authentication-authorization-accounting/certificates) explains how to create and sign one. In this example the certificate has the name `ovpn-server` and contains the address of the router, 203.0.113.1.
+The server needs a certificate. [Certificates](../../authentication-authorization-accounting/certificates/) explains how to create and sign one. In this example the certificate has the name `ovpn-server` and contains the address of the router, 203.0.113.1.
 
 Add a pool, a profile and a user, and then the server:
 
@@ -48,7 +48,7 @@ Add a pool, a profile and a user, and then the server:
 
 - A new server allows only the ciphers `blowfish128` and `aes128-cbc`, and a RouterOS client uses `blowfish128` with `sha1` by default. These are old algorithms: set `cipher` and `auth` as in the example.
 - A new server uses TCP. UDP has less overhead and is the usual choice.
-- The certificates have dates. Set the [clock](../system-information-and-utilities/clock) of the server and of the clients correctly, for example with NTP, or the certificate check fails.
+- The certificates have dates. Set the [clock](../../system-information-and-utilities/clock/) of the server and of the clients correctly, for example with NTP, or the certificate check fails.
 
 ## Connect a RouterOS client
 
@@ -127,7 +127,7 @@ DAv 192.168.88.0/24  10.0.0.1     main                  1
     client-cert-key=client1.key
 ```
 
-The command writes a file with a name such as `client1795166484.ovpn`. It has the address, the port, the protocol and the cipher of the server, and the three certificates. The users also need their user name and password: the file asks for them (`auth-user-pass`). Copy the file from the [files](../system-information-and-utilities/files) of the router.
+The command writes a file with a name such as `client1795166484.ovpn`. It has the address, the port, the protocol and the cipher of the server, and the three certificates. The users also need their user name and password: the file asks for them (`auth-user-pass`). Copy the file from the [files](../../system-information-and-utilities/files/) of the router.
 
 The file has the private key of the client. Send it to the user in a safe way, and give the passphrase of the key in another way.
 
@@ -199,6 +199,6 @@ The default firewall drops connections that come from the internet. Accept the p
 
 ## Read more
 
-- [`/interface/ovpn-server/server`](../cli-reference/interface/ovpn-server/server/), [`/interface/ovpn-server`](../cli-reference/interface/ovpn-server/), [`/interface/ovpn-client`](../cli-reference/interface/ovpn-client/)
-- [PPP AAA](../authentication-authorization-accounting/ppp-aaa)
-- [Certificates](../authentication-authorization-accounting/certificates)
+- [`/interface/ovpn-server/server`](../../cli-reference/interface/ovpn-server/server/), [`/interface/ovpn-server`](../../cli-reference/interface/ovpn-server/), [`/interface/ovpn-client`](../../cli-reference/interface/ovpn-client/)
+- [PPP AAA](../../authentication-authorization-accounting/ppp-aaa/)
+- [Certificates](../../authentication-authorization-accounting/certificates/)

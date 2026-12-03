@@ -7,7 +7,7 @@
 ## interface/detect-internet 
 **Type:** Settings Directory
 
-Settings of Detect Internet, which gives each interface of `detect-interface-list` a state (see [`state`](state)) from its link, the routes through it and whether `cloud.mikrotik.com` answers on UDP port 30000 through it, and adds the interfaces to the LAN, WAN and internet interface lists set here. See [Detect Internet](../../../diagnostics-monitoring-and-troubleshooting/detect-internet).
+Settings of Detect Internet, which gives each interface of `detect-interface-list` a state (see [`state`](state/)) from its link, the routes through it and whether `cloud.mikrotik.com` answers on UDP port 30000 through it, and adds the interfaces to the LAN, WAN and internet interface lists set here. See [Detect Internet](../../../diagnostics-monitoring-and-troubleshooting/detect-internet/).
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="detect-interface-list" typ="enum">Interface list whose interfaces Detect Internet watches. `none` turns Detect Internet off. Default: none.</ArgTableRow>

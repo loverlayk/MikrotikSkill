@@ -4,14 +4,14 @@
 
 # Speed Test
 
-Speed test measures the link between this router and another MikroTik router in one command: latency and jitter with pings, then TCP and UDP throughput in both directions. It connects to the bandwidth test server of the other router and shows the CPU load of the routers next to the throughput results. Use it to check what a link between two sites, a wireless backhaul or a VPN tunnel delivers. To test one protocol or one direction, or to set packet sizes and speed limits, use [Bandwidth test](bandwidth-test) instead.
+Speed test measures the link between this router and another MikroTik router in one command: latency and jitter with pings, then TCP and UDP throughput in both directions. It connects to the bandwidth test server of the other router and shows the CPU load of the routers next to the throughput results. Use it to check what a link between two sites, a wireless backhaul or a VPN tunnel delivers. To test one protocol or one direction, or to set packet sizes and speed limits, use [Bandwidth test](../bandwidth-test/) instead.
 
 ## Prerequisites
 
 - The bandwidth test server runs on the remote router. It is enabled by default, with `authenticate=yes` (`/tool/bandwidth-server`).
 - The remote router has a user for the test, in a group with the `test` and `winbox` policies. The default `read` and `full` groups have both.
 - The firewalls let the test through: the remote router accepts ICMP (the default firewall does), TCP port 2000 and UDP ports 2000-65535 from the testing router, and the testing router accepts UDP from the remote router.
-- [Device mode](../system-information-and-utilities/device-mode) allows `bandwidth-test` on both routers. Check it with `/system/device-mode/print` (`bandwidth-test: yes`). Most routers that come with a factory device mode use the `home` or `basic` mode, which turn it off (CCR and 1100 series routers come in `advanced`). Turning it on needs physical access to the router.
+- [Device mode](../../system-information-and-utilities/device-mode/) allows `bandwidth-test` on both routers. Check it with `/system/device-mode/print` (`bandwidth-test: yes`). Most routers that come with a factory device mode use the `home` or `basic` mode, which turn it off (CCR and 1100 series routers come in `advanced`). Turning it on needs physical access to the router.
 
 To limit which routers can run tests against a router, set `allowed-addresses4` and `allowed-addresses6` of its bandwidth test server. The `address` setting of the test user does not limit bandwidth test logins. Do not set `authenticate=no` on a router that the internet can reach.
 
@@ -125,7 +125,7 @@ Between two sites, the result also depends on both internet connections: the upl
 - `loss: 100%`: the remote router does not answer the pings. Check the address and the path to it. When the throughput lines appear anyway, ICMP is filtered on the path or on the remote router.
 - Only the ping results appear, without throughput lines: the bandwidth test server of the remote router is turned off, its firewall drops TCP port 2000, or its `allowed-addresses4` or `allowed-addresses6` do not include this router. The test still runs through all its parts.
 - The TCP lines appear, but one or both UDP lines are missing: the firewall of the remote router or of this router drops the UDP traffic of the test. The firewall section of this page has the rules for both routers.
-- The command fails with `not allowed by device-mode`: device mode turns off `bandwidth-test` on this router. See [Device mode](../system-information-and-utilities/device-mode).
+- The command fails with `not allowed by device-mode`: device mode turns off `bandwidth-test` on this router. See [Device mode](../../system-information-and-utilities/device-mode/).
 
 ## Technical details
 
@@ -141,4 +141,4 @@ The ping part sends ICMP echo requests, 20 per second: 200 pings with the defaul
 
 The TCP parts use `connection-count` TCP connections, from 1 to 255. The default is 20, or the number of CPU cores of the router that runs the test when it has more than 20: a 64-core router uses 64, also against a server with fewer cores. The session list of the remote server (`/tool/bandwidth-server/session/print detail`) shows the number as `tcp-connection-count`. The TCP connections go to port 2000 of the remote router. The UDP parts use ports from `allocate-udp-ports-from` on the remote router (2000 by default) upward.
 
-For all parameters, see the [`/tool/speed-test`](../cli-reference/tool/speed-test) and [`/tool/bandwidth-server`](../cli-reference/tool/bandwidth-server/) CLI reference.
+For all parameters, see the [`/tool/speed-test`](../../cli-reference/tool/speed-test/) and [`/tool/bandwidth-server`](../../cli-reference/tool/bandwidth-server/) CLI reference.

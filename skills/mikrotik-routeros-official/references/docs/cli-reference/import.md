@@ -7,7 +7,7 @@
 ## import 
 **Type:** Command
 
-Runs a script file (`.rsc`) line by line, for example a configuration made with `export`. The import adds to the existing configuration and stops at the first line that fails; the lines before it stay applied. See [Configuration Management](../getting-started/configuration-management/#import-a-configuration).
+Runs a script file (`.rsc`) line by line, for example a configuration made with `export`. The import adds to the existing configuration and stops at the first line that fails; the lines before it stay applied. See [Configuration Management](../../getting-started/configuration-management/#import-a-configuration).
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="file-name" typ="file">Script file to run.</ArgTableRow>

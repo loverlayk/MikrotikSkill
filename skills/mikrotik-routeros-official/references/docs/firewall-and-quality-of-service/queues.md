@@ -4,7 +4,7 @@
 
 # Queues
 
-This section covers RouterOS queueing and bandwidth management. Use it to configure HTB, PCQ, burst behavior, [queue sizes](./queue-size), and queue types for traffic shaping.
+This section covers RouterOS queueing and bandwidth management. Use it to configure HTB, PCQ, burst behavior, [queue sizes](queue-size/), and queue types for traffic shaping.
 
 <DocCardList />
 
@@ -20,12 +20,12 @@ Queues are used to:
 - Apply different time-based limits.
 - Share available traffic among users equally, or depending on the load of the channel.
 
-The queue implementation in RouterOS is based on the [Hierarchical Token Bucket (HTB)](./htb-hierarchical-token-bucket). HTB allows the creation of a hierarchical queue structure and determines relations between queues. These hierarchical structures can be attached at two different places, in the *input* and in the *postrouting* stage of the [packet flow](../packet-flow-in-routeros).
+The queue implementation in RouterOS is based on the [Hierarchical Token Bucket (HTB)](htb-hierarchical-token-bucket/). HTB allows the creation of a hierarchical queue structure and determines relations between queues. These hierarchical structures can be attached at two different places, in the *input* and in the *postrouting* stage of the [packet flow](../packet-flow-in-routeros/).
 
 There are two different ways to configure queues in RouterOS:
 
-- [Simple queue](./simple-queue) (`/queue/simple`) - limits the upload and download of an address, a network or an interface with one entry.
-- [Queue tree](./queue-tree) (`/queue/tree`) - limits traffic in one direction by packet mark, on an interface or globally. Packet marks come from [`/ip/firewall/mangle`](../firewall/mangle).
+- [Simple queue](simple-queue/) (`/queue/simple`) - limits the upload and download of an address, a network or an interface with one entry.
+- [Queue tree](queue-tree/) (`/queue/tree`) - limits traffic in one direction by packet mark, on an interface or globally. Packet marks come from [`/ip/firewall/mangle`](../firewall/mangle/).
 
 Queues can be configured in 8 levels. The first level is an interface queue from the `/queue/interface` menu, and the other 7 are lower-level queues that can be created in simple queues and queue trees.
 
@@ -42,7 +42,7 @@ The next figure explains the difference between *rate limiting* and rate *equali
 
 ![Two pairs of traffic graphs. Rate limiting (shaper) cuts the traffic peaks at the rate limit. Rate equalizing (scheduler) also cuts the peaks at the rate limit and sends the delayed traffic afterwards.](./img/queues-01.webp)
 
-In the first case, all traffic that exceeds a specific rate is dropped. In the other case, traffic that exceeds a specific rate is delayed in the queue and transmitted later when it is possible. A packet can be delayed only while the queue is not full. If there is no more space in the queue buffer, packets are dropped. [Queue size](./queue-size) shows the effect of the buffer size.
+In the first case, all traffic that exceeds a specific rate is dropped. In the other case, traffic that exceeds a specific rate is delayed in the queue and transmitted later when it is possible. A packet can be delayed only while the queue is not full. If there is no more space in the queue buffer, packets are dropped. [Queue size](queue-size/) shows the effect of the buffer size.
 
 For each queue we can define two rate limits:
 
@@ -53,23 +53,23 @@ For each queue we can define two rate limits:
 
 A simple queue limits the upload and download rate of a target: an address, a network or an interface. It needs no packet marks.
 
-See [Simple queue](./simple-queue) for the examples: a limit for a device or a network, the order of queues, a guaranteed rate, limits by time and by destination.
+See [Simple queue](simple-queue/) for the examples: a limit for a device or a network, the order of queues, a guaranteed rate, limits by time and by destination.
 
 :::note
-A CAKE queue type can buffer more traffic in a simple queue than in an equivalent queue tree. Set [`cake-memlimit`](./queue-types/cake#memory-limit) on the CAKE queue type to bound its memory use.
+A CAKE queue type can buffer more traffic in a simple queue than in an equivalent queue tree. Set [`cake-memlimit`](queue-types/cake/#memory-limit) on the CAKE queue type to bound its memory use.
 :::
 
 ## Queue Tree
 
 A queue tree limits traffic in one direction, selected by packet mark, on an interface or globally. A queue tree with an interface as the parent also limits FastTracked traffic.
 
-See [Queue tree](./queue-tree) for the examples: a limit for an Internet connection without mangle rules, priority for voice traffic and limits for marked traffic.
+See [Queue tree](queue-tree/) for the examples: a limit for an Internet connection without mangle rules, priority for voice traffic and limits for marked traffic.
 
 ## Queue Types
 
 A queue type is a named set of settings for a queuing algorithm, such as FIFO, PCQ, FQ-CoDel or CAKE. Queue types are in `/queue/type`, and simple queues, queue trees and interface queues use them.
 
-See [Queue types](./queue-types) for the kinds, the default queue types and examples for each kind.
+See [Queue types](queue-types/) for the kinds, the default queue types and examples for each kind.
 
 ## Interface Queue
 
@@ -90,7 +90,7 @@ Columns: INTERFACE, QUEUE, ACTIVE-QUEUE
 4  lo         no-queue             no-queue           
 ```
 
-In this output, the Ethernet interfaces have the `only-hardware-queue` type and the virtual interfaces have `no-queue`. To change the queue type of an interface, set its `queue` property. See [CAKE](./queue-types/cake) for an example that shapes upload with an interface queue.
+In this output, the Ethernet interfaces have the `only-hardware-queue` type and the virtual interfaces have `no-queue`. To change the queue type of an interface, set its `queue` property. See [CAKE](queue-types/cake/) for an example that shapes upload with an interface queue.
 
 ## Queue load visualization in GUI
 

@@ -7,7 +7,7 @@
 ## system/ssh 
 **Type:** Command
 
-[SSH client](../../management-tools/ssh#ssh-client) to connect to remote hosts.
+[SSH client](../../../management-tools/ssh/#ssh-client) to connect to remote hosts.
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="address" typ="alt { ip: ipAddr

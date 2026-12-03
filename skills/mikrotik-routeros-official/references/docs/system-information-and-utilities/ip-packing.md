@@ -12,7 +12,7 @@ TCP connections that the router itself opens over a packed link fail, for exampl
 
 ## Prerequisites
 
-- [Neighbor discovery](neighbor-discovery) runs on the interface on both routers: `discover-interface-list` in [`/ip/neighbor/discovery-settings`](../cli-reference/ip/neighbor/discovery-settings) includes the interface. The default configuration discovers only on the `LAN` interface list, so a tunnel or a WAN interface needs a list that contains it. The `LAN` list also decides what the default firewall trusts, so use a separate list for discovery rather than adding such an interface to `LAN`. For example, a list that holds the `LAN` list and `ether1`:
+- [Neighbor discovery](../neighbor-discovery/) runs on the interface on both routers: `discover-interface-list` in [`/ip/neighbor/discovery-settings`](../../cli-reference/ip/neighbor/discovery-settings/) includes the interface. The default configuration discovers only on the `LAN` interface list, so a tunnel or a WAN interface needs a list that contains it. The `LAN` list also decides what the default firewall trusts, so use a separate list for discovery rather than adding such an interface to `LAN`. For example, a list that holds the `LAN` list and `ether1`:
 
   ```ros
   /interface/list/add name=discover include=LAN
@@ -62,4 +62,4 @@ In a packet capture, packed frames have the EtherType 0x9000.
 
 Packing holds packets back for a short time to combine them, so it adds delay. On a fast link, the ping round-trip time can rise from under a millisecond to tens of milliseconds. Take this into account for voice and other real-time traffic.
 
-For all parameters, see the CLI reference for [`/ip/packing`](../cli-reference/ip/packing) and [`/ip/neighbor/discovery-settings`](../cli-reference/ip/neighbor/discovery-settings).
+For all parameters, see the CLI reference for [`/ip/packing`](../../cli-reference/ip/packing/) and [`/ip/neighbor/discovery-settings`](../../cli-reference/ip/neighbor/discovery-settings/).

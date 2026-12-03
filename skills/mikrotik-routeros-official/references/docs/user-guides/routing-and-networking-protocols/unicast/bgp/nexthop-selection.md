@@ -4,7 +4,7 @@
 
 # Nexthop Selection
 
-RouterOS does not perform strict nexthop checks on BGP input; instead, it relies on [filter rules](../../../../cli-reference/routing/filter/rule) created by the user.
+RouterOS does not perform strict nexthop checks on BGP input; instead, it relies on [filter rules](../../../../../cli-reference/routing/filter/rule/) created by the user.
 
 Actions performed on input:
 

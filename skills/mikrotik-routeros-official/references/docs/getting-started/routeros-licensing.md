@@ -19,19 +19,19 @@ Because licensing behavior differs depending on the platform, separate guides ar
 
 Explains license levels, Software ID behavior, and licensing for MikroTik hardware devices.
 
-[MikroTik Hardware Licensing Guide](./mikrotik-hardware)
+[MikroTik Hardware Licensing Guide](mikrotik-hardware/)
 
 ### CHR Licensing
 
 Explains System ID-based licensing, CHR activation, and licensing options for virtual environments.
 
-[CHR Licensing Guide](./chr/chr-licensing)
+[CHR Licensing Guide](chr/chr-licensing/)
 
 ### x86 Licensing
 
 Covers license acquisition, Software ID behavior, and license levels for x86-based RouterOS installations.
 
-[x86 Licensing Guide](./x86)
+[x86 Licensing Guide](x86/)
 
 ## Installation Guides
 
@@ -39,16 +39,16 @@ Covers license acquisition, Software ID behavior, and license levels for x86-bas
 
 Covers RouterOS reinstallation and recovery using Netinstall.
 
-[Netinstall Guide](../installation-and-upgrade/netinstall)
+[Netinstall Guide](../installation-and-upgrade/netinstall/)
 
 ### x86 Installation
 
 Covers x86 system requirements and installation methods, including USB and Netinstall deployment.
 
-[x86 Installation Guide](../installation-and-upgrade/install/x86-installation)
+[x86 Installation Guide](../installation-and-upgrade/install/x86-installation/)
 
 ### CHR Installation
 
 Covers CHR deployment and installation on supported virtualization platforms.
 
-[CHR Installation Guide](../installation-and-upgrade/install/chr-installation)
+[CHR Installation Guide](../installation-and-upgrade/install/chr-installation/)

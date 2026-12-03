@@ -20,8 +20,8 @@
 <ArgTableRow arg="mac-address" typ="macAddr"></ArgTableRow>
 <ArgTableRow arg="orig-mac-address" typ="macAddr"></ArgTableRow>
 <ArgTableRow arg="disable-running-check" typ="bool" syscap="uefi"></ArgTableRow>
-<ArgTableRow arg="auto-negotiation" typ="bool"></ArgTableRow>
-<ArgTableRow arg="advertise" typ="multi { array-id }"></ArgTableRow>
+<ArgTableRow arg="auto-negotiation" typ="bool">Whether the interface agrees on a link mode with the other end from the modes in `advertise`. When disabled (forced mode), the interface uses only the link mode in `speed` and the FEC mode in `fec-mode`: set the same on both ends. How the two ends agree depends on the interface and the cable or module, see [Auto-negotiation and Forced Link Mode](../../../wired-connections/ethernet.md#auto-negotiation-and-forced-link-mode). Default: `yes`.</ArgTableRow>
+<ArgTableRow arg="advertise" typ="multi { array-id }">The link modes that the interface offers with auto-negotiation, see [Advertise](../../../wired-connections/ethernet.md#advertise).</ArgTableRow>
 <ArgTableRow arg="tx-flow-control" typ="enum (off | on | auto) { off:0, on:1, auto:2 }"></ArgTableRow>
 <ArgTableRow arg="rx-flow-control" typ="enum (off | on | auto) { off:0, on:1, auto:2 }"></ArgTableRow>
 <ArgTableRow arg="cable-settings" typ="enum (short | standard | default) { short:0, standard:1, default:2 }"></ArgTableRow>
@@ -42,7 +42,13 @@
 <ArgTableRow arg="sfp-rate-select" typ="enum (low | high)"></ArgTableRow>
 <ArgTableRow arg="sfp-ignore-rx-los" typ="bool"></ArgTableRow>
 <ArgTableRow arg="combo-mode" typ="enum (auto | copper | sfp) { auto:0, copper:1, sfp:2 }"></ArgTableRow>
-<ArgTableRow arg="fec-mode" typ="enum (off | auto | fec74 | fec91) { off:0, auto:1, fec74:2, fec91:3 }"></ArgTableRow>
+<ArgTableRow arg="fec-mode" typ="enum (off | auto | fec74 | fec91) { off:0, auto:1, fec74:2, fec91:3 }">
+Forward error correction (FEC) mode. Use the same mode on both ends, see [FEC](../../../wired-connections/ethernet.md#fec).
+- `auto` (default) - The two ends negotiate the FEC mode on DAC links at 25 Gbit/s and faster on CRS8xx switches. Elsewhere, the same as `off`.
+- `fec74` - IEEE 802.3 clause 74 FEC (FC-FEC), for 25, 40 and 50 Gbit/s link modes.
+- `fec91` - IEEE 802.3 clause 91 FEC (RS-FEC), for 25, 50, 100, 200 and 400 Gbit/s link modes.
+- `off` - No FEC.
+</ArgTableRow>
 <ArgTableRow arg="sfp-shutdown-temperature" typ="num"></ArgTableRow>
 <ArgTableRow arg="passthrough-interface" typ="iface_enum { none:0 }" syscap="pcie_passthrough"></ArgTableRow>
 <ArgTableRow arg="ploam-password" typ="string"></ArgTableRow>

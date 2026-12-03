@@ -7,7 +7,7 @@
 ## ip/tftp 
 **Type:** Directory
 
-Access rules of the TFTP server. The server runs while at least one rule exists (the dynamic `tftpd` entry on UDP port 69 in `/ip/service`). Each request is checked against the rules in order, and the first rule that matches the client address and the requested file name decides; a request that no rule matches is refused with `permission denied!`. See [TFTP](../../../system-information-and-utilities/tftp).
+Access rules of the TFTP server. The server runs while at least one rule exists (the dynamic `tftpd` entry on UDP port 69 in `/ip/service`). Each request is checked against the rules in order, and the first rule that matches the client address and the requested file name decides; a request that no rule matches is refused with `permission denied!`. See [TFTP](../../../system-information-and-utilities/tftp/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">The rule is disabled and is not used.</ArgTableRow>

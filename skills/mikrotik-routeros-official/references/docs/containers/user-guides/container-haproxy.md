@@ -10,9 +10,9 @@ This guide first runs HAProxy with a minimal HTTP configuration, then adds HTTPS
 
 ## Summary
 
-Read the [container](../) guide first, especially the [disclaimer](../#disclaimer) and the [requirements](../#requirements): the `container` package must be installed and containers enabled in device-mode.
+Read the [container](../../) guide first, especially the [disclaimer](../../#disclaimer) and the [requirements](../../#requirements): the `container` package must be installed and containers enabled in device-mode.
 
-The examples use the [container network](../#bridge-with-nat) of the container guide: the veth interface `veth1` with the address `172.17.0.2`, and a disk named `disk1`. Containers that use the same veth interface share its address, so HAProxy reaches a backend on `veth1` at `172.17.0.2` and the backend's port.
+The examples use the [container network](../../#bridge-with-nat) of the container guide: the veth interface `veth1` with the address `172.17.0.2`, and a disk named `disk1`. Containers that use the same veth interface share its address, so HAProxy reaches a backend on `veth1` at `172.17.0.2` and the backend's port.
 
 The examples upload files to the router with SFTP; the SSH [service](../../system-information-and-utilities/services.md) must be enabled.
 
@@ -66,7 +66,7 @@ The examples upload files to the router with SFTP; the SSH [service](../../syste
    /container/start [find where name=haproxy]
    ```
 
-To reach HAProxy from the LAN or the internet, forward ports 80 and 443 to `172.17.0.2`, as the [Bridge with NAT](../#bridge-with-nat) example does for another port.
+To reach HAProxy from the LAN or the internet, forward ports 80 and 443 to `172.17.0.2`, as the [Bridge with NAT](../../#bridge-with-nat) example does for another port.
 
 ## HTTPS with Certbot
 
@@ -282,4 +282,4 @@ When Certbot renews the certificate, the hook replaces it in the running HAProxy
  2026-11-24 07:00:07 container,info,debug certbot: Successfully received certificate.
 ```
 
-For the commands used in this guide, see [`/container`](../../cli-reference/container/container.md), [`/container/mounts`](../../cli-reference/container/mounts) and [`/system/scheduler`](../../cli-reference/system/scheduler).
+For the commands used in this guide, see [`/container`](../../cli-reference/container/container.md), [`/container/mounts`](../../../cli-reference/container/mounts/) and [`/system/scheduler`](../../../cli-reference/system/scheduler/).

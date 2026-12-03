@@ -65,7 +65,7 @@ Compare `time` with a date and time to see the entries of a period, for example 
 /log/print where time>"2026-10-02 01:00:00" and time<"2026-10-02 06:00:00"
 ```
 
-A lost uplink usually shows as `interface,info ether1 link down` and `link up` entries of the WAN interface, and as DHCP client or PPP entries. When the uplink stays up but the provider stops forwarding traffic, nothing is logged; use [Netwatch](../netwatch) to log such outages. How far back the 1000 entries of the default buffer reach depends on how much the router logs. To keep more, log to a disk or a syslog server.
+A lost uplink usually shows as `interface,info ether1 link down` and `link up` entries of the WAN interface, and as DHCP client or PPP entries. When the uplink stays up but the provider stops forwarding traffic, nothing is logged; use [Netwatch](../netwatch/) to log such outages. How far back the 1000 entries of the default buffer reach depends on how much the router logs. To keep more, log to a disk or a syslog server.
 
 ### Find out who changed the configuration
 
@@ -173,11 +173,11 @@ To check that the server receives entries, write one yourself:
 - `syslog` - BSD syslog (RFC 3164), as most syslog servers expect over UDP: a priority, the time and the router's identity (`/system/identity`) in front of the message. The facility is `daemon` and the severity comes from the topics; set `syslog-facility` and `syslog-severity` to change them. The topics are not sent; set `add-topics-string=yes` to add them in front of the message, so that the server can tell, for example, DHCP from firewall entries. RFC 5424 is not supported.
 - `cef` - Common Event Format, for security information and event management (SIEM) systems: the extra fields of login and firewall entries (user, service, addresses, interfaces) become CEF fields.
 
-The BSD time has no year and no time zone, so the server takes its own. Set `syslog-time-format=iso8601` (also used by `cef`) when the router and the server are in different time zones, and keep the router's clock correct with [NTP](../../system-information-and-utilities/ntp).
+The BSD time has no year and no time zone, so the server takes its own. Set `syslog-time-format=iso8601` (also used by `cef`) when the router and the server are in different time zones, and keep the router's clock correct with [NTP](../../system-information-and-utilities/ntp/).
 
 Over UDP, entries are lost while the server is unreachable. With `remote-protocol=tcp` or `tls`, the router keeps up to 1000 entries in memory while the connection is down, for all remote actions together, and sends them when it is back; when the buffer is full, newer entries are dropped, and the buffer is lost at reboot. Over TCP and TLS, use `remote-log-format=cef`: CEF entries end with a delimiter (`cef-event-delimiter`), while `default` and `syslog` entries follow each other in the stream without one, so most servers cannot tell where one ends.
 
-Use `src-address` to choose the source address, and `vrf` when the server is reachable through a [VRF](../../user-guides/routing-and-networking-protocols/vrf).
+Use `src-address` to choose the source address, and `vrf` when the server is reachable through a [VRF](../../user-guides/routing-and-networking-protocols/vrf/).
 
 The following guides set up Elasticsearch to receive and analyze RouterOS logs:
 
@@ -207,7 +207,7 @@ One action sends to one server address, port and protocol. A second remote actio
 
 ## Email log messages
 
-The `email` target sends one email for each entry, with the topics and the message as the subject and the text. It uses the server, port, TLS mode and sender of `/tool/e-mail`, so configure that first (see [Email](../../system-information-and-utilities/e-mail)). For example, to get an email for every critical entry, such as a login failure, a reboot by the watchdog or a clock correction:
+The `email` target sends one email for each entry, with the topics and the message as the subject and the text. It uses the server, port, TLS mode and sender of `/tool/e-mail`, so configure that first (see [Email](../../system-information-and-utilities/e-mail/)). For example, to get an email for every critical entry, such as a login failure, a reboot by the watchdog or a clock correction:
 
 ```ros
 /system/logging/action/add name=mail target=email \
@@ -221,7 +221,7 @@ To get an email for failed logins only, add a `regex` that the message must matc
 /system/logging/add topics=critical regex="^login failure" action=mail
 ```
 
-`email-cc` adds more recipients. Each email sent is logged as `e-mail,info sent <topics message> to: <address>`. Choose the topics carefully: every entry sends an email, so a password-guessing attack sends hundreds. Stop such attacks with the firewall instead (see [SSH brute-force protection](../../firewall-and-quality-of-service/user-guides/bruteforce-prevention)).
+`email-cc` adds more recipients. Each email sent is logged as `e-mail,info sent <topics message> to: <address>`. Choose the topics carefully: every entry sends an email, so a password-guessing attack sends hundreds. Stop such attacks with the firewall instead (see [SSH brute-force protection](../../firewall-and-quality-of-service/user-guides/bruteforce-prevention/)).
 
 ## Run a script on a log message
 
@@ -245,7 +245,7 @@ For example, to collect the source addresses of failed logins in an address list
     action=loginfailure
 ```
 
-The rule's `regex` limits the script to entries such as `login failure for user admin from 192.168.88.17 via ssh`. The user name in the message comes from the client and can contain spaces and the word `from`, so the script takes the address after the last ` from `, which the router writes itself. The list does nothing by itself: use it in a firewall rule (see [Address lists](../../firewall-and-quality-of-service/firewall/address-lists)), and exempt your own management addresses, so that a mistyped password cannot lock you out.
+The rule's `regex` limits the script to entries such as `login failure for user admin from 192.168.88.17 via ssh`. The user name in the message comes from the client and can contain spaces and the word `from`, so the script takes the address after the last ` from `, which the router writes itself. The list does nothing by itself: use it in a firewall rule (see [Address lists](../../firewall-and-quality-of-service/firewall/address-lists/)), and exempt your own management addresses, so that a mistyped password cannot lock you out.
 
 ## How rules match entries
 
@@ -415,4 +415,4 @@ Nov 18 10:43:49 MikroTik CEF:0|MikroTik|CHR QEMU Standard PC (i440FX + PIIX, 199
 
 Each line in the files starts with the date in its own format, `Oct/02/2026 16:49:36`, followed by the topics and the message. `/system/logging/action/clear` empties memory actions only; on a disk action, it fails with `cleanup not supported on this target`.
 
-For all parameters, see the [`/system/logging`](../../cli-reference/system/logging/) and [`/system/logging/action`](../../cli-reference/system/logging/action/) CLI reference, and [`/log`](../../cli-reference/log) for the entries.
+For all parameters, see the [`/system/logging`](../../cli-reference/system/logging/) and [`/system/logging/action`](../../cli-reference/system/logging/action/) CLI reference, and [`/log`](../../cli-reference/log/) for the entries.

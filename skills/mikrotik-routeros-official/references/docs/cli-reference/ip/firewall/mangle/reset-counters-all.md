@@ -7,4 +7,4 @@
 ## ip/firewall/mangle/reset-counters-all 
 **Type:** Command
 
-Sets the packet and byte counters of all rules of this table back to zero. The counters of the other firewall tables do not change. See [Common Firewall Matchers and Actions](../../../../firewall-and-quality-of-service/firewall/common-firewall-matchers-and-actions).
+Sets the packet and byte counters of all rules of this table back to zero. The counters of the other firewall tables do not change. See [Common Firewall Matchers and Actions](../../../../../firewall-and-quality-of-service/firewall/common-firewall-matchers-and-actions/).

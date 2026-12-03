@@ -73,7 +73,7 @@ Some steps might change over time, refer to Elastic's manual to find the most up
 
 ### RouterOS
 
-1. (Optional) Create an [interface list](../../cli-reference/interface/list) (for example, "NetFlow\_interfaces") and add interfaces that need NetFlow data analysis.  
+1. (Optional) Create an [interface list](../../../cli-reference/interface/list/) (for example, "NetFlow\_interfaces") and add interfaces that need NetFlow data analysis.  
 
    ```routeros
    /interface/list
@@ -82,7 +82,7 @@ Some steps might change over time, refer to Elastic's manual to find the most up
    add interface=VLAN3000 list=NetFlow_interfaces
    ```
 
-2. Configure [Traffic-flow](./) to send NetFlow data to your Elastic Agent (10.0.0.2).
+2. Configure [Traffic-flow](../) to send NetFlow data to your Elastic Agent (10.0.0.2).
 
    ```routeros
    /ip/traffic-flow

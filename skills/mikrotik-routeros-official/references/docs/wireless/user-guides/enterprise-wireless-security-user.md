@@ -6,7 +6,7 @@
 
 User Manager version 5 ( available for RouterOS v7 ) supports user authentication via the Extensible Authentication Protocol (EAP).
 
-For access points managed by CAPsMAN, and for MAC address authentication, see [Enterprise Wi-Fi and MAC authentication with User Manager](../wifi/configuring-enterprise-and-mac-authentication).
+For access points managed by CAPsMAN, and for MAC address authentication, see [Enterprise Wi-Fi and MAC authentication with User Manager](../../wifi/configuring-enterprise-and-mac-authentication/).
 
 This guide will explain the steps needed to configure User Manager v5 as the authentication server for MikroTik wireless access points with users being offered PEAP and EAP-TLS authentication methods.
 

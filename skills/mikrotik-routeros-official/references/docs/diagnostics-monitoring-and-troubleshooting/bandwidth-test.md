@@ -6,7 +6,7 @@
 
 The bandwidth test measures the throughput between two MikroTik routers. The client (`/tool/bandwidth-test`) on one router connects to the bandwidth test server (`/tool/bandwidth-server`) of the other router, sends or receives TCP or UDP traffic, and shows the rate every second. Use it to check a wireless or WAN link, or to find the bottleneck on a path.
 
-To measure latency, jitter and TCP and UDP throughput in both directions in one run, use [Speed test](speed-test).
+To measure latency, jitter and TCP and UDP throughput in both directions in one run, use [Speed test](../speed-test/).
 
 :::warning
 A test without a speed limit uses all the bandwidth the path can give and a large part of the routers' CPU time, and other traffic on the link, routing protocols and management access suffer. On a link in use, set a speed limit or test when the link is quiet.
@@ -28,7 +28,7 @@ On the router that runs the server:
          allowed-addresses6:
   ```
 
-- [Device mode](../system-information-and-utilities/device-mode) allows the bandwidth test, on the server and on the client: `/system/device-mode/print` shows `bandwidth-test: yes`. Most routers that come with a factory device mode use the `home` or `basic` mode, which turn it off (CCR and 1100 series routers come in `advanced`). Turning it on needs physical access to the router, so check it before you install a router at a remote site.
+- [Device mode](../../system-information-and-utilities/device-mode/) allows the bandwidth test, on the server and on the client: `/system/device-mode/print` shows `bandwidth-test: yes`. Most routers that come with a factory device mode use the `home` or `basic` mode, which turn it off (CCR and 1100 series routers come in `advanced`). Turning it on needs physical access to the router, so check it before you install a router at a remote site.
 - A user on the server for the client to log in with, in a group with both the `test` and the `winbox` policy; the server checks both. The default `read` and `full` groups have both, so an existing administrator works too. A group with only these two policies is enough:
 
   ```ros
@@ -36,7 +36,7 @@ On the router that runs the server:
   /user/add name=btest group=btest password=change-this-password
   ```
 
-- The firewall accepts TCP port 2000 and UDP ports 2000-65535 from the client. The default firewall drops them from the WAN side; when the server is reachable only over the internet, add rules for the test, as in [Open the firewall for a test over the internet](speed-test#open-the-firewall-for-a-test-over-the-internet), and remove them afterwards.
+- The firewall accepts TCP port 2000 and UDP ports 2000-65535 from the client. The default firewall drops them from the WAN side; when the server is reachable only over the internet, add rules for the test, as in [Open the firewall for a test over the internet](../speed-test/#open-the-firewall-for-a-test-over-the-internet), and remove them afterwards.
 
 On the client, UDP tests in the `receive` and `both` directions need the server's UDP packets to arrive: a client behind NAT or a firewall that drops them receives nothing. Use TCP in that case, or accept UDP from the server on the client.
 
@@ -154,7 +154,7 @@ To test a link that compresses data, set `random-data=yes`: the test then sends 
 
 ## Test a router's forwarding capacity
 
-Generating and receiving the test traffic takes CPU time on the client and the server. To measure how much a router forwards, do not run the test from or to that router: connect three routers in a chain, run the server on one end, the client on the other, and test through the router in the middle. Route the end routers' subnets through the middle router, and watch `local-cpu-load` and `remote-cpu-load`: when an end router is near 100%, it limits the result, not the router in the middle. The end routers must be able to send and receive more than the router in the middle forwards. Use 1500-byte packets to measure the bit rate, and small UDP packets (`local-udp-tx-size=64`) to measure the packet rate, which limits most routers first. When one pair of routers cannot load the router under test, use more pairs or the [traffic generator](traffic-generator).
+Generating and receiving the test traffic takes CPU time on the client and the server. To measure how much a router forwards, do not run the test from or to that router: connect three routers in a chain, run the server on one end, the client on the other, and test through the router in the middle. Route the end routers' subnets through the middle router, and watch `local-cpu-load` and `remote-cpu-load`: when an end router is near 100%, it limits the result, not the router in the middle. The end routers must be able to send and receive more than the router in the middle forwards. Use 1500-byte packets to measure the bit rate, and small UDP packets (`local-udp-tx-size=64`) to measure the packet rate, which limits most routers first. When one pair of routers cannot load the router under test, use more pairs or the [traffic generator](../traffic-generator/).
 
 ## Secure the server
 
@@ -206,4 +206,4 @@ The client opens a TCP connection to port 2000 of the server (the `btest` servic
 
 `local-udp-tx-size` and `remote-udp-tx-size` set the IP packet size: 1500 bytes is 1472 bytes of UDP data. The UDP rate counts the IP packets, the TCP rate the TCP data. Interface counters also include the Ethernet header, so they show slightly more than the test.
 
-For all parameters, see the [`/tool/bandwidth-test`](../cli-reference/tool/bandwidth-test), [`/tool/bandwidth-server`](../cli-reference/tool/bandwidth-server/) and [`/tool/bandwidth-server/session`](../cli-reference/tool/bandwidth-server/session) CLI reference.
+For all parameters, see the [`/tool/bandwidth-test`](../../cli-reference/tool/bandwidth-test/), [`/tool/bandwidth-server`](../../cli-reference/tool/bandwidth-server/) and [`/tool/bandwidth-server/session`](../../cli-reference/tool/bandwidth-server/session/) CLI reference.

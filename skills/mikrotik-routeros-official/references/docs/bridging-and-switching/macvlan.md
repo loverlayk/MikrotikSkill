@@ -158,4 +158,4 @@ VLAN: a VLAN interface adds an 802.1Q tag and separates broadcast domains, where
 a MAC address to the same segment.
 
 The menu and its arguments are described in the
-[`/interface/macvlan`](../cli-reference/interface/macvlan) CLI reference.
+[`/interface/macvlan`](../../cli-reference/interface/macvlan/) CLI reference.

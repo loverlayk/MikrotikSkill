@@ -23,14 +23,14 @@ This guide uses **tb-postgres**, a single instance of ThingsBoard with a Postgre
 
 ## Summary
 
-Read the [container](../) guide first, especially the [disclaimer](../#disclaimer) and the [requirements](../#requirements): the `container` package must be installed and containers enabled in device-mode. The MQTT test needs the `iot` package.
+Read the [container](../../) guide first, especially the [disclaimer](../../#disclaimer) and the [requirements](../../#requirements): the `container` package must be installed and containers enabled in device-mode. The MQTT test needs the `iot` package.
 
 The tb-postgres image is available for ARM64 and AMD64 (CHR and x86) only; check its [tags](https://hub.docker.com/r/thingsboard/tb-postgres/tags) for the current list.
 
 ThingsBoard is a server that needs more resources than most containers:
 
 - **Disk** - the image takes about 1 GB to download and about 1.1 GB after extraction, and the database grows with the data that you store. This example uses an external disk, `disk1`; plan a reserve, especially if you run more containers.
-- **RAM** - the ThingsBoard documentation recommends at least 1 GB of RAM for a single instance with PostgreSQL and a light load (a few messages per second), and 2-4 GB for more. ThingsBoard alone, without load, uses about 750 MB; on a router with 1 GB of RAM, little memory is left for RouterOS and other services, so use a device with more RAM. See [Memory](../#memory) for how to limit the memory that a container uses.
+- **RAM** - the ThingsBoard documentation recommends at least 1 GB of RAM for a single instance with PostgreSQL and a light load (a few messages per second), and 2-4 GB for more. ThingsBoard alone, without load, uses about 750 MB; on a router with 1 GB of RAM, little memory is left for RouterOS and other services, so use a device with more RAM. See [Memory](../../#memory) for how to limit the memory that a container uses.
 
 ## Configuration
 
@@ -98,7 +98,7 @@ Mount folders for the data (including the database) and for the logs:
 
 ### Image
 
-This example downloads the image from Docker Hub (see [Registry](../#registry)); you can also import it from a [.tar](../#option-b-import-image-from-pc) file. Set the directory where the downloaded image is extracted:
+This example downloads the image from Docker Hub (see [Registry](../../#registry)); you can also import it from a [.tar](../../#option-b-import-image-from-pc) file. Set the directory where the downloaded image is extracted:
 
 ```routeros
 /container/config/set tmpdir=disk1/pull
@@ -306,4 +306,4 @@ Add the broker with the router's address from the 8883 forwarding rule, and publ
 
 The value appears in the device's **Latest telemetry** tab in ThingsBoard.
 
-For the commands used in this guide, see [`/container`](../../cli-reference/container/container.md), [`/container/config`](../../cli-reference/container/config), [`/container/mounts`](../../cli-reference/container/mounts), [`/container/envs`](../../cli-reference/container/envs), [`/certificate`](../../cli-reference/certificate/certificate.md), [`/iot/mqtt/brokers`](../../cli-reference/iot/mqtt/brokers) and [`/iot/mqtt/publish`](../../cli-reference/iot/mqtt/publish).
+For the commands used in this guide, see [`/container`](../../cli-reference/container/container.md), [`/container/config`](../../../cli-reference/container/config/), [`/container/mounts`](../../../cli-reference/container/mounts/), [`/container/envs`](../../../cli-reference/container/envs/), [`/certificate`](../../cli-reference/certificate/certificate.md), [`/iot/mqtt/brokers`](../../../cli-reference/iot/mqtt/brokers/) and [`/iot/mqtt/publish`](../../../cli-reference/iot/mqtt/publish/).

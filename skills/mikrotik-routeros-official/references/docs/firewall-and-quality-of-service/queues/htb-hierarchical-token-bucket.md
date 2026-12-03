@@ -4,7 +4,7 @@
 
 # HTB (Hierarchical Token Bucket)
 
-HTB (Hierarchical Token Bucket) is a classful queuing discipline for rate limiting and burst handling. RouterOS uses a modified version of HTB in [Simple queues](./simple-queue) and [Queue trees](./queue-tree). This page describes HTB as RouterOS implements it: the token bucket of a queue, the two rate limits, priority, and how a queue structure shares a rate.
+HTB (Hierarchical Token Bucket) is a classful queuing discipline for rate limiting and burst handling. RouterOS uses a modified version of HTB in [Simple queues](../simple-queue/) and [Queue trees](../queue-tree/). This page describes HTB as RouterOS implements it: the token bucket of a queue, the two rate limits, priority, and how a queue structure shares a rate.
 
 ## How a queue passes packets
 
@@ -30,8 +30,8 @@ In a multi-level queue structure, tokens used in a child queue are also charged 
 
 The size of the packet queue, the sequence in which packets are added to it, and when packets are discarded are determined by:
 
-- the queue type that the queue uses (`queue`) - see [Queue types](./queue-types)
-- the queue size of that queue type - see [Queue size](./queue-size)
+- the queue type that the queue uses (`queue`) - see [Queue types](../queue-types/)
+- the queue size of that queue type - see [Queue size](../queue-size/)
 
 ### Token rate selection (black part of the diagram)
 
@@ -41,7 +41,7 @@ The maximal token rate at any given time is equal to the highest active value of
 - `max-limit`: maximal data rate of the queue.
 - `burst-limit`: maximal data rate of the queue while the burst is active.
 
-`burst-limit` is active only when the burst is in the allowed state, see [Queue Burst](./queue-burst).
+`burst-limit` is active only when the burst is in the allowed state, see [Queue Burst](../queue-burst/).
 
 When `limit-at` is the highest value, extra tokens are issued to compensate for all the tokens that were not borrowed from the parent queue.
 
@@ -62,7 +62,7 @@ add chain=forward action=mark-packet new-packet-mark=pc1_traffic \
 ```
 
 :::note
-Mangle rules do not process [FastTracked](../packet-flow-in-routeros#fasttrack) packets, and the default configuration FastTracks established connections. Keep the connections that the queues have to limit out of FastTrack, see [Packet marks and FastTrack](./queue-tree#packet-marks-and-fasttrack). This applies to all examples on this page.
+Mangle rules do not process [FastTracked](../../packet-flow-in-routeros/#fasttrack) packets, and the default configuration FastTracks established connections. Keep the connections that the queues have to limit out of FastTrack, see [Packet marks and FastTrack](../queue-tree/#packet-marks-and-fasttrack). This applies to all examples on this page.
 :::
 
 ### Default queue bucket
@@ -97,7 +97,7 @@ If the bucket is full, the next 100 Mb of traffic passes through the queue at an
 
 When the bucket is empty, the rate of the queue returns to 10 Mbit/s.
 
-The bucket permits a type of burstiness of the traffic that passes through the queue. The behavior is similar to the [burst](./queue-burst) feature, but it has no upper limit of the burst rate. A queue structure adds this limit.
+The bucket permits a type of burstiness of the traffic that passes through the queue. The behavior is similar to the [burst](../queue-burst/) feature, but it has no upper limit of the burst rate. A queue structure adds this limit.
 
 ### Large child queue bucket, small parent queue bucket
 

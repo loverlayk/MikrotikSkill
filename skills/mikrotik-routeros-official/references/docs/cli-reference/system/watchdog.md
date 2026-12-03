@@ -7,7 +7,7 @@
 ## system/watchdog 
 **Type:** Settings Directory
 
-Reboots the router when the system stops responding (the software watchdog timer) or when one IP address stops answering pings (the ping watchdog), and writes a support output file after a software failure. See [Watchdog](../../diagnostics-monitoring-and-troubleshooting/watchdog).
+Reboots the router when the system stops responding (the software watchdog timer) or when one IP address stops answering pings (the ping watchdog), and writes a support output file after a software failure. See [Watchdog](../../../diagnostics-monitoring-and-troubleshooting/watchdog/).
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="watch-address" typ="alt { ip: ipAddr

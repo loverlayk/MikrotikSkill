@@ -18,7 +18,7 @@ The default configuration already does this. To set it up yourself:
    /ip/dns/set allow-remote-requests=yes
    ```
 
-2. Give the router's address to your DHCP clients as their DNS server: set `dns-server` in `/ip/dhcp-server/network`, for example to 192.168.88.1 (see [DHCP server](./dhcp/server)).
+2. Give the router's address to your DHCP clients as their DNS server: set `dns-server` in `/ip/dhcp-server/network`, for example to 192.168.88.1 (see [DHCP server](../dhcp/server/)).
 
 The router gets its upstream servers from other services, for example from the ISP through the DHCP client on the WAN port. They show up as `dynamic-servers` in `/ip/dns/print`. To use other upstream servers, set them in `servers`. The router tries them before the dynamic ones:
 
@@ -84,7 +84,7 @@ Columns: NAME, TYPE, ADDRESS, TTL
 - The router also answers reverse lookups (PTR) for these addresses.
 - With `match-subdomain=yes`, an entry answers for the name and for every name below it, for example `www.example.lan`.
 
-The DHCP server and IP neighbor discovery add static entries by themselves, flagged `D` (dynamic), when their `add-dns-entries` setting is on. See [DHCP server](./dhcp/server) and [`/ip/neighbor/discovery-settings`](../cli-reference/ip/neighbor/discovery-settings).
+The DHCP server and IP neighbor discovery add static entries by themselves, flagged `D` (dynamic), when their `add-dns-entries` setting is on. See [DHCP server](../dhcp/server/) and [`/ip/neighbor/discovery-settings`](../../cli-reference/ip/neighbor/discovery-settings/).
 
 ## Send a domain to another DNS server
 
@@ -126,7 +126,7 @@ Columns: LIST, ADDRESS, CREATION-TIME
 1 D example-com  198.51.100.11  2026-09-24 12:32:52
 ```
 
-Use the list in firewall rules, or in mangle rules to route the traffic of a domain differently (see [Policy routing](../user-guides/routing-and-networking-protocols/policy-routing)). The router removes an entry when the TTL of the answer has passed, plus `address-list-extra-time` from `/ip/dns`. Only the queries of devices add entries. The router's own lookups, for example with `:resolve`, do not.
+Use the list in firewall rules, or in mangle rules to route the traffic of a domain differently (see [Policy routing](../../user-guides/routing-and-networking-protocols/policy-routing/)). The router removes an entry when the TTL of the answer has passed, plus `address-list-extra-time` from `/ip/dns`. Only the queries of devices add entries. The router's own lookups, for example with `:resolve`, do not.
 
 ## Block ads with adlists
 
@@ -175,7 +175,7 @@ With DNS over HTTPS (DoH), the router sends its upstream queries encrypted, over
 /ip/dns/set use-doh-server=https://cloudflare-dns.com/dns-query verify-doh-cert=yes
 ```
 
-Keep `servers` or `dynamic-servers`, or add a static entry for the DoH server's host name: the router looks up that name through its normal DNS servers. With `verify-doh-cert=yes`, the router checks the server's certificate against the built-in trust store and the certificates in `/certificate` (see [Certificates](../authentication-authorization-accounting/certificates#built-in-trust-store-authorities)).
+Keep `servers` or `dynamic-servers`, or add a static entry for the DoH server's host name: the router looks up that name through its normal DNS servers. With `verify-doh-cert=yes`, the router checks the server's certificate against the built-in trust store and the certificates in `/certificate` (see [Certificates](../../authentication-authorization-accounting/certificates/#built-in-trust-store-authorities)).
 
 Some DoH services need HTTP/2, which only ARM64 and x86 devices, including CHR, support:
 
@@ -282,4 +282,4 @@ Names are matched in lower case. The cache answers with the remaining TTL.
 - The router repeats IPv4 mDNS (UDP port 5353 to 224.0.0.251), and sends the packets from its own address on the other interfaces. IPv6 mDNS (ff02::fb) is not repeated.
 - Layer 3 tunnels such as WireGuard carry no multicast, so mDNS cannot be repeated over them.
 
-For all properties, see [`/ip/dns`](../cli-reference/ip/dns/), [`/ip/dns/static`](../cli-reference/ip/dns/static), [`/ip/dns/adlist`](../cli-reference/ip/dns/adlist/) and [`/ip/dns/forwarders`](../cli-reference/ip/dns/forwarders) in the CLI reference.
+For all properties, see [`/ip/dns`](../../cli-reference/ip/dns/), [`/ip/dns/static`](../../cli-reference/ip/dns/static/), [`/ip/dns/adlist`](../../cli-reference/ip/dns/adlist/) and [`/ip/dns/forwarders`](../../cli-reference/ip/dns/forwarders/) in the CLI reference.

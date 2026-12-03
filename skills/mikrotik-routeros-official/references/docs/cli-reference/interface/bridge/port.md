@@ -32,7 +32,7 @@ Path cost to the interface, used by STP and RSTP to determine the best path, and
 /interface/bridge/port/set [find interface=sfp28-1] !path-cost
 ```
 
-Use [port monitor](./monitor) to observe the applied path cost. This property has no effect when `protocol-mode` is set to `none`.
+Use [port monitor](monitor/) to observe the applied path cost. This property has no effect when `protocol-mode` is set to `none`.
 </ArgTableRow>
 <ArgTableRow arg="internal-path-cost" typ="num">
 Path cost to the interface for MSTI0 inside a region. If not set, the bridge determines the cost automatically from the interface speed and the `port-cost-mode` setting. Clear a manual value with `!internal-path-cost`:
@@ -41,7 +41,7 @@ Path cost to the interface for MSTI0 inside a region. If not set, the bridge det
 /interface/bridge/port/set [find interface=sfp28-1] !internal-path-cost
 ```
 
-Use [port monitor](./monitor) to observe the applied internal path cost. This property only has an effect when `protocol-mode` is set to `mstp`.
+Use [port monitor](monitor/) to observe the applied internal path cost. This property only has an effect when `protocol-mode` is set to `mstp`.
 </ArgTableRow>
 <ArgTableRow arg="edge" typ="enum (auto | yes | no | yes-discover | no-discover) { auto:0, yes:1, no:2, yes-discover:3, no-discover:4 }">
 Whether the port is an edge port, and whether it can automatically discover that it is one. Edge ports connect to a LAN with no other bridges, so they skip the learning and listening states and move straight to forwarding.

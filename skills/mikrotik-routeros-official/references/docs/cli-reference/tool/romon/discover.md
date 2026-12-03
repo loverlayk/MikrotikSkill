@@ -7,7 +7,7 @@
 ## tool/romon/discover 
 **Type:** Command
 
-Discover the routers reachable through the [RoMON](../../../management-tools/romon) overlay network. The table refreshes continuously (stop with `q`); `duration` stops after the given time.
+Discover the routers reachable through the [RoMON](../../../../management-tools/romon/) overlay network. The table refreshes continuously (stop with `q`); `duration` stops after the given time.
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="A" typ="active">active</ArgTableRow>

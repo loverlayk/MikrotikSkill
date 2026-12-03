@@ -37,14 +37,14 @@ Type of the item:
 - `hardware` - a physical disk attached to the router, for example in a USB, SATA or NVMe slot.
 - `partition` - a partition on a hardware disk (see `parent`).
 - `file` - a file mounted as a block device (loop), for example a swap file or a mounted `.iso` / `.squashfs` image.
-- `tmpfs` - a folder in RAM, see [Tmpfs](../../storage/tmpfs).
-- `ramdisk` - part of RAM used as a block device, see [Ramdisk](../../storage/ramdisk) (storage package).
+- `tmpfs` - a folder in RAM, see [Tmpfs](../../storage/tmpfs/).
+- `ramdisk` - part of RAM used as a block device, see [Ramdisk](../../storage/ramdisk/) (storage package).
 - `raid` - a RAID array built from several disks, see [RAID](../../storage/raid/) (storage package).
-- `crypted` - a dm-crypt encrypted block device, see [Encrypted storage](../../storage/encrypted-storage) (storage package).
-- `nvme-tcp` - a disk mounted over NVMe over TCP, see [NVMe over TCP](../../storage/nvme-over-tcp) (storage package).
-- `iscsi` - an iSCSI target mounted as a disk, see [iSCSI](../../storage/iscsi) (storage package).
-- `nfs` - an NFS share mounted as a disk, see [NFS](../../storage/nfs) (storage package).
-- `smb` - an SMB share mounted as a disk, see [SMB](../../storage/smb) (storage package).
+- `crypted` - a dm-crypt encrypted block device, see [Encrypted storage](../../storage/encrypted-storage/) (storage package).
+- `nvme-tcp` - a disk mounted over NVMe over TCP, see [NVMe over TCP](../../storage/nvme-over-tcp/) (storage package).
+- `iscsi` - an iSCSI target mounted as a disk, see [iSCSI](../../storage/iscsi/) (storage package).
+- `nfs` - an NFS share mounted as a disk, see [NFS](../../storage/nfs/) (storage package).
+- `smb` - an SMB share mounted as a disk, see [SMB](../../storage/smb/) (storage package).
 - `sshfs` - a remote folder mounted over SSH.
 </ArgTableRow>
 <ArgTableRow arg="slot" typ="string">Name of the disk item, normally based on where the device is physically connected, for example `nvme1` or `usb1`. The name is assigned automatically and can be set manually. Other commands and `parent` refer to the disk by this name.</ArgTableRow>
@@ -58,7 +58,7 @@ Template of the mount point, the folder under which the file system appears in `
 - `[fs-label]` - the file system label.
 - `[fs-uuid]` - the file system UUID.
 - `[fs]` - the file system type.
-Variables can be combined, for example `[model]-[fs]`. An empty template is rejected, and `unset mount-point-template` restores the default `[slot]`. The default for newly added disks is set by `default-mount-point-template` in [`settings`](settings). See [Disks](../../hardware/disks/).
+Variables can be combined, for example `[model]-[fs]`. An empty template is rejected, and `unset mount-point-template` restores the default `[slot]`. The default for newly added disks is set by `default-mount-point-template` in [`settings`](settings/). See [Disks](../../hardware/disks/).
 </ArgTableRow>
 <ArgTableRow arg="mount-filesystem" typ="bool">Whether the device's file system is mounted, so its files are available in `/file`. `mount-filesystem=no` unmounts the file system, which is required before `/disk check` or `/disk repair`. Default: yes.</ArgTableRow>
 <ArgTableRow arg="mount-read-only" typ="bool">Whether the mounted file system is read-only. Default: no.</ArgTableRow>
@@ -82,46 +82,46 @@ See [RAID](../../storage/raid/).
 <ArgTableRow arg="raid-master" typ="enum (none)" syscap="storage">RAID block device a disk belongs to. Set it together with `raid-role` on the member disks to add them to an array created with `add type=raid ...`. On the RAID item itself it is `none`.</ArgTableRow>
 <ArgTableRow arg="raid-role" typ="num" syscap="storage">Position of the disk within the RAID array, set with `raid-master`, starting from 0, or `spare` to mark the disk as a hot spare.</ArgTableRow>
 <ArgTableRow arg="raid-member-failed" typ="bool" syscap="storage">Marks a drive as failed in the RAID array. Used when a non-failed drive needs to be replaced.</ArgTableRow>
-<ArgTableRow arg="nvme-tcp-export" typ="bool" syscap="storage">Whether the device is exported as an NVMe-over-TCP target, so other devices can mount it. Default: no. See [NVMe over TCP](../../storage/nvme-over-tcp).</ArgTableRow>
-<ArgTableRow arg="nvme-tcp-server-port" typ="num" syscap="storage">Port on which the NVMe-over-TCP server accepts connections from initiators. See [NVMe over TCP](../../storage/nvme-over-tcp).</ArgTableRow>
-<ArgTableRow arg="nvme-tcp-server-nqn" typ="string" syscap="storage">NVMe Qualified Name (NQN) of the exported device, used by initiators to connect. See [NVMe over TCP](../../storage/nvme-over-tcp).</ArgTableRow>
-<ArgTableRow arg="nvme-tcp-server-allow-host-name" typ="string" syscap="storage">Hostnames allowed to connect to the NVMe-over-TCP server, for host-based access control. See [NVMe over TCP](../../storage/nvme-over-tcp).</ArgTableRow>
-<ArgTableRow arg="nvme-tcp-server-password" typ="string" syscap="storage">Password the NVMe-over-TCP server requires from initiators. See [NVMe over TCP](../../storage/nvme-over-tcp).</ArgTableRow>
-<ArgTableRow arg="nvme-tcp-address" typ="ipAddr" syscap="storage">IP address of the NVMe-over-TCP target (host) to mount, on the `nvme-tcp` client. See [NVMe over TCP](../../storage/nvme-over-tcp).</ArgTableRow>
-<ArgTableRow arg="nvme-tcp-nqn" typ="string" syscap="storage">NVMe Qualified Name (NQN) of the target on the server to mount, on the `nvme-tcp` client. See [NVMe over TCP](../../storage/nvme-over-tcp).</ArgTableRow>
-<ArgTableRow arg="nvme-tcp-host-name" typ="string" syscap="storage">Hostname the `nvme-tcp` initiator (client) identifies itself with; used for identification and authentication on the server. See [NVMe over TCP](../../storage/nvme-over-tcp).</ArgTableRow>
-<ArgTableRow arg="nvme-tcp-password" typ="string" syscap="storage">Password used to authenticate the NVMe-over-TCP connection to the server. See [NVMe over TCP](../../storage/nvme-over-tcp).</ArgTableRow>
-<ArgTableRow arg="nvme-tcp-port" typ="num" syscap="storage">Port the NVMe-over-TCP target listens on for connections from initiators. Default: 4420. See [NVMe over TCP](../../storage/nvme-over-tcp).</ArgTableRow>
-<ArgTableRow arg="iscsi-export" typ="bool" syscap="storage">Whether the device is exported as an iSCSI target. Default: no. See [iSCSI](../../storage/iscsi).</ArgTableRow>
-<ArgTableRow arg="iscsi-server-port" typ="num" syscap="storage">Port the iSCSI server listens on. See [iSCSI](../../storage/iscsi).</ArgTableRow>
-<ArgTableRow arg="iscsi-server-iqn" typ="string" syscap="storage">iSCSI Qualified Name (IQN) of the iSCSI server, by default `iqn.2000-02.com.mikrotik:<slot>`. See [iSCSI](../../storage/iscsi).</ArgTableRow>
-<ArgTableRow arg="iscsi-port" typ="num" syscap="storage">Port the iSCSI target listens on for connections from initiators. Default: 3260. See [iSCSI](../../storage/iscsi).</ArgTableRow>
-<ArgTableRow arg="iscsi-address" typ="ipAddr" syscap="storage">IP address of the iSCSI target (host) to mount, on the `iscsi` client. See [iSCSI](../../storage/iscsi).</ArgTableRow>
-<ArgTableRow arg="iscsi-iqn" typ="string" syscap="storage">iSCSI Qualified Name (IQN) of the target to mount, on the `iscsi` client. See [iSCSI](../../storage/iscsi).</ArgTableRow>
-<ArgTableRow arg="nfs-sharing" typ="bool" syscap="storage">Whether the device is shared with NFS, so network clients can mount it. Default: no. See [NFS](../../storage/nfs).</ArgTableRow>
-<ArgTableRow arg="nfs-address" typ="ipAddr" syscap="storage">IP address of the NFS server to mount, on the `nfs` client. See [NFS](../../storage/nfs).</ArgTableRow>
-<ArgTableRow arg="nfs-share" typ="string" syscap="storage">Folder to mount on the NFS server, on the `nfs` client. See [NFS](../../storage/nfs).</ArgTableRow>
-<ArgTableRow arg="smb-sharing" typ="bool">Whether the device is shared through the built-in SMB server (`/ip/smb`) when it is mounted. With `auto-smb-sharing=yes` in [`settings`](settings) it is enabled automatically. Default: no.</ArgTableRow>
-<ArgTableRow arg="smb-server-user" typ="enum ()">SMB user of the auto-created share of this disk; the default for new disks is taken from `auto-smb-user` in [`settings`](settings).</ArgTableRow>
+<ArgTableRow arg="nvme-tcp-export" typ="bool" syscap="storage">Whether the device is exported as an NVMe-over-TCP target, so other devices can mount it. Default: no. See [NVMe over TCP](../../storage/nvme-over-tcp/).</ArgTableRow>
+<ArgTableRow arg="nvme-tcp-server-port" typ="num" syscap="storage">Port on which the NVMe-over-TCP server accepts connections from initiators. See [NVMe over TCP](../../storage/nvme-over-tcp/).</ArgTableRow>
+<ArgTableRow arg="nvme-tcp-server-nqn" typ="string" syscap="storage">NVMe Qualified Name (NQN) of the exported device, used by initiators to connect. See [NVMe over TCP](../../storage/nvme-over-tcp/).</ArgTableRow>
+<ArgTableRow arg="nvme-tcp-server-allow-host-name" typ="string" syscap="storage">Hostnames allowed to connect to the NVMe-over-TCP server, for host-based access control. See [NVMe over TCP](../../storage/nvme-over-tcp/).</ArgTableRow>
+<ArgTableRow arg="nvme-tcp-server-password" typ="string" syscap="storage">Password the NVMe-over-TCP server requires from initiators. See [NVMe over TCP](../../storage/nvme-over-tcp/).</ArgTableRow>
+<ArgTableRow arg="nvme-tcp-address" typ="ipAddr" syscap="storage">IP address of the NVMe-over-TCP target (host) to mount, on the `nvme-tcp` client. See [NVMe over TCP](../../storage/nvme-over-tcp/).</ArgTableRow>
+<ArgTableRow arg="nvme-tcp-nqn" typ="string" syscap="storage">NVMe Qualified Name (NQN) of the target on the server to mount, on the `nvme-tcp` client. See [NVMe over TCP](../../storage/nvme-over-tcp/).</ArgTableRow>
+<ArgTableRow arg="nvme-tcp-host-name" typ="string" syscap="storage">Hostname the `nvme-tcp` initiator (client) identifies itself with; used for identification and authentication on the server. See [NVMe over TCP](../../storage/nvme-over-tcp/).</ArgTableRow>
+<ArgTableRow arg="nvme-tcp-password" typ="string" syscap="storage">Password used to authenticate the NVMe-over-TCP connection to the server. See [NVMe over TCP](../../storage/nvme-over-tcp/).</ArgTableRow>
+<ArgTableRow arg="nvme-tcp-port" typ="num" syscap="storage">Port the NVMe-over-TCP target listens on for connections from initiators. Default: 4420. See [NVMe over TCP](../../storage/nvme-over-tcp/).</ArgTableRow>
+<ArgTableRow arg="iscsi-export" typ="bool" syscap="storage">Whether the device is exported as an iSCSI target. Default: no. See [iSCSI](../../storage/iscsi/).</ArgTableRow>
+<ArgTableRow arg="iscsi-server-port" typ="num" syscap="storage">Port the iSCSI server listens on. See [iSCSI](../../storage/iscsi/).</ArgTableRow>
+<ArgTableRow arg="iscsi-server-iqn" typ="string" syscap="storage">iSCSI Qualified Name (IQN) of the iSCSI server, by default `iqn.2000-02.com.mikrotik:<slot>`. See [iSCSI](../../storage/iscsi/).</ArgTableRow>
+<ArgTableRow arg="iscsi-port" typ="num" syscap="storage">Port the iSCSI target listens on for connections from initiators. Default: 3260. See [iSCSI](../../storage/iscsi/).</ArgTableRow>
+<ArgTableRow arg="iscsi-address" typ="ipAddr" syscap="storage">IP address of the iSCSI target (host) to mount, on the `iscsi` client. See [iSCSI](../../storage/iscsi/).</ArgTableRow>
+<ArgTableRow arg="iscsi-iqn" typ="string" syscap="storage">iSCSI Qualified Name (IQN) of the target to mount, on the `iscsi` client. See [iSCSI](../../storage/iscsi/).</ArgTableRow>
+<ArgTableRow arg="nfs-sharing" typ="bool" syscap="storage">Whether the device is shared with NFS, so network clients can mount it. Default: no. See [NFS](../../storage/nfs/).</ArgTableRow>
+<ArgTableRow arg="nfs-address" typ="ipAddr" syscap="storage">IP address of the NFS server to mount, on the `nfs` client. See [NFS](../../storage/nfs/).</ArgTableRow>
+<ArgTableRow arg="nfs-share" typ="string" syscap="storage">Folder to mount on the NFS server, on the `nfs` client. See [NFS](../../storage/nfs/).</ArgTableRow>
+<ArgTableRow arg="smb-sharing" typ="bool">Whether the device is shared through the built-in SMB server (`/ip/smb`) when it is mounted. With `auto-smb-sharing=yes` in [`settings`](settings/) it is enabled automatically. Default: no.</ArgTableRow>
+<ArgTableRow arg="smb-server-user" typ="enum ()">SMB user of the auto-created share of this disk; the default for new disks is taken from `auto-smb-user` in [`settings`](settings/).</ArgTableRow>
 <ArgTableRow arg="smb-server-password" typ="string">Password of the SMB user of the auto-created share.</ArgTableRow>
 <ArgTableRow arg="smb-server-encryption" typ="bool">Whether connections to the SMB share of this disk must be encrypted.</ArgTableRow>
-<ArgTableRow arg="smb-address" typ="ipAddr">IP address of the SMB server to mount, on the `smb` client. See [SMB](../../storage/smb).</ArgTableRow>
-<ArgTableRow arg="smb-share" typ="string">Name of the share to mount on the server, on the `smb` client. See [SMB](../../storage/smb).</ArgTableRow>
-<ArgTableRow arg="smb-user" typ="string">SMB user to authenticate with, on the `smb` client. See [SMB](../../storage/smb).</ArgTableRow>
+<ArgTableRow arg="smb-address" typ="ipAddr">IP address of the SMB server to mount, on the `smb` client. See [SMB](../../storage/smb/).</ArgTableRow>
+<ArgTableRow arg="smb-share" typ="string">Name of the share to mount on the server, on the `smb` client. See [SMB](../../storage/smb/).</ArgTableRow>
+<ArgTableRow arg="smb-user" typ="string">SMB user to authenticate with, on the `smb` client. See [SMB](../../storage/smb/).</ArgTableRow>
 <ArgTableRow arg="smb-password" typ="string">Password of the SMB user, on the `smb` client.</ArgTableRow>
 <ArgTableRow arg="smb-encryption" typ="bool">Whether the connection to the remote SMB share is encrypted, on the `smb` client.</ArgTableRow>
-<ArgTableRow arg="media-sharing" typ="bool">Whether the device is shared through the DLNA media server (`/ip/media`) when it is mounted. With `auto-media-sharing=yes` in [`settings`](settings) it is enabled automatically. Default: no.</ArgTableRow>
+<ArgTableRow arg="media-sharing" typ="bool">Whether the device is shared through the DLNA media server (`/ip/media`) when it is mounted. With `auto-media-sharing=yes` in [`settings`](settings/) it is enabled automatically. Default: no.</ArgTableRow>
 <ArgTableRow arg="media-interface" typ="iface_enum { none }">Interface the DLNA media server uses for the share of this disk, set together with `media-sharing=yes`.</ArgTableRow>
-<ArgTableRow arg="tmpfs-max-size" typ="num">Maximum size of a `tmpfs` folder, in decimal units (`100M` is 100 000 000 bytes). The folder uses RAM only for the files stored in it. When the size is not set (it reads `0`), the folder can grow to about half of the RAM. RouterOS adds up the maximum sizes of all tmpfs folders, counting a folder without `tmpfs-max-size` as half of the RAM, and refuses a new size when the total is more than the router can provide (`too much memory requested for tmpfs/ramdisk`). The size in `print` is rounded up to whole 4 KiB memory pages. A new value applies at once, also to a mounted folder. The contents of a `tmpfs` are lost on reboot or power loss. See [Tmpfs](../../storage/tmpfs). Default: not set.</ArgTableRow>
-<ArgTableRow arg="ramdisk-size" typ="num" syscap="storage">Size of the RAM block device created with `type=ramdisk`, rounded up to a multiple of 16 KiB. The RAM is not reserved when the ramdisk is added. A reboot or power loss clears it: the ramdisk stays, but empty and without a file system, so format it again. Needs the `rose-storage` package. See [Ramdisk](../../storage/ramdisk).</ArgTableRow>
-<ArgTableRow arg="crypted-backend" typ="enum (none)" syscap="storage">The drive or partition to encrypt with `type=crypted`. See [Encrypted storage](../../storage/encrypted-storage).</ArgTableRow>
-<ArgTableRow arg="encryption-key" typ="string" syscap="storage">The key used to decrypt the `crypted` device. See [Encrypted storage](../../storage/encrypted-storage).</ArgTableRow>
-<ArgTableRow arg="self-encryption-password" typ="string" syscap="storage">Password that enables TCG-Opal self-encryption on a supported (SED) drive; unsetting it disables self-encryption. See [Self-encrypting drives](../../storage/self-encrypting-drives).</ArgTableRow>
-<ArgTableRow arg="sshfs-address" typ="string">Address (IP address or hostname) of the SSH server to mount, for `type=sshfs`. See [SSHFS](../../storage/sshfs).</ArgTableRow>
-<ArgTableRow arg="sshfs-port" typ="num">Port of the SSH server to connect to, for `type=sshfs` (default: 22). See [SSHFS](../../storage/sshfs).</ArgTableRow>
-<ArgTableRow arg="sshfs-user" typ="string">User to log in to the remote SSH server with, for `type=sshfs`. See [SSHFS](../../storage/sshfs).</ArgTableRow>
-<ArgTableRow arg="sshfs-password" typ="string">Password of the remote SSH user, for `type=sshfs`. See [SSHFS](../../storage/sshfs).</ArgTableRow>
-<ArgTableRow arg="sshfs-path" typ="string">Path on the remote SSH server to mount, for `type=sshfs`. See [SSHFS](../../storage/sshfs).</ArgTableRow>
+<ArgTableRow arg="tmpfs-max-size" typ="num">Maximum size of a `tmpfs` folder, in decimal units (`100M` is 100 000 000 bytes). The folder uses RAM only for the files stored in it. When the size is not set (it reads `0`), the folder can grow to about half of the RAM. RouterOS adds up the maximum sizes of all tmpfs folders, counting a folder without `tmpfs-max-size` as half of the RAM, and refuses a new size when the total is more than the router can provide (`too much memory requested for tmpfs/ramdisk`). The size in `print` is rounded up to whole 4 KiB memory pages. A new value applies at once, also to a mounted folder. The contents of a `tmpfs` are lost on reboot or power loss. See [Tmpfs](../../storage/tmpfs/). Default: not set.</ArgTableRow>
+<ArgTableRow arg="ramdisk-size" typ="num" syscap="storage">Size of the RAM block device created with `type=ramdisk`, rounded up to a multiple of 16 KiB. The RAM is not reserved when the ramdisk is added. A reboot or power loss clears it: the ramdisk stays, but empty and without a file system, so format it again. Needs the `rose-storage` package. See [Ramdisk](../../storage/ramdisk/).</ArgTableRow>
+<ArgTableRow arg="crypted-backend" typ="enum (none)" syscap="storage">The drive or partition to encrypt with `type=crypted`. See [Encrypted storage](../../storage/encrypted-storage/).</ArgTableRow>
+<ArgTableRow arg="encryption-key" typ="string" syscap="storage">The key used to decrypt the `crypted` device. See [Encrypted storage](../../storage/encrypted-storage/).</ArgTableRow>
+<ArgTableRow arg="self-encryption-password" typ="string" syscap="storage">Password that enables TCG-Opal self-encryption on a supported (SED) drive; unsetting it disables self-encryption. See [Self-encrypting drives](../../storage/self-encrypting-drives/).</ArgTableRow>
+<ArgTableRow arg="sshfs-address" typ="string">Address (IP address or hostname) of the SSH server to mount, for `type=sshfs`. See [SSHFS](../../storage/sshfs/).</ArgTableRow>
+<ArgTableRow arg="sshfs-port" typ="num">Port of the SSH server to connect to, for `type=sshfs` (default: 22). See [SSHFS](../../storage/sshfs/).</ArgTableRow>
+<ArgTableRow arg="sshfs-user" typ="string">User to log in to the remote SSH server with, for `type=sshfs`. See [SSHFS](../../storage/sshfs/).</ArgTableRow>
+<ArgTableRow arg="sshfs-password" typ="string">Password of the remote SSH user, for `type=sshfs`. See [SSHFS](../../storage/sshfs/).</ArgTableRow>
+<ArgTableRow arg="sshfs-path" typ="string">Path on the remote SSH server to mount, for `type=sshfs`. See [SSHFS](../../storage/sshfs/).</ArgTableRow>
 <ArgTableRow arg="swap" typ="bool">Use the device as swap space. Swap is used only by containers, and its usable size is limited to 10 times the device's RAM. It applies to a whole disk or partition, or to a file with `type=file`. See [Disks](../../hardware/disks/).</ArgTableRow>
 <ArgTableRow arg="file-path" typ="file">Path and name of the file mounted as a block device with `type=file`, for example a swap file (`swap=yes`) or a mounted `.iso` / `.squashfs` image. Removing the disk item does not delete the file. See [Disks](../../hardware/disks/).</ArgTableRow>
 <ArgTableRow arg="file-size" typ="num">Size of the file, for example `file-size=1G`, when creating a `type=file` device.</ArgTableRow>
@@ -152,7 +152,7 @@ See [RAID](../../storage/raid/).
 <ArgTableRow arg="nvme-tcp-server-secret" typ="string" syscap="storage">Secret the NVMe-over-TCP server uses to authenticate connections from initiators.</ArgTableRow>
 <ArgTableRow arg="nvme-tcp-secret" typ="string" syscap="storage">Secret used to authenticate the connection to the NVMe-over-TCP server.</ArgTableRow>
 <ArgTableRow arg="sshfs-local-user" typ="string">Local RouterOS user the SSHFS mount runs under, for example `admin`. Read-only.</ArgTableRow>
-<ArgTableRow arg="io-ops" typ="num">Total number of I/O operations on the device, as shown by [`monitor-traffic`](monitor-traffic).</ArgTableRow>
+<ArgTableRow arg="io-ops" typ="num">Total number of I/O operations on the device, as shown by [`monitor-traffic`](monitor-traffic/).</ArgTableRow>
 <ArgTableRow arg="io-errors" typ="num">Total number of I/O errors on the device.</ArgTableRow>
 <ArgTableRow arg="read-ops" typ="num">Total number of read operations.</ArgTableRow>
 <ArgTableRow arg="read-ops-per-second" typ="num">Number of read operations per second.</ArgTableRow>
@@ -175,7 +175,7 @@ See [RAID](../../storage/raid/).
 <ArgTableRow arg="discard-time" typ="time">Time spent on discard operations.</ArgTableRow>
 <ArgTableRow arg="flush-ops" typ="num">Total number of flush operations.</ArgTableRow>
 <ArgTableRow arg="flush-time" typ="time">Time spent on flush operations.</ArgTableRow>
-<ArgTableRow arg="temperature" typ="num">Temperature of the drive in Celsius, reported by S.M.A.R.T. (storage package). See the [S.M.A.R.T. info](../../hardware/disks/smart) guide and [`smart-info`](smart-info).</ArgTableRow>
+<ArgTableRow arg="temperature" typ="num">Temperature of the drive in Celsius, reported by S.M.A.R.T. (storage package). See the [S.M.A.R.T. info](../../hardware/disks/smart/) guide and [`smart-info`](smart-info/).</ArgTableRow>
 <ArgTableRow arg="temperatures" typ="multi { array-id, slot: num
  }">Temperatures of the drive's sensors in Celsius, one entry per sensor slot.</ArgTableRow>
 <ArgTableRow arg="critical-warning" typ="ubit (spare-space, temperature, reliability-degraded, read-only, volatile-backup-failed)">Bitmask of critical warnings the drive reports: `spare-space` (available spare is below `available-spare-threshold`), `temperature` (temperature out of range), `reliability-degraded`, `read-only` (the device entered read-only mode) and `volatile-backup-failed`.</ArgTableRow>

@@ -4,17 +4,17 @@
 
 # Ramdisk
 
-A ramdisk is a block device in RAM. Like a disk, it needs a file system before it can hold files, and it can be a member of a RAID or be used anywhere else a device is needed. A [tmpfs](tmpfs) is a folder in RAM instead: it holds files without formatting, but it is not a device and cannot be formatted or be a RAID member.
+A ramdisk is a block device in RAM. Like a disk, it needs a file system before it can hold files, and it can be a member of a RAID or be used anywhere else a device is needed. A [tmpfs](../tmpfs/) is a folder in RAM instead: it holds files without formatting, but it is not a device and cannot be formatted or be a RAID member.
 
 :::info
-Ramdisks need the `rose-storage` package (see [Storage](./)). To install the package when it is available on the router, enable it and apply the change. Applying the change reboots the router:
+Ramdisks need the `rose-storage` package (see [Storage](../)). To install the package when it is available on the router, enable it and apply the change. Applying the change reboots the router:
 
 ```ros
 /system/package/enable rose-storage
 /system/package/apply-changes
 ```
 
-For more about packages, see [Packages](../getting-started/installation-and-upgrade/packages).
+For more about packages, see [Packages](../../getting-started/installation-and-upgrade/packages/).
 :::
 
 ## Create and format a ramdisk
@@ -49,7 +49,7 @@ Ramdisks can be RAID members, for example to try a RAID configuration on a route
 /disk/set ramdisk2 raid-master=raid1 raid-role=1
 ```
 
-`/disk/print` then shows `raid1` with the model `RAID1 mirrored` and the state `clean`, and both ramdisks as RAID members with the member state `in_sync`. After a reboot, the router assembles the RAID again from the empty ramdisks. For more about RAID, see [RAID](raid/).
+`/disk/print` then shows `raid1` with the model `RAID1 mirrored` and the state `clean`, and both ramdisks as RAID members with the member state `in_sync`. After a reboot, the router assembles the RAID again from the empty ramdisks. For more about RAID, see [RAID](../raid/).
 
 ## Remove a ramdisk
 
@@ -61,4 +61,4 @@ Remove a RAID that uses ramdisks first, then the ramdisks:
 /disk/remove ramdisk2
 ```
 
-For all parameters, see the [`/disk`](../cli-reference/disk/) CLI reference.
+For all parameters, see the [`/disk`](../../cli-reference/disk/) CLI reference.

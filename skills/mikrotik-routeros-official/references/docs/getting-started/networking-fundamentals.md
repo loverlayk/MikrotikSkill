@@ -190,7 +190,7 @@ At first, we add IP addresses on **Host A**:
 /ip address add address=10.155.101.217/24 interface=ether1
 ```
 
-Let's run a [`/tool/sniffer`](../../cli-reference/tool/sniffer) that saves packet dump to the file and run the ping command on **Host A**:
+Let's run a [`/tool/sniffer`](../../cli-reference/tool/sniffer/) that saves packet dump to the file and run the ping command on **Host A**:
 
 ```ros
 /tool sniffer
@@ -208,7 +208,7 @@ Now you can download arp.pcap file from the router and open it in Wireshark for 
 - **Host C** responds that 10.155.101.217 can be reached at 08:00:27:3C:79:3A MAC address
 - Both **Host A** and **Host C** now have updated their **ARP** tables and ICMP (ping) packets can be sent
 
-If you look at ARP tables of both hosts by running [`/ip/arp/print`](../../cli-reference/ip/arp), you should be able to see relevant entries:
+If you look at ARP tables of both hosts by running [`/ip/arp/print`](../../cli-reference/ip/arp/), you should be able to see relevant entries:
 
 ```routeros
 [admin@host_a] /ip arp> print 
@@ -351,7 +351,7 @@ Multiple IP addresses by the host are mapped to a single MAC address when proxy 
 
 ### Gratuitous ARP
 
-It is possible to create Gratuitous ARP requests in RouterOS. To do so you must use the [`/tool/traffic-generator/inject`](../../cli-reference/tool/traffic-generator/inject) tool. Below is an example of how to generate a Gratuitous ARP request to update the ARP table on a remote device:
+It is possible to create Gratuitous ARP requests in RouterOS. To do so you must use the [`/tool/traffic-generator/inject`](../../cli-reference/tool/traffic-generator/inject/) tool. Below is an example of how to generate a Gratuitous ARP request to update the ARP table on a remote device:
 
 ```ros
 /tool/traffic-generator/inject interface=ether2 \

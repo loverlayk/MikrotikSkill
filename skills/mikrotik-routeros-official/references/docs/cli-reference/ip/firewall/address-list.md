@@ -7,7 +7,7 @@
 ## ip/firewall/address-list 
 **Type:** Directory
 
-A firewall address list is a named set of IPv4 addresses, prefixes and ranges that filter, NAT, mangle and raw rules match with `src-address-list` and `dst-address-list`. Entries are added here, by the `add-src-to-address-list` and `add-dst-to-address-list` rule actions, and from DNS names in the list. These actions pass the packet on to the next rule. IPv6 addresses go into [`/ipv6/firewall/address-list`](../../ipv6/firewall/address-list). See [Address lists](../../../firewall-and-quality-of-service/firewall/address-lists).
+A firewall address list is a named set of IPv4 addresses, prefixes and ranges that filter, NAT, mangle and raw rules match with `src-address-list` and `dst-address-list`. Entries are added here, by the `add-src-to-address-list` and `add-dst-to-address-list` rule actions, and from DNS names in the list. These actions pass the packet on to the next rule. IPv6 addresses go into [`/ipv6/firewall/address-list`](../../../ipv6/firewall/address-list/). See [Address lists](../../../../firewall-and-quality-of-service/firewall/address-lists/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">Disabled: the entry stays in the list but does not match.</ArgTableRow>

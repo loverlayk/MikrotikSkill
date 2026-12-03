@@ -6,7 +6,7 @@
 
 Detect Internet watches the interfaces in `detect-interface-list` and gives each one a state: whether it has a link, whether the router's route to the internet goes through it, and whether MikroTik's cloud server answers through it. It adds each interface to the LAN, WAN or internet interface list you name, so settings and scripts that use those lists follow the current state of the interfaces.
 
-Detect Internet is off by default (`detect-interface-list=none`), and no board enables it in its default configuration. While it runs, the router contacts `cloud.mikrotik.com` on UDP port 30000 to check the internet state, see [Communication with MikroTik Cloud Services](../network-management/cloud/communication-mikrotik-cloud-servers).
+Detect Internet is off by default (`detect-interface-list=none`), and no board enables it in its default configuration. While it runs, the router contacts `cloud.mikrotik.com` on UDP port 30000 to check the internet state, see [Communication with MikroTik Cloud Services](../../network-management/cloud/communication-mikrotik-cloud-servers/).
 
 :::note
 Detect Internet changes the members of the interface lists by itself. Rules and settings that use these lists change their effect whenever an interface changes its state.
@@ -79,7 +79,7 @@ The router checks an interface again after a link change, a route change or a ch
 A link change means that the link of the interface goes down and comes up again, for example when a cable is unplugged and plugged in, or when the interface is disabled and enabled.
 
 :::note
-Detect Internet shows which interface the router's active route uses, not the health of every line. A backup line whose route is not active stays `lan`, and after an hour it is locked, so Detect Internet is not a health check for failover. A /32 route to 8.8.8.8 through one line, which some failover setups use, keeps the `wan` state on that line. To check backup lines, use routes with `check-gateway` (see [Failover (WAN backup)](../high-availability-solutions/load-balancing/failover-wan-backup)) or [Netwatch](netwatch).
+Detect Internet shows which interface the router's active route uses, not the health of every line. A backup line whose route is not active stays `lan`, and after an hour it is locked, so Detect Internet is not a health check for failover. A /32 route to 8.8.8.8 through one line, which some failover setups use, keeps the `wan` state on that line. To check backup lines, use routes with `check-gateway` (see [Failover (WAN backup)](../../high-availability-solutions/load-balancing/failover-wan-backup/)) or [Netwatch](../netwatch/).
 :::
 
 Each state change is logged with the topic `interface`, for example `ether1 detect WAN`.
@@ -123,4 +123,4 @@ Stop watching the interfaces:
 
 This also removes the dynamic members from the lists. With no interfaces to watch, Detect Internet no longer contacts the cloud server.
 
-For all parameters, see the CLI reference for [`/interface/detect-internet`](../cli-reference/interface/detect-internet/) and [`/interface/detect-internet/state`](../cli-reference/interface/detect-internet/state).
+For all parameters, see the CLI reference for [`/interface/detect-internet`](../../cli-reference/interface/detect-internet/) and [`/interface/detect-internet/state`](../../cli-reference/interface/detect-internet/state/).

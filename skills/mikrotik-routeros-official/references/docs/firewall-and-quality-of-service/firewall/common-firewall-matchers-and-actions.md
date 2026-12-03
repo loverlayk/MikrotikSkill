@@ -4,7 +4,7 @@
 
 # Common Firewall Matchers and Actions
 
-The firewall tables [filter](./filter), [NAT](./nat), [mangle](./mangle) and [RAW](./raw) have several things in common. Each rule counts the packets that it matches. The same commands show and reset these counters. The router checks the matchers of a rule in a fixed order.
+The firewall tables [filter](../filter/), [NAT](../nat/), [mangle](../mangle/) and [RAW](../raw/) have several things in common. Each rule counts the packets that it matches. The same commands show and reset these counters. The router checks the matchers of a rule in a fixed order.
 
 The examples on this page use the IPv4 filter table. The counter commands are the same in the other tables and in the IPv6 firewall, for example `/ip/firewall/nat/print stats` or `/ipv6/firewall/filter/print stats`.
 
@@ -41,7 +41,7 @@ To see the counters of particular rules, select them by their comment. This comm
 /ip/firewall/filter/print stats where comment~"drop invalid"
 ```
 
-Use the counters to check that a new rule works: send traffic that the rule has to match, and look at its counters. If they do not grow, the rule does not match the traffic, or the packets do not reach the rule: an earlier rule of the chain has accepted or dropped them, or [FastTrack](../connection-tracking#fasttrack) handles the connection. In the default configuration, established connections are FastTracked and accepted at the start of the `forward` chain, so the rules after that do not see most of their packets.
+Use the counters to check that a new rule works: send traffic that the rule has to match, and look at its counters. If they do not grow, the rule does not match the traffic, or the packets do not reach the rule: an earlier rule of the chain has accepted or dropped them, or [FastTrack](../../connection-tracking/#fasttrack) handles the connection. In the default configuration, established connections are FastTracked and accepted at the start of the `forward` chain, so the rules after that do not see most of their packets.
 
 ## Reset the counters
 
@@ -166,4 +166,4 @@ The order matters for the matchers that keep a count or a state of their own, su
 33. Destination limit
 34. Log
 
-The properties of the matchers are described in the CLI reference of each table, for example [`/ip/firewall/filter`](../../cli-reference/ip/firewall/filter) and [`/ipv6/firewall/filter`](../../cli-reference/ipv6/firewall/filter).
+The properties of the matchers are described in the CLI reference of each table, for example [`/ip/firewall/filter`](../../../cli-reference/ip/firewall/filter/) and [`/ipv6/firewall/filter`](../../../cli-reference/ipv6/firewall/filter/).

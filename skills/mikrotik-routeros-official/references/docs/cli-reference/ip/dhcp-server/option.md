@@ -7,7 +7,7 @@
 ## ip/dhcp-server/option 
 **Type:** Directory
 
-Additional options the DHCP server can send. Assign them with `dhcp-option` to a network, a server or a lease, or group them in option sets. When the same option is set on several levels, the lease takes precedence over the server, and the server over the network. For examples, see [DHCP Server](../../../../network-management/dhcp/server).
+Additional options the DHCP server can send. Assign them with `dhcp-option` to a network, a server or a lease, or group them in option sets. When the same option is set on several levels, the lease takes precedence over the server, and the server over the network. For examples, see [DHCP Server](../../../../network-management/dhcp/server/).
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="name" typ="string" mandatory="1">Name of the option, used where options are assigned.</ArgTableRow>

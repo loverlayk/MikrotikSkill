@@ -33,7 +33,7 @@ You can put the address, credentials and path into a single URL; the mode is the
     dst-path=backup.rsc
 ```
 
-`mode=tftp` downloads from a TFTP server, for example [`/ip/tftp`](../cli-reference/ip/tftp/) on another router:
+`mode=tftp` downloads from a TFTP server, for example [`/ip/tftp`](../../cli-reference/ip/tftp/) on another router:
 
 ```ros
 /tool/fetch address=192.168.88.2 mode=tftp src-path=conf.rsc \
@@ -41,7 +41,7 @@ You can put the address, credentials and path into a single URL; the mode is the
 ```
 
 :::note
-SFTP host key validation is enabled on new installations and kept disabled on upgraded routers (the `known-hosts-validation` setting in [`/ip/ssh`](../cli-reference/ip/ssh/)). With validation enabled, a fetch to a server whose key is not in [`/ip/ssh/known-hosts`](../cli-reference/ip/ssh/known-hosts) fails with `host key not trusted`; `sftp-known-hosts-ignore=yes` bypasses this for a single transfer, and `known-hosts-trusted-subnets` skips the check for whole subnets.
+SFTP host key validation is enabled on new installations and kept disabled on upgraded routers (the `known-hosts-validation` setting in [`/ip/ssh`](../../cli-reference/ip/ssh/)). With validation enabled, a fetch to a server whose key is not in [`/ip/ssh/known-hosts`](../../cli-reference/ip/ssh/known-hosts/) fails with `host key not trusted`; `sftp-known-hosts-ignore=yes` bypasses this for a single transfer, and `known-hosts-trusted-subnets` skips the check for whole subnets.
 :::
 
 ## Make HTTP requests
@@ -60,7 +60,7 @@ With the `url` parameter, fetch detects the protocol from the scheme and saves t
     duration: 1s
 ```
 
-Fetch does not validate TLS certificates by default: without `check-certificate`, it connects even to a server with an expired or self-signed certificate. Set `check-certificate=yes` for HTTPS downloads you rely on, and always before you import or run what you download. RouterOS includes a builtin trust store with public root certificates (`builtin-trust-store` in `/certificate/settings`), so public sites work without extra imports. For a server with a certificate from your own authority, import the authority's certificate with `/certificate/import`; see [Certificates](../authentication-authorization-accounting/certificates). The check also verifies the host name in the URL, and it compares the certificate dates with the router's clock, so set the clock (for example with the [NTP client](ntp)) before you rely on it. An invalid certificate fails the fetch:
+Fetch does not validate TLS certificates by default: without `check-certificate`, it connects even to a server with an expired or self-signed certificate. Set `check-certificate=yes` for HTTPS downloads you rely on, and always before you import or run what you download. RouterOS includes a builtin trust store with public root certificates (`builtin-trust-store` in `/certificate/settings`), so public sites work without extra imports. For a server with a certificate from your own authority, import the authority's certificate with `/certificate/import`; see [Certificates](../../authentication-authorization-accounting/certificates/). The check also verifies the host name in the URL, and it compares the certificate dates with the router's clock, so set the clock (for example with the [NTP client](../ntp/)) before you rely on it. An invalid certificate fails the fetch:
 
 ```text
 failure: SSL: ssl: cert not valid (after: Sun Apr 12 23:59:59 2015 < now: Tue Sep 29 06:51:00 2026) - "OU=PositiveSSL Wildcard, CN=*.badssl.com" (6)
@@ -93,13 +93,13 @@ To send generated content, store it in a file, read the file into a variable and
 }
 ```
 
-This works for files up to 60000 bytes, within the 64 KB limit of `http-data`. Upload larger files with FTP or SFTP instead. To call the REST API of another RouterOS device, see [REST API](../developer-guides/rest-api).
+This works for files up to 60000 bytes, within the 64 KB limit of `http-data`. Upload larger files with FTP or SFTP instead. To call the REST API of another RouterOS device, see [REST API](../../developer-guides/rest-api/).
 
 ## Automate common tasks
 
 ### Upload a backup to a server
 
-Save an encrypted backup and upload it to an SFTP server. `/system/backup/save` finishes before the next command runs. Run the commands from a [scheduler](scheduler) script to keep a nightly copy off the router:
+Save an encrypted backup and upload it to an SFTP server. `/system/backup/save` finishes before the next command runs. Run the commands from a [scheduler](../scheduler/) script to keep a nightly copy off the router:
 
 ```ros
 /system/backup/save name=nightly password="backup-file-password"
@@ -107,7 +107,7 @@ Save an encrypted backup and upload it to an SFTP server. `/system/backup/save` 
     src-path=nightly.backup user=backup password="server-password"
 ```
 
-For what a backup contains and how to restore it, see [Backup](../getting-started/configuration-management/backup).
+For what a backup contains and how to restore it, see [Backup](../../getting-started/configuration-management/backup/).
 
 ### Download and run a script
 
@@ -136,7 +136,7 @@ With the identity `branch-office-1`, the server receives `{"text":"branch-office
 
 ## Use fetch in scripts
 
-With `as-value`, fetch returns an array instead of printing to the console. For `:local` variables, `{ }` blocks and `:onerror`, see [Scripting](../developer-guides/scripting/). `output` decides where the response body goes:
+With `as-value`, fetch returns an array instead of printing to the console. For `:local` variables, `{ }` blocks and `:onerror`, see [Scripting](../../developer-guides/scripting/). `output` decides where the response body goes:
 
 - `file` (default) - A file, `dst-path` or the name from the URL.
 - `none` - Nowhere.
@@ -179,7 +179,7 @@ Cache-Control: no-store;Connection: Keep-Alive;Content-Length: 99;Content-Type: 
 
 ## Run fetch in a VRF
 
-To make fetch use a [VRF](../user-guides/routing-and-networking-protocols/vrf), append the VRF name to the `address` parameter after an `@`. Both forms work:
+To make fetch use a [VRF](../../user-guides/routing-and-networking-protocols/vrf/), append the VRF name to the `address` parameter after an `@`. Both forms work:
 
 ```ros
 /tool/fetch url="ftp://admin:mypassword@192.168.88.2/conf.rsc" \
@@ -197,4 +197,4 @@ The VRF cannot be written into the URL itself: in `url="http://192.168.88.2@vrf1
 - For HTTPS on ARM64 and x86/CHR devices, `http-version=http2` is available; HTTP/2 responses present their headers with HTTP/2 pseudo headers such as `:status`.
 - When a script combines `as-value` with `address=` and `src-path=`, fetch fails with `Conflicting remote paths provided in URI and parameter`. Use the `url` form, or drop `as-value`.
 
-For all properties, see [`/tool/fetch`](../cli-reference/tool/fetch) in the CLI reference.
+For all properties, see [`/tool/fetch`](../../cli-reference/tool/fetch/) in the CLI reference.

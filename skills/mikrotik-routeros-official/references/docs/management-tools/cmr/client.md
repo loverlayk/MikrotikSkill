@@ -10,11 +10,11 @@ A CMR-client is a RouterOS device that connects to a CMR server and is managed c
 CMR-client is not supported on devices with the **smips** and **powerpc** architectures.
 :::
 
-The [`CMR-Client CLI Reference`](../../cli-reference/cmr/client) provides detailed descriptions for every parameter and command in the `/cmr/client` menu.
+The [`CMR-Client CLI Reference`](../../../cli-reference/cmr/client/) provides detailed descriptions for every parameter and command in the `/cmr/client` menu.
 
 ## Enable the CMR client
 
-The client must be able to reach the CMR server on TCP port `54321`. Allow connections to this port in the server's firewall and through any firewalls between the client and the server. The connection is encrypted with TLS, see [After pairing](./#after-pairing).
+The client must be able to reach the CMR server on TCP port `54321`. Allow connections to this port in the server's firewall and through any firewalls between the client and the server. The connection is encrypted with TLS, see [After pairing](../#after-pairing).
 
 Enable the client and specify the CMR server it should connect to:
 
@@ -22,7 +22,7 @@ Enable the client and specify the CMR server it should connect to:
 [admin@MikroTik] > /cmr/client set enabled=yes controller-addresses=192.168.88.1 pairing-requirement=password
 ```
 
-`controller-addresses` is not obligatory, but it is recommended to set it when you want the client to connect to a specific CMR server, or the client is unable to discover the server automatically through neighbor discovery or DNS (the [How it works](./#how-it-works) section of the CMR guide describes both).
+`controller-addresses` is not obligatory, but it is recommended to set it when you want the client to connect to a specific CMR server, or the client is unable to discover the server automatically through neighbor discovery or DNS (the [How it works](../#how-it-works) section of the CMR guide describes both).
 
 The client contacts the server and reports its pairing status. The current state and the server it is connected to are shown in the read-only parameters `status`, `controller-address`, and `controller-identity`:
 
@@ -51,7 +51,7 @@ ADDRESS         STATUS
 
 The client pairs with the server at `controller-addresses`. A username and password are only needed to satisfy the server's requirement when the server is configured with `pairing-requirement=password`. They are the credentials of a RouterOS user on the server; CMR has no separate pairing password. By giving them, the client satisfies the server's requirement remotely.
 
-The client also has its own `pairing-requirement` in the `/cmr/client` menu, which defines what the server must do before the client accepts the pairing. The client supports `none`, `password`, and `confirm`, like the CMR server, and the default is `password`. With `confirm`, the pairing completes only after `/cmr/client/pair` is run on the client. The [Pairing](./#pairing) section explains how the requirements on both devices combine.
+The client also has its own `pairing-requirement` in the `/cmr/client` menu, which defines what the server must do before the client accepts the pairing. The client supports `none`, `password`, and `confirm`, like the CMR server, and the default is `password`. With `confirm`, the pairing completes only after `/cmr/client/pair` is run on the client. The [Pairing](../#pairing) section explains how the requirements on both devices combine.
 
 ## Forget or disable the client
 
@@ -61,7 +61,7 @@ To forget the pairing on the client:
 [admin@MikroTik] > /cmr/client/forget
 ```
 
-The client stays connected to the server and waits for a new pairing. The server keeps its approval of the device. To revoke the device, also remove it from `/cmr/device` on the server, see [After pairing](./#after-pairing).
+The client stays connected to the server and waits for a new pairing. The server keeps its approval of the device. To revoke the device, also remove it from `/cmr/device` on the server, see [After pairing](../#after-pairing).
 
 Disabling the client (`/cmr/client set enabled=no`) removes the configuration that CMR provisioned on the device. Enabling it again reconnects the client with its existing pairing.
 
@@ -70,7 +70,7 @@ Disabling the client (`/cmr/client set enabled=no`) removes the configuration th
 The `status` and `pairing-status` values in `/cmr/client print` show where the connection or the pairing stops. `pairing-status` lists the server address, the server's pairing state (`cmr:`), and the client's own pairing state (`device:`).
 
 - `status: searching` - the client has not found a CMR server. Set `controller-addresses` to the server's IP address, or check that the server is reachable from the client on TCP port `54321` and that firewalls allow the connection.
-- `status: waiting-for-pairing,connected` with `pairing-status: 192.168.88.1: cmr:waiting confirmation, device:ok` - the client accepted the pairing and is connected, and the server waits for local approval because its `pairing-requirement` is `confirm`. On the server, the device is listed in `/cmr/device` with the **P** (pending) flag. Run [`/cmr/device/pair`](../../cli-reference/cmr/device/pair) on the server for that device.
+- `status: waiting-for-pairing,connected` with `pairing-status: 192.168.88.1: cmr:waiting confirmation, device:ok` - the client accepted the pairing and is connected, and the server waits for local approval because its `pairing-requirement` is `confirm`. On the server, the device is listed in `/cmr/device` with the **P** (pending) flag. Run [`/cmr/device/pair`](../../../cli-reference/cmr/device/pair/) on the server for that device.
 - `status: paired,disconnected`, and the device is not listed on the server - the client keeps a pairing with a server it can no longer reach, for example an earlier CMR server. As a workaround, forget the pairing and enable the client again, so that it pairs with the server in `controller-addresses`:
 
   ```ros

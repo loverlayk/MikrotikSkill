@@ -7,7 +7,7 @@
 ## tool/sniffer/protocol 
 **Type:** Directory
 
-Packets and bytes of the last capture per MAC protocol, IP protocol and port, with each row's share of all captured bytes. A packet counts in every row it belongs to: for a TCP packet, the `ip` row, the `ip`/`tcp` row and a row for each of its ports. See [Packet sniffer](../../../diagnostics-monitoring-and-troubleshooting/packet-sniffer).
+Packets and bytes of the last capture per MAC protocol, IP protocol and port, with each row's share of all captured bytes. A packet counts in every row it belongs to: for a TCP packet, the `ip` row, the `ip`/`tcp` row and a row for each of its ports. See [Packet sniffer](../../../../diagnostics-monitoring-and-troubleshooting/packet-sniffer/).
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
 <ArgTableRow arg="protocol" typ="enum ()">MAC (L2) protocol, for example `ip`, `arp`, `ipv6` or `802.2`.</ArgTableRow>

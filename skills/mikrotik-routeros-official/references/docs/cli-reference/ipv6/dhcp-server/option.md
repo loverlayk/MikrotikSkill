@@ -7,7 +7,7 @@
 ## ipv6/dhcp-server/option 
 **Type:** Directory
 
-Additional options the DHCPv6 server can send, assigned with `dhcp-option` to a server or a binding, or grouped in option sets. For details, see [DHCPv6 Server](../../../../network-management/dhcp/dhcpv6-server).
+Additional options the DHCPv6 server can send, assigned with `dhcp-option` to a server or a binding, or grouped in option sets. For details, see [DHCPv6 Server](../../../../network-management/dhcp/dhcpv6-server/).
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="name" typ="string" mandatory="1">Name of the option, used where options are assigned.</ArgTableRow>

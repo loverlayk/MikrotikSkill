@@ -7,7 +7,7 @@
 ## tool/romon/port 
 **Type:** Directory
 
-Ports that participate in the [RoMON network](../../../management-tools/romon#choose-ports).
+Ports that participate in the [RoMON network](../../../../management-tools/romon/#choose-ports).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="*" typ="default">default</ArgTableRow>

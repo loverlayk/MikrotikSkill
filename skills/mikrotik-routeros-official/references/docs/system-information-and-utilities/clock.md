@@ -4,12 +4,12 @@
 
 # Clock
 
-The RouterOS system clock provides the local date and time for log entries, the [scheduler](scheduler), file creation times, certificate validity checks and other time-dependent functions. RouterOS keeps the time in UTC and applies the configured GMT offset, including daylight saving time (DST), when the time is displayed.
+The RouterOS system clock provides the local date and time for log entries, the [scheduler](../scheduler/), file creation times, certificate validity checks and other time-dependent functions. RouterOS keeps the time in UTC and applies the configured GMT offset, including daylight saving time (DST), when the time is displayed.
 
-No configuration is needed on a router with internet access: the time zone is detected automatically, and the MikroTik cloud service sets the clock when the router starts. For accurate timekeeping, enable the [NTP client](ntp).
+No configuration is needed on a router with internet access: the time zone is detected automatically, and the MikroTik cloud service sets the clock when the router starts. For accurate timekeeping, enable the [NTP client](../ntp/).
 
 :::note
-The router's internal CPU clock is not a reliable time source for precise timing operations, as its frequency can vary with power management, thermal conditions and hardware differences, even between identical models. This variation does not affect how the router forwards traffic or runs its services. For accurate timekeeping, use network-based time synchronization, for example [NTP](ntp).
+The router's internal CPU clock is not a reliable time source for precise timing operations, as its frequency can vary with power management, thermal conditions and hardware differences, even between identical models. This variation does not affect how the router forwards traffic or runs its services. For accurate timekeeping, use network-based time synchronization, for example [NTP](../ntp/).
 :::
 
 ## Check and troubleshoot
@@ -30,7 +30,7 @@ The current clock state:
 
 Common causes of a wrong clock:
 
-- The date is **1970-01-02** (or 1970-01-01 in a time zone west of GMT): the router started without a saved time and no time source has set the clock. Enable the NTP client and check that it reaches its servers, check that the router can reach the MikroTik cloud (with `update-time=yes` in [`/ip/cloud`](../network-management/cloud/); while the NTP client is enabled, the cloud does not set the clock), or set the time manually.
+- The date is **1970-01-02** (or 1970-01-01 in a time zone west of GMT): the router started without a saved time and no time source has set the clock. Enable the NTP client and check that it reaches its servers, check that the router can reach the MikroTik cloud (with `update-time=yes` in [`/ip/cloud`](../../network-management/cloud/); while the NTP client is enabled, the cloud does not set the clock), or set the time manually.
 - The time is correct but the time zone is wrong: the automatic detection used the location of the router's public IP address, which internet providers sometimes register in another region. Set the time zone manually instead, with the detection off.
 - The time is an hour off after a reboot: a `time-zone-name` set by hand while `time-zone-autodetect` is on is replaced by the detected zone shortly after startup. Turn the detection off when you set the zone yourself, as in [Set the time zone](#set-the-time-zone).
 - The time is an hour off after you set the date: `date` and `time` set in one command across a daylight saving change use the old offset. Set the time again on its own, for example `/system/clock/set time=10:00:00`.
@@ -40,9 +40,9 @@ Common causes of a wrong clock:
 
 The router can learn the time from several sources:
 
-- The [NTP client](ntp), which synchronizes the clock precisely and keeps it accurate. Use this when clock accuracy matters.
-- The [MikroTik cloud service](../network-management/cloud/), which sets the clock once at startup when the NTP client is disabled and `update-time` is enabled in `/ip/cloud`. The cloud time is approximate.
-- A [GPS](../mobile-networking/gps/), on devices with GPS hardware, when `set-system-time` is enabled in `/system/gps`.
+- The [NTP client](../ntp/), which synchronizes the clock precisely and keeps it accurate. Use this when clock accuracy matters.
+- The [MikroTik cloud service](../../network-management/cloud/), which sets the clock once at startup when the NTP client is disabled and `update-time` is enabled in `/ip/cloud`. The cloud time is approximate.
+- A [GPS](../../mobile-networking/gps/), on devices with GPS hardware, when `set-system-time` is enabled in `/system/gps`.
 - A manual setting:
 
 ```ros
@@ -81,7 +81,7 @@ If the detected time zone is wrong, disable the detection when you set the time 
 
 ## Set a manual time zone and daylight saving
 
-When no named time zone matches, or you need a custom GMT offset, set `time-zone-name` to `manual` and configure the [`/system/clock/manual`](../cli-reference/system/clock/manual) submenu. These settings have an effect only while `time-zone-name` is `manual`, and only a single DST period can be configured.
+When no named time zone matches, or you need a custom GMT offset, set `time-zone-name` to `manual` and configure the [`/system/clock/manual`](../../cli-reference/system/clock/manual/) submenu. These settings have an effect only while `time-zone-name` is `manual`, and only a single DST period can be configured.
 
 Set an offset of GMT+02:00 with a one-hour DST from the end of March to the end of October:
 
@@ -118,6 +118,6 @@ The date cannot be set before the build date of the installed RouterOS version: 
 
 ### Time zone detection
 
-The detection uses the same connection to `cloud2.mikrotik.com` as the other [MikroTik cloud services](../network-management/cloud/communication-mikrotik-cloud-servers). The detected zone is stored in the configuration and appears as `time-zone-name` in `/system/clock/export`. Until the first successful detection, `time-zone-name` is `manual` with a GMT offset of +00:00.
+The detection uses the same connection to `cloud2.mikrotik.com` as the other [MikroTik cloud services](../../network-management/cloud/communication-mikrotik-cloud-servers/). The detected zone is stored in the configuration and appears as `time-zone-name` in `/system/clock/export`. Until the first successful detection, `time-zone-name` is `manual` with a GMT offset of +00:00.
 
-For all properties, see [`/system/clock`](../cli-reference/system/clock/) and [`/system/clock/manual`](../cli-reference/system/clock/manual) in the CLI reference.
+For all properties, see [`/system/clock`](../../cli-reference/system/clock/) and [`/system/clock/manual`](../../cli-reference/system/clock/manual/) in the CLI reference.

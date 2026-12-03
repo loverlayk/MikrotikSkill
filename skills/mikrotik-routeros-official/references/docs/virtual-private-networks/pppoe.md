@@ -9,7 +9,7 @@ Point-to-Point Protocol over Ethernet (PPPoE, [RFC 2516](https://tools.ietf.org/
 - The PPPoE client connects a router to any PPPoE server, for example to an internet provider.
 - The PPPoE server, also called the access concentrator, serves many PPPoE clients. Clients exist for almost all operating systems and routers.
 
-Both work on any layer 2 interface: Ethernet, wireless, VLAN, EoIP and others. The users of a PPPoE server and their settings are in the PPP user database or on a RADIUS server: see [PPP AAA](../../authentication-authorization-accounting/ppp-aaa).
+Both work on any layer 2 interface: Ethernet, wireless, VLAN, EoIP and others. The users of a PPPoE server and their settings are in the PPP user database or on a RADIUS server: see [PPP AAA](../../authentication-authorization-accounting/ppp-aaa/).
 
 ## Connect to an internet provider
 
@@ -82,7 +82,7 @@ Flags: D - DYNAMIC; R - RUNNING
 ```
 
 - An interface can have several servers with different service names. The clients select the server by the service name and by the name of the access concentrator.
-- The name of the access concentrator is the [identity](../../system-information-and-utilities/identity) of the router.
+- The name of the access concentrator is the [identity](../../system-information-and-utilities/identity/) of the router.
 - Do not use static addresses or DHCP for the clients on an interface that has a PPPoE server, and do not give that interface an IP address: a device could then use the network without a PPPoE login.
 - The server checks that a client is still there with echo requests. With `keepalive-timeout=10` (the default) it closes a session that does not answer. With 0, a session stays until the client logs out or the router restarts; `one-session-per-host=yes` helps in that case.
 - Some instructions for Windows give the "phone number" as `MikroTik_AC\mt1`: the name of the access concentrator and then the service name.
@@ -93,8 +93,8 @@ An Ethernet frame carries 1500 bytes. PPPoE uses 6 of them and PPP 2, so a PPPoE
 
 TCP connections normally find the lower MTU with path MTU discovery, but this fails where routers or firewalls drop the ICMP messages that it needs. There are two ways to help:
 
-- Lower the MSS of the TCP connections that pass the PPPoE link: see [Change MSS](../../firewall-and-quality-of-service/firewall/mangle). The built-in PPP profiles do this with `change-tcp-mss=yes`.
-- Use Multilink PPP on the link. With `mrru` on the server and on the client, large packets are split and joined again, and 1500-byte packets pass: see [MLPPP over single and multiple links](mlppp-over-single-and-multiple-links).
+- Lower the MSS of the TCP connections that pass the PPPoE link: see [Change MSS](../../firewall-and-quality-of-service/firewall/mangle/). The built-in PPP profiles do this with `change-tcp-mss=yes`.
+- Use Multilink PPP on the link. With `mrru` on the server and on the client, large packets are split and joined again, and 1500-byte packets pass: see [MLPPP over single and multiple links](mlppp-over-single-and-multiple-links/).
 
 ## Serve VLANs with one server
 
@@ -165,7 +165,7 @@ If a step fails, the LCP negotiation starts again.
 
 ## Read more
 
-- [`/interface/pppoe-client`](../../cli-reference/interface/pppoe-client/), [`/interface/pppoe-server/server`](../../cli-reference/interface/pppoe-server/server), [`/interface/pppoe-server`](../../cli-reference/interface/pppoe-server/)
-- [PPP AAA](../../authentication-authorization-accounting/ppp-aaa)
-- [IPv6 PD over PPP](ipv6-pd-over-ppp)
-- [MLPPP over single and multiple links](mlppp-over-single-and-multiple-links)
+- [`/interface/pppoe-client`](../../cli-reference/interface/pppoe-client/), [`/interface/pppoe-server/server`](../../cli-reference/interface/pppoe-server/server/), [`/interface/pppoe-server`](../../cli-reference/interface/pppoe-server/)
+- [PPP AAA](../../authentication-authorization-accounting/ppp-aaa/)
+- [IPv6 PD over PPP](ipv6-pd-over-ppp/)
+- [MLPPP over single and multiple links](mlppp-over-single-and-multiple-links/)

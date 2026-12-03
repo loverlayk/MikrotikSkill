@@ -8,7 +8,7 @@
 **Conditions:** !smips
 **Type:** Command
 
-Lists the devices that send MikroTik Neighbor Discovery (MNDP) announcements on an interface, with their MAC address and IPv4 address, to find the MAC address for MAC Telnet or MAC WinBox. A device appears whatever its MAC server settings are; a device whose neighbor discovery is off on that interface does not appear. Without `duration`, the scan runs until you stop it. For examples, see [MAC server](../../management-tools/mac-server).
+Lists the devices that send MikroTik Neighbor Discovery (MNDP) announcements on an interface, with their MAC address and IPv4 address, to find the MAC address for MAC Telnet or MAC WinBox. A device appears whatever its MAC server settings are; a device whose neighbor discovery is off on that interface does not appear. Without `duration`, the scan runs until you stop it. For examples, see [MAC server](../../../management-tools/mac-server/).
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="interface" typ="iface_enum">Interface to scan, or `all` for all interfaces.</ArgTableRow>

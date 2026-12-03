@@ -7,7 +7,7 @@
 ## ip/kid-control/device 
 **Type:** Directory
 
-Devices of Kid Control. A device is identified by its MAC address. The list also shows, as dynamic entries, the other devices that the router has seen. See [Kid Control](../../../../firewall-and-quality-of-service/kid-control).
+Devices of Kid Control. A device is identified by its MAC address. The list also shows, as dynamic entries, the other devices that the router has seen. See [Kid Control](../../../../firewall-and-quality-of-service/kid-control/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">The device entry is disabled.</ArgTableRow>

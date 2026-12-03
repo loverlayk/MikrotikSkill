@@ -32,11 +32,11 @@ The `minimum-version` field is the oldest RouterOS release supported by your har
 Attempting to install a version older than `minimum-version` can cause severe system instability or brick the device.
 :::
 
-RouterOS also refuses a package whose version is outside the device-mode `allowed-versions` list. Check the list in `/system/device-mode/print`; a target outside it fails with `will not install package ... not allowed by device-mode`. Enabling `install-any-version` in [Device mode](../system-information-and-utilities/device-mode) permits such a target.
+RouterOS also refuses a package whose version is outside the device-mode `allowed-versions` list. Check the list in `/system/device-mode/print`; a target outside it fails with `will not install package ... not allowed by device-mode`. Enabling `install-any-version` in [Device mode](../../system-information-and-utilities/device-mode/) permits such a target.
 
 ## Before you start
 
-- **Back up everything.** Configuration syntax changes between major versions. A direct downgrade can corrupt settings. Generate a [binary backup (`.backup`)](../getting-started/configuration-management/backup) and an [export file (`.rsc`)](../getting-started/configuration-management/#export-the-configuration) before proceeding.
+- **Back up everything.** Configuration syntax changes between major versions. A direct downgrade can corrupt settings. Generate a [binary backup (`.backup`)](../../getting-started/configuration-management/backup/) and an [export file (`.rsc`)](../../getting-started/configuration-management/#export-the-configuration) before proceeding.
 - **Security and stability.** Keep in mind that reverting to legacy versions exposes your router to older software bugs and patched security vulnerabilities.
 
 ## Downgrade procedure

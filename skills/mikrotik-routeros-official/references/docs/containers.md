@@ -39,14 +39,14 @@ Container package is compatible with **arm, arm64** and **x86** architectures. U
 
 Before you add the first container:
 
-1. Install the `container` package, see [Installing packages](../getting-started/installation-and-upgrade/packages#install-a-package-from-the-router).
+1. Install the `container` package, see [Installing packages](../getting-started/installation-and-upgrade/packages/#install-a-package-from-the-router).
 2. Enable containers in device-mode, where they are off by default:
 
    ```routeros
    /system/device-mode/update container=yes
    ```
 
-3. Within 5 minutes, confirm the change by pressing the reset or mode button, or by turning the power off and on; on a CHR, stop and start the virtual machine. A regular reboot cancels the change. After the confirmation, the router reboots with containers enabled. See [Device-mode](../system-information-and-utilities/device-mode).
+3. Within 5 minutes, confirm the change by pressing the reset or mode button, or by turning the power off and on; on a CHR, stop and start the virtual machine. A regular reboot cancels the change. After the confirmation, the router reboots with containers enabled. See [Device-mode](../system-information-and-utilities/device-mode/).
 
 :::danger
 
@@ -492,9 +492,9 @@ In this networking setup your Container will be able to communicate over IPv4 an
 All properties of a container, its status flags and the read-only values are in the
 [`/container` CLI reference](../cli-reference/container/). The settings for all containers
 (registry, extraction directory, global memory limits) are in
-[`/container/config`](../cli-reference/container/config), environment variable lists in
-[`/container/envs`](../cli-reference/container/envs) and mount lists in
-[`/container/mounts`](../cli-reference/container/mounts).
+[`/container/config`](../cli-reference/container/config/), environment variable lists in
+[`/container/envs`](../cli-reference/container/envs/) and mount lists in
+[`/container/mounts`](../cli-reference/container/mounts/).
 
 By default, the container uses the DNS servers of the router (`/ip/dns`). If the router has no DNS
 server and the container has no `dns` setting, the container does not start.
@@ -533,7 +533,7 @@ The root directory layer together with additional parameters specified in ROS co
 /container/save <container> file=<archive> [name=<name>] [commit]
 ```
 
-For all parameters, see [`/container/save`](../cli-reference/container/save).
+For all parameters, see [`/container/save`](../cli-reference/container/save/).
 
 ### Save and re-import
 

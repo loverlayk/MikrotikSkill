@@ -31,7 +31,7 @@ Containers run Linux container images (OCI) on the router. The `container` packa
 <ArgTableRow arg="name" typ="string">Name of the container.</ArgTableRow>
 <ArgTableRow arg="privileged" typ="bool"></ArgTableRow>
 <ArgTableRow arg="interface" typ="multi { interface: iface_enum
- }" mandatory="1">veth interface of the container (see [veth](../interface/veth)).</ArgTableRow>
+ }" mandatory="1">veth interface of the container (see [veth](../interface/veth/)).</ArgTableRow>
 <ArgTableRow arg="env" typ="object { key-and-value-element: super { !
 , key-and-value: composite { key: string
 , value: string

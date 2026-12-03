@@ -7,7 +7,7 @@
 ## interface/detect-internet/state 
 **Type:** Directory
 
-Read-only state of each interface that Detect Internet watches (the interfaces of `detect-interface-list` in [`/interface/detect-internet`](.)). See [Detect Internet](../../../diagnostics-monitoring-and-troubleshooting/detect-internet).
+Read-only state of each interface that Detect Internet watches (the interfaces of `detect-interface-list` in [`/interface/detect-internet`](../)). See [Detect Internet](../../../../diagnostics-monitoring-and-troubleshooting/detect-internet/).
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
 <ArgTableRow arg="name" typ="iface_enum">The watched interface.</ArgTableRow>

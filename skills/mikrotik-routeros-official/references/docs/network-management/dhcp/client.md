@@ -6,7 +6,7 @@
 
 **Sub-menu:** `/ip/dhcp-client`
 
-The DHCP client gets an IPv4 address and network settings for an interface from a DHCP server. It is typically used on the interface that connects the router to an ISP or another upstream network, and it can be enabled on any Ethernet-like interface. For how the DHCP exchange, leases and renewal work, see [DHCP concepts](./).
+The DHCP client gets an IPv4 address and network settings for an interface from a DHCP server. It is typically used on the interface that connects the router to an ISP or another upstream network, and it can be enabled on any Ethernet-like interface. For how the DHCP exchange, leases and renewal work, see [DHCP concepts](../).
 
 When the client gets a lease, it applies the received settings to the router:
 
@@ -59,11 +59,11 @@ The client sends the options listed in its `dhcp-options` property, chosen from 
 | clientid | 61 | 0x01$(CLIENT\_MAC) |
 | hostname | 12 | $(HOSTNAME) |
 
-By default, the client sends `hostname` and `clientid`: the router's identity as its hostname, and a client identifier based on the MAC address of the client interface. To identify the client by the router's DUID instead (RFC 4361), replace `clientid` with `clientid_duid` in `dhcp-options`. Option values use the same syntax as DHCP server options. The variables they can contain are listed in the [`/ip/dhcp-client/option`](../../cli-reference/ip/dhcp-client/option) reference.
+By default, the client sends `hostname` and `clientid`: the router's identity as its hostname, and a client identifier based on the MAC address of the client interface. To identify the client by the router's DUID instead (RFC 4361), replace `clientid` with `clientid_duid` in `dhcp-options`. Option values use the same syntax as DHCP server options. The variables they can contain are listed in the [`/ip/dhcp-client/option`](../../../cli-reference/ip/dhcp-client/option/) reference.
 
 ## Properties
 
-All properties, status values and commands of the DHCP client are described in the [`/ip/dhcp-client`](../../cli-reference/ip/dhcp-client/) CLI reference. The routes the client adds need more explanation.
+All properties, status values and commands of the DHCP client are described in the [`/ip/dhcp-client`](../../../cli-reference/ip/dhcp-client/) CLI reference. The routes the client adds need more explanation.
 
 ### Routes from the lease
 
@@ -79,14 +79,14 @@ If another default route already exists, the route with the lower distance is us
 
 ## Script Examples
 
-The variables a lease script receives are listed with the `script` property in the [`/ip/dhcp-client`](../../cli-reference/ip/dhcp-client/) CLI reference.
+The variables a lease script receives are listed with the `script` property in the [`/ip/dhcp-client`](../../../cli-reference/ip/dhcp-client/) CLI reference.
 
 ### Lease script example
 
 This example adds a default route to the `WAN1` routing table through the received gateway, updates the route when the gateway changes, and removes it when the lease ends. Create the routing table first, then add the client with the script:
 
 :::warning
-Be aware that some variables might be reserved in specific menus and cannot be used there. For details, see [reserved variable names](../../developer-guides/scripting/#reserved-variable-names).
+Be aware that some variables might be reserved in specific menus and cannot be used there. For details, see [reserved variable names](../../../developer-guides/scripting/#reserved-variable-names).
 
 :::
 

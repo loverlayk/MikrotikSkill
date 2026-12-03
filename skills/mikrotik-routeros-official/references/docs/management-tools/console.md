@@ -6,7 +6,7 @@
 
 ## Overview
 
-The console is used for accessing the MikroTik Router's configuration and management features by using text terminals, either remotely by using a serial port, telnet, SSH, or console screen within [WinBox](./winbox), or directly by using a monitor and keyboard. The console is also used for writing scripts. This manual describes the general console operation principles. Consult the [Scripting Manual](../developer-guides/scripting) on some advanced console commands and on how to write scripts.
+The console is used for accessing the MikroTik Router's configuration and management features by using text terminals, either remotely by using a serial port, telnet, SSH, or console screen within [WinBox](../winbox/), or directly by using a monitor and keyboard. The console is also used for writing scripts. This manual describes the general console operation principles. Consult the [Scripting Manual](../../developer-guides/scripting/) on some advanced console commands and on how to write scripts.
 
 ## Login Options
 
@@ -53,7 +53,7 @@ Press F1 for help
 ```
 
 After the banner, the router can print other information: the
-[`/system/note`](../cli-reference/system/note) when it is set to show at login, the most recent
+[`/system/note`](../../cli-reference/system/note/) when it is set to show at login, the most recent
 critical log messages, for example `system,error,critical login failure for user admin from
 <address> via ssh`, and, on a router with the default configuration, its description. On the
 first login after an installation or a configuration reset, the router asks whether to show the
@@ -189,12 +189,12 @@ Columns: NAME, MTU, ARP, VLAN-ID, INTERFACE, MAC-ADDRESS
 ```
 
 :::warning
-Do not use item numbers in scripts. It is not a reliable way to edit items in the **scheduler**, **scripts**, and so on. Instead, use the **find** command. More info in the [scripting documentation](../developer-guides/scripting). Also look at [scripting examples](../developer-guides/scripting/scripting-examples).
+Do not use item numbers in scripts. It is not a reliable way to edit items in the **scheduler**, **scripts**, and so on. Instead, use the **find** command. More info in the [scripting documentation](../../developer-guides/scripting/). Also look at [scripting examples](../../developer-guides/scripting/scripting-examples/).
 :::
 
 ## General Commands
 
-Some commands are common to nearly all menu levels, namely: **add**, **edit**, **find**, **move**, **print**, **remove**, **set**, **reset**, **export**, **get**, **enable**, **disable**, and **comment**. These commands have similar behavior throughout different menu levels. For detailed descriptions and parameters, see the [Scripting Commands](../developer-guides/scripting#commands) reference.
+Some commands are common to nearly all menu levels, namely: **add**, **edit**, **find**, **move**, **print**, **remove**, **set**, **reset**, **export**, **get**, **enable**, **disable**, and **comment**. These commands have similar behavior throughout different menu levels. For detailed descriptions and parameters, see the [Scripting Commands](../../developer-guides/scripting/#commands) reference.
 
 :::info
 You can combine commands. Here are two variants of the same command that place a new firewall filter entry, by looking up the comment:
@@ -242,7 +242,7 @@ or `/quit` answered with `y`, ends the session and undoes them; answering `n` ke
 safe mode. Safe mode remembers at most 100 changes: with more, the session leaves safe mode and no
 changes are undone, so change the configuration in small steps. For what happens when the
 connection is lost and when another session asks for safe mode, see
-[Work safely with safe mode](../getting-started/configuration-management/#work-safely-with-safe-mode).
+[Work safely with safe mode](../../getting-started/configuration-management/#work-safely-with-safe-mode).
 
 :::warning
 As "Safe Mode" operates within the user's session and stores configuration changes, it is ignored for commands requiring a reboot, such as resetting configuration or restoring from a backup.
@@ -334,7 +334,7 @@ Another console session of the same user shows:
 
 ## Settings
 
-In the [`/console/settings`](../cli-reference/console/settings) menu:
+In the [`/console/settings`](../../cli-reference/console/settings/) menu:
 
 - `sanitize-names` replaces reserved characters (`\ / : * ? |`) with underscores in file and script names. Default: `no`.
 - `log-script-errors` writes errors of scripts that run in the background to the log. Default: `yes`.
@@ -344,7 +344,7 @@ In the [`/console/settings`](../cli-reference/console/settings) menu:
 
 The console has built-in help. The general rule is that help shows what you can type in a position where <kbd>F1</kbd> was pressed (similarly to pressing <kbd>Tab</kbd> key twice, but in verbose form and with explanations). For example, <kbd>F1</kbd> after `/ip/address/` lists the commands of the menu with a short description, and ends with `Press F1 for general console usage help`.
 
-The same data is available to scripts and external tools through [Console inspect](../developer-guides/scripting/console-inspect).
+The same data is available to scripts and external tools through [Console inspect](../../developer-guides/scripting/console-inspect/).
 
 ## List of Keys
 

@@ -35,8 +35,8 @@ Check that the rule is disabled. The command counts the disabled FastTrack rules
 
 FastTrack makes forwarding faster, so without it the router needs more processor time for the same traffic. There are two other ways:
 
-- Leave the rule enabled and keep only the connections that the queues limit out of FastTrack. See the example in [FastTrack](../packet-flow-in-routeros#fasttrack).
-- Use a [queue tree](./queue-tree) with an interface as the parent. It limits FastTracked traffic too.
+- Leave the rule enabled and keep only the connections that the queues limit out of FastTrack. See the example in [FastTrack](../../packet-flow-in-routeros/#fasttrack).
+- Use a [queue tree](../queue-tree/) with an interface as the parent. It limits FastTracked traffic too.
 
 ## Limit one device
 
@@ -76,7 +76,7 @@ Columns: NAME, TARGET, BYTES, TOTAL-BYTES
 
 The target can also be an interface, for example `target=bridge`. The queue then limits the traffic of all devices behind this interface.
 
-To give each device of the network its own limit with one queue, or to share the rate equally between the devices, use a [PCQ](./queue-types/pcq) queue type.
+To give each device of the network its own limit with one queue, or to share the rate equally between the devices, use a [PCQ](../queue-types/pcq/) queue type.
 
 ## Give one device a different limit
 
@@ -127,7 +127,7 @@ Columns: NAME, TARGET, BYTES, TOTAL-BYTES
 2 others  192.168.88.0/24   211000/211000            0
 ```
 
-See [HTB](./htb-hierarchical-token-bucket) for how `limit-at`, `max-limit` and `priority` work between parent and child queues.
+See [HTB](../htb-hierarchical-token-bucket/) for how `limit-at`, `max-limit` and `priority` work between parent and child queues.
 
 ## Limit at certain hours
 
@@ -189,17 +189,17 @@ Check the queue. With a total limit, the `total-` counters count the traffic:
 
 ## More properties
 
-- `queue` selects the [queue type](./queue-types) for upload and for download. A new simple queue uses `default-small`.
-- `burst-limit`, `burst-threshold` and `burst-time` allow a higher rate for a short time. See [Queue Burst](./queue-burst).
-- `packet-marks` limits the queue to packets that have one of the listed packet marks. Mark the packets in the `prerouting` or `forward` chain of [mangle](../firewall/mangle).
-- `priority` and `bucket-size` control how child queues share the rate of their parent. See [HTB](./htb-hierarchical-token-bucket).
+- `queue` selects the [queue type](../queue-types/) for upload and for download. A new simple queue uses `default-small`.
+- `burst-limit`, `burst-threshold` and `burst-time` allow a higher rate for a short time. See [Queue Burst](../queue-burst/).
+- `packet-marks` limits the queue to packets that have one of the listed packet marks. Mark the packets in the `prerouting` or `forward` chain of [mangle](../../firewall/mangle/).
+- `priority` and `bucket-size` control how child queues share the rate of their parent. See [HTB](../htb-hierarchical-token-bucket/).
 
 :::note
-A CAKE queue type can buffer more traffic in a simple queue than in an equivalent queue tree. Set [`cake-memlimit`](./queue-types/cake#memory-limit) on the CAKE queue type to bound its memory use.
+A CAKE queue type can buffer more traffic in a simple queue than in an equivalent queue tree. Set [`cake-memlimit`](../queue-types/cake/#memory-limit) on the CAKE queue type to bound its memory use.
 :::
 
 ## Read more
 
-- [Queue tree](./queue-tree) - limits by packet mark and by interface.
-- [Queue types](./queue-types) - the queuing algorithms and their examples.
-- [`/queue/simple` CLI reference](../../cli-reference/queue/simple) - all properties.
+- [Queue tree](../queue-tree/) - limits by packet mark and by interface.
+- [Queue types](../queue-types/) - the queuing algorithms and their examples.
+- [`/queue/simple` CLI reference](../../../cli-reference/queue/simple/) - all properties.

@@ -7,7 +7,7 @@
 ## system/note 
 **Type:** Settings Directory
 
-A text that the router shows to administrators at login, for example the router's purpose, contacts or a warning. For examples, see [Note](../../system-information-and-utilities/note).
+A text that the router shows to administrators at login, for example the router's purpose, contacts or a warning. For examples, see [Note](../../../system-information-and-utilities/note/).
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="show-at-login" typ="bool">Show the note after login: in interactive command-line sessions such as SSH or Telnet, right after the banner, and in WinBox. A command run over SSH without an interactive session does not show it. Default: yes.</ArgTableRow>

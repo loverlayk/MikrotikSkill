@@ -8,7 +8,7 @@
 **Package:** cmr
 **Type:** Settings Directory
 
-Settings of the CMR server, the router that controls a fleet of CMR clients. Enable the server with `enabled=yes`; it then distributes software packages, discovers and tracks the devices, and evaluates the alert rules that monitor them. See [CMR](../../management-tools/cmr) for an overview of the package.
+Settings of the CMR server, the router that controls a fleet of CMR clients. Enable the server with `enabled=yes`; it then distributes software packages, discovers and tracks the devices, and evaluates the alert rules that monitor them. See [CMR](../../management-tools/cmr/) for an overview of the package.
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="enabled" typ="enum (yes | no)">Whether CMR server is enabled or not. Default: no.</ArgTableRow>

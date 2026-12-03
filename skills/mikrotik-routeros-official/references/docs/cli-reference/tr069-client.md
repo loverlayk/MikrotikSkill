@@ -8,7 +8,7 @@
 **Package:** tr069-client
 **Type:** Settings Directory
 
-Settings of the TR-069 (CWMP) client, which connects the router to an Auto Configuration Server (ACS). The menu is available when the `tr069-client` package is installed. See [TR-069](../management-tools/tr-069) for setup and the RPCs the router supports.
+Settings of the TR-069 (CWMP) client, which connects the router to an Auto Configuration Server (ACS). The menu is available when the `tr069-client` package is installed. See [TR-069](../../management-tools/tr-069/) for setup and the RPCs the router supports.
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="enabled" typ="enum (yes | no)">Enables the CWMP client. When enabled with an `acs-url`, the client starts a session with the ACS. Default: `no`.</ArgTableRow>

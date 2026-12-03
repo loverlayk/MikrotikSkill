@@ -80,7 +80,7 @@ Stop sharing new disks and folders automatically:
 /disk/settings/set auto-smb-sharing=no auto-media-sharing=no
 ```
 
-To share files on purpose, with your own users, see [SMB](smb) and [DLNA media server](dlna).
+To share files on purpose, with your own users, see [SMB](../smb/) and [DLNA media server](../dlna/).
 
 ## Keep packet captures in RAM
 
@@ -98,13 +98,13 @@ Stop the capture when it has the packets you need:
 /tool/sniffer/stop
 ```
 
-Download `tmp1/capture.pcap` before the router reboots, with the Files menu in WinBox or WebFig (see [Manage files in WinBox](../system-information-and-utilities/files#manage-files-in-winbox)) or with `scp` from your computer:
+Download `tmp1/capture.pcap` before the router reboots, with the Files menu in WinBox or WebFig (see [Manage files in WinBox](../../system-information-and-utilities/files/#manage-files-in-winbox)) or with `scp` from your computer:
 
 ```bash
 scp admin@192.168.88.1:tmp1/capture.pcap .
 ```
 
-For filters and live streaming, see [Packet sniffer](../diagnostics-monitoring-and-troubleshooting/packet-sniffer).
+For filters and live streaming, see [Packet sniffer](../../diagnostics-monitoring-and-troubleshooting/packet-sniffer/).
 
 ## Check how full the folder is
 
@@ -160,6 +160,6 @@ A tmpfs is a file system, not a block device, so it cannot be formatted:
 failure: cannot format nfs/smb/tmpfs/sshfs file systems
 ```
 
-For RAM that works as a block device, for example as a RAID member, use a [Ramdisk](ramdisk).
+For RAM that works as a block device, for example as a RAID member, use a [Ramdisk](../ramdisk/).
 
-For the parameters, see the [`/disk` CLI reference](../cli-reference/disk/).
+For the parameters, see the [`/disk` CLI reference](../../cli-reference/disk/).

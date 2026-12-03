@@ -8,7 +8,7 @@ The **device-mode** limits access to specific configuration options. It protects
 
 The available modes are `advanced`, `home`, `basic` and `rose`. New devices come with a mode configured at the factory: `advanced` (previously `enterprise`) on CCR and 1100 series devices, `home` on home routers and `basic` on other devices. Devices from before the factory modes were introduced use `advanced`, and upgrading RouterOS keeps it.
 
-Check the current settings in the [`/system/device-mode`](../cli-reference/system/device-mode) menu.
+Check the current settings in the [`/system/device-mode`](../../cli-reference/system/device-mode/) menu.
 
 ```ros
 [admin@MikroTik] > /system/device-mode/print 
@@ -53,7 +53,7 @@ The screenshot shows a router with an existing `rose` configuration; it is not a
 
 ## Change device-mode
 
-Change the mode or individual features with the [`update`](../cli-reference/system/device-mode/update) command.
+Change the mode or individual features with the [`update`](../../cli-reference/system/device-mode/update/) command.
 
 Change the mode to `home`:
 
@@ -136,7 +136,7 @@ Columns: NAME, INTERFACE, PROFILE, IDLE-TIMEOUT
 
 Netinstall and FlashFig can set **device-mode**, **protected-routerboot** and other settings when they provision a device.
 
-See the [Netinstall](../getting-started/installation-and-upgrade/netinstall/) and [FlashFig](../management-tools/flashfig) documentation for details.
+See the [Netinstall](../../getting-started/installation-and-upgrade/netinstall/) and [FlashFig](../../management-tools/flashfig/) documentation for details.
 
 ## Available device-mode modes
 
@@ -154,7 +154,7 @@ Four modes are available (`advanced` is the default); each disables a subset of 
 | [**L2TP**](../virtual-private-networks/l2tp/index.md) | `/interface/l2tp-server`, `/interface/l2tp-client` | Yes | Yes | Yes | Yes |
 | [**Partitions**](./partitions.md) | `/partitions` — does not allow changing the count of partitions. If your router is unable to boot, it will still be able to boot into your other partitions. No restriction for crash recovery. | No | No | No | No |
 | [**PPTP**](../virtual-private-networks/pptp.md) | `/interface/pptp-server`, `/interface/pptp-client` | Yes | Yes | Yes | Yes |
-| [**Proxy**](../network-management/proxy/web-proxy) | `/ip/proxy` | No | No | Yes | Yes |
+| [**Proxy**](../../network-management/proxy/web-proxy/) | `/ip/proxy` | No | No | Yes | Yes |
 | [**RoMon**](../management-tools/romon.md) | `/tool/romon` | No | Yes | Yes | Yes |
 | [**Routerboard Settings**](../hardware/routerboard.md) | `/system/routerboard/settings` (except auto-upgrade option) | No | No | No | No |
 | [**Scheduler**](./scheduler.md) | `/system/scheduler` | No | Yes | Yes | Yes |

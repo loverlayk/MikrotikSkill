@@ -7,7 +7,7 @@
 ## ip/hotspot/user/profile 
 **Type:** Directory
 
-The `/ip/hotspot/user/profile` menu lists the user profiles. A profile holds the settings that users share: the rate limit, the timeouts, the number of devices, the address list, and the login and logout scripts. See the [HotSpot](../../../../authentication-authorization-accounting/hotspot-captive-portal) guide.
+The `/ip/hotspot/user/profile` menu lists the user profiles. A profile holds the settings that users share: the rate limit, the timeouts, the number of devices, the address list, and the login and logout scripts. See the [HotSpot](../../../../../authentication-authorization-accounting/hotspot-captive-portal/) guide.
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="*" typ="default">The default profile. It cannot be removed.</ArgTableRow>

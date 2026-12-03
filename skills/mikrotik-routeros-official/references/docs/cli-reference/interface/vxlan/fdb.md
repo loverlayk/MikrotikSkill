@@ -7,7 +7,7 @@
 ## interface/vxlan/fdb 
 **Type:** Directory
 
-Inspect the VXLAN forwarding database (FDB), which maps learned inner MAC addresses to remote VTEP addresses for unicast forwarding. See the [VXLAN guide](../../../bridging-and-switching/vxlan) for learning and forwarding details.
+Inspect the VXLAN forwarding database (FDB), which maps learned inner MAC addresses to remote VTEP addresses for unicast forwarding. See the [VXLAN guide](../../../../bridging-and-switching/vxlan/) for learning and forwarding details.
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
 <ArgTableRow arg="remote-ip" typ="alt { address: ipAddr

@@ -49,10 +49,10 @@ No reboots 08:00-18:00
 Login:
 ```
 
-This works independently of `show-at-login`. Anyone who connects to the Telnet port sees this text without logging in, so keep information meant only for administrators out of the note. Telnet is enabled by default; see [Services](services). SSH does not show the note before login, and MAC Telnet asks for the user name and password before it connects, so it shows the note only after login.
+This works independently of `show-at-login`. Anyone who connects to the Telnet port sees this text without logging in, so keep information meant only for administrators out of the note. Telnet is enabled by default; see [Services](../services/). SSH does not show the note before login, and MAC Telnet asks for the user name and password before it connects, so it shows the note only after login.
 
 ## Set the note from a file
 
 A plain text file named `sys-note.txt` in the root of the router's file storage replaces the note at the next startup, and the router then removes the file. To set the note on a new router this way, upload the file, for example over SFTP or FTP, and reboot the router.
 
-For the parameters, see the [`/system/note` CLI reference](../cli-reference/system/note).
+For the parameters, see the [`/system/note` CLI reference](../../cli-reference/system/note/).

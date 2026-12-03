@@ -4,12 +4,12 @@
 
 # Backup
 
-The system backup saves the whole router configuration to a single binary file. Save a backup before a risky change, for example before an upgrade or a batch of firewall edits, and restore it when the configuration breaks. For a change that can cut your connection, or one you plan to undo, [safe mode](./#work-safely-with-safe-mode) and [undo/redo](./#undo-and-redo-changes) are lighter alternatives.
+The system backup saves the whole router configuration to a single binary file. Save a backup before a risky change, for example before an upgrade or a batch of firewall edits, and restore it when the configuration breaks. For a change that can cut your connection, or one you plan to undo, [safe mode](../#work-safely-with-safe-mode) and [undo/redo](../#undo-and-redo-changes) are lighter alternatives.
 
-A backup restores reliably only on the device it was made on. The backup contains the device's MAC addresses, so restoring it on another device can leave the interfaces misconfigured. To copy a configuration between devices, [export and import](./#export-the-configuration) it instead.
+A backup restores reliably only on the device it was made on. The backup contains the device's MAC addresses, so restoring it on another device can leave the interfaces misconfigured. To copy a configuration between devices, [export and import](../#export-the-configuration) it instead.
 
 :::warning
-A backup contains sensitive parameters, such as passwords and keys; see the [list of menus with sensitive parameters](./list-of-menus-with-sensitive-parameters). A backup saved without a password stores the configuration in readable form. Encrypt the backup and keep it in a safe place.
+A backup contains sensitive parameters, such as passwords and keys; see the [list of menus with sensitive parameters](../list-of-menus-with-sensitive-parameters/). A backup saved without a password stores the configuration in readable form. Encrypt the backup and keep it in a safe place.
 :::
 
 ## Save a backup
@@ -21,7 +21,7 @@ Save the configuration to a backup file:
 Configuration backup saved
 ```
 
-The command creates the file `config-before-update.backup` in the [`/file`](../../cli-reference/file/) menu:
+The command creates the file `config-before-update.backup` in the [`/file`](../../../cli-reference/file/) menu:
 
 ```ros
 [admin@MikroTik] > /file/print where name~"config-before-update"
@@ -30,7 +30,7 @@ Columns: NAME, TYPE, SIZE, LAST-MODIFIED
 0 config-before-update.backup  backup  35.8KiB  2026-10-16 07:15:38
 ```
 
-Store a copy off the router, for example by downloading the file with [WinBox or FTP](../../system-information-and-utilities/files). To create backups regularly, add a scheduler entry that runs the save command; see the [scheduler example](../../system-information-and-utilities/scheduler).
+Store a copy off the router, for example by downloading the file with [WinBox or FTP](../../../system-information-and-utilities/files/). To create backups regularly, add a scheduler entry that runs the save command; see the [scheduler example](../../../system-information-and-utilities/scheduler/).
 
 Provide a `password` to encrypt the backup file. Without a password, the backup is stored unencrypted. `encryption` selects the algorithm: `aes-sha256` by default, or `rc4` for compatibility with older RouterOS versions. `dont-encrypt=yes` stores the backup unencrypted even when a password is given.
 
@@ -53,11 +53,11 @@ Restore the backup on the same RouterOS version the backup was made on. To load 
 
 ## What the backup does not contain
 
-The system backup does not include the databases of [The Dude](../../management-tools/dude) or [User Manager](../../authentication-authorization-accounting/user-manager). Both store their data separately on the device, so use their own backup mechanisms to save these databases.
+The system backup does not include the databases of [The Dude](../../../management-tools/dude/) or [User Manager](../../../authentication-authorization-accounting/user-manager/). Both store their data separately on the device, so use their own backup mechanisms to save these databases.
 
 ## Cloud backup
 
-Store an encrypted copy of the backup on the MikroTik cloud server and download it later to the same or a replacement device. See [Cloud backup](../../network-management/cloud/cloud-backup).
+Store an encrypted copy of the backup on the MikroTik cloud server and download it later to the same or a replacement device. See [Cloud backup](../../../network-management/cloud/cloud-backup/).
 
 ## Troubleshoot
 

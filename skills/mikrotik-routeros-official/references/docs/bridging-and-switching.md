@@ -50,7 +50,7 @@ Flags: R - RUNNING
 
 ### Bridge Monitoring
 
-To monitor the current status of a bridge interface, use the [`monitor`](../cli-reference/interface/bridge/monitor) command.
+To monitor the current status of a bridge interface, use the [`monitor`](../cli-reference/interface/bridge/monitor/) command.
 
 ```ros
 [admin@MikroTik] /interface/bridge/monitor bridge1
@@ -367,7 +367,7 @@ Columns: BRIDGE, VLAN-IDS, CURRENT-TAGGED, CURRENT-UNTAGGED
 
 ### Bridge Port Monitoring
 
-To monitor the current status of bridge ports, use the [`monitor`](../cli-reference/interface/bridge/port/monitor) command.
+To monitor the current status of bridge ports, use the [`monitor`](../cli-reference/interface/bridge/port/monitor/) command.
 
 The output reports the [`status`](../cli-reference/interface/bridge/port/monitor.md#status), [`role`](../cli-reference/interface/bridge/port/monitor.md#role), [`edge-port`](../cli-reference/interface/bridge/port/monitor.md#edge-port), [`forwarding`](../cli-reference/interface/bridge/port/monitor.md#forwarding), [`actual-path-cost`](../cli-reference/interface/bridge/port/monitor.md#actual-path-cost) and [`topology-changes`](../cli-reference/interface/bridge/port/monitor.md#topology-changes) of the port.
 
@@ -541,7 +541,7 @@ Certain bridge and Ethernet port properties are directly related to switch chip 
 :::
 
 :::warning
-[CRS1xx/2xx series switches](./user-guides/crs1xx-2xx-series-switches-examples#multiple-switch-groups) support multiple hardware offloaded bridges per switch chip. All other devices support only one. Use `hw=yes/no` under `/interface/bridge/port` to select which bridge uses hardware offloading.
+[CRS1xx/2xx series switches](user-guides/crs1xx-2xx-series-switches-examples/#multiple-switch-groups) support multiple hardware offloaded bridges per switch chip. All other devices support only one. Use `hw=yes/no` under `/interface/bridge/port` to select which bridge uses hardware offloading.
 :::
 
 The following tables list which bridge features are supported with hardware offloading (✓) or disable hardware offloading (✗) for each switch chip type:
@@ -613,7 +613,7 @@ For example: hEX S, hAP ax lite, hEX Refresh, RBM33G, RB4011, RB1100AHx4. See [S
 
 ### CRS1xx/CRS2xx series
 
-For example: CRS105, CRS106, CRS109, CRS112, CRS125, CRS210, CRS212, CRS226. See [CRS1xx/2xx series switches](./user-guides/crs1xx-2xx-series-switches-examples).
+For example: CRS105, CRS106, CRS109, CRS112, CRS125, CRS210, CRS212, CRS226. See [CRS1xx/2xx series switches](user-guides/crs1xx-2xx-series-switches-examples/).
 
 | Feature | HW Offload |
 | :-- | :--: |
@@ -1201,7 +1201,7 @@ The point-to-point ports speed up the process of registration (or leaving). Manu
 
 #### Property Reference
 
-The port menu controls the applicant and registrar settings on a per-port basis. The [`mvrp-applicant-state`](../cli-reference/interface/bridge/port/#mvrp-applicant-state) and [`mvrp-registrar-state`](../cli-reference/interface/bridge/port/#mvrp-registrar-state) properties are described in the [bridge port CLI reference](../cli-reference/interface/bridge/port/), and their monitoring fields in the [bridge port monitor CLI reference](../cli-reference/interface/bridge/port/monitor).
+The port menu controls the applicant and registrar settings on a per-port basis. The [`mvrp-applicant-state`](../cli-reference/interface/bridge/port/#mvrp-applicant-state) and [`mvrp-registrar-state`](../cli-reference/interface/bridge/port/#mvrp-registrar-state) properties are described in the [bridge port CLI reference](../cli-reference/interface/bridge/port/), and their monitoring fields in the [bridge port monitor CLI reference](../cli-reference/interface/bridge/port/monitor/).
 
 To monitor the currently declared and registered VLAN IDs, use the `monitor` command.
 
@@ -1578,7 +1578,7 @@ This section describes specific bridge NAT options.
 
 ---
 
-- [CRS1xx/2xx series switches](./user-guides/crs1xx-2xx-series-switches-examples)
+- [CRS1xx/2xx series switches](user-guides/crs1xx-2xx-series-switches-examples/)
 - [Marvell Prestera switch chip features](./marvell-prestera-switch-chip-features.md)
 - [Switch chip features](./switch-chip-features.md)
 - [MTU on RouterBOARD](../hardware/mtu-in-routeros.md)

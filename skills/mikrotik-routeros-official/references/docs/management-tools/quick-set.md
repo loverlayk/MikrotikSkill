@@ -33,7 +33,7 @@ The screenshots show an existing router configuration, not factory defaults. Net
 
 Depending on the router model, different Quick Set modes are available from the Quick Set dropdown menu:
 
-- **CAP**: Controlled Access Point, an AP device that is managed by a centralized [CAPsMAN](../wireless/abgn/capsman) server. Only use if you have already set up a CAPsMAN server.
+- **CAP**: Controlled Access Point, an AP device that is managed by a centralized [CAPsMAN](../../wireless/abgn/capsman/) server. Only use if you have already set up a CAPsMAN server.
 - **CPE**: Client device, which connects to an Access Point (AP) device. Provides an option to scan for AP devices in your area.
 - **HomeAP**: The default Access Point config page for most home users. Provides fewer options and simplified terminology.
 - **HomeAP dual**: Dual-band devices (2GHz/5GHz). The default Access Point config page for most home users. Provides fewer options and simplified terminology.
@@ -99,7 +99,7 @@ The screenshot has **Automatic** selected, so the internet IP address, netmask, 
 
 ### VPN
 
-If you want to access your local network (and your router) from the internet, use a secure VPN tunnel. This option gives you a domain name to connect to, and enables [PPTP](../virtual-private-networks/pptp) and [L2TP/IPsec](../virtual-private-networks/l2tp) (the second one is recommended). The username is 'vpn' and you can specify your own password. All you need to do is enable it here, and then provide the address, username and password on your laptop or phone, and when connected to the VPN, you have a securely encrypted connection to your home network. It is also useful when travelling - you can browse the internet through a secure line, as if connecting from your home. This also helps to avoid geographical restrictions that are set up in some countries.
+If you want to access your local network (and your router) from the internet, use a secure VPN tunnel. This option gives you a domain name to connect to, and enables [PPTP](../../virtual-private-networks/pptp/) and [L2TP/IPsec](../../virtual-private-networks/l2tp/) (the second one is recommended). The username is 'vpn' and you can specify your own password. All you need to do is enable it here, and then provide the address, username and password on your laptop or phone, and when connected to the VPN, you have a securely encrypted connection to your home network. It is also useful when travelling - you can browse the internet through a secure line, as if connecting from your home. This also helps to avoid geographical restrictions that are set up in some countries.
 
 ### System
 

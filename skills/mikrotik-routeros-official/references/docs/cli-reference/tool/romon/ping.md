@@ -7,7 +7,7 @@
 ## tool/romon/ping 
 **Type:** Command
 
-Ping a router over the [RoMON](../../../management-tools/romon) overlay by its RoMON ID, without any IP connectivity.
+Ping a router over the [RoMON](../../../../management-tools/romon/) overlay by its RoMON ID, without any IP connectivity.
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="id" typ="macAddr">RoMON ID (MAC address) of the router to ping</ArgTableRow>

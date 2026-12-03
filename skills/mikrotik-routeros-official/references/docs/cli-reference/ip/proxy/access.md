@@ -7,7 +7,7 @@
 ## ip/proxy/access 
 **Type:** Directory
 
-Rules that allow, deny, redirect or change the requests of proxy clients, HTTP and HTTPS (`CONNECT`) requests alike. The proxy checks the rules from top to bottom, and the first matching rule decides. A request that matches no rule is allowed. A rule without matchers matches every request. Prefix a matcher value with `!` to negate it, for example `src-address=!192.168.88.0/24`. For examples, see [Web Proxy](../../../../network-management/proxy/web-proxy).
+Rules that allow, deny, redirect or change the requests of proxy clients, HTTP and HTTPS (`CONNECT`) requests alike. The proxy checks the rules from top to bottom, and the first matching rule decides. A request that matches no rule is allowed. A rule without matchers matches every request. Prefix a matcher value with `!` to negate it, for example `src-address=!192.168.88.0/24`. For examples, see [Web Proxy](../../../../network-management/proxy/web-proxy/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">disabled. The rule is not used. New rules are created enabled.</ArgTableRow>
@@ -60,5 +60,5 @@ What the proxy does with a matching request.
 </ArgTable>
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
-<ArgTableRow arg="hits" typ="num">Number of requests the rule matched. Reset it with [`reset-counters`](reset-counters) or [`reset-counters-all`](reset-counters-all).</ArgTableRow>
+<ArgTableRow arg="hits" typ="num">Number of requests the rule matched. Reset it with [`reset-counters`](reset-counters/) or [`reset-counters-all`](reset-counters-all/).</ArgTableRow>
 </ArgTable>

@@ -8,7 +8,7 @@
 **Syscap:** cloud-vpn
 **Type:** Directory
 
-Directories and files shared with File Share. Each share gets a secret link under `<serial>.routingthecloud.net`, and the service runs while at least one share exists. For examples, see [File Share](../../../../network-management/cloud/file-share). The service state is in [`settings`](settings/).
+Directories and files shared with File Share. Each share gets a secret link under `<serial>.routingthecloud.net`, and the service runs while at least one share exists. For examples, see [File Share](../../../../network-management/cloud/file-share/). The service state is in [`settings`](settings/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">The share is disabled, and its link returns HTTP 404.</ArgTableRow>

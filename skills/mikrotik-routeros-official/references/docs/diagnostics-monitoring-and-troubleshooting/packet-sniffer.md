@@ -29,7 +29,7 @@ To write the packets to a file while the sniffer runs, set the file name first:
 /tool/sniffer/start interface=bridge ip-address=192.168.88.50/32
 ```
 
-Each start overwrites the file. When the file reaches `file-limit`, the sniffer stops writing to it but keeps running. For long captures, write the file to a USB disk or a [RAM disk](../storage/tmpfs) instead of the router's flash, with a path such as `file-name=usb1/capture.pcap`. To stop writing a file, set `file-name=""`.
+Each start overwrites the file. When the file reaches `file-limit`, the sniffer stops writing to it but keeps running. For long captures, write the file to a USB disk or a [RAM disk](../../storage/tmpfs/) instead of the router's flash, with a path such as `file-name=usb1/capture.pcap`. To stop writing a file, set `file-name=""`.
 
 ## Watch packets live
 
@@ -83,7 +83,7 @@ Columns: SRC-ADDRESS, DST-ADDRESS, BYTES, RESENDS, MSS
 0 192.168.88.1:55042   192.168.88.10:80 (http)  104/1536  0/0      1460/1460
 ```
 
-To see which hosts use the most bandwidth right now, use [Torch](torch) instead: it shows the rates live.
+To see which hosts use the most bandwidth right now, use [Torch](../torch/) instead: it shows the rates live.
 
 ## Stream packets to Wireshark
 
@@ -121,15 +121,15 @@ Separate several values with commas, and prefix a value with `!` to exclude it. 
 
 The sniffer keeps up to `memory-limit` of packets in memory. With `memory-scroll=yes` (default), new packets replace the oldest ones when the memory is full, so the memory holds the latest packets: stop the sniffer right after the problem appears. With `no`, the sniffer keeps the first packets and stores no more. `only-headers=yes` keeps and saves only the packet headers, which fits more packets into the same memory or file. Keep `memory-limit` well below the router's free memory (`/system/resource/print`).
 
-For all settings, see [`/tool/sniffer`](../cli-reference/tool/sniffer/) in the CLI reference.
+For all settings, see [`/tool/sniffer`](../../cli-reference/tool/sniffer/) in the CLI reference.
 
 ## What the sniffer sees
 
 - The sniffer captures received packets before the firewall and NAT, and sent packets after them. It shows packets that the firewall then drops, as received only, and it shows the addresses and ports as they are on the wire.
-- While the sniffer runs, the router turns off IPv4 [fast path](../firewall-and-quality-of-service/packet-flow-in-routeros#fast-path), and with it FastTrack, so forwarded traffic takes more CPU.
+- While the sniffer runs, the router turns off IPv4 [fast path](../../firewall-and-quality-of-service/packet-flow-in-routeros/#fast-path), and with it FastTrack, so forwarded traffic takes more CPU.
 - Packets that a bridge forwards in hardware (hardware offloading) never reach the router's CPU and are not captured; flooded packets, such as broadcast, multicast and unknown unicast, can be.
 - Unicast traffic between wireless clients with client-to-client forwarding does not pass the sniffer.
-- Packets of the [traffic generator](traffic-generator) do not reach the sniffer: the generator sends them below the point where the sniffer captures, so they do not appear even on the interface they leave.
+- Packets of the [traffic generator](../traffic-generator/) do not reach the sniffer: the generator sends them below the point where the sniffer captures, so they do not appear even on the interface they leave.
 
 ## Technical details
 

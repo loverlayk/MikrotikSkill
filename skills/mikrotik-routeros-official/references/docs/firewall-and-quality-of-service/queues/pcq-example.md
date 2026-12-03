@@ -11,7 +11,7 @@ Per Connection Queue (PCQ) gives every device on a network its own speed limit w
 This example limits every device on the LAN 192.168.88.0/24 to 10 Mbit/s download and 5 Mbit/s upload.
 
 :::warning
-The queues of this example do not apply to FastTracked traffic, and the default configuration FastTracks established connections. Disable the FastTrack rule first, see [Before you start: FastTrack](./simple-queue#before-you-start-fasttrack).
+The queues of this example do not apply to FastTracked traffic, and the default configuration FastTracks established connections. Disable the FastTrack rule first, see [Before you start: FastTrack](../simple-queue/#before-you-start-fasttrack).
 :::
 
 ### Step 1: add PCQ in Queue Types

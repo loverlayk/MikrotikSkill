@@ -75,7 +75,7 @@ If you need to change the Active profile, right click on the profile and select 
 <details>
 <summary>Is the IP address assigned to my device a public IP address?</summary>
 
-No, the IP address is private. You can configure BTH to get access to your device remotely: [Back To Home](../network-management/cloud/back-to-home)
+No, the IP address is private. You can configure BTH to get access to your device remotely: [Back To Home](../../network-management/cloud/back-to-home/)
 
 </details>
 

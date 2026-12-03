@@ -7,7 +7,7 @@
 ## ip/dns/forwarders 
 **Type:** Directory
 
-Named groups of upstream servers for static `FWD` entries: set `forward-to` of an entry in [`/ip/dns/static`](static) to the forwarder name. Every query takes the next server in turn across `dns-servers` and `doh-servers` (round robin). A server that does not answer is not skipped: the queries it gets fail with SERVFAIL after `query-total-timeout`, so list only servers that work. For examples, see [DNS](../../../network-management/dns).
+Named groups of upstream servers for static `FWD` entries: set `forward-to` of an entry in [`/ip/dns/static`](../static/) to the forwarder name. Every query takes the next server in turn across `dns-servers` and `doh-servers` (round robin). A server that does not answer is not skipped: the queries it gets fail with SERVFAIL after `query-total-timeout`, so list only servers that work. For examples, see [DNS](../../../../network-management/dns/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">The forwarder is disabled.</ArgTableRow>

@@ -7,7 +7,7 @@
 ## ip/socks/access 
 **Type:** Directory
 
-Access control list the server evaluates before it dials the requested destination. The rules are checked in order and the first matching rule decides. A request that matches no rule is allowed, so an empty list allows everything and a restrictive list needs a trailing `deny` rule. For more information, see [SOCKS](../../../network-management/socks).
+Access control list the server evaluates before it dials the requested destination. The rules are checked in order and the first matching rule decides. A request that matches no rule is allowed, so an empty list allows everything and a restrictive list needs a trailing `deny` rule. For more information, see [SOCKS](../../../../network-management/socks/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">disabled. The rule is not used.</ArgTableRow>
@@ -28,7 +28,7 @@ Access control list the server evaluates before it dials the requested destinati
 , dst-ipv6: ip6Prefix
 , dst-domain: string
  }
- }">Destination requested by the client: an IP address, a range or a domain name. A domain name matches only clients that request the destination by name (the SOCKS5 domain address type). The [`socksify`](../socksify) client always requests by IP address, so a domain-name rule does not match socksified traffic.</ArgTableRow>
+ }">Destination requested by the client: an IP address, a range or a domain name. A domain name matches only clients that request the destination by name (the SOCKS5 domain address type). The [`socksify`](../../socksify/) client always requests by IP address, so a domain-name rule does not match socksified traffic.</ArgTableRow>
 <ArgTableRow arg="dst-port" typ="super { !
 , min: num [0 .. 65535]
 , [max] -num [0 .. 65535]

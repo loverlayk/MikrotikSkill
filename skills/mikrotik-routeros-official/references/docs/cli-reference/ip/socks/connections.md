@@ -7,7 +7,7 @@
 ## ip/socks/connections 
 **Type:** Directory
 
-Read-only list of active proxied connections. An entry exists while a proxied connection is open. For more information, see [SOCKS](../../../network-management/socks).
+Read-only list of active proxied connections. An entry exists while a proxied connection is open. For more information, see [SOCKS](../../../../network-management/socks/).
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="src-address" typ="composite { address: alt { addr-ipv4: ipAddr
@@ -32,5 +32,5 @@ Type of the connection.
 </ArgTable>
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
-<ArgTableRow arg="user" typ="enum">Username from [`users`](users) the client authenticated with. Empty when `auth-method=none`.</ArgTableRow>
+<ArgTableRow arg="user" typ="enum">Username from [`users`](../users/) the client authenticated with. Empty when `auth-method=none`.</ArgTableRow>
 </ArgTable>

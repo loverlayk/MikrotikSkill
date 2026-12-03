@@ -35,7 +35,7 @@ To turn the ping watchdog off:
 /system/watchdog/set watch-address=none
 ```
 
-The ping watchdog reboots for as long as the address does not answer. For a limited number of reboots, or for other actions when an address stops answering, use [Netwatch](netwatch) with a script.
+The ping watchdog reboots for as long as the address does not answer. For a limited number of reboots, or for other actions when an address stops answering, use [Netwatch](../netwatch/) with a script.
 
 ## See why the router rebooted
 
@@ -50,7 +50,7 @@ A ping watchdog reboot does not write a support output file (`autosupout.rif`).
 
 ## Support output after a crash
 
-When the software fails, the router writes `autosupout.rif` by itself (`automatic-supout=yes`, on by default) and renames the previous file to `autosupout.old.rif`. Send these files to MikroTik support with the problem description. For more about support output files, see [Supout.rif](../getting-started/supout-rif).
+When the software fails, the router writes `autosupout.rif` by itself (`automatic-supout=yes`, on by default) and renames the previous file to `autosupout.old.rif`. Send these files to MikroTik support with the problem description. For more about support output files, see [Supout.rif](../../getting-started/supout-rif/).
 
 The router can also send the file by email. For example, to send it to `support@example.com` through the SMTP server `192.0.2.1`:
 
@@ -59,7 +59,7 @@ The router can also send the file by email. For example, to send it to `support@
     send-email-to=support@example.com send-smtp-server=192.0.2.1
 ```
 
-When `send-email-from` or `send-smtp-server` is not set, the router uses the values from [`/tool/e-mail`](../system-information-and-utilities/e-mail). While `auto-send-supout=no`, `print` does not show the email settings.
+When `send-email-from` or `send-smtp-server` is not set, the router uses the values from [`/tool/e-mail`](../../system-information-and-utilities/e-mail/). While `auto-send-supout=no`, `print` does not show the email settings.
 
 ## Technical details
 
@@ -73,4 +73,4 @@ Older exports call `ping-start-after-boot` `no-ping-delay`.
 
 With `watchdog-timer=yes`, the router reboots when the system is unresponsive for a minute. Set `watchdog-timer=no` to turn it off.
 
-For all parameters, see the [`/system/watchdog`](../cli-reference/system/watchdog) CLI reference.
+For all parameters, see the [`/system/watchdog`](../../cli-reference/system/watchdog/) CLI reference.

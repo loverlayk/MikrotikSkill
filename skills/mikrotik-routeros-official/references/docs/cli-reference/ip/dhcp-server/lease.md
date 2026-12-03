@@ -7,7 +7,7 @@
 ## ip/dhcp-server/lease 
 **Type:** Directory
 
-Leases of the DHCP servers. Dynamic leases are created when clients get an address from a pool; static leases give a specific client a fixed address, a pool, or its own settings. For details, see [DHCP Server](../../../../network-management/dhcp/server).
+Leases of the DHCP servers. Dynamic leases are created when clients get an address from a pool; static leases give a specific client a fixed address, a pool, or its own settings. For details, see [DHCP Server](../../../../network-management/dhcp/server/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">The lease is disabled.</ArgTableRow>

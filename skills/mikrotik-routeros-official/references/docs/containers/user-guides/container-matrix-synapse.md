@@ -15,9 +15,9 @@ This guide sets up [Synapse](https://element-hq.github.io/synapse/latest/), one 
 
 ## Summary
 
-Read the [container](../) guide first, especially the [disclaimer](../#disclaimer) and the [requirements](../#requirements): the `container` package must be installed and containers enabled in device-mode.
+Read the [container](../../) guide first, especially the [disclaimer](../../#disclaimer) and the [requirements](../../#requirements): the `container` package must be installed and containers enabled in device-mode.
 
-All containers in this guide use the veth interface `veth1` (`172.17.0.2/24`) with NAT from the container guide's [Bridge with NAT](../#bridge-with-nat) example; create it first. Containers on the same veth interface share its address, so each service listens on its own port:
+All containers in this guide use the veth interface `veth1` (`172.17.0.2/24`) with NAT from the container guide's [Bridge with NAT](../../#bridge-with-nat) example; create it first. Containers on the same veth interface share its address, so each service listens on its own port:
 
 | Container | Port |
 | --- | --- |
@@ -26,7 +26,7 @@ All containers in this guide use the veth interface `veth1` (`172.17.0.2/24`) wi
 | `postgresql_discord` | 5434 |
 | `synapse_discord` | 29334 |
 
-The images are downloaded from their registries (see [Registry](../#registry)) and extracted to an external disk, `disk1`; set the directory for the downloads:
+The images are downloaded from their registries (see [Registry](../../#registry)) and extracted to an external disk, `disk1`; set the directory for the downloads:
 
 ```routeros
 /container/config/set tmpdir=disk1/pull
@@ -290,4 +290,4 @@ Containers start with the router only when they have `start-on-boot=yes`. When y
 /container/start [find where name=synapse_discord]
 ```
 
-For the commands used in this guide, see [`/container`](../../cli-reference/container/container.md), [`/container/config`](../../cli-reference/container/config), [`/container/mounts`](../../cli-reference/container/mounts) and [`/container/envs`](../../cli-reference/container/envs).
+For the commands used in this guide, see [`/container`](../../cli-reference/container/container.md), [`/container/config`](../../../cli-reference/container/config/), [`/container/mounts`](../../../cli-reference/container/mounts/) and [`/container/envs`](../../../cli-reference/container/envs/).

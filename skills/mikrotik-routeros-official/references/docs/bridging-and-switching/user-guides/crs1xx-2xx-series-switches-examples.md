@@ -66,7 +66,7 @@ Drop precedence - an internal CRS switch QoS attribute used for packet enqueuing
 
 ---
 
-To set up port switching on CRS1xx/2xx series switches, check the [Bridge Hardware Offloading](../#bridge-hardware-offloading) page.
+To set up port switching on CRS1xx/2xx series switches, check the [Bridge Hardware Offloading](../../#bridge-hardware-offloading) page.
 
 :::warning
 Dynamic reserved VLAN entries (VLAN4091; VLAN4090; VLAN4089; etc.) are created in the CRS switch when switched port groups are added when a hardware offloaded bridge is created. These VLANs are necessary for internal operation and have lower precedence than user-configured VLANs.
@@ -160,7 +160,7 @@ add address=192.168.99.1/24 interface=MGMT
 
 ---
 
-:::danger 
+:::danger
 Risk of Lockout.
 It is highly recommended to have a Serial Console cable tested and ready before configuring VLANs. Misconfigurations can easily lock you out of the CPU or your connected port.
 :::
@@ -1078,9 +1078,9 @@ add port=ether5 rate=5k meter-unit=packet packet-types=broadcast,arp-or-nd,unreg
 ---
 
 - [Basic VLAN switching](./basic-vlan-switching.md)
-- [Bridge Hardware Offloading](../#bridge-hardware-offloading)
+- [Bridge Hardware Offloading](../../#bridge-hardware-offloading)
 - [Spanning Tree Protocol](./spanning-tree-protocol.md)
 - [IGMP Snooping](./bridge-igmp-mld-snooping.md)
-- [DHCP Snooping and Option 82](../#dhcp-snooping-and-dhcp-option-82)
+- [DHCP Snooping and Option 82](../../#dhcp-snooping-and-dhcp-option-82)
 - [MTU on RouterBOARD](../../hardware/mtu-in-routeros.md)
 - [Layer2 misconfiguration](./layer2-misconfiguration.md)

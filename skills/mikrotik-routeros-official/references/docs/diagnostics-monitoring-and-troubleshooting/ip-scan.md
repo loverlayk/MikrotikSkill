@@ -32,11 +32,11 @@ The scan runs until you stop it with <kbd>Control</kbd>+<kbd>C</kbd>, or for the
 - `ADDRESS` - The address of the host. The router's own address in the range is listed too, without a MAC address.
 - `MAC-ADDRESS` - The MAC address from the host's ARP reply.
 - `TIME` - The response time to an ICMP echo request.
-- `DNS` - The name from a reverse DNS lookup through the router's [DNS resolver](../network-management/dns), for example from a static DNS entry. Many LANs have no reverse names, and then the column stays empty.
+- `DNS` - The name from a reverse DNS lookup through the router's [DNS resolver](../../network-management/dns/), for example from a static DNS entry. Many LANs have no reverse names, and then the column stays empty.
 - `SNMP` - The system name of the host, when it answers an SNMP query with the community `public`. Printers, switches and routers often show their name or model here.
 - `NETBIOS` - The NetBIOS name, when the host answers a NetBIOS name query, for example a Windows computer.
 
-A column appears only when a host has a value for it. To match a host to a device, compare its MAC address with the label of the device or with the host names in the [DHCP server leases](../network-management/dhcp/server#leases).
+A column appears only when a host has a value for it. To match a host to a device, compare its MAC address with the label of the device or with the host names in the [DHCP server leases](../../network-management/dhcp/server/#leases).
 
 A host is listed when it answers ARP, so a computer whose firewall drops ping still appears, with an empty `TIME`.
 
@@ -109,4 +109,4 @@ It also looks up the name of each address through its DNS resolver, for `DNS`.
 
 In both modes, the router also sends one BOOTP request on the interface. A DHCP server that answers BOOTP requests can lease an address to the router's MAC address. The RouterOS DHCP server answers BOOTP requests only for static leases by default (`bootp-support=static`), and for all clients with `bootp-support=dynamic`.
 
-For the parameters, see the [`/tool/ip-scan` CLI reference](../cli-reference/tool/ip-scan).
+For the parameters, see the [`/tool/ip-scan` CLI reference](../../cli-reference/tool/ip-scan/).

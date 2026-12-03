@@ -7,7 +7,7 @@
 ## ip/kid-control 
 **Type:** Directory
 
-Profiles of Kid Control: the allowed time of each day and the rate limit for the devices of a child. See [Kid Control](../../../firewall-and-quality-of-service/kid-control).
+Profiles of Kid Control: the allowed time of each day and the rate limit for the devices of a child. See [Kid Control](../../../firewall-and-quality-of-service/kid-control/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">The profile is disabled and does not restrict its devices.</ArgTableRow>

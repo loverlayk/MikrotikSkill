@@ -7,7 +7,7 @@
 ## system/ssh-exec 
 **Type:** Command
 
-The [`ssh-exec`](../../management-tools/ssh#run-remote-commands-from-scripts) command is a non-interactive SSH command, allowing you to execute commands remotely on a device through scripts and scheduler.
+The [`ssh-exec`](../../../management-tools/ssh/#run-remote-commands-from-scripts) command is a non-interactive SSH command, allowing you to execute commands remotely on a device through scripts and scheduler.
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="address" typ="alt { ip: ipAddr

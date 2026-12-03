@@ -7,7 +7,7 @@
 ## ip/dhcp-client 
 **Type:** Directory
 
-The DHCP client gets an IPv4 address and network settings for an interface from a DHCP server. For an overview and configuration examples, see [DHCP Client](../../../network-management/dhcp/client). For how DHCP works, see [DHCP](../../../network-management/dhcp/).
+The DHCP client gets an IPv4 address and network settings for an interface from a DHCP server. For an overview and configuration examples, see [DHCP Client](../../../network-management/dhcp/client/). For how DHCP works, see [DHCP](../../../network-management/dhcp/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">The DHCP client is disabled.</ArgTableRow>
@@ -35,7 +35,7 @@ Which routes received from the DHCP server to add to the routing table.
  }
  }
  }">Routing tables to add the routes to, as `table` or `table:distance` entries. A distance given here overrides `default-route-distance` for that table. `default` is the main routing table, or the VRF routing table when the client interface belongs to a VRF. Default: default.</ArgTableRow>
-<ArgTableRow arg="check-gateway" typ="enum (none | arp | ping | bfd)">Gateway check set on the routes the client adds (`none`, `arp`, `ping` or `bfd`), so a route is only used while its gateway responds. See [gateway reachability](../../../user-guides/routing-and-networking-protocols/routing-decision). Default: none.</ArgTableRow>
+<ArgTableRow arg="check-gateway" typ="enum (none | arp | ping | bfd)">Gateway check set on the routes the client adds (`none`, `arp`, `ping` or `bfd`), so a route is only used while its gateway responds. See [gateway reachability](../../../user-guides/routing-and-networking-protocols/routing-decision/). Default: none.</ArgTableRow>
 <ArgTableRow arg="use-peer-dns" typ="bool">Whether to use the DNS servers received from the DHCP server. They are added to the dynamic servers of the DNS resolver (`/ip/dns`). Default: yes.</ArgTableRow>
 <ArgTableRow arg="use-peer-ntp" typ="bool">Whether to use the NTP servers received from the DHCP server. They are added as dynamic entries to the NTP client servers (`/system/ntp/client/servers`). Default: yes.</ArgTableRow>
 <ArgTableRow arg="allow-reconfigure" typ="bool">Whether to accept Reconfigure (FORCERENEW) messages from the DHCP server. When enabled, the client asks for a reconfigure key when it binds, and the server sends the key in its reply. The key authenticates the server's Reconfigure messages (RFC 6704, HMAC-MD5). On a Reconfigure message, the client renews its lease immediately. The server can only send Reconfigure messages to clients that bound with this setting enabled. Default: no.</ArgTableRow>
