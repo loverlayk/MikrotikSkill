@@ -15,5 +15,5 @@ Dynamic list of filter rule chains that can be referenced in BGP/OSPF or other r
 </ArgTable>
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
-<ArgTableRow arg="name" typ="string"></ArgTableRow>
+<ArgTableRow arg="name" typ="string">Name of a chain that filter rules use.</ArgTableRow>
 </ArgTable>

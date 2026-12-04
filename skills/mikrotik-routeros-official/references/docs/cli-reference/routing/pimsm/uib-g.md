@@ -1,6 +1,6 @@
 # uib-g
 
-> The upstream information base menus show the any-source multicast (\,G) and source-specific multicast (S,G) groups and their statuses. These menus contain only read-only entries.
+> The upstream information base: the (\,G) entries, one for each group that receivers joined, with the Rendezvous Point (RP) of the group. The (S,G) entries are in uib-sg. These menus contain only read-only entries....
 
 -----------
 
@@ -8,7 +8,7 @@
 **Conditions:** !smips
 **Type:** Directory
 
-The upstream information base menus show the any-source multicast (\*,G) and source-specific multicast (S,G) groups and their statuses. These menus contain only read-only entries.
+The upstream information base: the (\*,G) entries, one for each group that receivers joined, with the Rendezvous Point (RP) of the group. The (S,G) entries are in [`uib-sg`](../uib-sg/). These menus contain only read-only entries. See the [PIM-SM](../../../../user-guides/routing-and-networking-protocols/multicast/pim-sm/) page.
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="R" typ="rp-local">The router itself is the Rendezvous Point (RP) for this group.</ArgTableRow>
@@ -18,5 +18,5 @@ The upstream information base menus show the any-source multicast (\*,G) and sou
 <ArgTableRow arg="instance" typ="enum">Name of the PIM instance the multicast group is created on.</ArgTableRow>
 <ArgTableRow arg="group" typ="address (flags=46i)">The multicast group address.</ArgTableRow>
 <ArgTableRow arg="rp" typ="address (flags=46i)">The address of the Rendezvous Point for this group.</ArgTableRow>
-<ArgTableRow arg="rpf" typ="address (flags=46i)">The Reverse Path Forwarding (RPF) indicates the router address and outgoing interface that a Join message for that group is directed to.</ArgTableRow>
+<ArgTableRow arg="rpf" typ="address (flags=46i)">The Reverse Path Forwarding (RPF) neighbor towards the RP, as `address%interface`: the router that this router sends its Join messages for the group to, and the interface that leads to it.</ArgTableRow>
 </ArgTable>

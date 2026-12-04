@@ -82,8 +82,10 @@ The default firewall drops the packets of routing protocols that arrive on an in
 | Protocol | Rule matcher |
 | :-- | :-- |
 | OSPF | `protocol=ospf` (IP protocol 89), in `/ip/firewall/filter` and, for OSPFv3, in `/ipv6/firewall/filter` |
-| BFD (single hop) | `protocol=udp dst-port=3784` |
+| BFD (single hop) | `protocol=udp dst-port=3784`, in `/ip/firewall/filter` and, for BFD over IPv6, in `/ipv6/firewall/filter` |
+| BFD (multihop, also `check-gateway=bfd`) | `protocol=udp dst-port=4784` with the neighbor's `src-address` |
 | RIP | `protocol=udp dst-port=520` |
+| RIPng | `protocol=udp dst-port=521`, in `/ipv6/firewall/filter` |
 | BGP | `protocol=tcp dst-port=179` |
 
 To run OSPF and BFD on ether2, a link to another router that is not a bridge port:

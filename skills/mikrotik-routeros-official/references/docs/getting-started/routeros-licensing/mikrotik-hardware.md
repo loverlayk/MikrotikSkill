@@ -111,30 +111,25 @@ Advanced Channels feature provides extended opportunities in wireless interface 
 ## How to Convert a Prepaid Key to a RouterOS License Key
 
 1. **Purchase a RouterOS [Prepaid Key](#prepaid-key).**
-
    - Log in to your [mikrotik.com](https://mikrotik.com) account.
    - Purchase a RouterOS Prepaid Key if you have not done so already.
 
 2. **Access the "Make a Key from Prepaid Key" Section.**
-
    - Navigate to the "Make a key from prepaid key" section in your account.
 
 3. **Select and Convert the Prepaid Key.**
-
    - Select the desired Prepaid Key from the list.
    - Enter the **Software ID** of the router for which you want to upgrade the license level.
 
-![](../x86/img/convert-prepaid_01.png)
+   ![](../x86/img/convert-prepaid_01.png)
 
-1. **Generate the License Key.**
-
+4. **Generate the License Key.**
    - Press "Generate".
    - A confirmation message will appear: "Successfully converted prepaid key to a new licence!".
 
-![](../x86/img/convert-prepaid_02.png)
+   ![](../x86/img/convert-prepaid_02.png)
 
-1. **Apply the License Key.**
-
+5. **Apply the License Key.**
    - Copy the generated license key.
    - Paste it into the device to apply the license.
 

@@ -1,89 +1,144 @@
-# EXP bit and MPLS Queuing
+# EXP bit and MPLS queuing
 
-> This page explains the EXP bit in MPLS packets and how RouterOS handles it for QoS, including priority marking, queuing strategies, and MPLS mangle rules. It details how EXP bits are treated during packet switching,...
+> The EXP bits of an MPLS label and how RouterOS handles them: priority and ingress priority on label push, swap, penultimate hop popping and local delivery, and MPLS mangle rules that mark packets by EXP and rewrite...
 
-# EXP bit and MPLS Queuing
+# EXP bit and MPLS queuing
 
-When the MPLS label is attached to the packet, it increases the packet length by 32 bits (4 bytes). These 32 bits are broken down as follows:
+An MPLS label adds 32 bits (4 bytes) to the packet. The 32 bits are:
 
-- Label value itself (20 bits).
-- EXP ("experimental") field (3 bits).
-- Time to live field (8 bits).
-- Bottom of stack field (1 bit).
+- The label value (20 bits).
+- The EXP field, "experimental" (3 bits). [RFC 5462](https://www.rfc-editor.org/rfc/rfc5462) renames it
+  to Traffic Class.
+- The bottom of stack flag (1 bit).
+- The time to live (TTL, 8 bits).
 
-MPLS standards do not specify the use of "experimental" bits, but the most common use is to carry QoS information, similar to 802.1q priority in the VLAN tag. The EXP field contains only 3 bits, which means it can carry values from 0 to 7, allowing for 8 traffic classes.
+[RFC 3032](https://www.rfc-editor.org/rfc/rfc3032) reserved the EXP bits for experimental use.
+[RFC 3270](https://www.rfc-editor.org/rfc/rfc3270) defines how they carry Differentiated Services (QoS)
+information, like the 802.1Q priority in a VLAN tag. The field has 3 bits, so it carries values from 0 to 7:
+eight traffic classes.
 
 ## EXP field treatment in RouterOS
 
-When RouterOS receives an MPLS packet, it sets the "ingress priority" value for the packet to the value carried inside the top label. "Ingress priority" is not a field inside packet headers—it is an additional mark that RouterOS assigns to a packet while processing it. When RouterOS labels an MPLS packet, it sets EXP bits to the "priority" (not "ingress priority") assigned to the packet. When RouterOS switches an MPLS packet, it automatically copies "ingress priority" to "priority". This way, regular MPLS switching communicates priority information over the entire label switched path.
+RouterOS keeps two marks for each packet it processes: "priority" and "ingress priority". They are not fields
+in the packet headers. When RouterOS receives an MPLS packet, it sets the ingress priority to the EXP value of
+the top label. When RouterOS adds a label, it sets the EXP bits to the priority of the packet (not the ingress
+priority). When RouterOS switches an MPLS packet, it copies the ingress priority to the priority. This way,
+label switching carries the priority along the whole label switched path.
 
-Additional info on "ingress priority" and "priority" handling is also in [WMM and VLAN priority](../../../bridging-and-switching/user-guides/wmm-and-vlan-priority.md).
+More on priority and ingress priority is on the [WMM and VLAN priority](../../../../bridging-and-switching/user-guides/wmm-and-vlan-priority/)
+page.
 
-The EXP field behavior depends on the action taken on the packet:
+The EXP field depends on what the router does with the packet:
 
-- If RouterOS MPLS switches the packet (by popping the label and pushing a new one), the EXP field in the new label matches the received label because:
-  - RouterOS sets "ingress priority" to the EXP bits in the received label.
-  - Switching automatically sets "priority" to "ingress priority".
-  - RouterOS labels the packet with a new label and sets its EXP bits to the value in "priority".
-- If RouterOS MPLS switches the packet by using penultimate-hop-popping (the router pops the received label and does not push a new one), the EXP field priority remains in the "priority" field of the packet. Other MAC protocols, such as WMM or 802.1q VLAN, can then use this value:
-  - RouterOS sets "ingress priority" to the EXP bits in the received label.
-  - Switching automatically sets "priority" to "ingress priority".
-  - RouterOS switches the packet to the next hop without pushing a label, and this occurs over the VLAN interface.
-  - The VLAN interface sets the 802.1q priority in the VLAN header to the "priority" value of the packet.
+- When RouterOS switches the packet (removes the received label and adds a new one), the new label has the
+  same EXP value as the received label:
+  - RouterOS sets the ingress priority to the EXP bits of the received label.
+  - Switching copies the ingress priority to the priority.
+  - RouterOS adds the new label with its EXP bits set to the priority.
+- When RouterOS switches the packet with penultimate hop popping (it removes the received label and adds no
+  new one), the EXP value stays in the priority of the packet. Other MAC protocols, such as WMM or 802.1Q
+  VLAN, can use it. For example, when the next hop is behind a VLAN interface:
+  - RouterOS sets the ingress priority to the EXP bits of the received label.
+  - Switching copies the ingress priority to the priority.
+  - RouterOS sends the packet to the next hop without a label, through the VLAN interface.
+  - The VLAN interface sets the 802.1Q priority in the VLAN header to the priority of the packet.
+- When RouterOS sends a packet into a label switched path (it adds the first label), it sets the EXP bits to
+  the priority. Set the priority with firewall rules, for example from the DSCP field of the IP header.
+- When RouterOS receives a packet for local processing, it sets the ingress priority to the EXP field of the
+  received packet. Firewall rules can then use it to set the DSCP field or to set the priority from the
+  ingress priority.
 
-Penultimate-hop-popping can lose QoS information carried over the label switched path at the last hop. If you need to preserve this information, disable penultimate-hop-popping by using the Explicit NULL label instead of the Implicit NULL label for the last hop in the label switched path. MPLS TE tunnels use the Explicit NULL label for the last hop by default.
+Penultimate hop popping can lose the QoS information of the label switched path at the last hop. To keep it
+up to the egress router, use the explicit null label instead of the implicit null label for the last hop
+(`use-explicit-null=yes` on the egress router, see [LDP](../ldp/)). MPLS TE tunnels use the explicit null
+label for the last hop by default.
 
-- If RouterOS sends a packet over a label switched path (the router pushes the first label onto the packet), it sets EXP bits to the value in "priority". You can set this value properly using firewall rules or other means (for example, from the DSCP field in the IP header).
-- If RouterOS receives a packet for local processing, it sets "ingress priority" to the EXP field of the received packet. You can then use this value to update the DSCP field of the packet or set "priority" from "ingress priority" using firewall rules.
+## MPLS mangle and queuing
 
-## MPLS Mangle and Queuing
+The IP firewall works only on IP traffic: it cannot mark MPLS packets for queues. Queue IP traffic on the
+ingress edge router before it adds the label, or on the egress edge router after it removes the label.
 
-The RouterOS firewall works only with IP traffic, which means you cannot mark MPLS packets directly in mangle and limit them by queues. You must perform queuing on the ingress edge router before adding the MPLS header or on the egress edge router after removing the MPLS label.
+[`/mpls/mangle`](../../../../cli-reference/mpls/mangle/) works on MPLS packets. It matches the EXP bits of
+the packet and can add a packet mark, change the EXP bits, or both:
 
-Starting from ROS v7.17, RouterOS includes MPLS Mangle. This feature allows you to add a packet mark based on the EXP bit or change the assigned EXP bit on label switching (P) routers or on PE output after MPLS encapsulation.
+- In the `forward` chain, on label switching (P) routers, for packets the router switches.
+- In the `output` chain, on edge (PE) routers, for packets the router sends after it added the label.
 
-This configuration is accessible from the `/mpls/mangle` menu.
+### Mark and rewrite EXP on a P router
 
-### Basic Example
-
-Let's look at a very basic example where on the label switching router (P) along the LSP we want to mark packets with exp bit 0, limit the bandwidth and change exp bit to 3:
-
-```routeros
-/mpls/mangle
-add chain=forward exp=0 set-exp=3 set-mark=m0
-
-/queue/tree
-add limit-at=10M max-limit=10M name=mpls_queue packet-mark=m0 parent=sfp-sfpplus2
-```
-
-MPLS packets cannot be queued with queues that use IMQ interfaces (simple queue, queue tree global). You must use a queue tree with a "real" interface as the parent.
-
-The MPLS Mangle table displays the matched packet count, which is useful for debugging your setup:
+In this example R2 is a P router in the [LDP example](../ldp/) network. It marks the switched packets that
+have EXP 0, limits them with a queue tree on its link to R3 (`ether3`), and changes their EXP to 3:
 
 ```ros
-[admin@CCR2004_2XS_111] /mpls/mangle> print 
-Flags: X - DISABLED
-Columns: CHAIN, EXP, SET-EXP, SET-MARK, PACKETS
-#   CHAIN    EXP  SET-EXP  SET-MARK  PACKETS
-0   forward    0        3  m0        221 654
+/mpls/mangle
+add chain=forward exp=0 set-exp=3 set-mark=exp0
+/queue/tree
+add name=mpls-exp0 parent=ether3 packet-mark=exp0 max-limit=800k
 ```
 
-MPLS mangle rules do not execute line by line like regular firewall mangle rules. Instead, MPLS Mangle applies all actions at once.
+MPLS packets cannot be queued with queues that use the global queue (simple queues, or a queue tree with
+`parent=global`): a simple queue with `packet-marks=exp0` does not count them. Use a queue tree with an
+interface as the parent.
 
-For example, review the following set of rules:
+A traceroute from R1 to R4 shows the change: hop 1 is R3, which receives the packets with EXP 3. Hop 0 is
+R2, which applies the rule. R1 sends the packets with EXP 0, so the EXP value shown for hop 0 is not the
+value that R2 received. Label values can differ from the outputs on the [LDP](../ldp/) page, because each
+router assigns its labels on its own.
 
-```routeros
+```text
+[admin@MikroTik] > /tool/traceroute 10.255.255.4 src-address=10.255.255.1 count=3
+Columns: ADDRESS, LOSS, SENT, LAST, AVG, BEST, WORST, STD-DEV, STATUS
+#  ADDRESS       LOSS  SENT  LAST   AVG  BEST  WORST  STD-DEV  STATUS
+0  10.0.12.2     0%       3  1.2ms  2.4  1.2   4.2    1.3      <MPLS:L=18,E=3>
+1  10.0.23.2     0%       3  1.2ms  1.4  1.2   1.7    0.2      <MPLS:L=18,E=3>
+2  10.255.255.4  0%       3  1ms    1.1  1     1.1    0
+```
+
+The rule matches the packets that R2 switches in both directions: the ping requests toward R4 and the
+replies toward R1. The `PACKETS` column counts both, and the queue tree counts only the packets it queued
+toward R3:
+
+```text
+[admin@MikroTik] > /mpls/mangle/print
+Columns: CHAIN, EXP, SET-EXP, SET-MARK, PACKETS
+# CHAIN    EXP  SET-EXP  SET-MARK  PACKETS
+0 forward    0        3  exp0           58
+```
+
+```text
+[admin@MikroTik] > /queue/tree/print stats
+0  name="mpls-exp0" parent=ether3 packet-mark=exp0 rate=3216 packet-rate=6
+   queued-bytes=0 queued-packets=0 bytes=1756 packets=26 dropped=0
+```
+
+### How the rules combine
+
+MPLS mangle rules do not run one after another like IP firewall mangle rules. MPLS mangle applies all
+actions for an EXP value together, based on the EXP value the packet arrived with. For example:
+
+```ros
 /mpls/mangle
 add chain=forward exp=0 set-mark=m0
 add chain=forward exp=0 set-exp=3
 add chain=forward exp=3 set-mark=m3
 ```
 
-In this example, if an incoming packet has an EXP bit value of 0, the third rule does not apply.
+A packet that arrives with EXP 0 gets the mark `m0` and EXP 3. The third rule does not apply to it, although
+the second rule changed its EXP to 3:
 
-After you set an action for a specific EXP bit, other rules cannot modify it:
+```text
+[admin@MikroTik] > /mpls/mangle/print
+Columns: CHAIN, EXP, SET-EXP, SET-MARK, PACKETS
+# CHAIN    EXP  SET-EXP  SET-MARK  PACKETS
+0 forward    0           m0             20
+1 forward    0        3                 20
+2 forward    3           m3              0
+```
 
-```ros
-[admin@CCR2004_2XS_111] /mpls/mangle> add chain=forward exp=0 set-mark=m4
-failure: conflicting forward set-mark rule
+For each EXP value and chain, only one rule can set each action. A second rule with the same action for the same EXP
+value fails:
+
+```text
+[admin@MikroTik] > /mpls/mangle/add chain=forward exp=0 set-mark=m4
+failure: conflicting forward set-mark rule (/mpls/mangle/add; line 1)
 ```

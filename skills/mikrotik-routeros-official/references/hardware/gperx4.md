@@ -1,87 +1,119 @@
 # GPeRx4
 
-> Effortlessly split a single high-power PoE port into multiple standard PoE connections with the compact and durable GPeR14i. Expand, extend, and power your network with ease!
+> Split a single high-power PoE-out port into multiple standard PoE connections with the compact and durable GPeRx4. It splits a single 90 W PoE-out port into three 30 W PoE-out ports for cameras, access points, and...
 
 ![](./img/api_gper14i.jpg)
 
-Effortlessly split a single high-power PoE port into multiple standard PoE connections with the compact and durable GPeR14i. Expand, extend, and power your network with ease!
+## [GPeRx4](https://mikrotik.com/product/gperx4)
+
+Split a single high-power PoE-out port into multiple standard PoE connections with the compact and durable GPeRx4. It splits a single 90 W PoE-out port into three 30 W PoE-out ports for cameras, access points, and other devices, and is managed through SwOS Lite. The ports are isolated and communicate only with the first port, so the device works as an extender, not a traditional switch. See the [GPeRx4 product page](https://mikrotik.com/product/gperx4) for full specifications and brochures.
 
 ## Safety Warnings
 
-Before you work on any MikroTik equipment, be aware of the hazards involved with electrical circuitry, and be familiar with standard practices for preventing accidents. The installer should be familiar with network structures, terms, and concepts.
-Use only the power supply and accessories approved by the manufacturer, and which can be found in the original packaging of this product.
-This equipment is to be installed by trained and qualified personnel, as per these installation instructions. The installer is responsible for making sure, that the Installation of the equipment is compliant with local and national electrical codes. Do not attempt to disassemble, repair, or modify the device.
-This product is intended for outdoors. Please read the mounting instructions carefully before beginning installation. Failure to use the correct hardware and configuration or to follow the correct procedures could result in a hazardous situation for people and damage to the system.
-We cannot guarantee that no accidents or damage will occur due to the improper use of the device. Please use this product with care and operate at your own risk!
-In the case of device failure, please disconnect it from power. The fastest way to do so is by unplugging the power adapter from the power outlet.
+- Before you work on any MikroTik equipment, be aware of the hazards involved with electrical circuitry, and be familiar with standard practices for preventing accidents. The installer should be familiar with network structures, terms, and concepts.
+- Use only the power supply and accessories approved by the manufacturer, and which can be found in the original packaging of this product.
+- This equipment is to be installed by trained and qualified personnel, as per these installation instructions. The installer is responsible for making sure, that the Installation of the equipment is compliant with local and national electrical codes. Do not attempt to disassemble, repair, or modify the device.
+- This product is intended for outdoors. Please read the mounting instructions carefully before beginning installation. Failure to use the correct hardware and configuration or to follow the correct procedures could result in a hazardous situation for people and damage to the system.
+- We cannot guarantee that no accidents or damage will occur due to the improper use of the device. Please use this product with care and operate at your own risk!
+- In the case of device failure, please disconnect it from power. The fastest way to do so is by unplugging the power adapter from the power outlet.
 
-## Connecting
+## Quickstart
 
-- Unlock the enclosure by simultaneously pressing the buttons located on both sides of the lower case, and then proceed to remove the cover from the device;
-- Thread the cables through the rubber seal located on the underside of the case;
-- Connect your desired network cable with power to the PoE in the Ethernet port, and extend it through the PoE out ports;
-- Connect the cable to the next device or another GPER14i unit;
+- Unlock the enclosure by pressing the buttons on both sides of the lower case at the same time, then remove the cover;
+- Thread the cables through the rubber seal on the underside of the case;
+- Connect your network cable with power to the PoE-in Ethernet port, and extend it through the PoE-out ports;
+- Connect the cable to the next device or another GPeRx4 unit;
+- Open `http://192.168.88.1` in a web browser to start configuration. The username is "**admin**" and there is no password by default;
+- Set up your password to secure the device.
 
 ## Powering
 
 This device offers two distinct power supply options:
 
-- The First Ethernet port is a PoE-in that supports 802.3bt and accepts DC voltage in the range of 48 to 57V⎓.
-- The two-pin connector is compatible with DC voltage in the range of 24 to 57V⎓.
-- You can power up an additional GPER14i unit using the two-pin connector. To achieve this, connect the device to the two-pin connectors of another GPER14i unit, and ensure that the SwOS Lite System's "Power I/O" option is configured as "Output." To enable this operation, the device itself must be powered via PoE-in.
-Outgoing power WarningPlease ensure that the device's power consumption does not exceed the incoming power capacity of the power-feeding device, taking into account its current load.
+- The first Ethernet port is a PoE-in that supports 802.3bt and accepts 48-57 V DC;
+- The two-pin connector accepts 24-57 V DC.
 
-Max power consumption: 115W. It is important to note that all other ports are limited to 30W power consumption
+You can power an additional GPeRx4 unit through the two-pin connector. Connect the device to the two-pin connectors of another GPeRx4 unit, and set the "**Power I/O**" option in the SwOS Lite system to "Output". To enable this, the device itself must be powered through PoE-in.
+
+:::warning
+Ensure that the device's power consumption does not exceed the incoming power capacity of the power-feeding device, taking into account its current load.
+:::
+
+Max power consumption is 115 W. Ether2 to Ether4 provide 802.3af/at PoE-out, and the maximum total output is 2 A.
 
 ### Connecting to a PoE Adapter
 
-- Connect the Ethernet cable from the device to the PoE+DATA port of the PoE adapter.
-- Connect an Ethernet cable from your local network (LAN) to the PoE adapter.
+- Connect the Ethernet cable from the device to the **PoE + DATA** port of the PoE adapter;
+- Connect an Ethernet cable from your local network (LAN) to the PoE adapter;
 - Connect the power cord to the adapter, and then plug the power cord into a power outlet.
+
 Connecting the two-pin connector:
 
-- Attach the positive wire to the + slot.
+- Attach the positive wire to the + slot;
 - Attach the negative wire to the - slot.
 
 ## Grounding
 
-The grounding wire should be connected to the RouterBOARD grounding wire attachment point. This wire should then be connected to the base of the installation location, ensuring the connection meets grounding standards. The grounding screws M4 are not included.
+Connect the grounding wire to the RouterBOARD grounding wire attachment point. Then connect this wire to the base of the installation location, ensuring the connection meets grounding standards. The M4 grounding screws are not included.
 
 ## Mounting
 
-The device is designed for use outdoors, the IP rating scale for this device is IP68. It is possible to attach the device on the pole, using the provided screw hole on the mounting bracket of the unit.
+The device is designed for outdoor use, and its IP rating is IP68. You can attach the device to a pole using the provided screw hole on the mounting bracket of the unit.
 
-Recommended using Cat5/6 cable.
+Use Cat5/6 cable.
+
 *Mounting and configuration of this device should be done by a qualified person.*
 
 ## Extension slots and ports
 
-- 1 PoE-in 802.3bt Gigabit Ethernet port.
-- 3 PoE-out 802.3af/at Gigabit Ethernet ports.
-- 1 two-pin connector DC power voltage slot in the range of 24 to 57V⎓.
+- One PoE-in 802.3bt Gigabit Ethernet port;
+- Three PoE-out 802.3af/at Gigabit Ethernet ports;
+- One two-pin connector DC power input, 24-57 V DC.
 
 ## LED status
 
-The device's LED indication can only be seen with an open case.
+The device LED indication is visible only with the case open:
 
-- DC-in status LED.
-- DC-out status LED.
-- The Ethernet port active status LED.
-- The PoE-out status LED
+- DC-in status LED;
+- DC-out status LED;
+- Ethernet port active status LED;
+- PoE-out status LED.
 
-## The Reset button
+## Reset button
 
-The reset button is located on the plate, and can be used with an opened case. Hold this button until DC-in LED light starts flashing, release the button to reset configuration to default.
+The reset button is located on the plate and can be used with the case open. Hold the button until the DC-in LED starts flashing, then release it to reset the configuration to default.
 
 ## Accessories
 
-The package includes the following accessories that come with the device:
+The package includes the following accessories:
 
 - Mounting bracket with screw and dowel.
 
 ## Specifications
 
-Dimensions: H x W x D, mm: 280 x 75 x 70 mm
+| Parameter | Value |
+| --- | --- |
+| **Product code** | GPeRx4 (GPER14i) |
+| **CPU nominal frequency** | 200 MHz |
+| **Switch chip model** | 88E6341 |
+| **Storage** | 64 KB, Flash |
+| **PoE-in** | 802.3bt |
+| **PoE-in input voltage** | 48-57 V |
+| **Two-pin terminal input voltage** | 24-57 V |
+| **PoE-out ports** | Ether2-Ether4, 802.3af/at |
+| **Low voltage PoE-out current limit** | 0.7 A |
+| **High voltage PoE-out current limit** | 0.6 A |
+| **Max total out** | 2 A |
+| **10/100/1000 Ethernet ports** | 4 |
+| **1G Ethernet ports with PoE-out** | 3 |
+| **Max power consumption** | 115 W |
+| **Max power consumption without attachments** | 4 W |
+| **Max power per PoE-out port** | 30 W |
+| **Dimensions** | 280 × 75 × 70 mm |
+| **Operating temperature** | -40 °C to +70 °C |
+| **MTBF** | Approximately 100,000 hours at 25 °C |
+| **Certification** | CE, EAC, ROHS |
+| **IP rating** | IP68 |
 
 ![](./img/sliding_enclosure-01.webp)
 
@@ -89,18 +121,26 @@ Dimensions: H x W x D, mm: 280 x 75 x 70 mm
 
 ![](./img/sliding_enclosure-02.webp)
 
-For more information about this product, specification, and pictures, please visit our web page: https://mikrotik.com/product/gper
+For more information about this product, specification, and pictures, please visit our web page: https://mikrotik.com/product/gperx4
 
 ## Configuration
 
 This device operates on the SwOS Lite operating system.
 
-- Set your IP for PC to 192.168.88.2/24;
+- Set your IP for PC to `192.168.88.2/24`;
 - Connect your PC to any unused Ethernet port;
-- Open your web browser, the default IP management address is 192.168.88.1, with username: **admin** and no password (or, for some models, check user and wireless passwords on the sticker);
-- Download the latest version of SwitchOS Lite software from https://mikrotik.com/download;
-- Upload a file with the web browser in the Upgrade tab, the device will reboot after the upgrade;
+- Open `http://192.168.88.1` in a web browser. The default management address is `192.168.88.1`, the username is "**admin**" and there is no password (or, for some models, check user and wireless passwords on the sticker);
+- Download the latest SwOS Lite software version from https://mikrotik.com/download;
+- Upload the file in the "**Upgrade**" tab of the web browser, the device reboots after the upgrade;
 - Set up your password to secure the device.
+
+## Operating system support
+
+The device runs SwOS Lite. The factory-installed version is listed in the SwOS Lite web interface. Other operating systems are not supported.
+
+## Safety notice
+
+To avoid pollution of the environment, please separate the device from household waste and dispose of it in a safe manner, such as in designated waste disposal sites. Familiarize yourself with the procedures for the proper transportation of the equipment to the designated disposal sites in your area.
 
 ## Federal Communication Commission Interference Statement
 
@@ -114,6 +154,7 @@ This equipment generates, uses, and can radiate radio frequency energy and, if n
 - Increase the separation between the equipment and receiver.
 - Connect the equipment into an outlet on a circuit different from that to which the receiver is connected.
 - Consult the dealer or an experienced radio/TV technician for help.
+
 FCC Caution: Any changes or modifications not expressly approved by the party responsible for compliance could void the user’s authority to operate this equipment.
 
 This device complies with Part 15 of the FCC Rules. Operation is subject to the following two conditions: (1) This device may not cause harmful interference, and (2) this device must accept any interference received, including interference that may cause undesired operation.
@@ -156,6 +197,7 @@ La operacion de este equipo esta sujeta a las siguientes dos condiciones:
 
 - Es posible que este equipo o dispositivo no cause interferencia perjudicial y.
 - Este equipo debe aceptar cualquier interferencia, incluyendo la que pueda causar su operacion no deseada.
+
 Fabricante: MikroTikls SIA, Unijas iela 2, Riga, LV-1039, Latvia.
 
 País De Origen: Letonia; Lituania; China (Republica Popular); Estados Unidos De America; Mexico.

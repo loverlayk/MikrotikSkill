@@ -1,9 +1,11 @@
 # traffic-eng
 
-> RouterOS directory reference for /mpls/traffic-eng.
+> RSVP-TE traffic engineering: TE interfaces, paths, tunnels and RSVP flows. See Traffic engineering.
 
 -----------
 
 ## mpls/traffic-eng 
 **Conditions:** !smips
 **Type:** Directory
+
+RSVP-TE traffic engineering: TE interfaces, paths, tunnels and RSVP flows. See [Traffic engineering](../../../user-guides/routing-and-networking-protocols/mpls/traffic-eng).

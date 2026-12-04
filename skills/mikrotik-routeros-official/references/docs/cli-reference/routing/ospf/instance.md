@@ -7,7 +7,7 @@
 ## routing/ospf/instance 
 **Type:** Directory
 
-An OSPF instance holds the protocol version, router ID, redistribution and filter settings. Areas, interface templates and static neighbors refer to it by name. See the [OSPF configuration guide](../../../user-guides/routing-and-networking-protocols/unicast/ospf/index.md).
+An OSPF instance holds the protocol version, router ID, redistribution and filter settings. Areas, interface templates and static neighbors refer to it by name. See the [OSPF configuration guide](../../../../user-guides/routing-and-networking-protocols/unicast/ospf/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">disabled</ArgTableRow>
@@ -20,9 +20,9 @@ An OSPF instance holds the protocol version, router ID, redistribution and filte
 <ArgTableRow arg="vrf" typ="enum">The VRF table this OSPF instance operates on.</ArgTableRow>
 <ArgTableRow arg="router-id" typ="alt { ip: ipAddr
 , id: enum
- }">OSPF Router ID. Can be set explicitly as an IP address, or as the name of the router-id instance. It cannot be unset. The value `main` uses the dynamic ID of the `main` entry in `/routing/id`, which is one of the router's addresses. Set an explicit address (for example, a loopback address) for a stable ID. Every router needs a unique ID: with a duplicate ID the adjacency stays in `ExStart` (see [OSPF troubleshooting](../../../user-guides/routing-and-networking-protocols/unicast/ospf/troubleshooting.md)).</ArgTableRow>
+ }">OSPF Router ID. Can be set explicitly as an IP address, or as the name of the router-id instance. It cannot be unset. The value `main` uses the dynamic ID of the `main` entry in `/routing/id`, which is one of the router's addresses. Set an explicit address (for example, a loopback address) for a stable ID. Every router needs a unique ID: with a duplicate ID the adjacency stays in `ExStart` (see [OSPF troubleshooting](../../../../user-guides/routing-and-networking-protocols/unicast/ospf/faq/)).</ArgTableRow>
 <ArgTableRow arg="out-filter-select" typ="enum" unset="1">Name of the routing filter select chain, used for output selection. Output operates only with **external** routes.</ArgTableRow>
-<ArgTableRow arg="out-filter-chain" typ="enum" unset="1">Name of the [routing filter](../../../user-guides/routing-and-networking-protocols/route-selection-and-filtering.md#route-filtering) chain applied to routes exported as external LSAs. The filter properties `ospf-ext-type` (`type1` or `type2`) and `ospf-ext-metric` set the LSA type and metric, for example `set ospf-ext-type type2` and `set ospf-ext-metric 50` followed by `accept`.</ArgTableRow>
+<ArgTableRow arg="out-filter-chain" typ="enum" unset="1">Name of the [routing filter](../../../../user-guides/routing-and-networking-protocols/route-selection-and-filtering/#route-filtering) chain applied to routes exported as external LSAs. The filter properties `ospf-ext-type` (`type1` or `type2`) and `ospf-ext-metric` set the LSA type and metric, for example `set ospf-ext-type type2` and `set ospf-ext-metric 50` followed by `accept`.</ArgTableRow>
 <ArgTableRow arg="originate-default" typ="enum (never | always | if-installed)" unset="1">
 Specifies the default route (`0.0.0.0/0`) distribution method.
 - `never` - Never advertise the default route, also when a redistributed protocol has one.
@@ -31,9 +31,9 @@ Specifies the default route (`0.0.0.0/0`) distribution method.
 
 If unset, the default route of a redistributed protocol is advertised like its other routes. The default route from `always` or `if-installed` also goes through `out-filter-chain`, which can change its attributes or reject it.
 </ArgTableRow>
-<ArgTableRow arg="in-filter-chain" typ="enum" unset="1">Name of the [routing filter](../../../user-guides/routing-and-networking-protocols/route-selection-and-filtering.md#route-filtering) chain used for incoming prefixes.</ArgTableRow>
+<ArgTableRow arg="in-filter-chain" typ="enum" unset="1">Name of the [routing filter](../../../../user-guides/routing-and-networking-protocols/route-selection-and-filtering/#route-filtering) chain used for incoming prefixes.</ArgTableRow>
 <ArgTableRow arg="routing-table" typ="enum" unset="1"></ArgTableRow>
-<ArgTableRow arg="mpls-te-address" typ="address (flags=64)" unset="1"></ArgTableRow>
+<ArgTableRow arg="mpls-te-address" typ="address (flags=64)" unset="1">Address the router advertises as its MPLS traffic engineering router address. The instance originates it in an `opaque-area` LSA in the area set with `mpls-te-area`.</ArgTableRow>
 <ArgTableRow arg="mpls-te-area" typ="ipAddr" unset="1">The area used for MPLS traffic engineering. TE Opaque LSAs are generated in this area. No more than one OSPF instance can have `mpls-te-area` configured.</ArgTableRow>
 <ArgTableRow arg="domain-id" typ="address (flags=R)" unset="1">MPLS-related parameter. Identifies the OSPF domain of the instance. This value is attached to OSPF routes redistributed in BGP as VPNv4 routes as a BGP extended community attribute and used when BGP VPNv4 routes are redistributed back to OSPF to determine whether to generate an `inter-area` or `AS-external` LSA for that route. By default Null domain-id is used, as described in [RFC 4577](https://tools.ietf.org/html/rfc4577).</ArgTableRow>
 <ArgTableRow arg="domain-tag" typ="num" unset="1">If set, then used in route redistribution (as route-tag in all external LSAs generated by this router), and in route calculation (all external LSAs having this route tag are ignored). Needed for interoperability with older Cisco systems. By default not set.</ArgTableRow>

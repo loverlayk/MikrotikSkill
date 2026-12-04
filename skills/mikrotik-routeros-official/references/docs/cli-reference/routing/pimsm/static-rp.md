@@ -17,6 +17,6 @@ The static-rp menu allows manually defining the multicast group to RP mappings. 
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="instance" typ="enum" mandatory="1">The name of the PIM instance this static RP belongs to.</ArgTableRow>
-<ArgTableRow arg="group" typ="address (flags=46/)">The multicast group that belongs to a specific RP.</ArgTableRow>
+<ArgTableRow arg="group" typ="address (flags=46/)">The multicast group that belongs to a specific RP. When not set, the RP serves all multicast groups.</ArgTableRow>
 <ArgTableRow arg="address" typ="address (flags=46)">The IP address of the static RP.</ArgTableRow>
 </ArgTable>

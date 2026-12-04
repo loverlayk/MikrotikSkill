@@ -1,244 +1,292 @@
 # Route Selection and Filtering
 
-> Route filtering in MikroTik RouterOS uses script-like syntax to match prefixes and modify routing distances based on conditions, with properties categorized as readable or readable/writable for matchers and actions.
+> Routing filters in RouterOS accept, reject and change the routes that routing protocols receive and send, with script-like rules grouped in chains. Select rules choose which candidate routes BGP sends to a peer.
 
 # Route Selection and Filtering
 
-## Route Filtering
+Routing filters accept, reject and change the routes that a routing protocol receives or sends. Filter rules are grouped in named chains in the [`/routing/filter/rule`](../../../cli-reference/routing/filter/rule/) menu. A protocol uses a chain by its name, for example `input.filter` and `output.filter-chain` of a [BGP connection](../../../cli-reference/routing/bgp/connection/), or `in-filter-chain` and `out-filter-chain` of an [OSPF instance](../../../cli-reference/routing/ospf/instance/). Select rules in [`/routing/filter/select-rule`](../../../cli-reference/routing/filter/select-rule/) choose which of the candidate routes BGP sends to a peer.
 
-### Filter Syntax
+The examples on this page use eBGP. The router is in AS 65001. It receives routes from the BGP connection `peer1` (AS 65002) and `peer2` (AS 65004), and sends routes to `peer3` (AS 65003).
 
-Routing filter rules use script-like syntax. The following example matches prefixes from subnet 192.168.1.0/24 with a prefix length greater than 24 and increments the default distance by 1. If there is no match, it subtracts the default distance by one.
+## Route filtering
 
-```ros
-/routing/filter/rule
-  add chain=myChain \
-  rule="if (dst in 192.168.1.0/24 && dst-len>24) {set distance +1; accept} else {set distance -1; accept}"
-```
+### Rule syntax and chain processing
 
-A filter rule may consist of multiple matchers and actions:
+A filter rule is a script-like statement with matchers and actions:
 
 ```text
 if ( [matchers] ) { [actions] } else { [actions] }
 ```
 
-There are two types of properties:
+A rule without `if` runs its actions on every route. The following rule matches subnets of 192.0.2.0/24 that are longer than /24 and increases their distance by 1. Every other route gets its distance decreased by 1:
 
-- Only readable — properties whose values are read-only and cannot be rewritten. They can be used only by matchers.
-- Readable/writable — properties whose values are readable and writable. They can be used by filter actions and by matchers.
-
-For numeric properties only, readable properties can be matched by other readable properties or by constant values with boolean operators.
-
-```text
-[matchers]:
-[prop readable] [bool operator] [prop readable]
-
-[actions]:
-[action] [prop writeable] [value]
+```ros
+/routing/filter/rule
+add chain=myChain \
+    rule="if (dst in 192.0.2.0/24 && dst-len>24) {set distance +1; accept} else {set distance -1; accept}"
 ```
 
-You do not need a boolean operator if the matcher has only one possible operation.
+RouterOS runs the rules of a chain in order for each route:
 
-Example without a boolean operator:
+- `accept` and `reject` end the chain for the route.
+- A rule that neither accepts nor rejects passes the route, with the changes it made, to the next rule. The changes of several rules add up.
+- A route that reaches the end of the chain is rejected. A chain without an `accept` rejects every route.
+- `jump` runs another chain. At the end of that chain, or at `return`, the calling chain continues with its next rule. An `accept` or `reject` in the called chain ends the processing.
+- In an input chain, a rejected route stays in the routing table with the `F` (filtered) flag. It is not a candidate for the best route, but it uses memory. To drop BGP prefixes before they are stored, use the `input.accept-*` parameters of the [BGP connection](../../../cli-reference/routing/bgp/connection/), for example `input.accept-nlri`.
+- In an output chain, a rejected route is not sent to the peer.
 
-```text
-if ( protocol connected ) { accept }
+A changed input or output chain applies to the routes the router already has. The BGP session does not need a reset.
+
+For example, accept only routes in 192.0.2.0/24 from `peer1`, no longer than /24, and give the routes that carry community 65002:100 a higher local preference:
+
+```ros
+/routing/filter/rule
+add chain=peer1-in rule="if (dst-len > 24) { reject }"
+add chain=peer1-in \
+    rule="if (bgp-communities includes 65002:100) { set bgp-local-pref 200 }"
+add chain=peer1-in rule="if (dst in 192.0.2.0/24) { accept }"
+/routing/bgp/connection/set [find name=peer1] input.filter=peer1-in
 ```
 
-Example with boolean operator:
+The longer prefixes and the routes outside 192.0.2.0/24 are filtered:
 
-```text
-if ( bgp-med < 30 ) { accept }
+```ros
+[admin@MikroTik] > /routing/route/print where bgp.session=peer1-1
+Flags: F - FILTERED, A - ACTIVE; b - BGP
+Columns: DST-ADDRESS, GATEWAY, AFI, ROUTING-TABLE, DISTANCE, SCOPE,
+         TARGET-SCOPE, IMMEDIATE-GW
+   DST-ADDRESS      GATEWAY     AFI  ROUT  DI  SCOPE  TA  IMMEDIATE-GW
+Ab 192.0.2.0/24     172.16.1.2  ip   main  20     40  10  172.16.1.2%ether2
+Fb 192.0.2.0/25     172.16.1.2  ip   main  20     40  10  172.16.1.2%ether2
+Fb 192.0.2.5/32     172.16.1.2  ip   main  20     40  10  172.16.1.2%ether2
+Fb 192.0.2.128/26   172.16.1.2  ip   main  20     40  10  172.16.1.2%ether2
+Fb 198.51.100.0/24  172.16.1.2  ip   main  20     40  10  172.16.1.2%ether2
+Fb 203.0.113.0/24   172.16.1.2  ip   main  20     40  10  172.16.1.2%ether2
 ```
 
-With readable flag properties, the matcher does not require a boolean operator or a value.
+The accepted route has the new local preference:
 
-```text
-if ( ospf-dn ) { reject }
+```ros
+[admin@MikroTik] > /routing/route/print detail where dst-address=192.0.2.0/24
+Flags: A - ACTIVE; b - BGP
+Ab afi=ip contribution=active dst-address=192.0.2.0/24 routing-table=main
+   gateway=172.16.1.2 immediate-gw=172.16.1.2%ether2 distance=20 scope=40
+   target-scope=10 belongs-to="bgp-IP-172.16.1.2" bgp.session=peer1-1
+   .as-path="65002" .communities=graceful-shutdown,65002:100,65002:200
+   .ext-communities=rt:65002:10,soo:65002:20,rt:1.1.1.1:222,
+      raw:8006000000000000 .large-communities=7010:5:5,65551:1:100
+   .local-pref=200 .origin=igp debug.fwp-ptr=0x203C2480
+
+ b afi=ip contribution=candidate dst-address=192.0.2.0/24 routing-table=main
+   gateway=172.16.4.4 immediate-gw=172.16.4.4%ether3 distance=20 scope=40
+   target-scope=10 belongs-to="bgp-IP-172.16.4.4" bgp.session=peer2-1
+   .as-path="65004" .origin=igp debug.fwp-ptr=0x203C2420
 ```
 
-:::info
-The default action of the routing filter chain is `reject`.
-:::
+### Read-only properties
 
-#### Only Readable Properties
+Read-only properties can only be matched. A numeric property is compared with a number or with another numeric property, for example `if (bgp-path-len < dst-len)`. A matcher with only one possible operation needs no operator, for example `if (protocol connected)`. A flag property needs no operator or value, for example `if (ospf-dn) { reject }`.
 
-| Property | Type | Description |
+Numeric properties:
+
+| Property | Description |
+| :-- | :-- |
+| `dst-len` | Destination prefix length. |
+| `bgp-path-len` | Number of AS numbers in the BGP AS path. It is 0 for a route without an AS path, for example a connected route in a BGP output chain. |
+| `bgp-input-local-as` | Local AS number of the BGP session that received the route. |
+| `bgp-input-remote-as` | AS number of the peer the route was received from. |
+| `bgp-output-local-as` | Local AS number of the BGP session that sends the route. |
+| `bgp-output-remote-as` | AS number of the peer the route is sent to. |
+| `ospf-metric` | OSPF metric of the route. |
+| `ospf-tag` | OSPF tag of the route. |
+| `rip-metric` | RIP metric of the route. |
+| `rip-tag` | RIP tag of the route. |
+
+Flag properties:
+
+| Property | Description |
+| :-- | :-- |
+| `active` | The route is active. |
+| `bgp-atomic-aggregate` | The route carries the BGP ATOMIC_AGGREGATE attribute. |
+| `bgp-communities-empty` | The route has no BGP communities. |
+| `bgp-ext-communities-empty` | The route has no BGP extended communities. |
+| `bgp-large-communities-empty` | The route has no BGP large communities. |
+| `bgp-network` | The route is originated by this router from the BGP `output.network` address list. |
+| `ospf-dn` | The OSPF route has the DN bit set. |
+
+Prefix properties:
+
+| Property | Description |
+| :-- | :-- |
+| `dst` | Destination prefix. |
+| `ospf-fwd` | OSPF forwarding address. |
+| `bgp-input-local-addr` | Local address of the BGP session that received the route. |
+| `bgp-input-remote-addr` | Address of the peer the route was received from. |
+| `bgp-output-local-addr` | Local address of the BGP session that sends the route. |
+| `bgp-output-remote-addr` | Address of the peer the route is sent to. |
+
+Other properties:
+
+| Property | Values | Description |
 | :-- | :-- | :-- |
-| ***Numeric properties*** |  |  |
-| `dst-len` |  | Destination prefix length |
-| `bgp-path-len` |  | The current length of the BGP AS-PATH |
-| `bgp-input-local-as` |  | AS number of the local peer to which the prefix was sent |
-| `bgp-input-remote-as` |  | AS number of the remote peer from which the prefix was received |
-| `bgp-output-local-as` |  | AS number of the peer that will advertise the prefix |
-| `bgp-output-remote-as` |  | AS number of the peer to which the prefix will be advertised |
-| `ospf-metric` |  | Current OSPF metric |
-| `ospf-tag` |  | Current OSPF tag |
-| `rip-metric` |  | Current RIP metric |
-| `rip-tag` |  | Current RIP tag |
-| ***Flag properties*** |  |  |
-| `active` |  | indicates whether the route is active |
-| `bgp-atomic-aggregate` |  |  |
-| `bgp-communities-empty` |  | indicates if the BGP Communities attribute is empty |
-| `bgp-ext-communities-empty` |  | indicates if the BGP Extended Communities attribute is empty |
-| `bgp-large-communities-empty` |  | indicates if the BGP Large Communities attribute is empty |
-| `bgp-network` |  | Indicates if the prefix is originated from BGP networks |
-| `ospf-dn` |  | Indicates if the OSPF route has the DN bit set. |
-| ***Prefix properties*** |  |  |
-| `dst` |  | Destination |
-| `ospf-fwd` |  | Current OSPF forwarding address |
-| `bgp-input-local-addr` |  | The IP address of the local peer to which the prefix was sent |
-| `bgp-input-remote-addr` |  | The IP address of the remote peer from which the prefix was received |
-| `bgp-output-local-addr` |  | The IP address of the peer that will advertise the prefix |
-| `bgp-output-remote-addr` |  | The IP address of the peer to which the prefix will be advertised |
-| Other Properties |  |  |
-| `afi` | `ipv4 \| ipv6 \| l2vpn \| l2vpn-cisco \| vpnv4 \| vpnv6` | The address family of the route. |
-| `bgp-as-path` | `numeric_regexp` | AS path [regexp matching](#as-path-regexp-matching) |
-| `bgp-as-path-slow-legacy` | `string_regexp` | **Deprecated**. Extremely slow old-style AS path matching. This parameter should be used only as a temporary matcher while migrating from an old ROS v6 config. [Read more>>](#as-path-regexp-matching) |
-| `chain` | `chain_name` |  |
-| `origin` | `string` | Match route's origin instance, for example, it can match routes imported from a specific OSPF instance: `if (origin <instance_name>) {}` |
-| `ospf-type` | `ext1 \| ext2 \| inter \| intra \| nssa1 \| nssa2` | Type of the OSPF route: ext1 - external (Type 5 LSA) with type1 metricext2 - external (Type 5 LSA) with type2 metricinter - inter-area-route (Type 3 LSA)intra - intra-area-route (Type 1/2 LSA)nssa1 - Type 7 LSA with type1 metricnssa2 - Type 7 LSA with type2 metric |
-| `protocol` | `bgp \| connected \| dhcp \| fantasy \| modem \| ospf \| rip \| static \| slaac \| vpn` | Protocol type from which the route was imported. |
-| `rpki` | `invalid \| unknown \| valid \| unverified` | [RPKI](./unicast/rpki.md) prefix origin validation status |
-| `rpki-aspa` | `invalid \| unknown \| valid \| unverified` | [ASPA](./unicast/rpki.md#aspa-validation) validation status of the AS path |
-| `rtab` | `routing_table_name` | Name of the routing table the route was imported from |
-| `vrf` | `vrf_name` | Name of the VRF the route was imported from |
+| `afi` | `ipv4`, `ipv6`, `l2vpn`, `l2vpn-cisco`, `vpnv4`, `vpnv6` | Address family of the route. Separate several families with commas: `if (afi ipv4,ipv6)`. The routing table shows IPv4 routes as `ip`, the filter uses `ipv4`. |
+| `bgp-as-path` | regexp | Matches the AS path with a regular expression that works on AS numbers. See AS path regexp matching later on this page. |
+| `bgp-as-path-slow-legacy` | regexp | Deprecated. Matches the AS path as a text string, so the pattern `500` matches AS 65002. This matcher is slow. Use it only for a short time, during the move of a configuration to `bgp-as-path`. |
+| `chain` | chain name | Runs another chain as a matcher: `if (chain other-chain)`. The matcher is true when that chain accepts the route. The changes that chain makes to the route stay. |
+| `origin` | instance name | Matches routes from a specific OSPF or RIP instance: `if (origin ospf-instance-1)`. |
+| `ospf-type` | `ext1`, `ext2`, `inter`, `intra`, `nssa1`, `nssa2` | Type of the OSPF route: external route (type 5 LSA) with a type 1 or type 2 metric, inter-area route (type 3 LSA), intra-area route (type 1 or 2 LSA), or NSSA route (type 7 LSA) with a type 1 or type 2 metric. |
+| `protocol` | `bgp`, `bgp-mpls-vpn`, `connected`, `dhcp`, `fantasy`, `isis`, `modem`, `ospf`, `rip`, `slaac`, `static`, `vpn` | Protocol the route comes from. |
+| `rpki` | `invalid`, `unknown`, `valid`, `unverified` | [RPKI](../unicast/rpki/) prefix origin validation state of the route. |
+| `rpki-aspa` | `invalid`, `unknown`, `valid`, `unverified` | [ASPA](../unicast/rpki/#aspa-validation) validation state of the AS path. |
+| `rtab` | table name | Routing table of the route. |
+| `vrf` | VRF name | VRF of the route. |
 
-#### Writeable Properties
+### Writable properties
 
-| Property | Type | Description |
+Writable properties can be matched and changed with `set`. A numeric value can take the value of another numeric property (`set distance bgp-med`), and a `+` or `-` before the value changes the current value by that amount: `set bgp-local-pref +1`, `set distance +bgp-path-len`. Set a flag with `yes` or `no`: `set blackhole yes`.
+
+Numeric properties:
+
+| Property | Description |
+| :-- | :-- |
+| `distance` | Route distance. |
+| `scope` | Route scope. |
+| `scope-target` | Target scope of the route. The routing table shows it as `target-scope`. |
+| `bgp-weight` | BGP weight. |
+| `bgp-med` | BGP MED of the route on this router. The router sends it to iBGP peers, not to eBGP peers. |
+| `bgp-out-med` | BGP MED sent to the peer. Set it in the output chain of an eBGP connection. iBGP peers do not get it. |
+| `bgp-local-pref` | BGP LOCAL_PREF. |
+| `bgp-igp-metric` | BGP IGP metric. |
+| `bgp-path-peer-prepend` | Number of times the AS number of the peer is repeated at the start of the AS path. In the input chain, `if (bgp-path-peer-prepend > 4) { reject }` rejects routes that the peer prepended more than 4 times, and `set bgp-path-peer-prepend 1` removes the extra prepends of the peer. In the output chain, `set bgp-path-peer-prepend 3` repeats the AS number of the peer the route was received from: the path sent has it 3 times. On the output of a route that this router originates, it has no effect. |
+| `bgp-path-prepend` | Number of times the local AS number appears in the AS path sent to the peer. Set it in the BGP output chain. |
+| `ospf-ext-metric` | Metric of an external OSPF route. |
+| `ospf-ext-tag` | Tag of an external OSPF route. |
+| `rip-ext-metric` | Metric of an external RIP route. |
+| `rip-ext-tag` | Tag of an external RIP route. |
+
+Flag properties:
+
+| Property | Description |
+| :-- | :-- |
+| `ospf-ext-dn` | DN bit of an external OSPF route. |
+| `blackhole` | Makes the route a blackhole route. |
+| `suppress-hw-offload` | Whether to [suppress L3 hardware offloading](../../../bridging-and-switching/l3-hardware-offloading/#suppressing-hw-offload) of the route. |
+| `use-te-nexthop` | |
+
+Other properties:
+
+| Property | Values | Description |
 | :-- | :-- | :-- |
-| ***Numeric properties*** |  |  |
-| `distance` |  | route distance |
-| `scope` |  |  |
-| `scope-target` |  | target scope |
-| `bgp-weight` |  | BGP WEIGHT attribute |
-| `bgp-med` |  | BGP MED attribute is local to the router. It is also used in the output of iBGP peers. |
-| `bgp-out-med` |  | BGP MED attribute to be sent to a remote peer. Should be used in the output chain of eBGP peers. |
-| `bgp-local-pref` |  | BGP LOCALPREF attribute |
-| `bgp-igp-metric` |  | BGP IGP METRIC |
-| `bgp-path-peer-prepend` |  | Prepend last received remote peer's ASN. If the prefix is originated from the router, then this parameter will not do anything on the router's output, because ASN does not exist yet.    If used as a matcher in BGP input, it is possible to filter prefixes exceeding a certain number of prepends. For example, if a remote peer prepends its ASN 5 times, but we want to allow max 4 times prepended ASN, then we can use: `if (bgp-path-peer-prepend > 4) {reject}`    This parameter also overrides any prepends received from the remote peer, for example, if the remote peer prepended its AS 3 times, we can remove this prepend by setting `bgp-path-peer-prepend 1` in BGP input |
-| `bgp-path-prepend` |  | Prepend router's ASN, should be used in BGP output. |
-| `ospf-ext-metric` |  | OSPF External route metric |
-| `ospf-ext-tag` |  | OSPF external route tag |
-| `rip-ext-metric` |  | RIP External route metric |
-| `rip-ext-tag` |  | RIP External route tag |
-| ***Flag properties*** |  |  |
-| `ospf-ext-dn` |  | DN bit for external OSPF routes |
-| `blackhole` |  | Blackhole route |
-| `suppress-hw-offload` |  | Whether to [suppress L3 HW offloading](../../bridging-and-switching/l3-hardware-offloading.md#suppressing-hw-offload) |
-| `use-te-nexthop` |  |  |
-| ***Other properties*** |  |  |
-| `gw` | `ipv4/6 address` | IPv4/IPv6 address or interface name. In the case of BGP output, a gateway can be adjusted in the following setups: is a BGP reflectornexthop-choice is set to propagateis not eBGP and nexthop-choice=force-self is not set. |
-| `gw-ll` | `ipv6 address` | ipv6 link local nexthop attribute. In the case of BGP output, a gateway can be adjusted in the following setups: is a BGP reflectornexthop-choice is set to propagateis not eBGP and `nexthop-choice=force-self` is not set. |
-| `gw-interface` | `interface_name` | The interface part of the gateway. Should be used if it is required to attach a specific interface for next-hop, like (`1.2.3.4%ether1`) |
-| `gw-check` | `none \| arp \| icmp \| bfd \| bfd-mh` |  |
-| `pref-src` | `ipv4/6 address` |  |
-| `bgp-origin` | `igp \| egp \| incomplete` |  |
-| `ospf-ext-fwd` | `ipv4/6 address` | Forwarding address of External OSPF route |
-| `ospf-ext-type` | `type1 \| type2` | OSPF External route type |
-| `comment` | `string` |  |
-| `bgp-communities` | `inline_community_set \| community_list_name` | BGP Communities attribute is defined in [RFC 1997](https://tools.ietf.org/html/rfc1997). Each community is 32-bit in size. |
-| `bgp-ext-communities` | `inline_ext_community_set \| ext_community_list_name` | BGP Extended Communities attribute is defined in [RFC 4360](https://tools.ietf.org/html/rfc4360). RouterOS parses `site-of-origin` (prefixed with `soo:`) and `route-target` (prefixed with `rt:`) extended communities. For example, `set bgp-ext-communities rt:1111:2.3.4.5;` It is possible to set/match RAW extended community value in 64-bit hex, for example, `set bgp-ext-communities 0x.........;` |
-| `bgp-large-communities` | `inline_large_community_set \| large_community_list_name` | BGP Large Communities attribute is defined in [RFC 8092](https://datatracker.ietf.org/doc/html/rfc8092). Suitable for use with all ASNs including 32-bit ASNs. Each community is 12-bytes in length and consists of 3 parts: `global_admin:local_part_1:local_part_2`. |
+| `gw` | IP address or interface name | Gateway of the route, an IPv4 or IPv6 address or an interface name. On BGP output, the gateway can be changed when the router is a route reflector, when `nexthop-choice` is `propagate`, or for a non-eBGP session without `nexthop-choice=force-self`. |
+| `gw-ll` | IPv6 link-local address | IPv6 link-local next hop. Give it with the interface: `set gw-ll fe80::1%ether2`. The same BGP output conditions as for `gw` apply. |
+| `gw-interface` | interface name | Interface part of the gateway, for a next hop such as `192.0.2.1%ether1`. |
+| `gw-check` | `none`, `arp`, `icmp`, `bfd` | How the router checks the gateway. |
+| `pref-src` | IPv4 or IPv6 address | Preferred source address. |
+| `bgp-origin` | `igp`, `egp`, `incomplete` | BGP ORIGIN attribute. |
+| `ospf-ext-fwd` | IPv4 or IPv6 address | Forwarding address of an external OSPF route. |
+| `ospf-ext-type` | `type1`, `type2` | Metric type of an external OSPF route. |
+| `comment` | string | Comment of the route. The routing table shows it as a `;;;` line. |
+| `bgp-communities` | communities or a `community-list` name | BGP Communities attribute ([RFC 1997](https://tools.ietf.org/html/rfc1997)). Each community is 32 bits. |
+| `bgp-ext-communities` | extended communities or a `community-ext-list` name | BGP Extended Communities attribute ([RFC 4360](https://tools.ietf.org/html/rfc4360)). RouterOS parses route target (prefix `rt:`) and site of origin (prefix `soo:`) values, for example `set bgp-ext-communities rt:65002:10`. Write other types as a 64-bit hex value: `set bgp-ext-communities 0x8006000000000000`. A hex value of a type RouterOS parses is shown in that type, for example `0x0002fde800000064` as `rt:65000:100`. |
+| `bgp-large-communities` | large communities or a `community-large-list` name | BGP Large Communities attribute ([RFC 8092](https://datatracker.ietf.org/doc/html/rfc8092)). It holds 32-bit AS numbers, which do not fit in a standard community (`65551:100` is rejected as a standard community). Each community is 12 bytes in three parts: `global-admin:local-part-1:local-part-2`. |
 
-#### Commands
+### Commands
 
-| Command | Params | Description |
-| :-- | :-- | :-- |
-| `accept` |  | accept matched prefix and stop processing the chain. |
-| `reject` |  | reject matched prefix and stop processing the chain, the prefix will be stored in the memory as "filtered" and will not be a candidate to be selected as the best path. |
-| `return` |  | return to the parent chain |
-| `jump` | `jump chain_name` | jump to a specified chain |
-| `unset` | `unset prop_name` | used to unset the value of the following properties: `pref-src, bgp-med, bgp-out-med, bgp-local-pref` |
-| `append` |  | append at the end of the list or string. Following property values can be appended: `bgp-communities, bgp-ext-communities, bgp-large-communities, comment` |
-| `filter` |  | Inverse of the delete action (Delete everything except the specified values). Values of the following properties can be filtered: `bgp-communities, bgp-ext-communities, bgp-large-communities` |
-| `delete` |  | Delete the value of the specified property. Values of the following properties can be deleted: `bgp-communities, bgp-ext-communities, bgp-large-communities` |
-| `set` | `prop_writeable value` | The command is used to set a new value to writeable properties. Value can be set from other readable properties of matching types. For numeric properties, it is possible to prefix the value with +/- which will increment or decrement the current property value by a given amount. For example, `set bgp-local-pref +1` will increment the current LOCAL\_PREF by one, or extract the value from another readable num property, `set distance +ospf-ext-metric` |
-| `rpki-verify` | `rpki_group_name` | Enable [RPKI](./unicast/rpki.md) prefix origin verification in the current chain from the specified RPKI group. |
-| `rpki-aspa-verify` | `rpki_group_name` | Enable [ASPA](./unicast/rpki.md#aspa-validation) verification in the current chain from the specified RPKI group. |
+| Command | Description |
+| :-- | :-- |
+| `accept` | Accept the route and stop processing the chain. |
+| `reject` | Reject the route and stop processing the chain. In an input chain, the router keeps the route as filtered (`F` flag), and it is not a candidate for the best route. In an output chain, the route is not sent. |
+| `return` | Return to the calling chain. |
+| `jump <chain>` | Run the rules of another chain. |
+| `set <property> <value>` | Set a writable property. |
+| `unset <property>` | Remove the value of `pref-src`, `bgp-med`, `bgp-out-med` or `bgp-local-pref`. |
+| `append <property> <value>` | Add to `bgp-communities`, `bgp-ext-communities`, `bgp-large-communities` or `comment`. |
+| `delete <property> <value>` | Delete communities from `bgp-communities`, `bgp-ext-communities` or `bgp-large-communities`. The keywords are listed in Delete BGP communities. |
+| `filter <property> <value>` | The opposite of `delete`: keep only the given communities and delete the rest. Works on the same properties as `delete`. |
+| `rpki-verify <group>` | Check the routes of the chain against the [RPKI](../unicast/rpki/) group for prefix origin validation. Put it before the `rpki` matchers of the chain: `rpki-verify group1`, then `if (rpki invalid) { reject }`. Without `rpki-verify` in the chain, `rpki unknown` and `rpki unverified` do not match. When the group has no RPKI data, the state is `unverified`. |
+| `rpki-aspa-verify <group>` | Check the routes of the chain against the RPKI group for [ASPA](../unicast/rpki/#aspa-validation) validation. |
 
-#### Operators
+### Operators
 
-##### Matcher Operators
+#### Logical operators
 
 | Operator | Description | Example |
 | :-- | :-- | :-- |
-| `&&` | Logical AND operator | `if (dst in 192.168.0.0/16 && dst-len in 16-32) {reject;}` |
-| `\|\|` | Logical OR operator | `if (dst in 192.168.0.0/16 \|\| dst-len in 16-32) {reject;}` |
-| `not` | Logical NOT operator | `if (not bgp-network) {reject; }` |
+| `&&` | Logical AND. | `if (dst in 192.168.0.0/16 && dst-len in 16-32) { reject }` |
+| `\|\|` | Logical OR. | `if (dst in 192.168.0.0/16 \|\| dst-len in 16-32) { reject }` |
+| `not` | Logical NOT. | `if (not bgp-network) { reject }` |
 
-##### Num Prop Operators
-
-| Operator | Description |
-| :-- | :-- |
-| `in` | returns true if the value is in the provided numeric range. Numeric range can be written in the following formats: `{int..int}`, `{int-int}` |
-| `==` | returns true if numeric values are equal |
-| `!=` | returns true if numeric values are not equal |
-| `>` | returns true if the left numeric value is greater than the right numeric value |
-| `<` | returns true if the left numeric value is less than the right numeric value |
-| `>=` | returns true if the left numeric value is greater than or equal to the right numeric value |
-| `<=` | returns true if the left numeric value is less than or equal to the right numeric value |
-
-##### Prefix Operators
+#### Numeric operators
 
 | Operator | Description |
 | :-- | :-- |
-| `in` | Returns true if the prefix is the subnet of the provided network. If an operator is used to match prefixes from the address list (e.g `dst in list_name`), then it will match only the exact prefix. |
-| `!=` | Returns true if the prefix is not equal to the provided value |
-| `==` | Returns true if the prefix is equal to the provided value |
+| `in` | True when the value is in the range. Write the range as `16-32` or `16..32`. |
+| `==` | True when the values are equal. |
+| `!=` | True when the values are not equal. |
+| `>` | True when the left value is greater than the right value. |
+| `<` | True when the left value is less than the right value. |
+| `>=` | True when the left value is greater than or equal to the right value. |
+| `<=` | True when the left value is less than or equal to the right value. |
 
-:::info
-Address lists by design are matching host addresses which means that it will match also  /32 prefix that belongs to any range from the address list. The workaround to exclude /32  prefixes from being advertised is to use dst-len `if (dst in list_name && dst-len < 32) {}`
+#### Prefix operators
+
+| Operator | Description |
+| :-- | :-- |
+| `in` | True when the prefix is the given network or one of its subnets: `dst in 192.0.2.0/24` matches 192.0.2.0/24 and 192.0.2.0/25. |
+| `==` | True when the prefix is equal to the given value. |
+| `!=` | True when the prefix is not equal to the given value. |
+
+`in` also takes the name of a firewall address list (`/ip/firewall/address-list`): `dst in list_name`. With an address list, `in` matches the exact prefixes of the list, and also the /32 routes inside a list entry, because address lists match host addresses. A list entry 192.0.2.0/24 matches the routes 192.0.2.0/24 and 192.0.2.5/32, but not 192.0.2.0/25. To leave out the /32 routes, add a prefix length: `if (dst in list_name && dst-len < 32) { accept }`.
+
+#### Community operators
+
+The operators work on `bgp-communities`, `bgp-ext-communities` and `bgp-large-communities`. In the examples, a route with communities 65002:100 and 65002:200, and no other communities, matches.
+
+| Operator | True when | Example that matches |
+| :-- | :-- | :-- |
+| `equal` | The route has exactly the given communities. | `equal 65002:100,65002:200` |
+| `equal-list` | The route has exactly the communities of the list. | |
+| `any` | The route has at least one of the given communities. | `any 65002:100,65002:300` |
+| `any-list` | The route has at least one community of the list. | |
+| `includes` | The route has all the given communities, and possibly more. | `includes 65002:100` |
+| `includes-list` | The route has all the communities of the list. | |
+| `subset` | Every community of the route is one of the given communities. | `subset 65002:100,65002:200,65002:300` |
+| `subset-list` | Every community of the route is in the list. | |
+| `any-regexp` | At least one community of the route matches the regexp. The regexp syntax is in Community regexp matching. | `any-regexp ^65002:2` |
+| `subset-regexp` | Every community of the route matches the regexp. | `subset-regexp ^65002:` |
+
+:::note
+When the route has no communities of that type, the "any" operators (`any`, `any-list`, `any-regexp`) are false, because the route has no community to match. The "subset" operators (`subset`, `subset-list`, `subset-regexp`) are true, because an empty set is a subset of any set. To check for an empty attribute, use `bgp-communities-empty`, `bgp-ext-communities-empty` or `bgp-large-communities-empty`.
 :::
 
-##### BGP Community Operators
+#### String operators
 
 | Operator | Description | Example |
 | :-- | :-- | :-- |
-| `equal` | returns true if the provided communities are equal to the route's property value |  |
-| `equal-list` | returns true if communities from the provided `community-list` are equal to the route's property value |  |
-| `any` | returns true if the route's property value contains at least one of the provided communities |  |
-| `any-list` | returns true if the route's property value contains at least one community from the provided list |  |
-| `includes` | returns true if the route's property value includes specified communities |  |
-| `includes-list` | returns true if the route's property value includes all communities from the specified `communities-list` |  |
-| `subset` | returns true if the route's community subset matches communities from the list | `1:1,3:3` will match `1:1,2:2,3:3` |
-| `subset-list` | the same as `subset`, but matches communities from the community list. |  |
-| `any-regexp` | the same as `any`, but matched by [regexp](#community-regexp-matching) |  |
-| `subset-regexp` | the same as `subset`, but matched by [regexp](#community-regexp-matching) |  |
+| `find` | True when the value contains the substring. | `if (comment find c12)` |
+| `regexp` | True when the value matches the regexp. | `if (comment regexp ^abc[0-9]+)` |
 
-:::info
-If the route does not carry the community attribute (the attribute is empty or absent), the "any" matchers (`any`, `any-list`, `any-regexp`) return false — there is no community to match. The "subset" matchers (`subset`, `subset-list`, `subset-regexp`) return true for an empty attribute, as an empty set is a subset of any set. To explicitly check for an empty attribute, use `bgp-communities-empty`, `bgp-ext-communities-empty` or `bgp-large-communities-empty`.
-:::
+### Delete BGP communities
 
-##### String Operators
+The `delete` command removes communities from a route. Besides community values and list names, it accepts keywords for each type of community:
 
-| Operator | Description |
-| :-- | :-- |
-| `find` | Check if the provided substring is part of the property value |
-| `regexp` | Match the string regexp of the property value |
+- `bgp-communities`:
+  - `wk` - Remove the well-known communities.
+  - `other` - Remove the communities that are not well-known.
+  - `regexp "<pattern>"` - Remove the communities that match the regexp.
+  - `<community-list name>` - Remove the communities of the list, including the communities that match `regexp` entries of the list.
+- `bgp-ext-communities`:
+  - `rt` - Remove the route targets.
+  - `soo` - Remove the site of origin values.
+  - `other` - Remove the extended communities that are not route targets or site of origin values.
+  - `regexp "<pattern>"` - Remove the extended communities that match the regexp.
+  - `<community-ext-list name>` - Remove the extended communities of the list, including the ones that match `regexp` entries of the list.
+- `bgp-large-communities`:
+  - `all` - Remove all large communities.
+  - `regexp "<pattern>"` - Remove the large communities that match the regexp.
+  - `<community-large-list name>` - Remove the large communities of the list, including the ones that match `regexp` entries of the list.
 
-### Deleting BGP Communities
-
-Routing filters allow clearing BGP communities by using the `delete` command. The `delete` command accepts several parameters based on the type of community:
-
-- **communities**:
-  - `wk` - Will match and remove well-known communities.
-  - `other` - Will match and remove other communities that are not well known.
-  - `regexp` - regexp pattern to match communities that should be deleted.
-  - `<community-list name>` - Deletes communities from specified `community-list`, including communities matching `regexp` entries of the list.
-- **ext-communities**:
-  - `rt` - Will match and remove **RouteTarget**.
-  - `soo` - Will match and remove **Site-of-Origin**.
-  - `other` - Will match and remove other ext communities that are not **RT** or **SOO**.
-  - `regexp` - regexp pattern to match ext communities that should be deleted.
-  - `<community-ext-list name>` - Deletes communities from specified `community-ext-list`, including extended communities matching `regexp` entries of the list.
-- **large-communities**:
-  - `all` - Removes everything.
-  - `regexp` - regexp pattern to match large communities that should be deleted.
-  - `<community-large-list name>` - Deletes large communities from specified `community-large-list`, including large communities matching `regexp` entries of the list.
-
-It is possible to specify multiple community types, for example delete all SOOs, other types of ext communities and specific RTs from the community-ext list:
+You can give several values separated by commas. For example, delete all site of origin values, the other types of extended communities, and the route targets from a `community-ext-list`:
 
 ```ros
 /routing/filter/community-ext-list
@@ -247,142 +295,141 @@ add list=myRTList communities="rt:1.1.1.1:222"
 add chain=myChain rule="delete bgp-ext-communities soo,other,myRTList;"
 ```
 
-For example, delete all large communities belonging to administrative domain 65551, regardless of the remaining values:
+Delete all large communities of the administrative domain 65551, whatever the other two parts are:
 
 ```ros
 /routing/filter/rule
-add chain=myChain rule="delete bgp-large-communities regexp \"^65551:[0-9]+:[0-9]+$\""
+add chain=myChain \
+    rule="delete bgp-large-communities regexp \"^65551:[0-9]+:[0-9]+\$\""
 ```
 
-### AS-PATH Regexp Matching
+### AS path regexp matching
 
-An AS path is the sequence of autonomous system numbers (ASNs). For example, the AS path `123 456 789` means the route originated from AS 789 and traversed AS 456 before reaching the destination. To apply routing policies, match specific AS numbers or sets of AS numbers in the AS path by using a regular expression (regexp).
+An AS path is a sequence of autonomous system numbers (ASNs). For example, the AS path `123 456 789` means that the route originated in AS 789 and passed AS 456 before it reached AS 123. To match AS numbers or sets of AS numbers in the AS path, use a regular expression (regexp) with the `bgp-as-path` matcher.
 
-There are two common ways to work with AS path data:
+A regexp can work on the AS path in two ways:
 
-- Convert the whole AS path to a string and let regexp operate on the string (ROS v6 or Cisco style).
-- Let regexp operate on each AS path entry as a number (ROS v7, Juniper style).
+- On the whole AS path converted to a string. The regexp matches characters. Cisco routers and the deprecated `bgp-as-path-slow-legacy` matcher work this way.
+- On each AS number of the path as a number. The regexp matches AS numbers. Juniper routers and the `bgp-as-path` matcher work this way.
 
-The first method matches per character. The second method matches per AS number. The second method is faster and uses fewer resources than the string matching approach.
+Matching per AS number is faster and uses fewer resources than string matching. Patterns written for string matching cannot be copied as they are: they can give syntax errors or match other paths.
 
-This change requires administrators to use new regexp strategies. Old regexp patterns from RouterOS v6 cannot be copied and pasted directly because they can cause syntax errors or unexpected results.
-
-Take this basic AS path filter rule:
+Take this rule:
 
 ```ros
 /routing/filter/rule
 add chain=myChain rule="if (bgp-as-path .1234.) {accept}"
 ```
 
-This regexp pattern matches ASN 1234 anywhere in the middle of the AS path. With old style string matching method, the same pattern matches any AS path that contains an ASN with at least six characters and the substring `1234`. An equivalent old style pattern is `._1234_.`.
+The pattern matches the AS number 1234 anywhere in the middle of the AS path, for example `1 1234 2`. With string matching, `.` matches any character, including the space between AS numbers, so the same pattern also matches paths that do not contain AS 1234, such as `112345`.
 
-For example, the old string style pattern `1234[5-9]` matches 12345 through 12349 anywhere in the string. That yields matches such as `12345 3434` and `11 9123467 22`. With new style matcher, the same pattern matches an AS path containing the exact ASN 1234 followed by an ASN from 5 to 9, such as `1234 7 111` or `111 1234 5 222`. It does not match `12345 3434`.
+The string pattern `1234[5-9]` matches the text 12345 through 12349 anywhere in the path, for example `12345 3434` and `11 9123467 22`. Matched per AS number, the same pattern matches the AS number 1234 followed by an AS number from 5 to 9, for example `1234 7 111` or `111 1234 5 222`. It does not match `12345 3434`.
 
-:::danger
-Copying regexp patterns between implementations can produce unexpected or dangerous results.
-
-Do not copy Regex patterns directly from ROS v6 or Cisco configurations, they are not directly compatible. It can lead to unexpected or even dangerous configurations in some scenarios.
+:::warning
+Do not copy regexp patterns from string-matching configurations, such as Cisco configurations. They can match other paths than intended, which can lead to dangerous configurations.
 :::
 
-:::info
-The AS-Path parameter must exist for the regexp matcher to be applied. This means that it is not possible to match a non-existent (empty) AS-Path with a regular expression, aka `^$`. `bgp-path-len` should be used instead.
-:::
+`^$` matches a BGP route with an empty AS path, such as a route an iBGP peer originated. A route without an AS path, such as a connected route in a BGP output chain, does not match any regexp, not even `^$`. To match both, use `bgp-path-len == 0`. In an output chain, the AS path does not include the local AS number.
 
-#### Regex Testing Tool
+#### Test a regexp
 
-RouterOS has a built-in regexp checking tool to help administrators validate regexps. This tool also supports num-list values so you can test a regexp against any AS path before applying it to routing filters.
+The `/routing/filter/test-as-path-regexp` command checks a regexp against an AS path before you use it in a filter. It also takes number lists from [`/routing/filter/num-list`](../../../cli-reference/routing/filter/num-list/). Create a list:
 
 ```ros
 /routing/filter/num-list/add list=test range=100-1500
-
-/routing/filter/test-as-path-regexp regexp="[[:test:]]5678\$" as-path="1234,5678"
 ```
 
-#### Supported Operators
+Test a regexp that uses the list:
 
-| Operator | Description | Example | Example Explained | Example Matches |
+```ros
+[admin@MikroTik] > /routing/filter/test-as-path-regexp regexp="[[:test:]] 5678\$" as-path="1234,5678"
+ match
+```
+
+In a command, write `$` inside a quoted string as `\$`. The command prints `match` or `no match`.
+
+#### Supported operators
+
+| Operator | Description | Example | Matches | Does not match |
 | :-- | :-- | :-- | :-- | :-- |
-| `^` | Represents the beginning of the path | `^1234` | will match an AS-path starting with ASN 1234 |  |
-| `$` | Represents the end of the path | `1234$` | will match the AS-path of origin ASN 1234 |  |
-| `*` | Zero or more occurrences of the listed ASN | `^1234*$` | will match a Null as-path or an as-path where ASN 1234 may or may not appear multiple times | **Match:**  1234  1234 1234 1234  Null path  **No Match:**  1234 5678 |
-| `+` | One or more occurrences of the listed ASN | `1234+` | will match an AS-path where ASN 1234 appears at least once | **Match:**  1234  3 1234 6  **No match:**  12345 678 |
-| `?` | Zero or one occurrence of the listed ASN | `^1234? 5678` | will match an AS-path that may or may not start with ASN 1234 appearing once. | **Match**:  5678  1234 5678  **No match:**  1234 1234 5678  12345 5678 |
-| `.` | One occurrence of any ASN | `^.$` | will match any AS-path with the length of one. | **Match:**  12345  45678  **No match:**  1234 5678 |
-|  `\|`  | Match one of two ASNs on each side | `^(1234\|5678)` | will match an AS-path starting with ASN 1234 or 5678 | **Match**:  1234  5678  1234 5678  **No Match:**  91011 |
-| `[ ]`  `[^ ]` | Represents the set of AS numbers where one AS number from the list must match.  Use ^ after opening the bracket to negate the set.  It is also possible to reference the pre-defined num-lists from [num-list](#community-and-num-lists) with [[:numset\_name:]] | `^[1234 5678 1-100]` | will match the AS-path that starts with 1234 or 5678 or from the range of 1 to 100 | **Match:**  1234  99  5678  **No Match:**  101 |
-| `()` | Group of regexp terms to match | `^(1234$\|5678)` | will match an AS-path that starts and ends with 1234 or an AS-path that starts with 5678 | **Match:**  1234  5678 9999  **No Match:**  1234 5678 |
+| `^` | Start of the path. | `^1234`: the path starts with AS 1234. | `1234 5678` | `5678 1234` |
+| `$` | End of the path. | `1234$`: the route originated in AS 1234. | `5678 1234` | `1234 5678` |
+| `*` | Zero or more occurrences of the AS number. | `^1234*$`: an empty path, or a path of AS 1234 only. | `1234`, `1234 1234 1234`, empty path | `1234 5678` |
+| `+` | One or more occurrences of the AS number. | `1234+`: AS 1234 appears at least once. | `1234`, `3 1234 6` | `12345 678` |
+| `?` | Zero or one occurrence of the AS number. | `^1234? 5678`: the path starts with 5678, or with one 1234 and then 5678. | `5678`, `1234 5678` | `1234 1234 5678`, `12345 5678` |
+| `.` | Any one AS number. | `^.$`: a path of length one. | `12345`, `45678` | `1234 5678` |
+| `\|` | One of the alternatives. | `^(1234\|5678)`: the path starts with AS 1234 or 5678. | `1234`, `5678`, `1234 5678` | `91011` |
+| `[ ]`, `[^ ]` | One AS number from the set, or with `^` after the bracket, one AS number not in the set. A set can hold AS numbers, ranges and number lists: `[[:list_name:]]`. | `^[1234 5678 1-100]`: the path starts with 1234, 5678 or an AS number from 1 to 100. | `1234`, `99`, `5678` | `101` |
+| `()` | Group of terms. | `^(1234$\|5678)`: the path is only AS 1234, or starts with AS 5678. | `1234`, `5678 9999` | `1234 5678` |
 
-:::warning
-Repetition ranges {} are not supported.
-:::
+Repetition ranges such as `{2}` are not supported. Write the AS number several times instead: `^1234 1234$`.
 
-### Community and Num Lists
+### Community and number lists
 
-A list of commonly used numbers can be configured from the `/routing/filter/num-list` menu. These lists of numbers can be used in the filter rules to simplify the filter setup process.
+Number lists in the [`/routing/filter/num-list`](../../../cli-reference/routing/filter/num-list/) menu hold numbers and ranges. AS path regexps use them as `[[:list_name:]]`, and numeric matchers as `in list_name`, for example `if (bgp-input-remote-as in list_name)`.
 
-In a similar manner, you are allowed to also define community, extended community, and large community lists. Community sets can be used for matching, appending, and setting.
+Community lists hold BGP communities for matching, appending and setting. Each type of community has its own menu: [`community-list`](../../../cli-reference/routing/filter/community-list/), [`community-ext-list`](../../../cli-reference/routing/filter/community-ext-list/) and [`community-large-list`](../../../cli-reference/routing/filter/community-large-list/).
 
-For example, match communities from the list and clear the attribute:
+For example, match a route that carries exactly the communities of a list, and remove all its communities:
 
 ```ros
 /routing/filter/community-list
-add communities=111:222 list=myCommunityList
+add communities=65002:100 list=myCommunityList
 
 /routing/filter/rule
-add chain=myChain rule="if (bgp-communities equal-list myCommunityList) {delete bgp-communities wk,other; accept;}"
+add chain=myChain \
+    rule="if (bgp-communities equal-list myCommunityList) {delete bgp-communities wk,other; accept;}"
 ```
 
-Each entry in a community list is either a set of concrete community values (the `communities` parameter) or a regular expression pattern (the `regexp` parameter), the two parameters are mutually exclusive per entry. A single list can mix both types of entries:
+Each entry of a community list holds either community values (the `communities` parameter) or a regexp (the `regexp` parameter), not both. A list can mix both kinds of entries:
 
 ```ros
-/routing/filter/community-list/add list=myList communities=65551:100
-/routing/filter/community-list/add list=myList regexp="^65551:.*"
+/routing/filter/community-list/add list=myList communities=65002:100
+/routing/filter/community-list/add list=myList regexp="^65002:.*"
 ```
 
-### Community Regexp Matching
+### Community regexp matching
 
-Unlike AS-path regexp matching, which operates on AS numbers, community regexp matching operates on the **string representation** of the attribute. The regexp is applied to the printed form of **each individual community** in the attribute, i.e. the same form that is shown in the route `print detail` output:
+Community regexp matching works on the text form of each community, unlike AS path regexp matching, which works on AS numbers. The regexp is applied to each community of the attribute separately, in the form that `/routing/route/print detail` shows:
 
-| Community type | String representation | Examples |
+| Community type | Text form | Examples |
 | :-- | :-- | :-- |
-| BGP communities (RFC 1997) | `asn:value`, both fields in decimal. Well-known communities are represented by their name: `internet`, `graceful-shutdown`, `accept-own`, `accept-own-nh`, `filter-4`, `filter-6`, `filter-xlate-4`, `filter-xlate-6`, `LLGR-stale`, `no-LLGR`, `blackhole`, `no-export`, `no-advertise`, `local-as`, `nopeer` | `65551:100`  `no-export` |
-| BGP extended communities (RFC 4360) | Typed form: `rt:` (route target) or `soo:` (site of origin) prefix followed by the value in `asn:value`, `ipv4:value` or `asn4:value` form (a two-octet AS number written in the four-octet field is printed with an `L` suffix). Other recognized types print as `encap:`, `es-label:`, `es-import:` or `mobility:` values; all other extended communities print as `raw:<hex>` | `rt:65551:100`  `soo:1.2.3.4:5`  `rt:65000L:10` |
-| BGP large communities (RFC 8092) | `global-admin:local-part-1:local-part-2`, each field printed as a decimal 32-bit integer. All three fields are always present, including zero values | `65551:0:100` |
+| BGP communities (RFC 1997) | `asn:value`, both fields in decimal. Well-known communities are shown by name, and some printed names differ from the names you type in a rule or list (`llgr-stale` is shown as `LLGR-stale`, `no-peer` as `nopeer`, `route-filter-4` as `filter-4`). A regexp must use the printed name, because matching is case-sensitive. Printed names: `internet`, `graceful-shutdown`, `accept-own`, `accept-own-nh`, `filter-4`, `filter-6`, `filter-xlate-4`, `filter-xlate-6`, `LLGR-stale`, `no-LLGR`, `blackhole`, `no-export`, `no-advertise`, `local-as`, `nopeer`. | `65551:100`, `no-export` |
+| BGP extended communities (RFC 4360) | The prefix `rt:` (route target) or `soo:` (site of origin), then the value in `asn:value`, `ipv4:value` or `asn4:value` form. A two-octet AS number in the four-octet field is shown with an `L` suffix. Other known types are shown as `encap:`, `es-label:`, `es-import:` or `mobility:` values. All other extended communities are shown as `raw:<hex>`. | `rt:65551:100`, `soo:1.2.3.4:5`, `rt:65000L:10`, `raw:8006000000000000` |
+| BGP large communities (RFC 8092) | `global-admin:local-part-1:local-part-2`, each part a decimal 32-bit number. All three parts are always shown, including zero values. | `65551:0:100` |
 
-The regexp uses the same RouterOS regular expression engine as the `comment regexp` matcher in routing filters. Its syntax is POSIX ERE-like and supports `^`, `$`, `.`, `*`, `+`, `?`, `|`, `()` and character classes `[ ]`, `[^ ]`. Repetition bounds `{n,m}` are not supported. A backslash escapes a single literal character, so `\d` matches the letter `d`. Use `[0-9]` for digits. Matching is case-sensitive and unanchored. Use `^` and `$` to match the whole string. The scripting `~` operator uses a different regexp implementation, so patterns are not always interchangeable.
+The regexp uses the same engine as the `comment regexp` matcher of routing filters. Its syntax is like POSIX ERE and supports `^`, `$`, `.`, `*`, `+`, `?`, `|`, `()` and the character classes `[ ]` and `[^ ]`. Repetition bounds `{n,m}` are not supported. A backslash escapes one literal character, so `\d` matches the letter `d`. Use `[0-9]` for digits. Matching is case-sensitive and not anchored: use `^` and `$` to match the whole community. The scripting `~` operator uses a different regexp implementation, so a pattern does not always work in both.
 
-For example, reject routes that carry any large community from administrative domain 7010:
+For example, reject the routes that carry a large community of the administrative domain 7010:
 
 ```ros
-/routing/filter/community-large-list/add list=lcom7010 regexp="^7010:[0-9]+:[0-9]+$"
+/routing/filter/community-large-list/add list=lcom7010 \
+    regexp="^7010:[0-9]+:[0-9]+\$"
 
 /routing/filter/rule
-add chain=bgp-in rule="if (bgp-large-communities any-list lcom7010) {reject;}"
+add chain=bgp-in \
+    rule="if (bgp-large-communities any-list lcom7010) {reject;}"
 ```
 
-Regexp entries in community lists can be used for matching (`any-list`, `includes-list`, `subset-list`, `equal-list`) and with the `delete`/`filter` commands, in the latter case communities matching a regexp entry from the list are removed. Only the entries with concrete community values are written by `append` and `set` commands, a regexp is a matching pattern, not values that could be written into the attribute. Note that `set` with a list that contains no concrete values (an empty or regexp-only list) replaces the attribute with an empty set (clears it), while `append` in that case does nothing.
+Regexp entries of community lists work for matching (`any-list`, `includes-list`, `subset-list`, `equal-list`) and with `delete` and `filter`, which remove the communities that match a regexp entry of the list. `append` and `set` write only the entries with community values, because a regexp is a pattern, not a value. `set` with a list that has no community values (an empty list or a list of regexps only) removes all communities of that type from the route. `append` with such a list changes nothing.
 
-## Route Selection
+## Route selection
 
-Route selection rules control how output routes are selected from available candidate routes. By default, if no selection rules are set, output selects the best route.
+When BGP sends routes to a peer, it sends the best route for each prefix by default. This also holds when [BGP additional paths](../../../cli-reference/routing/bgp/connection/) (`output.add-path`) are enabled. The router has two candidate routes for 192.0.2.0/24. The route from `peer1` is active, because the input filter of the earlier example gave it a higher local preference:
 
-The following routing table shows two candidate routes and one best route. By default, when BGP selects a route to send out, it chooses the active route.
-
-```text
-[admin@4] /routing/route> print where dst-address=1.0.0.0/24
-Flags: A - ACTIVE; b, y - COPY
-Columns: DST-ADDRESS, GATEWAY, AFI, DISTANCE, SCOPE, TARGET-SCOPE, IMMEDIATE-GW
-   DST-ADDRESS  GATEWAY         AFI  DISTANCE  SCOPE  TARGET-SCOPE  IMMEDIATE-GW
- b 1.0.0.0/24   10.155.101.217  ip4        19     40            30  10.155.109.254%ether1
-Ab 1.0.0.0/24   10.155.101.232  ip4        20     40            30  10.155.109.254%ether1
- b 1.0.0.0/24   10.155.101.231  ip4        20     40            30  10.155.109.254%ether1
+```ros
+[admin@MikroTik] > /routing/route/print where dst-address=192.0.2.0/24
+Flags: A - ACTIVE; b - BGP
+Columns: DST-ADDRESS, GATEWAY, AFI, ROUTING-TABLE, DISTANCE, SCOPE,
+         TARGET-SCOPE, IMMEDIATE-GW
+   DST-ADDRESS   GATEWAY     AFI  ROUT  DISTANCE  SCOPE  TA  IMMEDIATE-GW
+Ab 192.0.2.0/24  172.16.1.2  ip   main        20     40  10  172.16.1.2%ether2
+ b 192.0.2.0/24  172.16.4.4  ip   main        20     40  10  172.16.4.4%ether3
 ```
 
-If you need a preference for routes that are not active, use selection rules.
+Select rules in the [`/routing/filter/select-rule`](../../../cli-reference/routing/filter/select-rule/) menu choose other routes. Set the select chain as `output.filter-select` of the BGP connection. A select rule with `do-where` selects the routes that the routing filter chain of `do-where` accepts. When the select chain selects no route for a prefix, BGP does not send that prefix to the peer.
 
-Selection rules in RouterOS are configured from the `/routing/filter/select-rule` menu.
-
-Select rules can also call routing filters so routes are selected by filter rules. For example, to mimic the default output selection, use this rule set:
+The following select chain does the same as the default selection, and chooses the active route:
 
 ```ros
 /routing/filter/rule
@@ -392,45 +439,71 @@ add chain=get_active rule="if (active) {accept}"
 add chain=my_select_chain do-where=get_active
 ```
 
-Select rules can be also used to limit how many additional paths to pick for BGP Add-path, for example max 3 paths:
+To send `peer3` the routes learned from AS 65004 instead of the active routes:
 
 ```ros
-/routing/filter/select-rule add chain=select-for-addpath do-take=3
+/routing/filter/rule
+add chain=from-as65004 rule="if (bgp-input-remote-as == 65004) {accept}"
+/routing/filter/select-rule
+add chain=prefer-as65004 do-where=from-as65004
+/routing/bgp/connection/set [find name=peer3] \
+    output.filter-select=prefer-as65004
 ```
 
-## Routing Filter Wizard
+`peer3` gets the routes through AS 65004. The prefixes that have no route from AS 65004 are not sent to `peer3`. The session name is the connection name with a number, here `peer3-1`:
 
-Because writing filter rules in script-like syntax is more complex, routing filter wizard that generates filter rules with ROSv6-like syntax was introduced.
+```ros
+[admin@MikroTik] > /routing/bgp/advertisements/print detail where peer=peer3-1
+ peer=peer3-1 dst=192.0.2.0/24 afi=ip nexthop=172.16.0.1 origin=0
+ as-path=sequence 65001 65004
 
-Quick demonstration:
-
-```routeros
-[admin@CCR2004_2XS_111] /routing/filter> filter-wizard <tab>
-action        dst                   ospf-type         scope-target      set-gw-check                use-te-nexthop
-afi           dst-len               protocol          set-bgp-...       set-scope
-bgp-...       gateway               routing-table     set-blackhole     set-scope-target
-blackhole     jump-target-chain     rpki              set-comment       set-suppress-hw-offload
-chain         match-chain           rpki-verify       set-distance      set-use-te-nexthop
-distance      ospf-metric           scope             set-gateway       suppress-hw-offload
-
-[admin@CCR2004_2XS_111] /routing/filter> filter-wizard action=accept chain=vpn-in afi=vpnv4 set-bgp-ext-communities=rt:2:2
-  result: Filter rule 'if (afi vpnv4) { set bgp-ext-communities rt:2:2; accept; }' added
-
-[admin@CCR2004_2XS_111] /routing/filter> /routing/filter/rule/print
-Flags: X - disabled, I - inactive
- 0   ;;; added by filter-wizard
-     chain=vpn-in rule="if (afi vpnv4) { set bgp-ext-communities rt:2:2; accept; }"
+ peer=peer3-1 dst=203.0.113.0/24 afi=ip nexthop=172.16.0.1 origin=0
+ as-path=sequence 65001 65004
 ```
 
-The filter wizard adds rules at the end of the list and gives them the comment `added by filter-wizard`.
+The output chain (`output.filter-chain`) works on the routes the select chain selected. When it rejects the selected route, BGP does not send another candidate route for that prefix.
 
-Errors returned when you try to add a filter with unacceptable values are printed in the CLI and logged in the system log with the `route,error` topic.
+With BGP additional paths, a select rule with `do-take` sets how many candidate routes BGP sends for each prefix. On a RouterOS peer, enable `input.add-path` to accept the additional paths. For example, send up to 2 paths for each prefix to `peer3`:
 
-```routeros
-[admin@CCR2004_2XS_111] /routing/filter> filter-wizard action=accept chain=vpn-in afi=vpnv4 match-chain=vpn-in
-  result: Error adding 'if (chain vpn-in && afi vpnv4) { accept; }'match with 'vpn-in' creates chain loop (6)
+```ros
+/routing/filter/select-rule
+add chain=select-for-addpath do-take=2
+/routing/bgp/connection/set [find name=peer3] output.add-path=ip \
+    output.filter-select=select-for-addpath
+```
 
-[admin@CCR2004_2XS_111] /routing/filter> /log/print
- 2025-05-19 13:05:15 route,error Error adding 'if (chain vpn-in && afi vpnv4) { accept; }'match with 'vpn-in' creates chain loop (6)
+The router has three candidate routes for 203.0.113.0/24, from `peer1`, `peer2` and an iBGP peer, and sends two of them:
 
+```ros
+[admin@MikroTik] > /routing/bgp/advertisements/print where peer=peer3-1 && dst=203.0.113.0/24
+Columns: DST, PEER, AFI, NEXTHOP
+DST             PEER     AFI  NEXTHOP
+203.0.113.0/24  peer3-1  ip   172.16.0.1
+203.0.113.0/24  peer3-1  ip   172.16.0.1
+```
+
+## Routing filter wizard
+
+The [`/routing/filter/filter-wizard`](../../../cli-reference/routing/filter/filter-wizard/) command builds a filter rule from parameters, as an alternative to writing the rule syntax. It shows the rule it creates, adds the rule at the end of the chain and gives it the comment `added by filter-wizard`:
+
+```ros
+[admin@MikroTik] > /routing/filter/filter-wizard action=accept chain=vpn-in afi=vpnv4 set-bgp-ext-communities=rt:2:2
+ Filter rule 'if (afi vpnv4) { set bgp-ext-communities rt:2:2; accept; }' added
+
+[admin@MikroTik] > /routing/filter/rule/print where chain=vpn-in
+4  ;;; added by filter-wizard
+   chain=vpn-in
+   rule="if (afi vpnv4) { set bgp-ext-communities rt:2:2; accept; }"
+```
+
+The wizard parameters do not always use the rule names: `afi=ip` becomes `afi ipv4`, and `dst=192.0.2.0/24` becomes `dst == 192.0.2.0/24`, an exact match, not `dst in`.
+
+When the wizard cannot add a rule, it prints the error and logs it with the `route` and `error` topics:
+
+```ros
+[admin@MikroTik] > /routing/filter/filter-wizard action=accept chain=vpn-in afi=vpnv4 match-chain=vpn-in
+ Error adding 'if (chain vpn-in && afi vpnv4) { accept; }'match with 'vpn-in' creates chain loop (6)
+
+[admin@MikroTik] > /log/print where topics~"error" && message~"vpn-in"
+ 2026-12-01 08:53:54 route,error Error adding 'if (chain vpn-in && afi vpnv4) { accept; }'match with 'vpn-in' creates chain loop (6)
 ```

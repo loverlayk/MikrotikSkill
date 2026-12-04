@@ -27,6 +27,7 @@ The LSA type.
 - `inter-area-router` - Inter-area router (ASBR summary) LSA (type 4).
 - `external` - AS-external LSA (type 5).
 - `nssa` - NSSA external LSA (type 7).
+- `opaque-area` - Area-scope opaque LSA, for example the MPLS traffic engineering router address (see `mpls-te-address`).
 - `intra-area-prefix` - OSPFv3 intra-area prefix LSA.
 - `link` - OSPFv3 link LSA.
 </ArgTableRow>
@@ -34,6 +35,6 @@ The LSA type.
 <ArgTableRow arg="id" typ="ipAddr">LSA record ID</ArgTableRow>
 <ArgTableRow arg="sequence" typ="num">Sequence number of this LSA instance. It starts at `0x80000001`, and the originator increments it each time it originates a new version of the LSA. Shown in hexadecimal.</ArgTableRow>
 <ArgTableRow arg="age" typ="num">How long ago (in seconds) the last update occurred.</ArgTableRow>
-<ArgTableRow arg="checksum" typ="num"></ArgTableRow>
+<ArgTableRow arg="checksum" typ="num">Checksum of the LSA, shown in hexadecimal.</ArgTableRow>
 <ArgTableRow arg="body" typ="string">The decoded content of the LSA.</ArgTableRow>
 </ArgTable>

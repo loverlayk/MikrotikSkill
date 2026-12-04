@@ -1,44 +1,72 @@
 # FAQ
 
-> Frequently asked questions.
+> Answers to common BGP questions in RouterOS: eBGP to a loopback address, network synchronization, hiding or removing AS numbers from the path, best-path selection across instances, routes that are not advertised, and...
 
 # FAQ
 
-## Why eBGP does not connect to loopback address?
+## Why does eBGP not connect to a loopback address?
 
-eBGP by default can connect only one hop away. Loopback address is plus one more hop, because it is routed over the connected network. For multihop sessions set [`multihop`](../../../../cli-reference/routing/bgp/connection.md#multihop)`=yes`.
+An eBGP session without [`multihop`](../../../../../cli-reference/routing/bgp/connection/#multihop) connects only
+to a peer on a connected network. A loopback address of the peer is not on a connected network, so the session does
+not start. When `local.address` is not set either, the connection shows the comment
+`cannot listen to incoming connections, missing 'local-address'`. Set `multihop=yes` on both routers, and set
+`local.address` to the own loopback address.
 
-## What does BGP network synchronization exactly mean?
+## What does BGP network synchronization mean?
 
-BGP will not announce the network unless there is a matching active IGP or connected route (exact prefix match) in the routing table. The main reason for synchronization is to avoid routing loops. If IGP is not reliable or it is necessary to always advertise the network, then add static blackhole route for each network prefix to be advertised or set [`output.network-blackhole=yes`](../../../../cli-reference/routing/bgp/connection.md#output.network) in [`/routing/bgp/connection`](../../../../cli-reference/routing/bgp/connection.md) configuration to automatically add active blackhole route for each BGP network.
+BGP advertises a prefix of the [`output.network`](../../../../../cli-reference/routing/bgp/connection/#output.network)
+address list only when the routing table has an active route with exactly the same prefix, for example a connected
+or static route. A route for a shorter prefix that covers it is not enough. To advertise a prefix in any case, add a
+blackhole route for it, or set
+[`output.network-blackhole`](../../../../../cli-reference/routing/bgp/connection/#output.network-blackhole) to
+`yes` in [`/routing/bgp/connection`](../../../../../cli-reference/routing/bgp/connection/): the router then adds
+a blackhole route for each prefix of the list.
 
 ## How to hide my own AS?
 
-Peer's own AS is removed from **AS_PATH** if [`output.default-prepend`](../../../../cli-reference/routing/bgp/connection.md#output.default-prepend) in [`/routing/bgp/connection`](../../../../cli-reference/routing/bgp/connection.md) configuration is set to 0 or `bgp-path-prepend` is set to 0 in output [routing filters](../../../../../cli-reference/routing/filter/rule/).
+Set [`output.default-prepend`](../../../../../cli-reference/routing/bgp/connection/#output.default-prepend) to 0
+on the connection, or set `bgp-path-prepend 0` in the output
+[routing filter](../../../route-selection-and-filtering/). The router then sends the routes without its own AS
+number in AS_PATH.
 
 ## Remote peer prepends its AS several times. How to override the prepend?
 
-Remote peers prepend can be removed by setting `bgp-path-peer-prepend 1` in BGP input [routing filter](../../../../../cli-reference/routing/filter/rule/).
+Set `bgp-path-peer-prepend 1` in the BGP input [routing filter](../../../route-selection-and-filtering/). The
+peer's AS number is then in the path only once, and best-path selection compares the shorter path.
 
-## BGP does not pick route with shortest AS path or other metrics are ignored
+## BGP does not pick the route with the shortest AS path, or other attributes are ignored
 
-BGP best path selection works only on routes received by the same [BGP instance](../../../../cli-reference/routing/bgp/instance.md).
+Best-path selection compares only the routes of one [BGP instance](../../../../../cli-reference/routing/bgp/instance/).
+Routes for the same prefix from two instances are compared by distance, and with equal distances both are
+installed as ECMP routes. See
+[Multiple instances](../understanding-bgp/#multiple-instances).
 
 ## BGP routes received from one peer are not advertised to another peer
 
-Most common misconfiguration:
+The usual causes:
 
-- Output [filter](../../../../../cli-reference/routing/filter/rule/) is blocking redistribution.
-- Both peers are not running on the same [BGP instance](../../../../cli-reference/routing/bgp/instance.md).
+- An output [routing filter](../../../route-selection-and-filtering/) rejects the routes.
+- The two peers belong to different [BGP instances](../../../../../cli-reference/routing/bgp/instance/). Set
+  `output.redistribute=bgp` on the connection to send the routes of the other instance.
+- Both peers are iBGP peers. A router does not advertise routes from one iBGP peer to another. Use a route
+  reflector (`local.role=ibgp-rr`), see [Peering sessions](../peering-sessions/).
+- The routes carry the Only to Customer (OTC) attribute and the peer is a provider or a lateral peer, see
+  [Route leak prevention](../route-leak-prevention/).
 
 ## Why does SNMP monitoring degrade performance with a full BGP feed?
 
-With a full feed, the routing table holds hundreds of thousands of routes. Some monitoring tools collect the routing table by walking the `ipCidrRouteTable` MIB subtree (`1.3.6.1.2.1.4.24.4`). Walking this table makes the SNMP agent read and encode every route, which uses CPU and memory and can degrade routing performance on a busy router.
+With a full feed, the routing table holds hundreds of thousands of routes. Some monitoring tools collect the routing
+table by walking the `ipCidrRouteTable` MIB subtree (`1.3.6.1.2.1.4.24.4`). Walking this table makes the SNMP agent
+read and encode every route, which uses CPU and memory and can degrade routing performance on a busy router.
 
-When a tool does not need routing-table data, deny the OID for the community that the tool uses. For the default `public` community:
+When a tool does not need routing-table data, deny the OID for the community that the tool uses. For the default
+`public` community:
 
 ```ros
 /snmp/community/set [find name=public] denied-oids=1.3.6.1.2.1.4.24.4
 ```
 
-A denied OID returns no-such-object and a walk skips the blocked subtree, so the rest of the monitoring continues to work. The setting is per [community](../../../../../cli-reference/snmp/community/#denied-oids); set it on every community that can be used to poll the routing table.
+A walk of the routing table then returns nothing for the denied subtree, and the rest of the MIB answers as before,
+so the rest of the monitoring continues to work. The setting is per
+[community](../../../../../cli-reference/snmp/community/#denied-oids). Set it on every community that can be used to
+poll the routing table.

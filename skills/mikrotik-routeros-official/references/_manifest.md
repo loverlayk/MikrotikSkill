@@ -1,9 +1,9 @@
 # MikroTik RouterOS Official Manual — Sync Manifest
 
 Source: https://manual.mikrotik.com/llms.txt
-Index SHA-256: `a2097c17b0ee11fda11dea218caeec026915f0f298f6e1f23a2be810f8b5b196`
+Index SHA-256: `790f3399774eca8ba4c9c6da65f2bc0d7a0ec8f13d5db5498325a54fba6150ee`
 Pages in current index: 1911
-Pages changed/written: 621
+Pages changed/written: 133
 Pages removed: 0
 Pages failed: 0
 
@@ -16,7 +16,7 @@ Pages failed: 0
 - [RADIUS](docs/authentication-authorization-accounting/radius.md) `82e9c4796c7c`
 - [User Manager](docs/authentication-authorization-accounting/user-manager.md) `4c8af60f8409`
 - [User](docs/authentication-authorization-accounting/user.md) `a654c7193269`
-- [Bridging and Switching](docs/bridging-and-switching.md) `74410f0e9bd2`
+- [Bridging and Switching](docs/bridging-and-switching.md) `7efb688b2d7c`
 - [L3 Hardware Offloading](docs/bridging-and-switching/l3-hardware-offloading.md) `212afe1f7cf3`
 - [MACsec](docs/bridging-and-switching/macsec.md) `c6280a2c6547`
 - [MACVLAN](docs/bridging-and-switching/macvlan.md) `38c2b8aa3690`
@@ -220,7 +220,7 @@ Pages failed: 0
 - [/interface](docs/cli-reference/interface.md) `fa7f820562d8`
 - [/interface/6to4](docs/cli-reference/interface/6to4.md) `9aef6ed36dcb`
 - [/interface/blink](docs/cli-reference/interface/blink.md) `4c30ae93519b`
-- [/interface/bonding](docs/cli-reference/interface/bonding.md) `c9b4eaed019a`
+- [/interface/bonding](docs/cli-reference/interface/bonding.md) `920a13e6cc3b`
 - [/interface/bonding/monitor-slaves](docs/cli-reference/interface/bonding/monitor-slaves.md) `9ec8962033f3`
 - [/interface/bonding/monitor](docs/cli-reference/interface/bonding/monitor.md) `90a842e2f15d`
 - [/interface/bridge](docs/cli-reference/interface/bridge.md) `6c49908a57c2`
@@ -399,8 +399,8 @@ Pages failed: 0
 - [/interface/sstp-server/server](docs/cli-reference/interface/sstp-server/server.md) `03b308e6b01e`
 - [/interface/veth](docs/cli-reference/interface/veth.md) `3df9a416fe9c`
 - [/interface/vlan](docs/cli-reference/interface/vlan.md) `756fc14b6a41`
-- [/interface/vpls](docs/cli-reference/interface/vpls.md) `b51b597ecf6b`
-- [/interface/vpls/monitor](docs/cli-reference/interface/vpls/monitor.md) `9b57bb6933b7`
+- [/interface/vpls](docs/cli-reference/interface/vpls.md) `02943be65a30`
+- [/interface/vpls/monitor](docs/cli-reference/interface/vpls/monitor.md) `2278c9950ef9`
 - [/interface/vrrp](docs/cli-reference/interface/vrrp.md) `80fcd105a17e`
 - [/interface/vxlan](docs/cli-reference/interface/vxlan.md) `a12fba1ba6dd`
 - [/interface/vxlan/fdb](docs/cli-reference/interface/vxlan/fdb.md) `0209d7182ecd`
@@ -727,7 +727,7 @@ Pages failed: 0
 - [/ip/traffic-flow/target](docs/cli-reference/ip/traffic-flow/target.md) `d4eb7fb3ff89`
 - [/ip/upnp](docs/cli-reference/ip/upnp.md) `3ac76fad1fce`
 - [/ip/upnp/interfaces](docs/cli-reference/ip/upnp/interfaces.md) `dbc2ffcdbacc`
-- [/ip/vrf](docs/cli-reference/ip/vrf.md) `a5def64b14cf`
+- [/ip/vrf](docs/cli-reference/ip/vrf.md) `0e79eea26224`
 - [/ipv6/address](docs/cli-reference/ipv6/address.md) `fa68ada45a1b`
 - [/ipv6/dhcp-client](docs/cli-reference/ipv6/dhcp-client.md) `a281d5dde7a8`
 - [/ipv6/dhcp-client/option](docs/cli-reference/ipv6/dhcp-client/option.md) `8fabaa72cd0e`
@@ -780,25 +780,25 @@ Pages failed: 0
 - [/lcd/show](docs/cli-reference/lcd/show.md) `a328c8524e83`
 - [/lcd/take-screenshot](docs/cli-reference/lcd/take-screenshot.md) `fd38fab689c0`
 - [/log](docs/cli-reference/log.md) `ebb20ace6e32`
-- [/mpls/forwarding-table](docs/cli-reference/mpls/forwarding-table.md) `8d2b1443a077`
-- [/mpls/interface](docs/cli-reference/mpls/interface.md) `afce568ce433`
-- [/mpls/ldp](docs/cli-reference/mpls/ldp.md) `e2e68bd68472`
+- [/mpls/forwarding-table](docs/cli-reference/mpls/forwarding-table.md) `623727eaac29`
+- [/mpls/interface](docs/cli-reference/mpls/interface.md) `b8e642eab905`
+- [/mpls/ldp](docs/cli-reference/mpls/ldp.md) `7fd90cfd595a`
 - [/mpls/ldp/accept-filter](docs/cli-reference/mpls/ldp/accept-filter.md) `690208d11845`
-- [/mpls/ldp/advertise-filter](docs/cli-reference/mpls/ldp/advertise-filter.md) `2c4b9dddd303`
-- [/mpls/ldp/interface](docs/cli-reference/mpls/ldp/interface.md) `7817a1fe6424`
+- [/mpls/ldp/advertise-filter](docs/cli-reference/mpls/ldp/advertise-filter.md) `b93226075312`
+- [/mpls/ldp/interface](docs/cli-reference/mpls/ldp/interface.md) `4944173d1720`
 - [/mpls/ldp/local-mapping](docs/cli-reference/mpls/ldp/local-mapping.md) `9b7fcfb04f95`
-- [/mpls/ldp/neighbor](docs/cli-reference/mpls/ldp/neighbor.md) `38feb4e3714c`
+- [/mpls/ldp/neighbor](docs/cli-reference/mpls/ldp/neighbor.md) `62007a5f48f5`
 - [/mpls/ldp/remote-mapping](docs/cli-reference/mpls/ldp/remote-mapping.md) `363fdb70e0b3`
-- [/mpls/mangle](docs/cli-reference/mpls/mangle.md) `3f66a060641d`
-- [/mpls/mangle/reset-counters-all](docs/cli-reference/mpls/mangle/reset-counters-all.md) `633cc5e7752a`
+- [/mpls/mangle](docs/cli-reference/mpls/mangle.md) `6056878f429b`
+- [/mpls/mangle/reset-counters-all](docs/cli-reference/mpls/mangle/reset-counters-all.md) `ae75d3c3f4ae`
 - [/mpls/mangle/reset-counters](docs/cli-reference/mpls/mangle/reset-counters.md) `3fc8a30d4cab`
-- [/mpls/settings](docs/cli-reference/mpls/settings.md) `cbf5e54b05c8`
-- [/mpls/traffic-eng](docs/cli-reference/mpls/traffic-eng.md) `65eaed105973`
-- [/mpls/traffic-eng/flow](docs/cli-reference/mpls/traffic-eng/flow.md) `df0620ec62e9`
-- [/mpls/traffic-eng/interface](docs/cli-reference/mpls/traffic-eng/interface.md) `4ddafa7e4b70`
-- [/mpls/traffic-eng/path](docs/cli-reference/mpls/traffic-eng/path.md) `9e38e20118d6`
-- [/mpls/traffic-eng/tunnel](docs/cli-reference/mpls/traffic-eng/tunnel.md) `e873ead3cb69`
-- [/mpls/traffic-eng/tunnel/reoptimize](docs/cli-reference/mpls/traffic-eng/tunnel/reoptimize.md) `642b5cca7bee`
+- [/mpls/settings](docs/cli-reference/mpls/settings.md) `272b2f8c3cd3`
+- [/mpls/traffic-eng](docs/cli-reference/mpls/traffic-eng.md) `3701399a5659`
+- [/mpls/traffic-eng/flow](docs/cli-reference/mpls/traffic-eng/flow.md) `a4a70cae1995`
+- [/mpls/traffic-eng/interface](docs/cli-reference/mpls/traffic-eng/interface.md) `4fd7c650034a`
+- [/mpls/traffic-eng/path](docs/cli-reference/mpls/traffic-eng/path.md) `cb920e92f7da`
+- [/mpls/traffic-eng/tunnel](docs/cli-reference/mpls/traffic-eng/tunnel.md) `d0d7ba53c54c`
+- [/mpls/traffic-eng/tunnel/reoptimize](docs/cli-reference/mpls/traffic-eng/tunnel/reoptimize.md) `7233992304f7`
 - [/openflow](docs/cli-reference/openflow.md) `eaeb9a7cfc63`
 - [/openflow/flow](docs/cli-reference/openflow/flow.md) `00db02a2b243`
 - [/openflow/group](docs/cli-reference/openflow/group.md) `cc732be21c7b`
@@ -837,85 +837,85 @@ Pages failed: 0
 - [/redo](docs/cli-reference/redo.md) `7f9e0426397e`
 - [/root/terminal](docs/cli-reference/root/terminal.md) `aa21ab7e0597`
 - [/routing/bfd/authentication](docs/cli-reference/routing/bfd/authentication.md) `cbd7608fc94f`
-- [/routing/bfd/configuration](docs/cli-reference/routing/bfd/configuration.md) `bc139ce28917`
-- [/routing/bfd/session](docs/cli-reference/routing/bfd/session.md) `0a43287d1290`
-- [/routing/bgp](docs/cli-reference/routing/bgp.md) `26f45242d001`
-- [/routing/bgp/advertisements](docs/cli-reference/routing/bgp/advertisements.md) `d5d9abe5277a`
-- [/routing/bgp/connection](docs/cli-reference/routing/bgp/connection.md) `4b5e480e0e98`
-- [/routing/bgp/evpn](docs/cli-reference/routing/bgp/evpn.md) `f17b42a5390b`
-- [/routing/bgp/evpn/esi](docs/cli-reference/routing/bgp/evpn/esi.md) `6a33eb650de1`
-- [/routing/bgp/instance](docs/cli-reference/routing/bgp/instance.md) `d0bb66528d75`
-- [/routing/bgp/session](docs/cli-reference/routing/bgp/session.md) `59a471e4e8b4`
+- [/routing/bfd/configuration](docs/cli-reference/routing/bfd/configuration.md) `1adcd0cdbdc2`
+- [/routing/bfd/session](docs/cli-reference/routing/bfd/session.md) `61fbba5f906a`
+- [/routing/bgp](docs/cli-reference/routing/bgp.md) `87ad73f228c1`
+- [/routing/bgp/advertisements](docs/cli-reference/routing/bgp/advertisements.md) `950befd68881`
+- [/routing/bgp/connection](docs/cli-reference/routing/bgp/connection.md) `9fb079a6724c`
+- [/routing/bgp/evpn](docs/cli-reference/routing/bgp/evpn.md) `36384c5bc9d6`
+- [/routing/bgp/evpn/esi](docs/cli-reference/routing/bgp/evpn/esi.md) `0b644ac09db5`
+- [/routing/bgp/instance](docs/cli-reference/routing/bgp/instance.md) `fab00ad6ae94`
+- [/routing/bgp/session](docs/cli-reference/routing/bgp/session.md) `8c121e056a61`
 - [/routing/bgp/session/clear](docs/cli-reference/routing/bgp/session/clear.md) `af2062adb68c`
-- [/routing/bgp/session/dump-saved-advertisements](docs/cli-reference/routing/bgp/session/dump-saved-advertisements.md) `3df7facced24`
+- [/routing/bgp/session/dump-saved-advertisements](docs/cli-reference/routing/bgp/session/dump-saved-advertisements.md) `004a03f130eb`
 - [/routing/bgp/session/refresh](docs/cli-reference/routing/bgp/session/refresh.md) `1655cf8a9b2c`
-- [/routing/bgp/session/resend](docs/cli-reference/routing/bgp/session/resend.md) `c9bdff8f46f5`
-- [/routing/bgp/session/stop](docs/cli-reference/routing/bgp/session/stop.md) `7489c2b8ad87`
-- [/routing/bgp/template](docs/cli-reference/routing/bgp/template.md) `18f4451d8b60`
-- [/routing/bgp/vpls](docs/cli-reference/routing/bgp/vpls.md) `f7ae3bbce217`
-- [/routing/bgp/vpn](docs/cli-reference/routing/bgp/vpn.md) `16c281091754`
+- [/routing/bgp/session/resend](docs/cli-reference/routing/bgp/session/resend.md) `10b3a4f25c8f`
+- [/routing/bgp/session/stop](docs/cli-reference/routing/bgp/session/stop.md) `54ed000578ba`
+- [/routing/bgp/template](docs/cli-reference/routing/bgp/template.md) `a908dd0b578d`
+- [/routing/bgp/vpls](docs/cli-reference/routing/bgp/vpls.md) `90bfb5a466cd`
+- [/routing/bgp/vpn](docs/cli-reference/routing/bgp/vpn.md) `ec00d6d3742d`
 - [/routing/discourse](docs/cli-reference/routing/discourse.md) `a75d19d57dd5`
 - [/routing/fantasy](docs/cli-reference/routing/fantasy.md) `e80747b17f20`
-- [/routing/filter/chain](docs/cli-reference/routing/filter/chain.md) `9ee9924d7f8a`
+- [/routing/filter/chain](docs/cli-reference/routing/filter/chain.md) `3cc5e9cdcdc6`
 - [/routing/filter/community-ext-list](docs/cli-reference/routing/filter/community-ext-list.md) `fc5e7d02541c`
 - [/routing/filter/community-large-list](docs/cli-reference/routing/filter/community-large-list.md) `8b0cffbad310`
 - [/routing/filter/community-list](docs/cli-reference/routing/filter/community-list.md) `3e83b6d18548`
-- [/routing/filter/filter-wizard](docs/cli-reference/routing/filter/filter-wizard.md) `107021ea4eba`
-- [/routing/filter/num-list](docs/cli-reference/routing/filter/num-list.md) `3515959668e0`
-- [/routing/filter/rule](docs/cli-reference/routing/filter/rule.md) `9ed4a09320b5`
-- [/routing/filter/select-rule](docs/cli-reference/routing/filter/select-rule.md) `3f61e9675c21`
+- [/routing/filter/filter-wizard](docs/cli-reference/routing/filter/filter-wizard.md) `470cbf123faa`
+- [/routing/filter/num-list](docs/cli-reference/routing/filter/num-list.md) `1fd221f1bdc9`
+- [/routing/filter/rule](docs/cli-reference/routing/filter/rule.md) `296d355022aa`
+- [/routing/filter/select-rule](docs/cli-reference/routing/filter/select-rule.md) `e9e6bb127d64`
 - [/routing/filter/sync](docs/cli-reference/routing/filter/sync.md) `f6aa9794b527`
-- [/routing/filter/test-as-path-regexp](docs/cli-reference/routing/filter/test-as-path-regexp.md) `907a3defac68`
-- [/routing/gmp](docs/cli-reference/routing/gmp.md) `9e2bed0507c5`
+- [/routing/filter/test-as-path-regexp](docs/cli-reference/routing/filter/test-as-path-regexp.md) `ba39764f0111`
+- [/routing/gmp](docs/cli-reference/routing/gmp.md) `32ed2b1bea14`
 - [/routing/id](docs/cli-reference/routing/id.md) `9f1b97d555eb`
-- [/routing/igmp-proxy](docs/cli-reference/routing/igmp-proxy.md) `0d4c27bc4b37`
-- [/routing/igmp-proxy/interface](docs/cli-reference/routing/igmp-proxy/interface.md) `92a6d2b53ac5`
+- [/routing/igmp-proxy](docs/cli-reference/routing/igmp-proxy.md) `a02421429bd8`
+- [/routing/igmp-proxy/interface](docs/cli-reference/routing/igmp-proxy/interface.md) `6802c74471de`
 - [/routing/igmp-proxy/mfc](docs/cli-reference/routing/igmp-proxy/mfc.md) `bf015079476a`
-- [/routing/isis/instance](docs/cli-reference/routing/isis/instance.md) `276a6465d8be`
-- [/routing/isis/interface-template](docs/cli-reference/routing/isis/interface-template.md) `7bbafa639144`
-- [/routing/isis/interface](docs/cli-reference/routing/isis/interface.md) `327295b66ef7`
-- [/routing/isis/lsp](docs/cli-reference/routing/isis/lsp.md) `a1596d470fb7`
-- [/routing/isis/neighbor](docs/cli-reference/routing/isis/neighbor.md) `3b326241dd47`
+- [/routing/isis/instance](docs/cli-reference/routing/isis/instance.md) `8462b6907546`
+- [/routing/isis/interface-template](docs/cli-reference/routing/isis/interface-template.md) `0b94dfef1b3b`
+- [/routing/isis/interface](docs/cli-reference/routing/isis/interface.md) `35ef818f91fa`
+- [/routing/isis/lsp](docs/cli-reference/routing/isis/lsp.md) `2608ee409888`
+- [/routing/isis/neighbor](docs/cli-reference/routing/isis/neighbor.md) `2bd1cc720786`
 - [/routing/nexthop](docs/cli-reference/routing/nexthop.md) `538040299279`
 - [/routing/nexthop/dump-dot](docs/cli-reference/routing/nexthop/dump-dot.md) `4a3e0569533b`
-- [/routing/ospf/area](docs/cli-reference/routing/ospf/area.md) `83d0d29159f0`
+- [/routing/ospf/area](docs/cli-reference/routing/ospf/area.md) `1cf152fd1484`
 - [/routing/ospf/area/range](docs/cli-reference/routing/ospf/area/range.md) `e8badbf36552`
-- [/routing/ospf/instance](docs/cli-reference/routing/ospf/instance.md) `62a202d2df8a`
-- [/routing/ospf/interface-template](docs/cli-reference/routing/ospf/interface-template.md) `8493a8c79752`
-- [/routing/ospf/interface](docs/cli-reference/routing/ospf/interface.md) `91c86fc68e25`
-- [/routing/ospf/lsa](docs/cli-reference/routing/ospf/lsa.md) `ea084d0358d8`
+- [/routing/ospf/instance](docs/cli-reference/routing/ospf/instance.md) `827d519b4249`
+- [/routing/ospf/interface-template](docs/cli-reference/routing/ospf/interface-template.md) `f2e186847031`
+- [/routing/ospf/interface](docs/cli-reference/routing/ospf/interface.md) `c76d361c9cbc`
+- [/routing/ospf/lsa](docs/cli-reference/routing/ospf/lsa.md) `fc714b03fa18`
 - [/routing/ospf/neighbor](docs/cli-reference/routing/ospf/neighbor.md) `722cd26cd88c`
 - [/routing/ospf/static-neighbor](docs/cli-reference/routing/ospf/static-neighbor.md) `7d696f843212`
-- [/routing/pimsm](docs/cli-reference/routing/pimsm.md) `48f0e1e7e330`
-- [/routing/pimsm/bsr](docs/cli-reference/routing/pimsm/bsr.md) `e00547b8f487`
-- [/routing/pimsm/bsr/candidate](docs/cli-reference/routing/pimsm/bsr/candidate.md) `a91d21370dfa`
-- [/routing/pimsm/bsr/rp-candidate](docs/cli-reference/routing/pimsm/bsr/rp-candidate.md) `2790b131e9c2`
-- [/routing/pimsm/bsr/rp-set](docs/cli-reference/routing/pimsm/bsr/rp-set.md) `ad3dca755974`
-- [/routing/pimsm/igmp-interface-template](docs/cli-reference/routing/pimsm/igmp-interface-template.md) `732879d815c5`
-- [/routing/pimsm/instance](docs/cli-reference/routing/pimsm/instance.md) `2b4dc09e1a6d`
-- [/routing/pimsm/interface-template](docs/cli-reference/routing/pimsm/interface-template.md) `7fdfd9542401`
+- [/routing/pimsm](docs/cli-reference/routing/pimsm.md) `529b9a6547de`
+- [/routing/pimsm/bsr](docs/cli-reference/routing/pimsm/bsr.md) `a11b6774f422`
+- [/routing/pimsm/bsr/candidate](docs/cli-reference/routing/pimsm/bsr/candidate.md) `05db89a66c83`
+- [/routing/pimsm/bsr/rp-candidate](docs/cli-reference/routing/pimsm/bsr/rp-candidate.md) `05f089f5475d`
+- [/routing/pimsm/bsr/rp-set](docs/cli-reference/routing/pimsm/bsr/rp-set.md) `813e8a8596c4`
+- [/routing/pimsm/igmp-interface-template](docs/cli-reference/routing/pimsm/igmp-interface-template.md) `6016ec3fe516`
+- [/routing/pimsm/instance](docs/cli-reference/routing/pimsm/instance.md) `c7cca8ed5726`
+- [/routing/pimsm/interface-template](docs/cli-reference/routing/pimsm/interface-template.md) `c07a6167a7b2`
 - [/routing/pimsm/interface](docs/cli-reference/routing/pimsm/interface.md) `82d307fa6247`
 - [/routing/pimsm/neighbor](docs/cli-reference/routing/pimsm/neighbor.md) `0fe05c17aad4`
-- [/routing/pimsm/static-rp](docs/cli-reference/routing/pimsm/static-rp.md) `3b855a107c88`
-- [/routing/pimsm/uib-g](docs/cli-reference/routing/pimsm/uib-g.md) `f9e4ea38f684`
-- [/routing/pimsm/uib-sg](docs/cli-reference/routing/pimsm/uib-sg.md) `107b9b6e6015`
-- [/routing/rip/instance](docs/cli-reference/routing/rip/instance.md) `f3348991b742`
-- [/routing/rip/interface-template](docs/cli-reference/routing/rip/interface-template.md) `2fc19953455b`
-- [/routing/rip/interface](docs/cli-reference/routing/rip/interface.md) `bcf1d1cfa884`
-- [/routing/rip/keys](docs/cli-reference/routing/rip/keys.md) `f362bac53b82`
-- [/routing/rip/neighbor](docs/cli-reference/routing/rip/neighbor.md) `1a90f26b76bb`
-- [/routing/rip/static-neighbor](docs/cli-reference/routing/rip/static-neighbor.md) `8f9ba3ad2b6e`
-- [/routing/route](docs/cli-reference/routing/route.md) `4ab8fb4c3280`
-- [/routing/rpki](docs/cli-reference/routing/rpki.md) `489f8133ed9a`
-- [/routing/rpki/rpki-check](docs/cli-reference/routing/rpki/rpki-check.md) `4a2b11e7b31c`
-- [/routing/rpki/rpki-query](docs/cli-reference/routing/rpki/rpki-query.md) `09d9cf7f463c`
-- [/routing/rpki/session](docs/cli-reference/routing/rpki/session.md) `b4e516d773c7`
-- [/routing/rule](docs/cli-reference/routing/rule.md) `a057a218578e`
-- [/routing/settings](docs/cli-reference/routing/settings.md) `43e99e95505b`
+- [/routing/pimsm/static-rp](docs/cli-reference/routing/pimsm/static-rp.md) `3ddf1a626f0a`
+- [/routing/pimsm/uib-g](docs/cli-reference/routing/pimsm/uib-g.md) `89484145bb33`
+- [/routing/pimsm/uib-sg](docs/cli-reference/routing/pimsm/uib-sg.md) `c41914274639`
+- [/routing/rip/instance](docs/cli-reference/routing/rip/instance.md) `8d5a2d943c7d`
+- [/routing/rip/interface-template](docs/cli-reference/routing/rip/interface-template.md) `e8244bc161ea`
+- [/routing/rip/interface](docs/cli-reference/routing/rip/interface.md) `1461c70c71fa`
+- [/routing/rip/keys](docs/cli-reference/routing/rip/keys.md) `9d256e036530`
+- [/routing/rip/neighbor](docs/cli-reference/routing/rip/neighbor.md) `32df25315d6b`
+- [/routing/rip/static-neighbor](docs/cli-reference/routing/rip/static-neighbor.md) `d4e2ac5b96a5`
+- [/routing/route](docs/cli-reference/routing/route.md) `30792636767d`
+- [/routing/rpki](docs/cli-reference/routing/rpki.md) `5e53e0128742`
+- [/routing/rpki/rpki-check](docs/cli-reference/routing/rpki/rpki-check.md) `949a99e10348`
+- [/routing/rpki/rpki-query](docs/cli-reference/routing/rpki/rpki-query.md) `fe8c87f07543`
+- [/routing/rpki/session](docs/cli-reference/routing/rpki/session.md) `cead6d0cdcdf`
+- [/routing/rule](docs/cli-reference/routing/rule.md) `784db06af54a`
+- [/routing/settings](docs/cli-reference/routing/settings.md) `2ce74173b823`
 - [/routing/stats/memory](docs/cli-reference/routing/stats/memory.md) `0f8213321d88`
 - [/routing/stats/origin](docs/cli-reference/routing/stats/origin.md) `ce0201b5abad`
 - [/routing/stats/pcap](docs/cli-reference/routing/stats/pcap.md) `f63b3b43b05c`
-- [/routing/stats/process](docs/cli-reference/routing/stats/process.md) `20a701950ddf`
+- [/routing/stats/process](docs/cli-reference/routing/stats/process.md) `2ac28736a94d`
 - [/routing/stats/process/kill](docs/cli-reference/routing/stats/process/kill.md) `1e3e075fbba1`
 - [/routing/stats/step](docs/cli-reference/routing/stats/step.md) `7e59f256874f`
 - [/routing/table](docs/cli-reference/routing/table.md) `4bc71be2e7a6`
@@ -1110,7 +1110,7 @@ Pages failed: 0
 - [/tool/traffic-generator/stats/raw](docs/cli-reference/tool/traffic-generator/stats/raw.md) `f026fad1c10b`
 - [/tool/traffic-generator/stats/stream](docs/cli-reference/tool/traffic-generator/stats/stream.md) `58c2dfe3eb0e`
 - [/tool/traffic-generator/stop](docs/cli-reference/tool/traffic-generator/stop.md) `1f3982d503b7`
-- [/tool/traffic-generator/stream](docs/cli-reference/tool/traffic-generator/stream.md) `d48e4db756ac`
+- [/tool/traffic-generator/stream](docs/cli-reference/tool/traffic-generator/stream.md) `803729ace9b6`
 - [/tool/traffic-monitor](docs/cli-reference/tool/traffic-monitor.md) `2d5024db0e45`
 - [/tool/wol](docs/cli-reference/tool/wol.md) `dec93b07054d`
 - [/tr069-client](docs/cli-reference/tr069-client.md) `a5dea8bd77ff`
@@ -1175,7 +1175,7 @@ Pages failed: 0
 - [Python3 Example](docs/developer-guides/api/python3-example.md) `e056b7f9eda6`
 - [REST API](docs/developer-guides/rest-api.md) `5542ab79f3a1`
 - [Scripting](docs/developer-guides/scripting.md) `027c7acff3e6`
-- [Console inspect](docs/developer-guides/scripting/console-inspect.md) `1c9fc1cd3fb5`
+- [Console inspect](docs/developer-guides/scripting/console-inspect.md) `5d9151d46d01`
 - [Scripting examples](docs/developer-guides/scripting/scripting-examples.md) `87a15948365a`
 - [Scripting Tips and Tricks](docs/developer-guides/scripting/scripting-tips-and-tricks.md) `8b61e0af2544`
 - [Diagnostics and Monitoring](docs/diagnostics-monitoring-and-troubleshooting.md) `33cff6ba0fed`
@@ -1202,14 +1202,14 @@ Pages failed: 0
 - [Traceroute](docs/diagnostics-monitoring-and-troubleshooting/traceroute.md) `feb9e95d4817`
 - [Traffic Flow](docs/diagnostics-monitoring-and-troubleshooting/traffic-flow.md) `4950162d62fe`
 - [NetFlow analysis with Elasticsearch](docs/diagnostics-monitoring-and-troubleshooting/traffic-flow/netflow-analysis-with-elasticsearch.md) `44fc39324b09`
-- [Traffic Generator](docs/diagnostics-monitoring-and-troubleshooting/traffic-generator.md) `7e9649e6c868`
+- [Traffic Generator](docs/diagnostics-monitoring-and-troubleshooting/traffic-generator.md) `7987416cfb61`
 - [Watchdog](docs/diagnostics-monitoring-and-troubleshooting/watchdog.md) `29a862f8f983`
 - [Firewall and Quality of Service](docs/firewall-and-quality-of-service.md) `0aaff9f56453`
 - [Connection tracking](docs/firewall-and-quality-of-service/connection-tracking.md) `f5533d00f9e5`
 - [Firewall](docs/firewall-and-quality-of-service/firewall.md) `ae9d95de89e6`
-- [Address lists](docs/firewall-and-quality-of-service/firewall/address-lists.md) `6953e29fbaf1`
+- [Address lists](docs/firewall-and-quality-of-service/firewall/address-lists.md) `f3771a36e4b4`
 - [Common Firewall Matchers and Actions](docs/firewall-and-quality-of-service/firewall/common-firewall-matchers-and-actions.md) `e6cc183b3ed8`
-- [Filter](docs/firewall-and-quality-of-service/firewall/filter.md) `60ecc42a35dc`
+- [Filter](docs/firewall-and-quality-of-service/firewall/filter.md) `89ddff45dfb0`
 - [Layer7](docs/firewall-and-quality-of-service/firewall/layer7.md) `ff63932dd5f8`
 - [Mangle](docs/firewall-and-quality-of-service/firewall/mangle.md) `14609f95cff6`
 - [NAT](docs/firewall-and-quality-of-service/firewall/nat.md) `f84d2dec3f18`
@@ -1270,9 +1270,9 @@ Pages failed: 0
 - [IPv6 Neighbor Discovery](docs/getting-started/networking-fundamentals/ipv6-neighbor-discovery.md) `3bfc8cd9bbe4`
 - [RouterOS License Keys](docs/getting-started/routeros-licensing.md) `30425ad892ca`
 - [Cloud Hosted Router, CHR](docs/getting-started/routeros-licensing/chr.md) `5dd7d1d56e74`
-- [CHR: Licensing](docs/getting-started/routeros-licensing/chr/chr-licensing.md) `19514f43d692`
-- [MikroTik Hardware Licensing](docs/getting-started/routeros-licensing/mikrotik-hardware.md) `29fe319bc147`
-- [x86 Licensing](docs/getting-started/routeros-licensing/x86.md) `08db1856831d`
+- [CHR: Licensing](docs/getting-started/routeros-licensing/chr/chr-licensing.md) `007d23c4a61f`
+- [MikroTik Hardware Licensing](docs/getting-started/routeros-licensing/mikrotik-hardware.md) `353064f941ba`
+- [x86 Licensing](docs/getting-started/routeros-licensing/x86.md) `477f48550d33`
 - [Securing your router](docs/getting-started/securing-your-router.md) `44aaa3362a78`
 - [Software Specifications](docs/getting-started/software-specifications.md) `a1aec5daaf6f`
 - [Feature support based on architecture](docs/getting-started/software-specifications/feature-support-based-on-architecture.md) `6f63c766792f`
@@ -1416,42 +1416,42 @@ Pages failed: 0
 - [UPS](docs/system-information-and-utilities/ups.md) `5a0cf860051f`
 - [Wake on LAN](docs/system-information-and-utilities/wake-on-lan.md) `eb521799a39c`
 - [User Guides](docs/user-guides.md) `6ef0c2245008`
-- [Routing and Networking Protocols](docs/user-guides/routing-and-networking-protocols.md) `2d1e920b63dd`
+- [Routing and Networking Protocols](docs/user-guides/routing-and-networking-protocols.md) `3fcc04370a52`
 - [Moving from ROSv6 to ROSv7](docs/user-guides/routing-and-networking-protocols/moving-from-rosv6-to-rosv7.md) `2f222e93e162`
-- [MPLS](docs/user-guides/routing-and-networking-protocols/mpls.md) `c5cd03d99a97`
-- [EXP bit and MPLS Queuing](docs/user-guides/routing-and-networking-protocols/mpls/exp-bit-and-mpls-queuing.md) `967a733c250c`
-- [LDP](docs/user-guides/routing-and-networking-protocols/mpls/ldp.md) `295abc5bab9f`
-- [Traffic Eng](docs/user-guides/routing-and-networking-protocols/mpls/traffic-eng.md) `58e2c533c57a`
-- [VPLS](docs/user-guides/routing-and-networking-protocols/mpls/vpls.md) `fe6131485383`
-- [Control Word](docs/user-guides/routing-and-networking-protocols/mpls/vpls/control-word.md) `2b5e1d80fa06`
-- [Multicast Routing Protocols](docs/user-guides/routing-and-networking-protocols/multicast.md) `e2ead27d9f57`
-- [Group Management Protocol](docs/user-guides/routing-and-networking-protocols/multicast/group-management-protocol.md) `9ceca20dc562`
-- [IGMP Proxy](docs/user-guides/routing-and-networking-protocols/multicast/igmp-proxy.md) `ab5099d4ac78`
-- [PIM-SM](docs/user-guides/routing-and-networking-protocols/multicast/pim-sm.md) `e49ffc552e9e`
-- [Policy Routing](docs/user-guides/routing-and-networking-protocols/policy-routing.md) `269573d43d04`
-- [Route Distinguisher and Route Target](docs/user-guides/routing-and-networking-protocols/route-distinguisher-and-route-target.md) `dfd6c662f0c6`
-- [Route Selection and Filtering](docs/user-guides/routing-and-networking-protocols/route-selection-and-filtering.md) `1d2449e30e3f`
-- [Routing Decision](docs/user-guides/routing-and-networking-protocols/routing-decision.md) `9a5a17e8fd11`
-- [Routing Protocol Multi-core Support](docs/user-guides/routing-and-networking-protocols/routing-protocol-multi-core-support.md) `569856e98d6d`
-- [Unicast routing protocols](docs/user-guides/routing-and-networking-protocols/unicast.md) `3797cce0f171`
-- [BFD](docs/user-guides/routing-and-networking-protocols/unicast/bfd.md) `8c5a20070d19`
-- [BGP](docs/user-guides/routing-and-networking-protocols/unicast/bgp.md) `ed7536e2f509`
-- [FAQ](docs/user-guides/routing-and-networking-protocols/unicast/bgp/faq.md) `a3ac6f4177eb`
-- [Nexthop Selection](docs/user-guides/routing-and-networking-protocols/unicast/bgp/nexthop-selection.md) `5d8b277a52ec`
-- [Peering Sessions](docs/user-guides/routing-and-networking-protocols/unicast/bgp/peering-sessions.md) `c35eecbf59a1`
-- [Route Leak Prevention](docs/user-guides/routing-and-networking-protocols/unicast/bgp/route-leak-prevention.md) `d23f3d2cb792`
-- [Understanding BGP](docs/user-guides/routing-and-networking-protocols/unicast/bgp/understanding-bgp.md) `dd053de32cfb`
-- [EVPN](docs/user-guides/routing-and-networking-protocols/unicast/evpn.md) `8c9714fc6a46`
-- [IS-IS](docs/user-guides/routing-and-networking-protocols/unicast/is-is.md) `62c2c7e3c4df`
+- [MPLS](docs/user-guides/routing-and-networking-protocols/mpls.md) `828072cc58d0`
+- [EXP bit and MPLS queuing](docs/user-guides/routing-and-networking-protocols/mpls/exp-bit-and-mpls-queuing.md) `de6c8ffc5aa9`
+- [LDP](docs/user-guides/routing-and-networking-protocols/mpls/ldp.md) `cac745216161`
+- [Traffic engineering](docs/user-guides/routing-and-networking-protocols/mpls/traffic-eng.md) `ae982d20b6ba`
+- [VPLS](docs/user-guides/routing-and-networking-protocols/mpls/vpls.md) `4681d0875d72`
+- [Control word](docs/user-guides/routing-and-networking-protocols/mpls/vpls/control-word.md) `2e98a97aa028`
+- [Multicast Routing Protocols](docs/user-guides/routing-and-networking-protocols/multicast.md) `27cf87b7aa14`
+- [Group Management Protocol](docs/user-guides/routing-and-networking-protocols/multicast/group-management-protocol.md) `8a775d7ad25e`
+- [IGMP Proxy](docs/user-guides/routing-and-networking-protocols/multicast/igmp-proxy.md) `a409a8c35909`
+- [PIM-SM](docs/user-guides/routing-and-networking-protocols/multicast/pim-sm.md) `df08ca1bb5ba`
+- [Policy Routing](docs/user-guides/routing-and-networking-protocols/policy-routing.md) `e32d1a329907`
+- [Route Distinguisher and Route Target](docs/user-guides/routing-and-networking-protocols/route-distinguisher-and-route-target.md) `7650c5e22cde`
+- [Route Selection and Filtering](docs/user-guides/routing-and-networking-protocols/route-selection-and-filtering.md) `9658286250fa`
+- [Routing Decision](docs/user-guides/routing-and-networking-protocols/routing-decision.md) `235006b8109f`
+- [Routing Protocol Multi-core Support](docs/user-guides/routing-and-networking-protocols/routing-protocol-multi-core-support.md) `685d7a041f1e`
+- [Unicast routing protocols](docs/user-guides/routing-and-networking-protocols/unicast.md) `559abbe44198`
+- [BFD](docs/user-guides/routing-and-networking-protocols/unicast/bfd.md) `d8ce93336829`
+- [BGP](docs/user-guides/routing-and-networking-protocols/unicast/bgp.md) `bddc6cc31bf3`
+- [FAQ](docs/user-guides/routing-and-networking-protocols/unicast/bgp/faq.md) `b382a31fe8cf`
+- [Nexthop selection](docs/user-guides/routing-and-networking-protocols/unicast/bgp/nexthop-selection.md) `60fa2fef4183`
+- [Peering sessions](docs/user-guides/routing-and-networking-protocols/unicast/bgp/peering-sessions.md) `6c765f4021a0`
+- [Route leak prevention](docs/user-guides/routing-and-networking-protocols/unicast/bgp/route-leak-prevention.md) `044b7d8f7c82`
+- [Understanding BGP](docs/user-guides/routing-and-networking-protocols/unicast/bgp/understanding-bgp.md) `a1e6c8df603a`
+- [EVPN](docs/user-guides/routing-and-networking-protocols/unicast/evpn.md) `b603e8908505`
+- [IS-IS](docs/user-guides/routing-and-networking-protocols/unicast/is-is.md) `060c68b3c067`
 - [OSPF](docs/user-guides/routing-and-networking-protocols/unicast/ospf.md) `14ba35c9b693`
 - [Areas and Virtual Links](docs/user-guides/routing-and-networking-protocols/unicast/ospf/areas-and-virtual-links.md) `c3b364fefd6d`
 - [Troubleshooting](docs/user-guides/routing-and-networking-protocols/unicast/ospf/faq.md) `89ec3ddc3893`
 - [Neighbor Relationship](docs/user-guides/routing-and-networking-protocols/unicast/ospf/neighbour-relationship.md) `e5580df7765e`
 - [Routing Table Calculation](docs/user-guides/routing-and-networking-protocols/unicast/ospf/routing-calculation.md) `26c2d1b57675`
 - [Understanding OSPF](docs/user-guides/routing-and-networking-protocols/unicast/ospf/understanding-ospf.md) `f5abd5fc8698`
-- [RIP](docs/user-guides/routing-and-networking-protocols/unicast/rip.md) `ebdf4ba5195d`
-- [RPKI](docs/user-guides/routing-and-networking-protocols/unicast/rpki.md) `8985d50209a9`
-- [VRF](docs/user-guides/routing-and-networking-protocols/vrf.md) `852ac660b470`
+- [RIP](docs/user-guides/routing-and-networking-protocols/unicast/rip.md) `5b5c02332c62`
+- [RPKI](docs/user-guides/routing-and-networking-protocols/unicast/rpki.md) `57828bc822b5`
+- [VRF](docs/user-guides/routing-and-networking-protocols/vrf.md) `f2ab1a63b442`
 - [Virtual Private Networks](docs/virtual-private-networks.md) `aece81241469`
 - [6to4](docs/virtual-private-networks/6to4.md) `79f84ed583f6`
 - [EoIP](docs/virtual-private-networks/eoip.md) `54a1c6a9b0a2`
@@ -1522,7 +1522,7 @@ Pages failed: 0
 - [60 GHz products](hardware/60-ghz-products.md) `c6920103063b`
 - [Accessories](hardware/accessories.md) `df99e7cafda9`
 - [Antennas](hardware/antennas.md) `d2a863864c54`
-- [APA-1](hardware/apa-1.md) `0f832ea870f6`
+- [APA-1](hardware/apa-1.md) `6455377b0c4d`
 - [ATLGM&EG18-EA](hardware/atlgm-and-eg18-ea.md) `f350ef6534a2`
 - [ATLGM&RG520F-EU](hardware/atlgm-and-rg520f-eu.md) `2c0381f3a089`
 - [Audience LTE6 kit](hardware/audience-lte6-kit.md) `8b15caeea82b`
@@ -1605,15 +1605,15 @@ Pages failed: 0
 - [Ethernet routers](hardware/ethernet-routers.md) `aae586e84009`
 - [FiberBox Plus](hardware/fiberbox-plus.md) `d83600b88ea6`
 - [FiberBox](hardware/fiberbox.md) `e5ea26dac2e0`
-- [FTC11XG](hardware/ftc11xg.md) `3504bb232326`
-- [FTC21-ups](hardware/ftc21-ups.md) `71c23c92017d`
-- [FTC21](hardware/ftc21.md) `6b91141850cc`
-- [G1040A-60WN](hardware/g1040a-60wn.md) `0a32f741d3a9`
-- [GESP+POE-IN](hardware/gesp-plus-poe-in.md) `991fcf5d3618`
-- [GPEN11](hardware/gpen11.md) `6037cdc9a27c`
-- [GPEN21](hardware/gpen21.md) `7011bf2b9039`
-- [GPeR](hardware/gper.md) `1ffea58643f5`
-- [GPeRx4](hardware/gperx4.md) `462f9bb40194`
+- [FTC11XG](hardware/ftc11xg.md) `ec5f29381e20`
+- [FTC21-ups](hardware/ftc21-ups.md) `2877603eebcc`
+- [FTC21](hardware/ftc21.md) `6c2e11c9bc18`
+- [G1040A-60WN](hardware/g1040a-60wn.md) `51f03146adf8`
+- [GESP+POE-IN](hardware/gesp-plus-poe-in.md) `87b3594f0acc`
+- [GPEN11](hardware/gpen11.md) `95cda12254bd`
+- [GPEN21](hardware/gpen21.md) `63fc83459b3b`
+- [GPeR](hardware/gper.md) `6b2a636a8c56`
+- [GPeRx4](hardware/gperx4.md) `e1a116db9592`
 - [GPERx6](hardware/gperx6.md) `e393aaa57371`
 - [Groove-series](hardware/groove-series.md) `f99efa178330`
 - [hAP acÂ²](hardware/hap-ac-2.md) `72c20fd49ce3`
@@ -1640,7 +1640,7 @@ Pages failed: 0
 - [hEX S (2025)](hardware/hex-s-2025.md) `3c2f9f071c3a`
 - [hEX S](hardware/hex-s.md) `4f49927fbbe7`
 - [hEX](hardware/hex.md) `161c171524b2`
-- [IAQM-THC2PV-W and IAQM-THC2PV-G](hardware/iaqm-thc2pv-w-and-iaqm-thc2pv-g.md) `5a7dd75ce7da`
+- [IAQM-THC2PV-W and IAQM-THC2PV-G](hardware/iaqm-thc2pv-w-and-iaqm-thc2pv-g.md) `ac8241206d07`
 - [Indoor wireless](hardware/indoor-wireless.md) `e49f7831ff77`
 - [Intercell](hardware/intercell.md) `830733280f28`
 - [Interfaces](hardware/interfaces.md) `62a2426d41fb`
@@ -1685,15 +1685,15 @@ Pages failed: 0
 - [LtAP mini](hardware/ltap-mini.md) `cf4c305e60c6`
 - [LtAP](hardware/ltap.md) `0f434e2a887c`
 - [LTE products](hardware/lte-products.md) `178d5aeacb0a`
-- [mANT-series](hardware/mant-series.md) `57c80b203897`
+- [mANT series](hardware/mant-series.md) `53a4d20ea336`
 - [MANTBox 52 15s](hardware/mantbox-52-15s.md) `e07fb3661858`
 - [mANTBox ax 15s](hardware/mantbox-ax-15s.md) `20b754b61e4f`
 - [mANTBox-series](hardware/mantbox-series.md) `6cce72637850`
 - [mAP lite](hardware/map-lite.md) `a61e3a16ac05`
 - [mAP](hardware/map.md) `aca7eb588fe4`
 - [Metal 52 ac](hardware/metal-52-ac.md) `41483939a9da`
-- [MQS](hardware/mqs.md) `f8623c27ae3e`
-- [MTP250 series](hardware/mtp250-series.md) `a919121e38eb`
+- [MQS](hardware/mqs.md) `98f3ae2209ed`
+- [MTP250 series](hardware/mtp250-series.md) `a926a0638338`
 - [NetBox 5 ax](hardware/netbox-5-ax.md) `fa357fa74a2c`
 - [NetBox 5](hardware/netbox-5.md) `cd0ae6f24251`
 - [netFiber 9](hardware/netfiber-9.md) `e25bef2ce3fe`
@@ -1862,7 +1862,7 @@ Pages failed: 0
 - [RB912UAG-series](hardware/rb912uag-series.md) `6ac7ef925a06`
 - [RB922UAGS-5HPacD](hardware/rb922uags-5hpacd.md) `8aa55d915c10`
 - [RB951-series](hardware/rb951-series.md) `c7b3bb0244fa`
-- [RBFTC11](hardware/rbftc11.md) `204d46419dce`
+- [RBFTC11](hardware/rbftc11.md) `94dec9be169c`
 - [RBM11G](hardware/rbm11g.md) `e6a7b5953b15`
 - [RBM33G](hardware/rbm33g.md) `b79066c7ef99`
 - [ROSE Data Server](hardware/rose-data-server.md) `b349de0fb7bb`
@@ -1897,7 +1897,7 @@ Pages failed: 0
 - [TG-LR82 / TG-LR92 User Manual](hardware/tg-lr-setup-guide.md) `3bc3e3788021`
 - [TG-LR82](hardware/tg-lr82.md) `1a02f40e5f2a`
 - [TG-LR92](hardware/tg-lr92.md) `2c42b4eccdf9`
-- [UP1302C-12](hardware/up1302c-12.md) `25cca035dbe3`
+- [UP1302C-12](hardware/up1302c-12.md) `52e637d9c25b`
 - [wAP 60G series](hardware/wap-60g-series.md) `1afda5a59818`
 - [wAP ac kit-series](hardware/wap-ac-kit-series.md) `e2b8b99dd3b2`
 - [wAP ac](hardware/wap-ac.md) `4329b17833f9`
@@ -1916,5 +1916,5 @@ Pages failed: 0
 - [Wireless Wire Cube Pro, Cube 60Pro ac](hardware/wireless-wire-cube-pro-cube-60pro-ac.md) `3cac3e360df4`
 - [Wireless Wire Cube](hardware/wireless-wire-cube.md) `b4d7e0ae7b0f`
 - [Wireless Wire Dish](hardware/wireless-wire-dish.md) `69127e27342d`
-- [Woobm-USB](hardware/woobm-usb.md) `90a7c6a71c07`
+- [Woobm-USB](hardware/woobm-usb.md) `b555be922364`
 - [wsAP ac lite](hardware/wsap-ac-lite.md) `6c9eeda103cd`

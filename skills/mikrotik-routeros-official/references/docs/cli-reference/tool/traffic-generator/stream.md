@@ -16,7 +16,7 @@ Defines the generated traffic flows: rate, packet size, packet template and CPU 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="name" typ="string">Descriptive name of the stream.</ArgTableRow>
 <ArgTableRow arg="port" typ="enum">Name of the port (from the port menu) the stream transmits through. Usually taken from the packet template; can be overridden here.</ArgTableRow>
-<ArgTableRow arg="id" typ="num">Stream ID used to identify the stream in stats and in the start/quick commands. The value TOT is reserved for totals.</ArgTableRow>
+<ArgTableRow arg="id" typ="num">Stream ID used to identify the stream in stats and in the start/quick commands. When left out, RouterOS assigns the lowest free ID. The value TOT is reserved for totals.</ArgTableRow>
 <ArgTableRow arg="packet-size" typ="range">L2 size of the generated packets in bytes; a range (for example 64-1518) generates random packet sizes.</ArgTableRow>
 <ArgTableRow arg="pps" typ="num">Packets per second the stream tries to generate.</ArgTableRow>
 <ArgTableRow arg="mbps" typ="num">Megabits per second the stream tries to generate.</ArgTableRow>

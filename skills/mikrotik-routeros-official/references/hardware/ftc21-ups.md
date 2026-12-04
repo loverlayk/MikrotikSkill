@@ -122,7 +122,7 @@ After loading the backup firmware, connect to `192.168.88.1` (or the address lea
 | **PoE-in** | 802.3af/at |
 | **PoE-in input voltage** | 48-57 V |
 | **PoE-out ports** | Ether2 |
-| **PoE-out** | Passive PoE, 24 V or 48 V via hardware switch |
+| **PoE-out** | Passive PoE, 24 V or 48 V selected with a hardware switch |
 | **Low voltage PoE-out current limit** | 0.625 A |
 | **High voltage PoE-out current limit** | 0.315 A |
 | **Total output power** | 15 W |

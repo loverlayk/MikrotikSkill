@@ -1,119 +1,157 @@
 # Understanding BGP
 
-> Overview of BGP protocol basics.
+> How BGP works in RouterOS: terms, sessions and messages, the BGP menus, the ORIGIN attribute, the best-path selection steps and what changes when a router runs several BGP instances.
 
 # Understanding BGP
 
-The **Border Gateway Protocol** (**BGP**) is an exterior gateway protocol (**EGP**). It lets you set up an inter-domain dynamic routing system. The system automatically updates routing tables on BGP routers when network topology changes.
+The Border Gateway Protocol (BGP) is an exterior gateway protocol (EGP). It exchanges reachability
+information between autonomous systems: which prefixes can be reached through which sequence of
+autonomous systems. BGP is a path-vector protocol. It does not describe the network topology, so it suits
+routing between autonomous systems, routing policy, and special cases such as route servers and
+informational feeds. Inside one network, an interior gateway protocol (IGP) such as
+[OSPF](../../ospf/) finds the paths between the routers, and BGP often runs on top of it.
 
-BGP is an inter-autonomous-system routing protocol based on the **path-vector** algorithm. It exchanges routing information across the Internet and is the only protocol designed to operate at Internet scale and handle multiple connections to unrelated routing domains.
-
-BGP is designed to allow administrators to implement sophisticated routing policies. It does not exchange information about network topology but rather reachability information. As such, BGP is better suited to **inter-AS** environments and special cases like informational feeds. If you need to enable dynamic routing in your network, use OSPF instead.
-
-:::info
-BGP is not supported on SMIPS devices (hAP lite, hAP lite TC, and hAP mini).
+:::note
+BGP is not available on SMIPS devices (hAP lite, hAP lite TC and hAP mini).
 :::
 
 ## Terminology
 
-- **AS** - An Autonomous System is a set of routers under a single technical administration with common set of metrics.
-- **ASN** - Autonomous System Number is a unique identifier for an Autonomous System. ASNs can be private or public. Public ASNs are unique globally and are assigned by regulatory organizations such as RIPE.
-- **AS Path** - Sequence of autonomous systems the route traverses.
-- **Path Attributes** - Contain additional information about the AS path and are used in routing policy.
-- **Routing policy** - A set of rules to control the redistribution of routing information and to choose the best path among multiple available paths.
-- **NLRI** - Network Layer Reachability Information is what is exchanged between BGP peers and represents how to reach prefixes.
-- **IGP** - an Interior Gateway Protocol such as OSPF or ISIS.
-- **EGP** - an Exterior Gateway Protocol such as BGP.
-- **RR** - A route reflector is a BGP router that reflects routing information between **iBGP** speakers, eliminating the need for full mesh connectivity.
-- **Route server** - A BGP router that does not participate in traffic forwarding. Routes are typically not even installed in the FIB.
-- **Loopback address** - A /32 (IPv4) or /128 (IPv6) address configured on a dummy bridge interface that can act as a loopback.
-
-There are two types of BGP connections:
-
-- **iBGP** - An "internal" link connecting peers from the same AS.
-- **eBGP** - An "external" link connecting peers belonging to two different AS-es.
+- **AS** (autonomous system): a set of routers under one technical administration with a common
+  routing policy.
+- **ASN** (AS number): the identifier of an AS. Public ASNs are unique worldwide and are assigned by the
+  regional Internet registries, for example RIPE NCC. Private ASNs ([RFC 6996](https://www.rfc-editor.org/rfc/rfc6996.html))
+  are for internal use.
+- **AS path**: the sequence of autonomous systems a route has passed through.
+- **Path attributes**: information carried with a route (AS path, next hop, origin, local preference,
+  MED, communities and others). Routing policy reads and changes them.
+- **Routing policy**: the rules that decide which routes a router accepts and advertises, and which of
+  several paths it prefers. In RouterOS, [routing filters](../../../route-selection-and-filtering/) hold the
+  policy.
+- **NLRI** (Network Layer Reachability Information): the prefixes carried in a BGP update.
+- **IGP** (interior gateway protocol): a routing protocol inside an AS, such as OSPF or IS-IS.
+- **EGP** (exterior gateway protocol): a routing protocol between autonomous systems, such as BGP.
+- **eBGP**: a session between peers in different autonomous systems.
+- **iBGP**: a session between peers in the same autonomous system.
+- **Route reflector** (RR): an iBGP router that passes routes between its iBGP clients, so they do not need
+  a full mesh of sessions.
+- **Route server**: a BGP router, typically at an Internet exchange point, that passes routes between its
+  clients without being in the forwarding path itself.
+- **Loopback address**: a /32 (IPv4) or /128 (IPv6) address that does not belong to one link, configured
+  on the `lo` interface or on a bridge without ports.
 
 ## Protocol basics
 
-BGP routers exchange reachability information by means of a transport protocol; in the case of BGP, that protocol is TCP (port 179). Upon forming a TCP connection, these routers exchange **OPEN** messages to negotiate and confirm supported capabilities.
+BGP runs over TCP, port 179. After the TCP connection is up, the peers exchange OPEN messages, which carry
+the AS number, the BGP identifier (router ID), the hold time and the capabilities each side supports
+(multiprotocol extensions, route refresh, four-octet AS numbers, graceful restart and others). When both
+peers accept the OPEN message, the session is established.
 
-After agreeing on capabilities to use, the session is considered to be **established** and peers can start to exchange NLRIs via **UPDATE** messages. These messages indicate the sequence of AS‑es (AS Path) the route should take to reach the destination network (NLRI prefix).
+The peers then send their routes in UPDATE messages. An UPDATE message carries the prefixes (NLRI) and their
+path attributes, or withdraws prefixes that are no longer reachable. After the first full exchange, BGP
+sends only changes, so it does not refresh the whole table periodically.
 
-The peers initially exchange their full routing tables and after the initial exchange, incremental updates are sent as the routing tables change. Thus, BGP does not require a periodic refresh of the entire BGP routing table.
+KEEPALIVE messages show that the peer is alive. When no message arrives within the hold time, the router
+closes the session. The peers use the lower of the two hold times from their OPEN messages, and RouterOS
+sends a KEEPALIVE every third of the hold time unless `keepalive-time` is set. With the default hold time of
+3 minutes, a KEEPALIVE goes out every minute.
 
-BGP maintains the routing table version number which must be the same between any two given peers for the duration of the connection.
+A NOTIFICATION message reports an error (for example a role mismatch in the OPEN message) or an
+administrative reason to close the session (Cease, for example when the received prefixes exceed a
+limit). The session closes after a NOTIFICATION.
 
-**KEEPALIVE** messages are sent periodically to ensure the connection is up and running. If the messages are not received within the **Hold Time** interval, the connection closes.
+An AS that has several BGP routers needs a consistent view of the routes inside it. The BGP routers of the
+AS either all run iBGP with each other (a full mesh), or they peer with route reflectors. Some attributes are
+handled differently on eBGP and iBGP sessions: for example, LOCAL_PREF is sent only to iBGP peers.
 
-To respond to errors or special conditions, **NOTIFICATION** messages can be generated and sent to the remote peer; this message type also indicates whether the connection should close immediately.
+## BGP menus in RouterOS
 
-An AS might have multiple BGP speakers and provide transit service to other AS‑es. This implies that BGP speakers must maintain a consistent view of routing within the AS. A consistent view of routes exterior to the AS is provided by having all BGP routers within the AS establish direct **iBGP** connections with each other (full mesh) or by utilizing a **route reflector** setup.
+| Menu | What it holds |
+| :-- | :-- |
+| [`/routing/bgp/instance`](../../../../../cli-reference/routing/bgp/instance/) | The BGP speaker: AS number, router ID, best-path settings. |
+| [`/routing/bgp/connection`](../../../../../cli-reference/routing/bgp/connection/) | The peers: address, role, address families, filters, what to advertise. |
+| [`/routing/bgp/template`](../../../../../cli-reference/routing/bgp/template/) | Parameters that several connections share. |
+| [`/routing/bgp/session`](../../../../../cli-reference/routing/bgp/session/) | Read-only state of each session, and commands to stop, clear and refresh sessions. |
+| [`/routing/bgp/advertisements`](../../../../../cli-reference/routing/bgp/advertisements/) | Read-only list of the routes the router sends to each peer. |
 
-Using a set of administrative policies (routing policies), BGP speakers within the AS come to an agreement about which entry or exit point to use for a particular destination. This information is communicated to the interior routers of the AS using the interior routing protocol (**IGP**), for example, OSPF, RIP, or static routing. In certain setups, iBGP can take the IGP protocol role as well.
-
-For certain BGP attributes, handling behavior may change depending on the type of connection; for example, the **LOCAL-PREF** attribute is not advertised to **eBGP** peers.
-
-RouterOS divides configuration and session monitoring into four menus:
-
-- instance menu ([`/routing/bgp/instance`](../../../../cli-reference/routing/bgp/instance.md))
-- connection menu ([`/routing/bgp/connection`](../../../../cli-reference/routing/bgp/connection.md))
-- sessions menu ([`/routing/bgp/session`](../../../../cli-reference/routing/bgp/session/session.md))
-- template menu ([`/routing/bgp/template`](../../../../cli-reference/routing/bgp/template.md))
+The [Peering sessions](../peering-sessions/) page shows how to configure them. BGP-based VPN services have
+their own menus: [L3VPN](../../../vrf/) in `/routing/bgp/vpn`, [EVPN](../../evpn/) in `/routing/bgp/evpn`
+and [VPLS](../../../mpls/vpls/) in `/routing/bgp/vpls`.
 
 ## Route origin
 
-A BGP router that first advertises a route assigns its origin and writes it in the **ORIGIN** attribute.  
-There are three origin types:
+The router that first advertises a route into BGP sets its ORIGIN attribute. There are three values:
 
-- 0 - Router originally learned the route through an **IGP**. RouterOS assigns this value if the route is learned via BGP [`output.network`](../../../../cli-reference/routing/bgp/connection.md#output.network).
-- 1 - Router originally learned the route through an **EGP**.
-- 2 - Origin is unknown/incomplete. RouterOS assigns this value if route is learned via BGP [`output.redistribute`](../../../../cli-reference/routing/bgp/connection.md#output.redistribute).
+- `igp` (0): the route came from inside the AS. RouterOS sets it on networks advertised with the
+  connection's [`output.network`](../../../../../cli-reference/routing/bgp/connection/#output.network)
+  address list.
+- `egp` (1): the route came from the historic EGP protocol.
+- `incomplete` (2): the origin is unknown. RouterOS sets it on routes advertised with
+  [`output.redistribute`](../../../../../cli-reference/routing/bgp/connection/#output.redistribute), for
+  example redistributed connected routes.
 
-## Best-Path Selection
+A routing filter can change the value with `set bgp-origin`.
 
-BGP routers can receive multiple copies of the global routing table from multiple providers, but by default BGP can have only one best path. To select the best route, BGP uses the **Best Path Selection Algorithm**.
+## Best-path selection
 
-The route is evaluated by the algorithm only if it is valid. In general, the route is considered valid if:
+A router can receive several paths for the same prefix, for example from two upstream providers. BGP
+chooses one best path for each prefix and offers it to the routing table, which installs it when no route with a
+lower distance exists. By default, BGP advertises the active route to its peers.
 
-- The **NEXT_HOP** of the route is valid and reachable
-- The **AS_PATH** received from external peers does not contain the local AS
-- The route is not rejected by [routing filters](../../../../../cli-reference/routing/filter/rule/)
+Only valid routes take part. A route is not used when:
 
-For more information read [nexthop selection and validation](./nexthop-selection.md).
+- Its next hop is not reachable (the route shows the `U` unreachable flag). See
+  [Nexthop selection](../nexthop-selection/).
+- Its AS path contains the AS number of the receiving router, unless
+  [`input.allow-as`](../../../../../cli-reference/routing/bgp/connection/#input.allow-as) allows it.
+- An input [routing filter](../../../route-selection-and-filtering/) rejects it.
 
-The best path algorithm also compares routes received only by a **single BGP instance**. Routes installed by different BGP instances are compared by the general algorithm; i.e., route distances are compared, and the route with a lower distance is preferred.
+BGP compares the valid paths of one BGP instance step by step. The first step where the paths differ
+decides:
 
-If all the criteria are met, then the following actions take place:
+1. Prefer the path with the highest WEIGHT. WEIGHT is a RouterOS value that is local to the router: an input
+   routing filter sets it (`set bgp-weight`), and it is never advertised. A path without a weight has weight 0.
+2. Prefer the path with the highest LOCAL_PREF. LOCAL_PREF is used only within an AS. A path without
+   LOCAL_PREF counts as 100.
+3. Prefer the path with the shortest AS_PATH. This step is skipped when
+   [`ignore-as-path-len`](../../../../../cli-reference/routing/bgp/instance/#ignore-as-path-len) is set to
+   `yes` on the instance. Each AS_SET counts as 1, whatever its size. AS_CONFED_SEQUENCE and AS_CONFED_SET
+   are not counted.
+4. Prefer the path with the lowest ORIGIN: `igp` before `egp`, `egp` before `incomplete`.
+5. Prefer the path with the lowest multi-exit discriminator (MED). By default the router compares MED only
+   between paths from the same neighboring AS (the leftmost AS in the path). With
+   [`always-compare-med`](../../../../../cli-reference/routing/bgp/instance/#always-compare-med) set to
+   `yes`, it compares the MED of all paths. Confederations are not considered when determining the
+   neighboring AS. A path without MED counts as MED 0.
+6. Prefer eBGP paths over iBGP paths.
+7. When [`multipath`](../../../../../cli-reference/routing/bgp/instance/#multipath) is set on the instance,
+   stop here: the paths that are still equal are all installed as
+   [ECMP](../../../routing-decision/#multipath-ecmp-routes) routes, up to the configured number.
+8. Prefer the path with the lowest IGP metric to the next hop.
+9. Prefer the path from the BGP router with the lowest
+   [router ID](../../../../../cli-reference/routing/bgp/instance/#router-id). When a route carries the
+   ORIGINATOR_ID attribute, ORIGINATOR_ID is used instead of the router ID.
+10. Prefer the path with the shortest route reflection CLUSTER_LIST. A route without a cluster list counts as
+    length 0.
+11. Prefer the path from the lowest neighbor address.
 
-1. The first path received is automatically considered the 'best path'. Any further received paths are compared to the first received to determine if the new path is better.
-2. Prefer the path with the highest **WEIGHT**.
-   This parameter is not a part of the BGP standard, it is invented to quickly locally select the best route. A parameter is local to the router (assigned with routing filters in the BGP input) and cannot be advertised. A route without assigned WEIGHT has a default value of 0.
-3. Prefer the path with the highest **LOCAL_PREF**.
-   This attribute is used only within an AS. A path without the LOCAL_PREF attribute has a value of 100 by default.
-4. Prefer the path with the shortest **AS_PATH** (skipped if [`ignore-as-path-len`](../../../../cli-reference/routing/bgp/instance.md#ignore-as-path-len) is set to **yes**).  
-   Each **AS_SET** counts as 1, regardless of the set size. The **AS_CONFED_SEQUENCE** and **AS_CONFED_SET** are not included in the **AS_PATH** length.
-5. ~~Prefer the path that was locally originated via aggregate or BGP network~~
-6. Prefer the path with the lowest [**ORIGIN** type](#route-origin).
-
-   Interior Gateway Protocol (IGP) is lower than Exterior Gateway Protocol (EGP), and EGP is lower than INCOMPLETE.
-
-   In other words, **IGP < EGP < INCOMPLETE**.
-7. Prefer the path with the lowest **multi-exit discriminator** (MED).
-
-   The router compares the MED attribute only for paths that have the same neighboring (leftmost) AS. Confederations are not considered when determining the neighboring AS.  
-   Paths without an explicit MED value are treated with a MED of 0.
-8. Prefer **eBGP** over **iBGP** paths.
-9. If `multipath` is enabled, break here and consider paths equal. This will install BGP [ECMP](../../routing-decision.md#multipath-ecmp-routes) routes.
-10. Prefer the lowest **IGP metric**.
-11. Prefer the route that comes from the BGP router with the lowest [**router ID**](../../../../cli-reference/routing/bgp/instance.md#router-id). If a route carries the **ORIGINATOR_ID** attribute, then the **ORIGINATOR_ID** is used instead of the router ID.
-12. Prefer the route with the shortest **route reflection cluster list**. Routes without a cluster list are considered to have a cluster list of length 0.
-13. Prefer the path that comes from the lowest neighbor address.
+The installed path has the `A` (active) flag in the routing table; the other paths are candidates.
+`/routing/route/print detail where dst-address=<prefix>` shows the attributes the steps compare
+(`bgp.weight`, `.local-pref`, `.as-path`, `.origin`, `.med`). The
+[Route selection and filtering](../../../route-selection-and-filtering/) page shows how to change the
+attributes with input filters and how to advertise other paths than the best one.
 
 ## Multiple instances
 
-There might be a need to run multiple instances of BGP for instance‑dependent features like Layer3 VPN and [EVPN](../evpn.md). RouterOS allows you to add more than one instance in the [`/routing/bgp/instance`](../../../../cli-reference/routing/bgp/instance.md) menu.
+A router can run more than one BGP instance in [`/routing/bgp/instance`](../../../../../cli-reference/routing/bgp/instance/),
+for example a separate instance for a VPN service. Two things work per instance:
 
-Keep in mind that [best path selection](#best-path-selection) does not work on routes from different instances. Also, the default redistribution policy does not redistribute BGP routes received from sessions that do not belong to the same instance. In such cases, set [`output.redistribute`](../../../../cli-reference/routing/bgp/connection.md#output.redistribute)`=bgp` if such redistribution is needed.
+- Best-path selection compares only the paths of one instance. Paths for the same prefix from two instances
+  are compared by the general [route selection](../../../routing-decision/#route-selection): the lower distance
+  wins, and with equal distances both are installed as ECMP routes.
+- A connection advertises the routes of its own instance. BGP routes received by another instance are not
+  sent, unless the connection has [`output.redistribute`](../../../../../cli-reference/routing/bgp/connection/#output.redistribute)
+  set to `bgp`.
 
 ## Supported standards
 
@@ -134,7 +172,7 @@ Keep in mind that [best path selection](#best-path-selection) does not work on r
 - draft-ietf-l2vpn-signaling-08 Cisco VPLS BGP-based auto-discovery
 - [RFC 6286](https://tools.ietf.org/html/rfc6286) AS-wide Unique BGP Identifier for BGP-4
 - [RFC 4273](https://tools.ietf.org/html/rfc4273) SNMP peer table monitoring (OID 1.3.6.1.2.1.15.3.1) (IPv4 only)
-- [RFC 6793](https://www.rfc-editor.org/rfc/rfc6793) 4-byte ASN support and Aggregator attribute.
+- [RFC 6793](https://www.rfc-editor.org/rfc/rfc6793) 4-byte ASN support and Aggregator attribute
 - [RFC 4486](https://datatracker.ietf.org/doc/html/rfc4486) Subcodes for BGP Cease Notification Message
 - [RFC 4659](https://datatracker.ietf.org/doc/html/rfc4659) MPLS VPN Extension for IPv6
 - [RFC 8950](https://datatracker.ietf.org/doc/html/rfc8950) Advertising IPv4 Network Layer Reachability Information (NLRI) with an IPv6 Next Hop

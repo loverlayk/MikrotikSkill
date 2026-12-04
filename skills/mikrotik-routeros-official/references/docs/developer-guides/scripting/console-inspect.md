@@ -15,14 +15,13 @@ The `request` argument is a set of flags. Combine values with commas, for exampl
 | `completion` | Tab-completion candidates for `input`. |
 | `syntax` | Built-in help for a path, or the syntax that applies at the end of `input`. |
 | `highlight` | One style for each character of `input`. |
-| `error` | Accepted by the command but adds no rows. Use `highlight` to find invalid input. |
 
 ## Paths and input
 
 - `path` selects a menu or command with a comma-separated list of names, for example `ip,address,add`. Omit it for the root menu.
 - Do not use slashes or a leading slash in `path`. Names are case-sensitive.
 - `input` is the command line to analyze. It can be an absolute path such as `/ip/address/print`, or a path relative to `path`.
-- `self`, `child`, and `syntax` with `path` read `path`. `completion`, `highlight`, `syntax` with `input`, and `error` read `input`.
+- `self`, `child`, and `syntax` with `path` read `path`. `completion`, `highlight`, and `syntax` with `input` read `input`.
 - In a REST body, pass `path` as a string, for example `"path":"ip,address,add"`. A JSON array is not accepted.
 
 ## Discover menus and arguments
@@ -155,7 +154,7 @@ Each request fills only the fields it needs. Every value is a string.
 
 | Field | Request | Description |
 | :-- | :-- | :-- |
-| `type` | All | The request that produced the row: `self`, `child`, `completion`, `highlight`, `syntax`, or `error`. |
+| `type` | All | The request that produced the row: `self`, `child`, `completion`, `highlight`, or `syntax`. |
 | `name` | `self`, `child` | The name of the menu, command, or argument. |
 | `node-type` | `self`, `child` | The kind of node: `path`, `dir`, `cmd`, or `arg`. |
 | `completion` | `completion` | The text to insert. |

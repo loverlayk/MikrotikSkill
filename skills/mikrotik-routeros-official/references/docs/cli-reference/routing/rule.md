@@ -20,11 +20,11 @@
 <ArgTableRow arg="interface" typ="iface_enum" unset="1">Incoming interface to match.</ArgTableRow>
 <ArgTableRow arg="action" typ="enum (lookup | lookup-only-in-table | unreachable | drop | mangle)">
 Action to take on the matching packet:
-- drop - silently drop the packet.
-- lookup - perform a lookup in routing tables.
-- lookup-only-in-table - perform lookup only in the specified routing table (see the `table` parameter).
-- unreachable - generate an ICMP unreachable message and send it to the source.
-- mangle - perform actions by firewall mangle rules.
+- `drop` - Silently drop the packet.
+- `lookup` - Look up the destination in the table in `table`. If the table has no active route for it, the lookup continues in the **main** table.
+- `lookup-only-in-table` - Look up the destination only in the table in `table`. If the table has no active route for it, the destination is unreachable.
+- `unreachable` - Generate an ICMP unreachable message and send it to the source.
+- `mangle` - Perform actions by firewall mangle rules.
 </ArgTableRow>
 <ArgTableRow arg="table" typ="enum (local) { local:4095 }">Name of the routing table to use for lookup.</ArgTableRow>
 <ArgTableRow arg="min-prefix" typ="num" unset="1">Hide routes from the routing table with the specified prefix length from packets processed by this routing rule. This is equivalent to the Linux IP rule `suppress_prefixlength`. For example, set the value to 0 to suppress the default route in the routing decision.</ArgTableRow>

@@ -342,4 +342,4 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 **Exposition aux rayonnements de radiofréquence :** cet équipement MikroTik est conforme aux limites d’exposition aux rayonnements IC définies pour un environnement non contrôlé. Cet appareil MikroTik doit être installé et utilisé à moins de 20 centimètres de votre corps, de l’utilisateur professionnel ou du grand public.
 
-\#86426
+\#92994

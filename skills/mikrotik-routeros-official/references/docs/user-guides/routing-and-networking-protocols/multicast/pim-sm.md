@@ -1,207 +1,455 @@
 # PIM-SM
 
-> This page introduces IP Multicast and Protocol Independent Multicast - Sparse Mode (PIM-SM) in MikroTik RouterOS, explaining how it enables efficient data sharing across networks. It covers basic PIM-SM configuration...
+> Route IP multicast with PIM-SM in RouterOS: multicast routing between two networks on one router, several routers with a static rendezvous point (RP), RP election with a bootstrap router (BSR), IGMP and MLD queriers,...
 
 # PIM-SM
 
-IP Multicast is a technology that allows data to be efficiently shared with many recipients over the Internet. Senders transmit their data to a specific multicast IP address, and receivers indicate their interest in receiving data sent to that address. The network then takes care of delivering the data from senders to receivers.
+IP multicast delivers the same data to many receivers. A sender transmits to a multicast group address, and receivers
+tell the network that they want the data sent to that group. The network delivers the data from the senders to the
+receivers.
 
-If both the sender and receiver for a multicast group are on the same local network segment, routers are not required for the process. Communication can happen directly, and this can be enhanced with the use of [IGMP snooping](../../../bridging-and-switching/user-guides/bridge-igmp-mld-snooping.md) switches. However, if the sender and receiver are on different network segments, a multicast routing protocol must be used to establish the path for data transmission between them.
+When the sender and the receivers of a group are on the same network segment, no router is needed, and
+[IGMP snooping](../../../../bridging-and-switching/user-guides/bridge-igmp-mld-snooping/) switches limit the traffic to
+the ports with receivers. When they are on different network segments, a multicast routing protocol builds the path
+between them.
 
-Protocol Independent Multicast - Sparse Mode (PIM-SM or PIM) enables RouterOS to support multicast streaming over the network area. PIM stands for Protocol Independent Multicast, meaning it's not tied to any particular unicast routing. SM stands for Sparse-Mode, which means that specific control messages ensure that data is delivered only to network segments where there are receivers that want it. In addition to the routing protocols that manage data transmission between network segments, routers need a way to discover local receivers on their directly connected network segment. For IPv4, this is achieved through the Internet Group Management Protocol (IGMP), and Multicast Listener Discovery (MLD) for IPv6.
+Protocol Independent Multicast - Sparse Mode (PIM-SM, [RFC 7761](https://www.rfc-editor.org/rfc/rfc7761)) is the
+multicast routing protocol of RouterOS. Protocol Independent means that PIM does not depend on a particular unicast
+routing protocol: it uses the routes in the routing table, whichever protocol created them. Sparse Mode means that
+data is delivered only to the network segments with receivers that asked for it. To find the receivers on their
+directly connected networks, routers use the Internet Group Management Protocol (IGMP) for IPv4 and Multicast
+Listener Discovery (MLD) for IPv6.
 
-![](./img/pim-sm-01.webp)
+![Multicast sender, two PIM routers, an IGMP snooping switch and a client. PIM runs between the routers, IGMP between the second router, the switch and the client, and the multicast traffic flows from the sender to the client.](./img/pim-sm-01.webp)
 
-:::info
-RouterOS v7 has PIM-SM configuration available in the main **system** package. Older RouterOS versions need an additional **multicast** package installed in order to use PIM-SM. See more details about [Packages](../../../getting-started/installation-and-upgrade/packages.md).
+PIM-SM is part of the main RouterOS package. It is not available on SMIPS devices (hAP lite, hAP lite TC and hAP
+mini).
 
-The feature is not supported on SMIPS devices (hAP lite, hAP lite TC and hAP mini).
-:::
+The configuration has these parts, each in its own menu:
 
-## Basic multicast routing on single device
+- Instance ([`/routing/pimsm/instance`](../../../../cli-reference/routing/pimsm/instance/)): one per address family,
+  `afi=ip` (the default) or `afi=ipv6`.
+- PIM interfaces ([`/routing/pimsm/interface-template`](../../../../cli-reference/routing/pimsm/interface-template/)):
+  the interfaces that exchange PIM messages with other routers and forward multicast.
+- IGMP and MLD queriers
+  ([`/routing/pimsm/igmp-interface-template`](../../../../cli-reference/routing/pimsm/igmp-interface-template/)): the
+  interfaces with receivers. The router sends IGMP (or MLD) queries there and learns the groups from the reports.
+- Rendezvous point (RP): the root of the shared tree for a group. Set it by hand in
+  [`/routing/pimsm/static-rp`](../../../../cli-reference/routing/pimsm/static-rp/), or let a bootstrap router (BSR)
+  distribute it ([`/routing/pimsm/bsr`](../../../../cli-reference/routing/pimsm/bsr/)).
 
-Picture this scenario: you have got a router with two interfaces, namely ether1 and ether2, and each of them is set up in separate networks. Normally, the router will create connected routes and hosts on both networks will be able to communicate using unicast traffic. However, if you want to enable multicast communication between these networks, you'll need to configure multicast routing separately because it won't work otherwise. In this scenario, we are going to create a simple configuration. This involves creating a PIM instance and configuring the required interfaces.
+## Route multicast between two networks on one router
 
-![](./img/pim-sm-02.webp)
+A router with two networks forwards unicast between them through its connected routes. Multicast is not forwarded
+until you configure multicast routing. In this example the sender is on `ether2` and the client on `ether3`.
 
-Begin by ensuring that IP addresses are set up on the router's interfaces.
+```mermaid
+graph LR
+    S["Senderether2 192.168.10.10/24"]
+    R["Router"]
+    C["Clientether2 192.168.20.10/24"]
+    S ---|"ether2192.168.10.1/24"| R
+    R ---|"ether3192.168.20.1/24"| C
+```
+
+Add the IP addresses, create a PIM instance with the default settings, enable PIM on the interface towards the
+sender, and run an IGMP querier on the interface towards the client, so that the router learns the groups the
+client joins:
 
 ```ros
 /ip/address
-add address=192.168.10.1/24 interface=ether1 network=192.168.10.0
-add address=192.168.20.1/24 interface=ether2 network=192.168.20.0
+add address=192.168.10.1/24 interface=ether2
+add address=192.168.20.1/24 interface=ether3
+/routing/pimsm/instance
+add name=pimsm-instance-1
+/routing/pimsm/interface-template
+add instance=pimsm-instance-1 interfaces=ether2
+/routing/pimsm/igmp-interface-template
+add instance=pimsm-instance-1 interfaces=ether3
 ```
 
-Configure a PIM instance. For this example, the default settings should work fine.
+To test the configuration, use RouterOS devices as the sender and the client. On the client, join the group
+239.1.1.1 with the [Group Management Protocol](../group-management-protocol/), and add a mangle rule that counts the
+packets that arrive for the group:
+
+```ros
+/ip/address
+add address=192.168.20.10/24 interface=ether2
+/routing/gmp
+add groups=239.1.1.1 interfaces=ether2
+/ip/firewall/mangle
+add chain=prerouting action=passthrough \
+    dst-address=239.1.1.1 protocol=icmp
+```
+
+On the sender, add the address and a mangle rule that sets the time to live (TTL) of the packets to the group, then
+send ICMP echo requests to the group. In the lab, RouterOS `ping` to a multicast group sent the packets with a TTL of
+1, which routers do not forward. The mangle rule sets the TTL to 16:
+
+```ros
+/ip/address
+add address=192.168.10.10/24 interface=ether2
+/ip/firewall/mangle
+add chain=output dst-address=239.1.1.1 action=change-ttl new-ttl=set:16
+/ping 239.1.1.1 interface=ether2 count=5
+```
+
+You can also send a continuous stream with the
+[traffic generator](../../../../diagnostics-monitoring-and-troubleshooting/traffic-generator/) on the sender. The traffic
+generator works only when `traffic-gen` is enabled in [device mode](../../../../system-information-and-utilities/device-mode/):
+
+```ros
+/tool/traffic-generator/packet-template
+add interface=ether2 ip-dst=239.1.1.1 \
+    mac-dst=01:00:5E:01:01:01/FF:FF:FF:FF:FF:FF name=multicast
+/tool/traffic-generator/quick tx-template=multicast mbps=10
+```
+
+On the client, the counter of the mangle rule shows that the five packets arrived. You can also use
+[Torch](../../../../diagnostics-monitoring-and-troubleshooting/torch/) or the
+[Packet Sniffer](../../../../diagnostics-monitoring-and-troubleshooting/packet-sniffer/) on the client:
+
+```ros
+[admin@MikroTik] > /ip/firewall/mangle/print stats
+Columns: CHAIN, ACTION, BYTES, PACKETS
+# CHAIN       ACTION       BYTES  PACKETS
+0 prerouting  passthrough    280        5
+```
+
+On the router, the PIM interfaces show what runs on each interface: `P` for PIM, `G` for the IGMP querier:
+
+```ros
+[admin@MikroTik] > /routing/pimsm/interface/print
+Flags: D - DYNAMIC; P - PIM-ENABLED; G - GMP-ENABLED; R - DESIGNATED-ROUTER
+       J - JOIN-TRACKING
+0  DP RJ instance=pimsm-instance-1 interface=ether2 address=192.168.10.1
+         pim.priority=1 .propagation-delay=500ms .override-interval=2s500ms
+
+1  D G   instance=pimsm-instance-1 interface=ether3 address=192.168.20.1
+         gmp.robustness=2 .query-interval=2m5s .query-response-interval=10s
+         .last-member-query-interval=1s .querier=yes gmp.state.robustness=2
+         .query-interval=2m5s
+```
+
+The groups the clients joined are in the (\*,G) list, and the sources that send to them in the (S,G) list:
+
+```ros
+[admin@MikroTik] > /routing/pimsm/uib-g/print
+Columns: INSTANCE, GROUP
+# INSTANCE          GROUP
+0 pimsm-instance-1  239.1.1.1
+[admin@MikroTik] > /routing/pimsm/uib-sg/print
+Flags: K - KEEPALIVE; S - SPT-BIT
+Columns: INSTANCE, GROUP, SOURCE
+#    INSTANCE          GROUP      SOURCE
+0 KS pimsm-instance-1  239.1.1.1  192.168.10.10
+```
+
+## Route multicast across several routers with a static RP
+
+PIM-SM builds a shared tree for each group, rooted at a rendezvous point (RP). Receivers join the tree towards the
+RP, and the first router after the sender registers the source with the RP. All routers must map a group to the same
+RP. With a static RP you set the RP address on every router by hand. The next section shows how a bootstrap router
+distributes it instead.
+
+In this example R1 is the RP, the sender is behind R2 and the client behind R3. OSPF provides the unicast routes,
+including the routes to the loopback address of R1, which is the RP address.
+
+```mermaid
+graph TB
+    R1["R1 (RP)lo 10.0.0.1"]
+    R2["R2lo 10.0.0.2"]
+    R3["R3lo 10.0.0.3"]
+    S["Sender192.168.20.10/24"]
+    C["Client192.168.30.10/24"]
+    R1 ---|"ether2 - ether210.0.1.0/24"| R2
+    R1 ---|"ether3 - ether210.0.2.0/24"| R3
+    R2 ---|"ether3192.168.20.1/24"| S
+    R3 ---|"ether3192.168.30.1/24"| C
+```
+
+Configure the IP addresses and OSPF (see [OSPF](../../unicast/ospf/)). The networks of the sender and the client are
+passive OSPF interfaces: OSPF advertises them, but does not look for neighbors there.
+
+**R1 (RP)**
+
+```ros
+/ip/address
+add address=10.0.0.1/32 interface=lo
+add address=10.0.1.1/24 interface=ether2
+add address=10.0.2.1/24 interface=ether3
+/routing/ospf/instance
+add name=ospf-instance-1 router-id=10.0.0.1
+/routing/ospf/area
+add instance=ospf-instance-1 name=ospf-area-1
+/routing/ospf/interface-template
+add area=ospf-area-1 interfaces=lo,ether2,ether3
+```
+
+**R2**
+
+```ros
+/ip/address
+add address=10.0.0.2/32 interface=lo
+add address=10.0.1.2/24 interface=ether2
+add address=192.168.20.1/24 interface=ether3
+/routing/ospf/instance
+add name=ospf-instance-1 router-id=10.0.0.2
+/routing/ospf/area
+add instance=ospf-instance-1 name=ospf-area-1
+/routing/ospf/interface-template
+add area=ospf-area-1 interfaces=lo,ether2
+add area=ospf-area-1 interfaces=ether3 passive
+```
+
+**R3**
+
+```ros
+/ip/address
+add address=10.0.0.3/32 interface=lo
+add address=10.0.2.3/24 interface=ether2
+add address=192.168.30.1/24 interface=ether3
+/routing/ospf/instance
+add name=ospf-instance-1 router-id=10.0.0.3
+/routing/ospf/area
+add instance=ospf-instance-1 name=ospf-area-1
+/routing/ospf/interface-template
+add area=ospf-area-1 interfaces=lo,ether2
+add area=ospf-area-1 interfaces=ether3 passive
+```
+
+Create the PIM instance and enable PIM on all interfaces, the loopback included. On R2 and R3, run an IGMP querier on
+the network of the sender and the client.
+
+**R1 (RP)**
 
 ```ros
 /routing/pimsm/instance
 add name=pimsm-instance-1
-```
-
-Add the PIM interface template for the interface that will receive the multicast traffic.
-
-```ros
-/routing/pimsm/interface-template
-add interfaces=ether1 instance=pimsm-instance-1
-```
-
-Configure an IGMP querier on ether2 so the PIM instance can learn about local group memberships.
-
-```ros
-/routing/pimsm/igmp-interface-template
-add instance=pimsm-instance-1 interfaces=ether2
-```
-
-Now the router starts listening to IGMP membership reports (client join messages) and will route multicast traffic to clients interested in receiving it.
-
-To test the configuration, you can configure a multicast sender using RouterOS [traffic-generator](../../../diagnostics-monitoring-and-troubleshooting/traffic-generator.md) and an IGMP client using [GMP](./group-management-protocol.md).
-
-```ros
-# Multicast Sender
-/ip/address
-add address=192.168.10.10/24 interface=ether1 network=192.168.10.0
-/tool/traffic-generator/packet-template
-add interface=ether1 ip-dst=229.1.1.2 mac-dst=01:00:5E:01:01:02/FF:FF:FF:FF:FF:FF name=multicast
-/tool/traffic-generator/quick tx-template=multicast mbps=10
-
-# Multicast Client
-/ip/address
-add address=192.168.20.10/24 interface=ether1 network=192.168.20.0
-/routing/gmp
-add disabled=no groups=229.1.1.2 interfaces=ether1
-```
-
-To verify whether multicast traffic is being properly routed, monitor the received packet counters on the client interface or use tools like [Torch](../../../diagnostics-monitoring-and-troubleshooting/torch.md) or a [Packet Sniffer](../../../diagnostics-monitoring-and-troubleshooting/packet-sniffer.md).
-
-It is also possible to monitor active multicast groups on the router:
-
-```ros
-/routing/pimsm/uib-g/print
-Columns: INSTANCE, GROUP
-# INSTANCE          GROUP    
-0 pimsm-instance-1  229.1.1.2
-
-/routing/pimsm/uib-sg/print
-Flags: K - KEEPALIVE; S - SPT-BIT
-Columns: INSTANCE, GROUP, SOURCE
-#    INSTANCE          GROUP      SOURCE       
-0 KS pimsm-instance-1  229.1.1.2  192.168.10.10
-
-```
-
-## Multicast routing with static RP
-
-In the upcoming example, we'll be working with multiple PIM routers, as shown in the diagram below. PIM-SM uses shared trees, and to make this work, we need to designate a specific node as the multicast root distribution point. In PIM, this router is called the Rendezvous Point, or RP. There are various methods for selecting an RP in PIM, such as the Bootstrap Router (BSR) method. However, for this example, we'll be using a straightforward approach known as static RP configuration. This means that the administrator can manually specify one or more RPs for specific multicast groups.
-
-![](./img/pim-sm-03.webp)
-
-To get started, we'll need to configure IP addresses and set up unicast routing. In this example, we'll use OSPF to exchange routing information between the routers. See more details about [OSPF](../unicast/ospf/index.md).
-
-```ros
-# R1 Rendezvous Point:
-/ip/address
-add address=10.0.0.1 interface=lo network=10.0.0.1
-add address=10.0.1.1/24 interface=ether2 network=10.0.1.0
-add address=10.0.2.1/24 interface=ether3 network=10.0.2.0
-/routing/ospf/instance
-add disabled=no name=ospf-instance-1 router-id=10.0.0.1
-/routing/ospf/area
-add disabled=no instance=ospf-instance-1 name=ospf-area-1
-/routing/ospf/interface-template
-add area=ospf-area-1 disabled=no interfaces=lo,ether2,ether3
-
-# R2:
-/ip/address
-add address=10.0.0.2 interface=lo network=10.0.0.2
-add address=10.0.1.2/24 interface=ether1 network=10.0.1.0
-add address=192.168.20.1/24 interface=ether12 network=192.168.20.0
-/routing/ospf/instance
-add disabled=no name=ospf-instance-1 router-id=10.0.0.2
-/routing/ospf/area
-add disabled=no instance=ospf-instance-1 name=ospf-area-1
-/routing/ospf/interface-template
-add area=ospf-area-1 disabled=no interfaces=lo,ether1,ether12
-
-# R3:
-/ip/address
-add address=10.0.0.3 interface=lo network=10.0.0.3
-add address=10.0.2.3/24 interface=ether1 network=10.0.2.0
-add address=192.168.30.1/24 interface=ether12 network=192.168.30.0
-/routing/ospf/instance
-add disabled=no name=ospf-instance-1 router-id=10.0.0.3
-/routing/ospf/area
-add disabled=no instance=ospf-instance-1 name=ospf-area-1
-/routing/ospf/interface-template
-add area=ospf-area-1 disabled=no interfaces=lo,ether1,ether12
-```
-
-As in the previous example with a single router, we need to configure the PIM instance and add the necessary interfaces on all routers.
-
-```ros
-# R1 Rendezvous Point:
-/routing/pimsm/instance
-add disabled=no name=pimsm-instance-1
 /routing/pimsm/interface-template
 add instance=pimsm-instance-1 interfaces=lo,ether2,ether3
-
-# R2:
-/routing/pimsm/instance
-add disabled=no name=pimsm-instance-1
-/routing/pimsm/interface-template
-add instance=pimsm-instance-1 interfaces=lo,ether1,ether12
-/routing/pimsm/igmp-interface-template
-add instance=pimsm-instance-1 interfaces=ether12
-
-# R3:
-/routing/pimsm/instance
-add disabled=no name=pimsm-instance-1
-/routing/pimsm/interface-template
-add instance=pimsm-instance-1 interfaces=lo,ether1,ether12
-/routing/pimsm/igmp-interface-template
-add instance=pimsm-instance-1 interfaces=ether12
-
 ```
 
-Now, let's take a look at our PIM neighbors and their current statuses. On R1, there are two neighbors, while on R2 and R3, there's only one neighbor each.
+**R2 and R3**
 
 ```ros
-# R1 Rendezvous Point:
-/routing/pimsm/neighbor/print
+/routing/pimsm/instance
+add name=pimsm-instance-1
+/routing/pimsm/interface-template
+add instance=pimsm-instance-1 interfaces=lo,ether2,ether3
+/routing/pimsm/igmp-interface-template
+add instance=pimsm-instance-1 interfaces=ether3
+```
+
+Check the PIM neighbors. R1 has two neighbors, R2 and R3 one each. On each link, the router with the higher IP
+address is the designated router (`R`), because all routers have the same priority:
+
+**R1**
+
+```ros
+[admin@MikroTik] > /routing/pimsm/neighbor/print
 Flags: R - DESIGNATED-ROUTER; J - JOIN-TRACKING
 Columns: INSTANCE, ADDRESS, PRIORITY
 #    INSTANCE          ADDRESS          PRIORITY
-0 RJ pimsm-instance-1  10.0.1.2%ether2  1       
-1 RJ pimsm-instance-1  10.0.2.3%ether3  1       
+0 RJ pimsm-instance-1  10.0.1.2%ether2         1
+1 RJ pimsm-instance-1  10.0.2.3%ether3         1
+```
 
-# R2:
-/routing/pimsm/neighbor/print 
-Flags: R - DESIGNATED-ROUTER; J - JOIN-TRACKING
-Columns: INSTANCE, ADDRESS, PRIORITY
-#    INSTANCE          ADDRESS          PRIORITY
-0  J pimsm-instance-1  10.0.1.1%ether1  1       
+**R2**
 
-# R3:
-/routing/pimsm/neighbor/print 
+```ros
+[admin@MikroTik] > /routing/pimsm/neighbor/print
 Flags: J - JOIN-TRACKING
 Columns: INSTANCE, ADDRESS, PRIORITY
 #   INSTANCE          ADDRESS          PRIORITY
-0 J pimsm-instance-1  10.0.2.1%ether1  1       
-
+0 J pimsm-instance-1  10.0.1.1%ether2         1
 ```
 
-Finally, we will select one router to act as our Rendezvous Point (RP). We will configure the R1 loopback IP address on all PIM routers. It's important to ensure that each router has the correct routing information to reach the R1 loopback address.
+**R3**
 
 ```ros
-# R1 Rendezvous Point:
-/routing/pimsm/static-rp
-add address=10.0.0.1 instance=pimsm-instance-1
+[admin@MikroTik] > /routing/pimsm/neighbor/print
+Flags: J - JOIN-TRACKING
+Columns: INSTANCE, ADDRESS, PRIORITY
+#   INSTANCE          ADDRESS          PRIORITY
+0 J pimsm-instance-1  10.0.2.1%ether2         1
+```
 
-# R2:
-/routing/pimsm/static-rp
-add address=10.0.0.1 instance=pimsm-instance-1
+Set the loopback address of R1 as the RP on all three routers. Without `group`, the RP serves all multicast groups.
+Every router needs a route to the RP address.
 
-# R3:
+**R1, R2 and R3**
+
+```ros
 /routing/pimsm/static-rp
 add address=10.0.0.1 instance=pimsm-instance-1
 ```
+
+Configure the sender and the client as in the previous example, with the addresses 192.168.20.10/24 and
+192.168.30.10/24, and the mangle rules. When the client joins 239.1.1.1, R3 shows the group with the RP and the
+reverse path forwarding (RPF) neighbor towards it:
+
+**R3**
+
+```ros
+[admin@MikroTik] > /routing/pimsm/uib-g/print detail
+0  instance=pimsm-instance-1 group=239.1.1.1 rp=10.0.0.1 rpf=10.0.2.1%ether2
+```
+
+On R1, the `R` flag marks the groups for which the router is the RP:
+
+**R1**
+
+```ros
+[admin@MikroTik] > /routing/pimsm/uib-g/print
+Flags: R - RP-LOCAL
+Columns: INSTANCE, GROUP
+#   INSTANCE          GROUP
+0 R pimsm-instance-1  239.1.1.1
+```
+
+When the sender starts, R2, the designated router of the sender's network, creates the (S,G) entry and registers
+the source with the RP: it sends the first packets to 10.0.0.1 in PIM Register messages. When the data reaches the RP
+on the (S,G) tree, the RP stops the registration, and R2 shows `register=prune`. R1 (the RP) and R3 have (S,G)
+entries with the reverse path towards the source, and the client counts the packets:
+
+**R2**
+
+```ros
+[admin@MikroTik] > /routing/pimsm/uib-sg/print detail
+Flags: K - KEEPALIVE; S - SPT-BIT
+0  KS instance=pimsm-instance-1 group=239.1.1.1 source=192.168.20.10
+      register=prune
+```
+
+**R1**
+
+```ros
+[admin@MikroTik] > /routing/pimsm/uib-sg/print detail
+Flags: K - KEEPALIVE; S - SPT-BIT
+0  KS instance=pimsm-instance-1 group=239.1.1.1 source=192.168.20.10
+      rpf=10.0.1.2%ether2
+```
+
+**R3**
+
+```ros
+[admin@MikroTik] > /routing/pimsm/uib-sg/print detail
+0  instance=pimsm-instance-1 group=239.1.1.1 source=192.168.20.10
+   rpf=10.0.2.1%ether2
+```
+
+**Client**
+
+```ros
+[admin@MikroTik] > /ip/firewall/mangle/print stats where chain=prerouting
+Columns: CHAIN, ACTION, BYTES, PACKETS
+# CHAIN       ACTION       BYTES  PACKETS
+0 prerouting  passthrough    280        5
+```
+
+## Elect the RP with a bootstrap router
+
+With the bootstrap router (BSR) mechanism, the routers learn the RP from the network instead of a static setting.
+Candidate BSRs elect one BSR. Candidate RPs announce themselves to it, and the BSR sends the set of RPs to all PIM
+routers.
+
+In the previous example, replace the static RP with R1 as both the candidate BSR and the candidate RP. The address
+includes the interface, here the loopback:
+
+**R1**
+
+```ros
+/routing/pimsm/static-rp
+remove [find address=10.0.0.1]
+/routing/pimsm/bsr/candidate
+add address=10.0.0.1%lo instance=pimsm-instance-1
+/routing/pimsm/bsr/rp-candidate
+add address=10.0.0.1%lo instance=pimsm-instance-1
+```
+
+**R2 and R3**
+
+```ros
+/routing/pimsm/static-rp
+remove [find address=10.0.0.1]
+```
+
+R1 becomes the elected BSR, and the other routers accept it:
+
+**R1**
+
+```ros
+[admin@MikroTik] > /routing/pimsm/bsr/print
+Flags: D - DYNAMIC
+0  D instance=pimsm-instance-1 scope4=224.0.0.0/4 address=10.0.0.1 priority=64
+     hash-mask-length=30 state=elected
+```
+
+**R3**
+
+```ros
+[admin@MikroTik] > /routing/pimsm/bsr/print
+Flags: D - DYNAMIC
+0  D instance=pimsm-instance-1 scope4=224.0.0.0/4 address=10.0.0.1 priority=64
+     hash-mask-length=30 state=accept-preferred
+```
+
+The RP set on R3 holds the candidate RP for all multicast groups, and the group uses it:
+
+**R3**
+
+```ros
+[admin@MikroTik] > /routing/pimsm/bsr/rp-set/print
+0  instance=pimsm-instance-1 group=224.0.0.0/4 rp.address=10.0.0.1
+   .priority=192 .timeout=2m6s
+[admin@MikroTik] > /routing/pimsm/uib-g/print detail
+0  instance=pimsm-instance-1 group=239.1.1.1 rp=10.0.0.1 rpf=10.0.2.1%ether2
+```
+
+After the counters are reset, the next five packets from the sender reach the client through the RP that the BSR
+distributed:
+
+**Client**
+
+```ros
+[admin@MikroTik] > /ip/firewall/mangle/print stats where chain=prerouting
+Columns: CHAIN, ACTION, BYTES, PACKETS
+# CHAIN       ACTION       BYTES  PACKETS
+0 prerouting  passthrough    280        5
+```
+
+With several candidates:
+
+- Candidate BSR: the one with the highest `priority` becomes the BSR. The default priority is 64.
+- Candidate RP: for the same group range, the one with the lowest `priority` value is used. The default priority is
+  192.
+
+## Technical details
+
+### Designated router
+
+On each network, the PIM routers elect a designated router (DR). The DR registers the senders of its network with the
+RP and joins the groups for the receivers of its network. The router with the highest `priority` in
+`/routing/pimsm/interface-template` wins (default 1). With equal priorities, the router with the highest IP address
+wins. The `R` flag in `/routing/pimsm/neighbor` marks the neighbor that is the DR, and the `R` flag in
+`/routing/pimsm/interface` the interfaces where this router is the DR.
+
+### Neighbors
+
+The `timeout` of a neighbor in `/routing/pimsm/neighbor` shows the time left of the hold time from the neighbor's
+last Hello message. RFC 7761 sets the default hold time of a Hello to 3.5 times the hello period: 1 minute 45 seconds with
+the default hello period of 30 seconds.
+
+### IGMP and MLD queriers
+
+An interface in `/routing/pimsm/igmp-interface-template` sends IGMPv3 queries in an IPv4 instance and MLDv2 queries
+in an IPv6 instance, by default every 2 minutes 5 seconds (`query-interval`), with a maximum response time of
+10 seconds. `/routing/pimsm/interface` shows the querier state of each interface (`gmp.querier`).
+
+### Log
+
+PIM-SM logs under the `pim` topic. The `route,pim,info` messages show when instances, interfaces and groups are
+created.
+
+For all properties, see [`/routing/pimsm`](../../../../cli-reference/routing/pimsm/) in the CLI reference.

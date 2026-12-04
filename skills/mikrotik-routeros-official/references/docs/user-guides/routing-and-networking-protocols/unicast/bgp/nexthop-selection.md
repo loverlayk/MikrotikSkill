@@ -1,35 +1,70 @@
-# Nexthop Selection
+# Nexthop selection
 
-> BGP nexthop selection procedures on input and output.
+> How RouterOS BGP handles the next hop: what it checks on received routes, how it resolves them, and how it chooses the next hop it sends to each peer with nexthop-choice, route reflection and routing filters.
 
-# Nexthop Selection
+# Nexthop selection
 
-RouterOS does not perform strict nexthop checks on BGP input; instead, it relies on [filter rules](../../../../../cli-reference/routing/filter/rule/) created by the user.
+The NEXT_HOP attribute of a BGP route is the address to which the receiving router forwards the traffic. This page
+describes how RouterOS reads the next hop of received routes, and how it chooses the next hop it sends.
 
-Actions performed on input:
+## Received routes
 
-- Read the nexthop from the BGP **NEXT_HOP** attribute.
-- For multi-protocol NLRI, check whether the nexthop has a valid length:
-  - Send an Update error notification and exit if the length is invalid.
-  - Store the nexthop value.
-  - If a link-local nexthop appears in the update message:
-    - Determine the connection interface.
-    - Store the link-local address and interface.
-- Apply nexthop actions from input filter rules.
-- Send the route to the main calc process, where nexthop reachability is determined.
+RouterOS does not reject a received route because its next hop is unreachable. It stores the route, and the routing table
+decides whether the next hop can be used. A route whose next hop cannot be resolved stays in the table with the `U`
+(unreachable) flag and is not used. Checks on the next hop are up to the [routing filters](../../../route-selection-and-filtering/)
+you create.
 
-## BGP Output
+What happens on input:
 
-- If [`nexthop-choice`](../../../../cli-reference/routing/bgp/connection.md#nexthop-choice) is not `force-self` or the route AFI is not IPv4 or IPv6:
-  - If the peer is a route reflector, or [`nexthop-choice`](../../../../cli-reference/routing/bgp/connection.md#nexthop-choice) is `propagate`, or the peer is not eBGP:
-    - Check the nexthop AFI and try to set the outgoing link-local nexthop.
-    - Check the nexthop AFI and try to set the outgoing nexthop.
-  - If the outgoing nexthop is still unset and the BGP peer is not multihop:
-    - Loop through available immediate nexthops and try to set the outgoing nexthop and the LL nexthop.
-  - If the outgoing nexthop equals the remote [`router-id`](../../../../cli-reference/routing/bgp/instance.md#router-id), unset the outgoing nexthop.
-  - If the outgoing nexthop equals the remote peer's address, unset the outgoing nexthop.
-  - If the interface of the peer's address is not equal to the LL nexthop's interface, unset the outgoing LL nexthop.
-  - If the outgoing LL nexthop equals the remote peer's address, unset the outgoing LL nexthop.
-- If the outgoing nexthop is still not set, check the AFI and set the peer's local-address.
-- If the outgoing nexthop is still unset and the route AFI is IPv6 or L2VPN:
-  - If the peer's local address is IPv4, set the outgoing nexthop to the IPv6-mapped peer's local address.
+- The router reads the next hop from the NEXT_HOP attribute.
+- For multiprotocol NLRI (IPv6, VPN and other address families), it checks that the next hop has a valid length:
+  - If the length is invalid, the router sends an UPDATE error NOTIFICATION and stops processing the message.
+  - Otherwise it stores the next hop.
+  - If the update also carries a link-local next hop, the router determines the interface of the connection
+    and stores the link-local address with that interface.
+- The input routing filter can change the next hop (`set gw`, `set gw-ll`).
+- The route goes to the routing table, where the reachability of the next hop is determined.
+
+The next hop is resolved through other routes as described in
+[Nexthop lookup](../../../routing-decision/#nexthop-lookup). Routes from single-hop eBGP peers have target scope 10:
+their next hop must be on a connected network. Routes from iBGP peers, and from eBGP peers with
+[`multihop`](../../../../../cli-reference/routing/bgp/connection/#multihop) set to `yes`, have target scope 30, so
+their next hop can also be resolved through IGP and static routes.
+
+## Advertised routes
+
+The next hop the router sends depends on the session type and on
+[`nexthop-choice`](../../../../../cli-reference/routing/bgp/connection/#nexthop-choice). The usual results:
+
+| Session | Next hop sent |
+| :-- | :-- |
+| eBGP, `nexthop-choice` not set | The router's local address of the session. |
+| eBGP, `nexthop-choice=propagate` | The route's next hop, or the value an output filter set with `set gw`. |
+| iBGP, route originated by the router (`output.network`) | The router's local address of the session. |
+| iBGP route reflector, reflected route | The route's next hop, unchanged. |
+| iBGP or route reflector, `nexthop-choice=force-self` | The router's local address of the session. |
+| IPv6 route on a session between IPv4 addresses | The local IPv4 address as an IPv4-mapped IPv6 address, for example `::ffff:10.0.12.2`. |
+| IPv4 route on an unnumbered session | The router's IPv6 link-local address. |
+
+The router decides in this order:
+
+- If [`nexthop-choice`](../../../../../cli-reference/routing/bgp/connection/#nexthop-choice) is not `force-self`, or
+  the route's address family is not IPv4 or IPv6:
+  - If the peer is a route reflector, or `nexthop-choice` is `propagate`, or the peer is not eBGP:
+    - Check the next hop's address family and try to set the outgoing link-local next hop.
+    - Check the next hop's address family and try to set the outgoing next hop.
+  - If the outgoing next hop is still not set and the peer is not multihop:
+    - Go through the available immediate next hops and try to set the outgoing next hop and the link-local next hop.
+  - If the outgoing next hop equals the peer's [`router-id`](../../../../../cli-reference/routing/bgp/instance/#router-id),
+    unset it.
+  - If the outgoing next hop equals the peer's address, unset it.
+  - If the interface of the peer's address is not the interface of the link-local next hop, unset the outgoing
+    link-local next hop.
+  - If the outgoing link-local next hop equals the peer's address, unset it.
+- If the outgoing next hop is still not set, check the address family and use the local address of the session.
+- If the outgoing next hop is still not set and the route's address family is IPv6 or L2VPN:
+  - If the local address of the session is IPv4, use it as an IPv4-mapped IPv6 address.
+
+A next hop set by an output routing filter (`set gw`) is sent on a session with `nexthop-choice=propagate`. On an
+eBGP session without it, the router sends its local address whatever the filter set. When the filter sets the
+peer's own address, the router sends its local address instead.

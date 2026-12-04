@@ -1,6 +1,6 @@
 # MTP250 series
 
-> Technical specifications, brochures, and more info about products at you need help with configuration or installation, please seek a consultant https://mikrotik.com/consultants
+> Outdoor 250 W AC/DC power supplies for the MikroTik netPower product line, for outdoor switches and access points that need more power. Both models come in a weatherproof IP67 enclosure and can be mounted on a pole...
 
 :::info[This article covers]
 
@@ -11,17 +11,15 @@
 
 ![](./img/api_mtp250-26v94-od.jpg)
 
+Outdoor 250 W AC/DC power supplies for the MikroTik netPower product line, for outdoor switches and access points that need more power. Both models come in a weatherproof IP67 enclosure and can be mounted on a pole or a wall.
+
 ## Safety Warnings
 
 - Before you work on any MikroTik equipment, be aware of the hazards involved with electrical circuitry, and be familiar with standard practices for preventing accidents. The installer should be familiar with network structures, terms, and concepts.
 - This equipment is to be installed by trained and qualified personnel, as per these installation instructions. The installer is responsible for making sure, that the Installation of the equipment is compliant with local and national electrical codes. Do not attempt to disassemble, repair, or modify the device.
 - We cannot guarantee that no accidents or damage will occur due to the improper use of the device. Please use this product with care and operate at your own risk!
 - In the case of device failure, please disconnect it from power. The fastest way to do so is by unplugging the power adapter from the power outlet.
-- Contact time to touch PSU will be (> 1 s and &lt; 10 s).
-
-## Information
-
-Technical specifications, brochures, and more info about products at  you need help with configuration or installation, please seek a consultant https://mikrotik.com/consultants
+- Contact time to touch PSU will be (> 1 s and < 10 s).
 
 ## Powering
 
@@ -29,55 +27,71 @@ Technical specifications, brochures, and more info about products at  you need h
 
 The device accepts power from an AC source:
 
-Input: 100-240V ~ 50/60Hz.
+- AC input: 100-240 V ~ 50/60 Hz.
 
 ![](../img/worddavc0a3a7d93c42ec3b55493d0925138cb3.badge.webp)
 
- Output:
+Output:
 
-| | MTP250-26V94-OD | MTP250-53V47-OD |
+| Parameter | MTP250-26V94-OD | MTP250-53V47-OD |
 | --- | --- | --- |
-| DC output voltage (V) | 26 | 53 |
-| DC output current (A) | 9.4 | 4.7 |
-| DC output power (W) | 244 | 249 |
+| DC output voltage | 26 V | 53 V |
+| DC output current | 9.4 A | 4.7 A |
+| DC output power | 244 W | 249 W |
+
+Choose the model that matches the DC input voltage range of the device you power. For example, home access points designed for 12-30 V use the MTP250-26V94-OD, and a network of PTZ security cameras that needs a higher voltage can use the MTP250-53V47-OD.
 
 ## Installation
 
-For installation Use a CU wire of at least 1.2 square millimeters for the DC output.
-On the input side, 100-240V ~ 50/60Hz connect MTP250 series PSU to RCD.
+- Use a copper wire of at least 1.2 mm² for the DC output;
+- On the input side, connect the MTP250 series PSU to an RCD (residual current device).
 
 ![](./img/image2021-7-29_9-32-32.webp)
 
 ## Mounting
 
-- Use provided steel clamp and guide through holes then secure the device to the mast.
+- Use the provided steel clamp, guide it through the holes, and secure the device to the mast;
+
 ![](./img/image2021-7-29_9-22-3.webp)
-- Or use provided screws and secure device to the wall, use dowels depending on the wall material.
+
+- Or use the provided screws to secure the device to the wall, with dowels depending on the wall material.
 
 ## Accessories
 
 The package includes:
 
-CLAMP1-2_Hose Clamp SUS304 (Philips type; 9mm; clamping diameter range 25-70mm) with EPE bag.
-SET1_ K-77 Fastening set.
+- CLAMP1-2 hose clamp SUS304 (Philips type, 9 mm, clamping diameter range 25-70 mm) in an EPE bag;
+- SET1 K-77 fastening set.
 
-## Operation Environment
+## Specifications
 
-Operating temperature: -40°C to 70°C
+| Parameter | MTP250-26V94-OD | MTP250-53V47-OD |
+| --- | --- | --- |
+| **Product code** | MTP250-26V94-OD | MTP250-53V47-OD |
+| **AC input** | 100-240 V ~ 50/60 Hz | 100-240 V ~ 50/60 Hz |
+| **DC output voltage** | 26 V | 53 V |
+| **DC output current** | 9.4 A | 4.7 A |
+| **DC output power** | 244 W | 249 W |
+| **Operating temperature** | -40 °C to +70 °C | -40 °C to +70 °C |
+| **Certification** | CE, EAC, ROHS | CE, EAC, ROHS |
+| **IP rating** | IP67 | IP67 |
 
-Ingress Protection - IP 67
+For more information about this product, specification and pictures please visit our web page: https://mikrotik.com/product/mtp250_53v47_od
+
+## Symbols on the Product
 
 ![](../img/worddavd82d5bff5c5aa2927b350eddbba6b1df.badge.webp)
 
 WARNING. Warning statements identify conditions or practices that could result in injury or loss of life.
 
-## Symbols on the Product
-
 The following symbols may appear on the product:
 
-- HIGH VOLTAGE: This symbol indicates high voltage. It calls your attention to items or operations that could be dangerous to you and other people operation this equipment. Read the message and follow the instructions carefully.
+- HIGH VOLTAGE: this symbol indicates high voltage. It calls your attention to items or operations that could be dangerous to you and other people operating this equipment. Read the message and follow the instructions carefully.
+
 ![](../img/image2021-2-16_10-48-59.badge.webp)
+
 - Do not dispose of electronic equipment as unsorted municipal waste. Please use a separate collection facility or contact the supplier from which this instrument was purchased.
+
 ![](../img/worddav52c4293afc9b44bc001266abd48299fe.badge.webp)
 
 ## Federal Communication Commission Interference Statement
@@ -89,6 +103,7 @@ This equipment has been tested and found to comply with the limits for a Class A
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications. Operation of this equipment in a residential area is likely to cause harmful interference in which case the user will be required to correct the interference at his own expense.
 
 **FCC Caution:** Any changes or modifications not expressly approved by the party responsible for compliance could void the user's authority to operate this equipment.
+
 This device complies with Part 15 of the FCC Rules. Operation is subject to the following two conditions: (1) This device may not cause harmful interference, and (2) this device must accept any interference received, including interference that may cause undesired operation. This device and its antenna must not be co-located or operation in conjunction with any other antenna or transmitter.
 
 ## Innovation, Science and Economic Development Canada
@@ -135,6 +150,7 @@ La operacion de este equipo esta sujeta a las siguientes dos condiciones:
 
 - Es posible que este equipo o dispositivo no cause interferencia perjudicial y.
 - Este equipo debe aceptar cualquier interferencia, incluyendo la que pueda causar su operacion no deseada.
+
 Fabricante: MikroTikls SIA, Unijas iela 2, Riga, LV-1039, Latvia.
 
 País De Origen: Letonia; Lituania; China (Republica Popular); Estados Unidos De America; Mexico.
@@ -148,5 +164,3 @@ Por favor contacte a su distribuidor local para preguntas regionales específica
 Manufacturer: MikroTikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
 
 The full text of the EU declaration of conformity is available at the following internet address: https://mikrotik.com/products
-
- 86929

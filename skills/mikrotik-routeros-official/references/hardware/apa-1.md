@@ -1,11 +1,12 @@
 # APA-1
 
-> APA-1 is an Automotive Power Adapter with overvoltage protection and other safety. See the APA-1 product page for full specifications and brochures. features to protect your LtAP and other devices from aggressive...
+> APA-1 is an automotive power adapter with overvoltage protection and other safety features to protect your LtAP and other devices from aggressive vehicle environments. See the APA-1 product page for full...
 
 ![](./img/api_apa-1.jpg)
 
-APA-1 is an Automotive Power Adapter with overvoltage protection and other safety. See the [APA-1 product page](https://mikrotik.com/product/apa_1) for full specifications and brochures.
-features to protect your LtAP and other devices from aggressive vehicle environments.
+## [APA-1](https://mikrotik.com/product/apa_1)
+
+APA-1 is an automotive power adapter with overvoltage protection and other safety features to protect your LtAP and other devices from aggressive vehicle environments. See the [APA-1 product page](https://mikrotik.com/product/apa_1) for full specifications and brochures.
 
 ## Safety Warnings
 
@@ -14,48 +15,62 @@ features to protect your LtAP and other devices from aggressive vehicle environm
 - We cannot guarantee that no accidents or damage will occur due to the improper use of the device. Please use this product with care and operate at your own risk!
 - In the case of device failure, please disconnect it from power.
 
-## Information
-
-Technical specifications, brochures, and more info about products at  you need help with configuration or installation, please seek a consultant https://mikrotik.com/consultants
-
-250
-
 ## Powering
 
-- Number of DC inputs 1 (3-pin terminal);
-- Min voltage 12 V;
-- Max voltage 48 V;
-- Max power consumption with attachment 100 W.
+The device accepts power from a 3-pin terminal DC input:
+
+- Minimum input voltage 12 V;
+- Maximum input voltage 48 V;
+- Maximum power consumption with attachment 100 W.
 
 ## Installation
 
 Input and output connection scheme:
 
-- GND - Negative terminal DC.
-- IN - Positive terminal DC.
-- EN - Enable voltage down converter:High (9-60VDC) = on, Low(0-1.2VDC) = off,Can be used with vehicle ignition to enable a voltage converter, by default jumper enables a **voltage-down** converter.
+- GND — negative DC terminal;
+- IN — positive DC terminal;
+- EN — enable the voltage-down converter. High level (9-60 V DC) switches it on, low level (0-1.2 V DC) switches it off. You can connect it to the vehicle ignition to enable the converter. By default, the jumper enables the voltage-down converter.
 
 ![](./img/image-2024-3-1_11-35-3.webp)
 
-- PASS - pass-through mode - input voltage after protection circuit, EN input does not affect PASS output. OUT and PASS outputs can be used simultaneously, but the 3A input fuse limits the current, so the output power budget depends on the input voltage level.
+- PASS — pass-through mode, the input voltage after the protection circuit. The EN input does not affect the PASS output. You can use the OUT and PASS outputs at the same time, but the 3 A input fuse limits the current, so the output power budget depends on the input voltage level.
+
 Voltage selection jumper scheme:
 
 ![](./img/image-2024-3-1_11-43-25.webp)
 
-*Place jumpers according to picture for appropriate voltage.
+Place the jumpers according to the picture for the required voltage.
 
 ## Mounting
 
-- Use provided steel bracket and attach to the wall with screw, secure the device in bracket.
+- Use the provided steel bracket to attach the device to the wall, then secure the device in the bracket;
+- Dimensions 86 × 16 × 31 mm;
+- Operating temperature -40 °C to +85 °C.
+
 ![](./img/image-2024-3-1_11-17-53.webp)
-- Dimensions 86 x 16 x 31 mm.
-- Operating temperature -40°C to +85°C.
 
 ## Accessories
 
 The package includes:
 
 - Fastening set.
+
+## Specifications
+
+| Parameter | Value |
+| --- | --- |
+| **Product code** | APA-1 |
+| **Number of DC inputs** | 1 (3-pin terminal) |
+| **Minimum input voltage** | 12 V |
+| **Maximum input voltage** | 48 V |
+| **Max power consumption** | 100 W, with attachment |
+| **Cooling type** | Passive |
+| **Dimensions** | 86 × 16 × 31 mm |
+| **Operating temperature** | -40 °C to +85 °C |
+| **Certification** | CE, E-MARK, EAC, ROHS |
+| **IP rating** | IP20 |
+
+For more information about this product, specification and pictures please visit our web page: https://mikrotik.com/product/apa_1
 
 ## Symbols on the Product
 
@@ -66,6 +81,7 @@ The following symbols may appear on the product:
 - Surface may get hot.
 - CE marking.
 - Do not dispose of electronic equipment as unsorted municipal waste. Please use a separate collection facility or contact the supplier from which this instrument was purchased.
+
 ![](../img/worddav52c4293afc9b44bc001266abd48299fe.badge.webp)
 
 ## Federal Communication Commission Interference Statement
@@ -77,6 +93,7 @@ This equipment has been tested and found to comply with the limits for a Class A
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications. Operation of this equipment in a residential area is likely to cause harmful interference in which case the user will be required to correct the interference at his own expense.
 
 **FCC Caution:** Any changes or modifications not expressly approved by the party responsible for compliance could void the user's authority to operate this equipment.
+
 This device complies with Part 15 of the FCC Rules. Operation is subject to the following two conditions: (1) This device may not cause harmful interference, and (2) this device must accept any interference received, including interference that may cause undesired operation. This device and its antenna must not be co-located or operation in conjunction with any other antenna or transmitter.
 
 ## Innovation, Science and Economic Development Canada
@@ -115,6 +132,7 @@ La operacion de este equipo esta sujeta a las siguientes dos condiciones:
 
 - Es posible que este equipo o dispositivo no cause interferencia perjudicial y.
 - Este equipo debe aceptar cualquier interferencia, incluyendo la que pueda causar su operacion no deseada.
+
 Fabricante: MikroTikls SIA, Unijas iela 2, Riga, LV-1039, Latvia.
 
 País De Origen: Letonia; Lituania; China (Republica Popular); Estados Unidos De America; Mexico.

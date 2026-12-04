@@ -709,8 +709,8 @@ For example: hAP be³ Media. See [Switch Chip Features](./switch-chip-features.m
 | DHCP Snooping | ✓ |
 | ARP Inspection | ✗ |
 | IP Source Guard | ✗ |
-| DHCPv6 Snooping | ✓ |
-| RA Guard | ✓ |
+| DHCPv6 Snooping | ✗ |
+| RA Guard | ✗ |
 | Bonding¹ | ✓ |
 | MLAG | ✗ |
 | Horizon | ✗ |

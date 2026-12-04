@@ -1,31 +1,109 @@
 # Group Management Protocol
 
-> Group Management Protocol enables interfaces to receive multicast streams without dedicated clients, supporting IGMP and MLD protocols. It allows testing multicast routing by sending membership reports and responding...
+> Make a RouterOS interface a multicast receiver with /routing/gmp: the router joins IPv4 groups with IGMP and IPv6 groups with MLD, so you can test multicast routing and IGMP or MLD snooping without a separate client.
 
 # Group Management Protocol
 
-The Group Management Protocol allows any of the interfaces to become a receiver for the multicast stream. It allows testing the multicast routing and switching setups without using dedicated IGMP or MLD clients. The option has been available since RouterOS v7.4 and it supports IGMP v1, v2, v3 and MLD v1, v2 protocols.
+The Group Management Protocol (GMP) menu, `/routing/gmp`, makes a RouterOS interface a multicast receiver. For each
+configured group, the router sends membership reports out of the interface the way a host does: IGMP reports for
+IPv4 groups and Multicast Listener Discovery (MLD) reports for IPv6 groups. It answers the queries of the multicast
+router on the network and leaves the group when you disable or remove the entry.
 
-Interfaces are using IGMP v3 and MLD v2 by default. In case IGMP v1, v2 or MLD v1 queries are received, the interfaces will fall back to the appropriate version. Once the Group Management Protocol is created on the interface, it will send an unsolicited membership report (join) packet and respond to query messages. If the configuration is removed or disabled, the interface will send a leave message.
+Use it to test multicast routing ([PIM-SM](../pim-sm/) or the [IGMP proxy](../igmp-proxy/)) and
+[IGMP/MLD snooping](../../../../bridging-and-switching/user-guides/bridge-igmp-mld-snooping/) without a dedicated IGMP or
+MLD client. GMP supports IGMP versions 1, 2 and 3, and MLD versions 1 and 2.
 
-## Examples
+## Join a multicast group
 
----
+This example makes `ether2` of a RouterOS device a receiver for the group 239.1.1.1 on the network
+192.168.10.0/24. A multicast router on the same network (192.168.10.1) runs PIM-SM with an IGMP querier.
 
-This example shows how to configure a simple multicast listener on the interface.
-
-First, add an IP address on the interface:
+Add an IP address on the interface and the group:
 
 ```ros
 /ip/address
-add address=192.168.10.10/24 interface=ether1 network=192.168.10.0
+add address=192.168.10.10/24 interface=ether2
+/routing/gmp
+add groups=239.1.1.1 interfaces=ether2
 ```
 
-Then configure Group Management Protocol on the same interface:
+The device sends an IGMP membership report as soon as the entry is created. On the multicast router, the group
+appears in the PIM-SM group list:
+
+```ros
+[admin@MikroTik] > /routing/pimsm/uib-g/print
+Columns: INSTANCE, GROUP
+# INSTANCE          GROUP
+0 pimsm-instance-1  239.1.1.1
+```
+
+Check the other multicast routers and switches on the path for the group in the same way. To see whether multicast data arrives on the interface, use the interface
+statistics, [Torch](../../../../diagnostics-monitoring-and-troubleshooting/torch/) or the
+[Packet Sniffer](../../../../diagnostics-monitoring-and-troubleshooting/packet-sniffer/).
+
+## Join a group from specific sources
+
+With IGMPv3 and MLDv2, a receiver can ask for a group from selected sources only. Set the source addresses in
+`sources`. This receiver asks for the source-specific multicast (SSM) channel 192.0.2.10, 232.1.1.1:
 
 ```ros
 /routing/gmp
-add groups=229.1.1.1 interfaces=ether1
+add groups=232.1.1.1 sources=192.0.2.10 interfaces=ether2
 ```
 
-It is now possible to check your multicast network to see if routers or switches have created the appropriate multicast forwarding entries and whether multicast data is being received on the interface (see the interface stats, or use a [Packet Sniffer](../../../diagnostics-monitoring-and-troubleshooting/packet-sniffer.md) and [Torch](../../../diagnostics-monitoring-and-troubleshooting/torch.md)).
+The multicast router creates a source-specific (S,G) entry for the channel:
+
+```ros
+[admin@MikroTik] > /routing/pimsm/uib-sg/print
+Columns: INSTANCE, GROUP, SOURCE
+# INSTANCE          GROUP      SOURCE
+0 pimsm-instance-1  232.1.1.1  192.0.2.10
+```
+
+With `exclude`, the receiver asks for the group from all sources except the ones in `sources`. Without `sources`,
+the receiver asks for the group from all sources.
+
+## Join an IPv6 group
+
+Add an IPv6 group address to `groups`, and the device joins it with MLD. The interface needs only its IPv6
+link-local address:
+
+```ros
+/routing/gmp
+add groups=ff0e::1:1 interfaces=ether2
+```
+
+The multicast router (here a PIM-SM instance with `afi=ipv6` and an MLD querier on the network) lists the group:
+
+```ros
+[admin@MikroTik] > /routing/pimsm/uib-g/print
+Columns: INSTANCE, GROUP
+# INSTANCE          GROUP
+0 pimsm-instance-2  ff0e::1:1
+1 pimsm-instance-1  232.1.1.1
+2 pimsm-instance-1  239.1.1.1
+```
+
+The `interfaces` property also accepts interface lists, and `groups` accepts several group addresses. List the
+receivers:
+
+```ros
+[admin@MikroTik] > /routing/gmp/print
+0  interfaces=ether2 groups=239.1.1.1
+
+1  interfaces=ether2 groups=232.1.1.1 sources=192.0.2.10
+
+2  interfaces=ether2 groups=ff0e::1:1
+```
+
+## How GMP behaves
+
+- Versions: an interface sends IGMPv3 reports for IPv4 groups and MLDv2 reports for IPv6 groups. When it receives an
+  IGMPv1, IGMPv2 or MLDv1 query, it falls back to that version and answers in it. For example, behind a RouterOS
+  [IGMP proxy](../igmp-proxy/), which sends IGMPv2 queries, the interface answers with IGMPv2 reports.
+- Join: when you create or enable an entry, the interface sends two unsolicited membership reports for its groups.
+- Queries: the interface answers the general queries of the multicast router with a report for each group.
+- Leave: when you disable or remove an entry, the interface leaves its groups. For an entry without `sources`, the
+  IGMPv3 leave is a report that changes the group to include mode with no sources.
+
+For all properties, see [`/routing/gmp`](../../../../cli-reference/routing/gmp/) in the CLI reference.

@@ -81,7 +81,7 @@ Specifies whether ports actively or passively participates in the LACP.
 , [byte8] :string
 , [byte9] :string
  }
- }"></ArgTableRow>
+ }">Ethernet segment identifier (ESI) for EVPN multihoming: 10 bytes in hexadecimal, separated by colons, for example `00:00:00:00:00:00:03:33:33:33`. Give the bonds that connect one host to several leaves the same value. The leaf then advertises Ethernet segment and auto-discovery routes for it (see [`/routing/bgp/evpn/esi`](../../routing/bgp/evpn/esi) and the [EVPN](../../../user-guides/routing-and-networking-protocols/unicast/evpn) page). Only in `802.3ad` mode.</ArgTableRow>
 </ArgTable>
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">

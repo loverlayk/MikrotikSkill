@@ -127,47 +127,47 @@ This registration associates the CHR System ID with your MikroTik.com account an
 1. Open WinBox and connect to your CHR instance.
 2. Navigate to `System->License` and press **Renew License**.
 
-![Free to Trial upgrade](./img/chr_free_to_trial_01.png)
-![Free to Trial upgrade](./img/chr_free_to_trial_02.png)
+   ![Free to Trial upgrade](./img/chr_free_to_trial_01.png)
+   ![Free to Trial upgrade](./img/chr_free_to_trial_02.png)
 
-1. Enter your MikroTik.com account credentials and select the desired license level.
+3. Enter your MikroTik.com account credentials and select the desired license level.
 
-![Free to Trial upgrade](./img/chr_free_to_trial_03.png)
+   ![Free to Trial upgrade](./img/chr_free_to_trial_03.png)
 
-1. Confirm the upgrade.
+4. Confirm the upgrade.
 
-![Free to Trial upgrade](./img/chr_free_to_trial_04_1.png)
+   ![Free to Trial upgrade](./img/chr_free_to_trial_04_1.png)
 
 #### Using the Command-Line Interface (CLI)
 
 1. Check your current license status:
 
-```
-[admin@MikroTik] > /system/license/print
-  system-id: HDlXorQ3f7L
-      level: free
-```
+   ```
+   [admin@MikroTik] > /system/license/print
+     system-id: HDlXorQ3f7L
+         level: free
+   ```
 
-1. Run the [`renew`](../../../../cli-reference/system/license/renew/) command with your account credentials and desired level:
+2. Run the [`renew`](../../../../cli-reference/system/license/renew/) command with your account credentials and desired level:
 
-```
-[admin@MikroTik] > /system/license/renew
-account: mymikrotikcomaccount
-password: *********************
-level: p1
-  status: done
-```
+   ```
+   [admin@MikroTik] > /system/license/renew
+   account: mymikrotikcomaccount
+   password: *********************
+   level: p1
+     status: done
+   ```
 
-1. Verify the upgrade was successful:
+3. Verify the upgrade was successful:
 
-```
-[admin@MikroTik] > /system/license/print
-         system-id: HDlXorQ3f7L        
-             level: p1                 
-  limited-upgrades: no                 
-   next-renewal-at: 2026-06-11 10:55:29
-       deadline-at: 2026-07-11 10:55:29
-```
+   ```
+   [admin@MikroTik] > /system/license/print
+            system-id: HDlXorQ3f7L        
+                level: p1                 
+     limited-upgrades: no                 
+      next-renewal-at: 2026-06-11 10:55:29
+          deadline-at: 2026-07-11 10:55:29
+   ```
 
 The output confirms that your license has been upgraded to P1, with the next renewal date and a Trial deadline displayed.
 
@@ -196,29 +196,26 @@ To upgrade from a Trial license to a Paid license:
 1. Go to the [MikroTik account server](https://www.mikrotik.com/client).
 2. In the **CHR LICENCES** section, select **All CHR keys**.
 
-![All CHR Keys](./img/payment01.png)
+   ![All CHR Keys](./img/payment01.png)
 
-1. A list of your CHR instances and their corresponding license levels are displayed.
+3. A list of your CHR instances and their corresponding license levels are displayed.
 
-![Trial to Paid upgrade](./img/license_trial_to_paid_02.png)
+   ![Trial to Paid upgrade](./img/license_trial_to_paid_02.png)
 
-1. Select **Upgrade** next to the instance you want to upgrade.
+4. Select **Upgrade** next to the instance you want to upgrade.
+5. Select the desired license level (this can differ from your current trial license level).
 
-2. Select the desired license level (this can differ from your current trial license level).
+   ![Trial to Paid upgrade](./img/payment02.png)
 
-![Trial to Paid upgrade](./img/payment02.png)
-
-1. Select **Upgrade** to confirm.
+6. Select **Upgrade** to confirm.
 
 ### Using Prepaid Keys
 
-If you have **Prepaid keys** available, you can use them to pay for CHR licenses:
-
-1. Select **Pay using Prepaid key**.
+If you have **Prepaid keys** available, you can use them to pay for CHR licenses. Select **Pay using Prepaid key**:
 
 ![Trial to Paid upgrade](./img/payment03.png)
 
-1. If you don't have prepaid keys or prefer not to use them, select **Proceed to checkout**.
+If you don't have prepaid keys or prefer not to use them, select **Proceed to checkout**.
 
 ### Payment Methods
 
@@ -263,29 +260,28 @@ Multiple Prepaid keys cannot be combined to upgrade to a higher license level. A
 2. Select the CHR instance you want to upgrade.
 3. Select **Upgrade**.
 
-    ![License Upgrade Level](./img/license_upgade_level_01.png)
+   ![License Upgrade Level](./img/license_upgade_level_01.png)
 
 4. Choose the desired license level (P10 or P-Unlimited) and select **Upgrade**.
 
-    ![License Upgrade Level Select target](./img/license_upgrade02.png)
+   ![License Upgrade Level Select target](./img/license_upgrade02.png)
 
 5. Select a payment option:
+   - **Pay using Prepaid key** — if you have prepaid keys(s) available
 
-- **Pay using Prepaid key** — if you have prepaid keys(s) available
+     ![License Upgrade Level](./img/license_upgade_level_03.png)
 
-    ![License Upgrade Level](./img/license_upgade_level_03.png)
+   - **Proceed to checkout** — if you prefer to pay another way
 
-- **Proceed to checkout** — if you prefer to pay another way
+     ![License Upgrade Level](./img/license_upgade_level_04.png)
 
-    ![License Upgrade Level](./img/license_upgade_level_04.png)
+6. Choose your payment method:
+   - Credit card (CC).
+   - PayPal.
 
-1. Choose your payment method:
+   ![License Upgrade Level](./img/license_upgade_level_05.png)
 
-- Credit card (CC).
-- PayPal.
-    ![License Upgrade Level](./img/license_upgade_level_05.png)
-
-1. Complete the payment process.
+7. Complete the payment process.
 
 Your CHR license is upgraded to the selected level, and your previous license remains available on your account for future use.
 
@@ -328,31 +324,30 @@ Follow these steps to transfer your license:
 
 1. **Register the new instance**
 
-  Register the new CHR instance under the same MikroTik account where your old CHR is registered. Use the [`renew`](../../../../cli-reference/system/license/renew/) CLI command:
+   Register the new CHR instance under the same MikroTik account where your old CHR is registered. Use the [`renew`](../../../../cli-reference/system/license/renew/) CLI command:
 
    ```
    /system/license/renew
    ```
 
-1. **Verify both instances appear in your account**
+2. **Verify both instances appear in your account**
 
    Confirm that both the old and new CHR machines are visible in the **All CHR keys** section of your MikroTik account.
 
-2. **Initiate the transfer**
+3. **Initiate the transfer**
+   - Go to your account's **All CHR keys** section.
 
-- Go to your account's **All CHR keys** section.
+     ![Transfer button location](./img/chr_transfer01.png)
 
-    ![Transfer button location](./img/chr_transfer01.png)
+   - Select the **Transfer** button for the System ID you want to transfer.
 
-  - Select the **Transfer** button for the System ID you want to transfer.
-
-1. **Select the target instance**
+4. **Select the target instance**
 
    Choose the System ID you are transferring the license to from the list.
 
    ![Select target instance](./img/chr_transfer02.png)
 
-2. **Confirm the transfer**
+5. **Confirm the transfer**
 
    Select **Transfer subscription** to complete the process.
 

@@ -1,6 +1,6 @@
 # neighbor
 
-> List of discovered and statically configured LDP neighbors.
+> List of discovered and statically configured LDP neighbors. Dynamic neighbors cannot be removed: to restart their sessions, disable and enable the LDP instance.
 
 -----------
 
@@ -8,7 +8,7 @@
 **Conditions:** !smips
 **Type:** Directory
 
-List of discovered and statically configured LDP neighbors.
+List of discovered and statically configured LDP neighbors. Dynamic neighbors cannot be removed: to restart their sessions, disable and enable the LDP instance.
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="X" typ="disabled">disabled</ArgTableRow>
@@ -20,7 +20,7 @@ List of discovered and statically configured LDP neighbors.
 <ArgTableRow arg="T" typ="throttled">Indicates whether session is in throttled state. Session is throttled after initialization failure, max throttle time 120s.</ArgTableRow>
 <ArgTableRow arg="t" typ="sending-targeted-hello">Whether targeted hellos are being sent to the neighbor.</ArgTableRow>
 <ArgTableRow arg="v" typ="vpls">Whether neighbor is used by LDP signaled VPLS tunnel.</ArgTableRow>
-<ArgTableRow arg="p" typ="passive">Indicates whether the peer is in a passive role.</ArgTableRow>
+<ArgTableRow arg="p" typ="passive">This router has the passive role toward the neighbor: the neighbor has the higher transport address and opens the TCP connection.</ArgTableRow>
 <ArgTableRow arg="d" typ="on-demand">Downstream On Demand label distribution.</ArgTableRow>
 </ArgTable>
 

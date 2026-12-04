@@ -221,7 +221,7 @@ All statistics columns (seq, id, tx/rx counters and rates, out-of-order, bad-che
 
 A stream defines the generated traffic: the packet template used (`tx-template`, mandatory) and the port it is transmitted through (`port`, usually taken from the template), the transmission rate (`pps` and/or `mbps`), the L2 packet size (`packet-size`, can be a range for random sizes), how many packets to transmit (`packet-count`) and the CPU core (or core range) the stream is pinned to (`cpu-core`, for multi-core tests). Its read-only `default-port` shows the port the stream transmits on, derived from the template. All properties are described in the [stream CLI reference](../../cli-reference/tool/traffic-generator/stream/).
 
-Each stream has a unique `id` (the old property name `num` is no longer used) that identifies its packets in the statistics and in the **start** and **quick** commands.
+Each stream has a unique `id` (the old property name `num` is no longer used) that identifies its packets in the statistics and in the **start** and **quick** commands. When you leave `id` out, RouterOS assigns the lowest free one, so you can create several streams without setting it.
 
 The stream's `packet-size` must fit the L2MTU of the port interface, including the Ethernet header. A stream that asks for a larger L2 frame fails to start with a `packet size bigger than l2mtu` error that names the packet size and the interface, for example `packet size bigger than l2mtu (1700 > 1606) on ether2`.
 
@@ -345,7 +345,7 @@ add disabled=no mbps=500 name=str3 id=4 packet-size=1450 port=port1 pps=0 \
     tx-template=routing-2
 ```
 
-Notice that each stream has a unique **id** value. This value identifies the stream packets; without it, the traffic generator will not work.
+The `id` example values keep each stream identifiable in the statistics. The values must not repeat within one started set of streams.
 
 Now the test is ready to run. In this case, **quick** mode is used:
 

@@ -1,9 +1,18 @@
 # Multicast Routing Protocols
 
-> This section provides configuration guidance for RouterOS multicast routing protocols including IGMP Proxy, PIM-SM, and group management features to manage multicast traffic flows.
+> Multicast in RouterOS: route multicast with PIM-SM, forward it from one upstream interface with the IGMP proxy, and join groups for tests with the Group Management Protocol.
 
 # Multicast Routing Protocols
 
-This section covers RouterOS multicast routing protocols and related group-management features. Use it to configure IGMP Proxy, PIM-SM, and multicast group behavior.
+RouterOS forwards IP multicast between networks in two ways, and it can act as a multicast receiver for tests:
+
+| Task | Page | Menu |
+| :-- | :-- | :-- |
+| Route multicast between networks and routers, IPv4 and IPv6 | [PIM-SM](pim-sm) | `/routing/pimsm` |
+| Forward IPv4 multicast from one upstream interface (for example IPTV from the WAN) to the LAN | [IGMP Proxy](igmp-proxy) | `/routing/igmp-proxy` |
+| Make an interface join multicast groups (IGMP and MLD), to test routing or snooping | [Group Management Protocol](group-management-protocol) | `/routing/gmp` |
+
+Inside one Layer 2 network, multicast needs no routing. To limit it to the bridge ports with receivers, see
+[IGMP/MLD snooping](../../../bridging-and-switching/user-guides/bridge-igmp-mld-snooping).
 
 <DocCardList />
