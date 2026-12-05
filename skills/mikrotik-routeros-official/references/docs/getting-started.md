@@ -1,23 +1,22 @@
 # Getting Started
 
-> Getting Started provides essential instructions for initial RouterOS setup including connection methods, admin interface access, and basic security tasks to bring a MikroTik router into service.
+> Getting Started: connect to a new MikroTik router, set up internet access, the local network and Wi-Fi, secure the router, install and upgrade RouterOS, manage the configuration and licences, and learn the networking...
 
 # Getting Started
 
-Getting Started covers initial RouterOS setup, configuration management, installation, licensing, upgrades, backups, and first-time security tasks. Use this section to bring a router into service and maintain the base system.
+These pages bring a new router into service and keep the base system maintained. If you have a new MikroTik router, start with [First Time Configuration](first-time-configuration/): it shows how to connect to the router and log in, then how to set up internet access.
 
-## Quickstart: connect to your router
-
-If you just unboxed a MikroTik device and want to reach its admin interface:
-
-1. Connect an Ethernet cable from your computer to any port **except** `ether1` on the router.
-2. Plug in the power. Wait about a minute for the device to finish booting.
-3. Reach the admin interface using any of:
-   - A browser at **`http://192.168.88.1`** (WebFig)
-   - **[WinBox](https://mikrotik.com/download)** — a desktop GUI for Windows, macOS, and Linux
-   - The **MikroTik mobile app** (iOS / Android)
-4. Log in as user **`admin`** with the device-specific password printed on the **sticker on the router** (also on the box it came in).
-
-You're in. When you're ready to actually configure internet access, Wi-Fi, firewall rules, and so on, follow the full [First Time Configuration](./first-time-configuration.md) guide.
+| Task | Page | Menu |
+| :-- | :-- | :-- |
+| Connect to a new router, set up internet access, NAT and Wi-Fi | [First Time Configuration](first-time-configuration/) | `/ip/dhcp-client`, `/ip/firewall/nat` |
+| Set up the local network on a router with no default configuration | [Manual Network Setup](manual-network-setup/) | `/interface/bridge`, `/ip/dhcp-server` |
+| Protect the router against unwanted access | [Securing your router](securing-your-router/) | `/user`, `/ip/service` |
+| Learn the basics: layers, Ethernet, IPv4, ARP, TCP and IPv6 | [Networking Fundamentals](networking-fundamentals/) | `/ip/address`, `/ip/arp`, `/ipv6/address` |
+| Install RouterOS, add packages and upgrade | [Installation and Upgrade](installation-and-upgrade/) | `/system/package` |
+| Back up, export, import and reset the configuration | [Configuration Management](configuration-management/) | `/system/backup`, `/export` |
+| Find out how RouterOS is licensed on MikroTik hardware, CHR and x86 | [RouterOS Licensing](routeros-licensing/) | `/system/license` |
+| Check which features each architecture supports | [Software Specifications](software-specifications/) | |
+| Upgrade a router from RouterOS v6 to v7 | [Upgrading to v7](upgrading-to-v7/) | `/system/package/update` |
+| Create a diagnostic file for MikroTik support | [Supout.rif](supout-rif/) | `/system/sup-output` |
 
 <DocCardList />

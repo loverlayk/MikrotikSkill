@@ -1,6 +1,6 @@
 # CCR1036-8G-2S+-series
 
-> The device has dual removable (hot-swap compatible) power supply units AC ⏦ 110-240V with standard IEC compatible sockets. Maximum power consumption of 73 W.
+> The CCR1036-8G-2S+ is an industrial-grade router with a 36-core CPU, in a 1U rackmount case with eight Gigabit Ethernet ports, two SFP+ cages for 10G, a serial console port and dual redundant power supplies. It...
 
 ![](./img/api_ccr1036-8g-2s_.webp) ![](./img/image2020-3-2_15-25-24.webp)
 
@@ -10,6 +10,8 @@
 - **[CCR1036-8G-2S+EM](https://mikrotik.com/product/CCR1036-8G-2SplusEM)**
 
 :::
+
+The CCR1036-8G-2S+ is an industrial-grade router with a 36-core CPU, in a 1U rackmount case with eight Gigabit Ethernet ports, two SFP+ cages for 10G, a serial console port and dual redundant power supplies. It supports both SFP (1.25G) and SFP+ (10G) modules.
 
 ## Safety Warnings
 
@@ -60,11 +62,35 @@ The device is designed to use indoors and it can be mounted in a rackmount enclo
 - Place the device in rackmount enclosure and align with the holes so that the device fits conveniently;
 - Tighten screws to secure it in place.
 
- The device has no protection from water contamination, please ensure the placement of the device in a dry and ventilated environment. We recommend Cat6 cables for our devices.
+ The device has no protection from water contamination. Install it in a dry and ventilated environment. Use Cat6 cables.
 
 ## LEDs
 
 The device has four LED lights. PWR1/2 indicates which power supply is being used. FAULT indicates a problem with the cooling fans. USER can be configured in software.
+
+## Specifications
+
+| Parameter | Value |
+| --- | --- |
+| **Product code** | CCR1036-8G-2S+ / CCR1036-8G-2S+EM |
+| **Architecture** | TILE |
+| **CPU** | TLR4-03680, 36 cores, 1.2 GHz |
+| **Operating system** | RouterOS, license 6 |
+| **RAM** | 4 GB (CCR1036-8G-2S+), 8 GB (CCR1036-8G-2S+EM) |
+| **Storage** | 1 GB, NAND |
+| **MTBF** | Approximately 200,000 hours at 25 °C |
+| **10/100/1000 Ethernet ports** | 8 |
+| **SFP+ ports** | 2 |
+| **Serial console port** | RJ45 |
+| **Memory card** | microSD |
+| **Number of AC inputs** | 2 |
+| **AC input range** | 100-240 V |
+| **Max power consumption** | 73 W |
+| **Cooling type** | 2 fans |
+| **Dimensions** | 443 × 193 × 44 mm |
+| **Operating temperature** | -20 °C to +60 °C |
+
+For more information about this product, specification and pictures please visit our web page: https://mikrotik.com/product/CCR1036-8G-2Splus
 
 ## Operating system support
 
@@ -87,7 +113,8 @@ Recommended are NVMe M.2 2280mm M key SSD disks with a capacity of up to 1TB.
 
 ![](../img/worddavf8766f69b74dff1d087a9fa824cd1a00.badge.webp)
 
- Safety Notice
+## Safety notice
+
 Electric shock hazard. This equipment is to be serviced by trained personnel only.
 
 To avoid pollution of the environment, please separate the device from household waste and dispose of it in a safe manner, such as in designated waste disposal sites. Familiarize yourself with the procedures for the proper transportation of the equipment to the designated disposal sites in your area.

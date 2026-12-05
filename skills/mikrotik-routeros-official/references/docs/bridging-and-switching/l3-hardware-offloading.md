@@ -65,6 +65,8 @@ The existing connections may be unaffected by the `l3-hw-offloading` setting cha
 
 Settings menu [`/interface/ethernet/switch/l3hw-settings`](../cli-reference/interface/ethernet/switch/l3hw-settings/l3hw-settings.md) can be used to tweak L3HW behavior according to setup needs.
 
+The `fasttrack-hw` setting controls whether FastTrack connections are programmed into the switch chip. With `fasttrack-hw=no` the connections keep the "F" flag and stay FastTracked in software, so they still bypass the firewall, but they no longer occupy the hardware connection and NAT tables, leaving that memory for [switch rules](./marvell-prestera-switch-chip-features.md#switch-rules-acl). The read-only `hw-supports-fasttrack` shows whether the switch chip supports it at all.
+
 ### Interface Lists
 
 It is impossible to use interface lists directly to control `l3-hw-offloading` because an interface list may contain virtual interfaces (such as VLAN) while the `l3-hw-offloading` setting must be applied to physical switch ports only. To disable hardware routing for individual VLAN interfaces on a port, use the per-VLAN `l3-hw-offloading` setting in the `/interface/vlan` menu (see [Per-VLAN offloading](#per-vlan-offloading)).

@@ -54,7 +54,7 @@ The device is designed to use indoors and it can be mounted in a rackmount enclo
 - Attach rack ears to both sides of the device and tighten four screws to secure them in place, as shown in the picture.
 - Place the device in a rackmount enclosure and align with the holes so that the device fits conveniently.
 - Tighten screws to secure it in place.
-*The device has no protection from water contamination, please ensure the placement of the device in a dry and ventilated environment.* *We recommend shielded Cat5/6 cables for our devices.* *Mounting and configuration of this device should be done by a qualified person.*
+*The device has no protection from water contamination. Install it in a dry and ventilated environment.* *Use shielded Cat5/6 cables.* *Mounting and configuration of this device should be done by a qualified person.*
 
 ## Buttons and jumpers
 
@@ -65,11 +65,36 @@ The device is designed to use indoors and it can be mounted in a rackmount enclo
 
 Regardless of the above option used, the system will load the backup RouterBOOT loader if the button is pressed before power is applied to the device. Release the button before LED begins to flash, to only load backup RouterBOOT without resetting. This is useful for RouterBOOT debugging and recovery.
 
+## Specifications
+
+| Parameter | Value |
+| --- | --- |
+| **Product code** | CCR1016-12S-1S+ |
+| **Architecture** | TILE |
+| **CPU** | TLR4-01680, 16 cores, 1.2 GHz |
+| **Operating system** | RouterOS, license 6 |
+| **RAM** | 2 GB |
+| **Storage** | 128 MB, NAND |
+| **MTBF** | Approximately 200,000 hours at 25 °C |
+| **SFP ports** | 12 |
+| **SFP+ ports** | 1 |
+| **Serial console port** | RJ45 |
+| **Memory card** | microSD |
+| **Number of AC inputs** | 2 |
+| **AC input range** | 100-240 V |
+| **Max power consumption** | 47.5 W |
+| **Max power consumption without attachments** | 34 W |
+| **Cooling type** | 2 fans |
+| **Dimensions** | 443 × 197 × 44 mm |
+| **Operating temperature** | -20 °C to +60 °C |
+
+For more information about this product, specification and pictures please visit our web page: https://mikrotik.com/product/CCR1016-12S-1Splus
+
 ## Operating system support
 
 The device supports RouterOS v7 and above. The specific factory-installed version is listed in `/system resource`. Other operating systems have not been tested.
 
-## Safety Notice
+## Safety notice
 
 ![](../img/worddav8aafa0dcbb3328dd9f53f471f1e60640.badge.webp)
 

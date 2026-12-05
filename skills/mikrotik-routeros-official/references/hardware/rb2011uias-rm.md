@@ -65,14 +65,14 @@ The device is designed to use indoors and can be placed on the desktop, or you c
 - Place the device in rackmount enclosure and align with the holes so that the device fits conveniently;
 - Tighten screws to secure it in place.
 
-The device has no protection from water contamination, please ensure the placement of the device in a dry and ventilated environment.
+The device has no protection from water contamination. Install it in a dry and ventilated environment.
 *Mounting and configuration of this device should be done by a qualified person.*
 Grounding screw is located on the backside of the device case, please connect it accordingly to efficient ground.
 
 ![](../img/worddavf8bf854daba9c958f0ed9fe160ef901b.badge.webp)
 
 When mounting on the wall, please ensure that cable feed is pointing downwards.
-The IPX rating scale of this device is IPX0. We recommend using Cat6 shielded cables.
+The IP rating of this device is IPX0. Use Cat6 shielded cables.
 
 ## Extension slots and ports
 

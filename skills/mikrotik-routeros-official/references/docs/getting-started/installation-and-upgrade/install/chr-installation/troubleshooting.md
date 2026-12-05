@@ -1,45 +1,48 @@
 # CHR: Troubleshooting
 
-> This page covers troubleshooting for MikroTik RouterOS CHR, addressing IGMP snooping issues on Linux bridges, VLAN-related data flow problems between guests and the outside world, VLAN tagging requirements in...
+> Troubleshoot MikroTik CHR virtual machines: IPv6 through a Linux bridge with IGMP snooping, traffic from VLAN, EoIP or bridge interfaces blocked by the hypervisor security settings, VLAN tagging on the hypervisor...
 
 # CHR: Troubleshooting
 
-### Using Bridge on Linux
+## IPv6 does not work through a Linux bridge
 
-If the Linux bridge has IGMP snooping enabled and you experience issues with IPv6 traffic, disable this feature. IGMP snooping interferes with MLD packets (multicast) and prevents them from passing through the bridge.
+If the Linux bridge of the host has IGMP snooping enabled and IPv6 traffic does not pass, disable
+IGMP snooping on the bridge. IGMP snooping interferes with the MLD packets (multicast) of IPv6 and
+keeps them from passing through the bridge. For the bridge `vmbr0`, run on the host:
 
-```
+```bash
 echo -n 0 > /sys/class/net/vmbr0/bridge/multicast_snooping
 ```
 
-### Packets Not Passing from Guests
+## Traffic from a VLAN, EoIP or bridge interface does not leave the host
 
-**Problem:** After configuring a software interface (VLAN, EoIP, bridge, etc.) on the guest CHR, the router stops passing data to the outside world.
+**Problem:** After you configure a software interface (VLAN, EoIP, bridge and similar) on the CHR,
+the router stops passing data to the outside world.
 
-**Solution:** Check your virtualization management system (VMS) security settings. Verify that:
+**Solution:** Check the security settings of the virtual switch in your hypervisor or cloud
+platform. Make sure that it lets through:
 
-- Other MAC addresses are allowed to pass
-- Packets with VLAN tags are allowed to pass through
+- frames with other MAC addresses than the one of the virtual adapter,
+- frames with VLAN tags.
 
-Adjust the security settings as needed—for example, enable MAC spoofing or allow a specific MAC address range. For VLAN interfaces, you can typically define allowed VLAN tags or a VLAN tag range.
+Change the settings as needed: for example, enable MAC address spoofing or allow a range of MAC
+addresses. For VLAN interfaces, you can usually set the allowed VLAN IDs or a range of them.
 
-### Using VLANs on CHR in Various Hypervisors
+## VLANs on the hypervisor
 
-CHR does not control external VLAN tagging; it only processes VLAN tags received from the virtual network interface.
-In some hypervisors, VLAN tagging must be configured on the hypervisor side before it can be used inside the CHR VM.
+CHR does not control VLAN tagging outside the virtual machine. It processes only the VLAN tags that
+it receives from the virtual network adapter. On some hypervisors, configure the VLANs on the
+hypervisor side before you use them in the CHR:
 
-**Useful articles:**
+- VMware ESXi: enable promiscuous mode (see [CHR: VMware ESXi Installation](../esxi/)).
+- Hyper-V: Microsoft documentation,
+  [Configure virtual local area networks for Hyper-V](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/deploy/configure-virtual-local-area-networks-for-hyper-v),
+  and for a VLAN trunk to the virtual machine,
+  [Set-VMNetworkAdapterVlan](https://learn.microsoft.com/en-us/powershell/module/hyper-v/set-vmnetworkadaptervlan?view=windowsserver2025-ps).
 
-- Hyper-V VLAN configuration (official Microsoft documentation):
-  - https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/deploy/configure-virtual-local-area-networks-for-hyper-v
-
-- Hyper-V VLAN trunk configuration with PowerShell:
-  - https://learn.microsoft.com/en-us/powershell/module/hyper-v/set-vmnetworkadaptervlan?view=windowsserver2025-ps
-
-## VMware Integration Notes
+## VMware Tools and guest agents
 
 CHR does not support VMware Tools or any guest agent integration.
-
-Guest-level automation (such as running scripts inside CHR via VMware Tools, VIX, or vSphere APIs) is not available.
-
-Only basic hypervisor functions such as power management and resource allocation are supported.
+Guest-level automation, for example running scripts inside the CHR through VMware Tools, VIX or
+the vSphere APIs, is not available. The hypervisor can use only its basic functions on the CHR,
+such as power management and resource allocation.

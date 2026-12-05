@@ -1,52 +1,75 @@
 # RouterBOOT
 
-> RouterBOOT manages RouterOS startup on MikroTik hardware, featuring a main and backup loader with force-backup-booter option. The reset button has multiple functions including configuration reset, CAPs mode...
+> RouterBOOT is the boot loader of MikroTik hardware: the main and backup loaders, the reset button functions, the RouterBOOT setup menu on the serial console and its options, and how to check and upgrade the...
 
 # RouterBOOT
 
-RouterBOOT is responsible for starting RouterOS in MikroTik hardware devices, such as Access Points, routers, and other models. Since many new hardware families have been made by MikroTik, here and elsewhere, when the term RouterBOARD is used, it applies to all the other hardware families that run RouterOS as well.
+RouterBOOT is the boot loader of MikroTik hardware (routers, switches, access points and other
+devices). It starts RouterOS, and it can start the device from the network for
+[Netinstall](../netinstall/). The term RouterBOARD on this page means all MikroTik hardware that runs
+RouterOS. RouterBOOT is not used on x86 computers and Cloud Hosted Router.
 
-### Main and Backup loaders
+The RouterBOOT version is separate from the RouterOS version. `/system/routerboard/print` shows both
+the running RouterBOOT version and the version included in the installed RouterOS; see "Check the
+RouterBOOT version".
 
-By default, the main (regular) loader is used, but RouterBOARD devices also have a secondary (backup) bootloader, which can be used in case the main doesn't work. It is possible to call the backup loader with a configuration setting in RouterOS:
+## Main and backup loaders
+
+A RouterBOARD device has two boot loaders: the main (regular) loader, which is used by default, and a
+backup loader for the case that the main loader does not work. To start the backup loader on every
+boot, set it in RouterOS:
 
 ```ros
 /system/routerboard/settings/set force-backup-booter=yes
 ```
 
-It is also possible to use the backup booter by turning on the device, with the RESET button pushed. It is only possible to upgrade the main RouterBOOT, so in case of failure, you can use the backup booter to start the device and downgrade the main loader. For upgrade instructions, follow the separate instructions in [RouterBOARD#UpgradingRouterBOOT](../../hardware/routerboard.md)
+The backup loader also starts when you power on the device with the reset button pressed. Only the
+main RouterBOOT can be upgraded, so if an upgrade fails, start the device with the backup loader and
+downgrade the main loader. For the upgrade steps, see
+[Upgrading RouterBOOT](../../../hardware/routerboard/#upgrading-routerboot).
 
-### RouterBOARD reset button
+## Reset button
 
-RouterBOOT reset button has three functions:
+The reset button has three functions while the device starts:
 
-- Hold this button during boot time until the LED light starts flashing, and release the button to reset the RouterOS configuration (total 5 seconds).
-- Keep holding for 5 more seconds until the LED turns solid, then release now to turn on CAPs mode (total 10 seconds).
-- Or Keep holding the button for 5 more seconds until the LED turns off, then release it to make the RouterBOARD look for Netinstall servers.
+- Hold the button until the LED starts flashing, then release it to reset the RouterOS configuration
+  (about 5 seconds).
+- Keep holding for about 5 more seconds until the LED turns solid, then release it to turn on CAPs
+  mode (about 10 seconds).
+- Keep holding for about 5 more seconds until the LED turns off, then release it to make the device
+  look for Netinstall servers.
 
 :::warning
-If you hold the button before applying power, backup RouterBOOT will be used in addition to all the above actions. To do the above actions without loading the backup loader, push the button right after applying power to the device.
+If you hold the button before you apply power, the backup RouterBOOT is used in addition to the
+actions above. To do the actions without loading the backup loader, press the button right after you
+apply power to the device.
 :::
 
-[Reset the password](https://help.mikrotik.com/docs/spaces/RKB/pages/328274/Reset+the+password)
+See [RouterOS configuration reset](../../configuration-management/routeros-configuration-reset/) for
+the reset button in detail, [Reset the password](https://help.mikrotik.com/docs/spaces/RKB/pages/328274/Reset+the+password),
+and the video [reset sequence](https://www.youtube.com/watch?v=6Unz92rABs8).
 
-[https://www.youtube.com/watch?v=6Unz92rABs8](https://www.youtube.com/watch?v=6Unz92rABs8)
+### Configuration reset on Wireless Wire kits
 
-### Configuration Reset For **Wireless Wire** kits
+The reset button works as on other devices, with these hold times while the device starts:
 
-The reset button has the same functionality as on other devices, explained in detail [/docs/Getting%20Started/routeros-configuration-reset](../configuration-management/routeros-configuration-reset.md)
+- 5 seconds (the USR LED starts flashing): resets to a password-protected state.
+- 10 seconds (the USR LED turns solid after flashing): removes the configuration completely.
 
-5-second button hold on startup (USR LED light starts flashing) - resets to a password-protected state.
+## RouterBOOT setup menu
 
-10-second button hold on startup (USR LED turns solid after flashing) - completely removes configuration.
+On RouterBOARD devices with a serial console port, you can open the RouterBOOT setup menu. The cable
+is described in [Serial Console](../../../management-tools/serial-console/). The serial port is
+configured to **115200 bit/s**, **8 data bits**, **1 stop bit** and **no parity**. Disabling hardware
+flow control is recommended.
 
-### Configuration
+While the device starts, RouterBOOT prints its version and the board information, and then waits
+2 seconds (the default boot delay) for a key that opens the setup menu. <kbd>Control</kbd>+<kbd>E</kbd>
+starts Etherboot mode instead.
 
-For RouterBOARD devices that feature a serial console connector, it is possible to access the RouterBOOT loader configuration menu. The required cable is described in the [Serial Console](../../management-tools/serial-console.md) manual. The RouterBOARD serial port is configured to **115200bit/s**, **8 data bits**, **1 stop bit**, and **no parity**. We suggest disabling hardware flow control.
+An example of the setup menu on a CRS328-24P-4S+:
 
-This example shows the menu which is available in RouterBOOT 7.4beta4:
-
-```ros
+```text
 RouterBOOT booter 7.4beta4
 
 CRS328-24P-4S+
@@ -82,32 +105,32 @@ What do you want to configure?
 your choice: 
 ```
 
-The options are self-explanatory.
+The menu options:
 
-| letter | description | explanation |
+| Key | Option | Description |
 | :-- | :-- | :-- |
 | d | boot delay | Delays starting of RouterOS to allow an interface to initialize |
-| k | boot key | The button that will open the configuration menu |
+| k | boot key | The key that opens the setup menu: any key or only <kbd>Delete</kbd> |
 | s | serial console | Sets the baud rate of the serial port |
-| n | silent boot | Suppresses all output on the serial port, in case some device is connected to it (like a GPS device or a temperature monitor) |
-| o | boot device | Allows enabling Netinstall booting |
+| n | silent boot | Suppresses all output on the serial port, for example when a device such as a GPS receiver or a temperature monitor is connected to it |
+| o | boot device | Where to start RouterOS from: the storage, Ethernet (Netinstall) or a combination, see the options below |
 | z | extra kernel parameters |  |
-| r | reset booter configuration | Resets the settings in this menu. **Warning, no confirmation!** |
-| e | format storage | Destroys all data on the NAND, including RouterOS configuration and license |
-| w | repartition nand | Refer to the [Partitions](../../system-information-and-utilities/partitions.md) document for more info |
-| y | active partition | Choose an active partition from which to try to load RouterOS |
-| g | upgrade firmware | Allows upgrading RouterBOOT version through the network, or the XModem protocol |
-| i | board info |  |
-| p | boot protocol |  |
-| b | booter options | Select which bootloader to use by default |
-| t | do memory testing |  |
+| r | reset booter configuration | Resets the settings in this menu. There is no confirmation. |
+| e | format storage | Destroys all data on the storage, including the RouterOS configuration and the license. Asks for confirmation (type `yes`). |
+| w | repartition nand | Sets the number of partitions, see [Partitions](../../../system-information-and-utilities/partitions/) |
+| y | active partition | The partition from which RouterOS is loaded (on devices with partitions) |
+| g | upgrade firmware | Upgrades RouterBOOT over Ethernet or over the serial port (XModem) |
+| i | board info | Shows the board type, serial number, firmware version, CPU, memory, storage and MAC addresses |
+| p | boot protocol | The protocol for network boot: BOOTP (default) or DHCP |
+| b | booter options | Which boot loader to load: the regular booter (default) or the backup booter |
+| t | hardware tests | Starts the built-in memory test |
 | j | boot os |  |
 | l | erase license |  |
-| x | exit setup |  |
+| x | exit setup | Leaves the setup menu and continues the start of the device |
 
-Hitting the appropriate keyboard letter will give you a list of further options; they are shown below:
+Each key opens a list of further options. The default value is marked with `*`:
 
-```
+```text
 # d - boot delay:
 
 Select boot delay:
@@ -239,44 +262,46 @@ Exit bios configuration menu and continues with system startup.
 
 ```
 
-### Simple Upgrade
+## Check the RouterBOOT version
 
-RouterBOOT can be upgraded from RouterOS by:
+`/system/routerboard/print` shows the running RouterBOOT version (`current-firmware`) and the version
+available for an upgrade (`upgrade-firmware`). The upgrade version comes with the installed
+`routeros` package, or from an uploaded `.fwf` file for the device model:
 
-- Run command *`/system/routerboard/upgrade`*.
-- Reboot your router to apply the upgrade (*`/system/reboot`*).
-
-```ros
-[admin@admin] > /system/routerboard/upgrade 
-Do you really want to upgrade firmware? [y/n] 
-
-```
-
-:::warning
-Every ROS version has a new RouterBoot version included in it. Once you perform a ROS upgrade, we always recommend upgrading RouterBoot also.
-:::
-
-### Checking RouterBOOT version
-
-This command shows the current RouterBOOT version of your device and the available upgrade which is included in the *routeros-x.yy.npk* package, or if you uploaded a *\*.FWF* file corresponding to the device model:
-
-```ros
-[admin@admin] >  /system/routerboard/print 
-                ;;; Firmware upgraded successfully, please reboot for changes 
-                    to take effect!
+```text
+[admin@MikroTik] > /system/routerboard/print
        routerboard: yes
-        board-name: hAP ac
-             model: RouterBOARD 962UiGS-5HacT2HnT
-     serial-number: 6737057562DD
-     firmware-type: qca9550L
-  factory-firmware: 3.29
-  current-firmware: 6.49.5
-  upgrade-firmware: 7.4beta5 
-
+        board-name: hAP ac^3
+             model: RBD53iG-5HacD2HnD
+     serial-number: HE20812AB3C4
+     firmware-type: ipq4000
+  minimum-firmware: 6.46.6
+  current-firmware: 7.26beta7
+  upgrade-firmware: 7.26beta7
 ```
 
-In this case, you see, there is **a newer version** of the Bootloader firmware available already inside your current RouterOS version and it has been updated and requires a reboot.
+Here `current-firmware` and `upgrade-firmware` are the same, so no upgrade is needed. When
+`upgrade-firmware` is newer, run `/system/routerboard/upgrade`. After the upgrade, the print shows
+the note **Firmware upgraded successfully, please reboot for changes to take effect!** until the
+router is rebooted.
 
-:::warning
-A downgrade is also possible by uploading an \*.FWF file with an older version, which may be required for troubleshooting purposes when contacting MikroTik support.
+:::note
+A downgrade is also possible by uploading an `.fwf` file with an older version. MikroTik support may
+ask for this when troubleshooting.
 :::
+
+## Simple upgrade
+
+To upgrade RouterBOOT from RouterOS:
+
+1. Run `/system/routerboard/upgrade` and confirm.
+2. Reboot the router (`/system/reboot`) to apply the upgrade.
+
+```text
+[admin@MikroTik] > /system/routerboard/upgrade
+Do you really want to upgrade firmware? [y/n]
+```
+
+Each RouterOS version includes a RouterBOOT version. After a RouterOS upgrade, upgrade RouterBOOT as
+well. To do it automatically, set `auto-upgrade=yes` in
+[`/system/routerboard/settings`](../../../cli-reference/system/routerboard/settings/).

@@ -1,54 +1,81 @@
 # Netinstall
 
-> This page introduces Netinstall, the MikroTik utility for installing and reinstalling RouterOS, helps choose between the Windows, Linux, and Netinstall package methods, and describes the common device installation...
+> Netinstall installs or reinstalls RouterOS over the network on MikroTik devices and x86 computers: what it erases and keeps, how to choose between the Windows, Linux and RouterOS package versions, and the common...
 
 # Netinstall
 
-Netinstall is a utility for installing and reinstalling RouterOS on MikroTik devices. It can be used to recover inaccessible devices, perform clean installations, or reinstall RouterOS when the system is corrupted or misconfigured.
+Netinstall installs RouterOS over the network. Use it to recover a device that no longer starts or
+cannot be reached, to make a clean installation, or to reinstall RouterOS when the system is damaged
+or misconfigured. It works with MikroTik devices and with x86 computers.
 
-The tool is available for Windows (graphical interface) and Linux (command-line). Starting with RouterOS 7.24beta1, the **Netinstall package** is available for all MikroTik architectures except SMIPS devices.
+Netinstall runs on a computer or on another router in the same Layer 2 network as the device. The
+device starts from the network (on MikroTik hardware this is called Etherboot mode), gets an IP
+address from Netinstall, loads a small installer from it, and Netinstall then formats the device's
+system storage and installs the packages you selected.
 
-## Choose a Netinstall Method
+## Choose a Netinstall version
 
-Select the installation method that matches your environment:
+- [Netinstall for Windows](./netinstall-windows/): a program with a graphical interface.
+- [Netinstall for Linux](./netinstall-linux/): `netinstall-cli`, a command-line program.
+- [Netinstall package](./netinstall-package/): a RouterOS package that makes a router the Netinstall
+  server for other devices. It exists for all architectures except SMIPS.
 
-- [**Windows Netinstall**](./netinstall-windows.md) - Graphical interface for Windows systems.
-- [**Linux Netinstall**](./netinstall-linux.md) - Command-line utility for Linux systems.
-- [**Netinstall Package**](./netinstall-package.md) - RouterOS package that enables Netinstall functionality directly on supported MikroTik devices.
+Download Netinstall and the RouterOS packages from the [MikroTik download page](https://mikrotik.com/download).
+The packages must be for the architecture of the device you install, for example `arm64` or x86 (the
+x86 package has no architecture suffix in its name).
 
-You can download Netinstall tools and RouterOS packages from the [MikroTik Downloads](https://mikrotik.com/download) page.
+## What Netinstall erases and keeps
 
 :::danger
-Netinstall reformats the system drive, which erases all configuration data and user files.
-
-Netinstall does not remove the RouterOS license key, nor does it reset RouterBOOT settings. For example, the CPU frequency remains unchanged during reinstallation.
+Netinstall formats the system storage of the device. This erases all files on the device.
 :::
 
-## Device Installation Workflow Using Netinstall
+- By default, Netinstall keeps the configuration: it reads the configuration from the device before
+  it formats the storage and restores it after the installation. Files on the device (for example
+  User Manager or The Dude databases) are not kept. You can
+  instead apply the default configuration or start with an empty configuration.
+- Netinstall does not remove the RouterOS license key.
+- Netinstall does not reset the RouterBOOT settings. For example, the CPU frequency stays as it was.
 
-The workflow below applies to all Netinstall methods.
+## Install a device with Netinstall
+
+The workflow is the same for all Netinstall versions.
 
 ### Prepare the Netinstall host
 
-Start Netinstall on a computer or MikroTik router connected to the same Layer 2 (L2) network segment as the device being reinstalled. For best results, use a dedicated network interface and a simple switch or hub to avoid IP, DHCP, or BOOTP conflicts.
+Start Netinstall on a computer or MikroTik router connected to the same Layer 2 network segment as
+the device. For best results, use a dedicated network interface and a simple switch, or a direct
+cable, to avoid IP, DHCP or BOOTP conflicts with other devices.
 
 ### Boot the device into Etherboot mode
 
-Etherboot mode is a special boot state on MikroTik devices that allows you to reinstall RouterOS using Netinstall.
+Etherboot mode is a boot state of MikroTik devices in which the device starts from the network and
+waits for Netinstall. An x86 computer uses network boot (PXE) in UEFI mode instead; see
+[x86 installation](../install/x86-installation/).
 
-Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
+There are two ways to start Etherboot, with the regular RouterBOOT loader or with the backup loader.
+If one does not work, try the other.
 
-- **Regular Booter:** To enter etherboot mode using the serial console, press and hold <kbd>Control</kbd>+<kbd>E</kbd>. Alternatively, press the **Reset** button after powering on the device and waiting 1–2 seconds.
+- **Regular booter:** On the serial console, press and hold <kbd>Control</kbd>+<kbd>E</kbd> while
+  the device starts. Alternatively, press the **Reset** button 1–2 seconds after you power on the
+  device and hold it until the device enters Etherboot mode (see
+  [RouterBOOT](../routerboot/) for the button functions).
+- **Backup booter:** Power off the device. Press and hold the **Reset** button, then power on the
+  device. Wait for the LED sequence (blinking, then steady, then off), then release the button. The
+  device starts in BOOTP mode, ready for Netinstall. Depending on the model, the **USR**, **USER**,
+  **System** or **ACT** LED, or the SFP port LED, shows this.
 
-- **Backup Booter:** Power off the device. Press and hold the **Reset** button, then power on the device. Wait for the **LED** sequence (blinking → steady → off), then release the button. The device will boot into **BOOTP** mode, ready for RouterOS reinstallation via Netinstall. Depending on the model, this may be indicated by the **USR, USER, System**, or **ACT** LED, or by the SFP port LED.
+The device can also start Etherboot by itself on every boot for a few seconds, see
+[Preboot Etherboot](../../../hardware/routerboard/#preboot-etherboot).
 
 ### Install the device
 
-Use Netinstall to install RouterOS with the desired packages, parameters, and configuration scripts.
+When the device appears in Netinstall, install RouterOS with the packages, configuration options and
+scripts you need. The steps are on the page of each Netinstall version.
 
-## Additional References
+## Additional references
 
-- [RouterOS configuration management](../../configuration-management/index.md)
-- [RouterOS packages](../packages.md)
-- [RouterBOOT configuration](../routerboot.md)
-- [MikroTik downloads](https://mikrotik.com/download)
+- [RouterOS configuration management](../../configuration-management/)
+- [RouterOS packages](../packages/)
+- [RouterBOOT](../routerboot/)
+- [MikroTik download page](https://mikrotik.com/download)

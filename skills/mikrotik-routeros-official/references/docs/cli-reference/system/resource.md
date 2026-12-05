@@ -24,7 +24,7 @@ Overall resource usage and identity of the router: uptime, memory, disk, version
 <ArgTableRow arg="write-sect-since-reboot" typ="num">The number of sector writes to the drive/NAND since the router was last rebooted</ArgTableRow>
 <ArgTableRow arg="write-sect-total" typ="num">The number of sector writes in total</ArgTableRow>
 <ArgTableRow arg="bad-blocks" typ="num">Percentage of bad blocks on the NAND</ArgTableRow>
-<ArgTableRow arg="architecture-name" typ="string">CPU architecture of this build (arm, arm64, x86, tile ...)</ArgTableRow>
+<ArgTableRow arg="architecture-name" typ="string">CPU architecture of this build (arm, arm64, x86, x86_64, tile ...)</ArgTableRow>
 <ArgTableRow arg="board-name" typ="string">RouterBOARD model name</ArgTableRow>
 <ArgTableRow arg="platform" typ="string">Platform name</ArgTableRow>
 </ArgTable>

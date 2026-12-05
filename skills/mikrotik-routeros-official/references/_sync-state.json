@@ -1,5 +1,5 @@
 {
-  "index_sha256": "790f3399774eca8ba4c9c6da65f2bc0d7a0ec8f13d5db5498325a54fba6150ee",
+  "index_sha256": "b4fcacdbd2b4f0c22311d0dfb10af7ca8dfe164e6b92ccbdc6aa710d4fcbfdec",
   "pages": {
     "https://manual.mikrotik.com/docs/introduction.md": {
       "title": "Introduction",
@@ -11,19 +11,19 @@
       "title": "Getting Started",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started.md",
       "path": "docs/getting-started.md",
-      "sha256": "2de4665c77fedf0b4f2e7bfd48dfc85d337165f3986ae983533f2a5c64956ba7"
+      "sha256": "30cae772310aa4199ff64d28c90c0edbed0c07d9441c5d969920dfda2bae46ed"
     },
     "https://manual.mikrotik.com/docs/getting-started/first-time-configuration.md": {
       "title": "First Time Configuration",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/first-time-configuration.md",
       "path": "docs/getting-started/first-time-configuration.md",
-      "sha256": "e65c7ce890988ab05c20d4b19330ba040995f2c83719e357610c7676e4280cff"
+      "sha256": "2bc0f22e818f5960d40871a560b012668faa4dd41213d365901901ecebcf1442"
     },
     "https://manual.mikrotik.com/docs/getting-started/manual-network-setup.md": {
       "title": "Manual Network Setup (No Default Configuration)",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/manual-network-setup.md",
       "path": "docs/getting-started/manual-network-setup.md",
-      "sha256": "d9aba217966bac1d74808cc0c28025b0ec597ed4b7cb30f4244f386c0c94f4ad"
+      "sha256": "d5beee07186b685c1e0940a6bb909622e52b47fc6bdda65496270d15dc0ec8ea"
     },
     "https://manual.mikrotik.com/docs/getting-started/securing-your-router.md": {
       "title": "Securing your router",
@@ -35,85 +35,85 @@
       "title": "Networking Fundamentals",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/networking-fundamentals.md",
       "path": "docs/getting-started/networking-fundamentals.md",
-      "sha256": "48a7a5641c8a819316e808e51e6fd542a66725c3c35d74d2af9593bbc4f970ab"
+      "sha256": "22d744a1a76391b66b5378315ceed6059d4789b468030c9faa8eb3f7352585bf"
     },
     "https://manual.mikrotik.com/docs/getting-started/networking-fundamentals/ipv6-addresses.md": {
       "title": "IPv6 Addresses",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/networking-fundamentals/ipv6-addresses.md",
       "path": "docs/getting-started/networking-fundamentals/ipv6-addresses.md",
-      "sha256": "f73c108a86af2695f9341c1203306f493ffbfabddd785c5e9265a6a537450506"
+      "sha256": "a1d755b2d59d7d25fd92e25cfc830016a8af44d9954992976cfa8b3d71c08d10"
     },
     "https://manual.mikrotik.com/docs/getting-started/networking-fundamentals/ipv6-neighbor-discovery.md": {
       "title": "IPv6 Neighbor Discovery",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/networking-fundamentals/ipv6-neighbor-discovery.md",
       "path": "docs/getting-started/networking-fundamentals/ipv6-neighbor-discovery.md",
-      "sha256": "3bfc8cd9bbe443b0eb5d2d90c30f6608616e8da2c3d1effb30f998dce3ebe54d"
+      "sha256": "36af2949bfa2ddf464ef91b49837bbbbcc62b05b133e99c9dd810dbb07d34d7b"
     },
     "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade.md": {
       "title": "Installation and Upgrade",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade.md",
       "path": "docs/getting-started/installation-and-upgrade.md",
-      "sha256": "c7e3eaaaea09f669a1309e6ec45e6e61fe664658a6441b0c7554db0f4580c4d8"
+      "sha256": "18ec7e77657d4086a498544159cd6f68b7f4c7bce2f5cdea6719d620a431aeeb"
     },
     "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/chr-installation.md": {
       "title": "CHR: Installation",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/chr-installation.md",
       "path": "docs/getting-started/installation-and-upgrade/install/chr-installation.md",
-      "sha256": "2540a91489856fa300d96b3e9c51f8bf46f06acb3abf3318d0332d1c0f3811b9"
+      "sha256": "05b951d75df2a5b8361b8fddd3b2f7026d78f6e6b52ad7fa267e6e5638aacd03"
     },
     "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/chr-installation/aws.md": {
       "title": "CHR: AWS Installation",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/chr-installation/aws.md",
       "path": "docs/getting-started/installation-and-upgrade/install/chr-installation/aws.md",
-      "sha256": "ff6c30635ce06d92e541f8d2035b82356249528c9e997d85a858cd4719f7781a"
+      "sha256": "3c0a8e8eb6d147635a1f7ec9905743265e6d87c95d5f3210a2ed60c041e27a44"
     },
     "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/chr-installation/esxi.md": {
-      "title": "CHR: VMWare ESXi Installation",
+      "title": "CHR: VMware ESXi Installation",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/chr-installation/esxi.md",
       "path": "docs/getting-started/installation-and-upgrade/install/chr-installation/esxi.md",
-      "sha256": "8ac030d14217961bdb3a6ec7f5c8e12daf2c3f2f5086a8326058eb792175c684"
+      "sha256": "41188045f97f4c0f27a0253206dfe90e0004b67250c6bcca894a20aa27a066e7"
     },
     "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/chr-installation/hetzner.md": {
       "title": "CHR: Hetzner Cloud Installation",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/chr-installation/hetzner.md",
       "path": "docs/getting-started/installation-and-upgrade/install/chr-installation/hetzner.md",
-      "sha256": "4e11782a105f93dd7a4d345acd70038ca81d6ba7ffddc4736c06922921f9bc50"
+      "sha256": "00d9bb6c4188c2df857badcbf939eaada4f8851ca5dbb39298e196d4dfa00632"
     },
     "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/chr-installation/hyperv.md": {
       "title": "CHR: Hyper-V Installation",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/chr-installation/hyperv.md",
       "path": "docs/getting-started/installation-and-upgrade/install/chr-installation/hyperv.md",
-      "sha256": "f3f44a0a8349694d6c3e7025209c0b812a8d64a8d56e5070ac48988990d7a0e8"
+      "sha256": "f7cb704d679518efcc57b20dcbde9d53a0f91d719ab19077d6892e29f9499d02"
     },
     "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/chr-installation/proxmox.md": {
       "title": "CHR: Proxmox VE Installation",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/chr-installation/proxmox.md",
       "path": "docs/getting-started/installation-and-upgrade/install/chr-installation/proxmox.md",
-      "sha256": "addafff1bd618cf40518fa204920439f7505791c37a3d60bb63dd99095bb90ed"
+      "sha256": "1e18a9cb82e9958f71242d4016e4f5ddbbf65713a191aa7cfe2553340a82ff13"
     },
     "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/chr-installation/troubleshooting.md": {
       "title": "CHR: Troubleshooting",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/chr-installation/troubleshooting.md",
       "path": "docs/getting-started/installation-and-upgrade/install/chr-installation/troubleshooting.md",
-      "sha256": "a2199c155796c973134af83f010ab4934cf5a7d3cedeb05d304587353e0331a4"
+      "sha256": "977e63b55324f36aaebb8aa92de9b321bef726bbf745aaba4642b2010234f0f4"
     },
     "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/chr-installation/virtualbox.md": {
       "title": "CHR: VirtualBox Installation",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/chr-installation/virtualbox.md",
       "path": "docs/getting-started/installation-and-upgrade/install/chr-installation/virtualbox.md",
-      "sha256": "70b5cd52966210c58be86c9840dfb407a823bdb16e1f2a473302e083bdd7ecb8"
+      "sha256": "ec95c20669b1912afa94b113d63bbafb4b384cc1bfbcd7bca053284777154f2b"
     },
     "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/chr-installation/vultr.md": {
       "title": "CHR: Vultr Installation",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/chr-installation/vultr.md",
       "path": "docs/getting-started/installation-and-upgrade/install/chr-installation/vultr.md",
-      "sha256": "7a0daae9db287f535d38e82819e25de811ab61eff0a2388960fd9616111683ce"
+      "sha256": "f95d2b7852bad6d26b7c058a0d648aea11f56cead832625259392f14453ca556"
     },
     "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/x86-installation.md": {
       "title": "x86 Installation",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/install/x86-installation.md",
       "path": "docs/getting-started/installation-and-upgrade/install/x86-installation.md",
-      "sha256": "104ce80ee42124fe773e59ba81262b63462b7e60028d3389ebd0e0eb38c04885"
+      "sha256": "24baa7cee2188a625d3d45dcd6659125f3fb53f2bcfef460e46758245abf0671"
     },
     "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/upgrade.md": {
       "title": "Upgrade",
@@ -125,25 +125,25 @@
       "title": "Netinstall",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/netinstall.md",
       "path": "docs/getting-started/installation-and-upgrade/netinstall.md",
-      "sha256": "f6e39420cea3eb4ca99d411ac8c210d13784dfe931dff078889c982ee635a4dc"
+      "sha256": "8fb4979e0af8ea7b60d4673d2358bcddf20bf117ba5ca4728890d49adc8d7f50"
     },
     "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/netinstall/netinstall-windows.md": {
       "title": "Netinstall for Windows",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/netinstall/netinstall-windows.md",
       "path": "docs/getting-started/installation-and-upgrade/netinstall/netinstall-windows.md",
-      "sha256": "421f7a5465e80c58b2992a415e1b5ff93a0f59e55ad3b6e24e00eb4f9c5d8642"
+      "sha256": "cd62841a3e211c0f7ba6093c4e0245a8543848d01db58cb85d6e59024e6b2329"
     },
     "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/netinstall/netinstall-linux.md": {
       "title": "Netinstall for Linux",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/netinstall/netinstall-linux.md",
       "path": "docs/getting-started/installation-and-upgrade/netinstall/netinstall-linux.md",
-      "sha256": "cfc6053b2f034b27b392971529a1d8419540e4ca2b34b030742e90b193339a60"
+      "sha256": "94e6c03dd566e3c2c6c45c1396ca64c1aadb88dd2d7198efafe8240bf2339df5"
     },
     "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/netinstall/netinstall-package.md": {
       "title": "Netinstall package",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/netinstall/netinstall-package.md",
       "path": "docs/getting-started/installation-and-upgrade/netinstall/netinstall-package.md",
-      "sha256": "83d76c780e49207c2959bb6b13ecf76bf6749329880477ec8256768483f224e9"
+      "sha256": "1474b1de95b1fa82f54ab96110e227560a0e2c239b9efaab552ab93bcc5aea78"
     },
     "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/packages.md": {
       "title": "Packages",
@@ -155,85 +155,85 @@
       "title": "RouterBOOT",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/installation-and-upgrade/routerboot.md",
       "path": "docs/getting-started/installation-and-upgrade/routerboot.md",
-      "sha256": "4421c390ae2bf2ab843cfb80d21306e99dcc07bc7cbfe510cc5506cf1d41d536"
+      "sha256": "e45df0534b58e0c5a1b8c656ac6c4eca75e1320b0b12c778797ff38ae329e5c2"
     },
     "https://manual.mikrotik.com/docs/getting-started/configuration-management.md": {
       "title": "Configuration Management",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/configuration-management.md",
       "path": "docs/getting-started/configuration-management.md",
-      "sha256": "d00cec3aaf4ad2529a6f5aa3ce1ae58c4c203020af41468c9aa73bbbb794fd02"
+      "sha256": "1d5602a5e9842e06e2734fbe998be298f89b2d163e6eb129d1443ec9330557b3"
     },
     "https://manual.mikrotik.com/docs/getting-started/configuration-management/backup.md": {
       "title": "Backup",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/configuration-management/backup.md",
       "path": "docs/getting-started/configuration-management/backup.md",
-      "sha256": "0cbaeb6ad8af9b5f4a54741956047590e74544f6c9f621f03f58b733b73ddf74"
+      "sha256": "bea79122197066528df884ba05d8fbc3310d2d440814e3318d6725ab6466ebb8"
     },
     "https://manual.mikrotik.com/docs/getting-started/configuration-management/default-configuration-passwords.md": {
-      "title": "Default Configuration Passwords",
+      "title": "Default configuration passwords",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/configuration-management/default-configuration-passwords.md",
       "path": "docs/getting-started/configuration-management/default-configuration-passwords.md",
-      "sha256": "151748138329997fe32ca4d235add2e83a8f2011cd47cbf3284783054ca2a807"
+      "sha256": "11e989b8ac248c7b894179e90947d5725654aab5aaf9bffcc02b25c2bcd35238"
     },
     "https://manual.mikrotik.com/docs/getting-started/configuration-management/default-configurations.md": {
       "title": "Default configurations",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/configuration-management/default-configurations.md",
       "path": "docs/getting-started/configuration-management/default-configurations.md",
-      "sha256": "72f429246b75f57d29d928b4899808fff7d4a7eb352ad06d4c84b016dd6c1144"
+      "sha256": "85d33a65ac11c6fe8c671eacc05b1d1161a84fbaa1ef6b41942173284ada525d"
     },
     "https://manual.mikrotik.com/docs/getting-started/configuration-management/list-of-menus-with-sensitive-parameters.md": {
       "title": "List of menus with sensitive parameters",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/configuration-management/list-of-menus-with-sensitive-parameters.md",
       "path": "docs/getting-started/configuration-management/list-of-menus-with-sensitive-parameters.md",
-      "sha256": "c54c8753fa4123af41fe6c63561a69734b90fef324f8c701ce0f17b301142e13"
+      "sha256": "ca51de7e5c3bf48d7e34728b32e0aaab3883a35740211815684c8d97c50da13d"
     },
     "https://manual.mikrotik.com/docs/getting-started/configuration-management/routeros-configuration-reset.md": {
       "title": "RouterOS configuration reset",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/configuration-management/routeros-configuration-reset.md",
       "path": "docs/getting-started/configuration-management/routeros-configuration-reset.md",
-      "sha256": "584710352b03db336236b58626fc63ed00a1bfe0eef5d5ba7213621be938c6ae"
+      "sha256": "79b43dd7d2f5d2bac3c03420ad75ecf9f3241ae3a36a7e6b2e546f44a4e78119"
     },
     "https://manual.mikrotik.com/docs/getting-started/routeros-licensing.md": {
       "title": "RouterOS License Keys",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/routeros-licensing.md",
       "path": "docs/getting-started/routeros-licensing.md",
-      "sha256": "30425ad892ca9e14e66e30d11587c5650cdfba7292601f821e351ed7090ba393"
+      "sha256": "cb2a35b91f938c23772d492eee414a84f2df770a9af22ffdff0a94594be1eda2"
     },
     "https://manual.mikrotik.com/docs/getting-started/routeros-licensing/chr.md": {
       "title": "Cloud Hosted Router, CHR",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/routeros-licensing/chr.md",
       "path": "docs/getting-started/routeros-licensing/chr.md",
-      "sha256": "5dd7d1d56e7404c30eb7ff50bbdc5fac4d3e224ec98050038ef5d50f5ed7fbad"
+      "sha256": "a1ec2c0b24240b1aa24808f879fcf8e2d036bed6174a02c7fe1409824b30c1e1"
     },
     "https://manual.mikrotik.com/docs/getting-started/routeros-licensing/chr/chr-licensing.md": {
       "title": "CHR: Licensing",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/routeros-licensing/chr/chr-licensing.md",
       "path": "docs/getting-started/routeros-licensing/chr/chr-licensing.md",
-      "sha256": "007d23c4a61fbe0ef37f7292da87217e8bca2bca37b44484512b88663dd5139c"
+      "sha256": "b9a825d5a380ba6bd614aa09fa9b2baa3e773a221d54a958750104271a0e4c94"
     },
     "https://manual.mikrotik.com/docs/getting-started/routeros-licensing/mikrotik-hardware.md": {
       "title": "MikroTik Hardware Licensing",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/routeros-licensing/mikrotik-hardware.md",
       "path": "docs/getting-started/routeros-licensing/mikrotik-hardware.md",
-      "sha256": "353064f941ba17e3f0c5a9cadb71e6f83a9b49fca5ab60947c3a2652f2ac3c7e"
+      "sha256": "f4da5f0d125133abc98496b0bd998048a9b6c8006d18dca16f88ad8e26c04eb7"
     },
     "https://manual.mikrotik.com/docs/getting-started/routeros-licensing/x86.md": {
       "title": "x86 Licensing",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/routeros-licensing/x86.md",
       "path": "docs/getting-started/routeros-licensing/x86.md",
-      "sha256": "477f48550d3357da9079a51fdb18848375f4c72d88e2273531a54bdd09877707"
+      "sha256": "19a8f17b1751166235a77c669a095dafc791385c1f330c52d6a58e831e89443f"
     },
     "https://manual.mikrotik.com/docs/getting-started/software-specifications.md": {
       "title": "Software Specifications",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/software-specifications.md",
       "path": "docs/getting-started/software-specifications.md",
-      "sha256": "a1aec5daaf6fd779de71f09b775a78bb8f448a598ae870ca9c4f625d16ae3c5a"
+      "sha256": "fb3c9713de1e12add3d5ea77bd054289bd354859dfca9e63b6ade6c6f38191da"
     },
     "https://manual.mikrotik.com/docs/getting-started/software-specifications/feature-support-based-on-architecture.md": {
       "title": "Feature support based on architecture",
       "markdown_url": "https://manual.mikrotik.com/docs/getting-started/software-specifications/feature-support-based-on-architecture.md",
       "path": "docs/getting-started/software-specifications/feature-support-based-on-architecture.md",
-      "sha256": "6f63c766792fac4060d1ac1234551cf2a47d0cf044a5fd97e30421e22f523546"
+      "sha256": "5746ba0da1dc8073cb60a8a481925252fceca0908bd51e1fb3420529f452439e"
     },
     "https://manual.mikrotik.com/docs/getting-started/upgrading-to-v7.md": {
       "title": "Upgrading to v7",
@@ -365,7 +365,7 @@
       "title": "Device mode",
       "markdown_url": "https://manual.mikrotik.com/docs/system-information-and-utilities/device-mode.md",
       "path": "docs/system-information-and-utilities/device-mode.md",
-      "sha256": "2b6513c6aa30c7f911ee9647baead911cd1e575c3a46c714eaded0766266cc2c"
+      "sha256": "3b351915bb44771abfb7d7427d11bb385d60874c495b85d3957c2d07989162de"
     },
     "https://manual.mikrotik.com/docs/system-information-and-utilities/e-mail.md": {
       "title": "Email",
@@ -515,7 +515,7 @@
       "title": "Traffic Generator",
       "markdown_url": "https://manual.mikrotik.com/docs/diagnostics-monitoring-and-troubleshooting/traffic-generator.md",
       "path": "docs/diagnostics-monitoring-and-troubleshooting/traffic-generator.md",
-      "sha256": "7987416cfb6172d73a2d0a7f262e198b2da0879a54d07ade6e4033a1ef9ecae8"
+      "sha256": "960ef983d095b839e05eddd2ab2fbb83f87146e11c288cdc968ededca651a2f7"
     },
     "https://manual.mikrotik.com/docs/diagnostics-monitoring-and-troubleshooting/netwatch.md": {
       "title": "Netwatch",
@@ -731,13 +731,13 @@
       "title": "Wireless",
       "markdown_url": "https://manual.mikrotik.com/docs/wireless.md",
       "path": "docs/wireless.md",
-      "sha256": "f54b2a75cc9d6e84531a6c662fae6427a08f0e47d0e9dc4ea7a67ed3905ad9d2"
+      "sha256": "cb5eecbca6949279880ccf8ebf19d18e4d6a761ff98103fbaf7c4c84c2afe6ce"
     },
     "https://manual.mikrotik.com/docs/wireless/wifi.md": {
       "title": "Wi-Fi",
       "markdown_url": "https://manual.mikrotik.com/docs/wireless/wifi.md",
       "path": "docs/wireless/wifi.md",
-      "sha256": "7b80feaf0ffa4beffb839b188734732b26227619ab089ab02cbd3759edc4c8bb"
+      "sha256": "2f59f85fa40c0ad7cb9127e224584198fb718862263bbaed74ee8166e60aa6d4"
     },
     "https://manual.mikrotik.com/docs/wireless/wifi/capsman.md": {
       "title": "WiFi CAPsMAN",
@@ -761,7 +761,7 @@
       "title": "Enterprise Wi-Fi and MAC authentication with User Manager",
       "markdown_url": "https://manual.mikrotik.com/docs/wireless/wifi/configuring-enterprise-and-mac-authentication.md",
       "path": "docs/wireless/wifi/configuring-enterprise-and-mac-authentication.md",
-      "sha256": "789d4bfa00e5f003a5513f013bd65f84738b19384002de91bb8ac1996ecd3f0e"
+      "sha256": "1ec969aceb1ff22eb88b5e492f9e864c95c7f3197ed4c2f19487e69722f1a3de"
     },
     "https://manual.mikrotik.com/docs/wireless/wifi/configuring-meshpoint.md": {
       "title": "Configuring MeshPoint",
@@ -773,31 +773,31 @@
       "title": "Configuring outdoor CPE to AP links",
       "markdown_url": "https://manual.mikrotik.com/docs/wireless/wifi/configuring-outdoor-cpe-to-ap-links.md",
       "path": "docs/wireless/wifi/configuring-outdoor-cpe-to-ap-links.md",
-      "sha256": "21a85ef8573107a64086ecc54aa9d87bce31df93258d6d044c3fd08bd52f392a"
+      "sha256": "1235bda7d5516e3f1bce64863b1adf50e417c07d5ff03f535433f5d85f24bd36"
     },
     "https://manual.mikrotik.com/docs/wireless/wifi/configuring-ppsk.md": {
       "title": "Per-device passphrases and VLANs on one SSID",
       "markdown_url": "https://manual.mikrotik.com/docs/wireless/wifi/configuring-ppsk.md",
       "path": "docs/wireless/wifi/configuring-ppsk.md",
-      "sha256": "8e1acafaaf8d4e084940a8c4b70ecfee0039c2fe4918bba13f00d0b289341145"
+      "sha256": "27bfb608af7db0dfd81a2ef914ea96dceae47ab0f7185b46b7cf2aaf310a7624"
     },
     "https://manual.mikrotik.com/docs/wireless/wifi/configuring-repeater.md": {
       "title": "Configuring a wireless repeater",
       "markdown_url": "https://manual.mikrotik.com/docs/wireless/wifi/configuring-repeater.md",
       "path": "docs/wireless/wifi/configuring-repeater.md",
-      "sha256": "307aa0bebcfb4c94a1bab1dc8b14c320f10d497618d186270bc9417dcf4ecbfa"
+      "sha256": "531506e68254658dca1e1a906b9118b8ce2ee518945b14d71eec177652ce99a3"
     },
     "https://manual.mikrotik.com/docs/wireless/wifi/configuring-standalone-access-point.md": {
       "title": "Configuring standalone access point",
       "markdown_url": "https://manual.mikrotik.com/docs/wireless/wifi/configuring-standalone-access-point.md",
       "path": "docs/wireless/wifi/configuring-standalone-access-point.md",
-      "sha256": "5f17c3d5a307ac7f587e071c80dc653766d3d181b830c9badbb628e3893c6c35"
+      "sha256": "27fb0d1feab876afac7e9ebbc6b792b0733cfb05a8277d14852fa47dd9c1c2fb"
     },
     "https://manual.mikrotik.com/docs/wireless/wifi/configuring-steering.md": {
       "title": "Steering clients between access points",
       "markdown_url": "https://manual.mikrotik.com/docs/wireless/wifi/configuring-steering.md",
       "path": "docs/wireless/wifi/configuring-steering.md",
-      "sha256": "2b18c5946947b251a2562ff69185a19d53647438fe5b2ddc2ad5739e2aba1d0c"
+      "sha256": "0c86dbaffafacd2d20053525e3fb90b5234005b21f00819c27bfb6ced004359c"
     },
     "https://manual.mikrotik.com/docs/wireless/wifi/first-steps-hap-be3-media.md": {
       "title": "First steps with the hAP beÂ³ Media",
@@ -809,7 +809,7 @@
       "title": "Interworking for WiFi6",
       "markdown_url": "https://manual.mikrotik.com/docs/wireless/wifi/interworking-for-wifi6.md",
       "path": "docs/wireless/wifi/interworking-for-wifi6.md",
-      "sha256": "91b5e01a4356b5c8bbb3c12edd799f33afd611670f10cf1376260a1b9c6dc56a"
+      "sha256": "fdff125e7e8436c6cb620fcb465d35372c3e4f0f87c1161a52c36a4fd200720b"
     },
     "https://manual.mikrotik.com/docs/wireless/wifi/multi-link-operation.md": {
       "title": "Multi-Link Operation (MLO)",
@@ -821,13 +821,13 @@
       "title": "Wi-Fi 5 (802.11ac)",
       "markdown_url": "https://manual.mikrotik.com/docs/wireless/wifi-ac.md",
       "path": "docs/wireless/wifi-ac.md",
-      "sha256": "638f2bdf1206b67dde2f10f49774b600823f26a6ad60a82afbf134125d817803"
+      "sha256": "afa1ddaec2b4bb62f8c4458c419aadf3f0515410e79aa4fbe9065f6422090f53"
     },
     "https://manual.mikrotik.com/docs/wireless/abgn.md": {
       "title": "802.11 a/b/g/n",
       "markdown_url": "https://manual.mikrotik.com/docs/wireless/abgn.md",
       "path": "docs/wireless/abgn.md",
-      "sha256": "e9f66d51ea821cde236442339e0e7ffbaebd04ca2ba4aaac4299f1b47c58c676"
+      "sha256": "6d4da46f87774863a485010d3d9670e2f75e6ae18d25c510f76c6e48031fbb56"
     },
     "https://manual.mikrotik.com/docs/wireless/abgn/capsman.md": {
       "title": "CAPsMAN for the wireless package",
@@ -848,46 +848,46 @@
       "sha256": "e8d65f25ec7262eb3493933c4672118da39af5da78cafb84edf9132c64b7ba63"
     },
     "https://manual.mikrotik.com/docs/wireless/abgn/hwmpplus-mesh.md": {
-      "title": "HWMPplus mesh",
+      "title": "HWMP+ mesh",
       "markdown_url": "https://manual.mikrotik.com/docs/wireless/abgn/hwmpplus-mesh.md",
       "path": "docs/wireless/abgn/hwmpplus-mesh.md",
-      "sha256": "04fe29f2389ac02399cd439fadbc4a0ea798309575e5bc5b0392c79b3f429b9d"
+      "sha256": "f171fb60b465d9964140e10b7ce1cffec1fb04fc03a8e208acf4054be49c779d"
     },
     "https://manual.mikrotik.com/docs/wireless/abgn/interworking-profiles.md": {
-      "title": "Interworking Profiles",
+      "title": "Interworking profiles",
       "markdown_url": "https://manual.mikrotik.com/docs/wireless/abgn/interworking-profiles.md",
       "path": "docs/wireless/abgn/interworking-profiles.md",
-      "sha256": "851189bccf63f4b3c35cc997c1beef4cbf9c95cc5198e42115197632bcf1e4f7"
+      "sha256": "866bf00a08efeabf8fe2b404cf958da2a2f1650e93225573e7610d6d97a5123c"
     },
     "https://manual.mikrotik.com/docs/wireless/abgn/nv2.md": {
       "title": "Nv2",
       "markdown_url": "https://manual.mikrotik.com/docs/wireless/abgn/nv2.md",
       "path": "docs/wireless/abgn/nv2.md",
-      "sha256": "6dfdf788d737881b1f4ad2ca7bc97b08a9befe70b03f5f5e09b950b1a780bffb"
+      "sha256": "469fcf84078caeeeff3c05d18c1d46ae9fe2865b090fb69f17d97fd650ae598b"
     },
     "https://manual.mikrotik.com/docs/wireless/abgn/spectral-scan.md": {
       "title": "Spectral scan",
       "markdown_url": "https://manual.mikrotik.com/docs/wireless/abgn/spectral-scan.md",
       "path": "docs/wireless/abgn/spectral-scan.md",
-      "sha256": "9827aec927e61e2e4336ce4b2468cfccfcd34c200eaf09151118cc8bf430b117"
+      "sha256": "ab4bd06b7289c5a6015d37005226c456f9143dcf79961afc79f81a78362c7b4d"
     },
     "https://manual.mikrotik.com/docs/wireless/abgn/vlans-on-wireless.md": {
-      "title": "VLANs on Wireless",
+      "title": "VLANs on wireless",
       "markdown_url": "https://manual.mikrotik.com/docs/wireless/abgn/vlans-on-wireless.md",
       "path": "docs/wireless/abgn/vlans-on-wireless.md",
-      "sha256": "2e046be545c5561514525a89660b85f36a3ebd486dcdf75d38fa68280d637f95"
+      "sha256": "6b9cfa2173904ec78e79e2676cb8d41489e23dfa695c177b43ba6eb64fa9560e"
     },
     "https://manual.mikrotik.com/docs/wireless/abgn/wireless-interface.md": {
-      "title": "Wireless Interface",
+      "title": "wireless-interface",
       "markdown_url": "https://manual.mikrotik.com/docs/wireless/abgn/wireless-interface.md",
       "path": "docs/wireless/abgn/wireless-interface.md",
-      "sha256": "ac891c0370099fe191f96a0fbb3bfbb012716f688e3d09dcd5e7d600be66678b"
+      "sha256": "465bd79e43d71ddfe991a6c1688c17f3a0e8819154faffb7a1b3a1bfc53c8f2e"
     },
     "https://manual.mikrotik.com/docs/wireless/abgn/wireless-troubleshooting.md": {
-      "title": "Wireless Troubleshooting",
+      "title": "Wireless troubleshooting",
       "markdown_url": "https://manual.mikrotik.com/docs/wireless/abgn/wireless-troubleshooting.md",
       "path": "docs/wireless/abgn/wireless-troubleshooting.md",
-      "sha256": "8ff4b7750c81631b6035f558598879a7a098ba616e8cb07f16b6a912bf3b1275"
+      "sha256": "8c4dc45ac449a1dd9ee79b28b47c216e4563eacf7d612093825e3b6890775022"
     },
     "https://manual.mikrotik.com/docs/wireless/w60g.md": {
       "title": "W60G",
@@ -935,19 +935,19 @@
       "title": "Case studies",
       "markdown_url": "https://manual.mikrotik.com/docs/wireless/user-guides.md",
       "path": "docs/wireless/user-guides.md",
-      "sha256": "1d0504001873a65775637310f5147bf62cb3119889ef1e706389a4704a0edef5"
+      "sha256": "a46660dc3a05c6b79d15c4100c0aa309e9e8b5e98375c55b78dd03ca84b4af09"
     },
     "https://manual.mikrotik.com/docs/wireless/user-guides/enterprise-wireless-security-user.md": {
-      "title": "Enterprise wireless security with User Manager v5",
+      "title": "Enterprise wireless security with User Manager",
       "markdown_url": "https://manual.mikrotik.com/docs/wireless/user-guides/enterprise-wireless-security-user.md",
       "path": "docs/wireless/user-guides/enterprise-wireless-security-user.md",
-      "sha256": "a02c15ac7e8b4d632091b15a2e03b81caae038ef549a907b0dab591718fdf0fa"
+      "sha256": "0077cd65c70e4976f9f34378fe87449c0d5538cc8871314ca8bce942b1c0c100"
     },
     "https://manual.mikrotik.com/docs/wireless/user-guides/wireless-station-modes.md": {
       "title": "Wireless Station Modes",
       "markdown_url": "https://manual.mikrotik.com/docs/wireless/user-guides/wireless-station-modes.md",
       "path": "docs/wireless/user-guides/wireless-station-modes.md",
-      "sha256": "bb21b77476d2fd50c25e353cf2c6db39d685884ed45b761fc3b88a88402401f5"
+      "sha256": "8ef97e2375f02b46d646495f2f135d97e53ae02e7329a810a8d3ecbf0d466640"
     },
     "https://manual.mikrotik.com/docs/mobile-networking.md": {
       "title": "Mobile Networking",
@@ -1031,7 +1031,7 @@
       "title": "L3 Hardware Offloading",
       "markdown_url": "https://manual.mikrotik.com/docs/bridging-and-switching/l3-hardware-offloading.md",
       "path": "docs/bridging-and-switching/l3-hardware-offloading.md",
-      "sha256": "212afe1f7cf3a338dcba41f11ba4d0b73495c440041bbcca52af3436c9ae6f74"
+      "sha256": "1a5d9328248462c504faca054d8406f309df1844df5eaca2a4b7e90856ad2436"
     },
     "https://manual.mikrotik.com/docs/bridging-and-switching/quality-of-service.md": {
       "title": "Quality of Service",
@@ -1865,7 +1865,7 @@
       "title": "Certificates",
       "markdown_url": "https://manual.mikrotik.com/docs/authentication-authorization-accounting/certificates.md",
       "path": "docs/authentication-authorization-accounting/certificates.md",
-      "sha256": "a11fd003f16920234be2df4e2c934d560ac42107979ee3f7dee650a927c895ca"
+      "sha256": "c53a73982ef2524ceb7a1d20b9fd15b2af46b1805ce8d47f5707d3b57e464a4a"
     },
     "https://manual.mikrotik.com/docs/authentication-authorization-accounting/dot1x.md": {
       "title": "Dot1X",
@@ -1943,7 +1943,7 @@
       "title": "Multi-chassis Link Aggregation Group",
       "markdown_url": "https://manual.mikrotik.com/docs/high-availability-solutions/multi-chassis-link-aggregation-group.md",
       "path": "docs/high-availability-solutions/multi-chassis-link-aggregation-group.md",
-      "sha256": "f70db174fccbba56b3ca955165fffa82e31326cea72100961f5a6b73c1ebdc94"
+      "sha256": "63efb20e7ca8a3a9f73137d97b4da4356ede3b84ac5de6f1f497556f76a4d477"
     },
     "https://manual.mikrotik.com/docs/high-availability-solutions/user-guides/bonding-examples.md": {
       "title": "Bonding Examples",
@@ -3461,7 +3461,7 @@
       "title": "/interface/bridge",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/bridge.md",
       "path": "docs/cli-reference/interface/bridge.md",
-      "sha256": "6c49908a57c2999119991cf9e86308ef82bdba83773efb9e43e9b4bac8842ce1"
+      "sha256": "7e74d402bff5cc4f6ccb6e184f9ea3ff24b13884f924be14aa40734dfcfa53ad"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/bridge/calea.md": {
       "title": "/interface/bridge/calea",
@@ -4229,19 +4229,19 @@
       "title": "/interface/mesh",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/mesh.md",
       "path": "docs/cli-reference/interface/mesh.md",
-      "sha256": "715a3eef68437e2d564cd2e3a8ddd72554b6f6339ff144b927b63d080f6cc4c2"
+      "sha256": "14cc48fa17d416cba6a0f612f7502c8546bf4e4c2c7f0611510da21fd68e9e14"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/mesh/fdb.md": {
       "title": "/interface/mesh/fdb",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/mesh/fdb.md",
       "path": "docs/cli-reference/interface/mesh/fdb.md",
-      "sha256": "abd06562903b2a91279dd2934259b8885d0ca3b9f0ca70e3772263cd75353a35"
+      "sha256": "9a6cc2961fd8b5f643c30783ec9e5957843d605d38c310ebf9974cde2599a985"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/mesh/port.md": {
       "title": "/interface/mesh/port",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/mesh/port.md",
       "path": "docs/cli-reference/interface/mesh/port.md",
-      "sha256": "32da38ce6942280747f67b0171d564e5fd073efebc557a2ad07878453fc7fe08"
+      "sha256": "f1f0d813f32c942a996b363f43fd67dbd7c30ebf57e517721f74b98d42913059"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/mesh/traceroute.md": {
       "title": "/interface/mesh/traceroute",
@@ -4595,19 +4595,19 @@
       "title": "/interface/wifi",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wifi.md",
       "path": "docs/cli-reference/interface/wifi.md",
-      "sha256": "105a18f42529686dd9f246d9ce093a5a6a75a7c30fe8f41b90f00da10470552c"
+      "sha256": "9d65367701749d36b6d6728de179759126f54b3f2cffd0e64d94d9d520950cde"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/aaa.md": {
       "title": "/interface/wifi/aaa",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/aaa.md",
       "path": "docs/cli-reference/interface/wifi/aaa.md",
-      "sha256": "d2423784986fb8a248b9ca52083a9193a8ed8e61d6aa3eed77f676d36c6b31f3"
+      "sha256": "f2787116c1ad88838baa6dbe779fbe3ad0d71e5eb1a6ae6788e748604872e2b2"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/access-list.md": {
       "title": "/interface/wifi/access-list",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/access-list.md",
       "path": "docs/cli-reference/interface/wifi/access-list.md",
-      "sha256": "7f06f6c98bdae9f75d77870ddcecc8efb851d8b499e718e6505cda65d1145a08"
+      "sha256": "60de5b9408ffac87a25cfb67651b19a8d66f5a969ba7dd8b94a80af85988d412"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/cap.md": {
       "title": "/interface/wifi/cap",
@@ -4649,13 +4649,13 @@
       "title": "/interface/wifi/channel",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/channel.md",
       "path": "docs/cli-reference/interface/wifi/channel.md",
-      "sha256": "9ead313512c904a5cb582742de52dc01f6b6d6bef752696acb490842dbf091df"
+      "sha256": "b47e51b79e0339b78ebd7a84b44fc04ba4f04d687c2bbb63a08231491c6af179"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/configuration.md": {
       "title": "/interface/wifi/configuration",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/configuration.md",
       "path": "docs/cli-reference/interface/wifi/configuration.md",
-      "sha256": "6e33af6334a9f3fd394efe2caf2f939a9830720d7141ebbef6c9db2fd91181f4"
+      "sha256": "ed1ac0873546ec98923920e8a62ee834c5365daae0869095afc2c07ba059056b"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/dashboard/settings.md": {
       "title": "/interface/wifi/dashboard/settings",
@@ -4685,7 +4685,7 @@
       "title": "/interface/wifi/datapath",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/datapath.md",
       "path": "docs/cli-reference/interface/wifi/datapath.md",
-      "sha256": "dbf1a879d03cb18ee04f9f99b042b5bf07a63e6594c5e0f6309cf4d9ad4f5e19"
+      "sha256": "c432331e2130aa615179fc6ff563ad65a40c96dd0656fa6ecbf16fa1de19383e"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/devel.md": {
       "title": "/interface/wifi/devel",
@@ -4733,19 +4733,19 @@
       "title": "/interface/wifi/flat-snoop",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/flat-snoop.md",
       "path": "docs/cli-reference/interface/wifi/flat-snoop.md",
-      "sha256": "355fe057897bcccd676c5fa50aea2b2e79942e96c1fa0a5f3d3feb952fb66ec4"
+      "sha256": "6655e3cb4373254c8966ad29482f914fbb0e60c9029ca00aa57b5910d54a8f51"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/frequency-scan.md": {
       "title": "/interface/wifi/frequency-scan",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/frequency-scan.md",
       "path": "docs/cli-reference/interface/wifi/frequency-scan.md",
-      "sha256": "6e00be0b3ac2d0c7a6940be985309e96d7d22989728b0f5a968e212efd4d13e0"
+      "sha256": "1660d3b3d25f957fe5a27695b35e8d5e14693f930b526519a130865723d066ae"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/interworking.md": {
       "title": "/interface/wifi/interworking",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/interworking.md",
       "path": "docs/cli-reference/interface/wifi/interworking.md",
-      "sha256": "7b22dc528672644f1fb10a0dcd36a032e4e767e6de94593b65ac04fedb57e83b"
+      "sha256": "5e5922dd5a397347fb6c760ef3473d56377cd702340a4a1834cb4b9be0f1173d"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/liberate.md": {
       "title": "/interface/wifi/liberate",
@@ -4769,13 +4769,13 @@
       "title": "/interface/wifi/network",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/network.md",
       "path": "docs/cli-reference/interface/wifi/network.md",
-      "sha256": "1940cae69016ba1d68d6e8bef444137c692e3e9f57d75bb65f97dd12bb327086"
+      "sha256": "5c1429e0c42e36a68ce783690351eb9d8f40e8bb4064d4c2d725ff6e71ecba7d"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/network/radio.md": {
       "title": "/interface/wifi/network/radio",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/network/radio.md",
       "path": "docs/cli-reference/interface/wifi/network/radio.md",
-      "sha256": "38ae712f99283c897900aa18dfb27fed173b3534782f5977e87754f3e17bb38f"
+      "sha256": "c4ab708a6a811fcb1b7b8461183742d7c89fe28a5baa3aace3f0d526398be119"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/provisioning.md": {
       "title": "/interface/wifi/provisioning",
@@ -4787,7 +4787,7 @@
       "title": "/interface/wifi/radio",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/radio.md",
       "path": "docs/cli-reference/interface/wifi/radio.md",
-      "sha256": "1f238b69e5870534bd4edaf705320b8cb40c704c344d5ce854b0ae95e592c428"
+      "sha256": "9ab98f699741b43d0e57a8033d67b070f3ffd9821d3cd682769ba1445c18613b"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/radio/provision.md": {
       "title": "/interface/wifi/radio/provision",
@@ -4805,13 +4805,13 @@
       "title": "/interface/wifi/radio/settings",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/radio/settings.md",
       "path": "docs/cli-reference/interface/wifi/radio/settings.md",
-      "sha256": "e2d95f2a069628bcea259bfb2390ec7489abf28c1572f13c00bafc02b5408c61"
+      "sha256": "d4a6d2d8dedd2b35de156b89da6fa27890cd037bd54102ff7eff3453c17cdc6e"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/registration-table.md": {
       "title": "/interface/wifi/registration-table",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/registration-table.md",
       "path": "docs/cli-reference/interface/wifi/registration-table.md",
-      "sha256": "2a7aa3b387284f3c090b3af94143bfe542bbe81db7d261af268eb9006e2ab3cf"
+      "sha256": "578dc68788a1056974e5460f2cb7b448de7d0b26c07a47f2f8fe46118ef587a2"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/reset-mac-address.md": {
       "title": "/interface/wifi/reset-mac-address",
@@ -4829,37 +4829,37 @@
       "title": "/interface/wifi/scan",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/scan.md",
       "path": "docs/cli-reference/interface/wifi/scan.md",
-      "sha256": "8ad3461cb467273707d24058984933482e21cb9b7708b704f1d9ed4e4605b9c7"
+      "sha256": "347090317833ca905dfc64d8b1c92e00349373f3879ddd4e4c8697acb60fb837"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/security.md": {
       "title": "/interface/wifi/security",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/security.md",
       "path": "docs/cli-reference/interface/wifi/security.md",
-      "sha256": "ec7bc92860b32b9cdc80047c07f7fb5f393fe83e2641759622b3f64bc897d095"
+      "sha256": "64f77dd9c5b9213d236d2f4843679787dbbffe866d7e0616dc5897770d9c7351"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/security/multi-passphrase.md": {
       "title": "/interface/wifi/security/multi-passphrase",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/security/multi-passphrase.md",
       "path": "docs/cli-reference/interface/wifi/security/multi-passphrase.md",
-      "sha256": "be12f4a17acc3dedc8b830f71fd8ae003b7269702afd86470495939c6efe7608"
+      "sha256": "46fc159bf4b9dcd40c3e4b7a36641cf42cc57de28fd7fa69069f55d24122b944"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/sniffer.md": {
       "title": "/interface/wifi/sniffer",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/sniffer.md",
       "path": "docs/cli-reference/interface/wifi/sniffer.md",
-      "sha256": "44bb684ec8cc0fabc5bd887c173f781c54bc2c31ec1c1bb1417341fa187f0656"
+      "sha256": "3e0f5928c98c4627ab1be5270e665a5adb92b4cf1744458b93cadefaa0736a64"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/spectral-scan.md": {
       "title": "/interface/wifi/spectral-scan",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/spectral-scan.md",
       "path": "docs/cli-reference/interface/wifi/spectral-scan.md",
-      "sha256": "0a26d1ec927a88a9249f0801d58514f5a09ec0d73530c82bc85bde11c95d41f2"
+      "sha256": "a3cbf0ec542514581c6d925166fbad9ee5813ccce87383d8cf28c16904ab615a"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/steering.md": {
       "title": "/interface/wifi/steering",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/steering.md",
       "path": "docs/cli-reference/interface/wifi/steering.md",
-      "sha256": "293ab891ca2a3be3a2ff4abd4c775ecd5888b7462707bfaa36109d1d74313dad"
+      "sha256": "259db783e0b541d79c5b3651c5a81e7d33e66e6e3f57da3c171453bd11ab05fb"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/steering/neighbor-group.md": {
       "title": "/interface/wifi/steering/neighbor-group",
@@ -4877,7 +4877,7 @@
       "title": "/interface/wifi/wps-client",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/wps-client.md",
       "path": "docs/cli-reference/interface/wifi/wps-client.md",
-      "sha256": "95939213a3961a93096101575f341c72f7bb68e6b36806cc66a8bfd0cd75f44f"
+      "sha256": "e8c02db9c98c57bd4166bd15852be734b9b144bd315f7a82d3b76487ed15a165"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wifi/wps-push-button.md": {
       "title": "/interface/wifi/wps-push-button",
@@ -4919,19 +4919,19 @@
       "title": "/interface/wireless",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wireless.md",
       "path": "docs/cli-reference/interface/wireless.md",
-      "sha256": "098240e369107b21951b3ed46cee9d8d2b5378deb3dd65ee48edb302f6a0c620"
+      "sha256": "7569994d1d16c0fc0440dec361e86aa3cab1eb74c45921b39587c329eddf7de8"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wireless/access-list.md": {
       "title": "/interface/wireless/access-list",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wireless/access-list.md",
       "path": "docs/cli-reference/interface/wireless/access-list.md",
-      "sha256": "f929dd95bf5c76e53a8d855800353de3d9627b98858cb87ecaef33add9c65388"
+      "sha256": "12f8c9d74346db1a66422f821a58c0b019e5689eef822ed98a93e843e692c6ad"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wireless/align.md": {
       "title": "/interface/wireless/align",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wireless/align.md",
       "path": "docs/cli-reference/interface/wireless/align.md",
-      "sha256": "d45dbc730856f4a35bc02130e646a0e550264af74ec7a2cfe112ae5c2d8ec88c"
+      "sha256": "a3af8059ff7ef1dba4cde228672aa75213df0670bf96162a10fa812ce447cf4b"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wireless/align/monitor.md": {
       "title": "/interface/wireless/align/monitor",
@@ -4961,7 +4961,7 @@
       "title": "/interface/wireless/connect-list",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wireless/connect-list.md",
       "path": "docs/cli-reference/interface/wireless/connect-list.md",
-      "sha256": "62dcc9f2a94f00f2a13efed31312e74e33bb92af01ac1afff953e19eab53835d"
+      "sha256": "1f20e25b1bf572ae669fd2a76ed510714bcb484c88a9dc3d1e2730e82a97658f"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wireless/frequency-monitor.md": {
       "title": "/interface/wireless/frequency-monitor",
@@ -5015,13 +5015,13 @@
       "title": "/interface/wireless/interworking-profiles",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wireless/interworking-profiles.md",
       "path": "docs/cli-reference/interface/wireless/interworking-profiles.md",
-      "sha256": "1e918777007d5bb82e19b4d2357126816738e1e8eaff705b7cb2f2c52eb2625a"
+      "sha256": "b3796c7721c021b238fe08e83b5411869dcb412125f7bad786a4f4740d7784cb"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wireless/manual-tx-power-table.md": {
       "title": "/interface/wireless/manual-tx-power-table",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wireless/manual-tx-power-table.md",
       "path": "docs/cli-reference/interface/wireless/manual-tx-power-table.md",
-      "sha256": "0d2fce69f0d95a8e65226a0f98e179464637a1f56f5147e8a324f10e87dab247"
+      "sha256": "af35651c88b0b8b01cbab351e2a4f8c7300c42be16d1c26ba41703693fe112b0"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wireless/monitor.md": {
       "title": "/interface/wireless/monitor",
@@ -5033,7 +5033,7 @@
       "title": "/interface/wireless/nstreme-dual",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wireless/nstreme-dual.md",
       "path": "docs/cli-reference/interface/wireless/nstreme-dual.md",
-      "sha256": "afcdb5b6e010a6e85a621a84f4bce4b229f6dea4cacd550249440854a6709379"
+      "sha256": "48195549c5cb5a20c5b04fd6954a53d4fcf4d2e6a01c21af7cfd1a571bf53cca"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wireless/nstreme-dual/monitor.md": {
       "title": "/interface/wireless/nstreme-dual/monitor",
@@ -5051,13 +5051,13 @@
       "title": "/interface/wireless/nstreme",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wireless/nstreme.md",
       "path": "docs/cli-reference/interface/wireless/nstreme.md",
-      "sha256": "3079b84fc274fff1134dd92e44d4902e8f458d10a1c2f54b3db1b2ba2d904982"
+      "sha256": "1f390dacc506411e6b7ccc02d8b48f816bbe612a2472ffb7822fdeab49fb9bf4"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wireless/registration-table.md": {
       "title": "/interface/wireless/registration-table",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wireless/registration-table.md",
       "path": "docs/cli-reference/interface/wireless/registration-table.md",
-      "sha256": "2e2a96a527b8b2076cee959fc6e1fe5afefe99da5a0476ddc3adb40911c24352"
+      "sha256": "db8997456f0bdbaaf9f5e9123a732b4a508c3d82442679e2c25ca4e067a5f4d0"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wireless/registration-table/reset-counters.md": {
       "title": "/interface/wireless/registration-table/reset-counters",
@@ -5087,7 +5087,7 @@
       "title": "/interface/wireless/security-profiles",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wireless/security-profiles.md",
       "path": "docs/cli-reference/interface/wireless/security-profiles.md",
-      "sha256": "650a5c3efee9542f017c4528bc40ad07eab2dce978bba302685c6a89d45caa48"
+      "sha256": "1d23a3aef8929ea6d235454d4542eac1c252ff97a2ad77c3755b7f87c4d1f95d"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wireless/setup-repeater.md": {
       "title": "/interface/wireless/setup-repeater",
@@ -5099,7 +5099,7 @@
       "title": "/interface/wireless/sniffer",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wireless/sniffer.md",
       "path": "docs/cli-reference/interface/wireless/sniffer.md",
-      "sha256": "33c7c51fe6037644bea3c829a0bea6ffb4628c6b982a19ca0cff4aeb676068eb"
+      "sha256": "72c14970b9c9d9277293661e98d81f2749a7612b12d2e3427bde5ec10fa60d0f"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wireless/sniffer/packet.md": {
       "title": "/interface/wireless/sniffer/packet",
@@ -5147,7 +5147,7 @@
       "title": "/interface/wireless/wds",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/wireless/wds.md",
       "path": "docs/cli-reference/interface/wireless/wds.md",
-      "sha256": "6c02a7c7af6697c051b528d8b67ab2804beeadf543b0a5690d6882fe5b941d2c"
+      "sha256": "b6e894e5fe9afa734db6c7ee4c2de5df2a998a4647cb4646d6e8695efed02f55"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/wireless/wds/monitor.md": {
       "title": "/interface/wireless/wds/monitor",
@@ -7751,13 +7751,13 @@
       "title": "/system/default-configuration",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/system/default-configuration.md",
       "path": "docs/cli-reference/system/default-configuration.md",
-      "sha256": "2c4e2cdff49bf17ca4e9c8563e72ec8ed301aec2c3ce1a5163eef1c805693ca3"
+      "sha256": "27cee9cb2592998d1733106ba181234377706d3e82c12b6f295ab716ddcb671e"
     },
     "https://manual.mikrotik.com/docs/cli-reference/system/default-configuration/caps-mode-script.md": {
       "title": "/system/default-configuration/caps-mode-script",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/system/default-configuration/caps-mode-script.md",
       "path": "docs/cli-reference/system/default-configuration/caps-mode-script.md",
-      "sha256": "d048f2966d967cab84437dd27131e3dda511106f67ccaeaf015973e2d16c562e"
+      "sha256": "91bbf0c5bea089d0e5b2aa506b6b8b61a9b5bce5f683d2ae9d7c2af48fa4bfac"
     },
     "https://manual.mikrotik.com/docs/cli-reference/system/default-configuration/custom-script.md": {
       "title": "/system/default-configuration/custom-script",
@@ -7769,7 +7769,7 @@
       "title": "/system/default-configuration/script",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/system/default-configuration/script.md",
       "path": "docs/cli-reference/system/default-configuration/script.md",
-      "sha256": "9439389f05381f1b29f2ac5f1dcd9f5d37c46f526d255fa4633c380b906d6252"
+      "sha256": "a94769178886d241787fafa8bc7e2215635d9e12c03bd719b8d531007ab1f6b6"
     },
     "https://manual.mikrotik.com/docs/cli-reference/system/default-configuration/wps-sync-mode-script.md": {
       "title": "/system/default-configuration/wps-sync-mode-script",
@@ -8111,7 +8111,7 @@
       "title": "/system/resource",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/system/resource.md",
       "path": "docs/cli-reference/system/resource.md",
-      "sha256": "7676bc3993ccc8dccafa6b70daef7d33b56448a6bcc9766468f211091196f198"
+      "sha256": "db0398211e8d6ae2fa645db1f7c6937c464e3f5ceb457a18d915f2fa817bd5db"
     },
     "https://manual.mikrotik.com/docs/cli-reference/system/resource/cpu.md": {
       "title": "/system/resource/cpu",
@@ -8183,7 +8183,7 @@
       "title": "/system/routerboard",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/system/routerboard.md",
       "path": "docs/cli-reference/system/routerboard.md",
-      "sha256": "16370c3684d362a1673b3411a55458413a3122dfc97ff9fbb485749e321579eb"
+      "sha256": "6dac6266050ff4bbae5e3e06f6f3ac9346b652243d2bf402ab897eae4124f37d"
     },
     "https://manual.mikrotik.com/docs/cli-reference/system/routerboard/mode-button.md": {
       "title": "/system/routerboard/mode-button",
@@ -8711,7 +8711,7 @@
       "title": "/tool/traffic-generator/inject-pcap",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/tool/traffic-generator/inject-pcap.md",
       "path": "docs/cli-reference/tool/traffic-generator/inject-pcap.md",
-      "sha256": "6bd021212dc03c497af654c19bfc4172bc1ea062815bddac635a4eb6d098cb79"
+      "sha256": "e4a5a1ac79fd955f5d359bab4f8bd3232b5444829317b13ca2a388df8b26c923"
     },
     "https://manual.mikrotik.com/docs/cli-reference/tool/traffic-generator/inject.md": {
       "title": "/tool/traffic-generator/inject",
@@ -10061,19 +10061,19 @@
       "title": "PWR-LINE AP",
       "markdown_url": "https://manual.mikrotik.com/hardware/pwr-line-ap.md",
       "path": "hardware/pwr-line-ap.md",
-      "sha256": "0fa613659e3768badd0396d65fbc1f22b884f971b5f8841671f5b42c821a99d5"
+      "sha256": "55401366d513cc2044dd7bfcf59e38968e00d1cfe601be14a98e372d17a161a8"
     },
     "https://manual.mikrotik.com/hardware/pwr-line-pro.md": {
       "title": "PWR-LINE PRO",
       "markdown_url": "https://manual.mikrotik.com/hardware/pwr-line-pro.md",
       "path": "hardware/pwr-line-pro.md",
-      "sha256": "ba5b5170301ca43c4ec6e47f8885a68acfd26eb02346038cbfe72bafb68f1966"
+      "sha256": "07d71f30cee48bde2dbfe8477ac717b9424dc42b294d54c3f23a87b42247f0a6"
     },
     "https://manual.mikrotik.com/hardware/pwr-line.md": {
       "title": "PWR-LINE",
       "markdown_url": "https://manual.mikrotik.com/hardware/pwr-line.md",
       "path": "hardware/pwr-line.md",
-      "sha256": "7fe299b3821ff7a58c88c756e47196493379ab97c3c6e7ac8658506ef50494f0"
+      "sha256": "1846ce306ebdb302795fdfc103ff709ab7377c5e727bbba953b0103e71a441ae"
     },
     "https://manual.mikrotik.com/hardware/ethernet-routers.md": {
       "title": "Ethernet routers",
@@ -10085,91 +10085,91 @@
       "title": "CCR1009-7G-1C-1S+PC",
       "markdown_url": "https://manual.mikrotik.com/hardware/ccr1009-7g-1c-1s-plus-pc.md",
       "path": "hardware/ccr1009-7g-1c-1s-plus-pc.md",
-      "sha256": "abaae684b2b54cc03ee416833653a6086d253b10077b808170bcf6e8934d57b9"
+      "sha256": "da9d4650b51f521b0f945a11e92f38acf39e931936d4b7c297b6b4dc46d7d92d"
     },
     "https://manual.mikrotik.com/hardware/ccr1009-7g-1c-1s-plus.md": {
       "title": "CCR1009-7G-1C-1S+",
       "markdown_url": "https://manual.mikrotik.com/hardware/ccr1009-7g-1c-1s-plus.md",
       "path": "hardware/ccr1009-7g-1c-1s-plus.md",
-      "sha256": "f86797adadec8645875f3c437af135fb9b4c6b7a0c68c138d60290026781f3a8"
+      "sha256": "6670874cfff6b9cfe199fea1da5cfa0a407679121c6b0d5e1752b62a6e284920"
     },
     "https://manual.mikrotik.com/hardware/ccr1009-7g-1c-pc.md": {
       "title": "CCR1009-7G-1C-PC",
       "markdown_url": "https://manual.mikrotik.com/hardware/ccr1009-7g-1c-pc.md",
       "path": "hardware/ccr1009-7g-1c-pc.md",
-      "sha256": "9faf01a09abe691dc649dd1f6666170d9fefa15944d88afb46637cbf0c6d1c7d"
+      "sha256": "26b69f53610598b2af0e20d3df591b4c95ce88b3053370737e2b571e552d2d0b"
     },
     "https://manual.mikrotik.com/hardware/ccr1016-12g.md": {
       "title": "CCR1016-12G",
       "markdown_url": "https://manual.mikrotik.com/hardware/ccr1016-12g.md",
       "path": "hardware/ccr1016-12g.md",
-      "sha256": "f54b00c70671c3e97e2c29a365d0a2311d82828fe8032524cf66271b1c1e2ddd"
+      "sha256": "8fdb0813d6214e35df95b2b8241282ad43f685c1f0a6d910690cb7fd613ccde4"
     },
     "https://manual.mikrotik.com/hardware/ccr1016-12s-1s-plus.md": {
       "title": "CCR1016-12S-1S+",
       "markdown_url": "https://manual.mikrotik.com/hardware/ccr1016-12s-1s-plus.md",
       "path": "hardware/ccr1016-12s-1s-plus.md",
-      "sha256": "a9696f775a0d5a393de639dc7c256c8be34cbd1cb78200cd5c9776a6d31bee10"
+      "sha256": "419e8a800d9557a63fa0c7eee9a5cd9517fe722f1feebc9931419ce08d322e71"
     },
     "https://manual.mikrotik.com/hardware/ccr1036-12g-4s-series.md": {
       "title": "CCR1036-12G-4S-series",
       "markdown_url": "https://manual.mikrotik.com/hardware/ccr1036-12g-4s-series.md",
       "path": "hardware/ccr1036-12g-4s-series.md",
-      "sha256": "eb79cbaa452349e338c6826f48ac7d828b2a82dcafc077b619b5668a977fc589"
+      "sha256": "678167dcaa6bfc4ca94eb559e03d77eec99ad5cde665c93df8efe503062789a4"
     },
     "https://manual.mikrotik.com/hardware/ccr1036-8g-2s-plus-series.md": {
       "title": "CCR1036-8G-2S+-series",
       "markdown_url": "https://manual.mikrotik.com/hardware/ccr1036-8g-2s-plus-series.md",
       "path": "hardware/ccr1036-8g-2s-plus-series.md",
-      "sha256": "063953ccd319d3b60f6c0f4a73071795421c670c3ada9a751cf3615d4fcf34c7"
+      "sha256": "33d6e8937d548a5c29415161aa5fd2dbd01a3c69dde69b73e72dd9fbb495acc0"
     },
     "https://manual.mikrotik.com/hardware/ccr1072-1g-8s-plus.md": {
       "title": "CCR1072-1G-8S+",
       "markdown_url": "https://manual.mikrotik.com/hardware/ccr1072-1g-8s-plus.md",
       "path": "hardware/ccr1072-1g-8s-plus.md",
-      "sha256": "12ab82fefaf99599d574e3651b0587a7ca409ee691e135c45f9bff6ba3785b64"
+      "sha256": "c5dee876596807b4d07f6f08e05e4054896f162ed4e9ea68c83065e853d9c7b8"
     },
     "https://manual.mikrotik.com/hardware/ccr2004-16g-2s-plus-pc.md": {
       "title": "CCR2004-16G-2S+PC",
       "markdown_url": "https://manual.mikrotik.com/hardware/ccr2004-16g-2s-plus-pc.md",
       "path": "hardware/ccr2004-16g-2s-plus-pc.md",
-      "sha256": "4c6557b9c5f1dcf1caaf7ab85bec2167c680e9d959f91d2070f7bb6b5b1bcfe2"
+      "sha256": "65ee064b43d55032ddfbf87e0639ab184ca61f6d3e11fd40ba5c4baf00467e2b"
     },
     "https://manual.mikrotik.com/hardware/ccr2004-16g-2s-plus.md": {
       "title": "CCR2004-16G-2S+",
       "markdown_url": "https://manual.mikrotik.com/hardware/ccr2004-16g-2s-plus.md",
       "path": "hardware/ccr2004-16g-2s-plus.md",
-      "sha256": "85969061daf7cded163966e63e1299e91ae98c82f0d678da2ed57afaf86ed65d"
+      "sha256": "4264d102b7789cb26a44cdf84de5cb2de9521c6e1f027344807741c598420d66"
     },
     "https://manual.mikrotik.com/hardware/ccr2004-1g-12s-plus-2xs.md": {
       "title": "CCR2004-1G-12S+2XS",
       "markdown_url": "https://manual.mikrotik.com/hardware/ccr2004-1g-12s-plus-2xs.md",
       "path": "hardware/ccr2004-1g-12s-plus-2xs.md",
-      "sha256": "1bc00c014900f2c293d8661b83c29b595f0fdc02ae15d50fe29ef789c22a6b88"
+      "sha256": "dc02aabae75fef238ed571a687c67a05283708322758b40093bef2149f54f304"
     },
     "https://manual.mikrotik.com/hardware/ccr2004-1g-2xs-pcie.md": {
       "title": "CCR2004-1G-2XS-PCIe",
       "markdown_url": "https://manual.mikrotik.com/hardware/ccr2004-1g-2xs-pcie.md",
       "path": "hardware/ccr2004-1g-2xs-pcie.md",
-      "sha256": "cc3609afefb51bc214c33ca4fe9d12ac1df618106fd4150eff777056efad67ef"
+      "sha256": "e45bae3afc2afa3f8848e586b6a712be1a204c45b6a96a6e31eb5349b619f278"
     },
     "https://manual.mikrotik.com/hardware/ccr2116-12g-4s-plus.md": {
       "title": "CCR2116-12G-4S+",
       "markdown_url": "https://manual.mikrotik.com/hardware/ccr2116-12g-4s-plus.md",
       "path": "hardware/ccr2116-12g-4s-plus.md",
-      "sha256": "e553fa3cd7dc13314efd4c6cf70e4a6ed4b0407b38721641c266582ec87586c9"
+      "sha256": "9b544db8f535a14be199dab644c6615d53ed127290b47f224a7ff657cae539aa"
     },
     "https://manual.mikrotik.com/hardware/ccr2216-1g-12xs-2xq.md": {
       "title": "CCR2216-1G-12XS-2XQ",
       "markdown_url": "https://manual.mikrotik.com/hardware/ccr2216-1g-12xs-2xq.md",
       "path": "hardware/ccr2216-1g-12xs-2xq.md",
-      "sha256": "869112291953447801b7e0e03325694579da698678e017ab6d44bd8d84516312"
+      "sha256": "1f40f82ee85d581287a9730048657192d3ecaa7f6b15c7409e2ef7dab3bef8a6"
     },
     "https://manual.mikrotik.com/hardware/hex-lite.md": {
       "title": "hEX lite",
       "markdown_url": "https://manual.mikrotik.com/hardware/hex-lite.md",
       "path": "hardware/hex-lite.md",
-      "sha256": "7acb8100d15388e63f799e00c30862ea4f30f61fdccc68bb745ec2fb5f4defec"
+      "sha256": "831fdf8f3b387bac7a60e41038d17f952a28a0180692ca276ed188dfa6c99e4d"
     },
     "https://manual.mikrotik.com/hardware/hex-poe-lite.md": {
       "title": "hEX PoE lite",
@@ -10181,37 +10181,37 @@
       "title": "hEX PoE",
       "markdown_url": "https://manual.mikrotik.com/hardware/hex-poe.md",
       "path": "hardware/hex-poe.md",
-      "sha256": "8f6ce2a59968b68af2540afef8da74f0300a960d21322eb2f281d7893047ccb6"
+      "sha256": "c24519dc8c8d79e754a3ae4e8057a13c6b6f0cab7a29929e09dcd42db32e14de"
     },
     "https://manual.mikrotik.com/hardware/hex-refresh.md": {
       "title": "hEX refresh",
       "markdown_url": "https://manual.mikrotik.com/hardware/hex-refresh.md",
       "path": "hardware/hex-refresh.md",
-      "sha256": "c2e6ce84537ca5b61cda06b3203eba74512cd587e2859bd69e77bd38f10841c3"
+      "sha256": "763e0ba4674e6c666081167ae7989b9c80cbf45e81188b18ed14fc9899161329"
     },
     "https://manual.mikrotik.com/hardware/hex-s-2025.md": {
       "title": "hEX S (2025)",
       "markdown_url": "https://manual.mikrotik.com/hardware/hex-s-2025.md",
       "path": "hardware/hex-s-2025.md",
-      "sha256": "3c2f9f071c3a2d0d0490b86a29a6355e2d8a8932c1d7337f226f651e0e43c232"
+      "sha256": "7699d2e2aa3790a3d6c73b85fce71ed2ec8e0bbe053327e041576195b4af2da7"
     },
     "https://manual.mikrotik.com/hardware/hex-s.md": {
       "title": "hEX S",
       "markdown_url": "https://manual.mikrotik.com/hardware/hex-s.md",
       "path": "hardware/hex-s.md",
-      "sha256": "4f49927fbbe7687a5da50caf049fd1cac53e2afea9150c936c629e321043c56c"
+      "sha256": "ead2a79d7134f62a3c146ae44b86ca23178e55126449b85350c7d138b2ef3db5"
     },
     "https://manual.mikrotik.com/hardware/hex.md": {
       "title": "hEX",
       "markdown_url": "https://manual.mikrotik.com/hardware/hex.md",
       "path": "hardware/hex.md",
-      "sha256": "161c171524b2611fb9f78b1005cddc40e42bf49f615aa41eee6d721414a42164"
+      "sha256": "d6f35bcbed9d02df65012db3902fa2ad32344d0e08b25ebd80f4b7640ae4924d"
     },
     "https://manual.mikrotik.com/hardware/l009uigs-rm.md": {
       "title": "L009UiGS-RM",
       "markdown_url": "https://manual.mikrotik.com/hardware/l009uigs-rm.md",
       "path": "hardware/l009uigs-rm.md",
-      "sha256": "71c929ee0badf71f2a4d077b9d20798a902fcd02da939a0ed73df3d060097af3"
+      "sha256": "988ca83b8a2b72dcd49f5775d00faddeaa5dbc4ae1c1274ff80f1fca1ac4fb33"
     },
     "https://manual.mikrotik.com/hardware/powerbox-pro.md": {
       "title": "PowerBox Pro",
@@ -10229,67 +10229,67 @@
       "title": "RB1100-series",
       "markdown_url": "https://manual.mikrotik.com/hardware/rb1100-series.md",
       "path": "hardware/rb1100-series.md",
-      "sha256": "54c9e68873c48469c9c2f99f8d8ae3d9f97d8e34bae1dc7012f8dec41b61e35f"
+      "sha256": "81db53c2ac6eed6b3deec23644de4b28888a459209a55913bbe8c193a464bd5e"
     },
     "https://manual.mikrotik.com/hardware/rb2011il-in.md": {
       "title": "RB2011iL-IN",
       "markdown_url": "https://manual.mikrotik.com/hardware/rb2011il-in.md",
       "path": "hardware/rb2011il-in.md",
-      "sha256": "36b2418090f759ea3bdbfcab91ec74615e929471749506fb2946d59166b792bc"
+      "sha256": "1334f4a46a22c567c6aec639605e31f0f41b3458819d4fbb22c6ff06b1435347"
     },
     "https://manual.mikrotik.com/hardware/rb2011il-rm.md": {
       "title": "RB2011iL-RM",
       "markdown_url": "https://manual.mikrotik.com/hardware/rb2011il-rm.md",
       "path": "hardware/rb2011il-rm.md",
-      "sha256": "5c80ba5ff8c6e692f941def0dbd05b0386ebbdd3074720102e0373abc6d31ee7"
+      "sha256": "af3d6d82f895616ecd5e44ee9b2640fe06f7dc5ce53c76d3e2ed314112ef5919"
     },
     "https://manual.mikrotik.com/hardware/rb2011ils-in.md": {
       "title": "RB2011iLS-IN",
       "markdown_url": "https://manual.mikrotik.com/hardware/rb2011ils-in.md",
       "path": "hardware/rb2011ils-in.md",
-      "sha256": "3ca87aa9f9b9321165dac6b96e416439d7e2cd1cf23ff1af691a6d262113ac3e"
+      "sha256": "a3d263fcfa17ca917ff6d0f2e674229340be5e1352a980c74c6f88d4c01a1afb"
     },
     "https://manual.mikrotik.com/hardware/rb2011uias-in.md": {
       "title": "RB2011UiAS-IN",
       "markdown_url": "https://manual.mikrotik.com/hardware/rb2011uias-in.md",
       "path": "hardware/rb2011uias-in.md",
-      "sha256": "d2934d47c2d9a15d3b61265f3b322bd48924a7c15eab33229a2fd0fbc4bca184"
+      "sha256": "8f3266d371bd1b3a6937ee9c5314b47389ce03088cdae1aea9b70905cff8e286"
     },
     "https://manual.mikrotik.com/hardware/rb2011uias-rm.md": {
       "title": "RB2011UiAS-RM",
       "markdown_url": "https://manual.mikrotik.com/hardware/rb2011uias-rm.md",
       "path": "hardware/rb2011uias-rm.md",
-      "sha256": "3c340af7775e337933ea6734e2ec75828904d99a8cb9e4536b9dea806f4f5faa"
+      "sha256": "85a20a2dd6fcd8fc33107baef041c17124e32b4baf9e87795a35251f97a2ecca"
     },
     "https://manual.mikrotik.com/hardware/rb3011uias-rm.md": {
       "title": "RB3011UiAS-RM",
       "markdown_url": "https://manual.mikrotik.com/hardware/rb3011uias-rm.md",
       "path": "hardware/rb3011uias-rm.md",
-      "sha256": "afc4224a6436530a378d7c621483445da0a85f85a553507c0d75766632f6d93b"
+      "sha256": "ffb5b56115974e846c89871ab1fbdfd749f569e7d654d9f378c85832a02caa33"
     },
     "https://manual.mikrotik.com/hardware/rb4011igs-plus-rm.md": {
       "title": "RB4011iGS+RM",
       "markdown_url": "https://manual.mikrotik.com/hardware/rb4011igs-plus-rm.md",
       "path": "hardware/rb4011igs-plus-rm.md",
-      "sha256": "e90ebd1738f1dd22f2a94896a84af91c537e2ccae64b47fa5d0ee10b9d016b03"
+      "sha256": "4a4c0c76141d402d00be3cb1eee0fb335ae1f73eb8067e3eff4521a623228d6b"
     },
     "https://manual.mikrotik.com/hardware/rb5009ug-plus-s-plus-in.md": {
       "title": "RB5009UG+S+IN",
       "markdown_url": "https://manual.mikrotik.com/hardware/rb5009ug-plus-s-plus-in.md",
       "path": "hardware/rb5009ug-plus-s-plus-in.md",
-      "sha256": "0c06df6041d9a1e38edb828a242657fd24a450861ee4cf911f5b4f0aa547bc3c"
+      "sha256": "f675913ee14493ca27609eab1b50dc7eaa65eee7515532d95be18bc582ea148b"
     },
     "https://manual.mikrotik.com/hardware/rb5009upr-plus-s-plus-in.md": {
       "title": "RB5009UPr+S+IN",
       "markdown_url": "https://manual.mikrotik.com/hardware/rb5009upr-plus-s-plus-in.md",
       "path": "hardware/rb5009upr-plus-s-plus-in.md",
-      "sha256": "be3333980475acdc12ad033f7faa78092bdf579fafd5a6c07d1e22babe46c11e"
+      "sha256": "c7fb0fd73cb8efa4151dde67a778d66f00336816bb9a07368d760b4c1f06464e"
     },
     "https://manual.mikrotik.com/hardware/rb5009upr-plus-s-plus-out.md": {
       "title": "RB5009UPr+S+OUT",
       "markdown_url": "https://manual.mikrotik.com/hardware/rb5009upr-plus-s-plus-out.md",
       "path": "hardware/rb5009upr-plus-s-plus-out.md",
-      "sha256": "7c50299e00577bba74fe01c5948c3ad09f296143e0791584c87d1491f8476eb9"
+      "sha256": "18e3c75cb05509ed1a7c59027da0f80af7fbb1905b666560cb9791d3de56f14e"
     },
     "https://manual.mikrotik.com/hardware/rose-data-server.md": {
       "title": "ROSE Data Server",

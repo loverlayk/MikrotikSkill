@@ -1,21 +1,17 @@
 # Cloud Hosted Router, CHR
 
-> Cloud Hosted Router (CHR) is a virtualized RouterOS edition for x8664 environments, offering core routing, firewall, VPN, and management features with guides for installation and licensing.
+> Cloud Hosted Router (CHR) is RouterOS for virtual machines and cloud instances on x8664 and ARM64 hosts. This section links the CHR licensing and installation guides.
 
 # Cloud Hosted Router, CHR
 
-Cloud Hosted Router (CHR) is a virtualized edition of RouterOS designed to run on x86_64 virtual environments. It provides the same core routing, firewall, VPN, and management features available on MikroTik hardware devices.
+Cloud Hosted Router (CHR) is the edition of RouterOS that runs as a virtual machine or a cloud
+instance. It provides the same core routing, firewall, VPN and management features as RouterOS on
+MikroTik hardware. Its license is bound to the CHR System ID, and the free license level limits the
+speed at which each interface sends.
 
-This section covers CHR installation, deployment, and licensing.
+## Guides
 
-### CHR Licensing
-
-Explains System ID based licensing, CHR activation, and licensing options for virtual environments.
-
-[CHR Licensing Guide](chr-licensing/)
-
-### CHR Installation
-
-Covers CHR deployment and installation on supported virtualization platforms.
-
-[CHR Installation Guide](../../installation-and-upgrade/install/chr-installation/)
+- [CHR licensing](chr-licensing/): license levels, the free trial, renewal, upgrades and license
+  transfer.
+- [CHR installation](../../installation-and-upgrade/install/chr-installation/): deployment on the
+  supported virtualization and cloud platforms.

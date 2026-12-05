@@ -16,5 +16,5 @@
 </ArgTable>
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">
-<ArgTableRow arg="name" typ="string"></ArgTableRow>
+<ArgTableRow arg="name" typ="string">Name of the wireless interface to which tx powers will be applied.</ArgTableRow>
 </ArgTable>

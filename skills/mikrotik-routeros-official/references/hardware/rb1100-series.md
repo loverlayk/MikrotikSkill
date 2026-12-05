@@ -1,6 +1,6 @@
 # RB1100-series
 
-> The RB1100 is a rack-mountable Ethernet router with 13 Gigabit Ethernet ports. Two of the ports provide bypass functionality.
+> The RB1100 is a rack-mountable Ethernet router with 13 Gigabit Ethernet ports. Two of the ports provide bypass functionality. Both the RB1100AHx4 and the RB1100AHx4 Dude Edition use this platform.
 
 :::info[This article covers]
 
@@ -11,7 +11,7 @@
 
 ![](./img/api_rb1100dx4.jpg) ![](./img/image2020-3-2_14-2-29.webp)
 
-The RB1100 is a rack-mountable Ethernet router with 13 Gigabit Ethernet ports. Two of the ports provide bypass functionality.
+The RB1100 is a rack-mountable Ethernet router with 13 Gigabit Ethernet ports. Two of the ports provide bypass functionality. Both the [RB1100AHx4](https://mikrotik.com/product/rb1100ahx4) and the [RB1100AHx4 Dude Edition](https://mikrotik.com/product/RB1100Dx4) use this platform.
 
 ## Safety Warnings
 
@@ -77,6 +77,30 @@ The bypass switch allows binding ports 11 and 12 together in bypass mode, which 
 Regardless of the above option used, the system will load the backup RouterBOOT loader if the button is pressed before power is applied to the device. Useful for RouterBOOT debugging and recovery.
 
 ## Specifications
+
+| Parameter | Value |
+| --- | --- |
+| **Product code** | RB1100x4 (RB1100AHx4), RB1100Dx4 (RB1100AHx4 Dude Edition) |
+| **Architecture** | ARM 32bit |
+| **CPU** | AL21400, 4 cores, 1.4 GHz |
+| **Switch chip model** | RTL8367 |
+| **Operating system** | RouterOS, license 6 |
+| **RAM** | 1 GB |
+| **Storage** | 128 MB, NAND |
+| **Extended storage** | 60 GB M.2 SSD included (Dude Edition) |
+| **MTBF** | Approximately 200,000 hours at 25 °C |
+| **10/100/1000 Ethernet ports** | 13 |
+| **Memory card** | microSD |
+| **Number of AC inputs** | 2 |
+| **Number of DC inputs** | 2 (PoE-in, 2-pin terminal) |
+| **2-pin terminal input voltage** | -48 V, 12-57 V |
+| **PoE-in** | 802.3af/at |
+| **PoE-in input voltage** | 20-57 V |
+| **Max power consumption** | 20 W (RB1100AHx4), 33 W (Dude Edition) |
+| **Max power consumption without attachments** | 25 W (Dude Edition) |
+| **Cooling type** | Passive |
+| **Dimensions** | 443 × 148 × 44 mm |
+| **Operating temperature** | -40 °C to +70 °C |
 
 For more information about this product, specification and pictures please visit our web page: https://mikrotik.com/product/rb1100ahx4
 

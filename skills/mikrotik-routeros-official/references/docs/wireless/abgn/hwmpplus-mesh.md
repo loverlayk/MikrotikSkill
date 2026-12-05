@@ -1,104 +1,105 @@
-# HWMPplus mesh
+# HWMP+ mesh
 
-> This page documents the HWMP+ mesh protocol in MikroTik RouterOS, a layer-2 routing solution for wireless mesh networks using Hybrid Wireless Mesh Protocol. It covers interface properties, port configurations, FDB...
+> HWMP+, the MikroTik layer 2 routing protocol for mesh networks of the wireless package: a mesh of access points connected with WDS links, how the reactive and proactive modes work, topology change detection, answers...
 
-# HWMPplus mesh
+# HWMP+ mesh
+
+**Package:** `wireless`
 
 **Sub-menu:** `/interface/mesh`
 
-HWMP+ is a MikroTik-specific layer-2 routing protocol for wireless mesh networks. It is based on Hybrid Wireless Mesh Protocol (HWMP) from the IEEE 802.11s draft standard. It can be used instead of (Rapid) Spanning Tree protocols in mesh setups to ensure loop-free optimal routing.
+HWMP+ is a MikroTik layer 2 routing protocol for wireless mesh networks. It is based on the Hybrid Wireless Mesh Protocol (HWMP) of the IEEE 802.11s draft standard, but it is not compatible with it. Use it instead of (Rapid) Spanning Tree in mesh setups, for loop-free optimal routing.
 
-The HWMP+ protocol, however, is not compatible with HWMP from the IEEE 802.11s draft standard.
-
-Note that the distribution system you use for your network need not be a Wireless Distribution System (WDS). HWMP+ mesh routing supports not only WDS interfaces but also Ethernet interfaces inside the mesh. So you can use a simple Ethernet-based distribution system, or you can combine both WDS and Ethernet links!
+The mesh does not need a Wireless Distribution System (WDS). HWMP+ supports both WDS interfaces and Ethernet interfaces as mesh ports, so the distribution system can be Ethernet, WDS, or both.
 
 :::warning
-HWMPplus is not supported on  [Wifi](../wifi/index.md) interfaces, but can be used on [Wireless](../) interfaces.
+HWMP+ does not work on [`/interface/wifi`](../../wifi/) interfaces. It works on interfaces of the `wireless` package.
 :::
 
-## Properties
-
-### Mesh
-
-| Property | Description |
-| :-- | :-- |
-| **admin-mac** (*MAC address*; **Default: 00:00:00:00:00:00)** | Administratively assigned MAC address, used when the **auto-mac** setting is disabled |
-| **arp** (*disabled \| enabled \| proxy-arp \| reply-only*; Default: **enabled**) | Address Resolution Protocol setting |
-| **auto-mac** (*boolean*; Default: **no**) | If disabled, then the value from **admin-mac** will be used as the MAC address of the mesh interface; else the address of some port will be used if ports are present |
-| **hwmp-default-hoplimit** (*integer: 1..255*; Default: ) | Maximum hop count for generated routing protocol packets; after an HWMP+ packet is forwarded "hoplimit" times, it is dropped |
-| **hwmp-prep-lifetime** (*time*; Default: **5m**) | Lifetime for routes created from received PREP or PREQ messages |
-| **hwmp-preq-destination-only** (*boolean*; Default: **yes**) | Whether the only destination can respond to a HWMP+ PREQ message |
-| **hwmp-preq-reply-and-forward** (*boolean*; Default: **yes**) | Whether intermediate nodes should forward the HWMP+ PREQ message after responding to it. Useful only when **hwmp-preq-destination-only** is disabled |
-| **hwmp-preq-retries** (*integer*; Default: **2**) | How many times to retry a route discovery to a specific MAC address before the address is considered unreachable |
-| **hwmp-preq-waiting-time** (*time*; Default: **4s**) | How long to wait for a response to the first PREQ message. Note that for subsequent PREQs the waiting time is increased exponentially |
-| **hwmp-rann-interval** (*time*; Default: **10s**) | How often to send out HWMP+ RANN messages |
-| **hwmp-rann-lifetime** (*time*; Default: **1s**) | Lifetime for routes created from received RANN messages |
-| **hwmp-rann-propagation-delay** (*time*; Default: **0.5s**) | How long to wait before propagating a RANN message. Value in seconds |
-| **mesh-portal** (*boolean*; Default: **no**) | Whether this interface is a portal in the mesh network |
-| **mtu** (*number*; Default: **1500**) | Maximum transmission unit size |
-| **name** (*string*; Default: ) | Interface name |
-| **reoptimize-paths** (*boolean*; Default: **no**) | Whether to send out periodic PREQ messages asking for known MAC addresses. Turning on this setting is useful if the network topology is changing often. Note that if no reply is received to a re-optimization PREQ, the existing path is kept anyway (until it times out) |
-
-### Port
-
-| Property | Description |
-| :-- | :-- |
-| **active-port-type** (*read-only: wireless \| WDS \| ethernet-mesh \| ethernet-bridge \| ethernet-mixed*; Default: ) | port type and state actually used |
-| **hello-interval** (*time*; Default: **10s**) | the maximum interval between sending out HWMP+ Hello messages. Used only for Ethernet type ports |
-| **interface** (*interface name*; Default: ) | interface name, which is to be included in a mesh |
-| **mesh** (*interface name*; Default: ) | mesh interface this port belongs to |
-| **path-cost** (*integer: 0..65535*; Default: **10**) | path cost to the interface, used by routing protocol to determine the 'best' path |
-| **port-type** (*WDS \| auto \| ethernet \| wireless*; Default: ) | port type to useauto - port type is determined automatically based on the underlying interface's typeWDS - a Wireless Distribution System interface. Remote MAC address is learned from wireless connection dataethernet - Remote MAC addresses are learned either from HWMP+ Hello messages or from source MAC addresses in received or forwarded trafficwireless - Remote MAC addresses are learned from wireless connection data |
-
-### FDB Status
-
-| Property | Description |
-| :-- | :-- |
-| **mac-address** (*MAC address*) | MAC address corresponding to this FDB entry |
-| **seq-number** (*integer*) | sequence number used in the routing protocol to avoid loops |
-| **type** (*local \| outsider \| direct \| mesh \| neighbor \| larval \| unknown*) | type of this FDB entrylocal -- MAC address belongs to the local router itselfoutsider -- MAC address belongs to a device external to the mesh networkdirect -- MAC address belongs to a wireless client on an interface that is in the mesh networkmesh -- MAC address belongs to a device reachable over the mesh network; it can be either internal or external to the mesh networkneighbor -- MAC address belongs to a mesh router that is a direct neighbor to this routerlarval -- MAC address belongs to an unknown device that is reachable over the mesh networkunknown -- MAC address belongs to an unknown device |
-| **mesh** (*interface name*) | the mesh interface this FDB entry belongs to |
-| **on-interface** (*interface name*) | mesh port used for traffic forwarding, kind of a next-hop value |
-| **lifetime** (*time*) | time remaining to live if this entry is not used for traffic forwarding |
-| **age** (*time*) | age of this FDB entry |
-| **metric** (*integer*) | a metric value used by the routing protocol to determine the 'best' path |
+A mesh interface (`/interface/mesh`) has ports (`/interface/mesh/port`), as a bridge does. The forwarding database (`/interface/mesh/fdb`) shows the MAC addresses the mesh knows and how to reach them, and `/interface/mesh/traceroute` shows the path to a MAC address. The settings and fields are in the CLI reference: [`mesh`](../../../cli-reference/interface/mesh/), [`port`](../../../cli-reference/interface/mesh/port/), [`fdb`](../../../cli-reference/interface/mesh/fdb/) and [`traceroute`](../../../cli-reference/interface/mesh/traceroute/).
 
 ## Example
 
 ![Routers A, B, C and D linked by WDS in a ring, with their MAC addresses and IP addresses 10.4.0.1 to 10.4.0.4, and a client connected to Router A](./img/hwmpplus-mesh-01.webp)
 
-This example uses static WDS links that are dynamically added as mesh ports when they become active. Two different frequencies are used: one for AP interconnections, and one for client connections to APs, so the AP must have at least two wireless interfaces. Of course, the same frequency for all connections also could be used, but that might not work as well because of potential interference issues.
+This example uses static WDS links, which are added to the mesh as ports when they become active. It uses two frequencies: one for the links between the access points, and one for the clients. Each access point therefore needs two wireless interfaces. One frequency for all connections also works, but interference can make it work worse.
 
-Repeat this configuration on all APs:
+Repeat this configuration on all access points. Use the same key on all of them, and add a WDS interface for each access point to connect to, with its MAC address:
 
 ```ros
-/interface/mesh/add disabled=no
-/interface/mesh/port/add interface=wlan1 mesh=mesh1
-/interface/mesh/port/add interface=wlan2 mesh=mesh1
-
- # interface used for AP interconnections 
-/interface/wireless/set wlan1 disabled=no ssid=mesh frequency=2437 band=2ghz-b/g/n mode=ap-bridge \
- wds-mode=static-mesh wds-default-bridge=mesh1 
-
+/interface/wireless/security-profiles
+add name=mesh mode=dynamic-keys authentication-types=wpa2-psk \
+    wpa2-pre-shared-key=change-this-mesh-key
+/interface/mesh
+add name=mesh1
+/interface/mesh/port
+add interface=wlan1 mesh=mesh1
+add interface=wlan2 mesh=mesh1
+# interface used for AP interconnections
+/interface/wireless
+set wlan1 disabled=no ssid=mesh frequency=2437 band=2ghz-b/g/n \
+    mode=ap-bridge security-profile=mesh wds-mode=static-mesh \
+    wds-default-bridge=mesh1
 # interface used for client connections
- /interface/wireless/set wlan2 disabled=no ssid=mesh-clients frequency=5180 band=5ghz-a/n/ac mode=ap-bridge 
-
+set wlan2 disabled=no ssid=mesh-clients frequency=5180 \
+    band=5ghz-a/n/ac mode=ap-bridge security-profile=mesh
 # a static WDS interface for each AP you want to connect to
-/interface/wireless/wds/add disabled=no master-interface=wlan1 name=<descriptive name of remote end> \
- wds-address=<MAC address of remote end> 
+/interface/wireless/wds
+add disabled=no master-interface=wlan1 name=router_B \
+    wds-address=02:00:00:00:00:BB
 ```
 
-Here a WDS interface is added manually because static WDS mode is used. If you are using **wds-mode**=**dynamic-mesh**, all WDS interfaces will be created automatically. The **frequency** and **band** parameters are specified here only to produce a valid example configuration; mesh protocol operations are by no means limited to or optimized for these particular values.
+With `wds-mode=static-mesh`, the WDS interfaces are added by hand. With `wds-mode=dynamic-mesh`, they are created automatically. The `frequency` and `band` values only make the example complete: the mesh protocol is not limited to them.
 
 :::warning
-You may want to increase the **disconnect-timeout** wireless interface option to make the protocol more stable.
+You may want to increase the `disconnect-timeout` wireless interface setting to make the protocol more stable.
 :::
 
-In real-world setups you also should take care of securing the wireless connections, using `/interface/wireless/security-profile`. For simplicity, that configuration is not shown here.
-
-Results on router A (there is one client connected to wlan2):
+Check the mesh ports and the forwarding database on each access point. When the WDS links are up, they are listed as dynamic ports. A client connected to `wlan2` is in the forwarding database as `direct`:
 
 ```ros
+/interface/mesh/port/print detail
+```
+
+```text
+Flags: I - INACTIVE
+0  I interface=wlan1 mesh=mesh1 path-cost=10 hello-interval=10s port-type=auto
+
+1    interface=wlan2 mesh=mesh1 path-cost=10 hello-interval=10s port-type=auto
+     active-port-type=wireless
+```
+
+```ros
+/interface/mesh/fdb/print
+```
+
+```text
+Flags: A - ACTIVE
+Columns: MESH, TYPE, MAC-ADDRESS, ON-INTERFACE, AGE
+  MESH   TYPE    MAC-ADDRESS        ON-INTERFACE  AGE
+A mesh1  local   00:00:00:00:00:00                23s
+A mesh1  direct  02:00:00:00:30:01  wlan2         24s
+A mesh1  local   02:00:00:00:65:F5                24s
+```
+
+A MAC ping over the mesh interface reaches the client:
+
+```ros
+/ping 02:00:00:00:30:01 count=3 interface=mesh1
+```
+
+```text
+  SEQ HOST                                     SIZE TTL TIME       STATUS
+    0 02:00:00:00:30:01                          70     3ms106us
+    1 02:00:00:00:30:01                          70     2ms847us
+    2 02:00:00:00:30:01                          70     4ms62us
+    sent=3 received=3 packet-loss=0% min-rtt=2ms847us avg-rtt=3ms338us
+   max-rtt=4ms62us
+```
+
+Results on router A of the ring, with one client connected to `wlan2`:
+
+```text
 [admin@A] > /interface/mesh/print
 Flags: X - disabled, R - running
 0 R name="mesh1" mtu=1500 arp=enabled mac-address=00:0C:42:0C:B5:A4 auto-mac=yes
@@ -117,7 +118,7 @@ Flags: X - disabled, I - inactive, D - dynamic
 
 The FDB (Forwarding Database) at the moment contains information only about local MAC addresses, non-mesh nodes reachable through a local interface, and direct mesh neighbors:
 
-```ros
+```text
 [admin@A] /interface/mesh/fdb/print
 Flags: A - active, R - root
 MESH TYPE MAC-ADDRESS ON-INTERFACE LIFETIME AGE
@@ -136,9 +137,9 @@ A mac-address=00:0C:42:0C:7A:2B type=direct on-interface=wlan2 age=3m mesh=mesh1
 A mac-address=00:0C:42:0C:B5:A4 type=local age=3m mesh=mesh1 metric=0 seqnum=0
 ```
 
-Test if ping works:
+A MAC ping to router C:
 
-```ros
+```text
 [admin@A] > /ping 00:0C:42:00:00:CC
 00:0C:42:00:00:CC 64 byte ping time=108 ms
 00:0C:42:00:00:CC 64 byte ping time=51 ms
@@ -150,9 +151,9 @@ round-trip min/avg/max = 39/60.2/108 ms
 
 Router A had to discover a path to Router C first, hence the slightly larger time for the first ping. Now the FDB also contains an entry for 00:0C:42:00:00:CC, with type "mesh".
 
-Also, test that ARP resolving works and so does IP level ping:
+ARP and an IP ping work as well:
 
-```ros
+```text
 [admin@A] > /ping 10.4.0.3
 10.4.0.3 64 byte ping: ttl=64 time=163 ms
 10.4.0.3 64 byte ping: ttl=64 time=46 ms
@@ -161,13 +162,13 @@ Also, test that ARP resolving works and so does IP level ping:
 round-trip min/avg/max = 46/85.6/163 ms
 ```
 
-#### Mesh traceroute
+### Mesh traceroute
 
-There is also a mesh traceroute command, that can help you to determine which paths are used for routing.
+The mesh traceroute command shows which path the mesh uses to a MAC address.
 
 For example, for this network:
 
-```ros
+```text
 [admin@1] /interface/mesh/fdb/print
 Flags: A - active, R - root
 MESH TYPE MAC-ADDRESS ON-INTERFACE LIFETIME AGE
@@ -181,7 +182,7 @@ A mesh1 mesh 00:0C:42:00:00:24 wds4 18s 3s
 
 Traceroute to 00:0C:42:00:00:12 shows:
 
-```ros
+```text
 [admin@1] /interface/mesh/traceroute mesh1 00:0C:42:00:00:12
 ADDRESS TIME STATUS
 00:0C:42:00:00:16 1ms ttl-exceeded
@@ -203,7 +204,7 @@ Router C sends a unicast response to A:
 
 ![Router C sends a unicast PREP message back to Router A through Router B](./img/hwmpplus-mesh-03.webp)
 
-In reactive mode, HWMP+ is very much like AODV (Ad-hoc On-demand Distance Vector). All paths are discovered on-demand, by flooding Path Request (PREQ) messages in the network. The destination node or some router that has a path to the destination will reply with a Path Response (PREP). Note that if the destination address belongs to a client, the AP this client is connected to will serve as a proxy for him (i.e. reply to PREQs on his behalf).
+In reactive mode, HWMP+ is very much like AODV (Ad-hoc On-demand Distance Vector). All paths are discovered on-demand, by flooding Path Request (PREQ) messages in the network. The destination node or some router that has a path to the destination will reply with a Path Response (PREP). If the destination address belongs to a client, the AP the client is connected to serves as its proxy: it replies to PREQs on behalf of the client.
 
 This mode is best suited for mobile networks, and/or when most of the communication happens between intra-mesh nodes.
 
@@ -217,7 +218,7 @@ Internal nodes respond with PREGs:
 
 ![The internal mesh routers send PREG messages back to the portal](./img/hwmpplus-mesh-05.webp)  
 
-In proactive mode, there are some routers configured as portals. In general, being a portal means that the router has interfaces to some other network, i.e. it is an entry/exit point to the mesh network.
+In proactive mode, there are some routers configured as portals. A portal is a router with interfaces to another network: an entry and exit point of the mesh network.
 
 The portals will announce their presence by flooding the Root Announcement (RANN) message in the network. Internal nodes will reply with a Path Registration (PREG) message. The result of this process will be routing trees with roots in the portal.
 
@@ -254,14 +255,14 @@ Link metric is calculated in the same way as for (R)STP protocols:
 - For Ethernet links the metric is configured statically (same as for OSPF, for example).
 - For WDS links the metric is updated dynamically depending on actual link bandwidth, which in turn is influenced by wireless signal strength, and the selected data transfer rate.
 
-Currently, the protocol does not take into account the amount of bandwidth being used on a link, but that might also be used in the future.
+The protocol does not take into account how much of the link bandwidth is in use.
 
 **Q. How is this better than OSPF/RIP/layer-3 routing in general?**
 
 A. WDS networks usually are bridged, not routed. The ability to self-configure is important for mesh networks, and routing generally requires much more configuration than bridging. Of course, you can always run any L3 routing protocol over a bridged network, but for mesh networks that usually makes little sense.
 
 :::warning
-Since optimized layer-2 multicast forwarding is not included in the mesh protocol, it is better to avoid forwarding any multicast traffic (including OSPF) over meshed networks. If you need OSPF, then you have to configure [OSPF NBMA](../../user-guides/routing-and-networking-protocols/unicast/ospf/neighbour-relationship.md#discovery-on-nbma-subnets) neighbors that use unicast mode instead.
+Since optimized layer-2 multicast forwarding is not included in the mesh protocol, it is better to avoid forwarding any multicast traffic (including OSPF) over meshed networks. If you need OSPF, then you have to configure [OSPF NBMA](../../../user-guides/routing-and-networking-protocols/unicast/ospf/neighbour-relationship/#discovery-on-nbma-subnets) neighbors that use unicast mode instead.
 :::
 
 **Q. What about performance/CPU requirements?**
@@ -276,17 +277,17 @@ A. The internal structure of an RSTP network is transparent to the mesh protocol
 Routing loops are possible if a mesh network is attached to an RSTP network in two or more points!
 :::
 
-Note that if you have a WDS link between two access points, then both ends must have the same configuration (either as ports in a mesh on both ends or as ports in a bridge interface on both ends).
+A WDS link between two access points needs the same configuration on both ends (either as ports in a mesh on both ends or as ports in a bridge interface on both ends).
 
 You can also put a bridge interface as a mesh port (to be able to use a bridge firewall, for example).
 
 **Q. Can I have multiple entry/exit points to the network?**
 
-A. If the entry/exit points are configured as portals (i.e. proactive mode is used), each router inside the mesh network will select its closest portal and forward all data to it. The portal will then discover a path on behalf of the router if needed.
+A. If the entry/exit points are configured as portals (proactive mode), each router inside the mesh network will select its closest portal and forward all data to it. The portal will then discover a path on behalf of the router if needed.
 
 **Q. How to control or filter mesh traffic?**
 
-A. At the moment the only way is to use a bridge firewall. Create a bridge interface, put the WDS interfaces and/or Ethernets in that bridge, and put that bridge in a mesh interface. Then configure bridge firewall rules.
+A. Use a bridge firewall. Create a bridge interface, put the WDS interfaces and/or Ethernets in that bridge, and put that bridge in a mesh interface. Then configure bridge firewall rules.
 
 To match the MAC protocol used for mesh traffic encapsulation, use MAC protocol number 0x9AAA, and to match mesh routing traffic, use MAC protocol number 0x9AAB. Example:
 
@@ -297,12 +298,12 @@ To match the MAC protocol used for mesh traffic encapsulation, use MAC protocol 
 ```
 
 :::warning
-It is perfectly possible to create mixed mesh/bridge setups that will not work (e.g. *Problematic example 1* with a bridge instead of a switch). The recommended fail-safe way that will always work is to create a separate bridge interface for each of the physical interfaces; then add all these bridge interfaces as mesh ports.
+Mixed mesh/bridge setups can fail (for example, *Problematic example 1* with a bridge instead of a switch). The recommended fail-safe way that will always work is to create a separate bridge interface for each of the physical interfaces; then add all these bridge interfaces as mesh ports.
 :::
 
 ## Advanced topics
 
-We all know that it's easy to make problematic layer-2 bridging or routing setups and it can be hard to debug them. (Compared to layer-3 routing setups.) So here are a few bad configuration examples that could create problems for you. Avoid them!
+Layer 2 bridging and routing setups are easy to get wrong and harder to debug than layer 3 routing. These setups cause problems; avoid them.
 
 ### Problematic example 1: Ethernet switch inside a mesh
 
@@ -311,11 +312,11 @@ We all know that it's easy to make problematic layer-2 bridging or routing setup
 
 Router A will not be able to communicate reliably with router C. The problem manifests itself when D is the designated router for Ethernet; if B takes this role, everything is OK. The main cause of the problem is MAC address learning on the Ethernet switch.
 
-Consider what happens when router A wants to send something to C. We suppose router A either knows or floods data to all interfaces. Either way, data arrives at the switch. The switch, not knowing anything about the destination's MAC address, forwards the data to both B and D.
+Consider what happens when router A wants to send something to C. Router A either knows the path or floods the data to all interfaces. Either way, data arrives at the switch. The switch, not knowing anything about the destination's MAC address, forwards the data to both B and D.
 
 What happens now:
 
-1. B receives the packet on a mesh interface. Since the MAC address is not local to B and B knows that he is not the designated router for the Ethernet network, he simply ignores the packet.
+1. B receives the packet on a mesh interface. Since the MAC address is not local to B and B knows that he is not the designated router for the Ethernet network, he ignores the packet.
 2. D receives the packet on a mesh interface. Since the MAC address is not local to D and D is the designated router for the Ethernet network, he initiates the path discovery process to C.
 
 After path discovery is completed, D has information that C is reachable over B. Now D encapsulates the packet and forwards it back to the Ethernet network. The encapsulated packet is forwarded by the switch, received and forwarded by B, and received by C. So far everything is good.
@@ -324,9 +325,9 @@ Now C is likely to respond to the packet. Since B already knows where A is, he w
 
 In contrast, if B took up the role of a designated router, everything would be OK, because traffic would not have to go through the Ethernet switch twice.
 
-***Troubleshooting***: either avoid such a setup or disable MAC address learning on the switch. Note that on many switches that is not possible.
+***Troubleshooting***: either avoid such a setup or disable MAC address learning on the switch. Many switches cannot do this.
 
-Also note that there will be no problem, if either:
+There is no problem if either:
 
 - Router A supports and is configured to use HWMP+.
 - Or the Ethernet switch is replaced with a router that supports HWMP+ and has Ethernet interfaces added as mesh ports.
@@ -337,7 +338,7 @@ Also note that there will be no problem, if either:
 
 ![Router A and Router B in the mesh over WDS, and Router B wlan2 in station mode connected to Router C wlan1 in AP mode](./img/hwmpplus-mesh-09.webp)
 
-It is not possible to bridge wlan1 and wlan2 on router B now. The reason for this is pretty obvious if you understand how WDS works. For WDS communications four address frames are used. This is because for wireless multihop forwarding you need to know the addresses of the intermediate hops, as well as the original sender and final receiver. In contrast, non-WDS 802.11 communication includes only three MAC addresses in a frame. That's why it's not possible to do multi-hop forwarding in station mode.
+It is not possible to bridge wlan1 and wlan2 on router B now. For WDS communications four address frames are used. This is because for wireless multihop forwarding you need to know the addresses of the intermediate hops, as well as the original sender and final receiver. In contrast, non-WDS 802.11 communication includes only three MAC addresses in a frame. That's why it's not possible to do multi-hop forwarding in station mode.
 
 ***Troubleshooting*** depends on what you want to achieve:
 

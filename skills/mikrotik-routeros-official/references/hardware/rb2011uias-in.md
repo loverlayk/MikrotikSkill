@@ -66,7 +66,7 @@ Grounding screw is located on the backside of the device case, please connect it
 ![](../img/worddavf8bf854daba9c958f0ed9fe160ef901b.badge.webp)
 
 When mounting on the wall, please ensure that cable feed is pointing downwards.
-The IPX rating scale of this device is IPX0. We recommend using Cat6 shielded cables.
+The IP rating of this device is IPX0. Use Cat6 shielded cables.
 
 ## Extension slots and ports
 

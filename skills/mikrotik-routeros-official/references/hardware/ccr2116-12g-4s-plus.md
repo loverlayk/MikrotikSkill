@@ -101,7 +101,7 @@ The device is designed to use indoors and it can be mounted in a rackmount enclo
 - Attach rack ears to both sides of the device and tighten four screws to secure them in place, as shown in the picture.
 - Place the device in a rackmount enclosure and align with the holes so that the device fits conveniently.
 - Tighten screws to secure it in place.
-*The device has no protection from water contamination, please ensure the placement of the device in a dry and ventilated environment.* *We recommend shielded Cat5/6 cables for our devices.* *The mounting and configuration of this device should be done by a qualified person.*
+*The device has no protection from water contamination. Install it in a dry and ventilated environment.* *Use shielded Cat5/6 cables.* *The mounting and configuration of this device should be done by a qualified person.*
 
 ## Configuration
 
@@ -133,3 +133,7 @@ The device has four LED lights. PWR1/2 indicates which power supply is being use
 ## Operating system support
 
 The device supports RouterOS v7 and above. The specific factory-installed version is listed in `/system resource`. Other operating systems have not been tested.
+
+## Safety notice
+
+To avoid pollution of the environment, please separate the device from household waste and dispose of it in a safe manner, such as in designated waste disposal sites. Familiarize yourself with the procedures for the proper transportation of the equipment to the designated disposal sites in your area.

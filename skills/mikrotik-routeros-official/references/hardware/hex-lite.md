@@ -41,7 +41,7 @@ This device is designed for use indoors by placing it on the flat surface or mou
 
 ![](../img/worddavf2e4f64c859e4b5d2e499182a8f2d4e2.webp)
 
-When mounting on the wall, please ensure that the cable feed is pointing downwards. We recommend using Cat5/6 cable for our devices. The IP rating scale for this device is IPX0.
+When mounting on the wall, ensure that the cable feed is pointing downwards. Use Cat5/6 cable. The IP rating of this device is IPX0.
 
 ## Powering
 

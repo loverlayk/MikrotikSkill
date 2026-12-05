@@ -194,7 +194,7 @@ All VLANs used for bridge slave ports must also be configured as tagged VLANs fo
 <ArgTableRow arg="mlag-priority" typ="num">This setting changes the priority for selecting the primary MLAG node. A lower number means higher priority. If both MLAG nodes have the same priority, the one with the lowest bridge MAC address will become the primary device.</ArgTableRow>
 <ArgTableRow arg="mlag-heartbeat" typ="alt { mlag-heartbeat: enum (none) { none:0 }
 , mlag-heartbeat: time [1s .. 10s]
- }">This setting controls how often heartbeat messages are sent to check the connection between peers. If no heartbeat message is received for three intervals in a row, the peer logs a warning about potential communication problems. If set to `none`, heartbeat messages are not sent at all.</ArgTableRow>
+ }">This setting controls how often heartbeat messages are sent to check the connection between peers. If no heartbeat message is received for three intervals in a row, the peer logs a warning and ends the MLAG session, which then reconnects on its own. If set to `none`, heartbeat messages are not sent at all.</ArgTableRow>
 <ArgTableRow arg="mlag-init-delay" typ="time">
 After the device reboots, keep the slave interfaces of dual-connected (MLAG) bonds out of the LACP bond for the specified time, or until the MLAG peers synchronize their system IDs, whichever happens first. Set the delay longer than the time the device needs to boot and reconnect to the MLAG peer. This prevents the bond from activating with a locally generated system ID before the MLAG system ID is synchronized, which would otherwise reset the LACP session on the partner.  
 Default: 1 minute.

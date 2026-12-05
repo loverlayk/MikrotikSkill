@@ -70,8 +70,8 @@ The device is designed to use indoors and it can be mounted on the wall, or it c
 - Use provided screws to secure the device to the wall;
 - Based on the wall material you can use a drill bit and provided dowels.
 
-The device has no protection from water contamination, please ensure the placement of the device in a dry and ventilated environment.
-We recommend Cat6 cables for our devices.
+The device has no protection from water contamination. Install it in a dry and ventilated environment.
+Use Cat6 cables.
 *The mounting and configuration of this device should be done by a qualified person.*
 
 ## Rackmount

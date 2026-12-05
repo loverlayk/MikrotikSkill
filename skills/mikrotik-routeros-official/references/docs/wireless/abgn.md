@@ -4,12 +4,25 @@
 
 # 802.11 a/b/g/n
 
-This section covers MikroTik **802.11 a/b/g/n** devices (and any 802.11ac device running the `wireless` package), configured through the **`/interface/wireless`** menu (the **`wireless`** driver package) — the only option on MIPS-based devices.
+**Package:** `wireless`
 
-This menu is also where the MikroTik-specific, throughput-oriented features live — **Nstreme** and **Nv2** (TDMA), **WDS**, and **HWMP+ mesh** — as well as the original **[CAPsMAN](./capsman/ap-controller-capsman.md)** (`/caps-man`) controller.
+This section covers the `wireless` package and its `/interface/wireless` menu. Devices with 802.11a/b/g/n radios use it, and so do 802.11ac devices that run it instead of `wifi-qcom-ac`. `/system/package/print` shows which package a device runs.
+
+The package has the MikroTik protocols for outdoor links, Nstreme and Nv2, as well as WDS, HWMP+ mesh and the original CAPsMAN (`/caps-man`).
+
+| Page | What it covers |
+| :-- | :-- |
+| [Wireless interface](wireless-interface/) | Access point and station modes, security profiles, access and connect lists, virtual access points, scan, WPS, repeater setup |
+| [Nv2](nv2/) | The TDMA protocol for point-to-point and point-to-multipoint links |
+| [HWMP+ mesh](hwmpplus-mesh/) | Layer 2 mesh over WDS links |
+| [VLANs on wireless](vlans-on-wireless/) | Virtual access points in their own VLANs, with bridge VLAN filtering |
+| [Interworking profiles](interworking-profiles/) | Hotspot 2.0 (802.11u) information for clients |
+| [Spectral scan](spectral-scan/) | The spectral analyser of supported radios |
+| [Wireless troubleshooting](wireless-troubleshooting/) | Debug logs, retransmissions and common connection problems |
+| [CAPsMAN for the wireless package](capsman/) | Central management of `wireless` access points |
 
 :::info
-Some 802.11ac devices can instead run the new `/interface/wifi` menu via the `wifi-qcom-ac` package — see [Wi-Fi 5 (802.11ac)](../wifi-ac/index.md) to choose. WPA3 and fast roaming are only available through the new menu.
+Some 802.11ac devices can run the `/interface/wifi` menu with the `wifi-qcom-ac` package instead. See [Wi-Fi 5 (802.11ac)](../wifi-ac/) to choose. The `wireless` package has no WPA3 and no fast roaming (802.11r); these need the `/interface/wifi` menu.
 :::
 
 <DocCardList />

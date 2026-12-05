@@ -1,108 +1,67 @@
 # CHR: Proxmox VE Installation
 
-> This page provides an overview and detailed installation steps for deploying MikroTik Cloud Hosted Router (CHR) on Proxmox VE virtual environments, covering VM creation, image handling, and configuration methods.
+> Install MikroTik CHR on Proxmox VE: create the virtual machine, download and convert the raw disk image to qcow2, attach it as the system disk, or do all of it with a script; supported network adapters and disk...
 
 # CHR: Proxmox VE Installation
 
-## Overview
+Proxmox VE runs virtual machines with KVM/QEMU. CHR runs on it from the raw disk image, converted to
+the qcow2 format. Run the commands on this page in the shell of the Proxmox host. The installation
+script does all the steps in one run.
 
-Cloud Hosted Router (CHR) is a MikroTik RouterOS edition designed to run on x86_64 virtualized environments. It provides full routing, firewall, VPN, and management functionality, making it suitable for both on-premise and cloud-based virtual infrastructure such as Proxmox VE.
+## Install CHR step by step
 
-Proxmox VE (KVM/QEMU) allows flexible deployment of CHR using raw or qcow2 disk images and provides multiple storage backends and network adapter options.
+### Step 1: Create a virtual machine
 
-## Installation Steps
+- Create a new virtual machine in the Proxmox VE web interface.
+- Assign the CPUs, the memory and the network interfaces it needs (see the system requirements in
+  [CHR: Installation](../)).
+- Do not install an operating system. You attach the CHR disk manually.
 
-### Step 1: Create a Virtual Machine
+### Step 2: Download and extract the CHR image
 
-- Create a new VM in Proxmox VE using the web interface.
-- Assign CPU, memory, and network interfaces as required.
-- Do not install an operating system (CHR disk will be attached manually).
-
-### Step 2: Download and Extract CHR Image
-
-Download the latest CHR image from the MikroTik download page: https://mikrotik.com/download to the Proxmox host:
-
-```bash
-wget https://download.mikrotik.com/routeros/7.21.4/chr-7.21.4.img.zip
-```
-
-:::warning
-Replace the URL with the latest CHR version available on the MikroTik [download page](https://mikrotik.com/download).
-:::
-
-Unpack the image:
+Download the raw disk image from the [MikroTik download page](https://mikrotik.com/download/chr) to
+the Proxmox host, and extract it. Set `VERSION` to the RouterOS version you want:
 
 ```bash
-unzip chr-7.21.4.img.zip
+VERSION=7.x.y
+wget https://download.mikrotik.com/routeros/$VERSION/chr-$VERSION.img.zip
+unzip chr-$VERSION.img.zip
 ```
 
-This will produce a `.img` file used for installation.
+The archive contains the image `chr-<version>.img`.
 
-### Step 3: Move the Image to VM Storage
+### Step 3: Convert the image into the storage of the virtual machine
 
-Default Proxmox local storage location:
-
-```bash
-/var/lib/vz/images/<VM_ID>/
-```
-
-Create directory if needed:
+The default Proxmox local storage keeps the disks of a virtual machine in
+`/var/lib/vz/images/<VM_ID>/`. Create the directory if it does not exist, and convert the raw image
+to a qcow2 disk there, in the same shell as step 2 (the commands use `$VERSION`). Replace `<VM_ID>`
+with the ID of the virtual machine:
 
 ```bash
 mkdir -p /var/lib/vz/images/<VM_ID>
+qemu-img convert -f raw -O qcow2 chr-$VERSION.img \
+    /var/lib/vz/images/<VM_ID>/vm-<VM_ID>-disk-1.qcow2
 ```
 
-Move the image:
+The qcow2 disk has the size of the image (128 MiB). To give CHR more disk space, resize the disk in
+Proxmox before you start the virtual machine for the first time.
 
-```bash
-mv chr-7.21.4.img /var/lib/vz/images/<VM_ID>/
-```
+### Step 4: Attach the disk to the virtual machine
 
-### Step 4: Convert Image to QCOW2
-
-Convert the raw CHR image to qcow2 format:
-
-```bash
-qemu-img convert -f raw -O qcow2 /var/lib/vz/images/<VM_ID>/chr-7.21.4.img /var/lib/vz/images/<VM_ID>/vm-<VM_ID>-disk-1.qcow2
-```
-
-### Step 5: Attach Disk to VM
-
-VM configuration file location:
-
-```bash
-/etc/pve/qemu-server/<VM_ID>.conf
-```
-
-Attach the disk manually through the VM configuration file or by using the Proxmox web interface.
+Attach the disk in the Proxmox web interface or in the configuration file of the virtual machine,
+`/etc/pve/qemu-server/<VM_ID>.conf`, and make it the boot disk.
 
 :::tip
-Use a test VM first to validate correct configuration syntax.
+Try a change of the configuration file on a test virtual machine first, to check its syntax.
 :::
 
-## Alternative GUI-Based Method
+## Installation script
 
-1. Create a basic VM via Proxmox web interface.
-2. Ensure storage is set to local storage.
-3. Upload CHR image to: `/var/lib/vz/images/<VM_ID>/`
-4. Convert image to qcow2:
+This Bash script runs on the Proxmox host. It:
 
-```bash
-qemu-img convert -f raw -O qcow2 chr.img vm-<VM_ID>-disk-1.qcow2
-```
-
-1. Attach disk via Proxmox GUI or `.conf` file.
-
-## Automated Installation Script
-
-CHR can also be deployed using a Bash script on the Proxmox host.
-
-**What the script does:**
-
-- Creates temp directory (/root/temp).
-- Downloads CHR image.
-- Extracts and converts it.
-- Creates VM and attaches disk.
+- creates the directory `/root/temp`,
+- downloads the CHR image of the version you enter, extracts it and converts it to qcow2,
+- creates a virtual machine with the ID you enter and attaches the disk as its boot disk.
 
 ```bash
 #!/bin/bash
@@ -116,7 +75,7 @@ if [ ! -d /root/temp ]; then
     mkdir /root/temp
 fi
 
-read -p "Enter CHR version (e.g. 7.21.4): " version
+read -p "Enter CHR version: " version
 
 cd /root/temp
 
@@ -144,25 +103,32 @@ qm create $vmID \
 echo "############## End of Script ##############"
 ```
 
-### Utility Tip
+The script gives the virtual machine 512 MB of memory and one network adapter. Change `--memory`
+and add network adapters for a router in use.
 
-Fix Windows line endings in scripts:
+If you copy the script through a Windows computer, remove the Windows line endings before you run
+it:
 
 ```bash
 sed -i -e 's/\r$//' *.sh
 ```
 
-## Supported Network and Disk Interfaces
+## Supported network adapters and disk controllers
 
-### Proxmox VE (KVM/QEMU)
+Network adapters:
 
-**Network adapters:**
+- VirtIO (paravirtualized)
+- Intel E1000
+- VMware vmxnet3
 
-- Virtio (paravirtual)
-- E1000
-
-**Disk controllers:**
+Disk controllers:
 
 - IDE
 - SATA
-- Virtio (paravirtual)
+- VirtIO Block
+- VirtIO SCSI
+
+Prefer the VirtIO network adapter.
+
+If IPv6 does not work through a Linux bridge of the host, see
+[CHR: Troubleshooting](../troubleshooting/).

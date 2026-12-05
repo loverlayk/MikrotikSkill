@@ -1,12 +1,12 @@
 # RB4011iGS+RM
 
-> The device is already configured with basic settings, you can simply plug in your ISP cable and start using the Internet. We recommend you set up a password to secure your device. See the RB4011iGS+RM product page...
+> The device is already configured with basic settings, you can simply plug in your ISP cable and start using the Internet. Set up a password to secure your device. See the RB4011iGS+RM product page for full...
 
 ![](./img/api_rb4011igs_rm.jpg)
 
 ## [RB4011iGS+RM](https://mikrotik.com/product/rb4011igs_rm)
 
-The device is already configured with basic settings, you can simply plug in your ISP cable and start using the Internet. We recommend you set up a password to secure your device. See the [RB4011iGS+RM product page](https://mikrotik.com/product/rb4011igs_rm) for full specifications and brochures.
+The device is already configured with basic settings, you can simply plug in your ISP cable and start using the Internet. Set up a password to secure your device. See the [RB4011iGS+RM product page](https://mikrotik.com/product/rb4011igs_rm) for full specifications and brochures.
 
 ## Safety Warnings
 
@@ -61,8 +61,8 @@ The device is designed to use indoors and it can be mounted in a rackmount enclo
 - Place the device in a rackmount enclosure and align with the holes so that the device fits conveniently;
 - Tighten screws to secure it in place.
 
-The device has no protection from water contamination, please ensure the placement of the device in a dry and ventilated environment.
-We recommend Cat6 cables for our devices.
+The device has no protection from water contamination. Install it in a dry and ventilated environment.
+Use Cat6 cables.
 *Mounting and configuration of this device should be done by a qualified person.*
 
 Operating humidity can be from 5% to 95% non-condensing.

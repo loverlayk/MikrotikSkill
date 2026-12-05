@@ -16,7 +16,7 @@ This guide sets up steering on a [CAPsMAN](../capsman/) network: a router runs C
 
 - The router that runs CAPsMAN has the address `192.168.99.1` on its LAN bridge `bridge`.
 - Each access point has an address in the same network, from DHCP or set by hand, and its LAN port in a bridge. The examples use the bridge name `bridge`; use the name of the bridge on your access points.
-- All access points use the same SSID and the same security settings. The interfaces with the same SSID and security settings form one neighbor group. This guide uses a pre-shared key. For networks with 802.1X/EAP authentication, read the neighbor group description in [Steering properties](../#steering-properties).
+- All access points use the same SSID and the same security settings. The interfaces with the same SSID and security settings form one neighbor group. This guide uses a pre-shared key. For networks with 802.1X/EAP authentication, read the `neighbor-group` description in the [steering CLI reference](../../../cli-reference/interface/wifi/steering/).
 
 The example uses cAP ax access points with the `wifi-qcom` package. An access point with the `wifi-qcom-ac` package installed, for example the hAP ac<sup>3</sup>, joins the same network with the same CAP configuration.
 
@@ -61,7 +61,7 @@ What the settings do:
 - `name-format=%I-5g` names each interface after the identity of its access point, so the registration table and the log show which access point a client is on.
 - A provisioning rule with several values in `supported-bands` matches only radios that support all of them. The example has one rule for each band and Wi-Fi generation, so Wi-Fi 6 and Wi-Fi 5 radios get the same configuration. For Wi-Fi 7 radios, see [CAPsMAN](../capsman/).
 
-The steering properties are described in the [WiFi](../#steering-properties) page and in the [CLI reference](../../../cli-reference/interface/wifi/steering/).
+The steering properties are described in the [CLI reference](../../../cli-reference/interface/wifi/steering/).
 
 ## Configure the access points
 

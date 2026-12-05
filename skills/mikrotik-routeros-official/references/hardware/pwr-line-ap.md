@@ -1,69 +1,109 @@
 # PWR-LINE AP
 
-> The PWR-LINE series devices allow Ethernet-like connectivity between supported devices over regular electrical power lines. When plugged into the same electrical circuit, the PWR devices will establish Ethernet...
+> The PWR-LINE AP is a small wireless access point with a single Ethernet port, a built-in 2.4 GHz 802.11b/g/n WiFi access point, and integrated PWR-LINE support. It is an accessory to your existing network for places...
+
+:::info[This article covers]
+
+- **[PWR-LINE AP (EU plug)](https://mikrotik.com/product/pwr_line_ap)** (PL7411-2nD), Type C power plug
+- **[PWR-LINE AP (US plug)](https://mikrotik.com/product/pwr_line_ap_us_plug)** (PL6411-2nD), Type A power plug
+
+:::
 
 ![](./img/api_pwr-line-ap.webp)
 
-The PWR-LINE series devices allow Ethernet-like connectivity between supported devices over regular electrical power lines. When plugged into the same electrical circuit, the PWR devices will establish Ethernet connectivity by using the HomePlug AV standard.
-The PWR-LINE AP is a wireless access point with a single Ethernet port, a built-in 802.11b/g/n WiFi Access Point and integrated PWR-LINE support.
-Simply plug this device directly into one of the LAN ports of your MikroTik router, and add another one somewhere further in your premises, allowing to extend wireless network coverage without needing to install any LAN cables. You can install more PWR-LINE devices to further build your network, up to eight devices are supported.
+The PWR-LINE AP is a small wireless access point with a single Ethernet port, a built-in 2.4 GHz 802.11b/g/n WiFi access point, and integrated PWR-LINE support. It is an accessory to your existing network for places where your signal or your cable cannot reach, for example homes with thick walls. Plug the main unit into one of the LAN ports of your MikroTik router and add another one further in your premises. The units link together through the power lines, so you extend wireless coverage without installing LAN cables. You can install up to eight PWR-LINE devices. See the [PWR-LINE AP product page](https://mikrotik.com/product/pwr_line_ap) for full specifications and brochures.
 
-## Connecting
+## Safety Warnings
 
-- Plug one PWR-LINE AP device into a power socket.
-- The main device should be plugged into one of the LAN ports of a router.
-- Other PWR-LINE AP devices can be placed anywhere in any sockets in the same power circuit.
-- Use the WinBox "Neighbors" tab to discover the addresses of the PWR LINE units.
-- Since there is no password by default, you will be logged in automatically (or, for some models, check user and wireless passwords on the sticker). Set up your wifi password and your country, to make sure local regulations are observed.
-- To add more devices that will connect over the electrical lines, add compatible devices somewhere in the same electrical circuit. See section Buttons and Jumpers on how to pair individual PWR-LINE devices.
-Important note! The device is configured as a bridge, for extending your LAN network. By default, it does not have a password or firewall, and should not be connected directly to the internet, without configuring it accordingly.
-RouterOS includes many configuration options in addition to what is described in this document. We suggest starting here to get yourself accustomed to the possibilities: https://mt.lv/help In case IP connection is not available, the WinBox tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the internet port by default). For recovery purposes, it is possible to boot the device from the network, see section (link).
+- Before you work on any MikroTik equipment, be aware of the hazards involved with electrical circuitry, and be familiar with standard practices for preventing accidents.
+- This equipment is to be installed by trained and qualified personnel, as per these installation instructions. The installer is responsible for making sure that the Installation of the equipment is compliant with local and national electrical codes.
+- Do not attempt to disassemble, repair, or modify the device.
+- Use only the power supply and accessories approved by the manufacturer, and which can be found in the original packaging of this product.
+- This product is intended to be installed indoors. Keep this product away from water, fire, humidity, or hot environments.
+- The socket-outlet shall be installed near the equipment and shall be easily accessible.
+- We cannot guarantee that no accidents or damage will occur due to the improper use of the device. Please use this product with care and operate at your own risk!
+- In the case of device failure, please disconnect it from power. The fastest way to do so is by unplugging the adapter from the power outlet.
+- It is the customer's responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements. All MikroTik radio devices must be professionally installed.
+
+:::danger
+The device is configured as a bridge to extend your LAN network. By default, it has no password and no firewall, and must not be connected directly to the internet without configuring it accordingly.
+:::
+
+## Quickstart
+
+1. Plug one PWR-LINE AP device into a power socket;
+2. The main device should be plugged into one of the LAN ports of the router;
+3. Place other PWR-LINE AP devices in any sockets in the same power circuit, up to eight devices;
+4. Use the WinBox "**Neighbors**" tab to discover the addresses of the PWR-LINE units;
+5. There is no password by default, so you are logged in automatically (or, for some models, check user and wireless passwords on the sticker). Set up your WiFi password and your country, to make sure local regulations are observed;
+6. To pair devices over the electrical lines, see [Sync button](#sync-button).
 
 ## Powering
 
-The device accepts powering directly from 100-240 V ~50/60Hz wall socket it is plugged into. The power consumption under maximum load can reach 7 W.
+The device takes power directly from the 100-240 V ~ 50/60 Hz wall socket it is plugged into. The power consumption under maximum load can reach 7 W.
 
 ## Extension slots and ports
 
-- One 10/100 Ethernet port, supporting automatic cross/straight cable correction (Auto MDI/X), so you can use either straight or cross-over cables for connecting to other network devices.
+- One 10/100 Ethernet port, supporting automatic cross/straight cable correction (Auto MDI/X), so you can use either straight or cross-over cables for connecting to other network devices;
 - Integrated Wireless 2.4 GHz 802.11b/g/n with onboard PIF antennas, max gain 1.5 dBi.
 
-## Buttons and jumpers
+## Reset button
 
-The PWR-LINE AP has the following buttons:
+- Hold the button before powering on the device, and at power-up the button forces the backup boot loader to load. Continue holding the button for the other two functions.
+- Release the button when the green LED starts flashing, to reset RouterOS configuration. To not load the backup boot loader, start holding the button after power is already applied.
+- Release the button after the LED is no longer flashing (about 20 seconds) to make the device look for Netinstall servers (required for reinstalling RouterOS over the network).
 
-### Reset button
+Regardless of the option used, the system loads the backup RouterBOOT loader if the button is pressed before power is applied to the device. Useful for RouterBOOT debugging and recovery.
 
-- Hold the button before powering on the device, and at power-up, the button will force load the backup boot loader. Continue holding the button for the other two functions of this button.
-- Release the button when the green LED starts flashing, to reset RouterOS configuration. To not load the backup boot loader, you can start holding the button after power is already applied.
-- Release the button after LED is no longer flashing (~20 seconds) to cause the device to look for Netinstall servers (required for reinstalling RouterOS over the network).
-Regardless of the above option used, the system will load the backup RouterBOOT loader if the button is pressed before power is applied to the device. Useful for RouterBOOT debugging and recovery.
+## Sync button
 
-### Sync button
+- Hold 0.5-3 seconds. The device tries to communicate with another PWR-LINE device for 120 seconds. A blinking orange LED indicates search mode. Do the same on the other PWR device so they synchronize. Press the button again to cancel the search. You can also set the security keys manually in RouterOS settings.
+- Hold 5-8 seconds. The device generates a new security key. Use this to remove a PWR-LINE device from an existing PWR network.
+- Hold 10-15 seconds. Resets all PWR related settings.
 
-- Hold 0.5 – 3 seconds. For 120 seconds will try to communicate with another PWR-LINE device. A blinking orange LED light indicates that it is in search mode. You have to also do the same on the other PWR device, so they can synchronize. Press button again to cancel the search. You can also manually set the security keys in RouterOS settings.
-- Hold 5 – 8 seconds. A new security key is generated. This is needed to remove a PWR-LINE device from an existing PWR network.
-- Hold 10 – 15 seconds. Resets all PWR related settings.
+## Mode button
 
-### Mode button
-
-This button can be configured from RouterOS software to execute any user-supplied RouterOS script. You can also disable this button.
+The mode button can be configured from RouterOS to execute a user-supplied script. You can also disable it.
 
 ## Notice
 
-- The Frequency band 5.470-5.725 GHz isn’t allowed for commercial use.
-- In case WLAN devices work with different ranges than the above regulations, then a customized firmware version from the manufacturer/supplier is required to be applied to the end-user equipment and also prevent the end-user from reconfiguration.
-- For Outdoor Usage: End-user requires approval/license from the NTRA.
-- Datasheet for any device is available on the official manufacturer website.
-- Products with the letters “EG” at the end of their serial number have their wireless frequency range limited to 2.400 – 2.4835 GHz, the TX power is limited to 20dBm (EIRP).
-- Products with the letters “EG” at the end of their serial number have their wireless frequency range limited to 5.150 – 5.250 GHz, the TX power is limited to 23dBm (EIRP).
-- Products with the letters “EG” at the end of their serial number have their wireless frequency range limited to 5.250 – 5.350 GHz, the TX power is limited to 20dBm (EIRP).
+- The 5.470-5.725 GHz frequency band is not allowed for commercial use.
+- If WLAN devices work with different ranges than the above regulations, a customized firmware version from the manufacturer or supplier must be applied to the end-user equipment, and the end-user must be prevented from reconfiguration.
+- For outdoor usage, the end-user requires approval or a license from the NTRA.
+- A datasheet for any device is available on the official manufacturer website.
+- Products with the letters "EG" at the end of their serial number have their wireless frequency range limited to 2.400-2.4835 GHz, and the TX power limited to 20 dBm (EIRP).
+- Products with the letters "EG" at the end of their serial number have their wireless frequency range limited to 5.150-5.250 GHz, and the TX power limited to 23 dBm (EIRP).
+- Products with the letters "EG" at the end of their serial number have their wireless frequency range limited to 5.250-5.350 GHz, and the TX power limited to 20 dBm (EIRP).
 
-Please make sure the device has a lock package (firmware version from the manufacturer) which is required to be applied to the end-user equipment to prevent the end-user from reconfiguration. The product will be marked with country code “-EG”. This device needs to be upgraded to the latest version to ensure compliance with local authority regulations! It is the end users responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements. All MikroTik radio devices must be professionally installed.
+The device must have a lock package (firmware version from the manufacturer) applied to the end-user equipment to prevent the end-user from reconfiguration. The product is marked with the country code "-EG". Update the device to the latest version to ensure compliance with local authority regulations. It is the end user's responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements. All MikroTik radio devices must be professionally installed.
+
+## Specifications
+
+| Parameter | Value |
+| --- | --- |
+| **Product code** | PL7411-2nD (EU plug), PL6411-2nD (US plug) |
+| **Architecture** | MIPSBE |
+| **CPU** | QCA9533, 1 core, 650 MHz |
+| **PLC chipset** | AR7420 |
+| **Operating system** | RouterOS, license 4 |
+| **RAM** | 64 MB |
+| **Storage** | 16 MB, Flash |
+| **10/100 Ethernet ports** | 1 |
+| **Wireless** | 2.4 GHz 802.11b/g/n, Wi-Fi 4, 2 chains, 300 Mbit/s |
+| **Antenna gain** | 1.5 dBi |
+| **AC input range** | 100-240 V, 50-60 Hz |
+| **Max power consumption** | 7 W |
+| **Dimensions** | 50 × 68 × 33 mm |
+| **Operating temperature** | -20 °C to +60 °C |
+| **MTBF** | Approximately 100,000 hours at 25 °C |
+
+For more information about this product, specification and pictures please visit our web page: https://mikrotik.com/product/pwr_line_ap
 
 ## Operating system support
 
-The device supports RouterOS software with the version number at or above what is indicated in the RouterOS menu /system resource. Other operating systems have not been tested.
+The device supports RouterOS. The specific factory-installed version is listed in **`/system resource`**. Other operating systems have not been tested.
+
+## Safety notice
 
 To avoid pollution of the environment, please separate the device from household waste and dispose of it in a safe manner, such as in designated waste disposal sites. Familiarize yourself with the procedures for the proper transportation of the equipment to the designated disposal sites in your area.
 
@@ -114,12 +154,11 @@ Le présent appareil est conforme aux CNR d'Industrie Canada applicables aux app
 
 Rango de frecuencia (potencia de salida máxima): 2400-2483.5 MHz (30 dBm). Los canales de frecuencia disponibles pueden variar según el modelo y la certificación del producto.
 
-EFICIENCIA ENERGETICA CUMPLE CON LA NOM-029-ENER-2017.
-
 La operacion de este equipo esta sujeta a las siguientes dos condiciones:
 
 - Es posible que este equipo o dispositivo no cause interferencia perjudicial y.
 - Este equipo debe aceptar cualquier interferencia, incluyendo la que pueda causar su operacion no deseada.
+
 Fabricante: MikroTikls SIA, Brivibas gatve 214i, Riga, LV-1039, Latvia.
 
 País De Origen: Letonia; Lituania; China (Republica Popular); Estados Unidos De America; Mexico.

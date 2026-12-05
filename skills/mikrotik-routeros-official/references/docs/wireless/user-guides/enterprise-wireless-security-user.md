@@ -1,147 +1,183 @@
-# Enterprise wireless security with User Manager v5
+# Enterprise wireless security with User Manager
 
-> This guide explains how to configure MikroTik RouterOS User Manager v5 as an authentication server for enterprise wireless networks, covering installation, TLS certificate generation for secure EAP methods like PEAP...
+> Use User Manager as the RADIUS server for standalone access points with PEAP and EAP-TLS: certificates for the server and a client, User Manager groups and users, an access point with the wireless package and one...
 
-# Enterprise wireless security with User Manager v5
+# Enterprise wireless security with User Manager
 
-User Manager version 5 ( available for RouterOS v7 ) supports user authentication via the Extensible Authentication Protocol (EAP).
+User Manager authenticates users with the Extensible Authentication Protocol (EAP). This guide sets up User Manager as the authentication server for standalone MikroTik access points, and offers the users the PEAP and EAP-TLS methods. One access point runs the `wireless` package and the other the `wifi-qcom` package.
 
-For access points managed by CAPsMAN, and for MAC address authentication, see [Enterprise Wi-Fi and MAC authentication with User Manager](../../wifi/configuring-enterprise-and-mac-authentication/).
+For access points managed by CAPsMAN, and for MAC address authentication, see [Enterprise Wi-Fi and MAC authentication with User Manager](../../wifi/configuring-enterprise-and-mac-authentication/). That guide also shows how to check the authentication on the client and in User Manager.
 
-This guide will explain the steps needed to configure User Manager v5 as the authentication server for MikroTik wireless access points with users being offered PEAP and EAP-TLS authentication methods.
+The guide uses one router that runs User Manager at `192.168.99.10`, and two access points: ap1 at `192.168.99.11` and ap2 at `192.168.99.12`.
 
-The guide assumes a standalone device running User Manager at the network address 10.0.0.10 and 2 Access Points - one at 10.0.0.11 and the other at 10.0.0.12.
+## Install User Manager
 
-## Installing User Manager
+The `user-manager` package is in the "Extra packages" archive on the [download page](https://mikrotik.com/download). Download the archive for the CPU architecture of the router, extract it, upload the `user-manager` package to the router and reboot it.
 
-User Manager v5 can be found in the 'Extra packages' archive for the [latest release of RouterOS v7](https://mikrotik.com/download).
+## Generate TLS certificates
 
-Download the archive for the appropriate CPU architecture, extract it, upload the User Manager package to  the router and reboot it.
+With the secure EAP methods, the client device (supplicant) checks the identity of the authentication server before it sends its own credentials. For this, the authentication server needs a TLS certificate.
 
-## Generating TLS certificates
+The server certificate must:
 
-When using secure EAP methods, the client device (supplicant) verifies the identity of the authentication server before sending its own credentials to it.  
-For this to happen, the authentication server needs a TLS certificate.
-
-This certificate should:
-
-1. Be valid and signed by a certificate authority which is trusted by the client device.
+1. Be valid and signed by a certificate authority that the client device trusts.
 2. Have a fully qualified domain name in the Common Name (CN) and Subject Alt Name fields.
-3. Have the Extended Key Usage attribute indicating that it is authorized for authenticating a TLS server.
-4. Have a Validity period of no more than 825 days.
+3. Have the Extended Key Usage attribute that allows TLS server authentication.
+4. Have a validity period of no more than 825 days.
 
-The EAP-TLS method requires the client device to have a TLS certificate (instead of a password).
+With the EAP-TLS method, the client device uses a TLS certificate instead of a password. User Manager accepts a client certificate that:
 
-To be considered valid by User Manager, a client certificate must:
+1. Is valid and signed by a certificate authority that the User Manager router trusts.
+2. Has the user name in the Subject Alt Name (SAN) field. For backward compatibility, you can also add it to the CN field. See [RFC 5216, section 5.2](https://datatracker.ietf.org/doc/html/rfc5216#section-5.2).
 
-1. Be valid and signed by an authority, which is trusted by the device running User Manager
-2. Have the user name in the Subject Alt Name (SAN) field. For backward compatibility, you can also add it in the CN field. For more information please see: [https://datatracker.ietf.org/doc/html/rfc5216#section-5.2](https://datatracker.ietf.org/doc/html/rfc5216#section-5.2)
+The WPA3 enterprise specification also has a mode with 192-bit cryptographic security. It requires EAP-TLS with certificates that:
 
-Finally, the WPA3 enterprise specification includes an extra secure mode, which provides 192-bit cryptographic security.
-
-This mode requires using EAP-TLS with certificates that:
-
-1. Use either P-384 elliptic curve keys or RSA keys which are at least 3072 bits in length.
+1. Use P-384 elliptic curve keys or RSA keys of at least 3072 bits.
 2. Use SHA384 as the digest (hashing) algorithm.
 
-For the sake of brevity (and to showcase more of RouterOS' capabilities), this guide will show how to generate all the certificates on the device running User Manager, but in a large-scale enterprise environment, the authentication server and client devices would each generate private keys and certificate signing requests locally, then upload CSRs to a certificate authority for signing.
+To keep this guide short, all certificates are generated on the User Manager router. In a large network, the authentication server and the client devices generate their private keys and certificate signing requests themselves, and a certificate authority signs the requests.
 
-**Commands executed on device running User Manager:**
+On the User Manager router:
 
 ```ros
-# Generating a Certificate Authority
+# Generate a certificate authority
 /certificate
-add name=radius-ca common-name="RADIUS CA" key-size=secp384r1 digest-algorithm=sha384 days-valid=1825 key-usage=key-cert-sign,crl-sign
-sign radius-ca ca-crl-host=radius.mikrotik.test
-# Generating a server certificate for User Manager
-add name=userman-cert common-name=radius.mikrotik.test subject-alt-name=DNS:radius.mikrotik.test key-size=secp384r1 digest-algorithm=sha384 days-valid=800 key-usage=tls-server
+add name=radius-ca common-name="RADIUS CA" key-size=secp384r1 \
+    digest-algorithm=sha384 days-valid=1825 \
+    key-usage=key-cert-sign,crl-sign
+sign radius-ca ca-crl-host=radius.example.net
+# Generate the server certificate for User Manager
+add name=userman-cert common-name=radius.example.net \
+    subject-alt-name=DNS:radius.example.net key-size=secp384r1 \
+    digest-algorithm=sha384 days-valid=800 key-usage=tls-server
 sign userman-cert ca=radius-ca
-# Generating a client certificate
-add name=maija-client-cert common-name=maija@mikrotik.test subject-alt-name=email:maija@mikrotik.test key-usage=tls-client days-valid=800 key-size=secp384r1 digest-algorithm=sha384
-sign maija-client-cert ca=radius-ca
-# Exporting the public key of the CA as well as the generated client private key and certificate for distribution to client devices
+# Generate a client certificate
+add name=mario-client-cert common-name=mario@example.net \
+    subject-alt-name=email:mario@example.net key-usage=tls-client \
+    days-valid=800 key-size=secp384r1 digest-algorithm=sha384
+sign mario-client-cert ca=radius-ca
+# Export the CA certificate, and the client certificate with its
+# private key, for the client devices
 export-certificate radius-ca file-name=radius-ca
-# A passphrase is needed for the export to include the private key
-export-certificate maija-client-cert type=pkcs12 export-passphrase="true zebra capacitor ziptie"
+# The export includes the private key only with a passphrase
+export-certificate mario-client-cert type=pkcs12 \
+    export-passphrase="true zebra capacitor ziptie"
 ```
 
-## Configuring User Manager
-
-**Commands executed on device running User Manager:**
+Check the certificates. `radius-ca` has the flags `A` (authority) and `T` (trusted), the two signed certificates have the flag `I` (issued), and all three have the flag `K` (private key):
 
 ```ros
-# Enabling User Manager and specifying, which certificate to use
+/certificate/print where name~"radius-ca|userman|mario"
+```
+
+```text
+Flags: K - PRIVATE-KEY; L - CRL; A - AUTHORITY; I - ISSUED; T - TRUSTED
+Columns: NAME, TRUST-STORE, COMMON-NAME, SUBJECT-ALT-NAME
+#       NAME               TRU  COMMON-NAME         SUBJECT-ALT-NAME
+2 KLA T radius-ca          all  RADIUS CA
+3 K  I  userman-cert       all  radius.example.net  DNS:radius.example.net
+4 K  I  mario-client-cert  all  mario@example.net   email:mario@example.net
+```
+
+The export creates the files `radius-ca.crt` and `cert_export_mario-client-cert.p12`. Copy them to the client device, for example with [Files](../../../system-information-and-utilities/files/).
+
+## Configure User Manager
+
+On the User Manager router:
+
+```ros
+# Enable User Manager with the server certificate
 /user-manager
 set enabled=yes certificate=userman-cert
-# Enabling CRL checking to avoid accepting revoked user certificates
+# Check the CRL, so that revoked user certificates are not accepted
 /certificate/settings
 set crl-download=yes crl-use=yes
-# Adding access points
+# Add the access points
 /user-manager/router
-add name=ap1 address=10.0.0.11 shared-secret="Use a secure password generator for this"
-add name=ap2 address=10.0.0.12 shared-secret="Use a secure password generator for this too"
-# Limiting allowed authentication methods
+add name=ap1 address=192.168.99.11 \
+    shared-secret="Use a secure password generator for this"
+add name=ap2 address=192.168.99.12 \
+    shared-secret="Use a secure password generator for this too"
+# Limit the authentication methods
 /user-manager/user/group
 set [find where name=default] outer-auths=eap-tls,eap-peap
 add name=certificate-authenticated outer-auths=eap-tls
-# Adding users
+# Add the users
 /user-manager/user
-add name=maija@mikrotik.test group=certificate-authenticated
-add name=paija@mikrotik.test group=default password="right mule accumulator nail"
+add name=mario@example.net group=certificate-authenticated
+add name=normie@example.net group=default \
+    password="right mule accumulator nail"
 ```
 
+`mario@example.net` logs in with the client certificate (EAP-TLS), and `normie@example.net` with the password (PEAP).
+
 :::info
-When using CAPsMAN controller to configure APs, you can provision CAPs using the exact same configuration shown below. Simply, provision CAPs with an SSID + wpa2-eap/wpa3-eap authentication type.  
-When CAPsMAN is used, CAPsMAN should be the `/radius` client (instead of the AP, which is shown in the standalone setup example below).
+With CAPsMAN, provision the CAPs with an SSID and the `wpa2-eap` or `wpa3-eap` authentication type, as on the access points below. Then CAPsMAN is the RADIUS client (`/radius`) instead of each access point.
 :::
 
-## Configuring access points
+## Configure the access points
 
-### AP running regular wireless package
+### Access point with the wireless package
 
-**Commands executed on ap1:**
+On ap1:
 
 ```ros
-# Configuring radius client
+# Configure the RADIUS client
 /radius
-add address=10.0.0.10 secret="Use a secure password generator for this" service=wireless timeout=1s
+add address=192.168.99.10 service=wireless timeout=1s \
+    secret="Use a secure password generator for this"
 /radius/incoming
 set accept=yes
-# Adding a security profile and applying it to wireless interfaces
-/interface/wireless/security-profile
+# Add a security profile and use it on the wireless interfaces
+/interface/wireless/security-profiles
 add name=radius mode=dynamic-keys authentication-types=wpa2-eap
 /interface/wireless
 set [find] security-profile=radius
 ```
 
-### AP running wifi-qcom package
-
-**Commands executed on ap2:**
+The default `eap-methods` of the security profile is `passthrough`: the access point relays the EAP authentication to User Manager. See [Security profiles](../../abgn/wireless-interface/#security-profiles) for the other settings. `set [find]` puts the profile on every wireless interface of the access point; name the interfaces instead if some of them must keep another profile. `/radius/incoming accept=yes` lets User Manager send disconnect and change-of-authorization requests to the access point. Check that the access point interfaces use the profile:
 
 ```ros
-# Configuring radius client
-/radius
-add address=10.0.0.10 secret="Use a secure password generator for this too" service=wireless timeout=1s
-/radius/incoming
-set accept=yes
-# Configuring enabled authentication types. Can also be done via a security profile, but note that interface properties, if specified, override profile properties
-/interface/wifi/set [find] security.authentication-types=wpa2-eap,wpa3-eap
+/interface/wireless/print proplist=name,ssid,security-profile
 ```
 
-A wifi-qcom AP can also be configured to use the extra secure wpa3-eap-192 mode, but note that it requires that all client devices support the GCMP-256 cipher and use EAP-TLS authentication.
+```text
+0  name="wlan1" ssid="Office" security-profile=radius
+
+1  name="wlan2" ssid="Office" security-profile=radius
+```
+
+### Access point with the wifi-qcom package
+
+On ap2:
+
+```ros
+# Configure the RADIUS client
+/radius
+add address=192.168.99.10 service=wireless timeout=1s \
+    secret="Use a secure password generator for this too"
+/radius/incoming
+set accept=yes
+# Set the authentication types. A security profile can set them too,
+# but the interface properties override the profile properties
+/interface/wifi
+set [find] security.authentication-types=wpa2-eap,wpa3-eap
+```
+
+A `wifi-qcom` access point can also use the `wpa3-eap-192` mode, which gives the 192-bit security. All client devices then need the GCMP-256 cipher and EAP-TLS authentication.
 
 ## Notes on client device configuration
 
 ### Windows
 
-When manually installing a CA in Windows, make sure to explicitly place it in the 'Trusted Root Certification Authorities' certificate store. It will not be placed there automatically.
+When you install a CA in Windows by hand, place it in the "Trusted Root Certification Authorities" certificate store. Windows does not place it there automatically.
 
 ### Android
 
-When connecting to a network with EAP authentication, Android devices ask the user to specify a 'domain'. This refers to the expected domain of the host name included in the RADIUS server's TLS certificate ( 'mikrotik.test' in our example).
+When connecting to a network with EAP authentication, Android devices ask for a "domain". This is the expected domain of the host name in the TLS certificate of the RADIUS server (`example.net` in this guide).
 
-By default, Android devices use their built-in root CA lists for validating the RADIUS server's certificate. When using your own CA, it needs to be selected in the appropriate dropdown menu.
+By default, Android devices check the certificate of the RADIUS server with their built-in list of root CAs. To use your own CA, select it in the CA certificate menu.
 
 ### iOS
 
-Apple iOS does not appear to actually trust a manually imported CA to authenticate RADIUS servers. The server certificate is marked as 'Not Trusted' unless the CA was imported using Apple's proprietary 'Configurator' utility or an approved third party MDM tool.
+Apple iOS does not appear to trust a CA that was imported by hand for the authentication of RADIUS servers. The server certificate shows as "Not Trusted", unless the CA was imported with the Apple Configurator utility or an approved MDM tool.

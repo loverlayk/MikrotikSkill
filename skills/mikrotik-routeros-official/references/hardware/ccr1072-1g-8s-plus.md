@@ -44,7 +44,7 @@ The device is designed to use indoors and it can be mounted in a rackmount enclo
 
 ![](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
 
-The device has no protection from water contamination, please ensure the placement of the device in a dry and ventilated environment. We recommend Cat6 cables for our devices.
+The device has no protection from water contamination. Install it in a dry and ventilated environment. Use Cat6 cables.
 *Mounting and configuration of this device should be done by a qualified person.*
 
 ## Powering
@@ -98,6 +98,8 @@ The device supports RouterOS v7 and above. The specific factory-installed versio
 
 Safety Notice
 Electric shock hazard. This equipment is to be serviced by trained personnel only. This is a class A device, operating it near residential radio equipment could cause radio interference.
+
+## Safety notice
 
 To avoid pollution of the environment, please separate the device from household waste and dispose of it in a safe manner, such as in designated waste disposal sites. Familiarize yourself with the procedures for the proper transportation of the equipment to the designated disposal sites in your area.
 

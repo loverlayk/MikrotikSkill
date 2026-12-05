@@ -1,54 +1,55 @@
 # RouterOS License Keys
 
-> RouterOS licensing is explained with details on Software ID and System ID for MikroTik hardware, CHR, and x86 systems. Separate guides cover licensing specifics for each platform along with installation instructions.
+> How RouterOS licensing works on MikroTik hardware, x86 and Cloud Hosted Router (CHR): the Software ID and the System ID, how to see the license of a router, and the guide for each platform.
 
 # RouterOS License Keys
 
-## Overview
+Every RouterOS installation runs at a license level, which sets a few limits: on MikroTik hardware
+and x86, for example, the number of tunnels and HotSpot users; on Cloud Hosted Router (CHR), the
+interface speed and the cloud services.
 
-RouterOS licensing is based on two identifiers: **Software ID** and **System ID**. These identifiers determine how licenses are assigned and managed across different platforms.
+A license is bound to an identifier of the installation:
 
-- **Software ID** is used for MikroTik products (RouterBOARD) and x86 systems.
-- **System ID** is used for Cloud Hosted Router (CHR).
+- **Software ID** is used for MikroTik hardware (RouterBOARD) and x86 systems.
+- **System ID** is used for CHR.
 
-Because licensing behavior differs depending on the platform, separate guides are provided for each case.
+How you get a license depends on the platform:
 
-## Licensing Guides
+| Platform | Identifier | How it is licensed | Guide |
+| :-- | :-- | :-- | :-- |
+| MikroTik hardware | Software ID | License preinstalled; a higher level can be bought | [MikroTik hardware licensing](mikrotik-hardware/) |
+| x86 (PC) | Software ID | 24-hour trial, then a free demo license or a bought license key pasted into the router | [x86 licensing](x86/) |
+| CHR | System ID | Free level by default; trial and paid levels through a MikroTik.com account | [CHR licensing](chr/chr-licensing/) |
 
-### MikroTik Hardware Licensing
+## Check the license of a router
 
-Explains license levels, Software ID behavior, and licensing for MikroTik hardware devices.
+The [`/system/license`](../../cli-reference/system/license/) menu shows the identifier and the license
+level. The same information is in the License menu of [WinBox](../../management-tools/winbox/) and
+[WebFig](../../management-tools/webfig/).
 
-[MikroTik Hardware Licensing Guide](mikrotik-hardware/)
+On MikroTik hardware, `nlevel` is the license level number and `features` lists extra licensed
+features:
 
-### CHR Licensing
+```text
+[admin@MikroTik] > /system/license/print
+  software-id: ABCD-1234
+       nlevel: 5
+     features:
+```
 
-Explains System ID-based licensing, CHR activation, and licensing options for virtual environments.
+On CHR, `level` is the CHR license level:
 
-[CHR Licensing Guide](chr/chr-licensing/)
+```text
+[admin@MikroTik] > /system/license/print
+  system-id: HDlXorQ3f7L
+      level: free
+```
 
-### x86 Licensing
+## Installation guides
 
-Covers license acquisition, Software ID behavior, and license levels for x86-based RouterOS installations.
-
-[x86 Licensing Guide](x86/)
-
-## Installation Guides
-
-### MikroTik Hardware Reinstallation
-
-Covers RouterOS reinstallation and recovery using Netinstall.
-
-[Netinstall Guide](../installation-and-upgrade/netinstall/)
-
-### x86 Installation
-
-Covers x86 system requirements and installation methods, including USB and Netinstall deployment.
-
-[x86 Installation Guide](../installation-and-upgrade/install/x86-installation/)
-
-### CHR Installation
-
-Covers CHR deployment and installation on supported virtualization platforms.
-
-[CHR Installation Guide](../installation-and-upgrade/install/chr-installation/)
+- [Netinstall](../installation-and-upgrade/netinstall/): reinstall or recover RouterOS on MikroTik
+  hardware.
+- [x86 installation](../installation-and-upgrade/install/x86-installation/): x86 installation from a
+  USB drive or with Netinstall.
+- [CHR installation](../installation-and-upgrade/install/chr-installation/): CHR on the supported
+  virtualization and cloud platforms.

@@ -1,170 +1,181 @@
 # Netinstall package
 
-> This page documents the RouterOS Netinstall package, which allows reinstalling RouterOS on MikroTik devices remotely from another router running RouterOS 7.24beta1 or newer, covering prerequisites, the...
+> The netinstall package makes a RouterOS router the Netinstall server for other devices: install it, add a Netinstall interface with the packages, version and configuration options, watch the devices and the package...
 
 # Netinstall package
 
-The **Netinstall package** is an extra package, available for all devices running RouterOS starting from version 7.24beta1 and is available for all of the architectures excluding SMIPS.
+The `netinstall` package is an extra RouterOS package that makes a router a
+[Netinstall](../) server: the router reinstalls RouterOS on other devices in the same Layer 2
+network. The package exists for all architectures except SMIPS.
 
-This package allows RouterOS to be reinstalled remotely from another MikroTik device running RouterOS.
+Unlike the Windows and Linux versions, the netinstall package downloads the packages it installs
+from the MikroTik download server, so the router needs Internet access.
 
 ## Prerequisites
 
-- RouterOS version 7.24beta1 and later.
-- Netinstall package enabled.
-- Target MikroTik hardware router connected to the same L2 network segment as the device being reinstalled.
+- The `netinstall` package is installed on the router (see [Packages](../../packages/)).
+- The router has Internet access and working DNS, to download the packages.
+- The device to install is connected to an interface of the router, directly or through a switch.
 
-:::warning
-By default, the **Netinstall package** creates a `NetinstallCache` directory in the root directory. On devices with a `flash` directory, Netinstall-related files are stored in RAM. On devices without a `flash` directory, these files are stored on the device's persistent storage.
+## Install a device
 
-Ensure that the **Netinstall** server device has sufficient free storage space or RAM available.
+1. Give the interface that faces the device an IP address, and add a Netinstall entry for that
+   interface. Set `ip-range` to free addresses in the same subnet: Netinstall gives the device an
+   address from this range. Without `ip-range`, the device gets a link-local address
+   (169.254.0.0/16).
 
-You can also configure an external storage device to be used as the `NetinstallCache/` directory in **Netinstall → Settings**.
-:::
+   ```ros
+   /ip/address/add address=192.168.99.1/24 interface=ether2
+   /tool/netinstall/add interface=ether2 \
+       ip-range=192.168.99.10-192.168.99.20 install-once=yes
+   ```
 
-> Physically removed files from the `Files` menu will be automatically redownloaded if they are currently cached. In order to delete cached files, remove them from a `Netinstall Cache` menu.
-> In case files were previously downloaded before the device was rebooted, they will be deleted.
+2. Start the device in Etherboot mode (see [Netinstall](../)).
+3. Netinstall downloads the packages it needs for the device's architecture into its cache, installs
+   them and reboots the device.
 
-## Installation Workflow
+Without `version`, Netinstall installs the latest RouterOS version of the update channel selected on
+the Netinstall router (`/system/package/update`). Netinstall always installs the `routeros`
+package; add other packages with `extra-packages`.
 
-1. Install and enable the Netinstall package. The **Netinstall package** is available for WinBox, WebFig GUI and CLI and is located under the **Tools** menu or `/tools/netinstall` in the CLI.
+Watch the progress in the device list:
 
-2. Configure a Netinstall interface. Add a new **Netinstall** interface, set the required parameters and run the device connected to that interface in BOOTP mode.
+```text
+[admin@MikroTik] > /tool/netinstall/devices/print
+Flags: N - NETINSTALL
+Columns: MAC-ADDRESS, INTERFACE, STATE, LAST-STATE-UPDATE, VERSION, ARCH
+#   MAC-ADDRESS        INTERFACE  STATE                  LA  VERSION  ARCH
+0 N 02:00:00:00:00:AA  ether2     done, won't reinstall  5s  7.25.2   i386
+```
 
-3. Download or select the required RouterOS packages. The **Netinstall package** automatically installs the appropriate **System** package for the target device architecture.
+With `install-once=yes`, the state of an installed device is `done, won't reinstall`, and Netinstall
+ignores its later BOOTP requests. With `install-once=no` (the default), a device that starts in
+Etherboot mode again is installed again.
 
-4. Boot the target device into Etherboot mode.
+## Netinstall entries
 
-5. Install RouterOS.
+Each entry in `/tool/netinstall` names the interface on which Netinstall answers Etherboot requests.
+`/tool/netinstall/print` shows the options that are set. This entry applies the default
+configuration instead of keeping the old one:
 
-:::tip
-If the **Version** parameter is not set, **Netinstall package** installs the latest RouterOS version available in the `Check for Updates` channel currently selected on the **Netinstall server**.
-:::
-
-Additional packages must be selected explicitly.
-
-## General Configuration Options
-
-| Parameter | Description |
-| :-- | :-- |
-| **Settings** | Allows to set the `NetinstallCache/` path directory. See the [Prerequisites warning information](#prerequisites). Example: `/tool/netinstall/settings/set cache-directory=...` |
-
-## Netinstall Parameters
-
-| Parameter | Description |
-| :-- | :-- |
-| **allow-etherboot** (yes / no ; Default: **yes**) |  Allows the BOOTP requests on the selected interface. Will ignore the device if set to no.  |
-| **allow-flashfig** (yes / no ; Default: **yes**) |  Enables the [FlashFig](../../../management-tools/flashfig.md) functionality |
-| **apply-default-configuration** (yes / no ; Default: **no**) | If enabled, the device will apply the default configuration script after installation and reboot. See `/system/default-configuration/script/print`. |
-| **auto-reboot** (none / reboot / shutdown ; Default: **reboot**) | Defines the action performed after device installation completes successfully. |
-| **etherboot-image** | Allows to select the previously cached package to be installed. |
-| **etherboot-image-arch** |  Specifies the CPU architecture required for the etherboot image. All other architecture requests will be ignored. If not specified, the detected architecture will be used. |
-| **extra-packages** | Allows to add the extra packages to be installed alongside the `system` package. The `routeros` package will be installed by default. |
-| **install-once** (yes / no ; Default: **yes**) | Restrict installation to once per Netinstall run. The tool tracks **MAC addresses** of successfully installed devices and ignores subsequent **BOOTP** requests from the same **MAC address** during the current session. |
-| **interface** | Specifies the **Netinstall server** network interface. |
-| **ip-range** | Customizes the **BOOTP** ip-range to be used for netinstall process. |
-| **keep-old-configuration** (yes / no ; Default: **yes**) | Instructs Netinstall to read and restore the device core configuration (/export; /users) after installation. This option does not retain user files, containers, or similar data. |
-| **mac-address** | Specify a MAC address to allow for installation. When provided, all other BOOTP requests are ignored. |
-| **mode-file** | Similar to `Mode script`. Specifies a one-time custom script that runs on the device's first boot after installation. Use this script to configure **device‑mode**, **protected‑routerboot**, and other settings during device deployment. The mode script executes before any custom or default configuration scripts. Upon completion, the script is automatically removed from the device. If the script modifies the device-mode, the device reboots immediately after execution. **This feature requires RouterOS and Netinstall version 7.22 or newer.** |
-| **place-before** | Insert rule before existing rules |
-| **remove-branding** (yes / no ; Default: **no**) | Discard the currently installed branding package from the device. If not specified, the branding package is preserved. Factory-installed branding packages cannot be discarded and are always preserved. |
-| **script-file** | Allows installation of a custom default configuration script on the device during installation. This replaces the RouterOS-supplied default configuration script. See `/system/default-configuration/custom-script/print`. The script is retained during RouterOS updates and used after subsequent configuration resets until the device is reinstalled with a new script or the script is removed. |
-| **version** | Specifies the RouterOS version to be installed. If the **Version** parameter is not set, **Netinstall** installs the latest RouterOS version available in the `Check for Updates` channel currently selected on the **Netinstall server**. |
-| **wait** (yes / no ; Default: **no**) | Keeps the device in the etherboot state and wait for user command to start installing. |
-
-## Cache
-
-Available action - `Add` for both GUI and CLI.
+```text
+[admin@MikroTik] > /tool/netinstall/print
+0  interface=ether2 extra-packages="" branding-and-custom-packages=""
+   keep-old-configuration=no apply-default-configuration=yes install-once=yes
+   remove-branding=no auto-reboot=reboot ip-range=192.168.99.10-192.168.99.20
+```
 
 | Parameter | Description |
 | :-- | :-- |
-| **arch** |  Mandatory parameter. Specifies the CPU architecture of the necessary files to be downloaded. |
-| **packages** | Allows to add the extra packages list to be downloaded to the `NetinstallCache/` directory. |
-| **version** | Specifies the RouterOS version packages to download. If the **Version** parameter is not set, **Netinstall** downloads the latest RouterOS version available in the `Check for Updates` channel currently selected on the **Netinstall server**. |
+| **allow-etherboot** (yes / no; Default: **yes**) | Answer the BOOTP requests of devices in Etherboot mode on this interface. With `no`, Netinstall ignores them. |
+| **allow-flashfig** (yes / no; Default: **yes**) | Enable the [FlashFig](../../../../management-tools/flashfig/) function on this interface. |
+| **apply-default-configuration** (yes / no; Default: **no**) | Apply the default configuration script after the installation. See `/system/default-configuration/script/print`. |
+| **auto-reboot** (none / reboot / shutdown; Default: **reboot**) | What the device does after a successful installation. |
+| **branding-and-custom-packages** (file) | Files on the Netinstall router, such as a branding package, to install on the device. |
+| **extra-packages** | The extra packages to install with the `routeros` package, for example `container,wifi-qcom`. |
+| **install-once** (yes / no; Default: **no**) | Install each device only once. Netinstall remembers the MAC addresses of installed devices and ignores their later BOOTP requests. |
+| **interface** | The interface of the Netinstall router on which to answer. |
+| **ip-range** | The range of IP addresses that Netinstall gives to devices, for example `192.168.99.10-192.168.99.20`. Without it, devices get link-local addresses. |
+| **keep-old-configuration** (yes / no; Default: **yes**) | Read the configuration of the device before the installation and restore it afterwards. This does not keep user files, containers or similar data. |
+| **mac-address** | Install only the device with this MAC address and ignore all other BOOTP requests. |
+| **mode-file** (file) | A script that runs once, on the first start after the installation, before the custom or default configuration script. Use it to set device-mode, protected RouterBOOT and other settings during deployment. RouterOS removes the script after it has run. If the script changes device-mode, the device reboots immediately after the script. |
+| **remove-branding** (yes / no; Default: **no**) | Remove the branding package installed on the device. A branding package installed at the factory cannot be removed. |
+| **script-file** (file) | A custom default configuration script to install on the device. It replaces the default configuration script of RouterOS (see `/system/default-configuration/custom-script/print`). The script stays on the device through RouterOS upgrades and is used after each configuration reset, until the device is reinstalled with another script or without one. |
+| **version** | The RouterOS version to install. Without it, Netinstall installs the latest version of the update channel selected on the Netinstall router. |
+| **wait** (yes / no; Default: **no**) | Keep the device in Etherboot mode and wait for the `install` command in the device list before installing it. |
+
+`place-before`, `comment`, `disabled` and `copy-from` work as in other RouterOS lists.
 
 ## Devices
 
-The **Netinstall Devices** menu displays the list of the netinstalled devices and its states.
+`/tool/netinstall/devices` lists the devices that sent a BOOTP request, with their state, the
+version and the extra packages to install, the architecture and the model.
 
-Available actions:
+- `clear` empties the list.
+- `install` installs the selected devices (`numbers`). With `auto-reboot`, `extra-packages` or
+  `version`, these values override the values of the Netinstall entry. Without `version`, the
+  version of the entry is used, or the latest version of the update channel.
 
-- `Clear` the list.
-- `Install` menu. If additional parameters are chosen with an `Install` menu, all the previously set settings are overridden.
+With `wait=yes` on the Netinstall entry, a device stops in the state `waiting for user` after it has
+started the installer. Start the installation from the device list:
 
-Available `install` parameters: `auto-reboot`, `extra-packages`, `numbers`, `version`.
-
-```bash
-/tool/netinstall/devices> install auto-reboot=reboot extra-packages=user-manager version=7.24beta1
+```ros
+/tool/netinstall/devices/install numbers=0
 ```
 
-| Parameter | Description |
-| :-- | :-- |
-| **auto-reboot** (none / reboot / shutdown ; Default: **reboot**) | Defines the action performed after device installation completes successfully. |
-| **extra-packages** | Allows to add the extra packages to be installed alongside the `system` package. The `routeros` package will be installed by default. |
-| **numbers** | Allows to Select for which devices from the list the RouterOS to be reinstalled. |
-| **version** | Specifies the RouterOS version packages to download. If the **Version** parameter is not set, **Netinstall** installs the **version** selected for the interface main settings or if not specified, downloads the latest RouterOS version available in the `Check for Updates` channel currently selected on the **Netinstall server**. |
+## Cache
 
-## Use cases
+Netinstall keeps the packages and the network boot images it downloads in a cache, by default the
+`NetinstallCache/` directory. On devices with a `flash` directory, the cache is in RAM; on devices
+without it, the cache is on the device's storage. Make sure that the Netinstall router has enough
+free RAM or storage for the packages of all architectures you install, or set another directory, for
+example on an external disk:
 
-The **Netinstall package** can be used within the [Preboot Etherboot](../../../hardware/routerboard.md#preboot-etherboot) for the scenario when one of the MikroTik routers with a Netinstall package installed is dedicated for remote recovery purposes.
-Set the `preboot-etherboot-server=ip_address` of the Netinstall server and reinstall the RouterOS remotely in case of any issues with a target device.
-When using `preboot-etherboot-server`, configure an appropriate **IP range** on the Netinstall server to handle the Etherboot requests.
+```ros
+/tool/netinstall/settings/set cache-directory=usb1/NetinstallCache/
+```
+
+`/tool/netinstall/cache` lists the cached files with their download URL and status. Netinstall fills
+the cache when it needs a file. To download in advance, add the files for an architecture
+(`arch` is required; without `version`, the latest version of the update channel):
+
+```ros
+/tool/netinstall/cache/add arch=arm64 packages=container
+```
+
+```text
+[admin@MikroTik] > /tool/netinstall/cache/print
+Columns: PATH
+#  PATH
+0  NetinstallCache/container-7.25.2-arm64.npk
+1  NetinstallCache/linux.arm64
+2  NetinstallCache/linux.arm64-uefi
+3  NetinstallCache/linux.x86_64
+```
+
+To delete a cached file, remove it from `/tool/netinstall/cache`. A file deleted only in `/file` is
+downloaded again while it is listed in the cache.
+
+On Cloud Hosted Router (which has no `flash` directory), the cache list is empty after a reboot,
+but the downloaded files stay in the cache directory. Delete them in `/file` if you need the space.
+
+## Remote recovery with Preboot Etherboot
+
+A router with the netinstall package can serve as a recovery server for other devices with
+[Preboot Etherboot](../../../../hardware/routerboard/#preboot-etherboot). On the device, set
+`preboot-etherboot-server` to the IP address of the Netinstall router. When the device has a
+problem, enable a Netinstall entry on the server and reboot the device to reinstall RouterOS
+remotely. Configure an `ip-range` on the Netinstall server for these Etherboot requests.
 
 :::danger
-Remember to disable or strictly filter the rules created not to unintentionally reinstall the system on each reboot.
+Disable the Netinstall entry, or limit it with `mac-address` and `install-once`, when the recovery is
+done. Otherwise the device is reinstalled on every reboot.
 :::
 
-### Netinstall package Example
+## FlashFig with the netinstall package
 
-```bash
-[admin@MikroTik] /tool/netinstall/add interface=bridge1 keep-old-configuration=no apply-default-configuration=yes auto-reboot=reboot mac-address=01:23:45:67:89:BB extra-packages=wifi-qcom,container version=7.23.1 ip-range=192.168.88.10-192.168.88.20
-```
+The netinstall package includes the [FlashFig](../../../../management-tools/flashfig/) function,
+which makes configuring many devices simpler. A common setup uses a PoE switch with bridged ports:
 
-Verify the cached packages:
-
-```bash
-[admin@MikroTik] /tool/netinstall/cache/print 
-Columns: PATH, URL, STATUS
-#  PATH                                               URL                                                                                STATUS    
-0  NetinstallCache/container-7.23.1-arm64.npk  https://upgrade.mikrotik.com/routeros/7.23.1/container-7.23.1-arm64.npk  downloaded
-1  NetinstallCache/linux.arm64                 https://upgrade.mikrotik.com/routeros/7.23.1/netinstk/linux.arm64        downloaded
-2  NetinstallCache/linux.arm64-uefi            https://upgrade.mikrotik.com/routeros/7.23.1/netinstk/linux.arm64-uefi   downloaded
-3  NetinstallCache/wifi-qcom-7.23.1-arm64.npk  https://upgrade.mikrotik.com/routeros/7.23.1/wifi-qcom-7.23.1-arm64.npk  downloaded
-```
-
-Check the device state after installation:
-
-```bash
-[admin@MikroTik] /tool/netinstall/devices/print 
-Flags: N - NETINSTALL
-Columns: MAC-ADDRESS, INTERFACE, STATE, LAST-STATE-UPDATE, EXTRA-PACKAGES, VERSION, ARCH, MODEL, LAST-STATE, AUTO-REBOOT
-#   MAC-ADDRESS        INTERFACE  STATE    LAST-STATE-UPDATE  EXTRA-PACKAGES  VERSION    ARCH   MODEL       LAST-STATE        AUTO-REBOOT
-0 N 01:23:45:67:89:BB  bridge1    done     58s                container       7.23.1     arm64   L009UiGS   bootp reply sent  reboot     
-                                                              wifi-qcom 
-```
-
-### Netinstall package FlashFig Example
-
-The Netinstall package includes FlashFig functionality, making the batch configuration process much simpler.
-A common setup uses a PoE switch with bridged ports.
+- Connect the Netinstall router (for example its `ether2`) to a port of the PoE switch.
+- Connect the target device to another port of the same switch.
 
 :::warning
-Set the bridge `protocol-mode=none` or `/interface/bridge/port set 0,1... edge=yes`.
+If the switch is a bridge on a RouterOS device, set the bridge `protocol-mode=none` or set the bridge
+ports to `edge=yes`.
 :::
 
-The physical setup:
+A device configured with FlashFig has the `F` flag in the device list:
 
-- Connect the **Netinstall server** (Router1, ether2) to a port on the PoE switch.
-- Connect the **target device** to another port on the same PoE switch.
-
-```bash
-[admin@MikroTik] /tool/netinstall/devices/print 
+```text
+[admin@MikroTik] /tool/netinstall/devices/print
 Flags: F - FLASHFIG
 Columns: MAC-ADDRESS, INTERFACE, STATE, LAST-STATE-UPDATE, MODEL, AUTO-REBOOT
 #   MAC-ADDRESS        INTERFACE  STATE                  LAST-STATE-UPDATE  MODEL   AUTO-REBOOT
-0 F 01:23:45:67:89:BB  ether2     done, won't reinstall  21s                952-hb  reboot 
+0 F 01:23:45:67:89:BB  ether2     done, won't reinstall  21s                952-hb  reboot
 ```
 
 :::tip
-Looking for a different installation method? See the [**Windows**](./netinstall-windows.md) or [**Linux**](./netinstall-linux.md) instructions.
+For another installation method, see [Netinstall for Windows](../netinstall-windows/) or
+[Netinstall for Linux](../netinstall-linux/).
 :::

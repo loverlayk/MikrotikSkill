@@ -1,136 +1,127 @@
 # Netinstall for Linux
 
-> This page documents netinstall-cli, the Linux command-line version of the MikroTik Netinstall utility, covering all command-line options for single and multiple device reinstallation, scripting and configuration...
+> netinstall-cli is the Linux command-line version of Netinstall: prepare the network interface, run it with the RouterOS packages, and use its options for the configuration, scripts, license keys, branding, several...
 
 # Netinstall for Linux
 
-The Linux version of Netinstall, `netinstall-cli`, is a command-line tool that provides nearly the same functionality as the Windows version.
+`netinstall-cli` is the Linux version of [Netinstall](../), a command-line program with almost the
+same functions as the Windows version.
 
-:::tip
-Make sure you have set a static IP address on your computer's interface before running the netinstall tool.
+`netinstall-cli` needs root privileges: run it as root or with `sudo`.
 
-```bash
-sudo ip addr add 192.168.88.2/24 dev <interface>
-sudo ip link set <interface> up
-```
+## Install a device
 
-:::
+1. Download Netinstall for Linux and the RouterOS packages for the device's architecture from the
+   [MikroTik download page](https://mikrotik.com/download), for example:
 
-:::info
-This tool requires root privileges. You must run it as root or use `sudo` to execute it.
-:::
+   ```bash
+   wget https://download.mikrotik.com/routeros/[VERSION]/netinstall-[VERSION].tar.gz
+   ```
 
-## netinstall-cli Command Line Options
+2. Extract the archive:
 
-The `netinstall-cli` command syntax is:
+   ```bash
+   tar -xzf netinstall-[VERSION].tar.gz
+   ```
+
+3. Give the network interface that is connected to the device a static IP address (replace `eth0`
+   with your interface name):
+
+   ```bash
+   sudo ip addr add 192.168.88.2/24 dev eth0
+   sudo ip link set eth0 up
+   ```
+
+4. Start `netinstall-cli` with the interface and the packages. The `routeros` package must be the
+   first package:
+
+   ```bash
+   sudo ./netinstall-cli -i eth0 -v -e routeros-[VERSION]-[architecture].npk
+   ```
+
+   `-e` starts the device with an empty configuration. To keep the existing configuration, leave
+   out `-e` (see the configuration options).
+
+5. Start the device in Etherboot mode (see [Netinstall](../)).
+
+`netinstall-cli` waits for the device, installs it and exits:
 
 ```text
-netinstall-cli [-r] [-e] [-b] [-m [-o]] [-f] [-c] [-v] [--reboot] [--shutdown] [-k <keyfile>] [-s <userscript>] [-sm <modescript>] [--mac <mac address>] {-i <interface> | -a <client-ip>} [PACKAGE]+ 
-```
-
-## General Options
-
-| Parameter | Description |
-| :-- | :-- |
-| **-r** | Reinstall the device and apply the default configuration script. |
-| **-e** | Reinstall the device without applying the default configuration script, leaving the device with an empty configuration. |
-| **-b** | Discard the currently installed branding package from the device. If not specified, the branding package is preserved. Factory-installed branding packages cannot be discarded and are always preserved. |
-| **-f** | Ignore storage size constraints. By default, netinstall-cli checks the router's storage capacity. If the total size of selected packages exceeds available storage, an error is displayed: **"Ignoring XX:XX:XX:XX:XX:XX, not enough space (override with -f)"** |
-| **-c** | Allow multiple Netinstall instances to run simultaneously on the same computer. |
-| **-v** | Enable verbose mode for detailed output. |
-
-### Multiple Device Reinstallation Options
-
-| Parameter | Description |
-| :-- | :-- |
-| **-m** | Enable multiple device reinstallation. The same device will be reinstalled as many times as BOOTP requests are received. |
-| **-o** | Restrict installation to once per Netinstall run. The tool tracks MAC addresses of successfully installed devices and ignores subsequent BOOTP requests from the same MAC address during the current session. |
-
-**Combination behavior:**
-
-- No `-m` and no `-o`: Only one successful installation proceeds, then Netinstall closes.
-- `-m` only: Enables multiple reinstallation; the same device reinstalls repeatedly.
-- `-o` only: Same as no flags; one installation per run, then close.
-- Both `-m` and `-o`: Enables multiple reinstallation, but each device installs only once per session.
-
-### Script and Configuration Options
-
-| Parameter | Description |
-| :-- | :-- |
-| **--reboot** | Reboots the selected MikroTik device that is booted in Netinstall mode. |
-| **--shutdown** | Shuts down the selected MikroTik device that is booted in Netinstall mode. |
-| **-k \<keyfile>** | Provide a license key file in .KEY format to the device (optional). |
-| **-s \<userscript>** | Allows installation of a custom default configuration script on the device during installation. This replaces the RouterOS-supplied default configuration script. See `/system/default-configuration/custom-script/print`. The script is retained during RouterOS updates and used after subsequent configuration resets until the device is reinstalled with a new script or the script is removed. |
-| **-sm \<modescript>** | Specifies a one-time custom script that runs on the device's first boot after installation. Use this script to configure **device‑mode**, **protected‑routerboot**, and other settings during device deployment. The mode script executes before any custom or default configuration scripts. Upon completion, the script is automatically removed from the device. If the script modifies the device-mode, the device reboots immediately after execution. **This feature requires RouterOS and Netinstall version 7.22 or newer.** |
-
-### Network Options
-
-| Parameter | Description |
-| :-- | :-- |
-| **--mac \<mac address>** | Specify a MAC address to allow for installation. When provided, all other BOOTP requests are ignored. |
-| **-i \<interface>** | Specify a network interface for the installation (optional, recommended). |
-| **-a \<client-ip>** | Specify a specific IP address that the Netinstall server assigns to the device. This is mandatory unless using the `-i` parameter, which allows auto-assignment. |
-
-### Package Selection
-
-| Parameter | Description |
-| :-- | :-- |
-| **PACKAGES** | Specify a list of RouterOS packages in .NPK format to install on the device. This parameter is mandatory. The **system package** must be listed first. |
-
-:::warning
-**Configuration Preservation Behavior:**
-
-When neither `-r` nor `-e` is specified, netinstall-cli reinstalls RouterOS while preserving the current configuration. It downloads the existing configuration database from the router, reformats the disk during reinstallation, then uploads the configuration back to the device. This matches the **"Keep old configuration"** option in the Netinstall GUI.
-
-Note: This process applies only to the configuration itself. Files and databases such as User Manager database, Dude database, and other data stored separately are not preserved.
-:::
-
-## Linux Netinstall Example
-
-Download the tool from the [MikroTik Download Page](https://mikrotik.com/download):
-
-```bash
-wget https://download.mikrotik.com/routeros/[VERSION]/netinstall-[VERSION].tar.gz
-```
-
-Extract the archive:
-
-```bash
-tar -xzf netinstall-[VERSION].tar.gz
-```
-
-Configure the network interface (replace eth0 with your interface name):
-
-```bash
-sudo ip link set eth0 down
-sudo ip addr add 192.168.88.2/24 dev eth0
-sudo ip link set eth0 up
-```
-
-Run the installation. The tool requires root privileges, use sudo:
-
-```bash
-sudo ./netinstall-cli [-parameters] [address/interface] routeros-[VERSION]-[architecture].npk
-```
-
-```bash
-sudo ./netinstall-cli -i eth0 -v -e  routeros-7.23.1-arm64.npk wifi-qcom-7.23.1-arm64.npk container-7.23.1-arm64.npk 
-Version: 7.24beta1(2026-05-26 11:17:51)
+$ sudo ./netinstall-cli -i eth0 -v -e routeros-7.25.2.npk container-7.25.2.npk
+Version: 7.25.2(2026-11-20 11:41:11)
 Will apply empty config
 Waiting for Link-UP on eth0
 Using client IP 192.168.88.3
 Waiting for RouterBOARD...
-Received a BOOTP request from 01:23:45:67:89:AA (arm64)
-Assigned 192.168.88.3 to 01:23:45:67:89:AA
-blksize 1452
-Booting device 01:23:45:67:89:AA into setup mode
-Formatting device 01:23:45:67:89:AA
-Sending packages to device 01:23:45:67:89:AA
-Packages sent to device 01:23:45:67:89:AA
-Rebooting device 01:23:45:67:89:AA
-Successfully finished installing device 01:23:45:67:89:AA
+Received a BOOTP request from 02:00:00:00:00:01 (x86_64)
+Assigned 192.168.88.3 to 02:00:00:00:00:01
+Booting device 02:00:00:00:00:01 into setup mode
+Formatting device 02:00:00:00:00:01
+Sending packages to device 02:00:00:00:00:01
+Packages sent to device 02:00:00:00:00:01
+Rebooting device 02:00:00:00:00:01
+Successfully finished installing device 02:00:00:00:00:01
 ```
 
+The BOOTP line shows the architecture of the device (here `x86_64`): the packages must be for this
+architecture.
+
+## Command-line options
+
+```text
+netinstall-cli [-r] [-e] [-b] [-m [-o]] [-f] [-c] [-v] [--reboot] [--shutdown] [-k <keyfile>] [-s <userscript>] [-sm <modescript>] [--mac <mac address>] {-i <interface> | -a <client-ip>} [PACKAGE]+
+```
+
+Run `netinstall-cli` without packages to print this syntax and a short help.
+
+### Configuration
+
+| Option | Description |
+| :-- | :-- |
+| (none) | Keep the existing configuration. `netinstall-cli` reads the configuration from the device before it formats the storage, and restores it after the installation. This matches **Keep old configuration** in the Windows version. Only the configuration is kept: files, including the User Manager and The Dude databases, are not. |
+| **-r** | Apply the default configuration after the installation. |
+| **-e** | Start with an empty configuration (no default configuration). |
+| **-b** | Remove the branding package installed on the device. Without `-b`, the branding package is kept. A branding package installed at the factory cannot be removed. |
+
+`-r` and `-e` cannot be used together.
+
+### Scripts and license key
+
+| Option | Description |
+| :-- | :-- |
+| **-s \<userscript>** | Install a custom default configuration script. It replaces the default configuration script of RouterOS (see `/system/default-configuration/custom-script/print`). The script stays on the device through RouterOS upgrades and is used after each configuration reset, until the device is reinstalled with another script or without one. |
+| **-sm \<modescript>** | A script that runs once, on the first start after the installation, before the custom or default configuration script. Use it to set [device-mode](../../../../system-information-and-utilities/device-mode/), protected RouterBOOT and other settings during deployment. RouterOS removes the script after it has run. If the script changes device-mode, the device reboots immediately after the script. |
+| **-k \<keyfile>** | Install a license key from a `.key` file. |
+
+### Several devices
+
+| Option | Description |
+| :-- | :-- |
+| **-m** | Install several devices. `netinstall-cli` does not exit after an installation and answers every BOOTP request, so a device that starts in Etherboot mode again is installed again. |
+| **-o** | With `-m`: install each device only once in this run. `netinstall-cli` remembers the MAC address of each installed device and ignores its later BOOTP requests (**Ignoring XX:XX:XX:XX:XX:XX, already installed once**). |
+| **-c** | Allow more than one Netinstall server to run on the same computer. |
+
+Without `-m`, `netinstall-cli` installs one device and exits.
+
+### Network
+
+| Option | Description |
+| :-- | :-- |
+| **-i \<interface>** | The network interface to use. `netinstall-cli` gives the device the next address after the interface address (for example 192.168.88.3 for 192.168.88.2/24). |
+| **-a \<client-ip>** | The IP address to give the device. Without `-i`, `netinstall-cli` selects the interface itself and prints it (**Using interface eth0**). Use `-a` or `-i`. |
+| **--mac \<mac address>** | Install only the device with this MAC address. BOOTP requests from other devices are ignored (**Ignoring XX:XX:XX:XX:XX:XX, wrong MAC address**). |
+
+### Other options
+
+| Option | Description |
+| :-- | :-- |
+| **-f** | Ignore the storage size check. By default, `netinstall-cli` checks the storage of the device. If the packages do not fit, it shows **Ignoring XX:XX:XX:XX:XX:XX, not enough space (override with -f)**. |
+| **-v** | Verbose output. |
+| **--reboot** | Reboot the device that is in Netinstall mode. |
+| **--shutdown** | Shut down the device that is in Netinstall mode. |
+| **PACKAGE** | The RouterOS packages (`.npk` files) to install. The `routeros` package must be the first one. |
+
 :::tip
-Looking for a different installation method? See the [**Windows**](./netinstall-windows.md) or [**Netinstall Package**](./netinstall-package.md) instructions.
+For another installation method, see [Netinstall for Windows](../netinstall-windows/) or the
+[Netinstall package](../netinstall-package/).
 :::

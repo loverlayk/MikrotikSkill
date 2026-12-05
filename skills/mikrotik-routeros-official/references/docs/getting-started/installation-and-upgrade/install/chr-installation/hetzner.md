@@ -1,43 +1,45 @@
 # CHR: Hetzner Cloud Installation
 
-> This page provides an overview for deploying MikroTik RouterOS Cloud Hosted Router (CHR) on Hetzner Cloud, detailing the installation process including server creation, rescue system activation, CHR image deployment...
+> Install MikroTik CHR on a Hetzner Cloud server: start the rescue system, write the CHR raw disk image over the system disk, reboot, and secure the router.
 
 # CHR: Hetzner Cloud Installation
 
-## Overview
+To run CHR on [Hetzner Cloud](https://www.hetzner.com/cloud), start a cloud server in the rescue
+system and write the CHR raw disk image over its system disk.
 
-**[Hetzner Cloud](https://www.hetzner.com/cloud)** is a cloud computing platform that provides scalable virtual machine infrastructure and a range of pre-configured Linux distributions. For users requiring advanced networking features, Hetzner Cloud is also a suitable platform for deploying **RouterOS Cloud Hosted Router (CHR)**.
+## Install CHR
 
-Cloud Hosted Router (CHR) is a MikroTik RouterOS edition designed to run in x86_64 virtualized environments. It provides the same core routing, firewall, VPN, and management features as MikroTik hardware devices, making it suitable for cloud-based networking, VPN services, and general network management.
-
-When deployed on Hetzner Cloud, CHR benefits from scalable virtual infrastructure while maintaining full RouterOS functionality, allowing users to build flexible and powerful network solutions.
-
-## Create a CHR Virtual Machine
-
-1. **Create a Hetzner Cloud Server**  
-   Start creating a new server on Hetzner Cloud. Any of the available server options will work.
-2. **Activate Rescue System**
-   - In the Hetzner Cloud admin interface, activate the **Enable Rescue** system by selecting **ENABLE RESCUE & POWER CYCLE**.
-   - Choose `linux64` as the Rescue OS.
-   - The system will display a username and password. Use these credentials to log into the rescue system via SSH.
-3. **Install Cloud Hosted Router (CHR)**
-   - After you log in to the rescue system, download the CHR **RAW** disk image and write it over the system disk of the cloud server with the following command:
+1. **Create a Hetzner Cloud server.** Choose a server with an x86 CPU: the steps use the x86 CHR
+   image.
+2. **Start the rescue system.**
+   - In the Hetzner Cloud Console, open the server and select **ENABLE RESCUE & POWER CYCLE**.
+   - Choose `linux64` as the rescue OS.
+   - The console shows a user name and a password. Log in to the rescue system by SSH with them.
+3. **Write the CHR image to the disk.** In the rescue system, download the CHR raw disk image and
+   write it over the system disk of the server. Set `VERSION` to the RouterOS version you want
+   (see the [MikroTik download page](https://mikrotik.com/download/chr)):
 
    ```bash
-   curl -L https://download.mikrotik.com/routeros/7.21.4/chr-7.21.4.img.zip | funzip | dd of=/dev/sda bs=1M
+   VERSION=7.x.y
+   curl -L https://download.mikrotik.com/routeros/$VERSION/chr-$VERSION.img.zip \
+       | funzip | dd of=/dev/sda bs=1M
    ```
 
-   >`/dev/sda` Device name may vary depending on the cloud provider configuration.
+   :::note
+   The device name of the system disk (`/dev/sda` in the command) can differ, depending on the
+   cloud provider configuration. Check it in the rescue system before you write the image.
+   :::
+
+4. **Reboot the server** with the `reboot` command. The server starts CHR, and CHR uses the whole
+   disk.
+5. **Log in** by SSH as `admin`, with no password, to the public IP address of the server, or in
+   the server console of the Hetzner Cloud Console.
+
+## After the installation
 
 :::warning
-Replace the URL with the link to the latest CHR version available on the MikroTik [download page](https://mikrotik.com/download).
+CHR starts with the user `admin` and no password, on a server with a public IP address. Set a
+strong password at the first login and [secure your router](../../../../securing-your-router/).
 :::
 
-## Reboot the Server
-
-After the installation is complete, reboot the server by issuing the `reboot` command.
-:::warning
-It is crucial to [secure your RouterOS](../../../securing-your-router.md) installation immediately!
-:::
-
-Make sure to keep your RouterOS updated and follow best security practices to maintain the safety and performance of your server.
+Keep RouterOS up to date (see [Upgrade](../../../upgrade/)).

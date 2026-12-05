@@ -67,8 +67,8 @@ The device is designed for indoor use and can be mounted in a rackmount enclosur
 - Place the device in the rackmount enclosure and align it with the holes so that the device fits conveniently;
 - Tighten the screws to secure it in place.
 
-The IP rating scale for this device is IPX0. The device has no protection from water contamination, please ensure the placement of the device in a dry and ventilated environment.
-We recommend Cat5/6 cables for our devices.
+The IP rating scale for this device is IPX0. The device has no protection from water contamination. Install it in a dry and ventilated environment.
+Use Cat5/6 cables.
 *Mounting and configuration of this device should be done by a qualified person.*
 
 Operating humidity can be from 5% to 95% non-condensing.

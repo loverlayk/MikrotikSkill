@@ -1,6 +1,6 @@
 # CCR1036-12G-4S-series
 
-> The device accepts powering from two redundant power supplies, each accepts 100-240 V AC power. You can use either, or both at the same time. Up to 60 W power consumption.
+> The CCR1036-12G-4S is an industrial-grade router with a 36-core CPU, in a 1U rackmount case with twelve Gigabit Ethernet ports, four SFP ports, a serial console port, a USB port and dual redundant power supplies. Use...
 
 ![](./img/api_ccr1036-12g-4s-em.webp) ![](./img/image2020-3-2_15-22-57.webp)
 
@@ -10,6 +10,8 @@
 - **[CCR1036-12G-4S](https://mikrotik.com/product/CCR1036-12G-4S-149)**
 
 :::
+
+The CCR1036-12G-4S is an industrial-grade router with a 36-core CPU, in a 1U rackmount case with twelve Gigabit Ethernet ports, four SFP ports, a serial console port, a USB port and dual redundant power supplies. Use it where a network needs many millions of packets per second.
 
 ## Safety Warnings
 
@@ -61,7 +63,7 @@ The device is designed to use indoors and it can be mounted in a rackmount enclo
 - Attach rack ears to both sides of the device and tighten four screws to secure them in place, as shown in the picture.
 - Place the device in a rackmount enclosure and align with the holes so that the device fits conveniently.
 - Tighten screws to secure it in place.
-*The device has no protection from water contamination, please ensure the placement of the device in a dry and ventilated environment.* *We recommend shielded Cat5/6 cables for our devices.* *Mounting and configuration of this device should be done by a qualified person.*
+*The device has no protection from water contamination. Install it in a dry and ventilated environment.* *Use shielded Cat5/6 cables.* *Mounting and configuration of this device should be done by a qualified person.*
 
 ## Buttons and jumpers
 
@@ -78,6 +80,30 @@ The Mode button is not functional by default but can be assigned any script in t
 
 The device has four LED lights. PWR1/2 indicates which power supply is being used. FAULT indicates a problem with the cooling fans. USER can be configured in software.
 
+## Specifications
+
+| Parameter | Value |
+| --- | --- |
+| **Product code** | CCR1036-12G-4S / CCR1036-12G-4S-EM |
+| **Architecture** | TILE |
+| **CPU** | TLR4-03680, 36 cores, 1.2 GHz |
+| **Operating system** | RouterOS, license 6 |
+| **RAM** | 4 GB (CCR1036-12G-4S), 8 GB (CCR1036-12G-4S-EM) |
+| **Storage** | 1 GB, NAND |
+| **MTBF** | Approximately 200,000 hours at 25 °C |
+| **10/100/1000 Ethernet ports** | 12 |
+| **SFP ports** | 4 |
+| **Serial console port** | RJ45 |
+| **USB ports** | 1 (type A) |
+| **Number of AC inputs** | 2 |
+| **AC input range** | 100-240 V |
+| **Max power consumption** | 60 W |
+| **Cooling type** | 2 fans |
+| **Dimensions** | 443 × 193 × 44 mm |
+| **Operating temperature** | -20 °C to +60 °C |
+
+For more information about this product, specification and pictures please visit our web page: https://mikrotik.com/product/CCR1036-12G-4S-EM
+
 ## Operating system support
 
 The device supports RouterOS v7 and above. The specific factory-installed version is listed in `/system resource`. Other operating systems have not been tested.
@@ -86,6 +112,8 @@ The device supports RouterOS v7 and above. The specific factory-installed versio
 
 Safety Notice
 Electric shock hazard. This equipment is to be serviced by trained personnel only. This is a class A device, operating it near residential radio equipment could cause radio interference.
+
+## Safety notice
 
 To avoid pollution of the environment, please separate the device from household waste and dispose of it in a safe manner, such as in designated waste disposal sites. Familiarize yourself with the procedures for the proper transportation of the equipment to the designated disposal sites in your area.
 

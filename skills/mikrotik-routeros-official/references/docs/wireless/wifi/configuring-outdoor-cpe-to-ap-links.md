@@ -1,181 +1,192 @@
 # Configuring outdoor CPE to AP links
 
-> Guide for configuring outdoor CPE-to-AP Wi-Fi links using MikroTik RouterOS's wifi-qcom package, covering frequency selection, country regulations, AP mode setup, security, and distance considerations for long-range...
+> Set up a long-distance Wi-Fi link between an outdoor access point and a CPE with the wifi-qcom package: choose the frequency range with the most allowed power, configure the AP and the station, set the distance,...
 
 # Configuring outdoor CPE to AP links
 
 **Package:** `wifi-qcom`
 
-It is no secret that Wi-Fi range for indoor access points is limited. It is affected, mostly, by local regulations, which restrict the device's output power (depending on which frequency channel is used). A typical indoor Wi-Fi connection is established between an AP (access point) and a client (station) device (smartphone, laptop, etc.).
+An indoor access point has omnidirectional antennas with a low gain: they send the signal around the access point in a "donut" shape. In open space with no interference, this reaches up to about 100 meters, and much less inside buildings.
 
-Indoor APs are, usually, equipped with omnidirectional antennas (which allow broadcasting the signal in a "donut" shape around the AP), which have a relatively low antenna gain. For indoor and short distance outdoor installations, it is a perfect antenna to use. Using a simple home AP with omnidirectional antennas, you can achieve a distance of up to ±100 meters in the "ideal" interference-free line of sight setup, which is reduced much further inside buildings.
+An antenna with a higher gain sends the signal in a narrow angle towards one destination. Outdoor access points and CPEs (customer premises equipment) with such antennas make Wi-Fi links over several kilometers, as long as the other device is inside that angle.
 
-However! If you were to increase the antenna gain of the AP and "direct" the signal at a smaller angle towards a specific destination (instead of broadcasting the signal in 360°), you could achieve a much longer distance connection (if the station device is positioned within the directed angle). This is where outdoor long-range APs and CPEs come into play. They allow establishing Wi-Fi connections over multiple kilometer distances.
-
-Long distance connections require you to have a device running in "AP" mode and a client-side device, running in "station" mode. Multiple stations can be connected to a single AP.
+A link needs one device in AP mode and one in station mode. One AP can serve several stations.
 
 :::info
-This guide is meant for 802.11 AX devices running `wifi-qcom` package/drivers.
+This guide is for Wi-Fi 6 (802.11ax) devices with the `wifi-qcom` package.
 :::
 
-## AP setup
+## Choose the frequency
 
-### Frequency selection
-
-As mentioned in the introduction, local authorities regulate Wi-Fi devices' output powers. Different frequency ranges in different countries can have different allowed powers. You can check which limitations apply to your country profile using the command:
+Local regulations limit the transmit power, and the limits depend on the country and the frequency range. `reg-info` shows the limits of a country profile:
 
 ```ros
-/interface/wifi/radio/reg-info country=Latvia 0           
+/interface/wifi/radio/reg-info country=Latvia 0
+```
+
+```text
   ranges: 2402-2482/20dBm/40MHz            
           5170-5250/23dBm/160MHz/indoor    
           5250-5330/23dBm/160MHz/indoor/dfs
           5490-5730/30dBm/160MHz/dfs       
-          5735-5875/14dBm/80MHz 
+          5735-5875/14dBm/80MHz            
 ```
 
-As per the table, we can see that the most power (using the "Latvia" country profile) we can get is `30 dBm` on channels `5490-5730`.
+With the Latvia country profile, `5490-5730` allows the most power, 30 dBm. `5735-5875` allows only 14 dBm, so avoid it for a long link.
 
-"dBm" shown in this table represents "allowed EIRP" (EIRP=Tx power + antenna gain). Not to break any regulations and "laws", the more antenna gain the device has, the lower Tx power is set (if the device has a built-in antenna, it will happen **automatically**), to match the allowed "EIRP" value.
+The values are EIRP: the transmit power plus the antenna gain. The higher the antenna gain, the lower RouterOS sets the transmit power, so the EIRP stays within the limit. For built-in antennas, this happens automatically. More allowed EIRP means a stronger signal and a longer link.
 
-Also note that it could be that the highest "EIRP" channels are "DFS" channels (meaning that if a radar is detected on the channel, the broadcasting stops). This is something to keep in mind!
+The ranges with the most power can be DFS channels (`dfs`): the AP checks for radar before it uses them, and stops broadcasting on the channel when it detects radar.
 
-With this information, per the table, we can see that it would be wise to avoid using the `5735-5875` range, as it only allows `14 dBm`.
+The country profile `Superchannel` has no software limit on the transmit power. Use it only in controlled environments, or with special permission for your region. You can combine it with a lower `configuration.tx-power` to set a power of your own.
 
-The more "EIRP" is allowed on the channel = the more output power will be available = the stronger the signal will be = the bigger distance you can get.
+A narrower channel gives less interference and a longer distance. For long links, use a 20 MHz channel.
 
-:::note
-Please note that there is a country profile called "Superchannel". In this profile, there are no software limitations applied to output powers. This mode should only be used in controlled environments, or if you have special permission to use it in your region. You can combine it with "reducing" the Tx power value directly in the settings to get "custom" power output.
-:::
-
-Frequency-wise, additionally, remember that the lower the channel width is, the less interference and the bigger the distance you can get. Meaning, for longer distances, use 20 MHz.
-
-### WiFi interface configuration
-
-To configure AP mode, run the command:
+## Set up the AP
 
 ```ros
 /interface/wifi
-set [ find default-name=wifi1 ] channel.frequency=5500 configuration.country=Latvia .mode=ap .ssid=input_your_SSID_here security.authentication-types=wpa2-psk .passphrase=input_your_password_here channel.width=20mhz
+set [ find default-name=wifi1 ] channel.frequency=5660 \
+    channel.width=20mhz configuration.country=Latvia .mode=ap \
+    .ssid=Farm-Link security.authentication-types=wpa2-psk,wpa3-psk \
+    .passphrase="long passphrase for the link" disabled=no
 ```
 
-- `channel.frequency` → selects a frequency channel on which to run the AP. You can skip this, if you want to use "automatic" channel selection.
-- `configuration.country` → applies the country profile, so that the device follows output power regulations.
-- `.mode=ap` → sets the WiFi interface to operate in "access point" mode.
-- `.ssid=input_your_SSID_here` → configures the SSID name the AP is going to broadcast.
-- `security.authentication-types=wpa2-psk` → specifies which authentication types to support.
-- `.passphrase=input_your_password_here` → sets the password for the SSID.
+- `channel.frequency` - the channel of the link. Leave it out to let the AP select the channel.
+- `channel.width=20mhz` - the channel width.
+- `configuration.country` - the country you are in. It selects the allowed channels and transmit power.
+- `.mode=ap` - the interface is an access point.
+- `.ssid` - the network name of the link.
+- `security.authentication-types` and `.passphrase` - the security of the link.
+
+A dot at the start of a parameter repeats the prefix of the previous one: `.mode` is `configuration.mode`, `.passphrase` is `security.passphrase`.
+
+### Set the distance
 
 :::warning
-There is a "distance" parameter that you have to configure additionally if your link is longer than 2km. This setting does not work for `wifi-qcom-ac` drivers.
+If the link is longer than 2 km, set `configuration.distance` on the AP and on the station. This setting does not work with the `wifi-qcom-ac` package.
 :::
 
-- `configuration.distance=distance_in_km` → sets maximum link distance in kilometers. The value should reflect the distance to the AP or station that is furthest from the device. The unconfigured value allows usage of 2 km links.
-- `channel.width=20mhz` → sets channel width. The lower the width of the channel, the longer the distance (less interference).
+```ros
+/interface/wifi
+set [ find default-name=wifi1 ] configuration.distance=3
+```
 
-### Other settings to consider
+`configuration.distance` is the distance in kilometers to the farthest device of the link, and it accepts decimal values such as `2.5`. When it is not set, the interface works with links up to 2 km. A change of the distance restarts the AP, and on a DFS channel the AP checks the channel for radar again before its clients can connect.
 
-#### Scenario #1
+### Connect the AP to the network
 
-In case you already have a DHCP-server in the topology that is responsible for providing IP addresses to the network, and you want to install the AP behind it:
+When the network already has a router with a DHCP server, connect the AP behind it:
 
 ![Internet connected to a gateway router with a DHCP server, the AP as a DHCP client behind it and a station linked to the AP](./img/configuring-outdoor-cpe-to-ap-links-01.webp)
 
-1. Ensure that the AP has a [bridge interface](../../bridging-and-switching/index.md#example) added and that all Ethernet and WiFi ports [are a part of it](../../bridging-and-switching/index.md#example-1).
-2. Set up [DHCP-client](../../../network-management/dhcp/client/) on that bridge or, statically, add an [IP address](../../getting-started/networking-fundamentals/index.md#address-configuration) and a [default route](../../user-guides/routing-and-networking-protocols/routing-decision.md#default-route), instead.
-3. Change [interface list members](../../../cli-reference/interface/list/member/) roles if required.
+1. Add the Ethernet and Wi-Fi interfaces of the AP to a [bridge](../../../bridging-and-switching/).
+2. Add a [DHCP client](../../../network-management/dhcp/client/) on the bridge, or a static [IP address](../../../cli-reference/ip/address/) and a default [route](../../../cli-reference/ip/route/).
+3. Change the [interface list members](../../../cli-reference/interface/list/member/) if needed.
 
-#### Scenario #2
-
-In case you want to have the AP itself act as a DHCP-server for stations:
+When the AP itself is the router and the DHCP server for the stations:
 
 ![Internet connected directly to the AP, which is the gateway router and DHCP server for the station](./img/configuring-outdoor-cpe-to-ap-links-02.webp)
 
-1. Configure an ethernet port as an uplink/WAN port, i.e. set up a [DHCP-client](../../../network-management/dhcp/client/) or [static IP](../../getting-started/networking-fundamentals/index.md#address-configuration) for the ethernet interface, set up a default [route](../../user-guides/routing-and-networking-protocols/routing-decision.md) and categorize the port as a "WAN" port in the [interface list](../../../cli-reference/interface/list/) settings.
-2. Set up a [DHCP-server](../../../network-management/dhcp/server/) on top of the WiFi interface (or on top of the bridge, which WiFi port is a part of) and add a respective  [IP address](../../getting-started/networking-fundamentals/index.md#address-configuration) to that interface.
+1. Use an Ethernet port as the uplink: add a [DHCP client](../../../network-management/dhcp/client/), or a static IP address and a default route, and add the port to the `WAN` [interface list](../../../cli-reference/interface/list/).
+2. Add an IP address and a [DHCP server](../../../network-management/dhcp/server/) on the Wi-Fi interface, or on the bridge that the Wi-Fi interface belongs to.
 
-## Station setup
+## Set up the station
 
-### WiFi interface configuration
-
-To configure station mode, run the command:
+On the CPE:
 
 ```ros
 /interface/wifi
-set [ find default-name=wifi1 ] channel.frequency=5500 configuration.country=Latvia .mode=station .ssid=input_your_SSID_here security.authentication-types=wpa2-psk .passphrase=input_your_password_here
+set [ find default-name=wifi1 ] channel.frequency=5660 \
+    configuration.country=Latvia .mode=station .ssid=Farm-Link \
+    security.authentication-types=wpa2-psk,wpa3-psk \
+    .passphrase="long passphrase for the link" disabled=no
 ```
 
-- `channel.frequency` → selects a frequency channel, which the AP uses. You can skip this if you want to use "automatic" channel selection.
-- `configuration.country` → applies the country profile, so that the device follows output power regulations.
-- `.mode=station` → sets the WiFi interface to operate in "station" mode.
-- `.ssid=input_your_SSID_here` → input the SSID name that the AP is broadcasting.
-- `security.authentication-types=wpa2-psk` → specifies which authentication types to support.
-- `.passphrase=input_your_password_here` → set the password which the AP expects.
+The station uses the SSID, security and passphrase of the AP, and `channel.frequency` is the AP's channel. You can leave `channel.frequency` out: the station then finds the AP on its own. If the link is longer than 2 km, set the distance on the station too. To bridge the CPE's clients into the AP's network, use `.mode=station-bridge` instead, see Bridge the CPE's clients.
 
-:::warning
-There is a "distance" parameter that you have to configure additionally if your link is longer than 2km. This parameter does not work for `wifi-qcom-ac` drivers.
-:::
+### Route the CPE's clients
 
-- `configuration.distance=distance_in_km` → Sets maximum link distance in kilometers. The value should reflect the distance to the AP or station that is furthest from the device. An unconfigured value allows usage of 2 km links.
-
-### Other settings to consider
-
-#### Scenario #1
-
-Scenario where station's WiFi interface is categorized as a "WAN" interface, which allows station's clients to stay hidden behind [NAT](../../firewall-and-quality-of-service/firewall/nat.md). This is a factory configuration applied to most CPE devices.
-
-An example of such a topology:
+The CPE's Wi-Fi interface is the internet port, and the devices behind the CPE are hidden behind [NAT](../../../firewall-and-quality-of-service/firewall/nat/). This is the default configuration of most CPEs.
 
 ![AP with a DHCP server on 192.168.88.X/24, a station with a wifi DHCP client and an Ethernet DHCP server on 192.168.77.X/24, and a PC on 192.168.77.Y/24](./img/configuring-outdoor-cpe-to-ap-links-03.webp)
 
-This type of setup requires the CPE to have:
+The CPE needs:
 
-1. The WiFi interface categorized as "WAN" port in the [interface list members](../../../cli-reference/interface/list/member/) menu.
-2. a [DHCP-server](../../../network-management/dhcp/server/) running on the "other/ethernet" interfaces (it is suggested to ensure that AP's DHCP server and Station's DHCP server networks do not use the same subnet, as it can lead to layer3/routing issues).
-3. a [DHCP-client](../../../network-management/dhcp/client/) or a [static IP](../../getting-started/networking-fundamentals/index.md#address-configuration) applied to the WiFi interface and a [default route](../../user-guides/routing-and-networking-protocols/routing-decision.md) configured.
-4. [`mode=station`](../user-guides/wireless-station-modes.md#mode-station) configured in the WiFi settings.
+1. `mode=station` on the Wi-Fi interface.
+2. The Wi-Fi interface outside the bridge, in the `WAN` interface list, and a DHCP client on it (or a static IP address and a default route):
 
-#### Scenario #2
+   ```ros
+   /interface/list/member
+   add interface=wifi1 list=WAN
+   /ip/dhcp-client
+   add interface=wifi1
+   ```
 
-Scenario where you can bridge station's ports, so that the CPE itself and all CPE's clients obtain DHCP addresses from the AP.
+3. A DHCP server on the Ethernet interfaces. Use another subnet than the AP's DHCP server: the same subnet on both sides of the CPE can cause routing problems.
 
-An example of such a topology:
+### Bridge the CPE's clients
+
+The CPE bridges its ports, so the CPE and its clients get their addresses from the AP's network.
 
 ![AP with a DHCP server on 192.168.88.X/24, a station with a wifi DHCP client, and a PC on 192.168.88.Z/24 in the same subnet](./img/configuring-outdoor-cpe-to-ap-links-04.webp)
 
-This type of setup requires the CPE to have:
+The CPE needs:
 
-1. All ports (WiFi and Ethernet) are added into the same [bridge interface](../../bridging-and-switching/index.md#example).
-2. The bridge is categorized as a "LAN" interface in the [interface list members](../../../cli-reference/interface/list/member/) menu.
-3. A [DHCP-server](../../../network-management/dhcp/server/) is disabled.
-4. A [DHCP-client](../../../network-management/dhcp/client/) or a [static IP](../../getting-started/networking-fundamentals/index.md#address-configuration) is applied to the bridge interface.
-5. [`mode=station-bridge`](../user-guides/wireless-station-modes.md#mode-station-bridge) is configured in the WiFi settings:
+1. All Ethernet and Wi-Fi interfaces in one bridge, and the bridge in the `LAN` interface list.
+2. No DHCP server.
+3. A DHCP client or a static IP address on the bridge.
+4. `station-bridge` mode on the Wi-Fi interface:
 
-```ros
-/interface/wifi
-set [ find default-name=wifi1 ] configuration.mode=station-bridge
-```
+   ```ros
+   /interface/wifi
+   set [ find default-name=wifi1 ] configuration.mode=station-bridge
+   ```
 
-## Verification
+`station-bridge` works between MikroTik devices that use the `/interface/wifi` menu. For the station modes of the legacy `wireless` package, see [Wireless station modes](../../user-guides/wireless-station-modes/).
 
-On a successful connection, both the AP and the Station should display a new entry in the "Registration" table:
+## Check the link
+
+When the station is connected, the registration table of the AP shows the station:
 
 ```ros
 /interface/wifi/registration-table/print
-Flags: A - AUTHORIZED
-Columns: INTERFACE, SSID, MAC-ADDRESS, UPTIME, LAST-ACTIVITY, SIGNAL, AUTH-TYPE, BAND
-#   INTERFACE  SSID        MAC-ADDRESS        UPTIME    LAST-ACTIVITY  SIGNAL  AUTH-TYPE  BAND   
-0 A wifi1      input_SSID  XX:YY:ZZ:AA:30:6E  6h24m21s  0ms            -72     wpa2-psk   5ghz-ax
 ```
 
-You can also check, via the CPE, whether it properly sees/recognizes the AP using the "scan" command:
+```text
+Flags: A - AUTHORIZED
+Columns: INTERFACE, SSID, MAC-ADDRESS, UPTIME, LAST-ACTIVITY, SIGNAL, 
+         AUTH-TYPE, BAND
+#   INTER  SSID       MAC-ADDRESS        UPT  LAS  SIG  AUTH-TYPE  BAND   
+0 A wifi1  Farm-Link  02:00:00:00:02:00  24s  0ms  -25  wpa3-psk   5ghz-ax
+```
+
+The registration table of the station shows the AP:
 
 ```ros
-/interface/wifi/scan [find where name=wifi1]
+/interface/wifi/registration-table/print
+```
+
+```text
+Flags: A - AUTHORIZED
+Columns: INTERFACE, SSID, MAC-ADDRESS, UPTIME, LAST-ACTIVITY, SIGNAL, 
+         AUTH-TYPE, BAND
+#   INTER  SSID       MAC-ADDRESS        UPT  LAS  SIG  AUTH-TYPE  BAND   
+0 A wifi1  Farm-Link  02:00:00:00:01:00  24s  0ms  -24  wpa3-psk   5ghz-ax
+```
+
+On the CPE, `scan` shows the access points the station sees, with their channel and security. A scan stops the station's connection while it runs. `frequency` limits the scan to the channel of the link:
+
+```ros
+/interface/wifi/scan wifi1 duration=10s frequency=5660
+```
+
+```text
 Flags: A - ACTIVE
 Columns: ADDRESS, SSID, CHANNEL, SECURITY, SIGNAL, STA-COUNT
-  ADDRESS            SSID               CHANNEL           SECURITY                              SIGNAL  STA-COUNT
-A XX:YY:ZZ:AA:F4:28  SSID_Y             5620/ax           WPA2-PSK/WPA3-PSK                     -60             0
-A XX:YY:ZZ:BB:0B:DA  SSID_X             5745/ax/Ce        WPA3-PSK                              -68             0
-A XX:YY:ZZ:CC:0B:DA  input_SSID         5745/ax/Ce        WPA2-PSK                              -68             0
-A XX:YY:ZZ:DD:0B:DA                     5745/ax/Ce        WPA2-PSK                              -68             0
+  ADDRESS            SSID       CHANNEL  SECURITY  SIGNAL  STA-COUNT
+A 02:00:00:00:01:00  Farm-Link  5660/ax  wpa2-psk  -24             0
+                                         wpa3-psk                   
 ```
+
+See the [/interface/wifi CLI reference](../../../cli-reference/interface/wifi/) for all parameters.

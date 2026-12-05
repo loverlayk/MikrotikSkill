@@ -6,7 +6,22 @@
 
 The system backup saves the whole router configuration to a single binary file. Save a backup before a risky change, for example before an upgrade or a batch of firewall edits, and restore it when the configuration breaks. For a change that can cut your connection, or one you plan to undo, [safe mode](../#work-safely-with-safe-mode) and [undo/redo](../#undo-and-redo-changes) are lighter alternatives.
 
-A backup restores reliably only on the device it was made on. The backup contains the device's MAC addresses, so restoring it on another device can leave the interfaces misconfigured. To copy a configuration between devices, [export and import](../#export-the-configuration) it instead.
+Use the backup for disaster recovery on the device it was made on. The backup stores the private keys of certificates encrypted with a key bound to the device hardware, and it contains the MAC addresses of the device. Restored on another device, the backup brings the certificates back with unusable private keys, the device uses the SSH host key of the old device, and on a device of the same model the Ethernet ports take the MAC addresses of the old device. If the old device is lost, restore the backup on the replacement anyway, and then:
+
+- Import the certificates from exported files, or create new ones; see [Certificates](../../../authentication-authorization-accounting/certificates/#move-the-authority-to-another-router).
+- Generate a new SSH host key and give its fingerprint to the SSH clients; see [SSH](../../../management-tools/ssh/#server-host-key):
+
+  ```ros
+  /ip/ssh/regenerate-host-key
+  ```
+
+- Give the ports their own MAC addresses with `/interface/ethernet/reset-mac-address [find]`. A bridge with `auto-mac=no` keeps the `admin-mac` of the old device.
+
+To move a configuration to a device while the old one still works, export it with `show-sensitive` and import it; see [Export the configuration](../#export-the-configuration), which also lists what the export does not contain, such as user accounts and certificates. Move these separately:
+
+- Certificates with their private keys: export them and import them on the new device; see [Certificates](../../../authentication-authorization-accounting/certificates/#move-the-authority-to-another-router).
+- The SSH host key: see [SSH](../../../management-tools/ssh/#server-host-key).
+- Private keys of users for the SSH client: the router cannot export them, so import the original key files again.
 
 :::warning
 A backup contains sensitive parameters, such as passwords and keys; see the [list of menus with sensitive parameters](../list-of-menus-with-sensitive-parameters/). A backup saved without a password stores the configuration in readable form. Encrypt the backup and keep it in a safe place.
@@ -36,7 +51,7 @@ Provide a `password` to encrypt the backup file. Without a password, the backup 
 
 ## Restore a backup
 
-Give the backup name as you used with `save`, without the `.backup` extension. Load the backup file and confirm the reboot:
+Upload the backup file to the device, for example with [WinBox or FTP](../../../system-information-and-utilities/files/). Give the backup name as you used with `save`, without the `.backup` extension. Load the backup file and confirm the reboot:
 
 ```ros
 [admin@MikroTik] > /system/backup/load name=config-before-update password=StrongPass
@@ -57,7 +72,7 @@ The system backup does not include the databases of [The Dude](../../../manageme
 
 ## Cloud backup
 
-Store an encrypted copy of the backup on the MikroTik cloud server and download it later to the same or a replacement device. See [Cloud backup](../../../network-management/cloud/cloud-backup/).
+Store an encrypted copy of the backup on the MikroTik cloud server and download it later to the same or a replacement device. A cloud backup restored on a replacement device has the same limits as any backup restored on another device: import the certificates again and generate a new SSH host key. See [Cloud backup](../../../network-management/cloud/cloud-backup/).
 
 ## Troubleshoot
 

@@ -132,6 +132,42 @@ Columns: NAME, INTERFACE, PROFILE, IDLE-TIMEOUT
 0 X hotspot1  ether1     default  5m          
 ```
 
+### Confirm the change on a CHR in AWS
+
+A CHR has no buttons and no power cable. On an [AWS EC2 instance](../getting-started/installation-and-upgrade/install/chr-installation/aws.md), stop and start the instance to confirm the change. An EC2 **Reboot** does not confirm it.
+
+1. Request the change:
+
+   ```ros
+   [admin@MikroTik] > /system/device-mode/update container=yes
+     update: turn off power in 5m to activate changes
+   ```
+
+2. Before the timeout runs out, select the instance in the EC2 console and choose **Instance state > Stop instance**, or use the AWS CLI:
+
+   ```bash
+   aws ec2 stop-instances --instance-ids i-0123456789abcdef0
+   ```
+
+3. Wait until the instance state is **Stopped**, then choose **Instance state > Start instance**:
+
+   ```bash
+   aws ec2 wait instance-stopped --instance-ids i-0123456789abcdef0
+   aws ec2 start-instances --instance-ids i-0123456789abcdef0
+   ```
+
+4. Log in and check the result:
+
+   ```ros
+   [admin@MikroTik] > /system/device-mode/print
+   ...
+               container: yes
+   ...
+           attempt-count: 0
+   ```
+
+The public IPv4 address of the instance changes after a stop and start unless an Elastic IP address is associated with it. If stopping takes longer than the default 5 minutes, give more time with the `activation-timeout` parameter of the `update` command.
+
 ## Configure device-mode with Netinstall or FlashFig
 
 Netinstall and FlashFig can set **device-mode**, **protected-routerboot** and other settings when they provision a device.

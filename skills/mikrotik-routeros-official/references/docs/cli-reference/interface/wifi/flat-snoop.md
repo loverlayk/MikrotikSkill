@@ -1,11 +1,13 @@
 # flat-snoop
 
-> RouterOS command reference for /interface/wifi/flat-snoop.
+> Surveys APs and stations: monitors frequency usage and shows which devices use each frequency. It gives more detail about nearby APs than scan, and an overview of station and AP counts per frequency. Takes the...
 
 -----------
 
 ## interface/wifi/flat-snoop 
 **Type:** Command
+
+Surveys APs and stations: monitors frequency usage and shows which devices use each frequency. It gives more detail about nearby APs than `scan`, and an overview of station and AP counts per frequency. Takes the interface as the first argument, and `duration` and `freeze-frame-interval` (default 1s). See [WiFi](../../../../wireless/wifi/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="M" typ="mikrotik-oui"></ArgTableRow>
@@ -14,7 +16,12 @@
 </ArgTable>
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
-<ArgTableRow arg="filter-type" typ="ubit (frequency, bsss, stas)" unset="1"></ArgTableRow>
+<ArgTableRow arg="filter-type" typ="ubit (frequency, bsss, stas)" unset="1">
+Which lists the command shows. Without it, it shows all of them.
+- `bsss` - Active APs and their parameters.
+- `frequency` - Station and AP count per scanned frequency.
+- `stas` - Stations on each scanned frequency, in detail.
+</ArgTableRow>
 </ArgTable>
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">

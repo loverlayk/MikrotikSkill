@@ -14,6 +14,7 @@ The page covers these tasks:
 - Trust the certificate authority of another device.
 - Request a certificate from an authority outside the router.
 - Revoke certificates and check certificate revocation lists (CRL).
+- Back up the certificate authority, restore it, and move it to another router.
 - Enrol certificates automatically with the Simple Certificate Enrollment Protocol (SCEP).
 - Get a public certificate with the Automatic Certificate Management Environment (ACME) client.
 
@@ -42,7 +43,7 @@ add name=client1 common-name=client1 key-usage=tls-client
 sign client1 ca=ca
 ```
 
-The `ca-crl-host` parameter makes the authority publish a certificate revocation list. The router serves the list over HTTP at this address, and every certificate the authority signs carries the link to it. The `www` service of the router serves the list on TCP port 80: keep the service enabled and reachable for the devices that check the list.
+The `ca-crl-host` parameter makes the authority publish a certificate revocation list. The router serves the list over HTTP at this address, and the certificate of the authority carries the link to it. The certificates the authority signs do not carry the link. Devices that import the authority certificate find the list through this link. The `www` service of the router serves the list on TCP port 80: keep the service enabled and reachable for the devices that check the list.
 
 Check the result:
 
@@ -306,7 +307,7 @@ Columns: NAME, TRUST-STORE, COMMON-NAME, SUBJECT-ALT-NAME
 
 ## Revoke a certificate and check revocation
 
-An authority with `ca-crl-host` lists the certificates it has revoked. Other devices use the list only when revocation checking is on.
+An authority with `ca-crl-host` lists the certificates it has revoked. Other devices use the list only when revocation checking is on. The authority itself uses its revocations, for example for the clients of its VPN server, also only with `crl-use=yes`: with the default setting, its VPN server accepts a revoked client certificate.
 
 On the client, turn the checking on and download the lists:
 
@@ -395,6 +396,124 @@ The client accepts the new certificate:
 ```
 
 A certificate issued by an authority that publishes a revocation list cannot be removed from the authority, only revoked.
+
+## Back up the certificate authority
+
+The private key of the authority, the certificates it issued and their revocations are kept only on the router. A [configuration export](../../getting-started/configuration-management/#export-the-configuration) does not contain certificates. For recovery on the same router, keep the authority in a binary [backup](../../getting-started/configuration-management/backup/), and encrypt the backup with a password, because it contains the private keys:
+
+```ros
+/system/backup
+save name=ca-backup password=Use-a-long-password
+```
+
+The command creates the file `ca-backup.backup`:
+
+```ros
+[admin@MikroTik] > /file/print where name~"ca-backup"
+Columns: NAME, TYPE, SIZE, LAST-MODIFIED
+# NAME              TYPE    SIZE     LAST-MODIFIED
+0 ca-backup.backup  backup  36.6KiB  2026-12-02 16:50:31
+```
+
+Download the file and keep it off the router, see [Files](../../system-information-and-utilities/files/). Save a new backup after you sign or revoke certificates. A backup restores the private keys only on the router it was made on; for other hardware, also keep the exported keys described in the section Move the authority to another router.
+
+To restore the authority on the same router, for example after the authority certificate was removed, upload the file to the router and load it. The router reboots with the whole configuration of the backup, so changes made after the backup are lost:
+
+```ros
+/system/backup
+load name=ca-backup password=Use-a-long-password
+```
+
+After the reboot, the authority, the certificates it issued and their revocations are back:
+
+```ros
+[admin@MikroTik] > /certificate/print where name~"ca|router|client1"
+Flags: K - PRIVATE-KEY; L - CRL; A - AUTHORITY; I - ISSUED, R - REVOKED
+       T - TRUSTED
+Columns: NAME, TRUST-STORE, COMMON-NAME, SUBJECT-ALT-NAME
+#       NAME     TRUST-STORE  COMMON-NAME         SUBJECT-ALT-NAME
+0 KLA T ca       all          Example Root CA
+1 K  R  router   all          router.example.com  DNS:router.example.com
+                                                  IP:192.168.88.1
+2 K  I  client1  all          client1
+3 K  I  router2  all          router.example.com  DNS:router.example.com
+                                                  IP:192.168.88.1
+```
+
+The router serves the revocation list at the same address again, and the list still contains the revoked certificate. On the client, download the list:
+
+```ros
+/certificate/crl
+download
+```
+
+```ros
+[admin@MikroTik] > /certificate/crl/print
+Flags: D - DYNAMIC
+Columns: CERT, TRUST-STORE, LAST-UPDATE, NUM, REVOKED
+#   CERT        TRUST-STORE  LAST-UPDATE          NUM  REVOKED
+0 D example-ca  all          2026-12-02 16:51:26    2        1
+```
+
+`NUM` is the number of the list. The restored authority creates the list again, so the number is higher than before the restore, and `REVOKED` still counts the revoked certificate.
+
+### Move the authority to another router
+
+The router encrypts the private keys of the certificates with a key bound to its hardware. A backup restored on another router brings the certificates back with the `K` flag, but their private keys are unusable there:
+
+- `export-certificate` with `export-passphrase` fails with `only certificate exported!`.
+- The authority fails `issued-revoke` with `bad CA key!`, signs no certificates and serves no revocation list.
+
+To move the authority, export it and the certificates the router uses with their private keys, and import the files on the new router. Export them while the old router works, together with the backup, and again after you sign a certificate the router uses:
+
+```ros
+/certificate
+export-certificate ca file-name=ca \
+    export-passphrase=Use-a-long-passphrase
+export-certificate router2 file-name=router2 \
+    export-passphrase=Use-a-long-passphrase
+```
+
+The command creates the files `ca.crt`, `ca.key`, `router2.crt` and `router2.key`. Download them, keep them with the backup and delete them from the router, see [Files](../../system-information-and-utilities/files/).
+
+Upload the files to the new router. If the new router got its configuration from a backup of the old router, first remove the restored authority, whose private key is unusable. Removing the authority also removes the certificates it signed:
+
+```ros
+/certificate
+remove ca
+```
+
+Import the files. Import the server certificate with `trusted=no`, as any certificate that is not an authority:
+
+```ros
+/certificate
+
+```
+
+Select the imported certificate again in each setting that uses it, for example the `www-ssl` service:
+
+```ros
+/ip/service
+set www-ssl certificate=router2
+```
+
+The authority and the certificate have usable private keys again:
+
+```ros
+[admin@MikroTik] > /certificate/print where name=ca or name=router2
+Flags: K - PRIVATE-KEY; L - CRL; A - AUTHORITY; I - ISSUED; T - TRUSTED
+Columns: NAME, TRUST-STORE, COMMON-NAME, SUBJECT-ALT-NAME
+#       NAME     TRUST-STORE  COMMON-NAME         SUBJECT-ALT-NAME
+1 KLA T ca       all          Example Root CA
+2 K  I  router2  all          router.example.com  DNS:router.example.com
+                                                  IP:192.168.88.1
+```
+
+The authority certificate and its key are the same as on the old router, so devices that trust the authority need no change. The move does not keep:
+
+- The revocations. The revocation list of the imported authority does not contain the certificates revoked before the move.
+- The certificates the authority issued and that were not imported, for example `client1`. The authority no longer lists them.
+- The address of the revocation list. The imported authority has no `ca-crl-host` and serves a list only after it revokes a certificate. The address of the list contains an internal number of the authority, which changes with the import, so it differs from the link in the authority certificate. Devices that check the list through the link do not find it, and with `crl-use=yes` they reject the certificates of the authority.
 
 ## Enrol certificates with SCEP
 

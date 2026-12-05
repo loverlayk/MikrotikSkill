@@ -1,133 +1,108 @@
 # Wireless
 
-> This section introduces MikroTik RouterOS wireless configuration, covering package selection for different CPU types and frequency bands (2.4GHz, 5GHz, 60GHz), use cases for home access points and industrial links,...
+> Start here for wireless on MikroTik RouterOS: find the section for your device family and driver package (wifi-qcom, wifi-qcom-be, wifi-qcom-ac, wireless, W60G), the guide for your task (access point, repeater,...
 
 # Wireless
 
-This section will describe the configuration of 802.11 wireless protocols and best use examples.
+This section covers Wi-Fi (802.11) and 60 GHz (W60G) wireless in RouterOS: access points and clients for homes and offices, controllers for many access points, and point-to-point and point-to-multipoint links.
 
-Wireless capabilities of a router can greatly enhance the usability of your home or office network or provide a solution for industrial structures. Choosing the right device for setup can be a puzzle to inexperienced users. This guide intends to explain different parameters and suggest a thought process to not get lost in the vast selection of MikroTik routers.
+## Which section is for my device?
 
-### Which section is for my device?
+MikroTik wireless devices fall into families, and each family is configured in its own RouterOS menu:
 
-MikroTik wireless devices fall into product families, each configured through a specific RouterOS menu. Find yours below, then jump to its section:
-
-| Product family | RouterOS menu | Driver package |
+| Device family | RouterOS menu | Driver package |
 | :-- | :-- | :-- |
-| [Wi-Fi 6 / 7 (802.11 ax/be)](./wifi/index.md) | `/interface/wifi` | `wifi-qcom`, `wifi-qcom-be`, `wifi-mediatek` |
-| [Wi-Fi 5 (802.11ac)](./wifi-ac/index.md) | `/interface/wifi` *or* `/interface/wireless` | `wifi-qcom-ac` *or* `wireless` |
-| [802.11 a/b/g/n](./abgn/index.md) | `/interface/wireless` | `wireless` |
-| [60 GHz (W60G)](./w60g/index.md) | `/interface/w60g` *or* `/interface/wifi` | `wireless` |
+| [Wi-Fi 6 / 7 (802.11ax/be)](./wifi/) | `/interface/wifi` | `wifi-qcom`, `wifi-qcom-be`, `wifi-mediatek` |
+| [Wi-Fi 5 (802.11ac)](./wifi-ac/) | `/interface/wifi` *or* `/interface/wireless` | `wifi-qcom-ac` *or* `wireless` |
+| [802.11 a/b/g/n](./abgn/) | `/interface/wireless` | `wireless` |
+| [60 GHz (W60G)](./w60g/) | `/interface/w60g` *or* `/interface/wifi` | `wireless` |
 
-802.11ac devices are the only ones with a choice of menu — the [Wi-Fi 5 (802.11ac)](./wifi-ac/index.md) section explains how to pick. The package tables below cover that choice in more detail.
+Among Wi-Fi devices, only 802.11ac ARM devices have a choice of driver package; the [Wi-Fi 5 (802.11ac)](./wifi-ac/) section explains how to choose.
 
 :::tip[Not sure which family your device belongs to?]
-The wireless standard is usually encoded in the model name. For example, **wAP ax** and **hAP ax³** are 802.11ax (Wi-Fi 6), **hAP be lite** is 802.11be (Wi-Fi 7), **hAP ac²** and **wAP ac** are 802.11ac (Wi-Fi 5), and a Cube **60Pro** is a 60 GHz (W60G) device.
+The model name usually shows the standard. For example, **wAP ax** and **hAP ax³** are 802.11ax (Wi-Fi 6), **hAP be lite** is 802.11be (Wi-Fi 7), **hAP ac²** and **wAP ac** are 802.11ac (Wi-Fi 5), and a Cube **60Pro** is a 60 GHz (W60G) device.
 :::
 
-### RouterOS package type
+## Find the guide for your task
 
-Some MikroTik devices can choose between two types of Wireless NPK packages (i.e. wireless drivers), depending on the required features and the device type. More details can be found in the respective documentation sections. CAPsMAN functionality is included in the routeros bundle package, regardless of CPU architecture and independent of wireless drivers, i.e. you can run CAPsMAN on any model.
-
-In short:
-
-- CAPsMAN can run anywhere, on any MikroTik device. You can run both new and old CAPsMAN at the same time in most cases (when running both on an AX router, built in cards can't be used).
-- MIPS type devices have no choice of driver, only legacy drivers are supported.
-- ARM CPU 802.11AC wireless devices have a choice of wireless driver: wireless.npk or wifi-qcom-ac.npk.
-
-The table below helps you choose in this case:
-
-#### Old 802.11ac ARM CPU devices\*
-
-| **Feature** | **Needed packages** | **Notes** |
+| I want to... | `/interface/wifi` devices | `/interface/wireless` devices |
 | :-- | :-- | :-- |
-| New drivers (WPA3, Fast Roaming) | routeros + wifi-qcom-ac |  |
-| Legacy drivers (Nstreme, Nv2) | routeros + wireless |  |
-|  |  |  |
-| New Capsman and own real interfaces | routeros + wifi-qcom-ac | *Built-in cards work with new drivers* |
-| New Capsman only controller | routeros | *Built-in cards are not used at all* |
-| Old Capsman | routeros + wireless | *Actually old = dual. Built-in cards will work with legacy drivers* |
-| Running both Capsmans at the same time | routeros + wireless | *Built-in cards can only work with legacy drivers* |
+| Learn the menu, profiles and tools | [Wi-Fi](./wifi/) | [Wireless interface](./abgn/wireless-interface/) |
+| Add an access point behind my router | [Standalone access point](./wifi/configuring-standalone-access-point/) | |
+| Extend my Wi-Fi without a cable | [Repeater](./wifi/configuring-repeater/), [EasyMesh](./wifi/configuring-easymesh/), [MeshPoint](./wifi/configuring-meshpoint/) | [HWMP+ mesh](./abgn/hwmpplus-mesh/) |
+| Manage many access points | [WiFi CAPsMAN](./wifi/capsman/) | [CAPsMAN](./abgn/capsman/) |
+| Help clients roam between access points | [Steering](./wifi/configuring-steering/) | |
+| Give devices their own passphrase or VLAN | [PPSK](./wifi/configuring-ppsk/) | [VLANs on wireless](./abgn/vlans-on-wireless/) |
+| Use 802.1X/EAP or MAC authentication | [Enterprise and MAC authentication](./wifi/configuring-enterprise-and-mac-authentication/) | [Enterprise wireless security](./user-guides/enterprise-wireless-security-user/) |
+| Build a long outdoor link | [Outdoor CPE to AP links](./wifi/configuring-outdoor-cpe-to-ap-links/) | [Nv2](./abgn/nv2/), [station modes](./user-guides/wireless-station-modes/) |
+| Advertise Hotspot 2.0 | [Interworking](./wifi/interworking-for-wifi6/) | [Interworking profiles](./abgn/interworking-profiles/) |
+| Set up a new hAP be³ Media | [First steps](./wifi/first-steps-hap-be3-media/), [Multi-link operation](./wifi/multi-link-operation/) | |
+| Fix a wireless problem | [Scan the air](./wifi/#scan-the-air) | [Wireless troubleshooting](./abgn/wireless-troubleshooting/), [Spectral scan](./abgn/spectral-scan/) |
+| Build a 60 GHz link | [W60G](./w60g/) | [W60G](./w60g/) |
 
-***\* wifi-qcom-ac**: Audience, Audience LTE kit, Chateau (all variants of D53), hAP ac<sup>2</sup>, hAP ac<sup>3</sup>, cAP ac, cAP XL ac, LDF 5 ac, LHG XL 5 ac, LHG XL 52 ac, NetMetal ac<sup>2</sup>, mANTBox 52 15s, wAP ac (RBwAPG-5HacD2HnD), SXTsq 5 ac*
+## Choose the driver package
 
-#### New 802.11ax devices
+Some MikroTik devices can use one of two wireless driver packages. CAPsMAN is part of the `routeros` package, regardless of the CPU architecture and the driver, so any MikroTik device can run CAPsMAN.
 
-| **Feature** | **Needed packages** | **Notes** |
+- CAPsMAN runs on any MikroTik device. In most cases, the new and the old CAPsMAN can run at the same time. When both run on an 802.11ax router, its built-in radios cannot be used.
+- MIPS devices have no choice: they use the legacy `wireless` driver.
+- 802.11ac ARM devices can use `wireless` or `wifi-qcom-ac`.
+
+### 802.11ac ARM devices\*
+
+| Feature | Packages | Notes |
 | :-- | :-- | :-- |
-| New drivers (WPA3, Fast Roaming) | routeros + wifi-qcom |  |
-| Legacy drivers (Nstreme, Nv2) | - | *Not possible* |
-|  |  |  |
-| New Capsman and own real interfaces | routeros + wifi-qcom | *Built-in cards work with new drivers* |
-| New Capsman only controller | routeros | *Built-in cards are not used at all* |
-| Old Capsman | routeros + wireless | *Actually, old = dual. Loses built-in cards* |
-| Running both capsmans at the same time | routeros + wireless | *Loses built-in cards* |
+| New drivers (WPA3, fast roaming) | `routeros` + `wifi-qcom-ac` | |
+| Legacy drivers (Nstreme, Nv2) | `routeros` + `wireless` | |
+| New CAPsMAN and own radios | `routeros` + `wifi-qcom-ac` | The built-in radios work with the new drivers. |
+| New CAPsMAN, controller only | `routeros` | The built-in radios are not used. |
+| Old CAPsMAN | `routeros` + `wireless` | The `wireless` package has both CAPsMANs. The built-in radios work with the legacy drivers. |
+| Both CAPsMANs at the same time | `routeros` + `wireless` | The built-in radios work only with the legacy drivers. |
 
-### Frequencies
+\* `wifi-qcom-ac` devices: Audience, Audience LTE kit, Chateau (all variants of D53), hAP ac², hAP ac³, cAP ac, cAP XL ac, LDF 5 ac, LHG XL 5 ac, LHG XL 52 ac, NetMetal ac², mANTBox 52 15s, wAP ac (RBwAPG-5HacD2HnD), SXTsq 5 ac.
 
-MikroTik provides routers with interfaces in 3 frequency bands - 2.4GHz, 5GHz, and 60GHz. Each frequency band has its own advantages and use cases.
+### 802.11ax devices
 
-#### 2.4GHz
+| Feature | Packages | Notes |
+| :-- | :-- | :-- |
+| New drivers (WPA3, fast roaming) | `routeros` + `wifi-qcom` | |
+| Legacy drivers (Nstreme, Nv2) | - | Not possible. |
+| New CAPsMAN and own radios | `routeros` + `wifi-qcom` | The built-in radios work with the new drivers. |
+| New CAPsMAN, controller only | `routeros` | The built-in radios are not used. |
+| Old CAPsMAN | `routeros` + `wireless` | The `wireless` package has both CAPsMANs. The built-in radios cannot be used. |
+| Both CAPsMANs at the same time | `routeros` + `wireless` | The built-in radios cannot be used. |
 
-Nowadays considered legacy because of overuse, it is still the most widely supported band. If you have a wireless client like a phone, laptop or another device, it will most probably support this band. Even IoT devices often support the 2.4GHz band. Because of the lower frequency, the 2.4GHz band can better overcome obstacles, so consequently it has a bigger range than a 5GHz device, but it also usually has smaller throughput (internet speed). Also, it can severely suffer from interference (noise) from other 2.4GHz wireless devices, because almost every home access point supports the 2.4GHz band and it performs well through walls and over large distances also, there are fewer frequencies to choose from (3 non-overlapping). If you have many close neighbors (apartments, shared office building), chances are the 2.4GHz band will be saturated and performance will be lower. This band can also be used for industrial links.
+## Plan a wireless network
 
-#### 5GHz
+### Bands
 
-Usually, new phones and laptops also support the 5GHz band. If your client device and router support 802.11ac (sometimes referred to as just "ac") it will be faster than the 2.4GHz band. The 5GHz band has more frequencies to choose from, but also usually has a lower range than the 2.4GHz band. If you have new client devices, your network will benefit from an ac router. The 5GHz band is also often used for industrial links, because of the big frequency range.
+MikroTik devices have radios in the 2.4 GHz, 5 GHz, 6 GHz and 60 GHz bands; the hAP be³ Media, for example, has a 6 GHz radio.
 
-#### 60GHz
+- **2.4 GHz** is the band almost every client supports, IoT devices included. It goes through obstacles better and reaches farther than 5 GHz, with less throughput. It has only three non-overlapping channels, and almost every access point uses it, so it is often crowded in apartments and shared offices. It is also used for industrial links.
+- **5 GHz** is supported by most newer phones and laptops. It has more channels and more throughput, and less range than 2.4 GHz. Its wide frequency range makes it common for industrial links too.
+- **60 GHz** has very few phone and laptop clients, and is used for point-to-point links. Over a clear line of sight of up to 1500 meters, it gives a 1 Gbps full-duplex link: the MikroTik *Wireless Wire* gives the speed of a 1 Gbps cable.
 
-Currently, there are very few client devices (phones, laptops) that support the 60GHz band. However, it offers cutting-edge solutions for industrial links. For example, if you have 2 points that must be connected at distances up to 1500 meters you will get a 1 Gbps duplex link. For example, one of the MikroTik products is called the *Wireless Wire* because it provides the same speed as a 1Gbps wired connection, but you will need a clear line of sight to establish the link.
+A device can be configured for another task than its default configuration: a home access point can become a client or one end of a point-to-point link. Still, a device works best in the role it was designed for.
 
----
+### Home and office access points
 
-### Use case
+Decide how many clients connect, what area the access points cover and what speed the clients need.
 
-RouterOS software on MikroTik devices provides broad and coherent configuration possibilities. RouterOS software allows you to use MikroTik devices in many ways, for example, if needed, a "home access point" device can be easily reconfigured to act as a client or form a point-to-point link, if needed. The "home AP" is simply the default configuration, but it can be changed to whatever configuration you wish. That being said, it is best to use hardware for its intended purpose.
+- **Clients:** more clients on an interface mean more latency and less throughput. Plan for 20-50 clients per interface for the best performance; up to 100 clients can still work. Plan fewer clients per access point when they need high throughput or send time-sensitive traffic. More access points with simpler hardware, placed closer together, often work better.
+- **Range** depends on the antenna gain, the transmit power of the access point and of the client, interference, obstacles and the placement of the access point. Every device of a connection limits the distance: a phone has a low transmit power to save its battery, so the access point can receive a weak signal from a phone that reports a good signal itself. One access point with phone clients covers a few hundred meters at most; a larger area needs more access points.
+  - **Antenna gain**, in dBi, sets how narrow the beam is. A 0 dBi antenna (which cannot be built) radiates as a sphere, an antenna with 1.5-5 dBi radiates in almost all directions, and an antenna above 9 dBi is clearly directional. A higher-gain antenna, pointed right, reaches farther in that direction.
+  - **Transmit power**, in dBm or mW, is the strength of the signal that leaves the interface.
+  - **Interference** from other devices raises the noise floor: the signal has to be stronger, and the client closer. Access points on the same channel share its airtime, which lowers the throughput and raises the latency.
+  - **Obstacles** such as walls, floors, ceilings and metal objects absorb or reflect the signal; glass and wood absorb it too.
+  - **Placement:** do not cover the access point with metal objects or place it on metal surfaces.
+- **Speed:** for the most speed, use 5 GHz.
 
-#### Home AP for phones and laptops
+### Links between buildings
 
-Before you determine the most optimal choice for your setup, you should answer questions like how many clients you want to connect, what range you should cover and what speeds you want to get.
+To connect buildings, client homes or other sites, decide on the distance, whether the link is point-to-point (PtP) or point-to-multipoint (PtMP), and the speed.
 
-#### Client count
+- **Distance:** directional antennas need a clear line of sight and exact alignment. Up to 1500 meters, 60 GHz devices give a stable, fast link; 2.4 GHz or 5 GHz devices with a low antenna gain also work, with less speed. For longer links, the antenna gain and the transmit power decide the signal strength, and a stronger signal allows higher data rates. Choose a frequency that other links do not use: in cities, there is interference from 2.4 GHz and 5 GHz links even above the roofs.
+- **PtP or PtMP:** a PtMP access point usually has a sector antenna, which covers a wider angle with less gain and less distance. The access point of a PtMP link needs RouterOS license level 4; the clients, and both ends of a PtP link, can have level 3 and a narrower beam.
+- **Speed:** for the most speed on short links, use 60 GHz; on longer links, use 5 GHz.
 
-More connected clients mean higher latency and smaller throughput. We recommend 20-50 clients per interface to reach the peak performance, depending on conditions, the number of clients can go up to 100 and still work stably. If clients need high throughput or data traffic is time sensitive it is advised to plan fewer clients per access point. Often it is beneficial to choose simpler access points but place them more densely.
-
-#### Range
-
-The range of wireless connections depends on many conditions. Some of those are antenna gain, transmit power of the router and the client device, interference from other devices, obstacles (walls, metal objects), router placement. An important factor to note is that all involved devices affect the achievable distance, meaning that no matter how strong and sensitive your AP is, a small phone will be limited by its own transmit power and sensitivity. One device is unable to cover large areas if the client devices are mobile phones. Usually, only a few hundred meters can be achieved and more AP devices are required to cover bigger areas.
-
-- **Antenna gain** is measured in dBi and determines how narrow the beam is. The radiation pattern of 0 dBi (practically impossible) is of the shape of a sphere, 1.5 dBi - 5 dBi radiates to all directions almost equally but has some dents and sides where the signal will be stronger. > 9 dBi has an obvious directional radiation pattern. Antennas with higher antenna gain if properly positioned will reach further in the necessary direction.
-- **Transmit power** measured in dBm or mW determines signal strength that is coming out of a wireless interface. Mobile devices usually have low transmit power to save battery power. Even if, for example, the phone reports an OK received signal strength, the router may receive a weak signal from the phone.
-
-- **Interference** from other devices increases the noise floor and it gets harder for the router to distinguish signal from noise, therefore, the signal must be stronger and the client closer to the access point. Access points in the same frequency occupy the same air time decreasing throughput and increasing latency.
-
-- Some **objects** decrease (attenuate) signal strength while others reflect the signal. Usually, in buildings, you have to keep in mind walls and their thickness, floor, and ceiling, metallic objects. Glass and wood also attenuate the signal.
-
-- **Placement** of access point also affects range. The access point shouldn't be covered by metallic objects or surfaces so the signal can have space to spread.
-
-#### Speed
-
-If speed is important, then you should choose a 5GHz wireless router with 802.11 ac support.
-
-### For other wireless antennas to connect (CPE to AP)
-
-Often it is necessary to connect two or more points, such as connecting buildings on campus or connecting client homes to the network, or establishing a long link. MikroTik provides solutions in these situations too. In order to choose, you must know the distance, whether you have to connect two points (point to point - PtP) or multiple points (point to multipoint - PtMP) and what speeds you need.
-
-#### Distance
-
-Because in these situations we are dealing with directional antennas and big distances, you must keep in mind that alignment and line of sight are crucial. For small distances up to 1500 meters, we advise using 60 GHz devices which will provide stability and great speed. Also, in small distances, 2.4 GHz or 5 GHz devices with small antenna gain will do just fine, although you won't get such speeds as with 60 GHz devices. For longer links antenna gain and transmit power should be taken into consideration. Higher signal strength will allow higher data rates which mean higher throughput. Choose your frequency wisely to escape interference with other wireless links. Keep in mind that in cities even above the roof there often is interference from neighboring 2.4 GHz and 5 GHz links.
-
-#### PtP or PtMP
-
-PtP and PtMP links differ in some areas. For PtMP you most probably will want an antenna with a wider beam also called - a sector antenna. Such an antenna covers a wider angle but also has less gain, therefore, less distance. Also in PtMP the access point must have at least level 4 RouterOS software license. Clients or devices that are connected to the access point and devices in a PtP link can have license level 3 and narrower beamwidth.
-
-#### Speed
-
-For higher speeds in short links, you must choose 60 GHz devices, for longer distances - 5GHz ac devices.
-
----
-
-#### Note
-
-For controlling large networks of access points you can use CAPsMAN — a controller that provisions many access points from one place. Use the controller that matches your devices' menu: [WiFi CAPsMAN](wifi/capsman/) for `/interface/wifi` devices (`wifi-qcom` / `wifi-qcom-ac`), or [CAPsMAN](./abgn/capsman/index.md) for legacy `/interface/wireless` devices. For controlling hundreds of access points, we advise using our CCR series devices. For controlling thousands of access points you might want to try using CHR or an x86 machine.
+For many access points, use CAPsMAN: [WiFi CAPsMAN](./wifi/capsman/) for `/interface/wifi` devices, or [CAPsMAN](./abgn/capsman/) for `/interface/wireless` devices. A CCR device can control hundreds of access points; for thousands, use CHR or an x86 machine.

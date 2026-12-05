@@ -37,7 +37,7 @@ An outdoor version of our best-selling heavy-duty PoE router. Extensive power re
 ## Powering
 
 - PoE-in: 802.3af/at.
-- PoE-out: 802.3af/at, at the same voltage as supplied via the 2-pin terminal (passive PoE), or 802.3af/at compatible if a 44-57 V PSU is used.
+- PoE-out: 802.3af/at, at the same voltage as supplied through the 2-pin terminal (passive PoE), or 802.3af/at compatible if a 44-57 V PSU is used.
 - PoE-out ports: Ether1 - Ether8. Maximum output per port is 620 mA with input below 30 V and 420 mA with input above 30 V.
 - Maximum total output: 2.59 A.
 - Total output power: 130 W.
@@ -56,7 +56,7 @@ RouterOS includes many configuration options in addition to what is described in
 
 The device is designed for outdoor use and can be mounted on a wall or pole. Make sure the Ethernet ports face downwards.
 
-We recommend Cat6 cables for our devices.
+Use Cat6 cables.
 
 *The mounting and configuration of this device should be done by a qualified person. To comply with the **IP66** class, please observe the strict procedures in the mounting instructions.*
 

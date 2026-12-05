@@ -1,60 +1,59 @@
 # Spectral scan
 
-> The Spectral Scan feature in MikroTik RouterOS allows continuous monitoring and visualization of wireless spectrum activity, including interference detection across 2.4GHz and 5GHz bands using spectral snapshots with...
+> The spectral scan of the wireless package: the spectral-scan and spectral-history console commands, their options, the interference types they classify, the radios that support them, and the graphical spectral scan...
 
 # Spectral scan
 
-The spectral scan can scan all frequencies supported by your wireless card, and plot them directly in the console. The exact frequency span depends on the card. Allowed ranges on r52n: [4790; 6085], [2182; 2549].
+**Package:** `wireless`
 
-A wireless card can generate 4us long spectral snapshots for any 20mhz wide channel. This is considered a single spectral sample.
+The spectral scan measures the signal power on all frequencies the wireless card supports and plots it in the console. The exact frequency span depends on the card. For example, the R52nM card allows the ranges 4790-6085 MHz and 2182-2549 MHz.
 
-To improve data quality, the spectrum is scanned with 10mhz frequency increments, which means doubled sample coverage at each specific frequency (considering 20mhz wide samples).
+A wireless card takes 4 µs long spectral snapshots of a 20 MHz wide channel. One snapshot is one spectral sample. The scan moves in 10 MHz steps, so every frequency is covered by two 20 MHz wide samples.
 
 :::warning
-Currently, is NOT supported for Atheros 802.11ac chips (e.g. QCA98xx, IPQ-4018). See [https://mikrotik.com/products](https://mikrotik.com/products) to determine the wireless chip on your device.
+The spectral scan does not work on Atheros 802.11ac chips (for example QCA98xx and IPQ4018/IPQ4019). On such a device, the commands fail with `failure: this device can not do spectral scan`. See [https://mikrotik.com/products](https://mikrotik.com/products) for the wireless chip of a device.
 :::
 
 ## Console
 
-### Spectral History
+### Spectral history
 
 ![Spectral history output with colour-coded signal levels per frequency from 2183 to 2541 MHz](./img/spectral-scan-01.webp)
 
 ```ros
-/interface/wireless/spectral-history <wireless interface name> 
+/interface/wireless/spectral-history wlan1
 ```
 
-Plots a spectrogram. Legend and frequency ruler are printed every 24 lines. Numbers in the ruler correspond to the value at their leftmost character position. Power values that fall in different ranges are printed as different colored characters with the same foreground and background color, so it is possible to copy and paste the terminal output of this command.
+The `spectral-history` command plots a spectrogram. It prints the legend and the frequency ruler every 24 lines. Each number in the ruler is the value at the position of its leftmost character. Power values in different ranges are printed as different characters, each with the same foreground and background colour, so the terminal output can be copied and pasted.
 
-- *value* -- Select the value that is plotted on the output. 'interference' is special as it shows detected interference sources (affected by the 'classify-samples' parameter) instead of power readings, and cannot be made audible.
-- *interval* -- Interval at which spectrogram lines are printed.
-- *duration* -- Terminate command after a specified time. The default is indefinite.
-- *buckets* -- How many values to show in each line of a spectrogram. This value is limited by the number of columns in the terminal. It is useful to reduce this value if using 'audible'.
-- *average-samples* -- Number of 4us spectral snapshots to take at each frequency, and calculate average and maximum energy over them. (default 10).
-- *classify-samples* -- Number of spectral snapshots taken at each frequency and processed by the interference classification algorithm. Generally, more samples give more chance to spot certain types of interference (default 50).
-- *range* --
-  - 2.4ghz - scan the whole 2.4ghz band;
-  - 5ghz - scan the whole 5ghz band;
-  - current-channel - scan the current channel only (20 or 40 MHz wide);
-  - range - scan a specific range.
+Options:
 
-- *audible=yes* -- Play each line as it is printed. There is a short silence between the lines. Each line is played from left to right, with higher frequencies corresponding to higher values in the spectrogram.
+- `value` - the value plotted in the output. `interference` shows the detected interference sources (see `classify-samples`) instead of power readings, and cannot be made audible.
+- `interval` - how often a spectrogram line is printed.
+- `duration` - stops the command after this time. Without it, the command runs until you stop it.
+- `buckets` - how many values each spectrogram line shows. The number of terminal columns limits it. Use fewer buckets with `audible`.
+- `average-samples` - how many 4 µs spectral snapshots are taken at each frequency to calculate the average and maximum energy. Default: `10`.
+- `classify-samples` - how many spectral snapshots taken at each frequency go to the interference classification. More samples give more chance to spot some types of interference. Default: `50`.
+- `range`:
+  - `2.4ghz` - the whole 2.4 GHz band.
+  - `5ghz` - the whole 5 GHz band.
+  - `current-channel` - only the current channel (20 or 40 MHz wide).
+  - a frequency range.
+- `audible=yes` - plays each line as it is printed, with a short silence between lines. Each line plays from left to right, and higher values sound at higher frequencies.
 
-### Spectral Scan
+### Spectral scan
 
 ![Terminal with spectral-scan output for wlan2, a dBm value and a text graph per frequency](./img/spectral-scan-02.webp)
 
 ```ros
- /interface/wireless/spectral-scan <wireless interface name> 
+/interface/wireless/spectral-scan wlan1
 ```
 
-Continuously monitors spectral data. This command uses the same data source as 'spectral-history', and thus shares many parameters.
+The `spectral-scan` command monitors the spectral data continuously. It uses the same data as `spectral-history` and has many of the same options.
 
-Each line displays one spectrogram bucket -- frequency, the numeric value of average power, and a character graphic bar. A bar shows average power value with ':' characters and average peak hold with '.' characters. Maximum is displayed as a lone floating ':' character.
+Each line shows one spectrogram bucket: the frequency, the average power, and a bar. The bar shows the average power with `:` characters and the average peak hold with `.` characters. A single `:` apart from the bar shows the maximum.
 
-- *show-interference* -- adds a column that shows detected interference sources;
-
-Types of possibly classified interference:
+`show-interference=yes` adds a column with the detected interference sources. The classified interference types are:
 
 - Bluetooth-headset
 - Bluetooth-stereo
@@ -66,12 +65,10 @@ Types of possibly classified interference:
 
 ## The Dude
 
-The Dude is a free network monitoring and management program by MikroTik. You [can download it here](http://www.mikrotik.com/thedude.php).
-
-The Dude has a built-in capability to run graphical Spectral Scan from any of your RouterOS devices with a supported wireless card. Simply select this device in your Dude map, right click and choose Tools -> Spectral Scan.
+[The Dude](../../../management-tools/dude/) can show a graphical spectral scan of any RouterOS device with a supported wireless card. Select the device on the Dude map, right-click it and choose **Tools** > **Spectral Scan**.
 
 ![The Dude device context menu with Tools > Spectral Scan highlighted](./img/spectral-scan-03.webp)
 
-This will bring up the Spectral Scan GUI with various options and different view modes:
+The Spectral Scan window has several options and view modes:
 
 ![The Dude Spectral Scan window for an hAP ac with waterfall, usage and signal graphs for the 2.4 GHz band](./img/spectral-scan-04.webp)

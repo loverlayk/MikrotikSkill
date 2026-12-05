@@ -67,7 +67,8 @@ The device supports RouterOS v7 and above. The specific factory-installed versio
 
 ![](../img/worddavf8766f69b74dff1d087a9fa824cd1a00.badge.webp)
 
- Safety Notice
+## Safety notice
+
 Electric shock hazard. This equipment is to be serviced by trained personnel only.
 
 To avoid pollution of the environment, please separate the device from household waste and dispose of it in a safe manner, such as in designated waste disposal sites. Familiarize yourself with the procedures for the proper transportation of the equipment to the designated disposal sites in your area.

@@ -1,354 +1,415 @@
 # First Time Configuration
 
-> This page provides a step-by-step guide for first-time MikroTik RouterOS configuration, covering prerequisites, connection setup, and key concepts like DHCP, NAT, and firewall. It includes both WinBox graphical and...
+> Set up a new MikroTik router for a home or office: connect and log in, set a password, keep or replace the default configuration, connect to the internet with DHCP, a static address or PPPoE, check the connection,...
 
 # First Time Configuration
+
+This page sets up a new MikroTik router as the gateway of a home or office network: the internet connection on `ether1`, the local network on the other ports and Wi-Fi, and the address translation (NAT) that lets local devices reach the internet.
 
 ## Before You Begin
 
 ### Prerequisites
 
-Before starting the configuration process, make sure you have the following:
+You need:
 
-- A MikroTik router
-- A computer with an Ethernet port (recommended). Configuration over WiFi is also supported if the router provides a wireless access point
-- An Ethernet cable
-- An active internet connection from your ISP
-- 30–60 minutes of uninterrupted time
+- A MikroTik router.
+- A computer with an Ethernet port (recommended). Configuration over Wi-Fi also works if the router has a wireless access point.
+- An Ethernet cable.
+- An active internet connection from your internet service provider (ISP).
+- 30 to 60 minutes of uninterrupted time.
 
 ### Key Concepts
 
-- **Default Configuration:** Factory-installed settings that may need adjustment depending on your network requirements
-- **Bridge:** A virtual interface that combines multiple physical ports into a single network segment
-- **DHCP:** A protocol that automatically assigns IP addresses to devices on a network
-- **NAT:** Network Address Translation, allowing multiple devices to share a single public IP address
-- **Firewall:** A set of rules that control and filter network traffic for security purposes
+- **Default configuration**: the settings the router has when it leaves the factory. You can change them to suit your network.
+- **Bridge**: a virtual interface that joins several physical ports into one network segment.
+- **DHCP**: a protocol that gives devices their IP addresses automatically.
+- **NAT**: Network Address Translation, which lets many devices share one public IP address.
+- **Firewall**: a set of rules that controls and filters network traffic.
 
 ### Choose Your Configuration Method
 
-This guide explains how to configure RouterOS using either:
+This guide shows two ways to configure RouterOS:
 
-- A graphical interface with [WinBox](../../management-tools/winbox/) or [WebFig](../../management-tools/webfig/)
-- The command-line interface (CLI)
-
-Which to choose:
-
-- **New users:** It is recommended to follow the WinBox instructions
-- **Advanced users:** You may use CLI commands shown in code blocks
+- A graphical interface: [WinBox](../../management-tools/winbox/) or [WebFig](../../management-tools/webfig/). Where a task has graphical steps, they are in a **WinBox / WebFig** tab.
+- The command-line interface (CLI): the commands in the code blocks. You can paste them into **New Terminal** in WinBox or WebFig, or into an SSH session. Most tasks on this page are shown in the CLI.
 
 :::tip
-After completing each major configuration section, it is recommended to create a backup of your settings.
+Save a backup after each major step, so you can return to a working configuration. In WinBox, open **Files**, select **Backup**, and enter a descriptive name, for example `after-internet-setup`. In the CLI:
 
-**CLI Method:**
-
+```ros
+[admin@MikroTik] > /system/backup/save name=after-internet-setup
+Configuration backup saved
 ```
-/export file=backup-step3
-```
 
-**WinBox method:**
-
-1. Open the **Files** menu
-2. Click **Backup**
-3. Enter a descriptive name (for example: `after-internet-setup`)
-
-If something goes wrong, you can restore your configuration from the **Files** menu by selecting the backup and clicking **Restore**.
+To return to a backup, select the file in the **Files** window and select **Restore**. The router loads the backup and reboots. The [Backup](../configuration-management/backup/) page has the details.
 :::
 
 ## Accessing the router
 
-Most MikroTik routers ship with a default configuration that allows immediate access. However, some professional devices (such as the CCR series) may ship with a minimal or no default configuration. In that case, set up the network manually first — see [Manual Network Setup](./manual-network-setup.md).
+Most MikroTik routers ship with a default configuration that lets you connect right away. Some professional devices (such as the CCR series) ship with a minimal configuration or none. On such a device, set up the local network first, as described in [Manual Network Setup](../manual-network-setup/).
 
 ### Step 1: Physical Connection
 
-1. Connect an Ethernet cable from your computer to any router Ethernet port **except ether1**.
-2. Connect the ISP cable to **ether1** (typically used as the WAN interface).
-3. Power on the router and wait approximately one minute for it to fully boot.
+1. Connect the ISP cable to **ether1**, the port the default configuration uses as the internet (WAN) port.
+2. Connect your computer to any other Ethernet port of the router.
+3. Power on the router and wait about one minute until it has booted.
 
+```mermaid
+flowchart LR
+  ISP["Internet (ISP)"] --- E1["ether1"]
+  subgraph R["MikroTik router"]
+    E1
+    LAN["ether2 to ether5, Wi-Fi"]
+  end
+  LAN --- PC["Computer, switch and other devices"]
+  LAN -.- WIFI["Wi-Fi clients"]
 ```
-Internet ─── [ISP] ─── [ether1] MikroTik Router [ether2-ether5] ─── [Switch / Devices]
 
-                                                 │
+### Step 2: Connect to the router
 
-                                          [WiFi Clients]
-```
+Use one of these tools:
 
-### Step 2: Download WinBox
+- A web browser: open `http://192.168.88.1` to reach [WebFig](../../management-tools/webfig/). This works when the router has the default configuration.
+- [WinBox](../../management-tools/winbox/), a desktop application for Windows, macOS and Linux. It also finds routers that have no IP address.
+- The MikroTik mobile app for iOS and Android.
 
-If you don't have WinBox yet:
+To get WinBox, [download it](https://mt.lv/winbox) for your operating system:
 
-**[Download WinBox](https://mt.lv/winbox)** for your operating system:
+- **Windows:** a ZIP archive with `WinBox.exe`.
+- **Linux:** a ZIP archive with a binary executable.
+- **macOS:** a DMG package.
 
-Available packages:
-
-- **Windows:** ZIP archive (contains `WinBox.exe`)
-- **Linux:** ZIP archive (contains a binary executable)
-- **macOS:** DMG package
+WinBox needs no installation:
 
 1. Extract or open the downloaded package.
-2. Launch WinBox:
-   - Windows: run `WinBox.exe`
-   - Linux: make the binary executable and run it
-   - macOS: open the `.dmg` and start WinBox
+2. Start WinBox:
+   - Windows: run `WinBox.exe`.
+   - Linux: make the binary executable and run it.
+   - macOS: open the `.dmg` and start WinBox.
 
-No installation is required. For more details, see the [WinBox manual](../../management-tools/winbox/).
+The [WinBox](../../management-tools/winbox/) page has more details.
 
 ### Step 3: Find Your Router Using Neighbor Discovery
 
 1. Open WinBox.
-2. In the **Select from** dropdown, choose **Neighbors**.
-3. Your router should appear in the **Neighbors** list.
-4. Double-click the router entry to connect:
-   - Prefer the **MAC address** if the IP address is not reachable or shows `0.0.0.0`.
-5. When prompted, enter the login credentials:
-   - **Username:** `admin`
-   - **Password:** leave empty, or use the password printed on the device label (if applicable)
+2. In the **Select from** list, choose **Neighbors**.
+3. Your router appears in the **Neighbors** list.
+4. Double-select the router to connect. Use the **MAC address** if the IP address is not reachable or shows `0.0.0.0`.
+5. Log in:
+   - **Username:** `admin`.
+   - **Password:** the password printed on the label of the device. Older models have no password: leave the field empty. The [Default Configuration Passwords](../configuration-management/default-configuration-passwords/) page shows where to find the label.
 
 ### Step 4: Protecting the Router
 
-Once the router is accessible, secure it against unauthorized access and basic attacks. Do these first:
+As soon as you can reach the router, protect it against unauthorized access:
 
-1. **Set an administrator password.** A blank password allows unrestricted access to the router.
-2. **Verify the firewall is enabled.** Most MikroTik devices ship with a default firewall configuration that blocks the most common external attacks. Do not disable the existing rules; only add new ones if required.
-3. **Disable direct management access from the internet.** This is especially important on devices without a default firewall. If remote access is required, use a secure method such as **WireGuard** or **IPsec** instead of exposing management ports directly.
+1. **Set a strong administrator password.** An empty password gives anyone on the network full access to the router.
+2. **Keep the firewall.** Most MikroTik routers ship with a default firewall that blocks the most common attacks from the internet. Do not disable its rules; add new rules only when you need them.
+3. **Do not open management access to the internet.** This matters most on devices without a default firewall. For remote access, use a VPN such as **WireGuard** or **IPsec** instead of opening the management ports.
 
 ### User Password Management
 
-Securing your MikroTik router with a strong password is essential. Use a password that meets the following criteria:
+Choose a password that:
 
-- At least 12 characters long
-- Includes uppercase and lowercase letters, numbers, and symbols
-- Avoids dictionary words or simple patterns
-
-Set the admin password using CLI:
-
-```ros
-/user set 0 password="Your_Super_Strong_Password_123!@#$%^&*"
-```
-
-Or change it interactively:
-
-```ros
-[admin@MikroTik] > /password 
-old-password: ********
-new-password: ****************************
-confirm-new-password: ****************************
-```
+- Has at least 12 characters.
+- Mixes uppercase and lowercase letters, numbers and symbols.
+- Is not a dictionary word or a simple pattern.
 
 :::danger
-Remember your password. If it is lost, there is no recovery option. You will need to reset the router or reinstall RouterOS.
+Remember your password. A lost password cannot be recovered: you have to reset the router or reinstall RouterOS.
 :::
 
-You can also manage users in the `/user` menu:
+Set the password of the `admin` user in the CLI:
 
 ```ros
-/user/add name=myname password=mypassword group=full
-/user/remove admin
+/user/set admin password="Replace-With-Your-Own-Password"
+```
+
+In the CLI, a `$` inside quotes starts a variable name, and the command fails with a syntax error. Put a backslash in front of each `$` in a password, for example `password="Abc-123\$xyz"` sets the password `Abc-123$xyz`.
+
+Or change the password of the user you are logged in as. The `/password` command asks for the old password and the new one twice:
+
+```ros
+[admin@MikroTik] > /password
+old-password: ***************
+new-password: ****************
+confirm-new-password: ****************
+```
+
+The `/password` command needs no backslash in front of a `$`.
+
+Users are managed in the [`/user`](../../cli-reference/user/) menu. This command adds an administrator with its own name:
+
+```ros
+/user/add name=myname group=full \
+    password="Replace-With-Your-Own-Password"
 ```
 
 :::tip
-Best practice is to create a new administrator user with a strong password, verify it works, and then disable or remove the default **admin** account.
+Create your own administrator with a strong password, log in with it to check that it works, and then disable or remove the default `admin` user:
+
+```ros
+/user/remove admin
+```
+
 :::
 
 ## Understanding Default Configuration
 
-When you first connect to your MikroTik router, you may see a prompt about the [default configuration](../configuration-management/default-configurations/). Here is what you need to know:
+When you first connect to your MikroTik router, it can show a prompt about the [default configuration](../configuration-management/default-configurations/):
 
-- **For beginners:** It is recommended to keep the default configuration, as it provides basic security and essential functionality.
-- **The default setup includes:** A basic firewall, a DHCP server, and default wireless security settings (if applicable).
-- **You can safely customize it** while keeping the default structure as a base.
+- **For beginners:** keep the default configuration. It provides basic security and the essential services.
+- **What it includes:** on a home router, a firewall, a DHCP server for the local network, a DHCP client on the internet port, NAT, and Wi-Fi security settings (on wireless models).
+- **You can change it:** customize it step by step and keep its structure as a base.
 
-![Default configuration prompt](./img/winbox-first-boot-prompt_01.png)
+![The RouterOS Default Configuration window: the welcome text with five steps to secure the router, the router mode summary, the LAN and Wi-Fi settings, and the Remove Configuration and OK buttons](./img/winbox-first-boot-prompt_01.png)
 
 :::danger
-Removing the default configuration removes all built-in security rules and services. This is only recommended for advanced users who plan to configure the router manually.
+Removing the default configuration removes all built-in security rules and services. Do this only if you plan to configure the router yourself.
 :::
 
-If your device has **no default configuration**, or you reset it to a clean state, you must set up the bridge, LAN IP address, and DHCP server manually — see **[Manual Network Setup](./manual-network-setup.md)** before continuing.
+To get the default configuration back, reset the configuration as described in [RouterOS configuration reset](../configuration-management/routeros-configuration-reset/).
+
+If your device has **no default configuration**, or you reset it to a clean state, set up the bridge, the LAN IP address and the DHCP server first, as described in [Manual Network Setup](../manual-network-setup/), and then continue here.
 
 ## Configuring the Internet Connection (WAN)
 
-To give the router internet access, you need to know which connection type your ISP uses. Check with your ISP, or use the descriptions below:
+To connect the router to the internet, find out which connection type your ISP uses. Ask your ISP, or compare with these descriptions:
 
-- **DHCP / Dynamic IP** — most cable modems and some fiber connections. You plug in and get internet automatically.
-- **Static IP** — business connections or some residential fiber. Your ISP gave you a specific IP address, a gateway, and DNS servers.
-- **PPPoE** — DSL connections or some fiber providers. Your ISP gave you a username and password to connect.
+- **DHCP (dynamic IP)**: most cable modems and many fiber connections. You plug in the cable, and the router gets its address automatically.
+- **Static IP**: business connections and some residential fiber. Your ISP gave you an IP address, a gateway and DNS servers.
+- **PPPoE**: DSL connections and some fiber providers. Your ISP gave you a username and a password.
 
 :::tip
-**Not sure?** Start with DHCP — it works for about 80% of home connections.
+If you are not sure, start with DHCP: it is the most common connection type for home connections.
 :::
 
 ### DHCP / Dynamic IP (most common)
 
-This is the easiest and most common setup for home users. Configure a DHCP client on the public interface to automatically obtain an IP address, DNS server, NTP server, and default route from your ISP.
+The router runs a DHCP client on the internet port, which gets an IP address, the DNS servers and the default route from the ISP. The default configuration of a home router already has this client on `ether1`. To add it yourself:
 
 ```ros
 /ip/dhcp-client/add disabled=no interface=ether1
 ```
 
-After adding the client, verify the assigned address and confirm the status shows "bound":
+Check that the client got an address and its status is `bound`:
 
 ```ros
-[admin@MikroTik] > ip dhcp-client print
-Columns: INTERFACE, USE-PEER-DNS, ADD-DEFAULT-ROUTE, STATUS, ADDRESS
-# INTERFACE  USE-PEER-DNS  ADD-DEFAULT-ROUTE  STATUS  ADDRESS        
-0 ether1     yes           yes                bound   1.2.3.100/24
+[admin@MikroTik] > /ip/dhcp-client/print where interface=ether1
+Columns: NAME, INTERFACE, USE-PEER-DNS, ADD-DEFAULT-ROUTE, STATUS, ADDRESS
+# NAME     INTERFACE  USE-PEER-DNS  ADD  STATUS  ADDRESS
+0 client2  ether1     yes           yes  bound   203.0.113.100/24
 ```
 
 ### Static IP
 
-Use this if your ISP provided specific network settings that never change. Your ISP supplies three parameters:
+Use a static address when your ISP gave you fixed network settings, for example:
 
-- IP address: **`1.2.3.100/24`**
-- Gateway: **`1.2.3.1`**
-- DNS server: **`8.8.8.8`**
+- IP address: `203.0.113.100/24`
+- Gateway: `203.0.113.1`
+- DNS server: `8.8.8.8`
 
-Add the IP address to the WAN interface, create a default route using the gateway, and set the DNS server:
+With the default configuration, the router runs a DHCP client on `ether1`. Disable it, so that it does not add an address and a default route of its own:
 
 ```ros
-/ip/address/add address=1.2.3.100/24 interface=ether1
-/ip/route/add gateway=1.2.3.1
+/ip/dhcp-client/disable [find interface=ether1]
+```
+
+Then add the IP address to the internet port, add a default route through the gateway, and set the DNS server:
+
+```ros
+/ip/address/add address=203.0.113.100/24 interface=ether1
+/ip/route/add gateway=203.0.113.1
 /ip/dns/set servers=8.8.8.8
 ```
 
+Then check the connection as described in Verify Internet Connectivity.
+
 ### PPPoE
 
-Use this if your ISP gave you login credentials (common with DSL providers). PPPoE provides a dynamic IP address and can automatically configure the DNS servers and default route.
+Use PPPoE when your ISP gave you a username and a password (common with DSL). The PPPoE client gets a dynamic IP address, and it can add the default route and the DNS servers of the ISP.
 
 <Tabs>
 <TabItem value="cli" label="CLI" default>
 
+Replace the username and password with those from your ISP:
+
 ```ros
 /interface/pppoe-client
-add disabled=no interface=ether1 user=me password=123 \
-  add-default-route=yes use-peer-dns=yes
+add disabled=no interface=ether1 user="ISP-USERNAME" \
+    password="ISP-PASSWORD" \
+    add-default-route=yes use-peer-dns=yes
+```
+
+Check that the client is connected and has an address from the ISP:
+
+```ros
+[admin@MikroTik] > /ip/address/print where interface=pppoe-out1
+Flags: D - DYNAMIC
+Columns: ADDRESS, NETWORK, INTERFACE, VRF
+#   ADDRESS            NETWORK       INTERFACE   VRF
+1 D 198.51.100.100/32  198.51.100.1  pppoe-out1  main
 ```
 
 </TabItem>
 <TabItem value="winbox" label="WinBox / WebFig">
 
-1. Open the **PPP** window and navigate to the **Interface** tab.
-2. Click the <kbd>**New**</kbd> or <kbd>**+**</kbd> button to add a new interface.
-3. Select **PPPoE Client** from the dropdown list.
-4. Enter a name for the connection and select **ether1** as the interface.
+1. Open the **PPP** window and the **Interface** tab.
+2. Select <kbd>**New**</kbd> or <kbd>**+**</kbd> to add an interface.
+3. Choose **PPPoE Client** in the list.
+4. Keep or change the name (`pppoe-out1`) and select **ether1** as the interface.
 
-   ![](./img/pppoe_client_01.png)
-5. Go to the **Dial Out** tab and enter your username and password provided by your ISP.
-6. Configure any additional parameters as required by your ISP.
-7. Click <kbd>**OK**</kbd> to save the settings.
+   ![WinBox PPP window: New, PPPoE Client chosen in the list, and the new interface dialog with the name pppoe-out1 and the interface ether1](./img/pppoe_client_01.png)
+5. On the **Dial Out** tab, enter the username and password from your ISP.
+6. Set any other parameters your ISP requires.
+7. Select <kbd>**OK**</kbd> to save the settings.
 
-   ![](./img/pppoe_client_02.png)
+   ![WinBox PPPoE client Dial Out tab with the user me, a password, Add Default Route selected, and the OK button](./img/pppoe_client_02.png)
 
 </TabItem>
 </Tabs>
 
 :::warning
-After configuration, the WAN interface becomes **pppoe-out1** instead of **ether1**. Use this interface for all subsequent WAN-related configuration.
+With PPPoE, the internet interface is **pppoe-out1**, not **ether1**. Use `pppoe-out1` in every later setting that refers to the internet port, for example in NAT and firewall rules. If you use the `WAN` interface list (the default configuration does), add `pppoe-out1` to it, otherwise local devices cannot reach the internet through the PPPoE connection:
+
+```ros
+/interface/list/member/add list=WAN interface=pppoe-out1
+```
+
 :::
 
 ## Verify Internet Connectivity
 
-After configuring the WAN connection, confirm that the router itself can reach the Internet. First test IP connectivity by pinging a known public IP address — Google's public DNS server at `8.8.8.8`:
+Check that the router itself reaches the internet. First ping a public IP address, for example the Google public DNS server `8.8.8.8`:
 
 ```ros
-[admin@MikroTik] > /ping 8.8.8.8
-  SEQ HOST                                     SIZE TTL TIME       STATUS             
-    0 8.8.8.8                                    56  55 14ms399us 
-    1 8.8.8.8                                    56  55 18ms534us 
-    2 8.8.8.8                                    56  55 14ms384us 
+[admin@MikroTik] > /ping 8.8.8.8 count=3
+  SEQ HOST                                     SIZE TTL TIME       STATUS
+    0 8.8.8.8                                    56 116 1ms105us
+    1 8.8.8.8                                    56 115 1ms885us
+    2 8.8.8.8                                    56 115 1ms972us
+    sent=3 received=3 packet-loss=0% min-rtt=1ms105us avg-rtt=1ms654us
+   max-rtt=1ms972us
 ```
 
-Then verify that DNS resolution works by pinging a domain name:
+Then ping a domain name, which also tests DNS:
 
 ```ros
-[admin@MikroTik] > /ping google.com
-  SEQ HOST                                     SIZE TTL TIME       STATUS             
-    0 142.250.74.14                              56  55 14ms475us 
-    1 142.250.74.14                              56  55 14ms308us 
-    2 142.250.74.14                              56  55 14ms238us
+[admin@MikroTik] > /ping google.com count=3
+  SEQ HOST                                     SIZE TTL TIME       STATUS
+    0 142.251.13.101                             56 113 1ms536us
+    1 142.251.13.101                             56 113 1ms615us
+    2 142.251.13.101                             56 113 1ms610us
+    sent=3 received=3 packet-loss=0% min-rtt=1ms536us avg-rtt=1ms587us
+   max-rtt=1ms615us
 ```
 
-If the IP ping succeeds but the domain ping fails, the connection is working but DNS is not configured correctly. If both succeed, the router's own internet connection is fully functional. If either fails, see the [Troubleshooting](#troubleshooting) section.
+Without `count`, ping runs until you press <kbd>Ctrl</kbd>+<kbd>C</kbd>.
 
-Local devices behind the router still need a working NAT rule before they can reach the Internet — see the next section.
+If the IP address answers but the domain name does not, the connection works but DNS is not set up correctly. If both answer, the internet connection of the router works. If the IP address does not answer, see the troubleshooting section at the end of this page.
+
+Devices in the local network also need a NAT rule before they can reach the internet, as described in the next section.
 
 ## NAT Configuration
 
 :::note
-If you kept the **default configuration**, a source NAT (masquerade) rule is already set up on the WAN interface, so local devices can already reach the Internet — you can skip this section. The steps below apply only if your router has **no default configuration** or you are building a custom setup.
+The **default configuration** of a home router already has a source NAT (masquerade) rule for the internet port, so local devices reach the internet without more steps, and you can skip this section. The steps here are for a router with **no default configuration** or a custom setup.
 :::
 
-For local devices to reach the Internet, the router must translate the private source addresses of their outgoing packets to its own public IP address. Private addresses are not routable over the Internet, so without this translation remote hosts have no way to reply to your local devices. This is done with a source NAT (masquerade) rule on the WAN interface:
+Local devices use private addresses, which are not routed on the internet: a server on the internet could not send its replies back to them. The router therefore replaces the private source address of their outgoing packets with its own public address. A source NAT rule with the `masquerade` action does this on the internet port:
 
 ```ros
 /ip/firewall/nat
 add chain=srcnat out-interface=ether1 action=masquerade
 ```
 
-:::danger
-If the public interface is PPPoE, LTE, or any other type, the 'out-interface' should be set to that interface.
+:::warning
+If the internet connection is PPPoE, LTE or another interface type, set `out-interface` to that interface, for example `pppoe-out1`.
 :::
 
-Alternatively, interface lists can be used for more flexible configuration.
-
-First, create an interface list named WAN and add all external interfaces to it:
+An interface list makes the rules easier to maintain, because the rules refer to the list and you only change its members. The default configuration uses a list named `WAN`. Create the list and add the internet port to it:
 
 ```ros
-/interface list add name=WAN
-/interface list member add list=WAN interface=ether1
+/interface/list/add name=WAN
+/interface/list/member/add list=WAN interface=ether1
 ```
 
-Then use the interface list in the NAT rule:
+Then use the list in the NAT rule. Add this rule instead of the rule with `out-interface`, not in addition to it:
 
 ```ros
 /ip/firewall/nat
-add chain=srcnat out-interface-list=WAN ipsec-policy=out,none action=masquerade
+add chain=srcnat out-interface-list=WAN ipsec-policy=out,none \
+    action=masquerade
 ```
 
-Another benefit of this setup is that clients behind the router are not directly reachable from the Internet by default, which helps protect them from unsolicited inbound traffic.
+`ipsec-policy=out,none` leaves out the packets that an IPsec policy sends through a tunnel, so they keep their original source address.
+
+To check the rule, ping a public address from a computer in the local network, then look at the counters of the rule on the router. The `PACKETS` counter grows with each new connection:
+
+```ros
+[admin@MikroTik] > /ip/firewall/nat/print stats
+Columns: CHAIN, ACTION, BYTES, PACKETS
+# CHAIN   ACTION      BYTES  PACKETS
+0 srcnat  masquerade     56        1
+```
+
+Source NAT changes only the outgoing connections and the replies to them. It is not a firewall: on a router with the default configuration, the firewall drops new connections from the internet to local devices, except those that a `dst-nat` rule translated.
 
 ### Port Forwarding
 
-Some client devices may need direct access from the internet on specific ports. For example, a client device with IP address 192.168.88.254 must be accessible via Remote Desktop Protocol (RDP).
-
-After a quick search, you can find that RDP runs on TCP port 3389. Now you can add a destination NAT rule to redirect RDP traffic to the client's PC.
+Sometimes a local device must be reachable from the internet on a specific port. Give the device a [static DHCP lease](../../network-management/dhcp/server/#give-a-device-a-fixed-address), so that its address does not change. For example, a computer with the address `192.168.88.254` should accept Remote Desktop (RDP) connections, which use TCP port 3389. A destination NAT rule sends these connections to the computer:
 
 ```ros
-/ip/firewall/nat/add chain=dstnat action=dst-nat protocol=tcp dst-port=3389 in-interface-list=WAN to-addresses=192.168.88.254 to-ports=3389
+/ip/firewall/nat/add chain=dstnat action=dst-nat protocol=tcp \
+    dst-port=3389 in-interface-list=WAN to-addresses=192.168.88.254 \
+    to-ports=3389
 ```
 
-`in-interface-list=WAN` limits the rule to connections that come in from the internet. Without it, the rule also catches local devices that connect to port 3389 of any server on the internet, and sends them to 192.168.88.254 instead. If you did not create the WAN list, use `in-interface=ether1`.
+`in-interface-list=WAN` limits the rule to connections that come in from the internet. Without it, the rule also catches local devices that connect to port 3389 of any server on the internet and sends them to `192.168.88.254` instead. If you did not create the `WAN` list, use `in-interface=ether1`.
 
-`dst-port` is the port on the router's public address and `to-ports` the port on the device, so they can differ. For example, with `dst-port=13389`, RDP clients on the internet connect to port 13389 and reach port 3389 on 192.168.88.254.
+`dst-port` is the port on the public address of the router, and `to-ports` is the port on the device, so they can differ. For example, with `dst-port=13389`, RDP clients on the internet connect to port 13389 and reach port 3389 on `192.168.88.254`.
+
+When a client on the internet connects to port 3389 of the router, the counter of the rule grows:
+
+```ros
+[admin@MikroTik] > /ip/firewall/nat/print stats
+Columns: CHAIN, ACTION, BYTES, PACKETS
+# CHAIN   ACTION      BYTES  PACKETS
+0 srcnat  masquerade     56        1
+1 dstnat  dst-nat        60        1
+```
 
 :::tip
-If you have set up strict firewall rules, then the RDP protocol must be allowed in the firewall filter forward chain.
+If your firewall drops forwarded traffic by default, it must also accept the forwarded connections. The default configuration accepts connections that a `dst-nat` rule translated.
 :::
 
 ## Setting up Wireless / WiFi
 
-How you configure wireless depends on your RouterOS generation and driver:
+How you configure wireless depends on the wireless driver of your device:
 
-- **Modern WiFi** (`/interface wifi`) — RouterOS v7 devices with the new WiFi stack.
-- **Legacy Wireless** (`/interface wireless`) — RouterOS v6 and older v7 packages.
+- **WiFi** (`/interface/wifi`): devices with the newer WiFi driver. The wireless interfaces are named `wifi1`, `wifi2`.
+- **Legacy wireless** (`/interface/wireless`): devices with the older wireless driver. The wireless interfaces are named `wlan1`, `wlan2`.
 
-This guide shows a basic secured access point (SSID + WPA2/WPA3 password). For advanced topics — Wi-Fi 6/7, MLD / multi-link, multiple radios, CAPsMAN, repeaters, and per-device-family guidance — see the [Wireless](../wireless/index.md) section.
+`/interface/print` shows which names your device has. Configure Wi-Fi from a computer that is connected with a cable: changes to the radios interrupt wireless connections.
+
+This guide sets up a basic secured access point: an SSID with a WPA2/WPA3 password. For more (Wi-Fi 6 and 7, multi-link operation, several radios, CAPsMAN, repeaters), see the [Wireless](../../wireless/) section.
 
 :::note
-The examples below assume: country = `Latvia`, SSID = `MikroTik-12345`, WPA2/WPA3 enabled where supported, WPS disabled.
+The examples use the country `Latvia`, the SSID `MikroTik-12345`, WPA2/WPA3 where the device supports it, and WPS disabled. Set your own country: it decides which channels and transmit power the router may use.
 :::
 
 <Tabs>
-<TabItem value="wifi" label="Modern WiFi (/interface wifi)" default>
+<TabItem value="wifi" label="WiFi (/interface/wifi)" default>
 
 Create a security profile:
 
 ```ros
-/interface wifi security
+/interface/wifi/security
 add name=myProfile authentication-types=wpa2-psk,wpa3-psk \
   passphrase="YOUR_STRONG_PASSWORD"
 ```
 
-Configure the radios:
+Configure the radios. On a device with one radio, use only the first command:
 
 ```ros
 /interface wifi
@@ -363,10 +424,10 @@ set [ find default-name=wifi2 ] configuration.country=Latvia \
   security=myProfile security.wps=disable
 ```
 
-![](./img/wireless-setup_03.png)
+![WinBox settings of wifi1 and wifi2 side by side: Enabled, SSID MikroTik-12345, country Latvia, security profile myProfile with WPA2 PSK and WPA3 PSK selected, and the OK button](./img/wireless-setup_03.png)
 
 </TabItem>
-<TabItem value="legacy" label="Legacy Wireless (/interface wireless)">
+<TabItem value="legacy" label="Legacy wireless (/interface/wireless)">
 
 Create a security profile:
 
@@ -376,16 +437,18 @@ add name="myProfile" authentication-types=wpa2-psk mode=dynamic-keys \
 wpa2-pre-shared-key="YOUR_STRONG_PASSWORD"
 ```
 
-Configure the radios:
+Configure the radios. On a device with one radio, use only the first command:
 
 ```ros
 /interface wireless
-set [ find default-name=wlan1 ] band=2ghz-b/g/n channel-width=20/40mhz-Ce distance=indoors \
+set [ find default-name=wlan1 ] band=2ghz-b/g/n \
+  channel-width=20/40mhz-Ce distance=indoors \
   mode=ap-bridge ssid=MikroTik-12345 wireless-protocol=802.11 \
   security-profile=myProfile frequency-mode=regulatory-domain \
   country=latvia antenna-gain=3
 
-set [ find default-name=wlan2 ] band=5ghz-a/n/ac channel-width=20/40mhz-Ce distance=indoors \
+set [ find default-name=wlan2 ] band=5ghz-a/n/ac \
+  channel-width=20/40mhz-Ce distance=indoors \
   mode=ap-bridge ssid=MikroTik-12345 wireless-protocol=802.11 \
   security-profile=myProfile frequency-mode=regulatory-domain \
   country=latvia antenna-gain=3
@@ -400,51 +463,54 @@ set [ find default-name=wlan2 ] band=5ghz-a/n/ac channel-width=20/40mhz-Ce dista
 
 ### Add the wireless interface to the bridge
 
-Every wireless interface that should provide LAN access must be added to the bridge. If it is not, wireless clients will not receive DHCP addresses, reach LAN devices, or access the internet — even if the WiFi connection succeeds.
+Every wireless interface that serves the local network must be a port of the LAN bridge. Otherwise wireless clients can connect to the Wi-Fi network, but they get no address from the DHCP server and cannot reach the local network or the internet.
 
 :::note
-If you kept the **default configuration**, the wireless interfaces are typically already in the bridge, so you can skip this step. It applies mainly to manual setups, where the bridge was created as `bridge1`.
+With the **default configuration**, the wireless interfaces are already ports of the LAN bridge (named `bridge`), and you can skip this step. It is needed after a [manual network setup](../manual-network-setup/), which names the bridge `bridge1`.
 :::
 
 ```ros
-/interface bridge port
+/interface/bridge/port
 add interface=wifi1 bridge=bridge1
 add interface=wifi2 bridge=bridge1
 ```
 
-For legacy wireless, use the `wlanN` interface names instead (for example `wlan1`, `wlan2`).
+For legacy wireless, use the `wlan` interface names instead (for example `wlan1` and `wlan2`).
 
 ## Configuration Complete
 
-At this point the router should:
+The router now:
 
-- Provide Internet access to local devices
-- Assign IP addresses automatically using DHCP
-- Protect the device from unsolicited access from the Internet
-- Provide wireless connectivity (if applicable)
+- Gives local devices access to the internet.
+- Gives local devices their IP addresses with DHCP.
+- With the default firewall, drops new connections from the internet to local devices.
+- Provides Wi-Fi (on wireless models).
 
-You can now continue with more advanced topics such as VPNs, VLANs, routing, monitoring, and network management.
+You can continue with VPNs, VLANs, routing, monitoring and network management.
 
 ## Next: Secure Your Router
 
-Your router is now online. Before putting it into production, harden it against unauthorized access: set a strong password and a unique username, keep the default firewall rules, restrict management services, and disable any features you do not use.
+Before you put the router into production, protect it against unauthorized access: use a strong password and your own username, keep the default firewall rules, limit the management services, and disable the features you do not use.
 
-See **[Securing your router](./securing-your-router.md)** for the complete hardening checklist, including firewall rules for the public interface, MAC-access and Neighbor Discovery restrictions, service-port hardening, and SSH strong crypto.
+[Securing your router](../securing-your-router/) has the full checklist: firewall rules for the internet port, MAC access and neighbor discovery limits, management service ports, and SSH strong cryptography.
 
 ## Troubleshooting
 
-RouterOS has various built-in troubleshooting tools, like ping, traceroute, torch, packet sniffer, bandwidth test, etc.
-
-We already used the ping tool in this article to [verify internet connectivity](#verify-internet-connectivity).
+RouterOS has several troubleshooting tools: ping, traceroute, torch, the packet sniffer, the bandwidth test and others. The ping tool was used earlier on this page to verify the internet connection.
 
 ### Troubleshoot if ping fails
 
-The problem with the ping tool is that it says only that the destination is **unreachable**, but no more detailed information is available. Let's review the basic mistakes.
+Ping only tells you that a destination is **unreachable**, not why. If a computer behind the router cannot reach `www.google.com`, check the most common mistakes in this order:
 
-You cannot reach [www.google.com](https://www.google.com) from your computer which is connected to a MikroTik device:
+![Flowchart for a computer that cannot reach www.google.com: check ping from the router, then from the computer to the router, then from the computer to the internet, the ISP gateway, DNS, source NAT and traceroute](./img/troubleshoot-if-ping-fail.jpg)
 
-![](./img/troubleshoot-if-ping-fail.jpg)
+1. Can the router ping `www.google.com`? If not, check the IP address of the router, its default route and its DNS settings.
+2. Can the computer ping the IP address of the router? If not, check the IP address and default route of the computer, and the Ethernet cable.
+3. Can the computer ping `www.google.com`? If yes, the connection works.
+4. If not, check DNS: the computer needs a working DNS server, or the router must answer DNS requests (`allow-remote-requests=yes` in [`/ip/dns`](../../cli-reference/ip/dns/)). Then check that the router has a source NAT (masquerade) rule.
+5. If DNS and NAT are in order, can the computer ping the gateway of the ISP? If not, go back to step 2.
+6. If it can, run `/tool/traceroute` to the destination. If the trace times out in the network of the ISP, contact your ISP.
 
 :::tip
-If you are not sure how exactly to configure your gateway device, please reach MikroTik's official [consultants](https://mikrotik.com/consultants) for configuration support.
+If you are not sure how to configure your router, MikroTik [consultants](https://mikrotik.com/consultants) can help.
 :::

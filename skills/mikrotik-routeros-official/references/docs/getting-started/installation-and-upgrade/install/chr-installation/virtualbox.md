@@ -1,104 +1,110 @@
 # CHR: VirtualBox Installation
 
-> This page provides a step-by-step guide for installing MikroTik RouterOS Cloud Hosted Router (CHR) in VirtualBox, covering VM creation, configuration, and initial setup with login instructions.
+> Install MikroTik CHR in Oracle VirtualBox step by step: create the virtual machine with the CHR VDI image, set the boot order and the network adapter, start it and log in; supported network adapters and disk controllers.
 
 # CHR: VirtualBox Installation
 
-## CHR VirtualBox Installation Video
+The MikroTik video "CHR: installing on VirtualBox" shows the installation:
 
-**[![](./img/chr_video.png)](https://www.youtube.com/watch?v=oHXkaHkSVVo)**
+[![Thumbnail of the MikroTik video CHR: installing on VirtualBox](./img/chr_video.png)](https://www.youtube.com/watch?v=oHXkaHkSVVo)
 
-1. **Download VirtualBox**  
-   Install the latest version of VirtualBox from the official website.
+## Before you start
 
-2. **Download CHR disk image**  
-   Download and extract the latest Long-Term, Stable, or Testing version of the Cloud Hosted Router (CHR) VDI image from the [MikroTik download page](https://mikrotik.com/download).
+1. Install the latest version of [VirtualBox](https://www.virtualbox.org/).
+2. Download the CHR **VDI** image (the x86 one; the arm64 image is for computers with an ARM CPU)
+   of the release channel you want from the
+   [MikroTik download page](https://mikrotik.com/download/chr), and extract the archive.
 
-![](./img/chr_install_virtualbox_01.png)
+   ![The CHR section of the MikroTik download page with the release channels, the version and the install images, with the VDI image marked](./img/chr_install_virtualbox_01.png)
 
-## Step 1: Create a New Virtual Machine
+## Step 1: Create a new virtual machine
 
-- Launch VirtualBox.
-- Click **New** to create a new virtual machine.
+1. Start VirtualBox and select **New**.
 
-![](./img/chr_install_virtualbox_02.png)
+   ![The VirtualBox Manager window with the New button marked](./img/chr_install_virtualbox_02.png)
 
-### Name and Operating System
+2. Enter the name and the operating system:
+   - **VM Name**: a name for the virtual machine, for example `MikroTik_CHR`
+   - **OS**: Linux
+   - **OS Distribution**: Other Linux
+   - **OS Version**: Other Linux (64-bit)
 
-- **Name**: Enter a VM name (e.g., MikroTik_CHR)
-- **Type**: Linux
-- **Version**: Other Linux (64-bit)
+   ![The New Virtual Machine dialog with the name MikroTik_CHR and the operating system Linux, Other Linux, Other Linux (64-bit) marked](./img/chr_install_virtualbox_03.png)
 
-![](./img/chr_install_virtualbox_03.png)
+## Step 2: Set the memory and the CPUs
 
-## Step 2: Configure Memory Size
+- Give the virtual machine at least **256 MB** of memory; 512 MB is recommended (see the system
+  requirements in [CHR: Installation](../)).
+- Choose the number of CPUs.
 
-- Allocate at least **512 MB RAM** (RouterOS 7 minimum requirement)
-- Assign the desired number of CPUs
+![The Specify virtual hardware part of the dialog with 512 MB base memory and 1 CPU](./img/chr_install_virtualbox_04.png)
 
-![](./img/chr_install_virtualbox_04.png)
+## Step 3: Add the virtual hard disk
 
-## Step 3: Add a Virtual Hard Disk
+1. Select **Use an Existing Virtual Hard Disk File**.
+2. Choose the extracted `.vdi` image.
 
-- Select **Use an Existing Virtual Hard Disk File**
-- Choose the downloaded `.vdi` image
+   ![The Specify virtual hard disk part of the dialog with Use an Existing Virtual Hard Disk File and a CHR .vdi image of 128 MB selected](./img/chr_install_virtualbox_05.png)
 
-![](./img/chr_install_virtualbox_05.png)
+3. Select **Finish** to create the virtual machine.
 
-Click **Finish** to create the VM.
+## Step 4: Configure the virtual machine
 
-## Step 4: Configure Virtual Machine Settings
+Select the virtual machine and then **Settings**.
 
-Select the VM → click **Settings**
-
-![](./img/chr_install_virtualbox_06.png)
+![The VirtualBox Manager with the MikroTik_CHR machine selected and the Settings button marked; the details show the CHR disk on the SATA controller](./img/chr_install_virtualbox_06.png)
 
 ### System
 
-- Disable **Floppy** and **Optical** from boot order
+In the boot order, clear **Floppy** and **Optical**, so that the virtual machine starts from the
+hard disk.
 
-![](./img/chr_install_virtualbox_06_1.png)
+![The System settings with Hard Disk as the only selected boot device](./img/chr_install_virtualbox_06_1.png)
 
 ### Processor
 
-- Set the desired number of CPUs
+Set the number of CPUs if you want to change it.
 
 ### Network
 
-- Adapter 1:
-  - Enable network adapter
-  - Attach to **Bridged Adapter** or **NAT** (depending on your setup)
+For **Adapter 1**:
 
-![](./img/chr_install_virtualbox_07.png)
+- Select **Enable Network Adapter**.
+- In **Attached to**, select **Bridged Adapter** or **NAT**, depending on how the router connects to
+  your network. With **NAT**, computers outside the virtual machine, your own computer included,
+  cannot reach the CHR unless you set up port forwarding in VirtualBox. To connect with WinBox from
+  your network, use **Bridged Adapter**.
+- To use the faster paravirtualized adapter, select **Paravirtualized Network (virtio-net)** as the
+  **Adapter Type**.
 
-## Step 5: Start the Virtual Machine
+![The Network settings with Adapter 1 enabled, attached to a bridged adapter, with the adapter type Intel PRO/1000 MT Desktop](./img/chr_install_virtualbox_07.png)
 
-- Click **Start** to boot the VM
+## Step 5: Start the virtual machine
 
-![](./img/chr_install_virtualbox_08.png)
+Select **Start**.
 
-- Login credentials:
-  - Username: `admin`
-  - Password: *(empty, set immediately after first login)*
+![The VirtualBox Manager with the Start button marked](./img/chr_install_virtualbox_08.png)
 
-![](./img/chr_install_virtualbox_09.png)
+The console of the virtual machine shows the RouterOS login prompt. Log in as `admin` with no
+password. RouterOS asks whether to show the software license, then asks you to set a new password.
 
-## Congratulations
+![The console of the running virtual machine with the MikroTik login prompt](./img/chr_install_virtualbox_09.png)
 
-You have successfully installed MikroTik CHR on VirtualBox.
+Continue with the configuration in the console, WinBox or WebFig (see
+[First Time Configuration](../../../../first-time-configuration/) and
+[Securing your router](../../../../securing-your-router/)).
 
-You can now proceed with initial RouterOS configuration using the console, WinBox, or WebFig.
+## Supported network adapters and disk controllers
 
-## Supported Network and Disk Interfaces
+Network adapters:
 
-### Network Adapters
+- Intel PRO/1000 (E1000)
+- Paravirtualized network adapter (virtio-net)
 
-- E1000
-- RTL8139
-- Virtio (paravirtual)
-
-### Disk Controllers
+Disk controllers:
 
 - IDE
+- SATA
 
-> **Warning:** Avoid using the E1000 network adapter unless no better synthetic or paravirtualized option is available. Virtio provides better performance on VirtualBox.
+The paravirtualized adapter (virtio-net) performs better than the E1000 adapter. Use E1000 only when
+virtio-net is not an option.

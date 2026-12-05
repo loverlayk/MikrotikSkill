@@ -1,10 +1,10 @@
 # Netinstall for Windows
 
-> This page explains how to install or reinstall RouterOS on MikroTik devices using the Netinstall utility on Windows, covering prerequisites, network preparation with a static IP, booting the device in Etherboot mode,...
+> Install or reinstall RouterOS with Netinstall on Windows: prepare the computer with a static IP address, start Netinstall, connect the device in Etherboot mode, choose the packages and options such as keep old...
 
 # Netinstall for Windows
 
-This guide explains how to install RouterOS on your MikroTik device using the Netinstall utility on a Windows computer.
+This guide explains how to install RouterOS on a MikroTik device with [Netinstall](../) on a Windows computer.
 
 ## Prerequisites
 
@@ -13,15 +13,15 @@ Make sure you have set a static IP address on your computer's interface before r
 :::
 
 - Download the **Netinstall** utility (Stable, Testing or Development version) from the [downloads](https://mikrotik.com/download) page.
-- Download the RouterOS **System Package**, and all extra packages you need or which are mandatory to use on the specific device (e.g. wireless, wifi-qcom, container, etc.) from the [downloads](https://mikrotik.com/download) page.
+- Download the RouterOS **System Package** and the extra packages you need or that the device requires (for example `wireless`, `wifi-qcom` or `container`) from the [downloads](https://mikrotik.com/download) page.
 
 :::tip
-Select a RouterOS version marked as **LongTerm** or **Stable**. Choose the appropriate architecture (ARM64, ARM, MIPSBE, TILE, etc.). If you are unsure, download the RouterOS package for all architectures — Netinstall will automatically select the correct one for your device.
+Select a RouterOS version marked as **Long-term** or **Stable**. Choose the architecture of the device (for example ARM64, ARM, MIPSBE or TILE). If you are unsure, download the RouterOS packages for all architectures: Netinstall shows only the packages that match the selected device.
 :::
 
-The tool requires the target device to be booted in BOOTP mode in order to be detected and accessed.
+The tool requires the target device to be booted in BOOTP mode to detect and access it.
 
-### Available Actions and Parameters
+### Available actions and parameters
 
 | Control/Action | Description |
 | :-- | :-- |
@@ -33,7 +33,7 @@ The tool requires the target device to be booted in BOOTP mode in order to be de
 | **Routers/Drives** | Displays devices available for installation. A device appears in this list only after it has been started in Netinstall mode. |
 | **Packages** | Allows selection of the directory containing RouterOS package files and creation of package sets for use in subsequent installations. |
 
-### Netinstall Parameters
+### Netinstall parameters
 
 | Parameter | Description |
 | :-- | :-- |
@@ -43,13 +43,13 @@ The tool requires the target device to be booted in BOOTP mode in order to be de
 | **Keep Old Configuration** | Instructs Netinstall to read and restore the device core configuration (/export; /users) after installation. This option does not retain user files, containers, or similar data. |
 | **Keep Branding** | Instructs Netinstall to retain the device branding package if present on the device. Factory-installed branding packages cannot be discarded and are always preserved. |
 | **Apply Default Config** | If enabled, the device will apply the default configuration script after installation and reboot. See `/system/default-configuration/script/print`. |
-| **Configure Script** | Allows installation of a custom default configuration script on the device during installation. This replaces the RouterOS-supplied default configuration script. See `/system/default-configuration/custom-script/print`. The script is retained during RouterOS updates and used after subsequent configuration resets until the device is reinstalled with a new script or the script is removed. The script can access factory set passwords with read-only variables `$defconfPassword` and `$defconfWifiPassword` starting from RouterOS 7.10beta8. |
-| **Mode Script** | Specifies a one-time custom script that runs on the device's first boot after installation. Use this script to configure **device‑mode**, **protected‑routerboot**, and other settings during device deployment. The mode script executes before any custom or default configuration scripts. Upon completion, the script is automatically removed from the device. If the script modifies the device-mode, the device reboots immediately after execution. **This feature requires RouterOS and Netinstall version 7.22 or newer.** |
+| **Configure Script** | Allows installation of a custom default configuration script on the device during installation. This replaces the RouterOS-supplied default configuration script. See `/system/default-configuration/custom-script/print`. The script is retained during RouterOS updates and used after subsequent configuration resets until the device is reinstalled with a new script or the script is removed. The script can read the factory-set passwords from the read-only variables `$defconfPassword` and `$defconfWifiPassword`. |
+| **Mode Script** | Specifies a one-time custom script that runs on the device's first boot after installation. Use this script to configure **device‑mode**, **protected‑routerboot**, and other settings during device deployment. The mode script executes before any custom or default configuration scripts. Upon completion, the script is automatically removed from the device. If the script modifies the device-mode, the device reboots immediately after execution. |
 | **IP Address / Gateway / Baudrate** | Netinstall auto-creates a Configure script with the specified parameters for initial device configuration using IPv4 connectivity or serial console. This parameter is available only when installing to an empty configuration, meaning no other configuration options are specified. |
 
->Configure and Mode scripts are [regular/import files](../../configuration-management/index.md#import-a-configuration), accept valid MikroTik RouterOS CLI commands.
+Configure and Mode scripts are [import files](../../../configuration-management/#import-a-configuration): text files with RouterOS commands.
 
-## Prepare Your Computer Network
+## Prepare your computer network
 
 1. Disable all network interfaces on your computer (WiFi, Ethernet, LTE, or any other connection) except for the Ethernet interface you will use for installation. Netinstall functions only with one active interface.
     :::warning
@@ -94,7 +94,7 @@ Netinstall can also run on a local network. In such case you could skip setting 
    :::danger
    Netinstall requires administrator rights. Accept the permissions prompt for Netinstall to work properly.
 
-   **Tip:** If you followed this guide precisely, your computer should not have an Internet connection. Windows 10 may display a warning about verifying apps — click **Run** to proceed.
+   If you followed this guide, your computer has no Internet connection, and Windows may show a warning about verifying apps. Click **Run** to proceed.
    :::
 
 3. Allow access for Netinstall in the **Public** network when prompted.
@@ -109,12 +109,12 @@ Netinstall can also run on a local network. In such case you could skip setting 
 
    ![Netinstall with the Network Booting Settings dialog: Boot Server enabled and Client IP address 192.168.88.3](./img/netinstall_win10_09.png)
 
-## Connect the Device
+## Connect the device
 
 1. Connect your device to your computer using an Ethernet cable directly (without any other devices in between).
 2. Plug the Ethernet cable into your device's **Ether1** port or the port marked with **BOOT**.
    :::danger
-   Some computers (especially USB Ethernet adapters) may create extra link flaps, causing Netinstall to fail to detect a device in Etherboot mode. If this occurs, use a switch between your device and computer, or use a RouterOS-powered router in bridge mode. If using a router in bridge mode, disable any DHCP client on the bridge interface and disable the [Detect Internet](../../../diagnostics-monitoring-and-troubleshooting/detect-internet.md) feature.
+   Some computers (especially USB Ethernet adapters) may create extra link flaps, causing Netinstall to fail to detect a device in Etherboot mode. If this occurs, use a switch between your device and computer, or use a RouterOS-powered router in bridge mode. If using a router in bridge mode, disable any DHCP client on the bridge interface and disable the [Detect Internet](../../../../diagnostics-monitoring-and-troubleshooting/detect-internet/) feature.
 
    Netinstall uses BOOTP packets, which use the same port numbers as DHCP packets. If using a switch, ensure the bridge port is not blocked by other network devices. If you have DHCP snooping enabled, enable "trusted" on the bridge port facing the Netinstall PC.
    :::
@@ -138,7 +138,7 @@ Netinstall can also run on a local network. In such case you could skip setting 
    ![Netinstall with Keep branding selected for the device](./img/netinstall_64_05.png)
 
    :::tip
-   When using the **Configure script** option, it is recommended to introduce a [delay](../../configuration-management/index.md#startup-delay) before configuration execution.
+   When using the **Configure script** option, it is recommended to introduce a [delay](../../../configuration-management/#startup-delay) before configuration execution.
    :::
 
 5. Select your desired RouterOS packages and press **Install**.
@@ -154,16 +154,16 @@ Netinstall can also run on a local network. In such case you could skip setting 
    If the installation does not start (progress bar not moving or no status shown), try closing and reopening Netinstall, or put the device into Etherboot mode again. If the issue persists, try using Netinstall on a different computer.
    :::
 
-## Post-Installation
+## After the installation
 
-After using Netinstall, the device resets to defaults (unless you specified not to apply the default configuration or Keep old configuration). For security reasons, some devices are not accessible through the **Ether1** port when using the default configuration. See [Default configuration](../../configuration-management/default-configurations.md) for details.
+After using Netinstall, the device resets to defaults (unless you specified not to apply the default configuration or Keep old configuration). For security reasons, some devices are not accessible through the **Ether1** port when using the default configuration. See [Default configurations](../../../configuration-management/default-configurations/) for details.
 
-## Complete Setup
+## Complete setup
 
 Your device is now ready. Configure your device as needed and reconnect it to your network.
 
-[First Time Configuration](../../first-time-configuration.md)
+[First Time Configuration](../../../first-time-configuration/)
 
 :::tip
-Looking for a different installation method? See the [**Linux**](./netinstall-linux.md) or [**Netinstall Package**](./netinstall-package.md) instructions.
+Looking for a different installation method? See [Netinstall for Linux](../netinstall-linux/) or the [Netinstall package](../netinstall-package/).
 :::

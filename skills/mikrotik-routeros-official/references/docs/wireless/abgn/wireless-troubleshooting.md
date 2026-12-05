@@ -1,129 +1,133 @@
-# Wireless Troubleshooting
+# Wireless troubleshooting
 
-> This page explains how to troubleshoot wireless connectivity issues in MikroTik RouterOS by enabling and analyzing detailed debug logs for client connections, disconnections, and security events like MIC failures or...
+> Troubleshoot the wireless package: enable the wireless debug log, read the access point and station log messages and their reasons, check retransmissions in the registration table, and answers to common questions...
 
-# Wireless Troubleshooting
+# Wireless troubleshooting
 
-## Wireless Debug Logs
+**Package:** `wireless`
 
-Debugging wireless problems using Logs.
+## Wireless debug logs
 
-By default RouterOS wireless log shows that a client connects and disconnects as simple entries:
+By default, the log shows each client that connects and disconnects as one entry:
 
-```ros
-22:32:18 wireless,info 00:80:48:41:AF:2A@wlan1: connected
+```text
+ 2026-12-03 15:51:37 wireless,info 02:00:00:00:30:01@wlan2: connected, signal strength -52
 ```
 
-It is enough for regular users to know that the wireless client with MAC address "00:80:48:41:AF:2A" is connected to wireless interface "wlan1". But actually there are more log entries available than are shown in standard logging. They are called 'debug' logs, which give more detailed information. In the following Debug Log example you will see the same client connecting to the AP in more detail than found in typical logging:
+The client with the MAC address `02:00:00:00:30:01` connected to the interface `wlan2`. The debug log shows each step of the connection and the disconnection. With the debug log, the same connection shows as:
 
-```ros
-22:33:20 wireless,debug wlan1: 00:80:48:41:AF:2A attempts to connect
-22:33:20 wireless,debug wlan1: 00:80:48:41:AF:2A not in local ACL, by default accept
-22:33:20 wireless,info 00:80:48:41:AF:2A@wlan1: connected
+```text
+ 2026-12-03 15:51:37 wireless,debug wlan2: 02:00:00:00:30:01 attempts to associate
+ 2026-12-03 15:51:37 wireless,debug wlan2: 02:00:00:00:30:01 not in local ACL, by default accept
+ 2026-12-03 15:51:37 wireless,info 02:00:00:00:30:01@wlan2: connected, signal strength -52
 ```
 
-Debug Logs will give you more specific information on each step of the Client wireless connection and disconnection. The first line shows that the wireless client tried to connect to the AP. On the second line the AP checked to see if that client was allowed to connect to the AP and showed the resulting action. And only on the third line do you see that the client is connected. This is merely one example of the debug log messages. The description of all debug entries is written below.
+The first line shows that the client tried to associate with the access point. The second line shows the access list check and its result. The third line shows that the client is connected.
 
-To enable the wireless debug logs you should execute such commands:
+To enable the wireless debug log in memory:
 
 ```ros
-[admin@MikroTik] > /system/logging                                            
-[admin@MikroTik] /system/logging> add topics=wireless,debug action=memory
+/system/logging
+add topics=wireless,debug action=memory
 ```
 
-This will help you understand and fix wireless problems with ease and with less interaction with the support team.
-
-### STATION MODE
+Check the log with:
 
 ```ros
+/log/print where topics~"wireless"
+```
+
+### Station mode messages
+
+```text
 <MAC>@<DEV>: lost connection, <REASON>
 ```
 
-Station has lost connection to the AP because of \<REASON\>.
+The station lost the connection to the access point because of \<REASON\>.
 
-```ros
-<MAC>@<DEV>: failed to connect, <REASON>
+```text
+<MAC>@<DEV>: failed to connect, on <CHANNEL>, <REASON>
 ```
 
-The station attempted to connect to the AP, but failed due to \<REASON\>.
+The station tried to connect to the access point on \<CHANNEL\>, but failed because of \<REASON\>.
 
-```ros
-<MAC>@<DEV>: established connection on <FREQ>, SSID <SSID>
+```text
+<MAC>@<DEV> established connection on <FREQ>, SSID <SSID>
 ```
 
-Station attempted and successfully connected to AP with SSID \<SSID\> on frequency \<FREQ\>.
+The station connected to the access point with the SSID \<SSID\> on the frequency \<FREQ\>, given in kHz.
 
-```ros
+```text
 <MAC>@<DEV>: MIC failure!!!
 ```
 
-TKIP message integrity check failure, somebody must be trying to break into or DOS the network. If more than 1 MIC failure is encountered during a 60s period, "TKIP countermeasures" state is entered.
+TKIP message integrity check failure: someone is probably trying to break into the network or to disrupt it. If there is more than one MIC failure in 60 seconds, the station enters the "TKIP countermeasures" state.
 
-```ros
+```text
 <MAC>@<DEV>: enter TKIP countermeasures
 ```
 
-Entered TKIP countermeasures state, this means that Station will disconnect from AP and keep silent for 60s.
+The station entered the TKIP countermeasures state: it disconnects from the access point and stays silent for 60 seconds.
 
-### AP MODE
+### Access point mode messages
 
-```ros
+```text
 <DEV>: radar detected on <FREQ>
 ```
 
-Radar detected on frequency \<FREQ\>, AP will look for another channel.
+Radar was detected on the frequency \<FREQ\>. The access point looks for another channel.
 
-```ros
+```text
 <DEV>: data from unknown device <MAC>, sent deauth [(XXX events suppressed, YYY deauths suppressed)]
 ```
 
-Data frame from unknown device (read - not registered to this AP) with mac address \<MAC\> was received, AP sent a deauthentication frame to it (as per 802.11). XXX is the number of events that are not logged so that the log does not become too large (logs are limited to 1 entry per 5s after the first 5 entries), YYY is the number of deauthentication frames that should have been sent, but were not sent, so that resources are not wasted sending too many deauthentication frames (only 10 deauth frames per second are allowed).
+A data frame came from a device that is not registered to this access point, with the MAC address \<MAC\>. The access point sent a deauthentication frame to it, as 802.11 requires. XXX is the number of events that were not logged, so that the log does not grow too large (after the first 5 entries, one entry per 5 seconds is logged). YYY is the number of deauthentication frames that were not sent, so that resources are not spent on too many of them (10 deauthentication frames per second are allowed).
 
-The likely cause of such a message is that the Station previously connected to the AP, which does not yet know it has been dropped from the AP registration table, is sending data to the AP. The deauthentication message tells the Station that it is no longer connected.
+The usual cause of this message is a station that was connected to the access point and does not know yet that it was removed from the registration table. The deauthentication frame tells the station that it is no longer connected.
 
-```ros
+```text
 <DEV>: denying assoc to <MAC>, failed to setup compression
 ```
 
-Failed to initialize compression on AP, most likely because there are too many clients attempting to connect and use compression.
+The access point could not set up compression, most likely because too many clients try to connect with compression.
 
-```ros
+```text
 <DEV>: <MAC> is new WDS master
 ```
 
-WDS slave has established a connection to the WDS master, this means that WDS slave starts accepting clients and acting as an AP.
+The WDS slave has connected to the WDS master. The WDS slave starts to accept clients and works as an access point.
 
-```ros
+```text
 <DEV>: <MAC> was WDS master
 ```
 
-This message appears after connection with \<MAC\> is lost, which means that WDS slave will disconnect all clients and start scanning to find a new WDS master.
+The connection with the WDS master \<MAC\> was lost. The WDS slave disconnects all clients and scans for a new WDS master.
 
-```ros
-<MAC>@<DEV>: connected [, is AP][, wants WDS]
+```text
+<MAC>@<DEV>: connected[, is AP][, wants WDS], signal strength <SIGNAL>
 ```
 
-Station with address \<MAC\> connected. If "is AP" present - remote device is AP, if "wants WDS" is present, remote device wants to establish WDS link.
+The station with the address \<MAC\> connected, with the signal strength \<SIGNAL\>. "is AP" means that the remote device is an access point. "wants WDS" means that the remote device wants to establish a WDS link.
 
-```ros
-<MAC>@<DEV>: disconnected, <REASON>
+```text
+<MAC>@<DEV>: disconnected, <REASON>, signal strength <SIGNAL>
 ```
 
-Connection with Station with address \<MAC\> was terminated due to \<REASON\>.
+The connection with the station \<MAC\> ended because of \<REASON\>.
 
-```ros
+```text
 <DEV>: TKIP countermeasures over, resuming
 ```
 
-TKIP countermeasures (60s silence period) are over, the AP resumes acting as an AP.
+The TKIP countermeasures (60 seconds of silence) are over, and the access point works again.
 
-```ros
+```text
 <DEV>: starting TKIP countermeasures
 ```
 
-Entering TKIP countermeasures state (60s silence period), all clients will be lost.
+The access point enters the TKIP countermeasures state (60 seconds of silence). All clients are disconnected.
 
-### \<REASON\>
+### Reasons
 
 **"joining failed"** - can only happen on Prism cards in station mode, failed to connect to an AP due to some reason.
 
@@ -137,11 +141,13 @@ Entering TKIP countermeasures state (60s silence period), all clients will be lo
 
 **"inactivity"** - remote device was inactive for too long.
 
-**"device disabled"** - the local interface got disabled.
+**"disabling"** - the local interface was disabled.
+
+**"access-list changed"** - the access list changed. The client connects again, and the new rules apply to it.
 
 **"got deauth, \<802.11 reason\>"** - received a deauthentication frame from the remote device, the 802.11 reason code is reported in \<802.11 reason\>.
 
-**"got disassoc, \<802.11 reason\>"** - received a disassociation frame from the remote device, 802.11 reason code is reported in \<802.11 reason\>.
+**"received disassoc: \<802.11 reason\>"** - received a disassociation frame from the remote device. The 802.11 reason code is reported in \<802.11 reason\>, for example `received disassoc: sending station leaving (8)`.
 
 **"auth frame from AP"** - authentication frame from a remote device that is known to be an AP, most likely mode changes on the remote device from AP to Station.
 
@@ -165,19 +171,19 @@ Entering TKIP countermeasures state (60s silence period), all clients will be lo
 
 **"assoc timeout"** - happens on a Station, the Station does not receive a response to association frames, either a bad link or the AP is ignoring this Station for some reason.
 
-**"reassociating"** - happens on AP, connection is assumed to be lost, because Station that is considered already associated attempts to associate again. All connection related information must be deleted, because during the association process connection parameters are negotiated (therefore "disconnected"). The reason why Station reassociates must be looked for on Station (most likely cause is that Station for some reason dropped connection without telling AP - e.g. data loss, configuration changes).
+**"reassociating"** - happens on AP, connection is assumed to be lost, because Station that is considered already associated attempts to associate again. All connection related information must be deleted, because during the association process connection parameters are negotiated (therefore "disconnected"). The reason why Station reassociates must be looked for on Station (most likely the Station dropped the connection without telling the AP, for example because of data loss or configuration changes).
 
 **"compression setup failure"** - connection impossible, because there are not enough resources to do compression (too many stations that want to use compression already connected).
 
 **"control frame timeout"** - AP was unable to transmit to the client (similar to the error message that you see in the 802.11 protocol - extensive data loss).
 
-### \<802.11 reason\> and \<802.11 status\>
+### 802.11 reason and status codes
 
 These are numeric reason/status codes encoded into 802.11 management messages. Log messages include a numeric code and a textual description from the appropriate standard in the 802.11 standards group. Although these are intended to be as descriptive as possible, it must be taken into account that the actual reason/status code that appears in management frames depends solely on the equipment or software manufacturer - where one device sends an 802.11 management frame including a proper reason/status code for the situation that caused the frame, another may send a frame with an "unspecified" reason/status code. Therefore the reason/status code should only be considered informational.
 
 As 802.11 standards evolve, RouterOS may miss textual descriptions for reason/status codes that some devices use. In such a case the numeric value should be used to look up meaning in 802.11 standards.
 
-In order to properly interpret reason/status codes, a good understanding of 802.11 group standards is necessary. Most of the textual descriptions are self-explaining. Explanation for some of the most commonly seen reason/status codes follows:
+To interpret reason/status codes, a good understanding of 802.11 group standards is necessary. Most of the textual descriptions are self-explaining. Explanation for some of the most commonly seen reason/status codes follows:
 
 - **class 2 frame received (6)** - the device received a "class 2" frame (association/reassociation management frame) before completing 802.11 authentication process;
 
@@ -189,15 +195,15 @@ In order to properly interpret reason/status codes, a good understanding of 802.
 
 **Why I can't connect to MikroTik 802.11n AP with Apple Mac devices?**
 
-This problem is only seen on Mac devices based on Broadcom wireless chipsets. In order to connect with such a wireless device to a MikroTik 802.11n AP, make sure that you don't use 'short' preamble-mode. Use 'long' or 'both' preamble-mode, and Mac wireless devices will be able to connect.
+This problem is only seen on Mac devices based on Broadcom wireless chipsets. To connect such a wireless device to a MikroTik 802.11n AP, make sure that you don't use 'short' preamble-mode. Use 'long' or 'both' preamble-mode, and Mac wireless devices will be able to connect.
 
 **By changing some wireless settings the wireless link works unstable.**
 
-Sometimes when you change some wireless settings for tuning the links you get so far that the link isn't establishing any more or works unstably and you don't remember what settings you had in the beginning. In this case, you can use the *reset-configuration* command in the wireless menu - it will reset all the wireless settings for the specific wireless interface and you will be able to configure the interface from the start. Note that executing this command also disables the interface, so please be careful not to execute this command if you are configuring the router remotely using that wireless link that you want to reset the configuration for.
+Sometimes when you change some wireless settings for tuning the links you get so far that the link isn't establishing any more or works unstably and you don't remember what settings you had in the beginning. In this case, use the `reset-configuration` command of the `/interface/wireless` menu. It resets all wireless settings of the interface, so that you can configure it from the start. The command also disables the interface, so do not run it on the wireless link you use to reach the router.
 
 **What are wireless retransmits and where to check them?**
 
-Wireless retransmission occurs when an interface sends out a frame and doesn't receive back an acknowledgment (ACK), causing it to try sending the frame again until an acknowledgment is received or the maximum allowed retransmission count for a packet is reached. Wireless retransmits increase the latency and lower the throughput of a wireless link. The number of retransmissions taking place can be determined by subtracting the value of the **frames** parameter from the value of the **hw-frames** parameter for a given entry in the registration table. Some number of retransmissions is to be expected, but if the value of **hw-frames** exceeds the value of **frames** multiple times, there is an issue with the wireless link that requires troubleshooting.
+Wireless retransmission occurs when an interface sends out a frame and doesn't receive back an acknowledgment (ACK), causing it to try sending the frame again until an acknowledgment is received or the maximum allowed retransmission count for a packet is reached. Wireless retransmits increase the latency and lower the throughput of a wireless link. The number of retransmissions is the value of **hw-frames** minus the value of **frames** of an entry in the registration table (`/interface/wireless/registration-table/print stats`). Some number of retransmissions is to be expected, but if the value of **hw-frames** exceeds the value of **frames** multiple times, there is an issue with the wireless link that requires troubleshooting.
 
 **Can I compare frames with hw-frames also on Nstreme links?**
 
@@ -221,7 +227,7 @@ In general, tx-power controlling properties should be left at the default settin
 - **card-rates** means that for different data rates the tx-power is calculated according to the card's transmit power algorithm from the card's eeprom and as an argument it takes the *tx-power* value specified by the user.
 - **all-rates-fixed** means that the card will use one tx-power value for all data rates which is specified by the user in the *tx-power* field.
 
-Note that it is not recommended to use 'all-rates-fixed' mode as the wireless card tx-power for the higher data rates is lower and forcing the use of the fixed tx-power rates also for the higher data rates might result in the same problems as in the previous question about tx-power setting. In the case of MikroTik Radio devices, the power will not be higher than the power written in the EEPROM. For most cases if you want to change the tx-power settings it is recommended to use the *tx-power-mode=card-rates* and it is recommended to lower and not to raise tx-power. In the case of AR9300 and newer Atheros wireless chipsets "tx-power-mode=all-rates-fixed" is the only option as "card-rates" option isn't working on those chipsets.
+Do not use 'all-rates-fixed' mode as the wireless card tx-power for the higher data rates is lower and forcing the use of the fixed tx-power rates also for the higher data rates might result in the same problems as in the previous question about tx-power setting. In the case of MikroTik Radio devices, the power will not be higher than the power written in the EEPROM. For most cases if you want to change the tx-power settings it is recommended to use the *tx-power-mode=card-rates* and it is recommended to lower and not to raise tx-power. In the case of AR9300 and newer Atheros wireless chipsets "tx-power-mode=all-rates-fixed" is the only option as "card-rates" option isn't working on those chipsets.
 
 **What is CCQ and how are the values determined?**
 
@@ -249,9 +255,9 @@ ARQ method is supported in nstreme protocols. The regular 802.11 standard does n
 
 **Configuring RouterOS device for 160MHz use.**
 
-If the RouterOS device supports 4x4 transmission, in addition to setting 160MHz channel width, make sure to set "rate-set=default" on the wireless interface so all streams are available
+If the RouterOS device supports 4x4 transmission, set `rate-set=default` on the wireless interface in addition to the 160 MHz channel width, so that all streams are available.
 
-If the client does not support Extended NSS and can only perform 2x2 transmission, set "vht-supported-mcs=mcs0-9,mcs0-9,none".
+If the client does not support Extended NSS and can only perform 2x2 transmission, set `vht-supported-mcs=mcs0-9,mcs0-9,none`.
 
 ### Setups
 
@@ -267,23 +273,23 @@ You could also get a better signal on "11b only" radios, which see most of 802.1
 
 You should understand that for 802.11 devices there is a really limited amount of information (or "feedback" from the environment) that devices can use to tune their behavior:
 
-- Signal strength, which could be used to figure out the best transmit rate knowing receiver sensitivity. Still this is not reliable taking into account that sensitivity for different receivers varies (e.g. changes over time), path conditions are not symmetric (and device can only measure signal strength it receives), etc.
+- Signal strength, which could be used to figure out the best transmit rate knowing receiver sensitivity. Still this is not reliable taking into account that sensitivity for different receivers varies (for example, changes over time), path conditions are not symmetric (and device can only measure signal strength it receives), and so on.
 - By receiving/not receiving acknowledgment for the frame sent.
 
 Taking into account that using signal strength is not reliable, 802.11 devices are essentially left with only one "feedback" to tune their operation - success/failure of transmission. When transmission fails (ACK not received in time), there is no way the sender can figure out why it failed - either because of noise, multipath, direct interference (and whether that disturbed the actual data frame or the ACK itself) - the frame just did not make it and in general it does not matter "why". All that matters is the packet error rate.
 
 Therefore RouterOS implements an algorithm to try to use the medium most efficiently in any environment by using only this limited information, giving users the ability to control how the algorithm works and describing the algorithm. And there are only a few usage guidelines, not a set of values you should use in a particular situation.
 
-In general - the larger *hw-retries*, the better "feedback" device gets about medium ability to deliver frame at particular rate (e.g. if sending frame with rate 54mbps fails 16 times, it is telling you more than if it fails with 2 retries) and the better it can figure out optimal transmit rate, at the expense of latency it can introduce in network - because during all those failing retries, other devices in this channel cannot send. So **bigger** *hw-retries* can be suggested for ptp backbone links - where it is known that link must be always on. **Less** *hw-retries* make rate selection adapt faster at the expense of some accuracy (going below 2 is not reasonable in most cases), this can be suggested for ptmp links, where it is normal for links to connect/disconnect and keeping latency down is important.
+In general - the larger *hw-retries*, the better "feedback" device gets about medium ability to deliver frame at particular rate (for example, if sending frame with rate 54mbps fails 16 times, it is telling you more than if it fails with 2 retries) and the better it can figure out optimal transmit rate, at the expense of latency it can introduce in network - because during all those failing retries, other devices in this channel cannot send. So **bigger** *hw-retries* can be suggested for ptp backbone links - where it is known that link must be always on. **Less** *hw-retries* make rate selection adapt faster at the expense of some accuracy (going below 2 is not reasonable in most cases), this can be suggested for ptmp links, where it is normal for links to connect/disconnect and keeping latency down is important.
 
-*on-fail-retry-time* and *disconnect-timeout* control how hard the device will try to consider the remote party "connected". Larger *disconnect-timeout* will make the device not "disconnect" the other party, even if there are lots of loss at the smallest possible transmission rate. This again is most useful for "weak" links that are known that they "must" be established (e.g. backbone links). In ptmp networks large *disconnect-timeout* will again increase latency in the network during the time e.g. the AP will attempt to send data to some client that has just been disabled (AP will try to do this for the whole *disconnect-timeout*).
+*on-fail-retry-time* and *disconnect-timeout* control how hard the device will try to consider the remote party "connected". Larger *disconnect-timeout* will make the device not "disconnect" the other party, even if there are lots of loss at the smallest possible transmission rate. This again is most useful for "weak" links that are known that they "must" be established (for example, backbone links). In ptmp networks large *disconnect-timeout* will again increase latency in the network during the time for example the AP will attempt to send data to some client that has just been disabled (AP will try to do this for the whole *disconnect-timeout*).
 
 *frame-lifetime* allows tuning for how long the AP is attempting to use a frame for transmitting before considering that it is not worth delivering it (for example, if sending a frame fails at the lowest possible rate, the *on-fail-retry-time* timer is enabled. If during this time *frame-lifetime* expires, the particular frame is dropped and the next transmission attempt will happen with the next frame. Disabled *frame-lifetime* means that wireless will ensure in-order delivery of "all" data frames, no matter how long it takes, "or" will drop the connection if everything fails). This allows optimizing for different types of traffic, e.g., for real-time traffic - if the primary use of the wireless network is, e.g., voip, then it can be reasonable to limit *frame-lifetime*, because voip tolerates small loss better than high latency.
 
 **Is it possible to use the wireless repeater only with one radio interface?**
 
-This setup is possible by using WDS on the wireless interface which is running in ap-bridge mode. And in newer RouterOS versions it is possible to configure wireless repeater mode.
+Yes. The `setup-repeater` command connects the interface to the access point as a station and adds a virtual AP with the same SSID on the same radio; see [Repeater](../wireless-interface/#repeater). WDS on an interface in `ap-bridge` mode is another way.
 
 **Nv2 wireless link disconnects very often.**
 
-When the Nv2 wireless link experiences disconnections and in the log section most of the messages are 'control frame timeout', you can try to lower the transmit output power of the wireless cards if the signal of the link is strong. We suggest using tx-power-mode=card-rates for lowering the tx-power of the wireless card. If the problem continues, try to use a different wireless frequency that might have less interference. If that also didn't help, please contact [support@mikrotik.com](mailto:support@mikrotik.com) with a support output file from the affected AP and the Station which are made after those disconnections.
+When the Nv2 wireless link disconnects often and most log messages are 'control frame timeout', lower the transmit power of the wireless cards if the signal of the link is strong. Use `tx-power-mode=card-rates` to lower the transmit power. If the problem continues, try another frequency with less interference. If that does not help, contact [support@mikrotik.com](mailto:support@mikrotik.com) with a supout.rif file from the affected AP and the Station which are made after those disconnections.

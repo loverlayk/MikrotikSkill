@@ -1,131 +1,157 @@
 # Software Specifications
 
-> This page outlines RouterOS software specifications covering hardware compatibility, installation methods, configuration tools, backup/restore capabilities, firewall features, routing protocols, and MPLS support for...
+> RouterOS software specifications: supported hardware and requirements, installation and configuration methods, backup, and the main features for firewall, routing, MPLS, VPN, wireless, DHCP, HotSpot, QoS, proxy and...
 
 # Software Specifications
 
+This page lists what RouterOS supports: the hardware it runs on, how to install and configure it, and
+its main features by area. Some features depend on the CPU architecture of the router or need an
+extra package; see [Feature support based on architecture](feature-support-based-on-architecture/).
+
 ## Hardware Support
 
-**MikroTik made devices:** RouterOS is compatible with MikroTik hardware it comes preinstalled on. Even older, discontinued MikroTik devices can run the latest RouterOS, but performance may vary. There are a few exceptions to this for the very oldest product lines. RouterOS v7 is not compatible with all MIPS-LE family of devices (such as RB100 series, some RB700 series devices; check the architecture of the device in question). There is no set limit on software compatibility or upgrades. Even devices that are no longer manufactured for 20 years may still receive software updates, as long as they have enough RAM and are not based on a MIPS-LE CPU.
+**MikroTik devices:** RouterOS runs on the MikroTik hardware it comes preinstalled on. Even older,
+discontinued MikroTik devices can run the latest RouterOS, but performance can vary. There are a few
+exceptions for the oldest product lines: RouterOS has no packages for the MIPS-LE (`mipsle`)
+architecture, such as the RB100 series and some RB700 series devices; check the architecture of the
+device in question. There is no set limit on software compatibility or upgrades: devices that have
+not been manufactured for 20 years can still receive software updates, as long as they have enough
+RAM and are not based on a MIPS-LE CPU.
 
-**3rd party devices:** RouterOS can also run on 3rd party devices if they meet the following requirements:
+**Third-party devices:** RouterOS can also run on third-party devices that meet these requirements:
 
-- x86 or AMPERE powered ARM CPU.
-- Minimum 64 MB of RAM.
-- IDE, SATA, USB, and flash storage medium with a minimum of 64 MB of space.
+- x86 or Ampere-powered ARM CPU.
+- At least 64 MB of RAM.
+- IDE, SATA, USB or flash storage with at least 64 MB of space.
 - Network cards supported by the Linux kernel.
 
+For the requirements of an x86 installation, see [x86 licensing](../routeros-licensing/x86/).
+
 :::info
-NVMe storage is supported only for CHR, x86, Tile, and MMIPS architectures. Check each product brochure or block diagram for specific information.
+NVMe storage is supported only on the CHR, x86, TILE and MMIPS architectures. Check the brochure or
+block diagram of each product for details.
 :::
 
 :::info
-RouterOS 7 with default configuration requires at least 32 MB of RAM, but for more advanced configuration, we suggest at least 64 MB.
+RouterOS 7 with the default configuration needs at least 32 MB of RAM. For more advanced
+configurations, at least 64 MB is recommended.
 :::
 
 ## Installation
 
-- [Netinstall](../installation-and-upgrade/netinstall/): Full network-based installation from PXE- or EtherBoot-enabled network card.
-- [CHR](../installation-and-upgrade/install/chr-installation/): RouterOS version intended for running as a virtual machine.
-- CD-based installation.
+- [Netinstall](../installation-and-upgrade/netinstall/): full network-based installation from a PXE-
+  or EtherBoot-enabled network card.
+- [CHR](../installation-and-upgrade/install/chr-installation/): RouterOS for virtual machines and cloud
+  instances.
+- [x86 installation](../installation-and-upgrade/install/x86-installation/): installation from an
+  image written to a CD or USB drive.
 
 ## Configuration
 
-- MAC-based access for initial configuration.
-- [WinBox](../../management-tools/winbox/) – standalone Windows GUI configuration tool.
-- [WebFig](../../management-tools/webfig/) - advanced web-based configuration interface.
-- MikroTik - [Android and iOS-based configuration tool](../../management-tools/mikrotik-mobile-app/).
-- Powerful command-line configuration interface with integrated scripting capabilities, accessible by using local terminal, serial console, telnet and ssh.
-- API - the way to create your own configuration and monitoring applications.
+- MAC-based access for the initial configuration.
+- [WinBox](../../management-tools/winbox/): GUI configuration tool for Windows, macOS and Linux.
+- [WebFig](../../management-tools/webfig/): web-based configuration interface.
+- [MikroTik mobile app](../../management-tools/mikrotik-mobile-app/): configuration tool for Android
+  and iOS.
+- Command-line interface with integrated scripting, available through a local terminal, the serial
+  console, Telnet and SSH.
+- API: build your own configuration and monitoring applications.
 
 ## Backup/Restore
 
-- Binary configuration [backup](../configuration-management/backup/) saving and loading.
-- [Configuration export and import](../configuration-management/#export-the-configuration) in human-readable text format.
+- Binary configuration [backup](../configuration-management/backup/): save and load.
+- [Configuration export and import](../configuration-management/#export-the-configuration) in
+  human-readable text format.
 
 ## Firewall
 
 - Stateful filtering.
 - Source and destination NAT.
-- NAT helpers (h323, pptp, quake3, sip, ftp, irc, tftp).
+- NAT helpers (FTP, TFTP, IRC, H.323, SIP, PPTP, RTSP).
 - Internal connection, routing and packet marks.
 - Filtering by IP address and address range, port and port range, IP protocol, DSCP and many more.
 - Address lists.
 - Custom Layer7 matcher.
 - IPv6 support.
-- PCC - per connection classifier, used in load balancing configurations.
+- PCC (per connection classifier), used in load balancing configurations.
 - RAW filtering to bypass connection tracking.
 
 ## Routing
 
 - Static routing.
 - Virtual Routing and Forwarding (VRF).
-- Policy based routing.
+- Policy-based routing.
 - Interface routing.
 - ECMP routing.
-- IPv4 dynamic routing protocols: RIP v1/v2, OSPFv2, BGP v4.
+- IPv4 dynamic routing protocols: RIP, OSPFv2, BGP-4, IS-IS.
 - IPv6 dynamic routing protocols: RIPng, OSPFv3, BGP.
 - Bidirectional Forwarding Detection (BFD).
 
 ## MPLS
 
-- Static Label bindings for IPv4.
-- Label Distribution protocol for IPv4.
+- Static label bindings for IPv4.
+- Label Distribution Protocol (LDP) for IPv4.
 - RSVP Traffic Engineering tunnels.
-- VPLS MP-BGP based autodiscovery and signaling.
+- VPLS with MP-BGP based autodiscovery and signaling.
 - MP-BGP based MPLS IP VPN.
 
 ## VPN
 
-- [IPSec](../../virtual-private-networks/ipsec/index.md) – tunnel and transport mode, certificate or PSK, AH and ESP security protocols.
+- [IPsec](../../virtual-private-networks/ipsec/): tunnel and transport mode, certificate or PSK, AH and
+  ESP security protocols.
 - IKEv2 support.
-- AES-NI hardware acceleration support for IPSec.
-- Point-to-point tunneling ([OpenVPN](../../virtual-private-networks/openvpn.md), [PPTP](../../virtual-private-networks/pptp.md), [PPPoE](../../virtual-private-networks/pppoe/index.md), [L2TP](../../virtual-private-networks/l2tp/index.md), [SSTP](../../virtual-private-networks/sstp.md)).
-- Advanced PPP features (MLPPP, BCP).
-- BCP is supported on sstp, ppp, pptp, l2tp and pppoe.
-- Simple tunnels ([IPIP](../../virtual-private-networks/ipip.md), [EoIP](../../virtual-private-networks/eoip.md)) IPv4 and IPv6 support.
-- [6to4](../../virtual-private-networks/6to4.md) tunnel support (IPv6 over IPv4 network).
-- VLAN – IEEE802.1q Virtual LAN support, Q-in-Q support.
+- AES-NI hardware acceleration for IPsec.
+- Point-to-point tunnels: [OpenVPN](../../virtual-private-networks/openvpn/),
+  [PPTP](../../virtual-private-networks/pptp/), [PPPoE](../../virtual-private-networks/pppoe/),
+  [L2TP](../../virtual-private-networks/l2tp/), [SSTP](../../virtual-private-networks/sstp/).
+- Advanced PPP features (MLPPP, BCP). BCP is supported on SSTP, PPP, PPTP, L2TP and PPPoE.
+- Simple tunnels ([IPIP](../../virtual-private-networks/ipip/),
+  [EoIP](../../virtual-private-networks/eoip/)) with IPv4 and IPv6 support.
+- [6to4](../../virtual-private-networks/6to4/) tunnels (IPv6 over an IPv4 network).
+- VLAN: IEEE 802.1Q virtual LAN and Q-in-Q support.
 - MPLS-based VPNs.
-- [WireGuard](../../virtual-private-networks/wireguard.md).
-- [ZeroTier](../../virtual-private-networks/zerotier.md).
+- [WireGuard](../../virtual-private-networks/wireguard/).
+- [ZeroTier](../../virtual-private-networks/zerotier/) (ARM and ARM64 devices).
 
 ## Wireless
 
-- IEEE802.11a/b/g wireless client and access point.
-- Full IEEE802.11n support.
+The supported Wi-Fi standards and drivers depend on the device; see [Wireless](../../wireless/).
+
+- IEEE 802.11a/b/g wireless client and access point.
+- IEEE 802.11n support.
+- IEEE 802.11ac, 802.11ax and 802.11be devices with the WiFi driver packages.
 - Nstreme and Nstreme2 proprietary protocols.
 - NV2 protocol.
 - Wireless Distribution System (WDS).
 - Virtual AP.
-- WEP, WPA, WPA2.
+- WEP, WPA, WPA2 and WPA3.
 - Access control list.
 - Wireless client roaming.
 - WMM.
-- HWMP+ Wireless MESH protocol.
+- HWMP+ wireless mesh protocol.
 - MME wireless routing protocol.
 
 ## DHCP
 
-- Per interface DHCP server.
+- DHCP server per interface.
 - DHCP client and relay.
 - Static and dynamic DHCP leases.
 - RADIUS support.
 - Custom DHCP options.
 - DHCPv6 Prefix Delegation (DHCPv6-PD).
-- DHCPv6 Client.
+- DHCPv6 client.
 
 ## Hotspot
 
-- Plug-n-Play access to the Network.
-- Authentication of local Network Clients.
-- User Accounting.
-- RADIUS support for Authentication and Accounting.
+- Plug-and-play access to the network.
+- Authentication of local network clients.
+- User accounting.
+- RADIUS support for authentication and accounting.
 
 ## QoS
 
 - Hierarchical Token Bucket (HTB) QoS system with CIR, MIR, burst and priority support.
-- Simple and fast solution for basic QoS implementation - Simple queues.
+- Simple queues for basic QoS.
 - Dynamic client rate equalization (PCQ).
 
 ## Proxy
@@ -134,72 +160,73 @@ RouterOS 7 with default configuration requires at least 32 MB of RAM, but for mo
 - Transparent HTTP proxy.
 - SOCKS protocol support.
 - DNS static entries.
-- Support for caching on a separate drive.
+- Caching on a separate drive.
 - Parent proxy support.
 - Access control list.
 - Caching list.
 
 ## Tools
 
-- Ping, traceroute
-- Bandwidth test, ping flood
-- Packet sniffer, torch
-- Telnet, ssh
-- Email and SMS sending tools
-- Automated script execution tools
-- CALEA
-- File Fetch tool
-- Advanced traffic generator
-- WoL (Wake on LAN) sending
+- Ping, traceroute.
+- Bandwidth test, ping flood.
+- Packet sniffer, torch.
+- Telnet, SSH.
+- E-mail and SMS sending tools.
+- Automated script execution tools.
+- CALEA (extra package).
+- File fetch tool.
+- Advanced traffic generator.
+- Wake on LAN (WoL) sending.
 
 ## Other features
 
-- Samba support.
-- OpenFlow support.
-- Bridging – spanning tree protocol (STP, RSTP), bridge firewall and MAC natting.
+- SMB file sharing.
+- OpenFlow support (extra package).
+- Bridging: spanning tree protocols (STP, RSTP), bridge firewall and MAC NAT.
 - Dynamic DNS update tool.
-- NTP client/server and synchronization with GPS system.
+- NTP client and server, and synchronization with GPS.
 - VRRP v2 and v3 support.
 - SNMP.
-- M3P - MikroTik Packet Packer Protocol for wireless links and Ethernet.
-- MNDP - MikroTik Neighbor Discovery Protocol, supports CDP (Cisco Discovery Protocol).
+- M3P: MikroTik Packet Packer Protocol for wireless links and Ethernet.
+- Neighbor discovery with MNDP (MikroTik Neighbor Discovery Protocol), CDP (Cisco Discovery Protocol)
+  and LLDP.
 - RADIUS authentication and accounting.
 - TFTP server.
-- Synchronous interface support (Farsync cards only) (Removed in v5.x).
-- Asynchronous – serial PPP dial-in/dial-out, dial on demand.
-- ISDN – dial-in/dial-out, 128K bundle support, Cisco HDLC, x75i, x75ui, x75bui line protocols, dial on demand.
+- Asynchronous serial PPP dial-in and dial-out, dial on demand.
 
 ## Kernel version
 
-- RouterOS version 6.x uses 3.3.5
-- RouterOS version 7.x uses 5.6.3
+RouterOS v7 uses Linux kernel 5.6.3.
 
 ## Supported Encryptions
 
 RouterOS 7 is used for the management of network (telecommunication) devices.
 
-- RouterOS 7 includes encryption features (components), intended for data (information) security, passed through telecommunication channels and device control channels.
-- All encryption features (components) are an integral part of RouterOS 7 and can not be changed by the end-users.
-- RouterOS 7 is intended for installation by end-users without significant support from the vendor.
-- RouterOS 7 uses the following security protocols.
+- RouterOS 7 includes encryption features (components) for the security of data passed through
+  telecommunication channels and device control channels.
+- All encryption features (components) are an integral part of RouterOS 7 and cannot be changed by the
+  end user.
+- RouterOS 7 is intended for installation by end users without significant support from the vendor.
+- RouterOS 7 uses the following security protocols:
 
 | Supported security protocol | Encryption algorithm | Maximum key length |
 | :-- | :-- | :-- |
-|  IPSec | DES | 56 bit |
+| IPsec | DES | 56 bit |
 |  | 3DES | 168 bit |
-|  | AES | 128, 192, 256 bit |
+|  | AES (CBC, CTR, GCM) | 128, 192, 256 bit |
+|  | ChaCha20-Poly1305 | 256 bit |
 |  | Blowfish | 448 bit |
 |  | Twofish | 256 bit |
 |  | Camellia | 128, 192, 256 bit |
 | PPTP (with MPPE) | RC4 | 128 bit |
 | L2TP (with MPPE) | RC4 | 128 bit |
 | SNMP | DES | 56 bit |
-|  | AES | 128 bit |
-| SSH | Blowfish | 128 bit |
-|  | 3DES | 168 bit |
-|  | AES | 128, 192, 256 bit |
+|  | AES | 128, 256 bit |
+| SSH | 3DES | 168 bit |
+|  | AES (CBC, CTR, GCM) | 128, 192, 256 bit |
 | SSTP | AES | 256 bit |
-|  | RC4 | 128 bit |
+| OpenVPN | Blowfish | 128 bit |
+|  | AES (CBC, GCM) | 128, 192, 256 bit |
 | Used in WinBox connection (nameless) | AES | 128 bit |
 | WEP | RC4 | 104 bit |
 | WPA-TKIP | RC4 | 128 bit |

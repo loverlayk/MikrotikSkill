@@ -1,190 +1,143 @@
 # Configuring standalone access point
 
-> This guide provides instructions for configuring standalone access points (APs) using MikroTik RouterOS's wifi-qcom package, detailing setup steps for 2.4/5 GHz networks, antenna selection, and bridge configurations...
+> Turn a MikroTik Wi-Fi router with its default configuration into a standalone access point behind your main router: the same network name and passphrase on both bands, an extra SSID for smart home devices, addresses...
 
 # Configuring standalone access point
 
-**Package:** `wifi-qcom`
+**Packages:** `wifi-qcom`, `wifi-qcom-be`
 
-:::info
-This guide is meant for 802.11 AX devices running `wifi-qcom` package/drivers.
+A Wi-Fi router, the device most homes have, connects the home network to the internet. It has a WAN port for the internet connection, LAN ports and Wi-Fi for the home devices, a firewall, and a [DHCP server](../../../network-management/dhcp/server/) that gives the home devices their IP addresses.
+
+An access point (AP) only adds Wi-Fi to an existing network. It is connected with an Ethernet cable to a LAN port of the main router, its Ethernet ports and Wi-Fi interfaces are bridged, and it runs no DHCP server: its Wi-Fi clients get their addresses from the main router, as if they were plugged into the router's switch. In other words, a Wi-Fi router is an access point with more functions.
+
+One access point does not always cover a whole home. 5 GHz gives more throughput and less range, 2.4 GHz more range and less throughput. An indoor access point has omnidirectional antennas that send the signal around it in a "donut" shape. In open space with no interference, it reaches up to about 100 meters, and much less inside buildings: walls, pipes, metal and water absorb, reflect and scatter the signal. Where the signal is weak, add an access point near that spot.
+
+This guide turns a MikroTik Wi-Fi router with its [default configuration](../../../getting-started/first-time-configuration/) into such an access point. Use it when the main router is from another vendor, a MikroTik Wi-Fi 5 router, or a router without Wi-Fi.
+
+:::note[Roaming between standalone access points]
+If the access point uses the same network name, security and passphrase as the main router, clients see one network and can move between the two. The client alone decides when to move. Some clients move well, others stay with a far access point with a poor signal. The standards that help clients move (802.11r, k and v) need access points managed together: for several MikroTik access points with `wifi-qcom`, use [CAPsMAN](../capsman/) instead.
 :::
 
-Wi-Fi devices can play different roles. The most common device that almost every household has is called a Wi-Fi router. A typical Wi-Fi router, usually, has a WAN port (for ISP connection), LAN ports (for local PCs, wired printers etc) and a WLAN network (Wi-Fi network). Routers are also called "gateways" and "firewalls" because they act as a "doorway" for your local network clients into the Internet (those devices "hide" LAN-connected clients behind them and protect them).
+## Before you begin
 
-:::info
-The router is a firewall/gateway device, which has an ISP cable connected to it, and is [firewall protected](../../firewall-and-quality-of-service/firewall/index.md) and has [DHCP-server](../../../network-management/dhcp/server/) functionality enabled (which provides an IP address to the connected, both wirelessly and via a wire, LAN clients).
-:::
+- The device has its default configuration: `ether1` is the internet port (`WAN` list), the other ports and the Wi-Fi interfaces are in the bridge `bridge` (`LAN` list), with the address `192.168.88.1/24` and a DHCP server on it.
+- Connect one of the LAN ports (`ether2` and up) of the access point to a LAN port of the main router. `ether1` stays unused.
+- Connect your computer to another LAN port of the access point, and log in with [WinBox](../../../management-tools/winbox/) to its MAC address from the **Neighbors** tab. The last step removes the address `192.168.88.1` from the access point, and a MAC connection keeps working when the address changes.
+- Know the network name (SSID) and the passphrase of the main router's Wi-Fi.
 
-Another role for a Wi-Fi device is called an "access point" or an "AP" for short. Those devices, typically, are connected to the main "router/gateway/firewall" via an ethernet connection (to the router's LAN port); they are not firewall protected, and do not have DHCP-server functionality enabled (they do not provide IP addresses). APs have all their Wi-Fi and LAN interfaces/ports bridged, and thus, APs "take" IP addresses from the router connection, and "pass" them down to AP-connected clients (acting as a "layer2" bridge/switch).
+On devices whose default configuration uses the `/interface/wifi/network` menu, such as the hAP be³ Media, set the network name, the passphrase and any extra network in that menu instead of on the interfaces, see [First steps with the hAP be³ Media](../first-steps-hap-be3-media/).
 
-:::info
-Access points are "bridge" devices, which are connected to the router using an Ethernet cable; they are not [firewall protected](../../firewall-and-quality-of-service/firewall/index.md), and they have [DHCP-server](../../../network-management/dhcp/server/) functionality disabled (they "bridge" DHCP requests from the router to AP's clients).
-:::
+## Set up the Wi-Fi
 
-In other words, a **Wi-Fi router** **is** **an AP with additional functionality**.
-
-APs (devices that broadcast Wi-Fi networks) run on 2.4 and/or 5 GHz frequency. 5 GHz networks enable much better throughput, but with reduced range. 2.4 GHz networks ensure better coverage, but with less throughput.
-
-Indoor APs are, usually, equipped with omnidirectional antennas (which allow broadcasting the signal in a "donut" shape around the AP, 360°). For indoor and short distance outdoor installations, it is a perfect antenna to use. Using a simple home AP with omnidirectional antennas, you can achieve a distance of up to ±100 meters in an "ideal" interference-free line of sight setup, which is reduced much further inside buildings. Concrete, pipes, metal, water...and all kinds of other different materials affect WiFi indoors. Some items can absorb, some deflect, some diffract and some can scatter the signal.
-
-With that in mind, it is not always possible to cover the required range with a single AP/router, and additional APs need to be installed, meaning that if you have a problematic spot in your home, where Wi-Fi signal is poor or non-existent, consider installing a new AP closer to the problematic spot.
-
-:::warning
-**This guide is meant for** a "basic" or a so-called **"standalone" AP setup**. You can use it, if you have a 3rd-party vendor Wi-Fi router (non-MikroTik), if you have a legacy Wi-Fi 5 (AC) MikroTik router, or if your previous setup did not have any Wi-Fi APs at all.
-
-**For setups that consist of `wifi-qcom` package/driver APs, use [CAPSMAN management](../capsman/)**, as it enables 802.11 r/k/v roaming standards, which smooth the client's transition.
-:::
-
-:::note
-**Non-802.11 r/k/v roaming!**
-
-In "standalone" AP setups, if you simply copy the SSID name from your router settings and configure the AP to broadcast the same SSID name →  roaming will be purely client dependent.
-
-Roaming is when your client device transitions between different APs which use the same WiFi name. There are standards that can help "accelerate" and "smoothen" the transition (like 802.11 r/k/v) but, unfortunately, they cannot be used in this setup (because there is no "manager" device) and so, the decision, "to roam" or "not to roam" is up to the client fully. Different vendors have different algorithms implemented that decide how and when your client device should switch.
-
-Keep that in mind! Some devices that have a good algorithm (decision-making), will roam properly, while others might stick to a poor signal (furthest) AP.
-:::
-
-Most, if not all, of our MikroTik Wi-Fi devices come pre-configured in the ["router" role](../../getting-started/first-time-configuration.md). This guide will show you how to turn them into standalone AP role devices (layer2 bridged APs).
-
-## Access point setup
-
-:::warning
-Because we will be changing Wi-Fi and port-related configurations, it is advised to connect to the device's settings via an Ethernet port/cable, using the MAC-address. You can use the [Winbox](../../management-tools/winbox.md) "Neighbors" tab and double-click on the MAC-address of the device in the list. This way, you will not lose access later on when changing interface-related settings.
-:::
-
-Overall configuration:
+Set the same network name, security and passphrase as on the main router on both radios. `/interface/wifi/radio/print` shows which interface is which radio; on most dual-band devices, `wifi1` is 5 GHz and `wifi2` is 2.4 GHz.
 
 ```ros
 /interface/wifi
-set [ find default-name=wifi2 ] configuration.mode=ap configuration.country=Latvia .ssid=router.ssid.2 disabled=no security.authentication-types=wpa2-psk .passphrase=router.password
-set [ find default-name=wifi1 ] configuration.mode=ap configuration.country=Latvia .ssid=router.ssid.5 disabled=no security.authentication-types=wpa2-psk .passphrase=router.password
-add configuration.mode=ap .ssid=guest.ssid.2 disabled=no master-interface=wifi2 name=wifi3 security.authentication-types=wpa2-psk .passphrase=guest.password
-/interface/list
-add comment=defconf name=WAN
-add comment=defconf name=LAN
-/interface/bridge
-add auto-mac=no comment=defconf name=bridge
-/interface/bridge/port
-add interface=all bridge=bridge 
-/interface/list/member
-add comment=defconf interface=bridge list=LAN
+set [ find default-name=wifi1 ] configuration.mode=ap \
+    configuration.country=Latvia configuration.ssid=Home \
+    security.authentication-types=wpa2-psk,wpa3-psk \
+    security.passphrase="passphrase of the main router" disabled=no
+set [ find default-name=wifi2 ] configuration.mode=ap \
+    configuration.country=Latvia configuration.ssid=Home \
+    security.authentication-types=wpa2-psk,wpa3-psk \
+    security.passphrase="passphrase of the main router" disabled=no
+```
+
+- `configuration.mode=ap` - the interface is an access point.
+- `configuration.country` - the country you are in. It selects the allowed channels and transmit power.
+- `configuration.ssid` - the network name the access point broadcasts. Use the main router's name for roaming, or another name to tell the two apart while you test.
+- `security.authentication-types` and `security.passphrase` - the security of the network. For roaming, use the main router's authentication types and passphrase.
+
+The default configuration already has both Wi-Fi interfaces in the bridge.
+
+### Add a network for smart home devices
+
+To add another network name, add a virtual interface on one of the radios. A virtual interface uses the channel of its master interface and cannot have its own. A separate network with its own passphrase for smart home devices lets you change the main passphrase later without setting up every such device again. Many of them use only 2.4 GHz and WPA2:
+
+```ros
+/interface/wifi
+add name=wifi-iot master-interface=wifi2 configuration.mode=ap \
+    configuration.ssid=Home-IoT security.authentication-types=wpa2-psk \
+    security.passphrase="passphrase for smart home devices" \
+    datapath.bridge=bridge disabled=no
+```
+
+`datapath.bridge=bridge` adds the new interface to the bridge. This network is part of the home network, not a separate guest network.
+
+## Take the address from the main router
+
+The access point gets its own address from the main router, and stops giving out addresses itself:
+
+```ros
 /ip/dhcp-client
 add interface=bridge
+/ip/dhcp-server
+disable [find interface=bridge]
+/ip/address
+remove [find address="192.168.88.1/24"]
 ```
 
-### 2.4 GHz interface configuration
+The default configuration's address `192.168.88.1` is removed, because the main router often uses the same address and network. The access point is now reachable at the address the DHCP client shows, and through its MAC address. The bridge stays in the `LAN` list, so the default firewall still accepts management from the home network.
+
+## Check that it works
+
+The DHCP client has an address from the main router:
 
 ```ros
-/interface/wifi
-set [ find default-name=wifi2 ] configuration.mode=ap configuration.country=Latvia .ssid=router.ssid.2 disabled=no security.authentication-types=wpa2-psk .passphrase=router.password
+/ip/dhcp-client/print where interface=bridge
 ```
 
-- `configuration.mode=ap` → configures the interface to work in "access point" mode.
-- `configuration.country=Latvia` → selects your actual country, so that you do not break any regulations (your country "laws"). Different country profiles have different allowed output powers per different frequency ranges.
-- `ssid=router.ssid.2` → configures the wireless network name (SSID), which the AP needs to broadcast. It can be the same network name as the main router uses, or it can be a different name. For testing, it is better to use a "unique" name so you can differentiate networks. For "client roaming" to happen, use the exact same WiFi name from the router settings.
-- `security.authentication-types=wpa2-psk` → selects which authentication types to use. For "client roaming" to happen, use the exact same authentication type from the router settings.
-- `passphrase=router.password` → sets the password from the AP's WiFi network. For "client roaming" to happen, use the exact same password from the router settings.
-
-### 5 GHz interface configuration
-
-```ros
-/interface/wifi
-set [ find default-name=wifi1 ] configuration.mode=ap configuration.country=Latvia .ssid=router.ssid.5 disabled=no security.authentication-types=wpa2-psk .passphrase=router.password
+```text
+Columns: NAME, INTERFACE, USE-PEER-DNS, ADD-DEFAULT-ROUTE, STATUS, ADDRESS
+# NAME     INTERFACE  USE-PEER-DNS  ADD  STATUS  ADDRESS          
+1 client2  bridge     yes           yes  bound   192.168.88.199/24
 ```
 
-- `configuration.mode=ap` → Configures the interface to work in "access point" mode.
-- `configuration.country=Latvia` → Select your actual country, so that you do not break any regulations (your country's "laws"). Different country profiles have different allowed output powers per different frequency ranges.
-- `ssid=router.ssid.5` → Configures the wireless network name (SSID), which the AP needs to broadcast. It can be the same network name as the main router uses, or it can be a different name. For testing, it is better to use a "unique" name so you can differentiate networks. For "client roaming" to happen, use the exact same WiFi name from the router settings.
-- `security.authentication-types=wpa2-psk` → Select which authentication types to use. For "client roaming" to happen, use the exact same authentication type from the router settings.
-- `passphrase=router.password` → Sets the password from the AP's WiFi network. For "client roaming" to happen, use the exact same password from the router settings.
-
-#### **Increasing 5 GHz range**
-
-Local authorities regulate Wi-Fi devices' output powers. Different frequency ranges in different countries can have different allowed powers. You can check which limitations apply to your country profile using the command:
+When a client connects, it appears in the registration table of the access point. In this output, a client is connected to the 2.4 GHz interface:
 
 ```ros
-/interface/wifi/radio/reg-info country=Latvia 0      
-  ranges: 2402-2482/20dBm/40MHz   
+/interface/wifi/registration-table/print
+```
+
+```text
+Flags: A - AUTHORIZED
+Columns: INTERFACE, SSID, MAC-ADDRESS, UPTIME, LAST-ACTIVITY, SIGNAL, 
+         AUTH-TYPE, BAND
+#   INTER  SSID  MAC-ADDRESS        UPTIME  LAS  SIGNAL  AUTH-TYPE  BAND   
+0 A wifi1  Home  02:00:00:00:02:01  46s     0ms  -37     wpa3-psk   2ghz-ax
+```
+
+The client gets its address from the main router's DHCP server: look for its MAC address in the DHCP leases of the main router.
+
+## Increase the 5 GHz range
+
+The allowed transmit power depends on the country and the frequency range. `reg-info` shows the limits of a country:
+
+```ros
+/interface/wifi/radio/reg-info country=Latvia 0
+```
+
+```text
+  ranges: 2402-2482/20dBm/40MHz            
           5170-5250/23dBm/160MHz/indoor    
           5250-5330/23dBm/160MHz/indoor/dfs
-          5490-5730/30dBm/160MHz/dfs     
-          5735-5875/14dBm/80MHz 
+          5490-5730/30dBm/160MHz/dfs       
+          5735-5875/14dBm/80MHz            
 ```
 
-As per the table, we can see that the most power (using the "Latvia" country profile) we can get is `30 dBm` on channels `5490-5730`.
+With the Latvia country profile, `5490-5730` allows the most power, 30 dBm. `5735-5875` allows only 14 dBm and gives less range.
 
-"dBm" shown in this table represents "allowed EIRP" (EIRP=Tx power + antenna gain). In order not to break any regulations and "laws", the more antenna gain the device has, the lower Tx power is set (if the device has a built-in antenna, it will happen **automatically**), to match the allowed "EIRP" value.
+The values are EIRP: the transmit power plus the antenna gain. The higher the antenna gain, the lower RouterOS sets the transmit power, so the EIRP stays within the limit. For built-in antennas, this happens automatically. More allowed EIRP means a stronger signal and a longer range.
 
-Also note that it could be that the highest "EIRP" channels are "DFS" channels (meaning that if a radar is detected on the channel, the broadcasting stops). This is something to keep in mind!
+The ranges with the most power can be DFS channels (`dfs`): the access point checks for radar before it uses them, and leaves the channel when it detects radar.
 
-With this information, per the table, we can see that it would be wise to avoid using the `5735-5875` range, as it only allows `14 dBm`.
-
-The more "EIRP" is allowed on the channel = the more output power will be available = the stronger the signal will be = the bigger the distance you can get.
-
-:::info
-Please note that there is a country profile called `Superchannel`. In this profile, there are no software limitations applied to output power. This mode should only be used in controlled environments, or if you have special permission to use it in your region. You can combine it with "reducing" Tx power value directly in the settings to get "custom" power output.
-:::
-
-To set a channel or a range, run the command:
+To use only the range with the most power:
 
 ```ros
 /interface/wifi
 set [ find default-name=wifi1 ] channel.frequency=5490-5730
 ```
 
-### Optional step - adding virtual interface
+The country profile `Superchannel` has no software limit on the transmit power. Use it only in controlled environments, or with special permission for your region. You can combine it with a lower `configuration.tx-power` to set a power of your own.
 
-In case you want to create an additional network (an additional SSID name), you can create a `virtual` interface on top of another interface:
-
-```ros
-/interface/wifi
-add configuration.mode=ap .ssid=guest.ssid.2 disabled=no master-interface=wifi2 name=wifi3 security.authentication-types=wpa2-psk .passphrase=guest.password
-```
-
-- `configuration.mode=ap` → Ensures that it will act as an "access point" interface.
-- `ssid=guest.ssid.2` → Configures the wireless network name (SSID), which the AP needs to broadcast. For "client roaming" to happen, use the exact same WiFi name from the router settings.
-- `master-interface=wifi2` → Specify which interface to "base" the "virtual" interface on (specify on top of which interface to create it).
-- `name=wifi3` → Name the virtual interface.
-- `security.authentication-types=wpa2-psk` → Select which authentication types to use. For "client roaming" to happen, use the exact same authentication type from the router settings.
-- `passphrase=guest.password` → Sets the password from the AP's WiFi network. For "client roaming" to happen, use the exact same password from the router settings.
-
-:::info
-The virtual interface will use the exact same frequency channel, which is used by the `master` interface. The Wi-Fi frequency channel for this interface can not be changed.
-:::
-
-### Bridging and listing
-
-[Bridge all ports](../../bridging-and-switching/index.md#example-1):
-
-```ros
-/interface/bridge
-add auto-mac=no comment=defconf name=bridge
-/interface/bridge/port
-add interface=all bridge=bridge 
-```
-
-And ensure that the bridge is listed as a "LAN" interface (`/interface list member add comment=defconf interface=bridge list=LAN`), so that the firewall rules do not block access to the AP's management:
-
-```ros
-/interface/list/member
-add comment=defconf interface=bridge list=LAN
-```
-
-That is, of course, if you have proper firewall and access restrictions added on the main router. Otherwise, restrict it.
-
-### DHCP
-
-```ros
-/ip/dhcp-client
-add interface=bridge
-```
-
-Apply [DHCP-client](../../../network-management/dhcp/client/#configuration-examples) on top of the bridge interface, so that the AP itself and all its connected clients get IP addresses from the main router.
-
-Disable [DHCP-server](../../../network-management/dhcp/server/) functionality.
-
-### Address
-
-Remove/disable the default configuration bridge-assigned [IP Address](../../getting-started/networking-fundamentals/index.md#address-configuration), in case your router's network uses the same subnet, so that it does not "conflict" with the gateway IP.
+See the [/interface/wifi CLI reference](../../../cli-reference/interface/wifi/) for all parameters.

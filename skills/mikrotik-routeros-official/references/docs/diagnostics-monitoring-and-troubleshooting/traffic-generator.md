@@ -34,6 +34,23 @@ This menu holds the overall traffic generator settings: the `test-id` of the cur
 | **inject** | Injects raw data into an interface. |
 | **inject-pcap** | Replays packets from a PCAP or PCAPNG file on an interface. The [sniffer tool](../packet-sniffer/) saves captures in PCAPNG format, which the traffic generator supports. |
 
+### Replaying a Capture
+
+`inject-pcap` loads a capture file stored on the router and sends its frames out of the selected interface, in the order and at the timing they were recorded. The command reads the PCAP and PCAPNG files the [sniffer tool](../packet-sniffer/) saves.
+
+The command shows the replay progress while it runs:
+
+```ros
+[admin@MikroTik] > tool/traffic-generator/inject-pcap pcap-file=capture.pcap interface=sfp-sfpplus1
+   iteration: 1
+  tx-packets: 1 000
+    tx-bytes: 1 280 000
+```
+
+`iteration` counts how many times the capture has been replayed, `tx-packets` and `tx-bytes` count the frames and bytes sent. With `loop=yes` the command starts the capture again after the last frame, and `speed-multiplier` scales the spacing to send faster or slower than recorded.
+
+A frame must fit the interface L2MTU plus the 14-byte Ethernet header, so an L2MTU of 1500 sends frames up to 1514 bytes. A capture with jumbo frames can hold a frame the target interface cannot send. The replay then stops with `failure: inject failed at packet 4, length 2048`. The counters show only the frames sent before the failed one. Raise the L2MTU of the interface or split the capture to replay the rest.
+
 ## Packet Template
 
 **Sub-menu:** `/tool/traffic-generator/packet-template`
