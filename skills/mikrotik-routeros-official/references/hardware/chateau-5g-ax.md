@@ -242,7 +242,7 @@ To avoid pollution of the environment, separate the device from household waste 
 | SL | Mikrotīkls SIA potrjuje, da je tip radijske opreme S53UG+M-5HaxD2HaxD-TC&RG502Q-EA skladen z Direktivo 2014/53/EU. Celotno besedilo izjave EU o skladnosti je na voljo na naslednjem spletnem naslovu: https://mikrotik.com/products |
 | SV | Härmed försäkrar Mikrotīkls SIA att denna typ av radioutrustning S53UG+M-5HaxD2HaxD-TC&RG502Q-EA överensstämmer med direktiv 2014/53/EU. Den fullständiga texten till EU-försäkran om överensstämmelse finns på följande webbadress: https://mikrotik.com/products |
 
-### WLAN/WCDMA/LTE
+## WLAN/WCDMA/LTE
 
 | Operating Frequency / Maximum output power Betriebsfrequenz / maximale Ausgangsleistung Fréquence de fonctionnement / puissance de sortie maximale Frequenza operativa / massima potenza di uscita Frecuencia de funcionamiento / potencia de salida máxima Рабочая частота / максимальная выходная мощность | WCDMA I | 1922.4 MHz / 23dBm ± 2.7 dB |
 | --- | --- | --- |

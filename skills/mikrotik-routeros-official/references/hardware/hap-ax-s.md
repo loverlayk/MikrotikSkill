@@ -1,12 +1,12 @@
 # hAP ax S
 
-> Our most cost-effective Wi-Fi 6 access point yet. Triple-chain 5 GHz radio (up to 900 Mbit/s throughput), dual-band Wi-Fi 6, 5x Gigabit Ethernet ports, and a 2.5G SFP. Powered by a dual-core ARM CPU, with...
+> A dual-band Wi-Fi 6 access point with a triple-chain 5 GHz radio and a 2.5 Gigabit SFP port. It has five Gigabit Ethernet ports, PoE-in on Ether1 and PoE-out on Ether5, a standard DC jack and a USB port. The case can...
 
 ![](./img/api_e62iugs-2axd5axt.jpg)
 
 ## [hAP ax S](https://mikrotik.com/product/hap_ax_s) (E62iUGS-2axD5axT)
 
-Our most cost-effective Wi-Fi 6 access point yet. Triple-chain 5 GHz radio (up to 900 Mbit/s throughput), dual-band Wi-Fi 6, 5x Gigabit Ethernet ports, and a 2.5G SFP. Powered by a dual-core ARM CPU, with PoE-in/PoE-out flexibility, a standard DC jack, USB, and a sturdy high-end enclosure that can be mounted on the wall. See the [hAP ax S product page](https://mikrotik.com/product/hap_ax_s) for full specifications and brochures.
+A dual-band Wi-Fi 6 access point with a triple-chain 5 GHz radio and a 2.5 Gigabit SFP port. It has five Gigabit Ethernet ports, PoE-in on Ether1 and PoE-out on Ether5, a standard DC jack and a USB port. The case can be mounted on a wall. See the [hAP ax S product page](https://mikrotik.com/product/hap_ax_s) for full specifications and brochures.
 
 ## Safety Warnings
 
@@ -25,18 +25,15 @@ Our most cost-effective Wi-Fi 6 access point yet. Triple-chain 5 GHz radio (up t
 
 ## Powering
 
-- Number of DC inputs: 2 (DC jack, PoE-IN).
-- PoE-in input Voltage: 18-28 V.
-- DC jack input Voltage: 12-28 V.
-- PoE-out ports: Ether5.
-- Max total out: 0.6 A.
-- Total output power: 16.8 W.
-- Power adapter nominal voltage 24 V.
-- Power adapter nominal current 1.5 A.
-- Max power consumption (without attachments) 11 W.
-- Max power consumption 34 W.
+The device accepts power from a DC jack or from the first Ethernet port:
 
-## Setup
+- PoE-in: passive PoE on Ether1, 18-28 V.
+- DC jack: 12-28 V.
+- PoE-out: passive PoE on Ether5, up to 0.6 A and 16.8 W in total.
+
+The package includes a 24 V, 1.5 A power adapter. The maximum power consumption without attachments is 11 W, and 34 W with attachments.
+
+## Quickstart
 
 - Ensure your Internet Service Provider (ISP) allows hardware changes and automatically assigns an IP address;
 - Connect the ISP cable to the Ethernet1 port;
@@ -45,7 +42,7 @@ Our most cost-effective Wi-Fi 6 access point yet. Triple-chain 5 GHz radio (up t
 - Establish a connection using a mobile application. Alternatively, use WebFig in a web browser or the "WinBox" configuration tool at https://mt.lv/winbox. **Multiple configuration methods are available to ensure accessibility;**
 - Start configuration within the chosen tool, using the default IP address 192.168.88.1. If the IP address is unavailable, use WinBox and choose the "Neighbors" tab to find the device;
 - Proceed to connect using the MAC address. The username is "admin", and there is no password (or, for some models, check user and wireless passwords on the sticker);
-- Click the "Check for updates" button and update RouterOS to the latest version;
+- Select the "Check for updates" button and update RouterOS to the latest version;
 - For a manual update of the device, visit mikrotik.com, select your model, and locate the required packages in the "Downloads" section;
 - Upload downloaded packages to the WebFig or WinBox "Files" menu and reboot the device;
 - By upgrading your RouterOS software to the latest version, you can ensure optimal performance, stability, and security updates;
@@ -55,56 +52,19 @@ Our most cost-effective Wi-Fi 6 access point yet. Triple-chain 5 GHz radio (up t
 
 ## Configuration
 
-Full RouterOS documentation is located here: https://mt.lv/help The device comes pre‑configured as a router: the WAN port (Ethernet1) is protected by a firewall and runs DHCP, while all other Ethernet ports and the wireless interface are part of the LAN bridge.
-To set up the device, connect the ISP cable to the Ethernet1 port and plug the unit into a power source. Then access the device using any Ethernet port except Ethernet1, or join the default Wi‑Fi network named “MikroTik‑…”. The Wi‑Fi password is printed on the sticker attached to the device.
-You can connect via the mobile app, WebFig in a web browser, or the WinBox tool (download from https://mt.lv/winbox). Configuration with the default IP address 192.168.88.1; if that address is unreachable, open WinBox, go to the “Neighbors” tab, and discover the device.
-For recovery, the firmware can be reinstalled over the network using the Reset button.
+The device comes preconfigured as a router. The WAN port (Ethernet1) is protected by a firewall and runs a DHCP client, while all other Ethernet ports and the wireless interface are part of the LAN bridge.
+
+To set up the device, connect the ISP cable to Ethernet1 and plug the unit into a power source. Access the device through any Ethernet port except Ethernet1, or join the default Wi-Fi network named "MikroTik-...". The Wi-Fi password is printed on the sticker on the device.
+
+You can connect with the mobile app, WebFig in a web browser or the **WinBox** tool from https://mt.lv/winbox. Configure the device with the default IP address `192.168.88.1`. If that address is unreachable, open **WinBox**, select the "**Neighbors**" tab and find the device.
+
+For recovery, reinstall the firmware over the network with the reset button. See the [RouterOS documentation](https://mt.lv/help) for the full configuration reference.
 
 ## Extension slots and ports
 
-| **Parameter** | **Value** |
-| --- | --- |
-| **Product Code** | E62iUGS-2axD5axT |
-| **Architecture** | ARM 32bit |
-| **CPU** | EN7562CT, Dual-Core, 950 MHz |
-| **CPU Core Count** | 2 |
-| **CPU Threads Count** | 2 |
-| **Switch Chip Model** | EN7523 |
-| **RouterOS License** | Level 4 |
-| **Operating System** | RouterOS v7 |
-| **Size of RAM** | 512 MB |
-| **Storage Size** | 128 MB NAND |
-| **Tested Ambient Temperature** | -40 °C to +70 °C |
-| **Wireless 2.4 GHz Max Data Rate** | 574 Mbit/s |
-| **Wireless 2.4 GHz Number of Chains** | 2 |
-| **Wireless 2.4 GHz Standards** | 802.11b/g/n/ax |
-| **Antenna Gain (2.4 GHz)** | 5.5 dBi |
-| **Wireless 2.4 GHz Chip Model** | MT7916 |
-| **Wireless 2.4 GHz Generation** | Wi-Fi 6 |
-| **Wireless 5 GHz Max Data Rate** | 2400 Mbit/s |
-| **Wireless 5 GHz Number of Chains** | 3 |
-| **Wireless 5 GHz Standards** | 802.11a/n/ac/ax |
-| **Antenna Gain (5 GHz)** | 6.5 dBi |
-| **Wireless 5 GHz Chip Model** | MT7976 |
-| **Wireless 5 GHz Generation** | Wi-Fi 6 |
-| **Wi-Fi Speed** | AX3000 |
-| **10/100/1000 Ethernet Ports (RJ45)** | 5 |
-| **1G Ethernet Ports with PoE-Out** | 1 (Ether5) |
-| **Fiber (SFP)** | 1 × SFP (2.5G supported) |
-| **USB Ports** | 1 × USB Type-A |
-| **USB Power Reset** | Yes |
-| **Max USB Current (A)** | 1 A |
-| **Number of DC Inputs** | 2 (DC jack, PoE-IN) |
-| **DC Jack Input Voltage** | 12–28 V |
-| **PoE-IN Type** | Passive PoE |
-| **PoE-IN Voltage** | 18–28 V |
-| **PoE-Out Port** | Ether5 (Passive PoE) |
-| **PoE-Out Max Current** | 0.6 A |
-| **Total PoE-Out Power** | 16.8 W |
-| **Max Power Consumption** | 34 W |
-| **Max Power (without attachments)** | 11 W |
-| **IP Rating** | IP20 |
-| **Other** | CPU temperature monitor |
+- 5 individual 10/100/1000 Gigabit Ethernet ports, supporting automatic cross/straight cable correction (Auto MDI/X), so you can use either straight or cross-over cables for connecting to other network devices.
+- One 2.5 Gigabit SFP port.
+- One USB type-A port.
 
 ## Buttons and jumpers
 
@@ -112,12 +72,63 @@ The reset button has three functions:
 
 - Hold this button during boot time until the green LED light starts flashing, release the button to reset RouterOS configuration.
 - Keep holding the reset button until the LED turns solid, then release it to enable CAP mode. The device will then start searching for a CAPsMAN server.
-- To reinstall RouterOS using the [Netinstall](../../docs/tags/netinstall/) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
+- To reinstall RouterOS using the [Netinstall](../../docs/getting-started/installation-and-upgrade/netinstall/) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
   - **Regular Booter:** To enter etherboot mode, press the **Reset** button after powering on the device and waiting 1–2 seconds.
-  - **Backup Booter:** Power off the device. Press and hold the **Reset** button, then power on the device. Wait for the **LED** sequence (blinking → steady → off), then release the button. The device will boot into **BOOTP** mode, ready for RouterOS reinstallation via **Netinstall**. Depending on the model, this may be indicated by the **USR, USER, System**, or **ACT** LED, or by the SFP port LED.
+  - **Backup Booter:** Power off the device. Press and hold the **Reset** button, then power on the device. Wait for the **LED** sequence (blinking → steady → off), then release the button. The device will boot into **BOOTP** mode, ready for RouterOS reinstallation with **Netinstall**. Depending on the model, this may be indicated by the **USR, USER, System**, or **ACT** LED, or by the SFP port LED.
 
 Regardless of the above option used, the system will load the backup RouterBOOT loader if the button is pressed before power is applied to the device. Useful for RouterBOOT debugging and recovery.
+
+## Specifications
+
+| Parameter | Value |
+| --- | --- |
+| Product code | E62iUGS-2axD5axT |
+| Architecture | ARM 32bit |
+| CPU | EN7562CT, Dual-Core, 950 MHz |
+| CPU core count | 2 |
+| CPU threads count | 2 |
+| Switch chip model | EN7523 |
+| Operating system | RouterOS, license 4 |
+| RAM | 512 MB |
+| Storage | 128 MB NAND |
+| Operating temperature | -40 °C to +70 °C |
+| Wireless 2.4 GHz Max Data Rate | 574 Mbit/s |
+| Wireless 2.4 GHz Number of Chains | 2 |
+| Wireless 2.4 GHz Standards | 802.11b/g/n/ax |
+| Antenna Gain (2.4 GHz) | 5.5 dBi |
+| Wireless 2.4 GHz Chip Model | MT7916 |
+| Wireless 2.4 GHz Generation | Wi-Fi 6 |
+| Wireless 5 GHz Max Data Rate | 2400 Mbit/s |
+| Wireless 5 GHz Number of Chains | 3 |
+| Wireless 5 GHz Standards | 802.11a/n/ac/ax |
+| Antenna Gain (5 GHz) | 6.5 dBi |
+| Wireless 5 GHz Chip Model | MT7976 |
+| Wireless 5 GHz Generation | Wi-Fi 6 |
+| Wi-Fi speed | AX3000 |
+| Ethernet | 5 |
+| PoE-out | 1 (Ether5) |
+| SFP port | 1 × SFP (2.5G supported) |
+| USB ports | 1 × USB Type-A |
+| USB power reset | Yes |
+| Max USB current | 1 A |
+| DC inputs | 2 (DC jack, PoE-IN) |
+| DC jack input voltage | 12–28 V |
+| PoE in | Passive PoE |
+| PoE in voltage | 18–28 V |
+| PoE-out ports | Ether5 (Passive PoE) |
+| PoE-out max current | 0.6 A |
+| PoE-out total power | 16.8 W |
+| Max power consumption | 34 W |
+| Max power consumption without attachments | 11 W |
+| IP rating | IP20 |
+| Other | CPU temperature monitor |
+
+For more information about this product, specifications and pictures please visit our web page: https://mikrotik.com/product/hap_ax_s
 
 ## Operating system support
 
 The device supports RouterOS v7 and above. The specific factory-installed version is listed in `/system resource`. Other operating systems have not been tested.
+
+## Safety notice
+
+To avoid pollution of the environment, please separate the device from household waste and dispose of it in a safe manner, such as in designated waste disposal sites. Familiarize yourself with the procedures for the proper transportation of the equipment to the designated disposal sites in your area.

@@ -1,12 +1,12 @@
 # RB2011UiAS-2HnD-IN
 
-> The RouterBOARD 2011UiAS-2HnD has most features and interfaces from all our Wireless routers. It's powered by the new Atheros 600MHz 74K MIPS network processor, has 128MB RAM, five Gigabit LAN ports, five Fast...
+> The RouterBOARD 2011UiAS-2HnD has most features and interfaces from all our Wireless routers. It has an Atheros 600 MHz 74K MIPS processor, 128 MB of RAM, five Gigabit LAN ports, five Fast Ethernet LAN ports and an...
 
 ![](./img/api_rb2011uias-2hnd-in.webp)
 
 ## [RB2011UiAS-2HnD-IN](https://mikrotik.com/product/RB2011UiAS-2HnD-IN) (RB2011UiAS-2HnD-IN)
 
-The RouterBOARD 2011UiAS-2HnD has most features and interfaces from all our Wireless routers. It's powered by the new Atheros 600MHz 74K MIPS network processor, has 128MB RAM, five Gigabit LAN ports, five Fast Ethernet LAN ports and SFP cage (SFP module not included!). Also, it features powerful (up to 1W!) dual chain 2.4Ghz 802.11bgn wireless, RJ45 serial port, full-size USB port, and RouterOS L5 license. See the [RB2011UiAS-2HnD-IN product page](https://mikrotik.com/product/RB2011UiAS-2HnD-IN) for full specifications and brochures.
+The RouterBOARD 2011UiAS-2HnD has most features and interfaces from all our Wireless routers. It has an Atheros 600 MHz 74K MIPS processor, 128 MB of RAM, five Gigabit LAN ports, five Fast Ethernet LAN ports and an SFP cage (the SFP module is not included). The device has a dual-chain 2.4 GHz 802.11b/g/n radio with up to 1 W of transmit power, an RJ45 serial port and a full-size USB port. See the [RB2011UiAS-2HnD-IN product page](https://mikrotik.com/product/RB2011UiAS-2HnD-IN) for full specifications and brochures.
 
 ## Safety Warnings
 
@@ -24,19 +24,19 @@ The RouterBOARD 2011UiAS-2HnD has most features and interfaces from all our Wire
 
 **Exposure to Radio Frequency Radiation:** This MikroTik equipment complies with the FCC, IC, and European Union radiation exposure limits set forth for an uncontrolled environment. This MikroTik device should be installed and operated no closer than 20 centimeters from your body, occupational user, or the general public.
 
-## Setup
+## Quickstart
 
 Please follow these quick steps to set up your device:
 
 - Ensure your Internet Service Provider (ISP) allows hardware changes and automatically assigns an IP address;
 - Connect the ISP cable to the ETH1 port;
 - Connect your other local computers to the other Ethernet ports;
-- Connect the device to the power source, either via the included power supply or via PoE;
+- Connect the device to the power source, with the included power supply or with PoE;
 - Connect to the device through any of the Ethernet ports, or the wireless network "MikroTik-..." (ensure to check the wireless passwords on the sticker);
 - Establish a connection using a mobile application. Alternatively, use WebFig in a web browser or the "WinBox" configuration tool at https://mt.lv/winbox. **Multiple configuration methods are available to ensure accessibility;**
 - Start configuration within the chosen tool, using the default IP address 192.168.88.1. If the IP address is unavailable, use WinBox and choose the "Neighbors" tab to find the device;
 - Proceed to connect using the MAC address. The username is "admin", and there is no password (or, for some models, check user and wireless passwords on the sticker);
-- Click the "Check for updates" button and update RouterOS to the latest version;
+- Select the "Check for updates" button and update RouterOS to the latest version;
 - For a manual update of the device, visit mikrotik.com, select your model, and locate the required packages in the "Downloads" section;
 - Upload downloaded packages to the WebFig or WinBox "Files" menu and reboot the device;
 - By upgrading your RouterOS software to the latest version, you can ensure optimal performance, stability, and security updates;
@@ -54,7 +54,7 @@ Maximum power consumption 11 W.
 **Connecting to a POE Adapter:**
 
 - Connect the Ethernet cable from the device to the POE port of the POE adapter.
-- Connect an Ethernet cable from your LAN to the LAN port of the POE adapter, please mind arrows for data and power flow.
+- Connect an Ethernet cable from your LAN to the LAN port of the POE adapter. Match the arrows for data and power flow.
 - Connect the power cord to the adapter, and then plug the power cord into a power outlet.
 
 ## Power output
@@ -66,15 +66,19 @@ The device supports PoE out from Ethernet 10 port, you can power MikroTik device
 The device is designed to be used indoors and placed on a flat surface with all needed cables connecting to the front of the unit.
 Alternatively, the unit can be mounted on the wall, mounting points are located on the bottom side of the device, screws are not included in the package. Screws with size 4x25 mm fit nicely, depending on your wall structure you can use dowels 6x30 mm and 6 mm drill bit if needed.
 Grounding screw is located on the backside of the device case, please connect it accordingly to efficient ground.
-When mounting on the wall, please ensure that cable feed is pointing downwards.
-We recommend using Cat5/6 shielded cables.
+When mounting on the wall, make sure the cable feed points downwards.
+Use Cat5/6 shielded cable.
 *Warning! This equipment should be installed and operated with a minimum distance of 20 cm between the device and your body. Operation of this equipment in the residential environment could cause radio interference.*
 
 ## Configuration
 
-Once logged in, we recommend clicking the "Check for updates" button in the QuickSet menu, as updating your RouterOS software to the latest version ensures the best performance and stability. For wireless models, please make sure you have selected the country where the device will be used, to conform with local regulations.
-RouterOS includes many configuration options in addition to what is described in this document. We suggest starting here to get yourself accustomed to the possibilities: https://mt.lv/help In case IP connection is not available, the WinBox tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default).
-For recovery purposes, it is possible to boot the device for reinstallation, see the [Buttons and jumpers](#buttons-and-jumpers).
+Once logged in, select the "Check for updates" button in the QuickSet menu. Updating RouterOS to the latest version gives the best performance and stability.
+
+For wireless models, make sure you have selected the country where the device will be used, to conform to local regulations.
+
+RouterOS includes many configuration options in addition to what is described in this document. See the [RouterOS documentation](https://mt.lv/help) for an overview. If an IP connection is not available, use the **WinBox** tool (https://mt.lv/winbox) to connect to the MAC address of the device from the LAN side. All access from the Internet port is blocked by default.
+
+For recovery, boot the device from the network, see [Buttons and jumpers](#buttons-and-jumpers).
 
 ## Extension slots and ports
 
@@ -83,7 +87,7 @@ For recovery purposes, it is possible to boot the device for reinstallation, see
 - Ether10 supports 500 mA output power, ~2 V below the input voltage. Power out supports auto-detect to protect devices.
 - One 8-30 V DC power jack.
 - SFP port for SFP module (module not included, works only with Gigabit modules).
-- Built-in wireless AP (2GHz, 802.11b/g/n), with external antennas.
+- Built-in 2.4 GHz 802.11b/g/n wireless access point with external antennas.
 - One USB 2.0 type A port.
 
 ## Buttons and jumpers
@@ -92,9 +96,9 @@ The reset button is located on the back of the device, you will need at least 6m
 
 - Hold this button during boot time until the green LED light starts flashing, release the button to reset RouterOS configuration.
 - Keep holding the reset button until the LED turns solid, then release it to enable CAP mode. The device will then start searching for a CAPsMAN server.
-- To reinstall RouterOS using the [Netinstall](../../docs/tags/netinstall/) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
+- To reinstall RouterOS using the [Netinstall](../../docs/getting-started/installation-and-upgrade/netinstall/) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
   - **Regular Booter:** To enter etherboot mode, press the **Reset** button after powering on the device and waiting 1–2 seconds.
-  - **Backup Booter:** Power off the device. Press and hold the **Reset** button, then power on the device. Wait for the **LED** sequence (blinking → steady → off), then release the button. The device will boot into **BOOTP** mode, ready for RouterOS reinstallation via **Netinstall**. Depending on the model, this may be indicated by the **USR, USER, System**, or **ACT** LED, or by the SFP port LED.
+  - **Backup Booter:** Power off the device. Press and hold the **Reset** button, then power on the device. Wait for the **LED** sequence (blinking → steady → off), then release the button. The device will boot into **BOOTP** mode, ready for RouterOS reinstallation with **Netinstall**. Depending on the model, this may be indicated by the **USR, USER, System**, or **ACT** LED, or by the SFP port LED.
 
 Regardless of the above option used, the system will load the backup RouterBOOT loader if the button is pressed before power is applied to the device. Useful for RouterBOOT debugging and recovery.
 
@@ -107,11 +111,47 @@ Package includes a power supply for powering the device:
 
 ## Specifications
 
-For more information about this product, specification and pictures please visit our web page: https://mikrotik.com/product/RB2011UiAS-2HnD-IN
+| Parameter | Value |
+| --- | --- |
+| **Product code** | RB2011UiAS-2HnD-IN |
+| **Architecture** | MIPSBE |
+| **CPU** | AR9344, 1 core, 600 MHz |
+| **Switch chip model** | AR8327 |
+| **Operating system** | RouterOS, license 5 |
+| **RAM** | 128 MB |
+| **Storage** | 128 MB NAND |
+| **MTBF** | Approximately 200'000 hours at 25 °C |
+| **Wireless 2.4 GHz** | 802.11b/g/n, 2x2, 4 dBi, Wi-Fi 4, 300 Mbit/s |
+| **Ethernet** | 5 × 10/100, 5 × 1G |
+| **SFP ports** | 1 |
+| **USB** | 1, USB type A |
+| **DC inputs** | 2 (DC jack, PoE-IN) |
+| **DC jack input voltage** | 8-30 V |
+| **PoE in** | Passive PoE |
+| **PoE in voltage** | 8-30 V |
+| **PoE-out ports** | Ether10 |
+| **PoE-out** | Passive PoE |
+| **PoE-out max current** | 510 mA |
+| **Max USB current** | 1 A |
+| **Max power consumption** | 11 W |
+| **Cooling type** | Passive |
+| **Dimensions** | 214mm x 86 mm for PCB |
+| **Operating temperature** | -40 °C to +60 °C |
+| **IP rating** | IP20 |
+| **Beeper** | Yes |
+| **PCB temperature monitor** | Yes |
+| **Voltage monitor** | Yes |
+| **Certification** | CE, FCC, IC, EAC, ROHS |
+
+For more information about this product, specifications and pictures please visit our web page: https://mikrotik.com/product/RB2011UiAS-2HnD-IN
 
 ## Operating system support
 
 The device supports RouterOS v7 and above. The specific factory-installed version is listed in `/system resource`. Other operating systems have not been tested.
+
+## Safety notice
+
+To avoid pollution of the environment, please separate the device from household waste and dispose of it in a safe manner, such as in designated waste disposal sites. Familiarize yourself with the procedures for the proper transportation of the equipment to the designated disposal sites in your area.
 
 ## MikroTik mobile app
 
@@ -125,22 +165,19 @@ Use the MikroTik smartphone app to configure your router in the field, or to app
 
 ## Notice
 
-- The Frequency band 5.470-5.725 GHz isn’t allowed for commercial use.
-- In case WLAN devices work with different ranges than the above regulations, then a customized firmware version from the manufacturer/supplier is required to be applied to the end-user equipment and also prevent the end-user from reconfiguration.
-- For Outdoor Usage: End-user requires approval/license from the NTRA.
-- Datasheet for any device is available on the official manufacturer website.
-- Products with the letters “EG” at the end of their serial number have their wireless frequency range limited to 2.400 – 2.4835 GHz, the TX power is limited to 20dBm (EIRP).
-- Products with the letters “EG” at the end of their serial number have their wireless frequency range limited to 5.150 – 5.250 GHz, the TX power is limited to 23dBm (EIRP).
-- Products with the letters “EG” at the end of their serial number have their wireless frequency range limited to 5.250 – 5.350 GHz, the TX power is limited to 20dBm (EIRP).
+- The 5.470-5.725 GHz frequency band is not allowed for commercial use.
+- If WLAN devices work with different ranges than the above regulations, a customized firmware version from the manufacturer or supplier must be applied to the end-user equipment, and the end-user must be prevented from reconfiguration.
+- For outdoor usage, the end-user requires approval or a license from the NTRA.
+- A datasheet for any device is available on the official manufacturer website.
+- Products with the letters "EG" at the end of their serial number have their wireless frequency range limited to 2.400-2.4835 GHz, and the TX power limited to 20 dBm (EIRP).
+- Products with the letters "EG" at the end of their serial number have their wireless frequency range limited to 5.150-5.250 GHz, and the TX power limited to 23 dBm (EIRP).
+- Products with the letters "EG" at the end of their serial number have their wireless frequency range limited to 5.250-5.350 GHz, and the TX power limited to 20 dBm (EIRP).
 
-Please make sure the device has a lock package (firmware version from the manufacturer) which is required to be applied to the end-user equipment to prevent the end-user from reconfiguration. The product will be marked with country code “-EG”. This device needs to be upgraded to the latest version to ensure compliance with local authority regulations! It is the end users responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements. All MikroTik radio devices must be professionally installed.
-
-To avoid pollution of the environment, please separate the device from household waste and dispose of it in a safe manner, such as in designated waste disposal sites. Familiarize yourself with the procedures for the proper transportation of the equipment to the designated disposal sites in your area.
+The device must have a lock package (firmware version from the manufacturer) applied to the end-user equipment to prevent the end-user from reconfiguration. The product is marked with the country code "-EG". Update the device to the latest version to ensure compliance with local authority regulations. It is the end user's responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements. All MikroTik radio devices must be professionally installed.
 
 ## Federal Communication Commission Interference Statement
 
-FCC ID: TV7RB2011-2HND
-
+**FCC ID:** TV7RB2011-2HND
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
 ![](../img/fcc.badge.webp)
@@ -150,12 +187,12 @@ This equipment generates, uses, and can radiate radio frequency energy and, if n
 **FCC Caution:** Any changes or modifications not expressly approved by the party responsible for compliance could void the user's authority to operate this equipment.
 This device complies with Part 15 of the FCC Rules. Operation is subject to the following two conditions: (1) This device may not cause harmful interference, and (2) this device must accept any interference received, including interference that may cause undesired operation. This device and its antenna must not be co-located or operation in conjunction with any other antenna or transmitter.
 **IMPORTANT: Exposure to Radio Frequency Radiation.**
+
 This equipment complies with the FCC RF radiation exposure limits set forth for an uncontrolled environment. This equipment should be installed and operated with a minimum distance of 20 cm between the radiator and any part of your body.
 
 ## Innovation, Science and Economic Development Canada
 
-IC: 7442A-RB20112HND
-
+**IC:** 7442A-RB20112HND
 This device complies with Industry Canada's licence-exempt RSS standard(s). Operation is subject to the following two conditions: (1) this device may not cause interference, and (2) this device must accept any interference, including interference that may cause undesired operation of the device.
 Le présent appareil est conforme aux CNR d'Industrie Canada applicables aux appareils radio exempts de licence. L'exploitation est autorisée aux deux conditions suivantes : (1) l'appareil ne doit pas produire de brouillage, et (2) l'utilisateur de l'appareil doit accepter tout brouillage radioélectrique subi, même si le brouillage est susceptible d'en compromettre le fonctionnement.
 
@@ -166,6 +203,7 @@ Cet appareil numérique de la classe [A] est conforme à la norme NMB-003 du Can
 CAN ICES-003 (A) / NMB-003 (A)
 
 **IMPORTANT: Exposure to Radio Frequency Radiation.**
+
 This equipment complies with the IC radiation exposure limits set forth for an uncontrolled environment. This equipment should be installed and operated with a minimum distance of 20 cm between the radiator and any part of your body.
 Cet équipement est conforme aux limites d'exposition au rayonnement IC définies pour un environnement non contrôlé. Cet équipement doit être installé et utilisé à une distance minimale de 20 cm entre le radiateur et toute partie de votre corps.
 
@@ -194,8 +232,6 @@ Cet équipement est conforme aux limites d'exposition au rayonnement IC définie
 ## Norma Oficial Mexicana
 
 Rango de frecuencia (potencia de salida máxima): 2400-2483.5 MHz (30 dBm). Los canales de frecuencia disponibles pueden variar según el modelo y la certificación del producto.
-
-EFICIENCIA ENERGETICA CUMPLE CON LA NOM-029-ENER-2017.
 
 La operacion de este equipo esta sujeta a las siguientes dos condiciones:
 
@@ -230,6 +266,8 @@ Hereby, Mikrotīkls SIA declares that the radio equipment type RB2011UiAS-2HnD-I
 | --- | --- | --- | --- |
 | 2400-2483.5 MHz | 1 - 13 | 20 dBm | Without any restriction to use in all EU Member States |
 
-** It is the customer's responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements. All MikroTik radio devices must be professionally installed!*
+**It is the customer's responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements. All MikroTik radio devices must be professionally installed.**
 
+:::warning
 This MikroTik device meets Maximum WLAN transmit power limits per ETSI regulations. For more detailed information see Declaration of Conformity above / Dieses MikroTik-Gerät erfüllt die maximalen WLAN Sendeleistung Grenzwerte gemäß ETSI-Bestimmungen. Weitere Informationen finden Sie oben unter Konformitätserklärung / Cet appareil MikroTik respecte les limites maximales de puissance de transmission WLAN conformément aux réglementations ETSI. Pour plus d'informations, voir la déclaration de conformité ci-dessus / Questo dispositivo MikroTik è conforme ai limiti massimi di potenza di trasmissione WLAN in conformità con le normative ETSI. Per ulteriori informazioni, consultare la dichiarazione di conformità sopra / Este dispositivo MikroTik cumple con los límites máximos de potencia de transmisión WLAN de acuerdo con las regulaciones ETSI. Para obtener más información, consulte la declaración de conformidad anterior / Это устройство MikroTik соответствует максимальным пределам мощности передачи WLAN в соответствии с правилами ETSI. Для получения дополнительной информации см. Декларацию соответствия выше.
+:::

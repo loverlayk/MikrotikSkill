@@ -310,7 +310,7 @@ Manufacturer: MikroTikls SIA, Brivibas gatve 214i Riga, Latvia, LV1039.
 
 Hereby, Mikrotīkls SIA declares that the radio equipment type RouterBOARD is in compliance with Directive 2014/53/EU. The full text of the EU declaration of conformity is available at the following internet address: https://mikrotik.com/product/wap_ac_lte_kit
 
-### WLAN / WCDMA / LTE / 5G
+## WLAN / WCDMA / LTE / 5G
 
 | Operating Frequency / Maximum output power Betriebsfrequenz / maximale Ausgangsleistung Fréquence de fonctionnement / puissance de sortie maximale Frequenza operativa / massima potenza di uscita Frecuencia de funcionamiento / potencia de salida máxima Рабочая частота / максимальная выходная мощность | WLAN | 2400-2483.5 MHz / 20 dBm |
 | --- | --- | --- |

@@ -1,5 +1,5 @@
 {
-  "index_sha256": "b4fcacdbd2b4f0c22311d0dfb10af7ca8dfe164e6b92ccbdc6aa710d4fcbfdec",
+  "index_sha256": "d04b2dd35502e4209f75245013e0d71c7f33fd2bfea84f59ebec3f5ccd5ab9f9",
   "pages": {
     "https://manual.mikrotik.com/docs/introduction.md": {
       "title": "Introduction",
@@ -2261,7 +2261,7 @@
       "title": "List of available Apps",
       "markdown_url": "https://manual.mikrotik.com/docs/containers/apps/available-apps.md",
       "path": "docs/containers/apps/available-apps.md",
-      "sha256": "a47097c864ee7e97043127b6ae5573c9aa2cfee627516cf0478e3264fbab583a"
+      "sha256": "76b6e8692ac286e4acd3d91419ceae264b6cd6015c753e5f213329ebeeef5128"
     },
     "https://manual.mikrotik.com/docs/containers/veth.md": {
       "title": "VETH",
@@ -8717,7 +8717,7 @@
       "title": "/tool/traffic-generator/inject",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/tool/traffic-generator/inject.md",
       "path": "docs/cli-reference/tool/traffic-generator/inject.md",
-      "sha256": "c2a180fc813418873aed36e82344886f1fdb9d128f0b6742e9f5b13e9f1a4d37"
+      "sha256": "cda70963c9097f660c12e9b16635c0e9c660f2d34c016e8e32581687edefa008"
     },
     "https://manual.mikrotik.com/docs/cli-reference/tool/traffic-generator/packet-template.md": {
       "title": "/tool/traffic-generator/packet-template",
@@ -9893,7 +9893,7 @@
       "title": "Cube 60G ac",
       "markdown_url": "https://manual.mikrotik.com/hardware/cube-60g-ac.md",
       "path": "hardware/cube-60g-ac.md",
-      "sha256": "5e9cd53c8bb76981a5eb2fc3ef69cbf80229b911b23e079dcc0846fa624a8ed6"
+      "sha256": "9fca27895ef1d462b89ae8c518c11bbd39ab0b971b480c9010999d8001b48448"
     },
     "https://manual.mikrotik.com/hardware/cube-lite60.md": {
       "title": "Cube Lite60",
@@ -9929,13 +9929,13 @@
       "title": "Wireless Wire Cube Pro, Cube 60Pro ac",
       "markdown_url": "https://manual.mikrotik.com/hardware/wireless-wire-cube-pro-cube-60pro-ac.md",
       "path": "hardware/wireless-wire-cube-pro-cube-60pro-ac.md",
-      "sha256": "3cac3e360df464f0da6f2804b47ed8e8763dbad303078212a8a788555667e37b"
+      "sha256": "782c69d2532156007e749923a0c4b12e645c7e0a90e53c33c3df76db86ff830a"
     },
     "https://manual.mikrotik.com/hardware/wireless-wire-cube.md": {
       "title": "Wireless Wire Cube",
       "markdown_url": "https://manual.mikrotik.com/hardware/wireless-wire-cube.md",
       "path": "hardware/wireless-wire-cube.md",
-      "sha256": "b4d7e0ae7b0f6578a66bc696bd61adb267f019b6c01d5de1ed921a149c1af8bb"
+      "sha256": "f9dc644f1347021256b6a519ed5c3ef59937765f5d036ecd113edbe67ea8f772"
     },
     "https://manual.mikrotik.com/hardware/wireless-wire-dish.md": {
       "title": "Wireless Wire Dish",
@@ -10307,199 +10307,199 @@
       "title": "Audience",
       "markdown_url": "https://manual.mikrotik.com/hardware/audience.md",
       "path": "hardware/audience.md",
-      "sha256": "d082841267c558d8bad2d83181ca34b02bf2f108d9a0e282fc6ab5dc3b322429"
+      "sha256": "39118a3133b27548d1b477e694242432d9fa8b8b299a00b3392a660f6937572f"
     },
     "https://manual.mikrotik.com/hardware/cap-ac.md": {
       "title": "cAP ac",
       "markdown_url": "https://manual.mikrotik.com/hardware/cap-ac.md",
       "path": "hardware/cap-ac.md",
-      "sha256": "209810519cd694d762916285e3cde8f1a128b10ff56e82e8049cc888cddbcad3"
+      "sha256": "b3ff18d7ed7e67b6265a999ff19f1a002da3f637a2f7a9195d30a2e1f2b770ea"
     },
     "https://manual.mikrotik.com/hardware/cap-ax.md": {
       "title": "cAP ax",
       "markdown_url": "https://manual.mikrotik.com/hardware/cap-ax.md",
       "path": "hardware/cap-ax.md",
-      "sha256": "90f2391fb952a7867f20ed595b52dda881761ee190deb70f824f926257bae9c2"
+      "sha256": "8c26e542704ea0717f49a4cf8a94b71792cf565dc606071f5ba6377a037139ca"
     },
     "https://manual.mikrotik.com/hardware/cap-lite.md": {
       "title": "cAP lite",
       "markdown_url": "https://manual.mikrotik.com/hardware/cap-lite.md",
       "path": "hardware/cap-lite.md",
-      "sha256": "5759b300bfcb776eff403757d3dbf6e57c2ac19051d05230d4d9f2de5c4c07d6"
+      "sha256": "44cd3faa271d9d602c284ff8af8a8322003350c9e3a779892f81f2adec000f28"
     },
     "https://manual.mikrotik.com/hardware/cap-xl-ac.md": {
       "title": "cAP XL ac",
       "markdown_url": "https://manual.mikrotik.com/hardware/cap-xl-ac.md",
       "path": "hardware/cap-xl-ac.md",
-      "sha256": "c85b2456bb8a215f364d9d9cf34d0e9c8c6f85ab8f7d1dd087f0b27428f6631e"
+      "sha256": "a19ea20b6f5c45cd523834a648b5fefad0ca05b98ea8d71ce7b88d04c8de2ffd"
     },
     "https://manual.mikrotik.com/hardware/cap.md": {
       "title": "cAP",
       "markdown_url": "https://manual.mikrotik.com/hardware/cap.md",
       "path": "hardware/cap.md",
-      "sha256": "f7d02b3458a2b75ce9071672b9fabe310efa1e2293a76cb55020940a6a6798a0"
+      "sha256": "2c379ab528a75f783293024cbc6d1e3a11d0625be5184adace3b354cd2fda210"
     },
     "https://manual.mikrotik.com/hardware/chateau-pro-ax.md": {
       "title": "Chateau PRO ax",
       "markdown_url": "https://manual.mikrotik.com/hardware/chateau-pro-ax.md",
       "path": "hardware/chateau-pro-ax.md",
-      "sha256": "316c9f9aab182f11b33bea6da582e9c4ff6481506f4c5f3e03bad689b727a216"
+      "sha256": "e28ce7b7c0c02390c62ce54f11dc7d2a6e93e4e1d36d159670a1e200931dc742"
     },
     "https://manual.mikrotik.com/hardware/hap-ac-2.md": {
       "title": "hAP acÂ²",
       "markdown_url": "https://manual.mikrotik.com/hardware/hap-ac-2.md",
       "path": "hardware/hap-ac-2.md",
-      "sha256": "72c20fd49ce3473200ca2a8c50f26cce1ea1cf0f937a4b5cc5aac186033ff56c"
+      "sha256": "68754c31341b8c182762e3267dfb3f532fccd69f888ad95c46bb435c23ff92c8"
     },
     "https://manual.mikrotik.com/hardware/hap-ac-lite-tc.md": {
       "title": "hAP ac lite TC",
       "markdown_url": "https://manual.mikrotik.com/hardware/hap-ac-lite-tc.md",
       "path": "hardware/hap-ac-lite-tc.md",
-      "sha256": "465617d38c65c3f2684bab875179add77e5a9073d887ad5b427dd183b6182303"
+      "sha256": "2423ae55e0bf36dc3de00e394aca8ec139f0d6092491d320e0fa2bd8e5bb6fe9"
     },
     "https://manual.mikrotik.com/hardware/hap-ac-lite.md": {
       "title": "hAP ac lite",
       "markdown_url": "https://manual.mikrotik.com/hardware/hap-ac-lite.md",
       "path": "hardware/hap-ac-lite.md",
-      "sha256": "ebcc4ddf693db8292e38bad19b2d995bd7f15c57998c034722c8a73e88a76495"
+      "sha256": "95f23bbb6ba379ac752ce995a6caa5b15c7a4a73f5599365d9baa4be72ee6b1f"
     },
     "https://manual.mikrotik.com/hardware/hap-ac.md": {
       "title": "hAP ac",
       "markdown_url": "https://manual.mikrotik.com/hardware/hap-ac.md",
       "path": "hardware/hap-ac.md",
-      "sha256": "e22b542ebd4b64fe6a1b85200eb8541e2867624967ba8d718166546dea99ce0e"
+      "sha256": "93614802b3aa0dc18dec183e2530c7af5c172137271e7dee8d52ab33385bad76"
     },
     "https://manual.mikrotik.com/hardware/hap-ac3.md": {
       "title": "hAP ac3",
       "markdown_url": "https://manual.mikrotik.com/hardware/hap-ac3.md",
       "path": "hardware/hap-ac3.md",
-      "sha256": "9e6bf5b4d477bc5920a66271aef14e7d88c14100d4821f08cdeae14f0f2fd89b"
+      "sha256": "c549175ca60e39ffc696d661f21e62aa502d80a044851569153c724913b91709"
     },
     "https://manual.mikrotik.com/hardware/hap-ax-2.md": {
       "title": "hAP axÂ²",
       "markdown_url": "https://manual.mikrotik.com/hardware/hap-ax-2.md",
       "path": "hardware/hap-ax-2.md",
-      "sha256": "93dea8a4521ff0ce5f3646594eda7063067c08703c3ec41907aa1b9993d6f174"
+      "sha256": "7ee40a3e0fc7f2d24e5fb7c1cc13a259237f56d933f2f7fdd2a149647d508267"
     },
     "https://manual.mikrotik.com/hardware/hap-ax-3.md": {
       "title": "hAP axÂ³",
       "markdown_url": "https://manual.mikrotik.com/hardware/hap-ax-3.md",
       "path": "hardware/hap-ax-3.md",
-      "sha256": "36160a4cf880421cbe56ec3b695c4662cd7f7b78025b7324a8e2441f6363fa4f"
+      "sha256": "3cf4bfca56dff584a28fab9d457db85ec3d7c7775897a86d5497e06938d0fcc6"
     },
     "https://manual.mikrotik.com/hardware/hap-ax-lite-lte6.md": {
       "title": "hAP ax lite LTE6",
       "markdown_url": "https://manual.mikrotik.com/hardware/hap-ax-lite-lte6.md",
       "path": "hardware/hap-ax-lite-lte6.md",
-      "sha256": "7855a92597c9bc2d9de83cafab605fdb70282fdf26b00fe74ede210df591d6a8"
+      "sha256": "e87a47f5c20aa4c62aa2f727fcf12782e147d494a896b1a9a6fa130e430e01db"
     },
     "https://manual.mikrotik.com/hardware/hap-ax-lite.md": {
       "title": "hAP ax lite",
       "markdown_url": "https://manual.mikrotik.com/hardware/hap-ax-lite.md",
       "path": "hardware/hap-ax-lite.md",
-      "sha256": "68c69465bdd80ac2f9c7be9067dff8a2e6fc2dac5c43fca02eec3d2380980184"
+      "sha256": "38fa3b85990a1b4ac5af4db17754039eaf6e6d18d0c7ca9d024acf07510cd3bd"
     },
     "https://manual.mikrotik.com/hardware/hap-ax-s.md": {
       "title": "hAP ax S",
       "markdown_url": "https://manual.mikrotik.com/hardware/hap-ax-s.md",
       "path": "hardware/hap-ax-s.md",
-      "sha256": "38170c7f2cd57f73d0c9a1eecf7f85ed8d5bfacd7e35b390e8c4849b612e602c"
+      "sha256": "c17e0543060b47229d1ee84b18f53fdbc6150d40bcae9aa7f63719f22e16d4e4"
     },
     "https://manual.mikrotik.com/hardware/hap-be-lite.md": {
       "title": "hAP be lite",
       "markdown_url": "https://manual.mikrotik.com/hardware/hap-be-lite.md",
       "path": "hardware/hap-be-lite.md",
-      "sha256": "c626b7c75496c782e118f681aa68147c1d94c5f77cf3fb995ed14d972f5fe8f9"
+      "sha256": "d120a041e61dc181a8fc8e986a23bc00c606f98d1128003b79bb0d58bf1e0843"
     },
     "https://manual.mikrotik.com/hardware/hap-be-media.md": {
       "title": "hAP beÂ³ Media",
       "markdown_url": "https://manual.mikrotik.com/hardware/hap-be-media.md",
       "path": "hardware/hap-be-media.md",
-      "sha256": "9eabdf7915747075e80554c870f185f5aab2e12261ab4d69fb01bff3012d35ed"
+      "sha256": "6aec6b3dde568511032be310fb3f63898e7a41f9c226d0d3cc4b707c568eadcb"
     },
     "https://manual.mikrotik.com/hardware/hap-lite-tc.md": {
       "title": "hAP lite TC",
       "markdown_url": "https://manual.mikrotik.com/hardware/hap-lite-tc.md",
       "path": "hardware/hap-lite-tc.md",
-      "sha256": "98f9016e3ac6b1f0bf7389a4fe1deac7bdea7abe190e9d2f2c10ccd50d2c014e"
+      "sha256": "f41c35f71f07fe664f2348a16111352cce04170155a7d2998bab9e999ceadc5f"
     },
     "https://manual.mikrotik.com/hardware/hap-lite.md": {
       "title": "hAP lite",
       "markdown_url": "https://manual.mikrotik.com/hardware/hap-lite.md",
       "path": "hardware/hap-lite.md",
-      "sha256": "da895397474cac53bf1fbc29b67ec1b47d5011fef1adbd1474c08ba081f7ae1b"
+      "sha256": "3b3f9e641a9a74bb24bc14f2f98cb5b4e4714087631f0765e1c941876a6633c1"
     },
     "https://manual.mikrotik.com/hardware/hap-mini.md": {
       "title": "hAP mini",
       "markdown_url": "https://manual.mikrotik.com/hardware/hap-mini.md",
       "path": "hardware/hap-mini.md",
-      "sha256": "a5b18ccb3f167f64e46d5dccf49ade229772dedc9a0af0c3decc4501235a8351"
+      "sha256": "6bc4f69fbf43d85c5d69500711c043132ac087f1c5aa36f7b61b2457810dbece"
     },
     "https://manual.mikrotik.com/hardware/hap.md": {
       "title": "hAP",
       "markdown_url": "https://manual.mikrotik.com/hardware/hap.md",
       "path": "hardware/hap.md",
-      "sha256": "e66b72defa09abc9e52cf151ab46a4b930ebf5bd70d4df39c960951a42cf612b"
+      "sha256": "9752ab9f2babd205e0e8de85c044f55881be1a78900d11fe883041d1ca1276cb"
     },
     "https://manual.mikrotik.com/hardware/l009uigs-2haxd-in.md": {
       "title": "L009UiGS-2HaxD-IN",
       "markdown_url": "https://manual.mikrotik.com/hardware/l009uigs-2haxd-in.md",
       "path": "hardware/l009uigs-2haxd-in.md",
-      "sha256": "7842a897152180118622b1e289f842bd79862c0daa3041be7b1b1b839ba17576"
+      "sha256": "9b86dbbc12aff7300607640e4bac770f511c5250f8264fea87d83368a60ea615"
     },
     "https://manual.mikrotik.com/hardware/map-lite.md": {
       "title": "mAP lite",
       "markdown_url": "https://manual.mikrotik.com/hardware/map-lite.md",
       "path": "hardware/map-lite.md",
-      "sha256": "a61e3a16ac05ea812261a5ac6a3d924fed64f2139283dba32f7e08f8ec9a723e"
+      "sha256": "fb6dbed33f862f881ee7953d7db4b287d1b2bccf1c8d7c874e461f04a40b2d95"
     },
     "https://manual.mikrotik.com/hardware/map.md": {
       "title": "mAP",
       "markdown_url": "https://manual.mikrotik.com/hardware/map.md",
       "path": "hardware/map.md",
-      "sha256": "aca7eb588fe40d8c7885341137232f45eb69a8af06ff03e98c9ae0cee49f92b5"
+      "sha256": "0a4a4fe6327a1d4880bd42a7158bad98d7108a12550d1356a493fb3425a995b0"
     },
     "https://manual.mikrotik.com/hardware/rb2011uias-2hnd-in.md": {
       "title": "RB2011UiAS-2HnD-IN",
       "markdown_url": "https://manual.mikrotik.com/hardware/rb2011uias-2hnd-in.md",
       "path": "hardware/rb2011uias-2hnd-in.md",
-      "sha256": "5f509deb90b2439cf57f7329ee38813df882a43310e5cc28fe6dfa55ae8fe224"
+      "sha256": "94e81d9b2c24ef5d8709f5bb3ac41e34f745c787db15e07f79052ed156c4eb5c"
     },
     "https://manual.mikrotik.com/hardware/rb4011igs-plus-5hacq2hnd-in.md": {
       "title": "RB4011iGS+5HacQ2HnD-IN",
       "markdown_url": "https://manual.mikrotik.com/hardware/rb4011igs-plus-5hacq2hnd-in.md",
       "path": "hardware/rb4011igs-plus-5hacq2hnd-in.md",
-      "sha256": "2575054f80f773f9fbd9847caea7d8cdfab37ec47efc0322d9a37f6a82dbc47a"
+      "sha256": "f76d7d7f90b8e74070ed4f8c2d05d32ca9b7dc06546f0cb275ceb8ab8c460c33"
     },
     "https://manual.mikrotik.com/hardware/rb951-series.md": {
       "title": "RB951-series",
       "markdown_url": "https://manual.mikrotik.com/hardware/rb951-series.md",
       "path": "hardware/rb951-series.md",
-      "sha256": "c7b3bb0244fa60b702d6c5a3e7599c078539797f7795d6ed0cb981653a12e674"
+      "sha256": "3caa6b51ae87cf3829e27ac702ffd56aba39a6a3ac31342f01d8da0330570649"
     },
     "https://manual.mikrotik.com/hardware/wap-ac.md": {
       "title": "wAP ac",
       "markdown_url": "https://manual.mikrotik.com/hardware/wap-ac.md",
       "path": "hardware/wap-ac.md",
-      "sha256": "4329b17833f922e34f6896805f8b76fec887c3e00ab2948dc526f4d391664a7c"
+      "sha256": "e0957677b7fa7472be26eb6a53b6f60e19034c93099b74724a7345fe45bc99a1"
     },
     "https://manual.mikrotik.com/hardware/wap-ax.md": {
       "title": "wAP ax",
       "markdown_url": "https://manual.mikrotik.com/hardware/wap-ax.md",
       "path": "hardware/wap-ax.md",
-      "sha256": "a1264a06f0e49523eb6d888011309669ad286667270cef2ff63d3ec809cf7ce7"
+      "sha256": "810b1d37bddfce143d7ac831df3801f54dc78cd2eab3da9638ac9272f41b2149"
     },
     "https://manual.mikrotik.com/hardware/wap-series.md": {
       "title": "wAP-series",
       "markdown_url": "https://manual.mikrotik.com/hardware/wap-series.md",
       "path": "hardware/wap-series.md",
-      "sha256": "4b900bb8a47b2aef3e13084bfa24caa6657ec5519a267f02a79572b72024c4fa"
+      "sha256": "8872b69382fb178f7d292311ffaf0e6152e447e1103c38a90ddcc948ad39bf8e"
     },
     "https://manual.mikrotik.com/hardware/wsap-ac-lite.md": {
       "title": "wsAP ac lite",
       "markdown_url": "https://manual.mikrotik.com/hardware/wsap-ac-lite.md",
       "path": "hardware/wsap-ac-lite.md",
-      "sha256": "6c9eeda103cdbf540d1bc818e1f1f35a8296297ced70471a585b1f6079f14dd6"
+      "sha256": "f7caf288d35e3faa0aafd774c819741f65eb949446df9d04a52091fdf77fe801"
     },
     "https://manual.mikrotik.com/hardware/interfaces.md": {
       "title": "Interfaces",
@@ -10643,7 +10643,7 @@
       "title": "TG-BT5-OUT",
       "markdown_url": "https://manual.mikrotik.com/hardware/tg-bt5-out.md",
       "path": "hardware/tg-bt5-out.md",
-      "sha256": "74b328f6b894aadacc31781d708020d1efc65eea9ca3fd16acad14ba11bea096"
+      "sha256": "ceb48fe84cefcf56f61aa7ac535f0861e7dfc26f00ac247d4e989844134ca2b8"
     },
     "https://manual.mikrotik.com/hardware/tg-lr-setup-guide.md": {
       "title": "TG-LR82 / TG-LR92 User Manual",
@@ -10667,7 +10667,7 @@
       "title": "wAP LR2 kit",
       "markdown_url": "https://manual.mikrotik.com/hardware/wap-lr2-kit.md",
       "path": "hardware/wap-lr2-kit.md",
-      "sha256": "401aadcf2735e03aa4f87834f6e89daea9ea760821218c0eb53c5e780acdce87"
+      "sha256": "88e036b356565a3ac09b49d0ab45e8fb13729aa1bdb232ef1834209ebfec7ed6"
     },
     "https://manual.mikrotik.com/hardware/wap-lr8g-kit.md": {
       "title": "wAP LR8G kit",
@@ -10679,7 +10679,7 @@
       "title": "wAP LR9 kit",
       "markdown_url": "https://manual.mikrotik.com/hardware/wap-lr9-kit.md",
       "path": "hardware/wap-lr9-kit.md",
-      "sha256": "78029dd9f1d43584e6077902f09ae09ca4d80753474ecf3eb97db7bcbab0381a"
+      "sha256": "dd267cb8b6780dbf26fbd8ae8121094a29b64a94179889d78905e81f3546691d"
     },
     "https://manual.mikrotik.com/hardware/wap-lr9g-kit.md": {
       "title": "wAP LR9G kit",
@@ -10697,7 +10697,7 @@
       "title": "ATLGM&EG18-EA",
       "markdown_url": "https://manual.mikrotik.com/hardware/atlgm-and-eg18-ea.md",
       "path": "hardware/atlgm-and-eg18-ea.md",
-      "sha256": "f350ef6534a27e00758082f8243a38e6b26dbf8bfc159ce544533ca1ea85df11"
+      "sha256": "142a2dd297790e438b1c96f72820e2ba327cb3bafc1265501b2f81da49bdd601"
     },
     "https://manual.mikrotik.com/hardware/atlgm-and-rg520f-eu.md": {
       "title": "ATLGM&RG520F-EU",
@@ -10709,7 +10709,7 @@
       "title": "Audience LTE6 kit",
       "markdown_url": "https://manual.mikrotik.com/hardware/audience-lte6-kit.md",
       "path": "hardware/audience-lte6-kit.md",
-      "sha256": "8b15caeea82b264a44948043c8964ba1126823212af3b616d06db96f145daa48"
+      "sha256": "98116ff5edbaadd03a2c96443c694a0d6cce13aa90044df0c9271ba796f3500c"
     },
     "https://manual.mikrotik.com/hardware/cap-lte12-ax.md": {
       "title": "cAP LTE12 ax",
@@ -10721,7 +10721,7 @@
       "title": "Chateau 5G ax",
       "markdown_url": "https://manual.mikrotik.com/hardware/chateau-5g-ax.md",
       "path": "hardware/chateau-5g-ax.md",
-      "sha256": "7ee18ec47c4a3359f79c80d0451cda40fbe0c266c6eb39d187ca21d9f9a62b52"
+      "sha256": "5395ffddb8d58535c19354302914abdb0fc8fc1c23b2d1784aadfd202806b5d0"
     },
     "https://manual.mikrotik.com/hardware/chateau-5g-r16.md": {
       "title": "Chateau 5G R16",
@@ -10739,13 +10739,13 @@
       "title": "Chateau 5G",
       "markdown_url": "https://manual.mikrotik.com/hardware/chateau-5g.md",
       "path": "hardware/chateau-5g.md",
-      "sha256": "0432741bace9361588b16fa3f9f9d16ff7f9c1ffc6480f32af269cb572aadb32"
+      "sha256": "2b379145b99788877464fa8d009e396634f45b0d703521e4ca8bd33c037bff4d"
     },
     "https://manual.mikrotik.com/hardware/chateau-lte12.md": {
       "title": "Chateau LTE12",
       "markdown_url": "https://manual.mikrotik.com/hardware/chateau-lte12.md",
       "path": "hardware/chateau-lte12.md",
-      "sha256": "cf5f5d7153ff8e7bfee76e35d8cb234c62c38063f59fb4b1e611590d21c8f9e2"
+      "sha256": "c03dc3e533d67ba788a90a88b53d3c06bc67dad3b91af46cdae8eb7f8acf8830"
     },
     "https://manual.mikrotik.com/hardware/chateau-lte18-ax.md": {
       "title": "Chateau LTE18 ax",
@@ -10787,7 +10787,7 @@
       "title": "hAP ac3 LTE6 kit",
       "markdown_url": "https://manual.mikrotik.com/hardware/hap-ac3-lte6-kit.md",
       "path": "hardware/hap-ac3-lte6-kit.md",
-      "sha256": "dbc6d4e3ec0ad86dd22f71e2bed3ee48a5ddf5e91feb83f257134275b7ddbe5b"
+      "sha256": "2a685b2dc608ffb516e41d748dbf5152393bcceebaac9df7d330118dce8b6cfd"
     },
     "https://manual.mikrotik.com/hardware/intercell.md": {
       "title": "Intercell",
@@ -10853,7 +10853,7 @@
       "title": "LtAP mini kit-series",
       "markdown_url": "https://manual.mikrotik.com/hardware/ltap-mini-kit-series.md",
       "path": "hardware/ltap-mini-kit-series.md",
-      "sha256": "a4bc03b17a3d8ec03c31110451ec418e9083a70c6273b32dfa52c046b2947c9f"
+      "sha256": "11a9931d9a48c546f0314d5ce459f1b9e0ff01b829a02ae510774245a3e153c9"
     },
     "https://manual.mikrotik.com/hardware/ltap-mini.md": {
       "title": "LtAP mini",
@@ -10901,7 +10901,7 @@
       "title": "wAP ac kit-series",
       "markdown_url": "https://manual.mikrotik.com/hardware/wap-ac-kit-series.md",
       "path": "hardware/wap-ac-kit-series.md",
-      "sha256": "e2b8b99dd3b2fb9ffe201d43f63cd73ed9cace54c76850186a370fd96eef42be"
+      "sha256": "4767dab058d11d13678b4aebac500ff1f5b4afe39d95d8cab3b9a9d14d3b96ea"
     },
     "https://manual.mikrotik.com/hardware/wap-ax-lte7-kit.md": {
       "title": "wAP ax LTE7 kit",
@@ -10913,7 +10913,7 @@
       "title": "wAP kit-series",
       "markdown_url": "https://manual.mikrotik.com/hardware/wap-kit-series.md",
       "path": "hardware/wap-kit-series.md",
-      "sha256": "d17f50d5b26fecf60aefb0887ee14b008f6bd3a9bdfe0450ac66c4f1bb476696"
+      "sha256": "0b3c322e50f94219b5c888f2fc3616c4f3fec0fca724951cf42faf69991d9148"
     },
     "https://manual.mikrotik.com/hardware/wap-lte-kit-2024.md": {
       "title": "wAP LTE kit (2024)",
@@ -11399,7 +11399,7 @@
       "title": "NetMetal-series",
       "markdown_url": "https://manual.mikrotik.com/hardware/netmetal-series.md",
       "path": "hardware/netmetal-series.md",
-      "sha256": "117ddc4e094720724094d07cff05e93c10874c10fb065b2b8ad2328909af44ea"
+      "sha256": "2e0afaf9990909f7a5913e2152249ad7e3c1f8169fc922995d535c45cd6ed776"
     },
     "https://manual.mikrotik.com/hardware/omnitik-series.md": {
       "title": "OmniTIK series",

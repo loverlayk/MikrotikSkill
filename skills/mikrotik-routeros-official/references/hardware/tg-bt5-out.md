@@ -196,7 +196,7 @@ Manufacturer: MikroTikls SIA, Brivibas gatve 214i Riga, Latvia, LV1039.
 
 Hereby, Mikrotīkls SIA declares that the radio equipment type TG-BT5-OUT is in compliance with Directive 2014/53/EU. The full text of the EU declaration of conformity is available at the following internet address: https://mikrotik.com/products
 
-### WLAN / Bluetooth / LTE
+## WLAN / Bluetooth / LTE
 
 | (EN) Operating Frequency / Maximum output power (DE) Betriebsfrequenz / maximale Ausgangsleistung (FR) Fréquence de fonctionnement / puissance de sortie maximale (IT) Frequenza operativa / massima potenza di uscita (ES) Frecuencia de funcionamiento / potencia de salida máxima (RU) Рабочая частота / максимальная выходная мощность | Bluetooth | 2400-2483.5 MHz / 3.5 dBm |
 | --- | --- | --- |

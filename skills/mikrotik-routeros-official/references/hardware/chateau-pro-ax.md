@@ -24,7 +24,7 @@ A Wi-Fi 6 home access point for the advanced users – it comes with an exceptio
 
 **Exposure to Radio Frequency Radiation:** This MikroTik equipment complies with the FCC, IC, and European Union radiation exposure limits set forth for an uncontrolled environment. This MikroTik device should be installed and operated no closer than 20 centimeters from your body, occupational user, or the general public.
 
-## Setup
+## Quickstart
 
 - Ensure your Internet Service Provider (ISP) allows hardware changes and automatically assigns an IP address;
 - Connect the ISP cable to the Ethernet1 port;
@@ -33,7 +33,7 @@ A Wi-Fi 6 home access point for the advanced users – it comes with an exceptio
 - Establish a connection using a mobile application. Alternatively, use WebFig in a web browser or the "WinBox" configuration tool at https://mt.lv/winbox. **Multiple configuration methods are available to ensure accessibility;**
 - Start configuration within the chosen tool, using the default IP address 192.168.88.1. If the IP address is unavailable, use WinBox and choose the "Neighbors" tab to find the device;
 - Proceed to connect using the MAC address. The username is "admin", and there is no password (or, for some models, check user and wireless passwords on the sticker);
-- Click the "Check for updates" button and update RouterOS to the latest version;
+- Select the "Check for updates" button and update RouterOS to the latest version;
 - For a manual update of the device, visit mikrotik.com, select your model, and locate the required packages in the "Downloads" section;
 - Upload downloaded packages to the WebFig or WinBox "Files" menu and reboot the device;
 - By upgrading your RouterOS software to the latest version, you can ensure optimal performance, stability, and security updates;
@@ -49,36 +49,21 @@ Use the MikroTik smartphone app to configure your router in the field, or to app
 
 - Scan the QR code and choose your preferred OS.
 - Install and open the application.
-- Click Connect to establish a connection to your device through a wireless network (check the wireless passwords on the sticker).
+- Select **Connect** to establish a connection to your device through a wireless network. Check the wireless passwords on the sticker.
 - The username is "**admin**" and there is no password (or, for some models, check user and wireless passwords on the sticker).
 - Choose Quick Setup and the application will guide you through all basic configuration settings in a couple of easy steps.
 - An advanced menu is available to fully configure all necessary settings.
 
 ## Extension slots and ports
 
-- Product code: H53UiG-5HaxQ2HaxQ
-- CPU: Quad-Core IPQ-8072A 2208 MHz
-- CPU architecture: ARM 64bit
-- Size of RAM: 1 GB
-- RAM type: DDR3
-- Storage: 128 MB, NAND.
-- Number of 1G Ethernet: ports 5
-- Number of 1G Ethernet ports with Passive PoE output, up to 57V and a maximum of 0.6A ports: 1, Ether5
-- Number of USB ports: 1, USB 3.0 type A
-- Switch chip model: IPQ-8072
-- Wireless interface model: QCN-5024 (2.4 GHz), QCN-5054 (5 GHz)
-- Wireless: 2.4 GHz 802.11b/g/n/ax 4x4 MIMO, 5 GHz 802.11a/n/ac/ax 4x4 MIMO
-- WiFi speed: AX3600
-- Dimensions 240 x 156 x 44 mm
-- Operating system RouterOS v7, License level 6
-- Operating temperature -40°C to +70°C
-- IP 20
+- 5 individual 10/100/1000 Gigabit Ethernet ports, supporting automatic cross/straight cable correction (Auto MDI/X), so you can use either straight or cross-over cables for connecting to other network devices.
+- One USB 3.0 type-A port.
 
 ## Mounting
 
 The device is designed to be used indoors, by placing it on the desktop.
 
-We recommend using CAT5 shielded cable. When using and installing this device please pay attention to the Maximum Permissible Exposure (MPE) safety distance with a minimum of 20 cm between the radiator and your body.
+Use CAT5 shielded cable. Install and use this device with a minimum distance of 20 cm between the radiator and your body.
 
 ## Powering
 
@@ -92,9 +77,11 @@ We recommend using CAT5 shielded cable. When using and installing this device pl
 
 ## Configuration
 
-We recommend checking for updates frequently to receive the latest updates for your RouterOS software to ensure the best performance and stability.
-RouterOS includes many configuration options in addition to what is described in this document. We suggest starting here to get yourself accustomed to the possibilities: https://mt.lv/help In case an IP connection is not available, the WinBox tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default).
-For recovery purposes, it is possible to boot the device for reinstallation, see the [Reset button](#reset-button).
+Check for updates frequently to receive the latest updates for your RouterOS software.
+
+RouterOS includes many configuration options in addition to what is described in this document. See the [RouterOS documentation](https://mt.lv/help) for an overview. If an IP connection is not available, use the **WinBox** tool (https://mt.lv/winbox) to connect to the MAC address of the device from the LAN side. All access from the Internet port is blocked by default.
+
+For recovery, boot the device from the network, see [Reset button](#reset-button).
 
 ## Mode button
 
@@ -126,7 +113,7 @@ The reset button has three functions:
 - Keep holding the reset button until the LED turns solid, then release it to enable CAP mode. The device will then start searching for a CAPsMAN server.
 - To reinstall RouterOS using the [Netinstall](../../docs/tags/netinstall/) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
   - **Regular Booter:** To enter etherboot mode, press the **Reset** button after powering on the device and waiting 1–2 seconds.
-  - **Backup Booter:** Power off the device. Press and hold the **Reset** button, then power on the device. Wait for the **LED** sequence (blinking → steady → off), then release the button. The device will boot into **BOOTP** mode, ready for RouterOS reinstallation via **Netinstall**. Depending on the model, this may be indicated by the **USR, USER, System**, or **ACT** LED, or by the SFP port LED.
+  - **Backup Booter:** Power off the device. Press and hold the **Reset** button, then power on the device. Wait for the **LED** sequence (blinking → steady → off), then release the button. The device will boot into **BOOTP** mode, ready for RouterOS reinstallation with **Netinstall**. Depending on the model, this may be indicated by the **USR, USER, System**, or **ACT** LED, or by the SFP port LED.
 
 Regardless of the above option used, the system will load the backup RouterBOOT loader if the button is pressed before power is applied to the device. Useful for RouterBOOT debugging and recovery.
 
@@ -136,6 +123,47 @@ The package includes the following accessories that come with the device:
 
 - ADAPT1_ EU/US Switching Power Supply 48 V, 1.35 A.
 
+## Specifications
+
+| Parameter | Value |
+| --- | --- |
+| **Product code** | H53UiG-5HaxQ2HaxQ |
+| **Architecture** | ARM 64bit |
+| **CPU** | IPQ-8072A, 4 cores, 2208 MHz |
+| **Switch chip model** | IPQ-8072 |
+| **Operating system** | RouterOS, license 6 |
+| **RAM** | 1 GB |
+| **Storage** | 128 MB NAND |
+| **MTBF** | Approximately 200'000 hours at 25 °C |
+| **Wi-Fi speed** | AX3600 |
+| **Wireless 2.4 GHz** | 802.11b/g/n/ax, 4x4, 5 dBi, Wi-Fi 6, 1148 Mbit/s |
+| **Wireless 5 GHz** | 802.11a/n/ac/ax, 4x4, 6 dBi, Wi-Fi 6, 2400 Mbit/s |
+| **Ethernet** | 5 × 1G |
+| **USB** | 1, USB 3.0 type A |
+| **DC inputs** | 1 (DC jack) |
+| **DC jack input voltage** | 18-57 V |
+| **PoE-out ports** | Ether5 |
+| **PoE-out** | Passive PoE up to 57 V |
+| **PoE-out max current** | 0.600 A |
+| **PoE-out total power** | 22.8 |
+| **Max USB current** | 1.5 A |
+| **Max power consumption** | 55 W (Networked standby (HiNA) ≤ 8 W) |
+| **Max power consumption without attachments** | 18 W |
+| **Cooling type** | Passive |
+| **Operating temperature** | -40 °C to +70 °C |
+| **IP rating** | IP20 |
+| **Mode button** | Yes |
+| **CPU temperature monitor** | Yes |
+| **PCB temperature monitor** | Yes |
+| **Voltage monitor** | Yes |
+| **Certification** | CE, FCC, IC, EAC, ROHS |
+
+For more information about this product, specifications and pictures please visit our web page: https://mikrotik.com/product/chateau_pro_ax
+
 ## Operating system support
 
 The device supports RouterOS v7 and above. The specific factory-installed version is listed in `/system resource`. Other operating systems have not been tested.
+
+## Safety notice
+
+To avoid pollution of the environment, please separate the device from household waste and dispose of it in a safe manner, such as in designated waste disposal sites. Familiarize yourself with the procedures for the proper transportation of the equipment to the designated disposal sites in your area.

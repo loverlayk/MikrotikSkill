@@ -22,7 +22,7 @@ A wireless dual-band router with 5 Gigabit Ethernet ports and external high gain
 - **Do not power on without antennas connected!**
 - It is the customer's responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements. All MikroTik radio devices must be professionally installed.
 
-## Setup
+## Quickstart
 
 - Ensure your Internet Service Provider (ISP) allows hardware changes and automatically assigns an IP address;
 - Connect the ISP cable to the Ethernet1 port;
@@ -31,7 +31,7 @@ A wireless dual-band router with 5 Gigabit Ethernet ports and external high gain
 - Establish a connection using a mobile application. Alternatively, use WebFig in a web browser or the "WinBox" configuration tool at https://mt.lv/winbox. **Multiple configuration methods are available to ensure accessibility;**
 - Start configuration within the chosen tool, using the default IP address 192.168.88.1. If the IP address is unavailable, use WinBox and choose the "Neighbors" tab to find the device;
 - Proceed to connect using the MAC address. The username is "admin", and there is no password (or, for some models, check user and wireless passwords on the sticker);
-- Click the "Check for updates" button and update RouterOS to the latest version;
+- Select the "Check for updates" button and update RouterOS to the latest version;
 - For a manual update of the device, visit mikrotik.com, select your model, and locate the required packages in the "Downloads" section;
 - Upload downloaded packages to the WebFig or WinBox "Files" menu and reboot the device;
 - By upgrading your RouterOS software to the latest version, you can ensure optimal performance, stability, and security updates;
@@ -47,8 +47,8 @@ Use the MikroTik smartphone app to configure your router in the field, or to app
 
 - Scan QR code and choose your preferred OS.
 - Install and open the application.
-- By default, the IP address and user name will be already entered.
-- Click Connect to establish a connection to your device through a wireless network.
+- By default, the IP address and username will be already entered.
+- Select **Connect** to establish a connection to your device through a wireless network.
 - Choose Quick setup and the application will guide you through all basic configuration settings in a couple of easy steps.
 - An advanced menu is available to fully configure all necessary settings.
 
@@ -62,7 +62,7 @@ The power consumption under maximum load can reach 12 W, with attachments 30 W.
 
 ## Base plate mounting instruction
 
-- The base plate comes with the package, in order to assemble please follow these instructions.
+- The base plate comes with the package. To assemble it, follow these instructions.
 - Place the small tip of the base plate into the case on the bottom of the device and fold it down.
 ![](../img/worddav24b1d64ed0ba87fc5941c2aed74b449f.webp)
 - While holding with both hands, use fingers to slightly press it and push down till it locks, follow the sequence on the illustration.
@@ -70,9 +70,11 @@ The power consumption under maximum load can reach 12 W, with attachments 30 W.
 
 ## Configuration
 
-Once logged in, we recommend clicking the "Check for updates" button in the QuickSet menu, as updating your RouterOS software to the latest version ensures the best performance and stability. Please make sure you have selected the country where the device will be used, to conform with local regulations.
-RouterOS includes many configuration options in addition to what is described in this document. We suggest starting here to get yourself accustomed to the possibilities: https://mt.lv/help In case an IP connection is not available, the WinBox tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default).
-For recovery purposes, it is possible to boot the device for reinstallation, see the [Buttons and jumpers](#buttons-and-jumpers).
+Once logged in, select the "Check for updates" button in the QuickSet menu. Updating RouterOS to the latest version gives the best performance and stability. Please make sure you have selected the country where the device will be used, to conform to local regulations.
+
+RouterOS includes many configuration options in addition to what is described in this document. See the [RouterOS documentation](https://mt.lv/help) for an overview. If an IP connection is not available, use the **WinBox** tool (https://mt.lv/winbox) to connect to the MAC address of the device from the LAN side. All access from the Internet port is blocked by default.
+
+For recovery, boot the device from the network, see [Buttons and jumpers](#buttons-and-jumpers).
 
 First-time configuration https://mt.lv/configuration;
 
@@ -92,7 +94,7 @@ Warning! This equipment should be installed and operated with a minimum distance
 ## Extension slots and ports
 
 - Five Gigabit Ethernet ports, supporting automatic cross/straight cable correction (Auto MDI/X), so you can use either straight or cross-over cables for connecting to other network devices.
-- Integrated Wireless 5GHz, 802.11a/n/ac and 2.4 GHz b/g/n.
+- Integrated 5 GHz 802.11a/n/ac radio and 2.4 GHz 802.11b/g/n radio.
 - USB port.
 
 ## Buttons and jumpers
@@ -101,9 +103,9 @@ The reset button has three functions:
 
 - Hold this button during boot time until the green LED light starts flashing, release the button to reset RouterOS configuration.
 - Keep holding the reset button until the LED turns solid, then release it to enable CAP mode. The device will then start searching for a CAPsMAN server.
-- To reinstall RouterOS using the [Netinstall](../../docs/tags/netinstall/) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
+- To reinstall RouterOS using the [Netinstall](../../docs/getting-started/installation-and-upgrade/netinstall/) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
   - **Regular Booter:** To enter etherboot mode, press the **Reset** button after powering on the device and waiting 1–2 seconds.
-  - **Backup Booter:** Power off the device. Press and hold the **Reset** button, then power on the device. Wait for the **LED** sequence (blinking → steady → off), then release the button. The device will boot into **BOOTP** mode, ready for RouterOS reinstallation via **Netinstall**. Depending on the model, this may be indicated by the **USR, USER, System**, or **ACT** LED, or by the SFP port LED.
+  - **Backup Booter:** Power off the device. Press and hold the **Reset** button, then power on the device. Wait for the **LED** sequence (blinking → steady → off), then release the button. The device will boot into **BOOTP** mode, ready for RouterOS reinstallation with **Netinstall**. Depending on the model, this may be indicated by the **USR, USER, System**, or **ACT** LED, or by the SFP port LED.
 
 Regardless of the above option used, the system will load the backup RouterBOOT loader if the button is pressed before power is applied to the device. Useful for RouterBOOT debugging and recovery.
 
@@ -117,21 +119,61 @@ The package includes the following accessories that come with the device:
 
 ![](./img/image2021-3-12_8-51-33.webp)
 
+## Specifications
+
+| Parameter | Value |
+| --- | --- |
+| **Product code** | RBD53iG-5HacD2HnD |
+| **Architecture** | ARM 32bit |
+| **CPU** | IPQ-4019, 4 cores, 448-896 (auto) MHz |
+| **Switch chip model** | IPQ-4019 |
+| **Operating system** | RouterOS, license 4 |
+| **RAM** | 256 MB |
+| **Storage** | 128 MB NAND |
+| **MTBF** | Approximately 200'000 hours at 25 °C |
+| **Wi-Fi speed** | AC1200 |
+| **Wireless 2.4 GHz** | 802.11b/g/n, 2x2, 3 dBi, Wi-Fi 4, 300 Mbit/s |
+| **Wireless 5 GHz** | 802.11a/n/ac, 2x2, 5.5 dBi, Wi-Fi 5, 867 Mbit/s |
+| **Ethernet** | 5 × 1G |
+| **USB** | 1, USB type A |
+| **DC inputs** | 2 (DC jack, PoE-IN) |
+| **DC jack input voltage** | 12-28 V |
+| **PoE in** | Passive PoE |
+| **PoE in voltage** | 18-28 V |
+| **PoE-out ports** | Ether5 |
+| **PoE-out** | Passive PoE |
+| **PoE-out max current** | 0.5 A |
+| **Max USB current** | 1 A |
+| **Max power consumption** | 30 W |
+| **Max power consumption without attachments** | 12 W |
+| **Cooling type** | Passive |
+| **Dimensions** | 251 × 129 × 39 mm |
+| **Operating temperature** | -40 °C to +70 °C |
+| **IP rating** | IP20 |
+| **Mode button** | Yes |
+| **Certification** | CE, FCC, IC, EAC, ROHS |
+
+For more information about this product, specifications and pictures please visit our web page: https://mikrotik.com/product/hap_ac3
+
 ## Operating system support
 
 The device supports RouterOS v7 and above. The specific factory-installed version is listed in `/system resource`. Other operating systems have not been tested.
 
+## Safety notice
+
+To avoid pollution of the environment, please separate the device from household waste and dispose of it in a safe manner, such as in designated waste disposal sites. Familiarize yourself with the procedures for the proper transportation of the equipment to the designated disposal sites in your area.
+
 ## Notice
 
-- The Frequency band 5.470-5.725 GHz isn’t allowed for commercial use.
-- In case WLAN devices work with different ranges than the above regulations, then a customized firmware version from the manufacturer/supplier is required to be applied to the end-user equipment and also prevent the end-user from reconfiguration.
-- For Outdoor Usage: End-user requires approval/license from the NTRA.
-- Datasheet for any device is available on the official manufacturer website.
-- Products with the letters “EG” at the end of their serial number have their wireless frequency range limited to 2.400 – 2.4835 GHz, the TX power is limited to 20dBm (EIRP).
-- Products with the letters “EG” at the end of their serial number have their wireless frequency range limited to 5.150 – 5.250 GHz, the TX power is limited to 23dBm (EIRP).
-- Products with the letters “EG” at the end of their serial number have their wireless frequency range limited to 5.250 – 5.350 GHz, the TX power is limited to 20dBm (EIRP).
+- The 5.470-5.725 GHz frequency band is not allowed for commercial use.
+- If WLAN devices work with different ranges than the above regulations, a customized firmware version from the manufacturer or supplier must be applied to the end-user equipment, and the end-user must be prevented from reconfiguration.
+- For outdoor usage, the end-user requires approval or a license from the NTRA.
+- A datasheet for any device is available on the official manufacturer website.
+- Products with the letters "EG" at the end of their serial number have their wireless frequency range limited to 2.400-2.4835 GHz, and the TX power limited to 20 dBm (EIRP).
+- Products with the letters "EG" at the end of their serial number have their wireless frequency range limited to 5.150-5.250 GHz, and the TX power limited to 23 dBm (EIRP).
+- Products with the letters "EG" at the end of their serial number have their wireless frequency range limited to 5.250-5.350 GHz, and the TX power limited to 20 dBm (EIRP).
 
-Please make sure the device has a lock package (firmware version from the manufacturer) which is required to be applied to the end-user equipment to prevent the end-user from reconfiguration. The product will be marked with country code “-EG”. This device needs to be upgraded to the latest version to ensure compliance with local authority regulations! It is the end users responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements. All MikroTik radio devices must be professionally installed.
+The device must have a lock package (firmware version from the manufacturer) applied to the end-user equipment to prevent the end-user from reconfiguration. The product is marked with the country code "-EG". Update the device to the latest version to ensure compliance with local authority regulations. It is the end user's responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements. All MikroTik radio devices must be professionally installed.
 
 ## Federal Communication Commission Interference Statement
 
@@ -154,6 +196,7 @@ This device complies with Part 15 of the FCC Rules. Operation is subject to the 
 Note: This unit was tested with shielded cables on the peripheral devices. Shielded cables must be used with the unit to ensure compliance.
 
 **IMPORTANT: Exposure to Radio Frequency Radiation.**
+
 This equipment complies with the FCC radiation exposure limits set forth for an uncontrolled environment. This equipment should be installed and operated with a minimum distance of 20 cm between the radiator and any part of your body.
 
 ## Innovation, Science and Economic Development Canada
@@ -177,6 +220,7 @@ The device for operation in the band 5150–5250 MHz is only for indoor use to r
 Les dispositifs fonctionnant dans la bande de 5 150 à 5 250 MHz sont réservés uniquement pour une utilisation à l'intérieur afin de réduire les risques de brouillage préjudiciable aux systèmes de satellites mobiles utilisant les mêmes canaux
 
 **IMPORTANT: Exposure to Radio Frequency Radiation.**
+
 This equipment complies with the IC radiation exposure limits set forth for an uncontrolled environment. This equipment should be installed and operated with a minimum distance of 20 cm between the radiator and any part of your body.
 
 ## UKCA Marking
@@ -204,8 +248,6 @@ This equipment complies with the IC radiation exposure limits set forth for an u
 ## Norma Oficial Mexicana
 
 Rango de frecuencia (potencia de salida máxima): 2400-2483.5 MHz (30 dBm), 5725-5850 MHz (30 dBm). Los canales de frecuencia disponibles pueden variar según el modelo y la certificación del producto.
-
-EFICIENCIA ENERGETICA CUMPLE CON LA NOM-029-ENER-2017.
 
 La operacion de este equipo esta sujeta a las siguientes dos condiciones:
 
@@ -243,10 +285,12 @@ Hereby, Mikrotīkls SIA declares that the radio equipment type RBD53iG-5HacD2HnD
 | 5250-5350 MHz | 52 - 64 | 20 dBm | Restricted to indoor use only* |
 | 5470-5725 MHz | 100 - 140 | 27 dBm | Without any restriction to use in all EU Member States |
 
-** It is the customer's responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements. All MikroTik radio devices must be professionally installed!*
+**It is the customer's responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements. All MikroTik radio devices must be professionally installed.**
 
+:::warning
 This MikroTik device meets Maximum WLAN transmit power limits per ETSI regulations. For more detailed information see Declaration of Conformity above / Dieses MikroTik-Gerät erfüllt die maximalen WLAN Sendeleistung Grenzwerte gemäß ETSI-Bestimmungen. Weitere Informationen finden Sie oben unter Konformitätserklärung / Cet appareil MikroTik respecte les limites maximales de puissance de transmission WLAN conformément aux réglementations ETSI. Pour plus d'informations, voir la déclaration de conformité ci-dessus / Questo dispositivo MikroTik è conforme ai limiti massimi di potenza di trasmissione WLAN in conformità con le normative ETSI. Per ulteriori informazioni, consultare la dichiarazione di conformità sopra / Este dispositivo MikroTik cumple con los límites máximos de potencia de transmisión WLAN de acuerdo con las regulaciones ETSI. Para obtener más información, consulte la declaración de conformidad anterior / Это устройство MikroTik соответствует максимальным пределам мощности передачи WLAN в соответствии с правилами ETSI. Для получения дополнительной информации см. Декларацию соответствия выше.
 
 ![](../img/image2020-2-6_16-24-10.badge.webp)
 
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.
+:::

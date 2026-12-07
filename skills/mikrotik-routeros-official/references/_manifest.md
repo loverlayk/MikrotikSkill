@@ -1,9 +1,9 @@
 # MikroTik RouterOS Official Manual — Sync Manifest
 
 Source: https://manual.mikrotik.com/llms.txt
-Index SHA-256: `b4fcacdbd2b4f0c22311d0dfb10af7ca8dfe164e6b92ccbdc6aa710d4fcbfdec`
+Index SHA-256: `d04b2dd35502e4209f75245013e0d71c7f33fd2bfea84f59ebec3f5ccd5ab9f9`
 Pages in current index: 1911
-Pages changed/written: 139
+Pages changed/written: 51
 Pages removed: 0
 Pages failed: 0
 
@@ -1099,7 +1099,7 @@ Pages failed: 0
 - [/tool/traceroute](docs/cli-reference/tool/traceroute.md) `b129acb39449`
 - [/tool/traffic-generator](docs/cli-reference/tool/traffic-generator.md) `cc67d4efc374`
 - [/tool/traffic-generator/inject-pcap](docs/cli-reference/tool/traffic-generator/inject-pcap.md) `e4a5a1ac79fd`
-- [/tool/traffic-generator/inject](docs/cli-reference/tool/traffic-generator/inject.md) `c2a180fc8134`
+- [/tool/traffic-generator/inject](docs/cli-reference/tool/traffic-generator/inject.md) `cda70963c909`
 - [/tool/traffic-generator/packet-template](docs/cli-reference/tool/traffic-generator/packet-template.md) `90a485292ddb`
 - [/tool/traffic-generator/port](docs/cli-reference/tool/traffic-generator/port.md) `f0fae0c3e124`
 - [/tool/traffic-generator/quick](docs/cli-reference/tool/traffic-generator/quick.md) `37761b00ad31`
@@ -1159,7 +1159,7 @@ Pages failed: 0
 - [/zerotier/peer/hint](docs/cli-reference/zerotier/peer/hint.md) `e7651d2f1df5`
 - [Container](docs/containers.md) `2152a88f37d9`
 - [Apps](docs/containers/apps.md) `e6d9ec37b0b8`
-- [List of available Apps](docs/containers/apps/available-apps.md) `a47097c864ee`
+- [List of available Apps](docs/containers/apps/available-apps.md) `76b6e8692ac2`
 - [Pair Claire with Home Assistant on hAP beÂ³ Media](docs/containers/user-guides/claire-homeassistant.md) `2f023ff0baa7`
 - [Container - FreeRADIUS server](docs/containers/user-guides/container-freeradius-server.md) `a9d62fff9974`
 - [Container - HAProxy](docs/containers/user-guides/container-haproxy.md) `23a426faad07`
@@ -1523,17 +1523,17 @@ Pages failed: 0
 - [Accessories](hardware/accessories.md) `df99e7cafda9`
 - [Antennas](hardware/antennas.md) `d2a863864c54`
 - [APA-1](hardware/apa-1.md) `6455377b0c4d`
-- [ATLGM&EG18-EA](hardware/atlgm-and-eg18-ea.md) `f350ef6534a2`
+- [ATLGM&EG18-EA](hardware/atlgm-and-eg18-ea.md) `142a2dd29779`
 - [ATLGM&RG520F-EU](hardware/atlgm-and-rg520f-eu.md) `2c0381f3a089`
-- [Audience LTE6 kit](hardware/audience-lte6-kit.md) `8b15caeea82b`
-- [Audience](hardware/audience.md) `d082841267c5`
+- [Audience LTE6 kit](hardware/audience-lte6-kit.md) `98116ff5edba`
+- [Audience](hardware/audience.md) `39118a3133b2`
 - [BaseBox-series](hardware/basebox-series.md) `b518a20d1396`
-- [cAP ac](hardware/cap-ac.md) `209810519cd6`
-- [cAP ax](hardware/cap-ax.md) `90f2391fb952`
-- [cAP lite](hardware/cap-lite.md) `5759b300bfcb`
+- [cAP ac](hardware/cap-ac.md) `b3ff18d7ed7e`
+- [cAP ax](hardware/cap-ax.md) `8c26e542704e`
+- [cAP lite](hardware/cap-lite.md) `44cd3faa271d`
 - [cAP LTE12 ax](hardware/cap-lte12-ax.md) `2a2be3719744`
-- [cAP XL ac](hardware/cap-xl-ac.md) `c85b2456bb8a`
-- [cAP](hardware/cap.md) `f7d02b3458a2`
+- [cAP XL ac](hardware/cap-xl-ac.md) `a19ea20b6f5c`
+- [cAP](hardware/cap.md) `2c379ab528a7`
 - [CCR1009-7G-1C-1S+PC](hardware/ccr1009-7g-1c-1s-plus-pc.md) `da9d4650b51f`
 - [CCR1009-7G-1C-1S+](hardware/ccr1009-7g-1c-1s-plus.md) `6670874cfff6`
 - [CCR1009-7G-1C-PC](hardware/ccr1009-7g-1c-pc.md) `26b69f536105`
@@ -1548,18 +1548,18 @@ Pages failed: 0
 - [CCR2004-1G-2XS-PCIe](hardware/ccr2004-1g-2xs-pcie.md) `e45bae3afc2a`
 - [CCR2116-12G-4S+](hardware/ccr2116-12g-4s-plus.md) `9b544db8f535`
 - [CCR2216-1G-12XS-2XQ](hardware/ccr2216-1g-12xs-2xq.md) `1f40f82ee85d`
-- [Chateau 5G ax](hardware/chateau-5g-ax.md) `7ee18ec47c4a`
+- [Chateau 5G ax](hardware/chateau-5g-ax.md) `5395ffddb8d5`
 - [Chateau 5G R16](hardware/chateau-5g-r16.md) `477fe996bef8`
 - [Chateau 5G R17 ax](hardware/chateau-5g-r17-ax.md) `e5000784c4b0`
-- [Chateau 5G](hardware/chateau-5g.md) `0432741bace9`
-- [Chateau LTE12](hardware/chateau-lte12.md) `cf5f5d7153ff`
+- [Chateau 5G](hardware/chateau-5g.md) `2b379145b997`
+- [Chateau LTE12](hardware/chateau-lte12.md) `c03dc3e533d6`
 - [Chateau LTE18 ax](hardware/chateau-lte18-ax.md) `501cba106026`
 - [Chateau LTE6 ax](hardware/chateau-lte6-ax.md) `fd60fe3f7f7d`
 - [Chateau LTE6-US](hardware/chateau-lte6-us.md) `574bb254bd92`
 - [Chateau LTE6](hardware/chateau-lte6.md) `1dde9992d8af`
 - [Chateau LTE7 ax](hardware/chateau-lte7-ax.md) `4ec5966c5ec0`
 - [Chateau LTE7](hardware/chateau-lte7.md) `4ee1f69e483d`
-- [Chateau PRO ax](hardware/chateau-pro-ax.md) `316c9f9aab18`
+- [Chateau PRO ax](hardware/chateau-pro-ax.md) `e28ce7b7c0c0`
 - [CME22-2n-BG77](hardware/cme22-2n-bg77.md) `8ba1526a2bfe`
 - [CRS-series](hardware/crs-series.md) `5b74c75e80a3`
 - [CRS106-1C-5S](hardware/crs106-1c-5s.md) `fe067cb55d46`
@@ -1595,7 +1595,7 @@ Pages failed: 0
 - [CSS326-24G-2S+RM](hardware/css326-24g-2s-plus-rm.md) `6808cd43c2c5`
 - [CSS610-8G-2S+IN](hardware/css610-8g-2s-plus-in.md) `49c6f3ffa75d`
 - [CSS610-8P-2S+IN](hardware/css610-8p-2s-plus-in.md) `3d4697c13f9f`
-- [Cube 60G ac](hardware/cube-60g-ac.md) `5e9cd53c8bb7`
+- [Cube 60G ac](hardware/cube-60g-ac.md) `9fca27895ef1`
 - [Cube Lite60](hardware/cube-lite60.md) `ac2c1e49bf40`
 - [Data over Powerlines](hardware/data-over-powerlines.md) `6e064074a8bf`
 - [Disc Lite5 ac](hardware/disc-lite5-ac.md) `8f6ab9a3475d`
@@ -1616,23 +1616,23 @@ Pages failed: 0
 - [GPeRx4](hardware/gperx4.md) `e1a116db9592`
 - [GPERx6](hardware/gperx6.md) `e393aaa57371`
 - [Groove-series](hardware/groove-series.md) `f99efa178330`
-- [hAP acÂ²](hardware/hap-ac-2.md) `72c20fd49ce3`
-- [hAP ac lite TC](hardware/hap-ac-lite-tc.md) `465617d38c65`
-- [hAP ac lite](hardware/hap-ac-lite.md) `ebcc4ddf693d`
-- [hAP ac](hardware/hap-ac.md) `e22b542ebd4b`
-- [hAP ac3 LTE6 kit](hardware/hap-ac3-lte6-kit.md) `dbc6d4e3ec0a`
-- [hAP ac3](hardware/hap-ac3.md) `9e6bf5b4d477`
-- [hAP axÂ²](hardware/hap-ax-2.md) `93dea8a4521f`
-- [hAP axÂ³](hardware/hap-ax-3.md) `36160a4cf880`
-- [hAP ax lite LTE6](hardware/hap-ax-lite-lte6.md) `7855a92597c9`
-- [hAP ax lite](hardware/hap-ax-lite.md) `68c69465bdd8`
-- [hAP ax S](hardware/hap-ax-s.md) `38170c7f2cd5`
-- [hAP be lite](hardware/hap-be-lite.md) `c626b7c75496`
-- [hAP beÂ³ Media](hardware/hap-be-media.md) `9eabdf791574`
-- [hAP lite TC](hardware/hap-lite-tc.md) `98f9016e3ac6`
-- [hAP lite](hardware/hap-lite.md) `da895397474c`
-- [hAP mini](hardware/hap-mini.md) `a5b18ccb3f16`
-- [hAP](hardware/hap.md) `e66b72defa09`
+- [hAP acÂ²](hardware/hap-ac-2.md) `68754c31341b`
+- [hAP ac lite TC](hardware/hap-ac-lite-tc.md) `2423ae55e0bf`
+- [hAP ac lite](hardware/hap-ac-lite.md) `95f23bbb6ba3`
+- [hAP ac](hardware/hap-ac.md) `93614802b3aa`
+- [hAP ac3 LTE6 kit](hardware/hap-ac3-lte6-kit.md) `2a685b2dc608`
+- [hAP ac3](hardware/hap-ac3.md) `c549175ca60e`
+- [hAP axÂ²](hardware/hap-ax-2.md) `7ee40a3e0fc7`
+- [hAP axÂ³](hardware/hap-ax-3.md) `3cf4bfca56df`
+- [hAP ax lite LTE6](hardware/hap-ax-lite-lte6.md) `e87a47f5c20a`
+- [hAP ax lite](hardware/hap-ax-lite.md) `38fa3b85990a`
+- [hAP ax S](hardware/hap-ax-s.md) `c17e0543060b`
+- [hAP be lite](hardware/hap-be-lite.md) `d120a041e61d`
+- [hAP beÂ³ Media](hardware/hap-be-media.md) `6aec6b3dde56`
+- [hAP lite TC](hardware/hap-lite-tc.md) `f41c35f71f07`
+- [hAP lite](hardware/hap-lite.md) `3b3f9e641a9a`
+- [hAP mini](hardware/hap-mini.md) `6bc4f69fbf43`
+- [hAP](hardware/hap.md) `9752ab9f2bab`
 - [hEX lite](hardware/hex-lite.md) `831fdf8f3b38`
 - [hEX PoE lite](hardware/hex-poe-lite.md) `78f7faf3f0d8`
 - [hEX PoE](hardware/hex-poe.md) `c24519dc8c8d`
@@ -1652,7 +1652,7 @@ Pages failed: 0
 - [KNOT LR9 kit](hardware/knot-lr9-kit.md) `096e04cae094`
 - [KNOT LR9G kit](hardware/knot-lr9g-kit.md) `f2fbdba909be`
 - [KNOT](hardware/knot.md) `ea3a7d6a39c6`
-- [L009UiGS-2HaxD-IN](hardware/l009uigs-2haxd-in.md) `7842a8971521`
+- [L009UiGS-2HaxD-IN](hardware/l009uigs-2haxd-in.md) `9b86dbbc12af`
 - [L009UiGS-RM](hardware/l009uigs-rm.md) `988ca83b8a2b`
 - [L11UG-5HaxD](hardware/l11ug-5haxd.md) `d485c2bf400f`
 - [L14G-2ax-BT5-HL9&EG800Q (KNOT Gateway HL9)](hardware/l14g-2ax-bt5-hl9-and-eg800q.md) `55a13f201df7`
@@ -1681,7 +1681,7 @@ Pages failed: 0
 - [LtAP LR8 LTE6 kit](hardware/ltap-lr8-lte6-kit.md) `0cc5154ad917`
 - [LtAP LR8G LTE6 kit](hardware/ltap-lr8g-lte6-kit.md) `5cabf32635c2`
 - [LtAP LTE12 ax](hardware/ltap-lte12-ax.md) `cc8f10d129e9`
-- [LtAP mini kit-series](hardware/ltap-mini-kit-series.md) `a4bc03b17a3d`
+- [LtAP mini kit-series](hardware/ltap-mini-kit-series.md) `11a9931d9a48`
 - [LtAP mini](hardware/ltap-mini.md) `cf4c305e60c6`
 - [LtAP](hardware/ltap.md) `0f434e2a887c`
 - [LTE products](hardware/lte-products.md) `178d5aeacb0a`
@@ -1689,8 +1689,8 @@ Pages failed: 0
 - [MANTBox 52 15s](hardware/mantbox-52-15s.md) `e07fb3661858`
 - [mANTBox ax 15s](hardware/mantbox-ax-15s.md) `20b754b61e4f`
 - [mANTBox-series](hardware/mantbox-series.md) `6cce72637850`
-- [mAP lite](hardware/map-lite.md) `a61e3a16ac05`
-- [mAP](hardware/map.md) `aca7eb588fe4`
+- [mAP lite](hardware/map-lite.md) `fb6dbed33f86`
+- [mAP](hardware/map.md) `0a4a4fe6327a`
 - [Metal 52 ac](hardware/metal-52-ac.md) `41483939a9da`
 - [MQS](hardware/mqs.md) `98f3ae2209ed`
 - [MTP250 series](hardware/mtp250-series.md) `a926a0638338`
@@ -1699,7 +1699,7 @@ Pages failed: 0
 - [netFiber 9](hardware/netfiber-9.md) `e25bef2ce3fe`
 - [NetMetal acÂ²](hardware/netmetal-ac.md) `44f92e7c0d56`
 - [NetMetal ax](hardware/netmetal-ax.md) `551d4b9b97e9`
-- [NetMetal-series](hardware/netmetal-series.md) `117ddc4e0947`
+- [NetMetal-series](hardware/netmetal-series.md) `2e0afaf99909`
 - [netPower 15FR](hardware/netpower-15fr.md) `242b7e83fb3d`
 - [netPower 16P](hardware/netpower-16p.md) `a2f921b6d5f8`
 - [netPower Lite 7R](hardware/netpower-lite-7r.md) `8e991951d1fa`
@@ -1847,12 +1847,12 @@ Pages failed: 0
 - [RB2011iL-IN](hardware/rb2011il-in.md) `1334f4a46a22`
 - [RB2011iL-RM](hardware/rb2011il-rm.md) `af3d6d82f895`
 - [RB2011iLS-IN](hardware/rb2011ils-in.md) `a3d263fcfa17`
-- [RB2011UiAS-2HnD-IN](hardware/rb2011uias-2hnd-in.md) `5f509deb90b2`
+- [RB2011UiAS-2HnD-IN](hardware/rb2011uias-2hnd-in.md) `94e81d9b2c24`
 - [RB2011UiAS-IN](hardware/rb2011uias-in.md) `8f3266d371bd`
 - [RB2011UiAS-RM](hardware/rb2011uias-rm.md) `85a20a2dd6fc`
 - [RB260-series](hardware/rb260-series.md) `aeda8e8eb897`
 - [RB3011UiAS-RM](hardware/rb3011uias-rm.md) `ffb5b5611597`
-- [RB4011iGS+5HacQ2HnD-IN](hardware/rb4011igs-plus-5hacq2hnd-in.md) `2575054f80f7`
+- [RB4011iGS+5HacQ2HnD-IN](hardware/rb4011igs-plus-5hacq2hnd-in.md) `f76d7d7f90b8`
 - [RB4011iGS+RM](hardware/rb4011igs-plus-rm.md) `4a4c0c76141d`
 - [RB450Gx4](hardware/rb450gx4.md) `8bbc57824b85`
 - [RB5009UG+S+IN](hardware/rb5009ug-plus-s-plus-in.md) `f675913ee144`
@@ -1861,7 +1861,7 @@ Pages failed: 0
 - [RB911-series](hardware/rb911-series.md) `2a3bf4a02658`
 - [RB912UAG-series](hardware/rb912uag-series.md) `6ac7ef925a06`
 - [RB922UAGS-5HPacD](hardware/rb922uags-5hpacd.md) `8aa55d915c10`
-- [RB951-series](hardware/rb951-series.md) `c7b3bb0244fa`
+- [RB951-series](hardware/rb951-series.md) `3caa6b51ae87`
 - [RBFTC11](hardware/rbftc11.md) `94dec9be169c`
 - [RBM11G](hardware/rbm11g.md) `e6a7b5953b15`
 - [RBM33G](hardware/rbm33g.md) `b79066c7ef99`
@@ -1893,28 +1893,28 @@ Pages failed: 0
 - [SXTsq Embedded LTE4](hardware/sxtsq-embedded-lte4.md) `452c40329306`
 - [SXTsq-series](hardware/sxtsq-series.md) `33aca22b21f0`
 - [TG-BT5-IN](hardware/tg-bt5-in.md) `f43c1d7f762b`
-- [TG-BT5-OUT](hardware/tg-bt5-out.md) `74b328f6b894`
+- [TG-BT5-OUT](hardware/tg-bt5-out.md) `ceb48fe84cef`
 - [TG-LR82 / TG-LR92 User Manual](hardware/tg-lr-setup-guide.md) `3bc3e3788021`
 - [TG-LR82](hardware/tg-lr82.md) `1a02f40e5f2a`
 - [TG-LR92](hardware/tg-lr92.md) `2c42b4eccdf9`
 - [UP1302C-12](hardware/up1302c-12.md) `52e637d9c25b`
 - [wAP 60G series](hardware/wap-60g-series.md) `1afda5a59818`
-- [wAP ac kit-series](hardware/wap-ac-kit-series.md) `e2b8b99dd3b2`
-- [wAP ac](hardware/wap-ac.md) `4329b17833f9`
+- [wAP ac kit-series](hardware/wap-ac-kit-series.md) `4767dab058d1`
+- [wAP ac](hardware/wap-ac.md) `e0957677b7fa`
 - [wAP ax LTE7 kit](hardware/wap-ax-lte7-kit.md) `cfc015bcb1e2`
-- [wAP ax](hardware/wap-ax.md) `a1264a06f0e4`
-- [wAP kit-series](hardware/wap-kit-series.md) `d17f50d5b26f`
-- [wAP LR2 kit](hardware/wap-lr2-kit.md) `401aadcf2735`
+- [wAP ax](hardware/wap-ax.md) `810b1d37bddf`
+- [wAP kit-series](hardware/wap-kit-series.md) `0b3c322e50f9`
+- [wAP LR2 kit](hardware/wap-lr2-kit.md) `88e036b35656`
 - [wAP LR8G kit](hardware/wap-lr8g-kit.md) `1f6e716a9413`
-- [wAP LR9 kit](hardware/wap-lr9-kit.md) `78029dd9f1d4`
+- [wAP LR9 kit](hardware/wap-lr9-kit.md) `dd267cb8b678`
 - [wAP LR9G kit](hardware/wap-lr9g-kit.md) `6c7f17936872`
 - [wAP LTE kit (2024)](hardware/wap-lte-kit-2024.md) `bb5ec782163b`
 - [wAP R ac](hardware/wap-r-ac.md) `faac16cb409d`
 - [wAP R](hardware/wap-r.md) `a61b64b78d9f`
-- [wAP-series](hardware/wap-series.md) `4b900bb8a47b`
+- [wAP-series](hardware/wap-series.md) `8872b69382fb`
 - [Wireless systems](hardware/wireless-systems.md) `9cc9defe9356`
-- [Wireless Wire Cube Pro, Cube 60Pro ac](hardware/wireless-wire-cube-pro-cube-60pro-ac.md) `3cac3e360df4`
-- [Wireless Wire Cube](hardware/wireless-wire-cube.md) `b4d7e0ae7b0f`
+- [Wireless Wire Cube Pro, Cube 60Pro ac](hardware/wireless-wire-cube-pro-cube-60pro-ac.md) `782c69d25321`
+- [Wireless Wire Cube](hardware/wireless-wire-cube.md) `f9dc644f1347`
 - [Wireless Wire Dish](hardware/wireless-wire-dish.md) `69127e27342d`
 - [Woobm-USB](hardware/woobm-usb.md) `b555be922364`
-- [wsAP ac lite](hardware/wsap-ac-lite.md) `6c9eeda103cd`
+- [wsAP ac lite](hardware/wsap-ac-lite.md) `f7caf288d35e`

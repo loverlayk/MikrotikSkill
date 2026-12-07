@@ -249,7 +249,7 @@ Hereby, Mikrotīkls SIA declares that the radio equipment type CubeG-5ac60adpair
 | 60.48 GHz / &lt;40 dBm | |
 | 62.64 GHz / &lt;40 dBm | |
 
-### WLAN
+## WLAN
 
 | Operating Frequency / Maximum output power Betriebsfrequenz / maximale Ausgangsleistung Fréquence de fonctionnement / puissance de sortie maximale Frequenza operativa / massima potenza di uscita Frecuencia de funcionamiento / potencia de salida máxima Рабочая частота / максимальная выходная мощность | 5470-5725 MHz / 27 dBm |
 | --- | --- |

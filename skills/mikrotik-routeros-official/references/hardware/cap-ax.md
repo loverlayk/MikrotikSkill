@@ -22,7 +22,7 @@ The best-selling ceiling access point is back – stronger than ever! A new gene
 
 **Exposure to Radio Frequency Radiation:** This MikroTik equipment complies with the FCC, IC, and European Union radiation exposure limits set forth for an uncontrolled environment. This MikroTik device should be installed and operated no closer than 30 centimeters from your body, occupational user, or the general public.
 
-## Setup
+## Quickstart
 
 - Ensure your Internet Service Provider (ISP) allows hardware changes and automatically assigns an IP address;
 - Connect the ISP cable to the Ethernet1 port;
@@ -31,7 +31,7 @@ The best-selling ceiling access point is back – stronger than ever! A new gene
 - Establish a connection using a mobile application. Alternatively, use WebFig in a web browser or the "WinBox" configuration tool at https://mt.lv/winbox. **Multiple configuration methods are available to ensure accessibility;**
 - Start configuration within the chosen tool, using the default IP address 192.168.88.1. If the IP address is unavailable, use WinBox and choose the "Neighbors" tab to find the device;
 - Proceed to connect using the MAC address. The username is "admin", and there is no password (or, for some models, check user and wireless passwords on the sticker);
-- Click the "Check for updates" button and update RouterOS to the latest version;
+- Select the "Check for updates" button and update RouterOS to the latest version;
 - For a manual update of the device, visit mikrotik.com, select your model, and locate the required packages in the "Downloads" section;
 - Upload downloaded packages to the WebFig or WinBox "Files" menu and reboot the device;
 - By upgrading your RouterOS software to the latest version, you can ensure optimal performance, stability, and security updates;
@@ -41,15 +41,15 @@ The best-selling ceiling access point is back – stronger than ever! A new gene
 
 ## Powering
 
-- PoE-in 802.3af/at
-- PoE-Out Passive PoE up to 57V (&lt;30v DC jack must be used, >30V PoE-In and
-- DC jack can be used)
-- PoE-Out ports
-- Ether2, max out per port output (input &lt; 30 V): 600 mA, max out per port output (input > 30 V): 400 mA. Over 300 mA current, please use a DC jack for powering the device.
-- Number of DC inputs 2
-- Supported input voltage 18-57 V (DC jack) 18-57 (PoE-In)
-- Max power consumption (without attachments) 11 W
-- Max power consumption 36 W
+The device accepts power from a DC jack or from the first Ethernet port:
+
+- PoE-in: 802.3af/at on Ether1, 18-57 V.
+- DC jack: 18-57 V.
+- PoE-out: passive PoE on Ether2, up to 57 V.
+
+The PoE-out current limit depends on the input voltage. Below 30 V the limit is 600 mA per port, and above 30 V it is 400 mA per port. Above 300 mA of output current, power the device from the DC jack.
+
+The maximum power consumption without attachments is 11 W, and 36 W with attachments.
 
 ## Mounting
 
@@ -69,25 +69,18 @@ Operating humidity can be from 5% to 95% non-condensing.
 ## Configuration
 
 By default, the device is configured as a wireless access point, with the first ethernet port (Eth1) configured as a DHCP client, and the second interface bridged together with the wireless interface. A DHCP server is configured on the bridge interface.
-Once logged in, we recommend clicking the "Check for updates" button in the QuickSet menu, as updating your RouterOS software to the latest version ensures the best performance and stability. For wireless models, please make sure you have selected the country where the device will be used, to conform with local regulations.
-RouterOS includes many configuration options in addition to what is described in this document. We suggest starting here to get yourself accustomed to the possibilities: https://mt.lv/help If an IP connection is unavailable, the WinBox tool (https://mt.lv/winbox) can be used to connect to the device's MAC address from the LAN side (all access is blocked from the Internet port by default).
-For recovery purposes, it is possible to boot the device from the network, see the [Reset button](#reset-button).
+
+Once logged in, select the "Check for updates" button in the QuickSet menu. Updating RouterOS to the latest version gives the best performance and stability.
+
+For wireless models, make sure you have selected the country where the device will be used, to conform to local regulations.
+
+RouterOS includes many configuration options in addition to what is described in this document. See the [RouterOS documentation](https://mt.lv/help) for an overview. If an IP connection is not available, use the **WinBox** tool (https://mt.lv/winbox) to connect to the MAC address of the device from the LAN side. All access from the Internet port is blocked by default.
+
+For recovery, boot the device from the network, see [Reset button](#reset-button).
 
 ## Extension slots and ports
 
-- Product code cAPGi-5HaxD2HaxD
-- CPU Quad core IPQ-6010 1.8 GHz
-- Size of RAM 1 GB
-- RAM type DDR3L
-- Storage 128 MB, NAND
-- Number of 1G Ethernet ports 2
-- Wireless interface model QCN-5022 (2.4 GHz), QCN-5052 (5 GHz)
-- Wireless 2.4 GHz 802.11b/g/n/ax dual-chain, 5 GHz 802.11a/n/ac/ax dual-chain
-- Antenna gain 5.5 dBi
-- Operating system RouterOS v7, License level 4
-- Switch chip model IPQ-6010
-- Dimensions 228 x 48 mm
-- Operating temperature -40°C to +70°C tested
+- 2 individual 10/100/1000 Gigabit Ethernet ports, supporting automatic cross/straight cable correction (Auto MDI/X), so you can use either straight or cross-over cables for connecting to other network devices.
 
 ## Reset button
 
@@ -97,7 +90,7 @@ The reset button has three functions:
 - Keep holding the reset button until the LED turns solid, then release it to enable CAP mode. The device will then start searching for a CAPsMAN server.
 - To reinstall RouterOS using the [Netinstall](../../docs/tags/netinstall/) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
   - **Regular Booter:** To enter etherboot mode, press the **Reset** button after powering on the device and waiting 1–2 seconds.
-  - **Backup Booter:** Power off the device. Press and hold the **Reset** button, then power on the device. Wait for the **LED** sequence (blinking → steady → off), then release the button. The device will boot into **BOOTP** mode, ready for RouterOS reinstallation via **Netinstall**. Depending on the model, this may be indicated by the **USR, USER, System**, or **ACT** LED, or by the SFP port LED.
+  - **Backup Booter:** Power off the device. Press and hold the **Reset** button, then power on the device. Wait for the **LED** sequence (blinking → steady → off), then release the button. The device will boot into **BOOTP** mode, ready for RouterOS reinstallation with **Netinstall**. Depending on the model, this may be indicated by the **USR, USER, System**, or **ACT** LED, or by the SFP port LED.
 
 Regardless of the above option used, the system will load the backup RouterBOOT loader if the button is pressed before power is applied to the device. Useful for RouterBOOT debugging and recovery.
 
@@ -113,9 +106,48 @@ The package includes the following accessories that come with the device:
 
 ![](./img/image-2023-4-4_15-0-0.webp)
 
+## Specifications
+
+| Parameter | Value |
+| --- | --- |
+| **Product code** | cAPGi-5HaxD2HaxD |
+| **Architecture** | ARM 64bit |
+| **CPU** | IPQ-6010, 4 cores, auto (864 - 1800) MHz |
+| **Switch chip model** | IPQ-6010 |
+| **Operating system** | RouterOS, license 4 |
+| **RAM** | 1 GB |
+| **Storage** | 128 MB NAND |
+| **MTBF** | Approximately 200'000 hours at 25 °C |
+| **Wi-Fi speed** | AX1800 |
+| **Wireless 2.4 GHz** | 802.11b/g/n/ax, 2x2, 6 dBi, Wi-Fi 6, 574 Mbit/s |
+| **Wireless 5 GHz** | 802.11a/n/ac/ax, 2x2, 5.5 dBi, Wi-Fi 6, 1200 Mbit/s |
+| **Ethernet** | 2 × 1G |
+| **DC inputs** | 2 (DC jack, PoE-IN) |
+| **DC jack input voltage** | 18-57 V |
+| **PoE in** | 802.3af/at |
+| **PoE in voltage** | 18-57 V |
+| **PoE-out ports** | Ether2 |
+| **PoE-out** | Passive PoE up to 57 V |
+| **PoE-out max current** | 600 mA |
+| **PoE-out total power** | 19.2 |
+| **Max power consumption** | 36 W |
+| **Max power consumption without attachments** | 11 W |
+| **Cooling type** | Passive |
+| **Operating temperature** | -40 °C to +70 °C |
+| **IP rating** | IP20 |
+| **Mode button** | Yes |
+| **CPU temperature monitor** | Yes |
+| **Certification** | CE, FCC, IC, EAC, ROHS |
+
+For more information about this product, specifications and pictures please visit our web page: https://mikrotik.com/product/cap_ax
+
 ## Operating system support
 
 The device supports RouterOS v7 and above. The specific factory-installed version is listed in `/system resource`. Other operating systems have not been tested.
+
+## Safety notice
+
+To avoid pollution of the environment, please separate the device from household waste and dispose of it in a safe manner, such as in designated waste disposal sites. Familiarize yourself with the procedures for the proper transportation of the equipment to the designated disposal sites in your area.
 
 ## MikroTik mobile app
 
@@ -125,27 +157,27 @@ Use the MikroTik smartphone app to configure your router in the field, or to app
 
 - Scan the QR code and choose your preferred OS.
 - Install and open the application.
-- Click Connect to establish a connection to your device through a wireless network (check the wireless passwords on the sticker).
+- Select **Connect** to establish a connection to your device through a wireless network. Check the wireless passwords on the sticker.
 - The username is "**admin**" and there is no password (or, for some models, check user and wireless passwords on the sticker).
 - Choose Quick Setup and the application will guide you through all basic configuration settings in a couple of easy steps.
 - An advanced menu is available to fully configure all necessary settings.
 
 ## Notice
 
-- The Frequency band 5.470-5.725 GHz isn’t allowed for commercial use.
-- In case WLAN devices work with different ranges than the above regulations, then a customized firmware version from the manufacturer/supplier is required to be applied to the end-user equipment and also prevent the end-user from reconfiguration.
-- For Outdoor Usage: End-user requires approval/license from the NTRA.
-- The datasheet for any device is available on the official manufacturer's website.
-- Products with the letters “EG” at the end of their serial number have their wireless frequency range limited to 2.400 – 2.4835 GHz, and the TX power is limited to 20dBm (EIRP).
-- Products with the letters “EG” at the end of their serial number have their wireless frequency range limited to 5.150 – 5.250 GHz, and the TX power is limited to 23dBm (EIRP).
-- Products with the letters “EG” at the end of their serial number have their wireless frequency range limited to 5.250 – 5.350 GHz, and the TX power is limited to 20dBm (EIRP).
+- The 5.470-5.725 GHz frequency band is not allowed for commercial use.
+- If WLAN devices work with different ranges than the above regulations, a customized firmware version from the manufacturer or supplier must be applied to the end-user equipment, and the end-user must be prevented from reconfiguration.
+- For outdoor usage, the end-user requires approval or a license from the NTRA.
+- A datasheet for any device is available on the official manufacturer website.
+- Products with the letters "EG" at the end of their serial number have their wireless frequency range limited to 2.400-2.4835 GHz, and the TX power limited to 20 dBm (EIRP).
+- Products with the letters "EG" at the end of their serial number have their wireless frequency range limited to 5.150-5.250 GHz, and the TX power limited to 23 dBm (EIRP).
+- Products with the letters "EG" at the end of their serial number have their wireless frequency range limited to 5.250-5.350 GHz, and the TX power limited to 20 dBm (EIRP).
 
-Please make sure the device has a locking package (firmware version from the manufacturer) which is required to be applied to the end-user equipment to prevent the end-user from reconfiguration. The product will be marked with the country code “-EG”. This device needs to be upgraded to the latest version to ensure compliance with local authority regulations! It is the end user's responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements. All MikroTik radio devices must be professionally installed.
+The device must have a lock package (firmware version from the manufacturer) applied to the end-user equipment to prevent the end-user from reconfiguration. The product is marked with the country code "-EG". Update the device to the latest version to ensure compliance with local authority regulations. It is the end user's responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements. All MikroTik radio devices must be professionally installed.
 
-To avoid pollution of the environment, please separate the device from household waste and dispose of it in a safe manner, such as in designated waste disposal sites. Familiarize yourself with the procedures for the proper transportation of the equipment to the designated disposal sites in your area.
+## Federal Communication Commission Interference Statement
 
-### Federal Communication Commission Interference Statement
-
+| Model | FCC ID |
+| --- | --- |
 | cAPGi-5HaxD2HaxD | TV7CPG52X |
 | --- | --- |
 
@@ -169,8 +201,10 @@ Note: This unit was tested with shielded cables on the peripheral devices. Shiel
 
 **FCC regulations restrict operation to indoor use only.**
 
-### Innovation, Science and Economic Development Canada
+## Innovation, Science and Economic Development Canada
 
+| Model | IC |
+| --- | --- |
 | cAPGi-5HaxD2HaxD | 7442A-CAPAX |
 | --- | --- |
 
@@ -190,11 +224,11 @@ Les dispositifs fonctionnant dans la bande de 5 150 à 5 250 MHz sont réservés
 
 **Exposure to Radio Frequency Radiation:** This MikroTik equipment complies with the FCC and IC radiation exposure limits set forth for an uncontrolled environment. This MikroTik device should be installed and operated no closer than 30 centimeters from your body, occupational user, or the general public.
 
-### UKCA marking
+## UKCA marking
 
 ![](../img/ukca.badge.gif)
 
-### CE Declaration of Conformity
+## CE Declaration of Conformity
 
 | *BG* | С настоящото Mikrotīkls SIA декларира, че този тип радиосъоръжение cAPGi-5HaxD2HaxD е в съответствие с Директива 2014/53/ЕС. Цялостният текст на ЕС декларацията за съответствие може да се намери на следния интернет адрес: https://mikrotik.com/products |
 | --- | --- |
@@ -223,7 +257,7 @@ Les dispositifs fonctionnant dans la bande de 5 150 à 5 250 MHz sont réservés
 | SL | Mikrotīkls SIA potrjuje, da je tip radijske opreme cAPGi-5HaxD2HaxD skladen z Direktivo 2014/53/EU. Celotno besedilo izjave EU o skladnosti je na voljo na naslednjem spletnem naslovu: https://mikrotik.com/products |
 | SV | Härmed försäkrar Mikrotīkls SIA att denna typ av radioutrustning cAPGi-5HaxD2HaxD överensstämmer med direktiv 2014/53/EU. Den fullständiga texten till EU-försäkran om överensstämmelse finns på följande webbadress: https://mikrotik.com/products |
 
-#### WLAN
+## WLAN
 
 | Operating Frequency / Maximum output power Betriebsfrequenz / maximale Ausgangsleistung Fréquence de fonctionnement / puissance de sortie maximale Frequenza operativa / massima potenza di uscita Frecuencia de funcionamiento / potencia de salida máxima Рабочая частота / максимальная выходная мощность | 2400-2483.5 MHz / 20 dBm |
 | --- | --- |
@@ -233,16 +267,28 @@ Les dispositifs fonctionnant dans la bande de 5 150 à 5 250 MHz sont réservés
 | 5725-5850 MHz / 14 dBm | |
 | 5850-5895 MHz / 14 dBm | |
 
+:::warning
 This MikroTik device meets Maximum WLAN transmit power limits per ETSI regulations. For more detailed information see Declaration of Conformity above / Dieses MikroTik-Gerät erfüllt die maximalen WLAN- Sendeleistung Grenzwerte gemäß ETSI-Bestimmungen. Weitere Informationen finden Sie oben unter Konformitätserklärung / Cet appareil MikroTik respecte les limites maximales de puissance de transmission WLAN conformément aux réglementations ETSI. Pour plus d'informations, voir la déclaration de conformité ci-dessus / Questo dispositivo MikroTik è conforme ai limiti massimi di potenza di trasmissione WLAN in conformità con le normative ETSI. Per ulteriori informazioni, consultare la dichiarazione di conformità sopra / Este dispositivo MikroTik cumple con los límites máximos de potencia de transmisión WLAN de acuerdo con las regulaciones ETSI. Para obtener más información, consulte la declaración de conformidad anterior / Это устройство MikroTik соответствует максимальным пределам мощности передачи WLAN в соответствии с правилами ETSI. Для получения дополнительной информации см. Декларацию соответствия выше.
 
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.
+:::
 
 ![](../img/picto.webp)
 
 Restrictions to 5 GHz only.
 
-| **(EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:** | | | | |
-| --- | --- | --- | --- | --- |
-| (EN) Product Power Input Options (DE) Produkt Stromquellen Optionen (FR) Options d'entrée d'alimentation du produit (IT) Opzioni di ingresso alimentazione del prodotto (ES) Opciones de entrada de energía del producto (RU) Параметры входной мощности продукта | (EN) DC Adapter Output Specification (DE) Ausgangsspezifikationen des Gleichstromadapters (FR) Spécifications de sortie de l'adaptateur de courant continu (IT) Specifiche di uscita dell'adattatore di corrente continua (ES) Especificaciones de salida del adaptador de corriente continua (RU) Выходные характеристики адаптера постоянного тока | (EN) IP class of the enclosure (DE) IP-Klasse des Gehäuses (FR) Classe IP du boîtier (IT) Classe IP della custodia (ES) Clase de IP del recinto (RU) Класс защиты корпуса IP | (EN) Operating Temperature (DE)Betriebstemperatur (FR) température de fonctionnement (IT) temperatura di esercizio (ES) Temperatura de funcionamiento (RU) Рабочая Температура | |
-| **Voltage, V** | **Current, A** | | | |
-| DC Jack (18 - 57 V DC) PoE in Ethernet (18 - 57 V DC) | 24 | 1.5 | IP20 | ±0°..+40°C |
+(EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:
+
+(EN) Product Power Input Options(DE) Produkt Stromquellen Optionen(FR) Options d'entrée d'alimentation du produit(IT) Opzioni di ingresso alimentazione del prodotto(ES) Opciones de entrada de energía del producto(RU) Параметры входной мощности продукта
+(EN) DC Adapter Output Specification(DE) Ausgangsspezifikationen des Gleichstromadapters(FR) Spécifications de sortie de l'adaptateur de courant continu(IT) Specifiche di uscita dell'adattatore di corrente continua(ES) Especificaciones de salida del adaptador de corriente continua(RU) Выходные характеристики адаптера постоянного тока
+(EN) IP class of the enclosure(DE) IP-Klasse des Gehäuses(FR) Classe IP du boîtier(IT) Classe IP della custodia(ES) Clase de IP del recinto(RU) Класс защиты корпуса IP
+(EN) Operating Temperature(DE) Betriebstemperatur(FR) température de fonctionnement(IT) temperatura di esercizio(ES) Temperatura de funcionamiento(RU) Рабочая Температура
+
+Voltage, V
+Current, A
+
+DC Jack (18 - 57 V DC) PoE in Ethernet (18 - 57 V DC)
+24
+1.5
+IP20
+-40°..+70°C

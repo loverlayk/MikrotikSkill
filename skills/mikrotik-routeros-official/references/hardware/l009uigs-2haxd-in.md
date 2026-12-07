@@ -22,7 +22,7 @@ L009 is more than just a router. This product line is up to 4 times faster than 
 - In the case of device failure, please disconnect it from power. The fastest way to do so is by unplugging the power plug from the power outlet.
 - It is the customer's responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements. All MikroTik devices must be professionally installed.
 
-## Setup
+## Quickstart
 
 - Ensure your Internet Service Provider (ISP) allows hardware changes and automatically assigns an IP address;
 - Connect the ISP cable to the Ethernet1 port;
@@ -31,7 +31,7 @@ L009 is more than just a router. This product line is up to 4 times faster than 
 - Establish a connection using a mobile application. Alternatively, use WebFig in a web browser or the "WinBox" configuration tool at https://mt.lv/winbox. **Multiple configuration methods are available to ensure accessibility;**
 - Start configuration within the chosen tool, using the default IP address 192.168.88.1. If the IP address is unavailable, use WinBox and choose the "Neighbors" tab to find the device;
 - Proceed to connect using the MAC address. The username is "admin", and there is no password (or, for some models, check user and wireless passwords on the sticker);
-- Click the "Check for updates" button and update RouterOS to the latest version;
+- Select the "Check for updates" button and update RouterOS to the latest version;
 - For a manual update of the device, visit mikrotik.com, select your model, and locate the required packages in the "Downloads" section;
 - Upload downloaded packages to the WebFig or WinBox "Files" menu and reboot the device;
 - By upgrading your RouterOS software to the latest version, you can ensure optimal performance, stability, and security updates;
@@ -50,14 +50,18 @@ The power consumption under maximum load can reach 47 W. The device accepts powe
 ### Connecting to a PoE Adapter
 
 - Connect the Ethernet cable from the device to the POE port of the POE adapter.
-- Connect an Ethernet cable from your LAN to the LAN port of the POE adapter, please mind arrows for data and power flow.
+- Connect an Ethernet cable from your LAN to the LAN port of the POE adapter. Match the arrows for data and power flow.
 - Connect the power cord to the adapter, and then plug the power cord into a power outlet.
 
 ## Configuration
 
-Once logged in, we recommend clicking the "Check for updates" button in the QuickSet menu. Updating your RouterOS software to the latest version ensures optimal performance and stability. For wireless models, please make sure you have selected the country where the device will be used, to conform to local regulations.
-RouterOS includes many configuration options in addition to what is described in this document. We suggest starting here to get yourself accustomed to the possibilities: https://mt.lv/help In case an IP connection is not available, the WinBox tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the Internet port by default).
-For recovery purposes, it is possible to boot the device for reinstallation, see the [Buttons and jumpers](#buttons-and-jumpers).
+Once logged in, select the "Check for updates" button in the QuickSet menu. Updating RouterOS to the latest version gives the best performance and stability.
+
+For wireless models, make sure you have selected the country where the device will be used, to conform to local regulations.
+
+RouterOS includes many configuration options in addition to what is described in this document. See the [RouterOS documentation](https://mt.lv/help) for an overview. If an IP connection is not available, use the **WinBox** tool (https://mt.lv/winbox) to connect to the MAC address of the device from the LAN side. All access from the Internet port is blocked by default.
+
+For recovery, boot the device from the network, see [Buttons and jumpers](#buttons-and-jumpers).
 
 ## Mounting
 
@@ -68,8 +72,8 @@ The device is designed to use indoors and it can be mounted on the wall, or it c
 - Find the designed mounting holes on both sides of the device, as shown in the picture;
 - Use provided screws to secure the device to the wall;
 - Based on the wall material you can use a drill bit and provided dowels.
-The device has no protection from water contamination, please ensure the placement of the device in a dry and ventilated environment.
-We recommend Cat6 cables for our devices.
+The device has no protection from water contamination. Install it in a dry and ventilated environment.
+Use Cat6 cable.
 *The mounting and configuration of this device should be done by a qualified person.*
 
 ## Rackmount
@@ -82,27 +86,10 @@ If desired placement is rackmount, additional brackets can be purchased separate
 
 ## Extension slots and ports
 
-- Product code L009UiGS-2HaxD-IN
-- CPU IPQ-5018 800 MHz
-- CPU architecture ARM
-- CPU core count 2
-- Size of RAM 512 MB
-- RAM type DDR3L
-- Storage 128 MB, NAND
-- Number of 1G Ethernet ports 8
-- Number of 2.5G SFP ports 1
-- USB port 1 (3.0 type A)
-- PoE-in Ether1
-- PoE-out Ether8
-- Serial console port RJ45
-- Operating system RouterOS (License level 5)
-- Switch chip model 88E6190
-- Wireless interface model IPQ-5018 (2.4 GHz)
-- Wireless 2.4 GHz 802.11b/g/n/ax dual-chain
-- Wireless antenna max gain 2.4 GHz (4 dBi)
-- Dimensions 220 x 125 x 22 mm
-- Operating temperature -40°C to +70°C
-- IP 20
+- 8 individual 10/100/1000 Gigabit Ethernet ports, supporting automatic cross/straight cable correction (Auto MDI/X), so you can use either straight or cross-over cables for connecting to other network devices.
+- One SFP port, 2.5G supported.
+- One USB 3.0 type A port.
+- One RJ45 serial console port.
 
 ## Buttons and jumpers
 
@@ -112,7 +99,7 @@ The reset button has three functions:
 - Keep holding the reset button until the LED turns solid, then release it to enable CAP mode. The device will then start searching for a CAPsMAN server.
 - To reinstall RouterOS using the [Netinstall](../../docs/tags/netinstall/) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
   - **Regular Booter:** To enter etherboot mode, press the **Reset** button after powering on the device and waiting 1–2 seconds.
-  - **Backup Booter:** Power off the device. Press and hold the **Reset** button, then power on the device. Wait for the **LED** sequence (blinking → steady → off), then release the button. The device will boot into **BOOTP** mode, ready for RouterOS reinstallation via **Netinstall**. Depending on the model, this may be indicated by the **USR, USER, System**, or **ACT** LED, or by the SFP port LED.
+  - **Backup Booter:** Power off the device. Press and hold the **Reset** button, then power on the device. Wait for the **LED** sequence (blinking → steady → off), then release the button. The device will boot into **BOOTP** mode, ready for RouterOS reinstallation with **Netinstall**. Depending on the model, this may be indicated by the **USR, USER, System**, or **ACT** LED, or by the SFP port LED.
 
 Regardless of the above option used, the system will load the backup RouterBOOT loader if the button is pressed before power is applied to the device. Useful for RouterBOOT debugging and recovery.
 
@@ -130,13 +117,50 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 The package includes the following accessories that come with the device:
 
-- ADAPT1_EU/US Switching Power Supply 24V 1.5A 36W
+- ADAPT1_EU/US switching power supply, 24 V, 1.5 A, 36 W.
 - SET1_ K-55 fastening set
 - PAD1_ 4 pcs Pad D=7; H=1.5 mm, one side adhesive 3M988T
 See the [MikroTik wired interface compatibility](/docs/wired-connections/mikrotik-wired-interface-compatibility) table for supported SFP modules.
+
+## Specifications
+
+| Parameter | Value |
+| --- | --- |
+| **Product code** | L009UiGS-2HaxD-IN |
+| **Architecture** | ARM 32bit |
+| **CPU** | IPQ-5018, 2 cores, 800 MHz |
+| **Switch chip model** | 88E6190 |
+| **Operating system** | RouterOS, license 5 |
+| **RAM** | 512 MB |
+| **Storage** | 128 MB NAND |
+| **MTBF** | Approximately 200'000 hours at 25 °C |
+| **Wi-Fi speed** | AX600 |
+| **Wireless 2.4 GHz** | 802.11b/g/n/ax, 2x2, 4 dBi, Wi-Fi 6, 574 Mbit/s |
+| **Ethernet** | 8 × 1G |
+| **SFP ports** | 1 (2.5G supported) |
+| **USB** | 1, USB 3.0 type A |
+| **DC inputs** | 2 (DC jack, PoE-IN) |
+| **DC jack input voltage** | 24-56 V |
+| **PoE in** | 802.3af/at |
+| **PoE in voltage** | 24-56 V |
+| **PoE-out ports** | Ether8 |
+| **PoE-out** | Passive PoE |
+| **PoE-out max current** | 1.0 A |
+| **Max USB current** | 1.5 A |
+| **Max power consumption** | 47 W |
+| **Max power consumption without attachments** | 14 W |
+| **Cooling type** | Passive |
+| **Operating temperature** | -40 °C to +70 °C |
+| **IP rating** | IP20 |
+| **Mode button** | Yes |
+| **Certification** | CE, FCC, IC, EAC, ROHS |
+
+For more information about this product, specifications and pictures please visit our web page: https://mikrotik.com/product/l009uigs_2haxd_in
 
 ## Operating system support
 
 The device supports RouterOS v7 and above. The specific factory-installed version is listed in `/system resource`. Other operating systems have not been tested.
 
-To avoid pollution of the environment, please separate the device from household waste and dispose of it in a safe manner, such as at designated waste disposal sites. Familiarize yourself with the procedures for the proper transportation of the equipment to the designated disposal sites in your area.
+## Safety notice
+
+To avoid pollution of the environment, please separate the device from household waste and dispose of it in a safe manner, such as in designated waste disposal sites. Familiarize yourself with the procedures for the proper transportation of the equipment to the designated disposal sites in your area.

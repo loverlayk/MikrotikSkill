@@ -4,8 +4,8 @@
 
 :::info[This article covers]
 
-- **wAP**
-- **wAP BE**
+- **[wAP](https://mikrotik.com/product/RBwAP2nD)** (RBwAP2nD)
+- **[wAP BE](https://mikrotik.com/product/RBwAP2nD-BE)** (RBwAP2nD-BE)
 
 :::
 
@@ -26,7 +26,7 @@
 
 **Exposure to Radio Frequency Radiation:** This MikroTik equipment complies with the FCC, IC, and European Union radiation exposure limits set forth for an uncontrolled environment. This MikroTik device should be installed and operated no closer than 20 centimeters from your body, occupational user, or the general public.
 
-## Setup
+## Quickstart
 
 - Use a Phillips head screwdriver to loosen the screw, which secures the bottom lid;
 - Ensure your Internet Service Provider (ISP) allows hardware changes and automatically assigns an IP address;
@@ -35,7 +35,7 @@
 - Establish a connection using a mobile application. Alternatively, use WebFig in a web browser or the "WinBox" configuration tool at https://mt.lv/winbox. **Multiple configuration methods are available to ensure accessibility;**
 - Start configuration within the chosen tool, using the default IP address 192.168.88.1. If the IP address is unavailable, use WinBox and choose the "Neighbors" tab to find the device;
 - Proceed to connect using the MAC address. The username is "admin", and there is no password (or, for some models, check user and wireless passwords on the sticker);
-- Click the "Check for updates" button and update RouterOS to the latest version;
+- Select the "Check for updates" button and update RouterOS to the latest version;
 - For a manual update of the device, visit mikrotik.com, select your model, and locate the required packages in the "Downloads" section;
 - Upload downloaded packages to the WebFig or WinBox "Files" menu and reboot the device;
 - By upgrading your RouterOS software to the latest version, you can ensure optimal performance, stability, and security updates;
@@ -52,24 +52,24 @@ Use the MikroTik smartphone app to configure your router in the field, or to app
 
 - Scan QR code and choose your preferred OS.
 - Install and open application.
-- By default, the IP address and user name will be already entered.
-- Click Connect to establish a connection to your device through a wireless network.
+- By default, the IP address and username will be already entered.
+- Select **Connect** to establish a connection to your device through a wireless network.
 - Choose Quick setup and application will guide you through all basic configuration settings in a couple of easy steps.
 - An advanced menu is available to fully configure all necessary settings.
 
 ## Mounting
 
-The device can be mounted in several ways: wall, ceiling, pole or it can be placed in specially designed MikroTik holder which comes with the package. The package includes a drill hole template with instructions, to help you with the Ethernet cable installation and attachment to a ceiling or a wall. The package also includes a steel bracket to put on the other side of a dropdown ceiling tile and two screws and wall anchors. The Unit can be attached to the pole using zip ties or steel clamp.
-To prevent the bottom lid for opening the different screw can be used. One Torx T20 security screw is included for optional use. Use it with the included L-shaped wrench to fix it into the bottom lid. Detailed instructions of replacing the screw are in the package.
-The IP rating scale for this device is IP54.
-When mounting outdoors, please ensure that any cable openings are directed downwards. Use POE injector and proper grounding. Recommended using Cat5/6 cable.
+The device can be mounted on a wall, on a ceiling or on a pole, or placed in the MikroTik holder that comes with the package. The package includes a drill hole template with instructions, to help you with the Ethernet cable installation and attachment to a ceiling or a wall. The package also includes a steel bracket to put on the other side of a dropdown ceiling tile and two screws and wall anchors. The Unit can be attached to the pole using zip ties or steel clamp.
+A security screw prevents the bottom lid from opening. One Torx T20 security screw is included for optional use, together with an L-shaped wrench. Detailed instructions for replacing the screw are in the package.
+The IP rating of this device is IP54.
+When mounting outdoors, make sure any cable openings point downwards. Use POE injector and proper grounding. Use Cat5/6 cable.
 When using and installing this device please pay attention to Maximum Permissible Exposure (MPE) safety distance with a minimum of 35 cm between the radiator and your body.
 
 **Mounting on the mast or pole:**
 
 ![](../img/worddavfeab95dc2851e833db4e23ae758a6c1d.webp)
 
-** It's recommended to use electrical tape to increase friction between materials.*
+**Use electrical tape to increase friction between the materials.**
 
 - Mount plastic tie straps to steel bracket guiding them through holes.
 - Mount bracket to the device.
@@ -144,8 +144,9 @@ The power consumption under maximum load can reach 4 W. Please attach ground (ea
 
 ## Configuration
 
-We recommend clicking the "Check for updates" button and updating your RouterOS software to the latest version to ensure the best performance and stability. RouterOS includes many configuration options in addition to what is described in this document. We suggest visiting the RouterOS documentation page to get yourself accustomed to the possibilities: https://mt.lv/help In case IP connection is not available, the WinBox tool (https://mt.lv/winbox) can be used to connect to the MAC address of the device from the LAN side (all access is blocked from the internet port by default).
-It is possible to boot the device from a network, for reinstalling RouterOS for recovery purposes. This can be done from the first Ethernet port, see the [Buttons and jumpers](#buttons-and-jumpers).
+RouterOS includes many configuration options in addition to what is described in this document. See the [RouterOS documentation](https://mt.lv/help) for an overview. If an IP connection is not available, use the **WinBox** tool (https://mt.lv/winbox) to connect to the MAC address of the device from the LAN side. All access from the Internet port is blocked by default.
+
+For recovery, boot the device from the network, see [Buttons and jumpers](#buttons-and-jumpers).
 
 ## Buttons and jumpers
 
@@ -153,22 +154,48 @@ The reset button has three functions:
 
 - Hold this button during boot time until the green LED light starts flashing, release the button to reset RouterOS configuration.
 - Keep holding the reset button until the LED turns solid, then release it to enable CAP mode. The device will then start searching for a CAPsMAN server.
-- To reinstall RouterOS using the [Netinstall](../../docs/tags/netinstall/) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
+- To reinstall RouterOS using the [Netinstall](../../docs/getting-started/installation-and-upgrade/netinstall/) utility, enter the device into BOOTP mode. Two booter options are available: the **Regular Booter** and the **Backup Booter**. It is recommended to verify both options in case one does not work.
   - **Regular Booter:** To enter etherboot mode, press the **Reset** button after powering on the device and waiting 1–2 seconds.
-  - **Backup Booter:** Power off the device. Press and hold the **Reset** button, then power on the device. Wait for the **LED** sequence (blinking → steady → off), then release the button. The device will boot into **BOOTP** mode, ready for RouterOS reinstallation via **Netinstall**. Depending on the model, this may be indicated by the **USR, USER, System**, or **ACT** LED, or by the SFP port LED.
+  - **Backup Booter:** Power off the device. Press and hold the **Reset** button, then power on the device. Wait for the **LED** sequence (blinking → steady → off), then release the button. The device will boot into **BOOTP** mode, ready for RouterOS reinstallation with **Netinstall**. Depending on the model, this may be indicated by the **USR, USER, System**, or **ACT** LED, or by the SFP port LED.
 
 Regardless of the above option used, the system will load the backup RouterBOOT loader if the button is pressed before power is applied to the device. Useful for RouterBOOT debugging and recovery.
+
+## Specifications
+
+| Parameter | Value |
+| --- | --- |
+| **Product code** | RBwAP2nD |
+| **Architecture** | MIPSBE |
+| **CPU** | QCA9533 (wAP), QCA9531 (wAP BE), 1 core, 650 MHz |
+| **Operating system** | RouterOS, license 4 |
+| **RAM** | 64 MB |
+| **Storage** | 16 MB FLASH |
+| **MTBF** | Approximately 100'000 hours at 25 °C |
+| **Wireless 2.4 GHz** | 802.11b/g/n, 2x2, 2 dBi, Wi-Fi 4, 300 Mbit/s |
+| **Ethernet** | 1 × 10/100 |
+| **DC inputs** | 2 (DC jack, PoE-IN) |
+| **DC jack input voltage** | 11-57 V |
+| **PoE in** | 802.3af/at |
+| **PoE in voltage** | 11-57 V |
+| **Max power consumption** | 4 W |
+| **Dimensions** | 185 × 85 × 30 mm |
+| **Operating temperature** | -40 °C to +70 °C |
+| **IP rating** | IP20 |
+| **Certification** | FCC, IC |
+
+For more information about this product, specifications and pictures please visit our web page: https://mikrotik.com/product/RBwAP2nD
 
 ## Operating system support
 
 The device supports RouterOS v7 and above. The specific factory-installed version is listed in `/system resource`. Other operating systems have not been tested.
 
+## Safety notice
+
 To avoid pollution of the environment, please separate the device from household waste and dispose of it in a safe manner, such as in designated waste disposal sites. Familiarize yourself with the procedures for the proper transportation of the equipment to the designated disposal sites in your area.
 
 ## Federal Communication Commission Interference Statement
 
-FCC ID: TV7RBWAP5AC2D
-
+**FCC ID:** TV7RBWAP5AC2D
 ![](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
@@ -182,15 +209,17 @@ FCC Caution: Any changes or modifications not expressly approved by the party re
 This device complies with Part 15 of the FCC Rules. Operation is subject to the following two conditions: (1) This device may not cause harmful interference, and (2) this device must accept any interference received, including interference that may cause undesired operation. This device and its antenna must not be co-located or operation in conjunction with any other antenna or transmitter.
 
 **IMPORTANT: Exposure to Radio Frequency Radiation.**
+
 This equipment complies with the FCC RF radiation exposure limits set forth for an uncontrolled environment. This equipment should be installed and operated with a minimum distance of 20 cm between the radiator and any part of your body.
 
 ## Innovation, Science and Economic Development Canada
 
-IC:7442A-WAP5AC2D
+**IC:** 7442A-WAP5AC2D
 This device complies with Industry Canada's licence-exempt RSS standard(s). Operation is subject to the following two conditions: (1) this device may not cause interference, and (2) this device must accept any interference, including interference that may cause undesired operation of the device.
 Le présent appareil est conforme aux CNR d'Industrie Canada applicables aux appareils radio exempts de licence. L'exploitation est autorisée aux deux conditions suivantes : (1) l'appareil ne doit pas produire de brouillage, et (2) l'utilisateur de l'appareil doit accepter tout brouillage radioélectrique subi, même si le brouillage est susceptible d'en compromettre le fonctionnement.
 
 **IMPORTANT: Exposure to Radio Frequency Radiation.**
+
 This equipment complies with the IC radiation exposure limits set forth for an uncontrolled environment. This equipment should be installed and operated with a minimum distance of 20 cm between the radiator and any part of your body.
 Cet équipement est conforme aux limites d'exposition au rayonnement IC définies pour un environnement non contrôlé. Cet équipement doit être installé et utilisé à une distance minimale de 20 cm entre le radiateur et toute partie de votre corps.
 
@@ -226,8 +255,6 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 Rango de frecuencia (potencia de salida máxima): 2400-2483.5 MHz (30 dBm). Los canales de frecuencia disponibles pueden variar según el modelo y la certificación del producto.
 
-EFICIENCIA ENERGETICA CUMPLE CON LA NOM-029-ENER-2017.
-
 La operacion de este equipo esta sujeta a las siguientes dos condiciones:
 
 - Es posible que este equipo o dispositivo no cause interferencia perjudicial y.
@@ -260,6 +287,8 @@ Hereby, Mikrotīkls SIA declares that the radio equipment type RBcAPL-2nD is in 
 | --- | --- | --- | --- |
 | 2400-2483.5 MHz | 1 - 13 | 20 dBm | Without any restriction to use in all EU Member States |
 
-** It is the customer's responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements. All MikroTik radio devices must be professionally installed!*
+**It is the customer's responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements. All MikroTik radio devices must be professionally installed.**
 
+:::warning
 This MikroTik device meets Maximum WLAN transmit power limits per ETSI regulations. For more detailed information see Declaration of Conformity above / Dieses MikroTik-Gerät erfüllt die maximalen WLAN- Sendeleistung Grenzwerte gemäß ETSI-Bestimmungen. Weitere Informationen finden Sie oben unter Konformitätserklärung / Cet appareil MikroTik respecte les limites maximales de puissance de transmission WLAN conformément aux réglementations ETSI. Pour plus d'informations, voir la déclaration de conformité ci-dessus / Questo dispositivo MikroTik è conforme ai limiti massimi di potenza di trasmissione WLAN in conformità con le normative ETSI. Per ulteriori informazioni, consultare la dichiarazione di conformità sopra / Este dispositivo MikroTik cumple con los límites máximos de potencia de transmisión WLAN de acuerdo con las regulaciones ETSI. Para obtener más información, consulte la declaración de conformidad anterior / Это устройство MikroTik соответствует максимальным пределам мощности передачи WLAN в соответствии с правилами ETSI. Для получения дополнительной информации см. Декларацию соответствия выше.
+:::
