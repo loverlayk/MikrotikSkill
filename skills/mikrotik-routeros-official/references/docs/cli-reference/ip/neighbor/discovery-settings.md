@@ -26,6 +26,6 @@
 <ArgTableRow arg="protocol" typ="ubit (cdp, lldp, mndp)">List of discovery protocols to use. Default: cdp,lldp,mndp.</ArgTableRow>
 <ArgTableRow arg="mode" typ="enum (tx-and-rx | tx-only | rx-only)">Neighbor discovery packet sending and receiving mode. Default: tx-and-rx.</ArgTableRow>
 <ArgTableRow arg="dying-gasp" typ="bool">Whether to send a neighbor discovery packet with TTL=0 before a graceful reboot, shutdown, or upgrade. Not sent in case of power loss or kernel panic. On the receiving side, a TTL=0 packet immediately removes the corresponding neighbor entry. Default: no.</ArgTableRow>
-<ArgTableRow arg="add-dns-entries" typ="bool">Whether to create dynamic DNS entries for discovered neighbors, using their identity as the domain name.</ArgTableRow>
+<ArgTableRow arg="add-dns-entries" typ="bool">Whether to create dynamic DNS entries for discovered neighbors, using their identity as the domain name. One entry is created for each identity and record type. If several neighbors share an identity, only the first entry is created. Later adds are skipped and logged in the `discover,debug` topic.</ArgTableRow>
 <ArgTableRow arg="add-dns-entries-suffix" typ="string">Suffix added to dynamic DNS entries created for each neighbor.</ArgTableRow>
 </ArgTable>

@@ -232,6 +232,14 @@ A server answers relayed requests only when its `relay` property is set: to the 
 
 With `add-dns-entries=yes`, the server adds a dynamic DNS entry (type A) for each bound lease, so clients can be reached by name through the router's DNS resolver. The name is the host name the client sends, followed by `add-dns-entries-suffix` (`lan` by default), for example `laptop.lan`, and the TTL of the entry is the lease time. When the network has no `domain`, the server also sends the suffix to clients as their domain name.
 
+The server creates one entry for each distinct host name. If several clients send the same host name, only the first bound lease gets an entry. The others are skipped and the collision is logged in the `dhcp,debug` topic:
+
+```
+dhcp,debug <server> failed to add dns entry for IP <address>: entry exists
+```
+
+When the lease that created the entry is released or expires, the entry is removed, and another lease with the same name recreates it at its next renewal. Give devices unique host names to give each one a DNS name. The lease list always shows every client with its own IP and MAC address.
+
 ## Network
 
 **Sub-menu:** `/ip/dhcp-server/network`

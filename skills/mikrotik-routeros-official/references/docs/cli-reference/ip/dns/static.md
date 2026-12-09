@@ -7,7 +7,7 @@
 ## ip/dns/static 
 **Type:** Directory
 
-Static DNS entries. The router answers queries for these names itself, without asking an upstream server, and applies them also to the targets of CNAME answers from upstream. For a name with a static entry, queries for other record types go to the upstream server, and the router passes the answer on; when the upstream server has no such record, the router answers NOERROR with no records. Create only one entry that matches a given name and record type: when several entries match, the list order does not decide which one answers. For examples, see [DNS](../../../../network-management/dns/).
+Static DNS entries. The router answers queries for these names itself, without asking an upstream server, and applies them also to the targets of CNAME answers from upstream. For a name with a static entry, queries for other record types go to the upstream server, and the router passes the answer on; when the upstream server has no such record, the router answers NOERROR with no records. Use one entry for each name and record type. Entries with the same name and type are accepted and their addresses are returned together, but keep one for predictable configuration. Overlapping entries, for example a `match-subdomain=yes` entry and an entry for a name below it, are not ordered: the list order does not decide which one answers. Dynamic entries created by DHCP or neighbor discovery create only one entry for each name and type and skip later duplicates. See the DHCP server and neighbor discovery documentation. For examples, see [DNS](../../../../network-management/dns/).
 
 <ArgTable c1="Flag" c2="Name" c3="Description">
 <ArgTableRow arg="D" typ="dynamic">The entry was added by another service, not by a user.</ArgTableRow>

@@ -201,7 +201,7 @@ When a node joins or rejoins the cluster, its dual-connected bond slaves stay ou
 
 Use the `/interface/bridge/monitor` commands to see the current MLAG state and active role. The `mlag-state` field shows `connected` after ICCP is established, `connecting` while the peers establish or re-establish the connection, or an error such as `peer port not running` when the configured peer port is unavailable.
 
-When the peer is about to reboot, shut down or upgrade, it announces this over ICCP before its interfaces go down. The receiving node ends the MLAG session immediately instead of waiting for the `mlag-heartbeat` to expire, and logs `"bridge1" peer rebooted`. A power loss or kernel panic cannot send the announcement, so the session then ends only when the heartbeat times out.
+When the peer is about to reboot, shut down or upgrade, it announces this over ICCP before its interfaces go down. The receiving node ends the MLAG session immediately instead of waiting for the `mlag-heartbeat` to expire, and logs `"bridge1" peer disconnected - reboot`. A power loss cannot send the announcement: the peer port then goes down, which ends the session and sets `mlag-state` to `peer port not running`.
 
 ```ros
  [admin@Peer1] > /interface/bridge/monitor [find name=bridge1]

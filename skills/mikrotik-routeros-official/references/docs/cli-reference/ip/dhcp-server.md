@@ -41,7 +41,17 @@ How the server answers BOOTP clients:
  }">Minimum value of the seconds-elapsed field (`secs`) a request must have to be answered. The client sets this field to the time since it started getting or renewing an address, so a threshold makes the server answer only clients that have been trying for that long, for example to let another server answer first. With `none`, all requests are answered. Default: none.</ArgTableRow>
 <ArgTableRow arg="server-address" typ="ipAddr">Address the server uses as its identity: replies are sent from this address and carry it as the server identifier (option 54). When not set, the address of the server interface is used. Set it when the interface has several addresses.</ArgTableRow>
 <ArgTableRow arg="add-arp" typ="bool">Whether to add a permanent ARP entry for the address of each bound lease, shown with the `H` flag in `/ip/arp`. Use it when the interface does not resolve ARP itself, for example with ARP mode `reply-only`. Default: no.</ArgTableRow>
-<ArgTableRow arg="add-dns-entries" typ="bool">Whether to add a dynamic DNS entry (`/ip/dns/static`, type A) for the address of each bound lease. The entry name is the host name the client sends (option 12) followed by `add-dns-entries-suffix`, and its TTL is the lease time. The router's DNS resolver answers these names. Default: no.</ArgTableRow>
+<ArgTableRow arg="add-dns-entries" typ="bool">
+Whether to add a dynamic DNS entry (`/ip/dns/static`, type A) for the address of each bound lease. The entry name is the host name the client sends (option 12) followed by `add-dns-entries-suffix`, and its TTL is the lease time. The router's DNS resolver answers these names. Default: no.
+
+One entry is created for each distinct name. If several bound leases send the same host name, only the first entry is created. A later lease with the same name does not replace it and does not add another entry. The skipped add is logged in the `dhcp,debug` topic:
+
+```
+dhcp,debug <server> failed to add dns entry for IP <address>: entry exists
+```
+
+The entry belongs to the lease that created it. When that lease is released or expires, the entry is removed, and another lease with the same name recreates it at its next renewal. Give each device a unique host name to give it its own DNS name.
+</ArgTableRow>
 <ArgTableRow arg="add-dns-entries-suffix" typ="string">Domain appended to the client host name in the DNS entries created by `add-dns-entries`, for example `laptop.lan`. Used only with `add-dns-entries=yes`. When the network has no `domain`, the server also sends this suffix as the domain name (option 15). It cannot be empty. Default: lan.</ArgTableRow>
 <ArgTableRow arg="authoritative" typ="enum (no | after-10sec-delay | after-2sec-delay | yes)">
 How the server answers requests for addresses it cannot give, so that such clients start over sooner:

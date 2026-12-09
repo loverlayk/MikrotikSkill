@@ -205,6 +205,8 @@ The router matches the expression against the name in lower case, so write it in
 
 Create only one entry for each name and record type. When several entries match the same name, for example an entry with `match-subdomain=yes` and an entry for a name below it, the order of the list does not decide which of them answers.
 
+Dynamic entries added by the DHCP server or by neighbor discovery follow a stricter rule. They create only one entry for each name and record type. If two clients or neighbors produce the same name, the first entry stays and the later ones are skipped. The collision is logged in the `dhcp,debug` or `discover,debug` topic. When the lease or neighbor that created the entry goes away, the entry is removed and another source with the same name can recreate it. Manual entries with the same name and type are accepted and their addresses are returned together, but they are not the recommended configuration.
+
 ## mDNS repeater
 
 Multicast DNS (mDNS) lets devices find each other in a local network, for example printers (AirPrint), media players (AirPlay, Chromecast) and smart home devices. mDNS stays in one network. The mDNS repeater passes it on between the interfaces you list, so devices in different networks or VLANs can find each other:

@@ -1,6 +1,6 @@
 # run-script
 
-> Runs a script on the selected devices.
+> Runs a single-line RouterOS script on each selected device and shows the status and the output of each device. Select the devices with numbers or labels. Without a selection the command fails with "numbers and/or...
 
 -----------
 
@@ -8,7 +8,7 @@
 **Package:** cmr
 **Type:** Command
 
-Runs a script on the selected devices.
+Runs a single-line RouterOS script on each selected device and shows the status and the output of each device. Select the devices with `numbers` or `labels`. Without a selection the command fails with "numbers and/or labels required". With labels that match no device it fails with "no devices selected". The script runs on each device with a fixed set of policies that includes `policy` and `sensitive`. The run-script permissions section of the [CMR](../../../../management-tools/cmr/) page lists the policies and what a script can do with them.
 
 <ArgTable c1="Argument" c2="Type" c3="Description">
 <ArgTableRow arg="script" typ="alt { script: string

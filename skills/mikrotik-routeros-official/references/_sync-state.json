@@ -1,5 +1,5 @@
 {
-  "index_sha256": "d04b2dd35502e4209f75245013e0d71c7f33fd2bfea84f59ebec3f5ccd5ab9f9",
+  "index_sha256": "28a7bf0d23e91ac5a61e8dbf7b1bd2c3f4168ab10e73ca3e0fbeb15d50bc71a2",
   "pages": {
     "https://manual.mikrotik.com/docs/introduction.md": {
       "title": "Introduction",
@@ -335,7 +335,7 @@
       "title": "CMR",
       "markdown_url": "https://manual.mikrotik.com/docs/management-tools/cmr.md",
       "path": "docs/management-tools/cmr.md",
-      "sha256": "55de545ce5d784a29dc1f4c8f5c590ebce2cbd98444c9c61205978cfc6cfe413"
+      "sha256": "009fe75b38bd47fbb92e4496332181fce9841d67a280b44992492c36140f5988"
     },
     "https://manual.mikrotik.com/docs/management-tools/cmr/client.md": {
       "title": "CMR-Client",
@@ -401,7 +401,7 @@
       "title": "Neighbor Discovery",
       "markdown_url": "https://manual.mikrotik.com/docs/system-information-and-utilities/neighbor-discovery.md",
       "path": "docs/system-information-and-utilities/neighbor-discovery.md",
-      "sha256": "ebea26756920c17e6aee14734987c53448019fa2fd2a5f93abdc84d507f21fe5"
+      "sha256": "e15a4998f13a867304b84e492a31b58d85bec7e4b1abd11e673766fb9924527c"
     },
     "https://manual.mikrotik.com/docs/system-information-and-utilities/note.md": {
       "title": "Note",
@@ -1223,7 +1223,7 @@
       "title": "DHCP Server",
       "markdown_url": "https://manual.mikrotik.com/docs/network-management/dhcp/server.md",
       "path": "docs/network-management/dhcp/server.md",
-      "sha256": "22c3cbce9dc32646152b850c08c7c59d4278bd24b52e4372fa8b9395f9350cff"
+      "sha256": "17670824d884c7ffa31dab5d17b47eeceb1ec81025c4055a6ff95a45c875ad0e"
     },
     "https://manual.mikrotik.com/docs/network-management/dhcp/relay.md": {
       "title": "DHCP Relay",
@@ -1247,7 +1247,7 @@
       "title": "DNS",
       "markdown_url": "https://manual.mikrotik.com/docs/network-management/dns.md",
       "path": "docs/network-management/dns.md",
-      "sha256": "f283437a2ed64e26f03fd749aa9bf7fdc586b67a665664dc43e4047a49b3ebb1"
+      "sha256": "1feaa1ce4b4f153f8c470e97862311c1ae4c05f565cc2dad1d3a3fbec64d7060"
     },
     "https://manual.mikrotik.com/docs/network-management/openflow.md": {
       "title": "OpenFlow",
@@ -1943,7 +1943,7 @@
       "title": "Multi-chassis Link Aggregation Group",
       "markdown_url": "https://manual.mikrotik.com/docs/high-availability-solutions/multi-chassis-link-aggregation-group.md",
       "path": "docs/high-availability-solutions/multi-chassis-link-aggregation-group.md",
-      "sha256": "63efb20e7ca8a3a9f73137d97b4da4356ede3b84ac5de6f1f497556f76a4d477"
+      "sha256": "400c996b56aa0b7575f66e2db9dc427e097e962bc64120beea283c895364403b"
     },
     "https://manual.mikrotik.com/docs/high-availability-solutions/user-guides/bonding-examples.md": {
       "title": "Bonding Examples",
@@ -1973,7 +1973,7 @@
       "title": "Bluetooth",
       "markdown_url": "https://manual.mikrotik.com/docs/internet-of-things/bluetooth.md",
       "path": "docs/internet-of-things/bluetooth.md",
-      "sha256": "d699afba1d02164afd0431f8eec95964bc6723b67632fffa35f83c6f23289b2a"
+      "sha256": "c6a898829809a00e83bc9be3607b2d35c06a7e1ea6fa19eaae77aec9d578cb7d"
     },
     "https://manual.mikrotik.com/docs/internet-of-things/bluetooth/mikrotik-beacon-manager.md": {
       "title": "MikroTik Beacon Manager",
@@ -2837,7 +2837,7 @@
       "title": "/cmr/device/run-script",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/cmr/device/run-script.md",
       "path": "docs/cli-reference/cmr/device/run-script.md",
-      "sha256": "05e0b11ea30b3666a649192734298ef62728680529d402400bb2d11ccde4d3d6"
+      "sha256": "2fd20bab40beb0ba47be72b888603eb88f0b8386e471990c28848ea73fbb6e85"
     },
     "https://manual.mikrotik.com/docs/cli-reference/cmr/device/upgrade.md": {
       "title": "/cmr/device/upgrade",
@@ -5645,7 +5645,7 @@
       "title": "/ip/dhcp-server",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/ip/dhcp-server.md",
       "path": "docs/cli-reference/ip/dhcp-server.md",
-      "sha256": "432085f24c802a792aa50bc78a96249ff2d9d4c0cbfc736e755902b1d9a81cac"
+      "sha256": "e0a82968899fe4fa1467c62443660aca2bd96c307818e9e8e43d4a0ec0537877"
     },
     "https://manual.mikrotik.com/docs/cli-reference/ip/dhcp-server/alert.md": {
       "title": "/ip/dhcp-server/alert",
@@ -5771,7 +5771,7 @@
       "title": "/ip/dns/static",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/ip/dns/static.md",
       "path": "docs/cli-reference/ip/dns/static.md",
-      "sha256": "d79df49df61f4a4ea61cad9a111ad28ed8d4fe8f273a134b5044328283ec7267"
+      "sha256": "b735e4a83289e6e02f27f18a91b914d5d5c6ea771f5650cc712400e03a679daa"
     },
     "https://manual.mikrotik.com/docs/cli-reference/ip/firewall/address-list.md": {
       "title": "/ip/firewall/address-list",
@@ -6185,7 +6185,7 @@
       "title": "/ip/neighbor/discovery-settings",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/ip/neighbor/discovery-settings.md",
       "path": "docs/cli-reference/ip/neighbor/discovery-settings.md",
-      "sha256": "c3f8448dfcd59b92f5a052b5c791ff7d5f50ae8fbb14d577805ceca05394d7ff"
+      "sha256": "288cc2244719acb966efa38460736b8d3790e0e5e0b172d4f1fefc361aae7fc7"
     },
     "https://manual.mikrotik.com/docs/cli-reference/ip/neighbor/lldp.md": {
       "title": "/ip/neighbor/lldp",

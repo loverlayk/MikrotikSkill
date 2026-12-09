@@ -182,7 +182,7 @@ WiFi items can also select the radios of one band with a band label, and VLAN ru
 
 The device menu provides commands that operate on the selected devices, together with the read-only values they report:
 
-- [`run-script`](../../cli-reference/cmr/device/run-script/) - run a single-line RouterOS script on each selected device and show its output. The script runs with limited permissions: commands that need the `policy` permission, for example adding a user, fail with "not enough permissions (9)".
+- [`run-script`](../../cli-reference/cmr/device/run-script/) - run a single-line RouterOS script on each selected device and show its output. The script runs with a fixed set of policies that includes `policy` and `sensitive`, so it can add users and read passwords. The run-script permissions section lists the policies.
 - [`upgrade`](../../cli-reference/cmr/device/upgrade/) - start an upgrade job for the selected devices, regardless of the schedule of their upgrade rule.
 - [`reboot`](../../cli-reference/cmr/device/reboot/) - reboot the selected devices. The command returns right away. When a device has restarted, the `rebooted` example alert rule logs `<device> rebooted`, where `<device>` is `identity@address`.
 - [`pair`](../../cli-reference/cmr/device/pair/) - start pairing with the selected devices.
@@ -211,22 +211,28 @@ The command first lists the selected devices as `running`, then shows each devic
 
 #### run-script permissions
 
-Scripts sent with [`/cmr/device/run-script`](../../cli-reference/cmr/device/run-script/) run on each client with the `read`, `write`, `test`, and `reboot` policies, without a user session. Commands that need other policies fail with "not enough permissions (9)", for example `/user add` needs the `policy` policy, and `/tool sniffer` needs the `sniff` policy. `/system backup save`, `/system reset-configuration` and `/file copy` fail with the same error. `/export` works: it returns the configuration of the client in the output, so `run-script` can collect configuration exports from the fleet. Sensitive values are not readable: `/export` leaves them out, `/export show-sensitive` does not show their values either, and `get` shows them as `*`. They can still be set, for example the PPP secret password.
+Scripts sent with [`/cmr/device/run-script`](../../cli-reference/cmr/device/run-script/) run on each client with the `reboot`, `read`, `write`, `policy`, `test`, `sniff`, and `sensitive` policies, without a user session. Commands that need other policies fail with "not enough permissions (9)", for example `/export file=` needs the `ftp` policy. `/file copy` fails with the same error. `/export` returns the configuration of the client in the output, so `run-script` can collect configuration exports from the fleet. `/export` leaves out sensitive values, and `/export show-sensitive` includes them, for example passwords and the `local-id` of the CMR client. `/file add` and `/system backup save` create files on the client.
 
-Scripts and scheduler entries created by `run-script` are saved with the same four policies, shown as `policy=reboot,read,write,test`. The `owner` is the system user (`*sys`), not the controller user. The policy set cannot be changed on the client: a script that tries to grant a wider policy has its `policy` reduced to the four policies. The table shows what each policy can do under `run-script`:
+:::warning
+A script can add users, read passwords, capture packets, and reset the configuration of the selected devices. `/system reset-configuration` also resets the CMR client settings of the device. The CMR client is disabled, and the device stays in `/cmr/device` without the **C** flag. To manage the device again, log in to it and enable the client with `/cmr/client set enabled=yes`. The device connects to the same entry and keeps its labels. The server keeps its approval, and the new pairing only has to meet the client's `pairing-requirement`.
+:::
+
+Scripts and scheduler entries created by `run-script` are saved with the same seven policies, shown as `policy=reboot,read,write,policy,test,sniff,sensitive`. The `owner` is the system user (`*sys`), not the user that ran the command on the CMR server. A script cannot grant a wider policy: an entry added with `ftp`, `password`, and `romon` in its `policy` is saved without them, with the seven policies. The table shows what each policy can do under `run-script`:
 
 | Policy | Example command | Result |
 | --- | --- | --- |
 | `read` | `:put [/system identity get name]` | OK, the value is returned. |
 | `read` | `/export` | OK, the configuration is returned without sensitive values. |
-| `write` | `/file add contents=x`, `/ip service set telnet port=2323`, `/tool romon set enabled=no` | OK, the configuration is changed. |
-| `write` | `/system script add`, `/system scheduler add` | OK, the entries are saved with `policy=reboot,read,write,test`. |
-| `write` | `/ppp secret add name=test password=abc` | OK, the password is set even though the `sensitive` policy is missing. |
+| `write` | `/file add contents=x`, `/ip service set telnet port=2323`, `/tool romon set enabled=no` | OK, the file is created and the settings are changed. |
+| `write` | `/system script add`, `/system scheduler add` | OK, the entries are saved with `policy=reboot,read,write,policy,test,sniff,sensitive`. |
 | `test` | `/ping`, `/tool traceroute` | OK |
 | `reboot` | `/system reboot` | OK, the client reboots and reconnects to the server. |
-| `policy` | `/user add`, `/user group add` | Fail with "not enough permissions (9)". |
-| `sniff` | `/tool sniffer quick` | Fail with "not enough permissions (9)". |
-| `sensitive` | `:put [/ppp secret get ... password]` | The value is shown as `*`. |
+| `policy` | `/user add`, `/user group add` | OK, the user and the group are added. |
+| `policy` | `/system reset-configuration` | OK, the client is reset to its default configuration, and its CMR client is disabled. |
+| `sniff` | `/tool sniffer quick duration=1` | OK, the capture runs. |
+| `sensitive` | `:put [/ppp secret get ... password]` | OK, the password is returned. |
+| `sensitive` | `/export show-sensitive` | OK, the configuration is returned with sensitive values. |
+| `ftp` (not granted) | `/export file=...` | Fails with "not enough permissions (9)". |
 
 #### Logging of changes made by CMR
 

@@ -1,9 +1,9 @@
 # MikroTik RouterOS Official Manual — Sync Manifest
 
 Source: https://manual.mikrotik.com/llms.txt
-Index SHA-256: `d04b2dd35502e4209f75245013e0d71c7f33fd2bfea84f59ebec3f5ccd5ab9f9`
+Index SHA-256: `28a7bf0d23e91ac5a61e8dbf7b1bd2c3f4168ab10e73ca3e0fbeb15d50bc71a2`
 Pages in current index: 1911
-Pages changed/written: 51
+Pages changed/written: 10
 Pages removed: 0
 Pages failed: 0
 
@@ -118,7 +118,7 @@ Pages failed: 0
 - [/cmr/device/dashboard](docs/cli-reference/cmr/device/dashboard.md) `fa18a928abf5`
 - [/cmr/device/pair](docs/cli-reference/cmr/device/pair.md) `597fec745dd9`
 - [/cmr/device/reboot](docs/cli-reference/cmr/device/reboot.md) `88476556b9f0`
-- [/cmr/device/run-script](docs/cli-reference/cmr/device/run-script.md) `05e0b11ea30b`
+- [/cmr/device/run-script](docs/cli-reference/cmr/device/run-script.md) `2fd20bab40be`
 - [/cmr/device/upgrade](docs/cli-reference/cmr/device/upgrade.md) `4d4f6da010e0`
 - [/cmr/device/wifi-logs](docs/cli-reference/cmr/device/wifi-logs.md) `a573aabbd2bf`
 - [/cmr/layout](docs/cli-reference/cmr/layout.md) `7eac06dd3424`
@@ -587,7 +587,7 @@ Pages failed: 0
 - [/ip/dhcp-relay](docs/cli-reference/ip/dhcp-relay.md) `8e4e90f74f5c`
 - [/ip/dhcp-relay/monitor](docs/cli-reference/ip/dhcp-relay/monitor.md) `e55796e0324a`
 - [/ip/dhcp-relay/reset-counters](docs/cli-reference/ip/dhcp-relay/reset-counters.md) `c402c0cb77e9`
-- [/ip/dhcp-server](docs/cli-reference/ip/dhcp-server.md) `432085f24c80`
+- [/ip/dhcp-server](docs/cli-reference/ip/dhcp-server.md) `e0a82968899f`
 - [/ip/dhcp-server/alert](docs/cli-reference/ip/dhcp-server/alert.md) `bfda2422f434`
 - [/ip/dhcp-server/alert/reset-alert](docs/cli-reference/ip/dhcp-server/alert/reset-alert.md) `cb5cc0bedec8`
 - [/ip/dhcp-server/config](docs/cli-reference/ip/dhcp-server/config.md) `5bcd805e10da`
@@ -608,7 +608,7 @@ Pages failed: 0
 - [/ip/dns/cache/all](docs/cli-reference/ip/dns/cache/all.md) `8a8902eb2fee`
 - [/ip/dns/cache/flush](docs/cli-reference/ip/dns/cache/flush.md) `5a9055633e16`
 - [/ip/dns/forwarders](docs/cli-reference/ip/dns/forwarders.md) `75778f95c2d1`
-- [/ip/dns/static](docs/cli-reference/ip/dns/static.md) `d79df49df61f`
+- [/ip/dns/static](docs/cli-reference/ip/dns/static.md) `b735e4a83289`
 - [/ip/firewall/address-list](docs/cli-reference/ip/firewall/address-list.md) `9832f9c255b6`
 - [/ip/firewall/calea](docs/cli-reference/ip/firewall/calea.md) `01ef35fdd794`
 - [/ip/firewall/calea/reset-counters-all](docs/cli-reference/ip/firewall/calea/reset-counters-all.md) `d6ef845b6b27`
@@ -677,7 +677,7 @@ Pages failed: 0
 - [/ip/nat-pmp](docs/cli-reference/ip/nat-pmp.md) `68815edf1b97`
 - [/ip/nat-pmp/interfaces](docs/cli-reference/ip/nat-pmp/interfaces.md) `fe93f6e4093d`
 - [/ip/neighbor](docs/cli-reference/ip/neighbor.md) `3a27c2f1f42b`
-- [/ip/neighbor/discovery-settings](docs/cli-reference/ip/neighbor/discovery-settings.md) `c3f8448dfcd5`
+- [/ip/neighbor/discovery-settings](docs/cli-reference/ip/neighbor/discovery-settings.md) `288cc2244719`
 - [/ip/neighbor/lldp](docs/cli-reference/ip/neighbor/lldp.md) `39bd71ea76df`
 - [/ip/packing](docs/cli-reference/ip/packing.md) `6ff87b26f9ac`
 - [/ip/pool](docs/cli-reference/ip/pool.md) `0b547eab9eff`
@@ -1298,12 +1298,12 @@ Pages failed: 0
 - [Load Balancing](docs/high-availability-solutions/load-balancing.md) `ec663d60bea8`
 - [Failover (WAN Backup)](docs/high-availability-solutions/load-balancing/failover-wan-backup.md) `9057c8c179ca`
 - [Per connection classifier](docs/high-availability-solutions/load-balancing/per-connection-classifier.md) `733f7e514666`
-- [Multi-chassis Link Aggregation Group](docs/high-availability-solutions/multi-chassis-link-aggregation-group.md) `63efb20e7ca8`
+- [Multi-chassis Link Aggregation Group](docs/high-availability-solutions/multi-chassis-link-aggregation-group.md) `400c996b56aa`
 - [Bonding Examples](docs/high-availability-solutions/user-guides/bonding-examples.md) `5faeee2dfd28`
 - [VRRP Configuration Examples](docs/high-availability-solutions/user-guides/vrrp-configuration-examples.md) `114b4285b6d2`
 - [VRRP](docs/high-availability-solutions/vrrp.md) `da444231a3ee`
 - [Internet of Things](docs/internet-of-things.md) `345029d5fceb`
-- [Bluetooth](docs/internet-of-things/bluetooth.md) `d699afba1d02`
+- [Bluetooth](docs/internet-of-things/bluetooth.md) `c6a898829809`
 - [MikroTik Beacon Manager](docs/internet-of-things/bluetooth/mikrotik-beacon-manager.md) `d2eb11a878b9`
 - [MikroTik Beacon Manager for Android devices](docs/internet-of-things/bluetooth/mikrotik-beacon-manager/mikrotik-beacon-manager-android-devices.md) `2dd6f0abd286`
 - [MikroTik Beacon Manager for iOS devices](docs/internet-of-things/bluetooth/mikrotik-beacon-manager/mikrotik-beacon-manager-for-ios-devices.md) `843a699362b5`
@@ -1333,7 +1333,7 @@ Pages failed: 0
 - [Introduction](docs/introduction.md) `5d393a4c251a`
 - [Management Tools](docs/management-tools.md) `b5508836446b`
 - [Branding](docs/management-tools/branding.md) `220dac68d633`
-- [CMR](docs/management-tools/cmr.md) `55de545ce5d7`
+- [CMR](docs/management-tools/cmr.md) `009fe75b38bd`
 - [CMR-Client](docs/management-tools/cmr/client.md) `75beeaba8628`
 - [Console](docs/management-tools/console.md) `52210d90c965`
 - [Dude](docs/management-tools/dude.md) `a016c3c4957e`
@@ -1370,8 +1370,8 @@ Pages failed: 0
 - [DHCPv6 Client](docs/network-management/dhcp/dhcpv6-client.md) `996a8d656685`
 - [DHCPv6 Server](docs/network-management/dhcp/dhcpv6-server.md) `fc4ba583288e`
 - [DHCP Relay](docs/network-management/dhcp/relay.md) `f53a3daf66f4`
-- [DHCP Server](docs/network-management/dhcp/server.md) `22c3cbce9dc3`
-- [DNS](docs/network-management/dns.md) `f283437a2ed6`
+- [DHCP Server](docs/network-management/dhcp/server.md) `17670824d884`
+- [DNS](docs/network-management/dns.md) `1feaa1ce4b4f`
 - [OpenFlow](docs/network-management/openflow.md) `d0d344bc7ebc`
 - [Proxy](docs/network-management/proxy.md) `3ddd36aa08e6`
 - [Reverse Proxy](docs/network-management/proxy/reverse-proxy.md) `6eea824644bb`
@@ -1405,7 +1405,7 @@ Pages failed: 0
 - [Files](docs/system-information-and-utilities/files.md) `bd7391189167`
 - [Identity](docs/system-information-and-utilities/identity.md) `a167c6bb5045`
 - [IP Packing](docs/system-information-and-utilities/ip-packing.md) `897c78d9fb73`
-- [Neighbor Discovery](docs/system-information-and-utilities/neighbor-discovery.md) `ebea26756920`
+- [Neighbor Discovery](docs/system-information-and-utilities/neighbor-discovery.md) `e15a4998f13a`
 - [Note](docs/system-information-and-utilities/note.md) `e1a729b497f5`
 - [NTP](docs/system-information-and-utilities/ntp.md) `6942a8b9e176`
 - [Partitions](docs/system-information-and-utilities/partitions.md) `befa6fd378db`

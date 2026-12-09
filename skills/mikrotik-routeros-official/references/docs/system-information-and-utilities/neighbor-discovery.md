@@ -127,6 +127,12 @@ Depending on RouterOS configuration, different type-length-values (TLVs) can be 
 - The announcement is sent from the address of the top master interface (the outermost bridge or bonding), preferring a link-local address, then a global one, then the unspecified address `::`. The IPv6-Address TLV carries only valid unicast addresses of that master, and none when it has no such address. IP-in-IP (IPIP) tunnels do not send MNDP over IPv6.
 - The announcement contents and optional TLVs are controlled by the [`/ip/neighbor/discovery-settings`](../../cli-reference/ip/neighbor/discovery-settings/) parameters, including PoE TLVs (`lldp-poe-power`, `lldp-poe-in-power`) and DCBX (`lldp-dcbx`).
 - `dying-gasp` sends a discovery packet with TTL=0 before a graceful reboot, shutdown or upgrade so neighbors remove the entry immediately.
-- `add-dns-entries` creates dynamic DNS entries for discovered neighbors by identity; see [DNS](../../network-management/dns/).
+- `add-dns-entries` creates dynamic DNS entries for discovered neighbors by identity. See [DNS](../../network-management/dns/). Only one entry is created for each identity and record type. When several neighbors announce the same identity, the first entry stays and later adds are skipped and logged in the `discover,debug` topic:
+
+  ```
+  discover,debug neighbour:<identity>@<mac> DNS add <name>@<address> failed: entry already exists
+  ```
+
+  Give each device a unique identity to give it its own DNS entry.
 
 For all parameters and read-only values, see the [`/ip/neighbor`](../../cli-reference/ip/neighbor/), [`/ip/neighbor/discovery-settings`](../../cli-reference/ip/neighbor/discovery-settings/) and [`/ip/neighbor/lldp`](../../cli-reference/ip/neighbor/lldp/) CLI reference pages.
