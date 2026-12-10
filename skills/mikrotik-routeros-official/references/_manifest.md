@@ -1,9 +1,9 @@
 # MikroTik RouterOS Official Manual — Sync Manifest
 
 Source: https://manual.mikrotik.com/llms.txt
-Index SHA-256: `28a7bf0d23e91ac5a61e8dbf7b1bd2c3f4168ab10e73ca3e0fbeb15d50bc71a2`
-Pages in current index: 1911
-Pages changed/written: 10
+Index SHA-256: `66710ac3b102082cb3cf1b01e1910b8dda1b0e3e0c453a3db7a42198ea184c9a`
+Pages in current index: 1913
+Pages changed/written: 3
 Pages removed: 0
 Pages failed: 0
 
@@ -36,7 +36,9 @@ Pages failed: 0
 - [CRS1xx/2xx series switch examples](docs/bridging-and-switching/user-guides/crs1xx-2xx-series-switches-examples.md) `4f546c01790b`
 - [Layer2 misconfiguration](docs/bridging-and-switching/user-guides/layer2-misconfiguration.md) `f21973a61234`
 - [Loop Protect](docs/bridging-and-switching/user-guides/loop-protect.md) `665b83800f64`
-- [NVIDIA DGX Spark clusters](docs/bridging-and-switching/user-guides/nvidia-dgx-spark.md) `c2eab2ce231e`
+- [NVIDIA DGX Spark clusters](docs/bridging-and-switching/user-guides/nvidia-dgx-spark.md) `c6ea875c7cf1`
+- [DeepSeek V4.1 Flash for a small team](docs/bridging-and-switching/user-guides/nvidia-dgx-spark/deepseek-v4-1-flash.md) `30010692988c`
+- [Faster DeepSeek V4.1 Flash with spark-ds41f](docs/bridging-and-switching/user-guides/nvidia-dgx-spark/spark-ds41f.md) `713b1966973f`
 - [Spanning Tree Protocol](docs/bridging-and-switching/user-guides/spanning-tree-protocol.md) `80475a1f34da`
 - [Wireless VLAN Trunk](docs/bridging-and-switching/user-guides/wireless-vlan-trunk.md) `ca5b1f0cac99`
 - [WMM and VLAN priority](docs/bridging-and-switching/user-guides/wmm-and-vlan-priority.md) `7ce80b1baca4`

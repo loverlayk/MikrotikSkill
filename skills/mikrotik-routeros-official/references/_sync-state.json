@@ -1,5 +1,5 @@
 {
-  "index_sha256": "28a7bf0d23e91ac5a61e8dbf7b1bd2c3f4168ab10e73ca3e0fbeb15d50bc71a2",
+  "index_sha256": "66710ac3b102082cb3cf1b01e1910b8dda1b0e3e0c453a3db7a42198ea184c9a",
   "pages": {
     "https://manual.mikrotik.com/docs/introduction.md": {
       "title": "Introduction",
@@ -1151,7 +1151,19 @@
       "title": "NVIDIA DGX Spark clusters",
       "markdown_url": "https://manual.mikrotik.com/docs/bridging-and-switching/user-guides/nvidia-dgx-spark.md",
       "path": "docs/bridging-and-switching/user-guides/nvidia-dgx-spark.md",
-      "sha256": "c2eab2ce231e0fd712a2b80b25eec1aaef5c7d85e6869e7bca99dbdbbc5addc0"
+      "sha256": "c6ea875c7cf1916ff772c22893dc08bb1428fe0cf64950213a2f97ee2ad91870"
+    },
+    "https://manual.mikrotik.com/docs/bridging-and-switching/user-guides/nvidia-dgx-spark/deepseek-v4-1-flash.md": {
+      "title": "DeepSeek V4.1 Flash for a small team",
+      "markdown_url": "https://manual.mikrotik.com/docs/bridging-and-switching/user-guides/nvidia-dgx-spark/deepseek-v4-1-flash.md",
+      "path": "docs/bridging-and-switching/user-guides/nvidia-dgx-spark/deepseek-v4-1-flash.md",
+      "sha256": "30010692988ccb753e04360e9a906a1562916ac70a6aaf4a69446e773ba98c54"
+    },
+    "https://manual.mikrotik.com/docs/bridging-and-switching/user-guides/nvidia-dgx-spark/spark-ds41f.md": {
+      "title": "Faster DeepSeek V4.1 Flash with spark-ds41f",
+      "markdown_url": "https://manual.mikrotik.com/docs/bridging-and-switching/user-guides/nvidia-dgx-spark/spark-ds41f.md",
+      "path": "docs/bridging-and-switching/user-guides/nvidia-dgx-spark/spark-ds41f.md",
+      "sha256": "713b1966973fe9e65decd605e232b625c954a83fa068ed67c76f474acbe6372e"
     },
     "https://manual.mikrotik.com/docs/bridging-and-switching/user-guides/spanning-tree-protocol.md": {
       "title": "Spanning Tree Protocol",
