@@ -1,8 +1,8 @@
 # CRS504-4XQ-OUT
 
-> Affordable, compact, energy-efficient 100 Gbps networking anytime, ANYWHERE! IP66 weatherproof enclosure, 4x 100 Gigabit ports, multiple powering options. See the CRS504-4XQ-OUT product page for full specifications...
+> User manual for the MikroTik CRS504-4XQ-OUT: first-time setup, powering, ports, mounting, configuration, reset button, accessories and safety warnings. Affordable, compact, energy-efficient 100 Gbps networking...
 
-![](./img/api_crs504-4xq-out.jpg)
+![CRS504-4XQ-OUT](./img/api_crs504-4xq-out.jpg)
 
 Affordable, compact, energy-efficient 100 Gbps networking anytime, ANYWHERE! IP66 weatherproof enclosure, 4x 100 Gigabit ports, multiple powering options. See the [CRS504-4XQ-OUT product page](https://mikrotik.com/product/crs504_4xq_out) for full specifications and brochures.
 
@@ -83,7 +83,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 The package includes the following accessories that come with the device:
 
-![](./img/image-2026-2-23_15-55-12.webp)
+![CRS504-4XQ-OUT accessories: 48 V 0.95 A power adapter, Gigabit PoE injector, hose clamp, K-41 and K-72 fastening sets](./img/image-2026-2-23_15-55-12.webp)
 
 Please visit help pages for MikroTik SFP module compatibility and configuration table: MikroTik wired interface compatibility
 

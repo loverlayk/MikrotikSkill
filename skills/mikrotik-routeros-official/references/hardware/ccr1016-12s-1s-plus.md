@@ -1,8 +1,8 @@
 # CCR1016-12S-1S+
 
-> High-performance 12-port SFP Cloud Core Router with one 10G SFP+ cage. See the CCR1016-12S-1S+ product page for full specifications and brochures.
+> User manual for the MikroTik CCR1016-12S-1S+: first-time setup, powering, ports, mounting, buttons, specifications, safety warnings and regulatory compliance. High-performance 12-port SFP Cloud Core Router with one...
 
-![](./img/api_ccr1016-12s-1s_.webp)
+![CCR1016-12S-1S+](./img/api_ccr1016-12s-1s_.webp)
 
 ## [CCR1016-12S-1S+](https://mikrotik.com/product/CCR1016-12S-1Splus)
 
@@ -49,7 +49,7 @@ Etherboot / Netinstall is available on port 12. One RJ45 SFP to Ethernet module 
 
 The device is designed to use indoors and it can be mounted in a rackmount enclosure using provided rack mounts, or it can be placed on the desktop. Use a Phillips screwdriver to attach rackmount ears on both sides of the device if designated use is for rackmount enclosure:
 
-![](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
+![Rackmount ear attached to the side of the device with four screws](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
 
 - Attach rack ears to both sides of the device and tighten four screws to secure them in place, as shown in the picture.
 - Place the device in a rackmount enclosure and align with the holes so that the device fits conveniently.
@@ -96,7 +96,7 @@ The device supports RouterOS v7 and above. The specific factory-installed versio
 
 ## Safety notice
 
-![](../img/worddav8aafa0dcbb3328dd9f53f471f1e60640.badge.webp)
+![Electric shock hazard warning symbol](../img/worddav8aafa0dcbb3328dd9f53f471f1e60640.badge.webp)
 
 Electric shock hazard. This equipment is to be serviced by trained personnel only.
 
@@ -104,7 +104,7 @@ To avoid pollution of the environment, please separate the device from household
 
 ## Federal Communication Commission Interference Statement
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
@@ -131,7 +131,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -143,7 +143,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

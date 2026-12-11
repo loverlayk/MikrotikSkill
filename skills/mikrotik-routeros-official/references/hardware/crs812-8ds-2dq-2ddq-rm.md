@@ -1,8 +1,8 @@
 # CRS812-8DS-2DQ-2DDQ-RM
 
-> This switch is your next leap forward – a powerful, efficient, and cost-effective way to bring 50G, 200G, and 400G into your rack. Quad-core 2 GHz ARM CPU, dual-redundant power supplies and 4x hot-swap cooling fans,...
+> User manual for the MikroTik CRS812-8DS-2DQ-2DDQ-RM: first-time setup, powering, ports, mounting, LEDs, configuration, accessories and safety warnings. This switch is your next leap forward – a powerful, efficient,...
 
-![](./img/api_crs812-8ds-2dq-2ddq-rm.jpg)
+![CRS812-8DS-2DQ-2DDQ-RM](./img/api_crs812-8ds-2dq-2ddq-rm.jpg)
 
 This switch is your next leap forward – a powerful, efficient, and cost-effective way to bring 50G, 200G, and 400G into your rack. Quad-core 2 GHz ARM CPU, dual-redundant power supplies and 4x hot-swap cooling fans, 2x 10G Ethernet, 8x 50G SFP56, 2x 200G QSFP56, and 2x 400G QSFP56-DD ports. See the [CRS812 DDQ product page](https://mikrotik.com/product/crs812_ddq) for full specifications and brochures.
 
@@ -39,23 +39,23 @@ The device is designed for indoor use and can be either mounted in a rack enclos
 
 - Attach the Rackmount ears to the front sides of the device.
 
-![](./img/image-2025-9-25_15-0-43.webp)
+![Drawing of the rackmount ear and its screws about to be attached to the CRS812 front side](./img/image-2025-9-25_15-0-43.webp)
 
-![](./img/image-2025-9-25_15-1-1.webp)
+![Drawing of the rackmount ear attached to the front of the CRS812](./img/image-2025-9-25_15-1-1.webp)
 
-![](./img/image-2025-9-25_15-2-13.webp)
+![Drawing of a small rear rackmount support ear with screws at the rear side of the CRS812](./img/image-2025-9-25_15-2-13.webp)
 
-![](./img/image-2025-9-25_15-2-33.webp)
+![Drawing of the rear rackmount support ear attached to the CRS812](./img/image-2025-9-25_15-2-33.webp)
 
 1. Attach the small rear Rackmount support ears to both sides of the device.
 
-![](../img/02_r1_left_2.webp)
+![Attaching the small rear support ear with two screws to the side of the device near the power supplies](../img/02_r1_left_2.webp)
 
-![](../img/03_r1_left_2_assey.webp)
+![Small rear support ear screwed to the device side near the power supplies, outline drawing](../img/03_r1_left_2_assey.webp)
 
 1. Attach the long rear Rackmount support ears to the rack’s rear side.
 
-![](../img/gdss_assey_r1_3.webp)
+![Long rear support ears fixed to the rear rack posts](../img/gdss_assey_r1_3.webp)
 
 1. Install the device in the rack, ensuring that the case support ears are securely fixed to the long support ears.
 
@@ -118,7 +118,7 @@ See the [MikroTik wired interface compatibility](/docs/wired-connections/mikroti
 
 Package includes the following accessories that come with the device:
 
-![](./img/image-2025-9-30_14-53-22.webp)
+![CRS812-8DS-2DQ-2DDQ-RM accessories: two IEC cords, rackmount rear support ears, rackmount ears and K-82 fastening set](./img/image-2025-9-30_14-53-22.webp)
 
 ## Operating system support
 

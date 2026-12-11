@@ -28,9 +28,11 @@ With both, the router tries `dot1x` first and uses `mac-auth` when the device do
 </ArgTableRow>
 <ArgTableRow arg="mac-auth-mode" typ="enum (mac-as-username | mac-as-username-and-password)">
 User-Password of a MAC authentication request. Default: `mac-as-username`.
+
 - `mac-as-username` - the password is empty.
 - `mac-as-username-and-password` - the MAC address is also the password.
 </ArgTableRow>
+
 <ArgTableRow arg="radius-mac-format" typ="enum (XX:XX:XX:XX:XX:XX | XX-XX-XX-XX-XX-XX | XXXXXXXXXXXX | xx:xx:xx:xx:xx:xx | xx-xx-xx-xx-xx-xx | xxxxxxxxxxxx) { XX:XX:XX:XX:XX:XX:0, XX-XX-XX-XX-XX-XX:3, XXXXXXXXXXXX:5, xx:xx:xx:xx:xx:xx:7, xx-xx-xx-xx-xx-xx:10, xxxxxxxxxxxx:12 }">How the MAC address is written in User-Name and User-Password of a MAC authentication request. Default: `XX:XX:XX:XX:XX:XX`.</ArgTableRow>
 <ArgTableRow arg="reauth-timeout" typ="time" deprecated="1"></ArgTableRow>
 <ArgTableRow arg="reauth-period" typ="time">Authenticates each device again after this time: a Dot1X device gets a new EAP request, a MAC-authenticated device is checked with the RADIUS server again. Not set by default: devices are not authenticated again.</ArgTableRow>

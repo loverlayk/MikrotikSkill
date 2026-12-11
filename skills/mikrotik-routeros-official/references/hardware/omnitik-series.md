@@ -1,6 +1,6 @@
 # OmniTIK series
 
-> This device needs to be upgraded to RouterOS v7.11.2 or the latest version to ensure compliance with local authority regulations. It is the end users' responsibility to follow local country regulations, including...
+> User manual for the MikroTik OmniTIK series: powering, ports, mounting and grounding, buttons, safety warnings and regulatory compliance.
 
 :::info[This article covers]
 
@@ -72,13 +72,13 @@ PoE version accepts 12-57 V DC with a maximum consumption of 18W, with attachmen
 
 On the back of the device, slide the included pole mount adapter with the clip facing forward, until the clip clicks into place.
 
-![](./img/api_rbomnitikpg-5hacd.jpg)
+![OmniTIK 5 PoE ac front view, white cylindrical outdoor unit](./img/api_rbomnitikpg-5hacd.jpg)
 
 ## [OmniTIK 5 PoE ac](https://mikrotik.com/product/rbomnitikpg_5hacd) (RBOmniTikPG-5HacD)
 
 Use the included hose clamp to attach the unit to a pole or mast. Adjustable QuickMount adapters are available separately.
 
-![](./img/worddav4b24b3cb858431edb774b49846553502.webp)
+![OmniTIK mounted on a pole with a steel strap, port door at the bottom](./img/worddav4b24b3cb858431edb774b49846553502.webp)
 
 The OmniTik has a locking screw that secures the port door, it can be closed with a 5mm hex screwdriver.
 
@@ -116,7 +116,7 @@ To avoid pollution of the environment, please separate the device from household
 | RBOmniTikUPA-5HnD | TV7RBOMNITIK5HND |
 | RBOmniTikU-5HnD | TV7RBOMNITIK5HND |
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
@@ -176,7 +176,7 @@ The same type of antenna and lower antenna gain than those listed above may also
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -194,7 +194,7 @@ The same type of antenna and lower antenna gain than those listed above may also
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

@@ -1,8 +1,8 @@
 # CRS354-48G-4S+2Q+RM
 
-> The CRS354-48G-4S+2Q+RM is a network switch with 48 Gigabit ports and four 10G SFP+ ports, and two 40G QSFP+ ports. The device is ready to use as a switch. See the CRS354-48G-4S+2Q+RM product page for full...
+> User manual for the MikroTik CRS354-48G-4S+2Q+RM: first-time setup, powering, ports, mounting, configuration, reset button, accessories and safety warnings. The CRS354-48G-4S+2Q+RM is a network switch with 48 Gigabit...
 
-![](./img/api_crs354-48g-4s_2q_rm.jpg)
+![CRS354-48G-4S+2Q+RM](./img/api_crs354-48g-4s_2q_rm.jpg)
 
 The CRS354-48G-4S+2Q+RM is a network switch with 48 Gigabit ports and four 10G SFP+ ports, and two 40G QSFP+ ports. The device is ready to use as a switch. See the [CRS354-48G-4S+2Q+RM product page](https://mikrotik.com/product/crs354_48g_4splus2qplusrm) for full specifications and brochures.
 
@@ -39,7 +39,7 @@ The device is designed to use indoors and it can be mounted in a rackmount enclo
 - Attach the Rackmount ears to the front left side.
 - If needed, install cable management brackets.
 
-![](./img/354g-mount1.webp)
+![CRS354-48G-4S+2Q+RM rackmount steps: ears on the front sides, cable management bracket and rack post mounting](./img/354g-mount1.webp)
 
 The device has no protection from water contamination, please ensure the placement of the device in a dry and ventilated environment.
 We recommend Cat6 cables for our devices.
@@ -94,7 +94,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 The package includes the following accessories that come with the device:
 
-![](./img/image2020-2-24_14-48-36.webp)
+![CRS354-48G-4S+2Q+RM accessories: two IEC cords, screw and feet kit K10, cable management brackets and rackmount ears](./img/image2020-2-24_14-48-36.webp)
 
 ## Operating system support
 

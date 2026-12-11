@@ -1,8 +1,8 @@
 # hAP ax S
 
-> A dual-band Wi-Fi 6 access point with a triple-chain 5 GHz radio and a 2.5 Gigabit SFP port. It has five Gigabit Ethernet ports, PoE-in on Ether1 and PoE-out on Ether5, a standard DC jack and a USB port. The case can...
+> User manual for the MikroTik hAP ax S (E62iUGS-2axD5axT): first-time setup, powering, ports, configuration, buttons, specifications and safety warnings. A dual-band Wi-Fi 6 access point with a triple-chain 5 GHz...
 
-![](./img/api_e62iugs-2axd5axt.jpg)
+![hAP ax S](./img/api_e62iugs-2axd5axt.jpg)
 
 ## [hAP ax S](https://mikrotik.com/product/hap_ax_s) (E62iUGS-2axD5axT)
 

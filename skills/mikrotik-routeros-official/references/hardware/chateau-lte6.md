@@ -1,8 +1,8 @@
 # Chateau LTE6
 
-> The Chateau is a home router to be used with a cellular network provider sim card.
+> User manual for the MikroTik Chateau LTE6 (D53G-5HacD2HnD-TC&FG621-EA): first-time setup, powering, mounting, LEDs, configuration, buttons, accessories, antennas and safety warnings. The Chateau is a home router to...
 
-![](./img/api_d53g-5hacd2hnd-tc_eg06-a.jpg)
+![Chateau LTE6](./img/api_d53g-5hacd2hnd-tc_eg06-a.jpg)
 
 ## [Chateau LTE6](https://mikrotik.com/product/chateau_lte6) (D53G-5HacD2HnD-TC&FG621-EA)
 
@@ -26,7 +26,7 @@ The Chateau is a home router to be used with a cellular network provider sim car
 
 follow these quick steps to set up your device:
 
-![](../img/worddav7baaa636a1fa9d377c8759957ef10026.webp)
+![Chateau 5G ax rear ports connected to a power adapter and a computer](../img/worddav7baaa636a1fa9d377c8759957ef10026.webp)
 
 - Connect your computer to one of the Ethernet ports;
 - Optional - Connect an external antenna to the SMA connector (The antennas are not provided in the package, see "(link) for Micro sim card.
@@ -64,13 +64,13 @@ The Default configuration for the Mode button is dark mode - to turn off all LED
 
 The sync button is located on the top of the unit. The WPS Sync button, if configured on the wireless interface, can be used to connect new clients.
 
-![](../img/worddav5849550989789eb95a4b8e4d12bd44b3.badge.webp)
+![WPS button symbol](../img/worddav5849550989789eb95a4b8e4d12bd44b3.badge.webp)
 
 - Press and hold the WPS button for 1 – 5 seconds to enable WPS for wireless interfaces.
 
 ## Front LED status
 
-![](../img/image2022-6-13_14-45.webp)
+![Front LED symbols: wireless, Ethernet, system and signal strength indicators numbered 1 to 4](../img/image2022-6-13_14-45.webp)
 
 - Wireless network activity.
 - Ethernet port activity.
@@ -91,7 +91,7 @@ blinking - connection establishment in progress, modem registered in cellular ne
 
 ## SIM slot usage
 
-![](../img/worddav1617cee4086cb64136be15fb67b20679.webp)
+![Three SIM cards: small card in an adapter, micro SIM with a check mark, large card with a cross](../img/worddav1617cee4086cb64136be15fb67b20679.webp)
 
 SIM card slot is designed to be used with Micro SIM cards.
 Nano SIM cards have different thickness, and usage with an adapter are not recommended.
@@ -124,12 +124,12 @@ The device has two external antenna connectors on the back behind the doors.
 - Open doors by pulling them upwards.
 - Screw the LTE antenna to the SMA connector located on the left side. The maximum diameter for antenna connectors or any other adapters used is 13 mm.
 
-![](../img/worddavb8b9cee1c814bbd0bf653b6b36b5f0ee.webp)
+![Chateau LTE12 tightening an antenna onto an SMA connector](../img/worddavb8b9cee1c814bbd0bf653b6b36b5f0ee.webp)
 
 When using one antenna, connect to the SMA connector on the left side (ANT1).
 Only when using two antennas, you can connect to the right SMA connector (ANT4).
 
-![](../img/worddavbe6f007cc2b0928447cca33a7c70953e.webp)
+![Chateau LTE12 with one antenna on the left connector, and with two antennas](../img/worddavbe6f007cc2b0928447cca33a7c70953e.webp)
 
 connect and disconnect the antenna, when the device is turned off!
 SMA connectors on the device are female.
@@ -141,10 +141,10 @@ You should use our antenna https://mikrotik.com/product/mant_lte_5o
 In case there is a need to access PCB, the front cover can be removed.
 
 - Remove center screw;
-![](../img/image2021-4-20_14-1-27.webp)
+![Chateau 5G ax rear with red arrows at the screw and the edges to pry the back cover](../img/image2021-4-20_14-1-27.webp)
 - Use a small screwdriver to pry open cover in marked spots;
 - Continue to pry it open by going up;
-![](../img/image2021-4-20_14-5-54.webp)
+![Chateau 5G ax side view with red arrows at the back cover edge](../img/image2021-4-20_14-5-54.webp)
 - At the end lift off the whole cover.
 
 ## Operating system support

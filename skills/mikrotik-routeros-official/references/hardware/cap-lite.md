@@ -1,8 +1,8 @@
 # cAP lite
 
-> Included with the product are two different casings, which can easily be swapped out, or, if you really like to fit the design with the environment, we are providing 3D printer friendly design files. See the cAP lite...
+> User manual for the MikroTik cAP lite (RBcAPL-2nD): first-time setup, ports, mounting, reset button, accessories, specifications, safety warnings and regulatory compliance.
 
-![](./img/api_rbcapl-2nd.jpg)
+![cAP lite](./img/api_rbcapl-2nd.jpg)
 
 ## [cAP lite](https://mikrotik.com/product/RBcAPL-2nD-307) (RBcAPL-2nD)
 
@@ -103,11 +103,11 @@ To avoid pollution of the environment, please separate the device from household
 
 ## MikroTik mobile app
 
-![](../img/worddavea6671dfbffe714b2f3abe6d04e7ad04.badge.webp)
+![MikroTik mobile app icon](../img/worddavea6671dfbffe714b2f3abe6d04e7ad04.badge.webp)
 
-![](../img/worddavec48bf5aa3b860afa9fcb97cf4aca652.webp)
+![Download on the App Store](../img/worddavec48bf5aa3b860afa9fcb97cf4aca652.webp)
 
-![](../img/worddave70ad1e3c5acf51ccbd4a9d382cadd85.webp)
+![Get it on Google Play](../img/worddave70ad1e3c5acf51ccbd4a9d382cadd85.webp)
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
@@ -123,7 +123,7 @@ The device can be mounted on a wall or on a ceiling. The enclosure has a base th
 
 To remove the cover, follow the same steps in reverse order.
 
-![](./img/worddav1219c607e30fb5d60e267426463f6dde.webp)
+![cAP lite mounting diagrams for wall and ceiling panel with numbered steps and cover installation](./img/worddav1219c607e30fb5d60e267426463f6dde.webp)
 
 ## Notice
 
@@ -140,7 +140,7 @@ The device must have a lock package (firmware version from the manufacturer) app
 ## Federal Communication Commission Interference Statement
 
 **FCC ID:** TV7MAPL2ND
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 This equipment generates, uses and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
@@ -173,7 +173,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -191,7 +191,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

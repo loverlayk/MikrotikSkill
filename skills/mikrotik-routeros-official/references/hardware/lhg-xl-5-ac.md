@@ -1,8 +1,8 @@
 # LHG XL 5 ac
 
-> Dual chain Long Range 27dBi 5GHz CPE/Point-to-Point Integrated Antenna with AC support and Gigabit Ethernet. See the LHG XL 5 ac product page for full specifications and brochures.
+> User manual for the MikroTik LHG XL 5 ac (RBLHGG-5acD-XL): first-time setup, ports, mounting, buttons, safety warnings and regulatory compliance. Dual chain Long Range 27dBi 5GHz CPE/Point-to-Point Integrated Antenna...
 
-![](./img/api_rblhgg-5acd-xl.jpg)
+![LHG XL 5 ac](./img/api_rblhgg-5acd-xl.jpg)
 
 ## [LHG XL 5 ac](https://mikrotik.com/product/lhg_xl_5_ac) (RBLHGG-5acD-XL)
 
@@ -72,7 +72,7 @@ To avoid pollution of the environment, please separate the device from household
 | --- | --- |
 | RBLHGG-5acD-XL | TV7LHG5ACD |
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
@@ -104,7 +104,7 @@ This equipment complies with the IC radiation exposure limits set forth for an u
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -122,7 +122,7 @@ This equipment complies with the IC radiation exposure limits set forth for an u
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 
@@ -158,7 +158,7 @@ Hereby, Mikrotīkls SIA declares that the radio equipment type RBLHGG-5acD-XL is
 
 ### Frequency bands terms of use
 
-| ![](./img/worddav45e771ebdd73801e27f4fe1189e716b5.badge.webp) Frequency range (**for applicable models**) | Channels used | Maximum Output Power (EIRP) | Restriction |
+| ![Notice symbol: a book with an exclamation mark](./img/worddav45e771ebdd73801e27f4fe1189e716b5.badge.webp) Frequency range (**for applicable models**) | Channels used | Maximum Output Power (EIRP) | Restriction |
 | --- | --- | --- | --- |
 | 5470-5725 MHz | 100 - 140 | 27 dBm | Without any restriction to use in all EU Member States |
 

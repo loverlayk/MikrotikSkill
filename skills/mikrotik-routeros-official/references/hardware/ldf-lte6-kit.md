@@ -1,10 +1,10 @@
 # LDF LTE6 kit
 
-> The LDF (Lite dish feed) is an outdoor LTE system, meant to be installed on an offset dish. The device comes with a modem and is ready to use. See the LDF LTE6 kit product page for full specifications and brochures.
+> User manual for the MikroTik LDF LTE6 kit (RBLDFR&R11e-LTE6): first-time setup, powering, ports, mounting, reset button, safety warnings and regulatory compliance. The LDF (Lite dish feed) is an outdoor LTE system,...
 
 ## [LDF LTE6 kit](https://mikrotik.com/product/ldf_lte6_kit) (RBLDFR&R11e-LTE6)
 
-![](./img/api_rbldfr_r11e-lte6.webp)
+![LDF LTE6 kit white dish feed unit with the MikroTik logo](./img/api_rbldfr_r11e-lte6.webp)
 
 The LDF (Lite dish feed) is an outdoor LTE system, meant to be installed on an offset dish. The device comes with a modem and is ready to use. See the [LDF LTE6 kit product page](https://mikrotik.com/product/ldf_lte6_kit) for full specifications and brochures.
 
@@ -55,12 +55,12 @@ The device is compatible with standard offset dishes. Assemble Ethernet cable wi
 
 - The rubber seal has been cut on the side so you can attach it to the Ethernet cable. It needs to be inside the Housing nut when assembling the compression nut will compress it to the Ethernet cable.
 
-![](./img/worddavd192f0ed718cf9f56c16316221cfebc4.webp)
+![LDF LTE6 kit Ethernet cable parts: connector, rubber seal, housing nut, compression nut](./img/worddavd192f0ed718cf9f56c16316221cfebc4.webp)
 
-![](./img/worddav1417d73a1aca4f341e1f05fe888b3e94.webp)
+![LDF LTE6 kit unit attached to the dish mount, clamp shown before and after fitting](./img/worddav1417d73a1aca4f341e1f05fe888b3e94.webp)
 
 - Attach the unit to your dish, LDF mounting diameter is 40 mm. Please, ensure placement with an arrow facing upwards.
-![](./img/worddav6907c0a68e7897a612ae30ad6b501010.webp)
+![LDF LTE6 kit with the Ethernet cable plugged in and the housing nut tightened](./img/worddav6907c0a68e7897a612ae30ad6b501010.webp)
 - Plugin Ethernet cable and tighten the cover by screwing it clockwise.
 The device is designed to be used outdoors and mounted on the dish, with an Ethernet cable connecting to the back of the unit.
 ensure to mount the LDF unit on the offset mount in the proper position - the unit facing upwards to the dish.
@@ -74,7 +74,7 @@ Warning! This equipment should be installed and operated with a minimum distance
 
 ## Sim slot usage
 
-![](./img/image2020-7-22_12-22-45.webp)
+![LDF LTE6 kit underside with the cover open, showing the SIM slot, Mode and Reset, and arrows facing up](./img/image2020-7-22_12-22-45.webp)
 
 The Sim slot is located under the cover, insert the micro-SIM card accordingly as shown in the picture. With the chip facing up!
 
@@ -95,7 +95,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 ## Included parts
 
-![](./img/image2020-5-29_9-20-47.webp)
+![LDF LTE6 kit included parts: power adapter and PoE injector](./img/image2020-5-29_9-20-47.webp)
 
 ## Operating system support
 
@@ -111,7 +111,7 @@ To avoid pollution of the environment, separate the device from household waste 
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
 
@@ -151,7 +151,7 @@ Cet equipement est conforme aux limites d'exposition au rayonnement IC definies 
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -163,7 +163,7 @@ Cet equipement est conforme aux limites d'exposition au rayonnement IC definies 
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

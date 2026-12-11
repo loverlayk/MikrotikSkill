@@ -1,6 +1,6 @@
 # NetBox 5
 
-> Exposure to Radio Frequency Radiation: This MikroTik equipment complies with the FCC, IC, and European Union radiation exposure limits set forth for an uncontrolled environment. This MikroTik device should be...
+> User manual for the MikroTik NetBox 5 (RB911G-5HPacD-NB): first-time setup, powering, ports, mounting and grounding, LEDs, configuration, reset button, accessories, antennas, specifications, safety warnings and...
 
 ## [NetBox 5](https://mikrotik.com/product/RB911G-5HPacD-NB) (RB911G-5HPacD-NB)
 
@@ -53,7 +53,7 @@ Connecting to a PoE Adapter:
 
 ## Removing upper cover
 
-![](./img/worddav0020131afd2f843b786e651ff23c7d51.webp)
+![NetBox 5 with the upper cover being removed, numbered arrows at the side clips and pull direction](./img/worddav0020131afd2f843b786e651ff23c7d51.webp)
 
 - To remove the upper cover, press both side clips.
 - Pull cover to the side while holding the body. When assembling please not mark on the top cover or reference.
@@ -63,7 +63,7 @@ Connecting to a PoE Adapter:
 - To open the bottom cover, press clip upwards to release.
 - Pull cover slightly from the device body.
 
-![](./img/worddav6a085ba1faca4116adcf12954256f2f1.webp)
+![NetBox 5 with the bottom cover lifted, numbered arrows at the clip and the pull direction](./img/worddav6a085ba1faca4116adcf12954256f2f1.webp)
 
 - Lift it, but do not remove it completely.
 
@@ -88,7 +88,7 @@ The Mounting hose clamp is provided with the package.
 - Align and secure with hose clamp screw using PH2 screwdriver.
 - The device should be always placed by TOP cover facing upwards.
 - Connect your antenna.
-![](../img/worddav6a9b2ec884d66093bb9a9912f9baf702.webp)
+![NetBox 5 ax mounted on a pole beside an antenna, numbered arrows at the clamps and antenna cable](../img/worddav6a9b2ec884d66093bb9a9912f9baf702.webp)
 - The antenna is no provided with the device only for illustration purposes.
 
 ## Grounding
@@ -98,7 +98,7 @@ Please secure all loose Ethernet cables and antenna cables to the pole or mast a
 
 ### Mounting using DIN rail
 
-![](./img/worddavd6e5784b123d80d0df6888282cb761b7.webp)
+![Back of the NetBox 5 with the DIN rail bracket and arrows at its four screws](./img/worddavd6e5784b123d80d0df6888282cb761b7.webp)
 
 When mounting on the DIN rail, please find a special bracket in the package and secure it with four screws to the back of the unit. With the attached mounting bracket you will be able to slide the device on the DIN rail.
 
@@ -107,7 +107,7 @@ When mounting on the DIN rail, please find a special bracket in the package and 
 RouterOS allows configuring each LED's activity the way that the user wishes. It is possible to configure the LEDs to display wireless strength, blink the LEDs on interface traffic activity and many other options. For further information please visit the [LEDs](/docs/hardware/leds) manual page.
 Default factory configuration for this device:
 
-![](../img/worddavfc8cb32c664b6251e59a76428f25b4f9.webp)
+![Status LED panel: numbered LEDs 1 to 8 labeled PWR, USR, ETH and four signal strength bars](../img/worddavfc8cb32c664b6251e59a76428f25b4f9.webp)
 
 - Solid Blue – The device is powered on.
 - Solid Green – User-defined LED.
@@ -141,7 +141,7 @@ The package includes the following accessories that come with the device:
 
 ## Antenna usage
 
-![](../img/worddav924941d40b3c71d5ac11b9a901f5f797.badge.webp)
+![Blue antenna cable with SMA connectors at both ends, coiled in a loop](../img/worddav924941d40b3c71d5ac11b9a901f5f797.badge.webp)
 
 To connect to the external antenna please use, the "Flex-guide" - can be obtained separately. A super low loss 50cm long RPSMA cable for superior connection quality, suited for indoor and outdoor use, this cable provides superior matching and loss values. https://mikrotik.com/product/ACRPSMA
 SMA connectors located under the upper cover (see [Removing upper cover](#removing-upper-cover)) to access them.
@@ -171,7 +171,7 @@ To avoid pollution of the environment, please separate the device from household
 | --- | --- |
 | RBDisc-5nD | TV7RB922-5HPACTM |
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
@@ -229,7 +229,7 @@ The same type of antenna and lower antenna gain than those listed above may also
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -247,7 +247,7 @@ The same type of antenna and lower antenna gain than those listed above may also
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

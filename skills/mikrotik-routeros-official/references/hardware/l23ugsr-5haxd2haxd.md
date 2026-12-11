@@ -1,8 +1,8 @@
 # L23UGSR-5HaxD2HaxD
 
-> Build your own custom outdoor Wi-Fi 6 access point or CPE! This modular wireless router comes with handy MMCX connectors, allowing you to create versatile omnidirectional access points and powerful point-to-point...
+> User manual for the MikroTik L23UGSR-5HaxD2HaxD: first-time setup, powering, ports, mounting, configuration, reset button, accessories, antennas, specifications and safety warnings. Build your own custom outdoor...
 
-![](./img/api_l23ugsr-5haxd2haxd.jpg)
+![L23UGSR-5HaxD2HaxD](./img/api_l23ugsr-5haxd2haxd.jpg)
 
 ## [L23UGSR-5HaxD2HaxD](https://mikrotik.com/product/l23ugsr_5haxd2haxd)
 

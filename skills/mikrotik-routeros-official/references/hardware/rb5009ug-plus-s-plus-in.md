@@ -1,8 +1,8 @@
 # RB5009UG+S+IN
 
-> The ultimate heavy-duty home lab router with USB 3.0, 1G and 2.5G Ethernet and a 10G SFP+ cage. You can mount four of these new routers in a single 1U rackmount space! Unprecedented processing power in such a small...
+> User manual for the MikroTik RB5009UG+S+IN: first-time setup, powering, ports, mounting, LEDs, configuration, reset button, accessories, specifications and safety warnings. The ultimate heavy-duty home lab router...
 
-![](./img/api_rb5009ug_s_in.jpg)
+![RB5009UG+S+IN](./img/api_rb5009ug_s_in.jpg)
 
 ## [RB5009UG+S+IN](https://mikrotik.com/product/rb5009ug_s_in)
 
@@ -58,7 +58,7 @@ RouterOS includes many configuration options in addition to what is described in
 
 The device is designed to use indoors and it can be mounted on the wall, or it can be placed on the desktop.
 
-![](../img/image2021-7-28_16-1-26.webp)
+![RB5009 with a red arrow at the mounting hole on the side](../img/image2021-7-28_16-1-26.webp)
 
 - Find the designed mounting holes on both sides of the device, as shown in the picture;
 - Use provided screws to secure the device to the wall;
@@ -74,7 +74,7 @@ If desired placement is rackmount, additional brackets can be purchased separate
 
 ### RB5009 rackmount kit K-79
 
-![](../img/image2021-7-28_16-8-26.webp)
+![RB5009 and L009 rackmount kit K-79, two views](../img/image2021-7-28_16-8-26.webp)
 
 ## Extension slots and ports
 

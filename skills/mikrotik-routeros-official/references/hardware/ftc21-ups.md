@@ -1,8 +1,8 @@
 # FTC21-ups
 
-> A weatherproof Fiber-to-Copper converter with a 2.5G SFP port and two Gigabit Ethernet ports, including PoE-out on Ether2. Its integrated battery keeps links stable during short power interruptions, preventing...
+> User manual for the MikroTik FTC21-ups: first-time setup, powering, mounting, LEDs, reset button, accessories, specifications and safety warnings. A weatherproof Fiber-to-Copper converter with a 2.5G SFP port and two...
 
-![](./img/ftc21-ups_01.webp) ![](./img/ftc21-ups_02.webp)
+![FTC21-ups front view](./img/ftc21-ups_01.webp) ![FTC21-ups with the lid open showing the Ethernet ports, SFP port and cable entries](./img/ftc21-ups_02.webp)
 
 ## [FTC21-ups](https://mikrotik.com/product/ftc21_ups)
 
@@ -142,7 +142,7 @@ After loading the backup firmware, connect to `192.168.88.1` (or the address lea
 
 The package includes the following accessories that come with the device:
 
-![](./img/ftc21-ups_03.webp)
+![Accessories: K-95 kit, 48 V 0.95 A power adapter, Gigabit PoE injector and hose clamp](./img/ftc21-ups_03.webp)
 
 - 48 V, 0.95 A power adapter.
 - Gigabit PoE injector.

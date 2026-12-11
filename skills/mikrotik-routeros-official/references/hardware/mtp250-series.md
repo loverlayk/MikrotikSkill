@@ -1,6 +1,6 @@
 # MTP250 series
 
-> Outdoor 250 W AC/DC power supplies for the MikroTik netPower product line, for outdoor switches and access points that need more power. Both models come in a weatherproof IP67 enclosure and can be mounted on a pole...
+> User manual for the MikroTik MTP250 series: powering, mounting, accessories, specifications, safety warnings and regulatory compliance. Outdoor 250 W AC/DC power supplies for the MikroTik netPower product line, for...
 
 :::info[This article covers]
 
@@ -9,7 +9,7 @@
 
 :::
 
-![](./img/api_mtp250-26v94-od.jpg)
+![MTP250 series](./img/api_mtp250-26v94-od.jpg)
 
 Outdoor 250 W AC/DC power supplies for the MikroTik netPower product line, for outdoor switches and access points that need more power. Both models come in a weatherproof IP67 enclosure and can be mounted on a pole or a wall.
 
@@ -23,13 +23,13 @@ Outdoor 250 W AC/DC power supplies for the MikroTik netPower product line, for o
 
 ## Powering
 
-![](./img/image2021-2-16_10-55-15.badge.webp)
+![MTP250 wire color table: output red V+, black V-; input green-yellow ground, brown phase, blue neutral](./img/image2021-2-16_10-55-15.badge.webp)
 
 The device accepts power from an AC source:
 
 - AC input: 100-240 V ~ 50/60 Hz.
 
-![](../img/worddavc0a3a7d93c42ec3b55493d0925138cb3.badge.webp)
+![DC voltage symbol](../img/worddavc0a3a7d93c42ec3b55493d0925138cb3.badge.webp)
 
 Output:
 
@@ -46,13 +46,13 @@ Choose the model that matches the DC input voltage range of the device you power
 - Use a copper wire of at least 1.2 mm² for the DC output;
 - On the input side, connect the MTP250 series PSU to an RCD (residual current device).
 
-![](./img/image2021-7-29_9-32-32.webp)
+![MTP250 power supply connected to 230 VAC input and an electronic load on the DC output](./img/image2021-7-29_9-32-32.webp)
 
 ## Mounting
 
 - Use the provided steel clamp, guide it through the holes, and secure the device to the mast;
 
-![](./img/image2021-7-29_9-22-3.webp)
+![MTP250 mounting bracket with a red arrow at the steel clamp slot](./img/image2021-7-29_9-22-3.webp)
 
 - Or use the provided screws to secure the device to the wall, with dowels depending on the wall material.
 
@@ -80,7 +80,7 @@ For more information about this product, specification and pictures please visit
 
 ## Symbols on the Product
 
-![](../img/worddavd82d5bff5c5aa2927b350eddbba6b1df.badge.webp)
+![General warning symbol, exclamation mark in a triangle](../img/worddavd82d5bff5c5aa2927b350eddbba6b1df.badge.webp)
 
 WARNING. Warning statements identify conditions or practices that could result in injury or loss of life.
 
@@ -88,17 +88,17 @@ The following symbols may appear on the product:
 
 - HIGH VOLTAGE: this symbol indicates high voltage. It calls your attention to items or operations that could be dangerous to you and other people operating this equipment. Read the message and follow the instructions carefully.
 
-![](../img/image2021-2-16_10-48-59.badge.webp)
+![Electric shock warning symbol, lightning bolt in a yellow triangle](../img/image2021-2-16_10-48-59.badge.webp)
 
 - Do not dispose of electronic equipment as unsorted municipal waste. Please use a separate collection facility or contact the supplier from which this instrument was purchased.
 
-![](../img/worddav52c4293afc9b44bc001266abd48299fe.badge.webp)
+![WEEE crossed-out wheeled bin symbol](../img/worddav52c4293afc9b44bc001266abd48299fe.badge.webp)
 
 ## Federal Communication Commission Interference Statement
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications. Operation of this equipment in a residential area is likely to cause harmful interference in which case the user will be required to correct the interference at his own expense.
 
@@ -120,13 +120,13 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Інформація для користувачів в Україні
 
 Цей пристрій відповідає вимогам Технічного регламенту електромагнітної сумісності обладнання та Технічного регламенту низьковольтного електричного обладнання.
 
-![](../img/ukraine.badge.webp)
+![Ukrainian conformity mark](../img/ukraine.badge.webp)
 
 Виробник гарантує, що даний пристрій безпечний при правильному використанні згідно з інструкцією.
 
@@ -140,7 +140,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 
@@ -159,7 +159,7 @@ Por favor contacte a su distribuidor local para preguntas regionales específica
 
 ## CE Declaration of Conformity
 
-![](../img/image2020-8-6_14-52-54.badge.webp)
+![CE mark](../img/image2020-8-6_14-52-54.badge.webp)
 
 Manufacturer: MikroTikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
 

@@ -12,7 +12,7 @@ Some MikroTik devices use high-performance and feature-rich Marvell Prestera Eth
 This article applies only to MikroTik devices with Marvell Prestera switch, not to [CRS1xx/CRS2xx series switches](../user-guides/crs1xx-2xx-series-switches-examples/).
 :::
 
-### Features
+## Features
 
 <WideTable>
 
@@ -39,7 +39,7 @@ For QoS hardware offloading feature support and hardware limits, please refer to
 
 </WideTable>
 
-### Models
+## Models
 
 This table clarifies the main differences between Cloud Router Switch models and CCR routers.
 
@@ -79,7 +79,7 @@ This table clarifies the main differences between Cloud Router Switch models and
 
 </WideTable>
 
-### Abbreviations
+## Abbreviations
 
 - FDB - Forwarding Database.
 - MDB - Multicast Database.
@@ -606,7 +606,7 @@ Don't forget to change the MTU on your client devices too, otherwise, the above-
 
 ---
 
-MLAG (Multi-chassis Link Aggregation Group) implementation in RouterOS allows configuring LACP bonds on two separate devices, while the client device believes it is connected to the same machine. This provides a physical redundancy in case of switch failure. MikroTik devices with a Marvell Prestera switch can be configured with hardware offloaded MLAG. Read [here](../high-availability-solutions/multi-chassis-link-aggregation-group.md) for more information.
+MLAG (Multi-chassis Link Aggregation Group) implementation in RouterOS allows configuring LACP bonds on two separate devices, while the client device believes it is connected to the same machine. This provides a physical redundancy in case of switch failure. MikroTik devices with a Marvell Prestera switch can be configured with hardware offloaded MLAG. For more information, see [Multi-chassis Link Aggregation Group](../high-availability-solutions/multi-chassis-link-aggregation-group.md).
 
 ## L3 Hardware Offloading
 
@@ -614,7 +614,7 @@ MLAG (Multi-chassis Link Aggregation Group) implementation in RouterOS allows co
 
 Layer3 hardware offloading (otherwise known as IP switching or HW routing) will allow offloading some of the router features onto the switch chip. This allows reaching wire speeds when routing packets, which simply would not be possible with the CPU.
 
-Offloaded feature set depends on the used chipset. Read [here](./l3-hardware-offloading.md) for more info.
+Offloaded feature set depends on the used chipset. See [L3 Hardware Offloading](./l3-hardware-offloading.md) for details.
 
 ## Port isolation
 

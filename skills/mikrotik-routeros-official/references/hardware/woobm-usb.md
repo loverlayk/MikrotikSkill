@@ -1,8 +1,8 @@
 # Woobm-USB
 
-> The Woobm-USB is a WiFi-to-serial bridge that gives wireless access to RouterBOARD devices with a USB port but no wireless interface. Plug it into any RouterBOARD USB port and it allows you to access the console of...
+> User manual for the MikroTik Woobm-USB: first-time setup, powering, specifications, safety warnings and regulatory compliance. The Woobm-USB is a WiFi-to-serial bridge that gives wireless access to RouterBOARD...
 
-![](./img/api_woobm-usb.webp)
+![Woobm-USB](./img/api_woobm-usb.webp)
 
 ## [Woobm-USB](https://mikrotik.com/product/woobm)
 
@@ -50,11 +50,11 @@ A device running RouterOS automatically mounts as a serial USB device and provid
 
 The web interface allows access to the serial port from devices with an 802.11b/g/n 2.4 GHz wireless module.
 
-![](./img/799px-woobm2.webp)
+![Woobm-USB web interface Home page listing one neighbor device](./img/799px-woobm2.webp)
 
 The default page of the web interface is "**Home**". From the home page you can connect to and configure RouterOS neighbor devices (MikroTik devices in the same network). Select a device IP address to establish a connection:
 
-![](./img/woobm3.webp)
+![Woobm-USB web interface Terminal tab with a RouterOS command line](./img/woobm3.webp)
 
 When you open the "**Terminal**" tab, Woobm-USB tries to emulate the USB serial interface. On a successful attempt, the message "Connection successful!" appears above the terminal window. You can enter commands from the keyboard or use the key buttons to send commands through the USB serial interface.
 
@@ -66,7 +66,7 @@ Only one instance of the serial port bridge can be emulated at a time.
 
 The "**Settings**" tab provides basic configuration for the Woobm-USB device. The "**basic settings**" part provides serial port, button, LED, and general wireless settings.
 
-![](./img/woobm10.webp)
+![Woobm-USB web interface basic settings: serial port, button, LED and general wireless options](./img/woobm10.webp)
 
 | Property | Description |
 | --- | --- |
@@ -87,7 +87,7 @@ The "**Settings**" tab provides basic configuration for the Woobm-USB device. Th
 
 The "**WiFi Station**" part provides wireless settings for Woobm-USB in client mode:
 
-![](./img/woobm11.webp)
+![Woobm-USB web interface WiFi Station settings with SSID, password and static IP fields](./img/woobm11.webp)
 
 | Property | Description |
 | --- | --- |
@@ -101,7 +101,7 @@ The "**WiFi Station**" part provides wireless settings for Woobm-USB in client m
 
 The "**WiFi AP**" part provides wireless settings for Woobm-USB in Access Point mode:
 
-![](./img/woobm12.webp)
+![Woobm-USB web interface WiFi AP settings with SSID, channel, IP and DHCP range fields](./img/woobm12.webp)
 
 | Property | Description |
 | --- | --- |
@@ -184,7 +184,7 @@ To avoid pollution of the environment, please separate the device from household
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
 
@@ -223,7 +223,7 @@ Cet équipement est conforme aux limites d'exposition au rayonnement IC définie
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -241,7 +241,7 @@ Cet équipement est conforme aux limites d'exposition au rayonnement IC définie
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 
@@ -272,7 +272,7 @@ Por favor contacte a su distribuidor local para preguntas regionales específica
 
 ## CE Declaration of Conformity
 
-![](./img/worddav426ecf203ac703c225f5aebc506dc498.badge.webp)
+![CE mark](./img/worddav426ecf203ac703c225f5aebc506dc498.badge.webp)
 
 Manufacturer: MikroTikls SIA, Brivibas gatve 214i Riga, Latvia, LV1039.
 

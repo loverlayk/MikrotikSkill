@@ -4,6 +4,10 @@
 
 # CMR-Client
 
+:::info
+CMR is under active development: menus, parameters, and behavior can change between RouterOS versions.
+:::
+
 A CMR-client is a RouterOS device that connects to a CMR server and is managed centrally from it. The CMR-client functionality is included in the main RouterOS package.
 
 :::warning

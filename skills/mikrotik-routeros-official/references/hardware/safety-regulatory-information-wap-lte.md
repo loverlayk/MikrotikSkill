@@ -1,8 +1,8 @@
 # Safety and regulatory information - wAP LTE kit
 
-> This document covers the model: wAPR-2nD&EC200A-EU (wAP LTE kit).
+> Safety and regulatory information for the MikroTik wAP LTE kit.
 
-![](./img/mt_logo_arrow.png)
+![MikroTik logo](./img/mt_logo_arrow.png)
 
 ## EN - English - Safety and Regulatory information
 
@@ -20,7 +20,7 @@ This is a wireless network device. You can find the product model name on the ca
 *Configuration manual for software in your language with additional information can be found at https://mt.lv/help*
 *MikroTik devices are for professional use. If you do not have qualifications please seek a consultant https://mikrotik.com/consultants*
 
-![](./img/qr/en.badge.png)
+![QR code for the latest online version of the manual](./img/qr/en.badge.png)
 
 **Safety Information:**
 
@@ -54,7 +54,7 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на https://mt.lv/help-bg*
 *Устройствата MikroTik са за професионална употреба. Ако нямате квалификация, моля, потърсете консултант https://mikrotik.com/consultants*
 
-![](./img/qr/bg.badge.png)
+![QR code for the latest online version of the manual](./img/qr/bg.badge.png)
 
 **Информация за безопасност:**
 
@@ -88,7 +88,7 @@ Toto je bezdrátové síťové zařízení. Název modelu produktu najdete na �
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese https://mt.lv/help-cs*
 *Zařízení MikroTik jsou určena pro profesionální použití. Pokud nemáte kvalifikaci, vyhledejte konzultanta https://mikrotik.com/consultants*
 
-![](./img/qr/cs.badge.png)
+![QR code for the latest online version of the manual](./img/qr/cs.badge.png)
 
 **Bezpečná informace:**
 
@@ -122,7 +122,7 @@ Dette er trådløs netværksenhed. Du kan finde produktmodelnavnet på sagetike
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på https://mt.lv/help-da*
 *MikroTik-enheder er til professionel brug. Hvis du ikke har kvalifikationer, bedes du kontakte en konsulent https://mikrotik.com/consultants*
 
-![](./img/qr/da.badge.png)
+![QR code for the latest online version of the manual](./img/qr/da.badge.png)
 
 **Sikkerhedsoplysninger:**
 
@@ -156,7 +156,7 @@ Dies ist ein drahtloses Netzwerkgerät. Den Produktmodellnamen finden Sie auf d
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter https://mt.lv/help-de*
 *MikroTik-Geräte sind für den professionellen Einsatz bestimmt. Wenn Sie keine Qualifikationen haben, suchen Sie bitte einen Berater https://mikrotik.com/consultants*
 
-![](./img/qr/de.badge.png)
+![QR code for the latest online version of the manual](./img/qr/de.badge.png)
 
 **Sicherheitsinformation:**
 
@@ -190,7 +190,7 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση https://mt.lv/help-el*
 *Οι συσκευές MikroTik προορίζονται για επαγγελματική χρήση. Εάν δεν έχετε τα προσόντα παρακαλώ ζητήστε έναν σύμβουλο https://mikrotik.com/consultants*
 
-![](./img/qr/el.badge.png)
+![QR code for the latest online version of the manual](./img/qr/el.badge.png)
 
 **Οδηγίες ασφαλείας:**
 
@@ -224,7 +224,7 @@ Este es un dispositivo de red inalámbrica. Puede encontrar el nombre del model
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en https://mt.lv/help-es*
 *Los dispositivos MikroTik son para uso profesional. Si no tiene calificaciones, busque un consultor https://mikrotik.com/consultants*
 
-![](./img/qr/es.badge.png)
+![QR code for the latest online version of the manual](./img/qr/es.badge.png)
 
 **Información de seguridad:**
 
@@ -272,7 +272,7 @@ See on traadita võrguseade. Toote mudeli nime leiate kohvri sildilt (ID).
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt https://mt.lv/help-et*
 *MikroTik seadmed on mõeldud professionaalseks kasutamiseks. Kui teil pole kvalifikatsiooni, pöörduge konsultandi poole https://mikrotik.com/consultants*
 
-![](./img/qr/et.badge.png)
+![QR code for the latest online version of the manual](./img/qr/et.badge.png)
 
 **Ohutusteave:**
 
@@ -306,7 +306,7 @@ Tämä on langaton verkkolaite. Tuotemallin nimi löytyy kotelon etiketistä (I
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa https://mt.lv/help-fi*
 *MikroTik-laitteet on tarkoitettu ammattikäyttöön. Jos sinulla ei ole pätevyyttä, ota yhteys konsulttiin https://mikrotik.com/consultants*
 
-![](./img/qr/fi.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fi.badge.png)
 
 **Turvallisuustieto:**
 
@@ -340,7 +340,7 @@ Il s'agit d'un périphérique réseau sans fil. Vous pouvez trouver le nom du m
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur https://mt.lv/help-fr*
 *Les appareils MikroTik sont destinés à un usage professionnel. Si vous n'avez pas de qualifications, veuillez consulter un consultant https://mikrotik.com/consultants*
 
-![](./img/qr/fr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fr.badge.png)
 
 **Information sur la sécurité:**
 
@@ -374,7 +374,7 @@ Ovo je bežični mrežni uređaj. Naziv modela proizvoda možete pronaći na na
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na https://mt.lv/help-hr*
 *MikroTik uređaji su za profesionalnu upotrebu. Ako nemate kvalifikacije, potražite savjetnika https://mikrotik.com/consultants*
 
-![](./img/qr/hr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hr.badge.png)
 
 **Sigurnosne informacije:**
 
@@ -408,7 +408,7 @@ Ez a vezeték nélküli hálózati eszköz. A terméktípus nevét a tok címk�
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: https://mt.lv/help-hu*
 *A MikroTik eszközök professzionális használatra készültek. Ha nem rendelkezik képesítéssel, kérjen tanácsadót https://mikrotik.com/consultants*
 
-![](./img/qr/hu.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hu.badge.png)
 
 **Biztonsági információk:**
 
@@ -441,7 +441,7 @@ Ini adalah perangkat jaringan nirkabel. Anda dapat menemukan nama jenis produk p
 *Panduan konfigurasi untuk software dalam bahasa Anda dengan informasi tambahan dapat ditemukan di https://mt.lv/help*
 *Perangkat MikroTik untuk penggunaan profesional. Jika Anda tidak memiliki kualifikasi silahkan mencari konsultan https://mikrotik.com/consultants*
 
-![](./img/qr/id.badge.png)
+![QR code for the latest online version of the manual](./img/qr/id.badge.png)
 
 **Informasi keselamatan:**
 
@@ -475,7 +475,7 @@ Questo è un dispositivo di rete wireless. È possibile trovare il nome del mod
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo https://mt.lv/help-it*
 *I dispositivi MikroTik sono per uso professionale. Se non si dispone di qualifiche, consultare un consulente https://mikrotik.com/consultants*
 
-![](./img/qr/it.badge.png)
+![QR code for the latest online version of the manual](./img/qr/it.badge.png)
 
 **Informazioni sulla sicurezza:**
 
@@ -509,7 +509,7 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á https://mt.lv/help-is*
 *MikroTik tæki eru til atvinnu notkunar. Ef þú ert ekki með hæfi vinsamlegast leitaðu til ráðgjafa https://mikrotik.com/consultants*
 
-![](./img/qr/is.badge.png)
+![QR code for the latest online version of the manual](./img/qr/is.badge.png)
 
 **Öryggisupplýsingar:**
 
@@ -543,7 +543,7 @@ Dette er trådløs nettverksenhet. Du kan finne produktmodellnavnet på etikett
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på https://mt.lv/help-no*
 *MikroTik-enheter er til profesjonell bruk. Hvis du ikke har kvalifikasjoner, kan du søke en konsulent https://mikrotik.com/consultants*
 
-![](./img/qr/no.badge.png)
+![QR code for the latest online version of the manual](./img/qr/no.badge.png)
 
 **Sikkerhetsinformasjon:**
 
@@ -577,7 +577,7 @@ Tai yra belaidžio tinklo įrenginys. Produkto modelio pavadinimą galite rasti
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje https://mt.lv/help-lt*
 *„MikroTik“ prietaisai yra skirti profesionaliam naudojimui. Jei neturite kvalifikacijos, kreipkitės į konsultantą https://mikrotik.com/consultants*
 
-![](./img/qr/lt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lt.badge.png)
 
 **Saugumo informacija:**
 
@@ -610,7 +610,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 *Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē https://mt.lv/help-lv*
 *MikroTik ierīces ir paredzētas profesionālai lietošanai. Ja jums nav kvalifikācijas, lūdzu, meklējiet konsultanta palīdzību https://mikrotik.com/consultants*
 
-![](./img/qr/lv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lv.badge.png)
 
 **Drošības informācija:**
 
@@ -644,7 +644,7 @@ Dan huwa Apparat tan-Netwerk Wireless. Tista 'ssib l-isem tal-mudell tal-prodot
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq https://mt.lv/help-mt*
 *L-apparat MikroTik huwa għal użu professjonali. Jekk m'għandekx kwalifiki jekk jogħġbok fittex konsulent https://mikrotik.com/consultants*
 
-![](./img/qr/mt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/mt.badge.png)
 
 **Informazzjoni dwar is-Sikurezza:**
 
@@ -678,7 +678,7 @@ Dit is een draadloos netwerkapparaat. U kunt de naam van het productmodel vinde
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op https://mt.lv/help-nl*
 *MikroTik-apparaten zijn voor professioneel gebruik. Als u geen kwalificaties hebt, zoek dan een consultant https://mikrotik.com/consultants*
 
-![](./img/qr/nl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/nl.badge.png)
 
 **Veiligheidsinformatie:**
 
@@ -712,7 +712,7 @@ To jest urządzenie sieci bezprzewodowej. Nazwę modelu produktu można znaleź
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie https://mt.lv/help-pl*
 *Urządzenia MikroTik są przeznaczone do użytku profesjonalnego. Jeśli nie masz kwalifikacji, poszukaj konsultanta https://mikrotik.com/consultants*
 
-![](./img/qr/pl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pl.badge.png)
 
 **Informacje dotyczące bezpieczeństwa:**
 
@@ -746,7 +746,7 @@ Este é o dispositivo de rede sem fio. Você pode encontrar o nome do modelo do
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em https://mt.lv/help-pt*
 *Os dispositivos MikroTik são para uso profissional. Se você não possui qualificações, procure um consultor https://mikrotik.com/consultants*
 
-![](./img/qr/pt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pt.badge.png)
 
 **Informação de Segurança:**
 
@@ -780,7 +780,7 @@ Acesta este dispozitivul de rețea wireless. Puteți găsi numele modelului pro
 *Cele mai importante specificații tehnice pentru acest produs pot fi găsite pe ultima pagină a acestui document.*
 *Dispozitivele MikroTik sunt destinate utilizării profesionale. Dacă nu aveți calificări, vă rugăm să căutați un consultant https://mikrotik.com/consultants*
 
-![](./img/qr/ro.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ro.badge.png)
 
 **Informații de siguranță:**
 
@@ -814,7 +814,7 @@ Toto je bezdrôtové sieťové zariadenie. Názov modelu produktu nájdete na �
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na https://mt.lv/help-sk*
 *Zariadenia MikroTik sú určené pre profesionálne použitie. Ak nemáte kvalifikáciu, obráťte sa na konzultanta https://mikrotik.com/consultants*
 
-![](./img/qr/sk.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sk.badge.png)
 
 **Bezpečnostné informácie:**
 
@@ -848,7 +848,7 @@ To je brezžična omrežna naprava. Ime modela izdelka najdete na nalepki (ID).
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu https://mt.lv/help-sl*
 *Naprave MikroTik so namenjene profesionalni uporabi. Če nimate kvalifikacij, poiščite svetovalca https://mikrotik.com/consultants*
 
-![](./img/qr/sl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sl.badge.png)
 
 **Varnostne informacije:**
 
@@ -882,7 +882,7 @@ Det här är trådlöst nätverksenhet. Du hittar produktmodellnamnet på etike
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på https://mt.lv/help-sv*
 *MikroTik-enheter är för professionellt bruk. Om du inte har behörighet, sök en konsult https://mikrotik.com/consultants*
 
-![](./img/qr/sv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sv.badge.png)
 
 **Säkerhetsinformation:**
 
@@ -916,7 +916,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *可以在以下位置找到使用您的语言的软件配置手册以及更多信息 https://mt.lv/help-zh*
 *MikroTik设备是专业用途。 如果您没有资格，请寻求顾问https://mikrotik.com/consultants*
 
-![](./img/qr/prc.badge.png)
+![QR code for the latest online version of the manual](./img/qr/prc.badge.png)
 
 **安全信息：**
 
@@ -950,7 +950,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу https://mt.lv/help-ru*
 *Устройства MikroTik предназначены для профессионального использования. Если у вас нет квалификации, пожалуйста, обратитесь к консультанту https://mikrotik.com/consultants*
 
-![](./img/qr/ru.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ru.badge.png)
 
 **Информация по технике безопасности:**
 
@@ -1014,7 +1014,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу.
 
-![](./img/eac-mark.badge.png)
+![EAC conformity mark](./img/eac-mark.badge.png)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
@@ -1034,7 +1034,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Посібник з налаштування програмного забезпечення вашою мовою з додатковою інформацією можна знайти за посиланням https://mt.lv/help*
 *Пристрої MikroTik призначені для професійного використання. Якщо у вас немає кваліфікації, зверніться до консультанта https://mikrotik.com/consultants*
 
-![](./img/qr/ua.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ua.badge.png)
 
 **Інформація про безпеку:**
 
@@ -1065,11 +1065,11 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 Експлуатація цього радіообладнання у зазначеному складі та технічними характеристиками здійснюється за дозволом на експлуатацію (Рішення НКРЗІ No844 від 23.12.2014 р. зареєстровано у Міністерстві юстиції України 19.02.2015 р. за No 201/26646), з урахуванням змін до положення про порядок і форму ведення реєстру радіоелектронних засобів та випромінювальних пристроїв, що можуть застосовуватися на території України в смугах радіочастот загального користування, затвердженого рішенням НКРЗІ 03.04.2018 р. за No 188, зареєстрованого Міністерстві Юстиції України 07.06.2018 р. за No 688/32140. Надання виробником радіообладнання інформації для споживачів (користувачів) щодо наявності вимог отримання дозволу на експлуатацію згідно рішення НКРЗІ No77 від 13.02.2018 р., зареєстроване Міністерстві Юстиції України 12.03.2018р. за No 284/31736
 
-![](./img/ua-conformity-mark.badge.jpg)
+![Ukrainian national conformity mark](./img/ua-conformity-mark.badge.jpg)
 
 ## UKCA marking
 
-## ![](./img/ukca-mark.badge.png)
+## ![UKCA mark](./img/ukca-mark.badge.png)
 
 ## CE Declaration of Conformity
 

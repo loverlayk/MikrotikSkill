@@ -1,10 +1,10 @@
 # Quick Guide G14-a-hap-ac-lte6
 
-> Models: RBD53GR-5HacD2HnD&R11e-LTE6 (hAP ac³ LTE6 kit)
+> Quick guide G14-a with first steps, safety and regulatory information for the MikroTik RBD53GR-5HacD2HnD&R11e-LTE6 (hAP ac³ LTE6 kit).
 
 **Models: RBD53GR-5HacD2HnD&R11e-LTE6 (hAP ac³ LTE6 kit)**
 
-![](./img/mt_logo_arrow.png)
+![MikroTik logo](./img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -21,7 +21,7 @@ It is the end users' responsibility to follow local country regulations, includi
 *Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
 *MikroTik devices are for professional use. If you do not have qualifications please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/en.badge.png)
+![QR code for the latest online version of the manual](./img/qr/en.badge.png)
 
 This Device accepts input of a 24V DC power adapter, which is provided in the original packaging of this device.
 
@@ -67,7 +67,7 @@ Manufacturer: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [https://mt.lv/help-bg](https://mt.lv/help-bg)*
 *Устройствата MikroTik са за професионална употреба. Ако нямате квалификация, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/bg.badge.png)
+![QR code for the latest online version of the manual](./img/qr/bg.badge.png)
 
 Това устройство приема вход на 24V DC адаптер за захранване, който се предлага в оригиналната опаковка на това устройство.
 
@@ -114,7 +114,7 @@ Technické specifikace, brožury a další informace o produktech na adrese [htt
 Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)
 Zařízení MikroTik jsou určena pro profesionální použití. Pokud nemáte kvalifikaci, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/cs.badge.png)
+![QR code for the latest online version of the manual](./img/qr/cs.badge.png)
 
 Toto zařízení přijímá vstup 24 V DC napájecího adaptéru, který je součástí originálního balení tohoto zařízení.
 
@@ -146,6 +146,7 @@ Toto zařízení přijímá vstup 24 V DC napájecího adaptéru, který je sou�
 Výrobce: Mikrotikls SIA, Brivibas gatve 214i Riga, Lotyšsko, LV1039.
 
 **Note:** U některých modelů zkontrolujte uživatelské a bezdrátové heslo na štítku.
+
 ## DA - Dansk. Hurtig guide
 
 :::warning
@@ -160,7 +161,7 @@ Tekniske specifikationer, brochurer og mere info om produkter på [https://mikro
 Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)
 MikroTik-enheder er til professionel brug. Hvis du ikke har kvalifikationer, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/da.badge.png)
+![QR code for the latest online version of the manual](./img/qr/da.badge.png)
 
 Denne enhed accepterer input fra 24V DC-strømadapter, der leveres i denne enheds originale emballage.
 
@@ -192,6 +193,7 @@ Denne enhed accepterer input fra 24V DC-strømadapter, der leveres i denne enhed
 Producent: Mikrotikls SIA, Brivibas gatve 214i Riga, Letland, LV1039.
 
 **Note:** For nogle modeller skal du kontrollere bruger- og trådløs adgangskoder på mærkaten.
+
 ## DE - Deutsche. Kurzanleitung
 
 :::warning
@@ -206,7 +208,7 @@ Technische Spezifikationen, Broschüren und weitere Informationen zu Produkten f
 Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de)
 MikroTik-Geräte sind für den professionellen Einsatz bestimmt. Wenn Sie keine Qualifikationen haben, suchen Sie bitte einen Berater [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/de.badge.png)
+![QR code for the latest online version of the manual](./img/qr/de.badge.png)
 
 Dieses Gerät akzeptiert den Eingang eines 24-V-Gleichstromadapters, das in der Originalverpackung dieses Geräts enthalten ist.
 
@@ -238,6 +240,7 @@ Dieses Gerät akzeptiert den Eingang eines 24-V-Gleichstromadapters, das in der 
 Hersteller: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 
 **Note:** Überprüfen Sie bei einigen Modellen die Benutzer- und Wireless-Passwörter auf dem Aufkleber.
+
 ## EL - Ελληνικά. Γρήγορος οδηγός
 
 :::warning
@@ -252,7 +255,7 @@ Hersteller: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)
 Οι συσκευές MikroTik προορίζονται για επαγγελματική χρήση. Εάν δεν έχετε τα προσόντα παρακαλώ ζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/el.badge.png)
+![QR code for the latest online version of the manual](./img/qr/el.badge.png)
 
 Αυτή η συσκευή δέχεται είσοδο τροφοδοτικού 24V DC, ο οποίος παρέχεται στην αρχική συσκευασία αυτής της συσκευής.
 
@@ -284,6 +287,7 @@ Hersteller: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 Κατασκευαστής: Mikrotikls SIA, Brivibas gatve 214i Ρίγα, Λετονία, LV1039.
 
 **Note:** Για ορισμένα μοντέλα, ελέγξτε τους κωδικούς πρόσβασης χρήστη και ασύρματης σύνδεσης στο αυτοκόλλητο.
+
 ## ES - Español. Guía rápida
 
 :::warning
@@ -298,7 +302,7 @@ Especificaciones técnicas, folletos y más información sobre productos en [htt
 Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)
 Los dispositivos MikroTik son para uso profesional. Si no tiene calificaciones, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/es.badge.png)
+![QR code for the latest online version of the manual](./img/qr/es.badge.png)
 
 Este dispositivo acepta la entrada del adaptador de alimentación de 24 V CC, que se proporciona en el embalaje original de este dispositivo.
 
@@ -350,6 +354,7 @@ Fabricante: Mikrotikls SIA, Brivibas gatve 214i, Riga, LV-1039, Latvia.
 País De Origen: Letonia; Lituania; China (Republica Popular); Estados Unidos De America; Mexico.
 
 Por favor contacte a su distribuidor local para preguntas regionales específicas. La lista de importadores se puede encontrar en nuestra página de inicio – https://mikrotik.com/buy/latinamerica/mexico.
+
 ## ET - Eestlane. Kiirjuhend
 
 :::warning
@@ -364,7 +369,7 @@ Tehnilised kirjeldused, brošüürid ja lisateave toodete kohta leiate aadressil
 Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)
 MikroTik seadmed on mõeldud professionaalseks kasutamiseks. Kui teil pole kvalifikatsiooni, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/et.badge.png)
+![QR code for the latest online version of the manual](./img/qr/et.badge.png)
 
 See seade aktsepteerib 24 V alalisvoolu adapteri sisendit, mis on esitatud selle seadme originaalpakendis.
 
@@ -396,6 +401,7 @@ See seade aktsepteerib 24 V alalisvoolu adapteri sisendit, mis on esitatud selle
 Tootja: Mikrotikls SIA, Brivibas gatve 214i Riia, Läti, LV1039.
 
 **Note:** Mõne mudeli puhul kontrollige kleebis olevaid kasutaja- ja traadita ühenduse paroole.
+
 ## FI - Suomalainen. Pikaopas
 
 :::warning
@@ -410,7 +416,7 @@ Tekniset tiedot, esitteet ja lisätietoja tuotteista osoitteessa [https://mikrot
 Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)
 MikroTik-laitteet on tarkoitettu ammattikäyttöön. Jos sinulla ei ole pätevyyttä, ota yhteys konsulttiin [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/fi.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fi.badge.png)
 
 Tämä laite hyväksyy 24 V DC -virtasovittimen tulon, joka toimitetaan laitteen alkuperäispakkauksessa.
 
@@ -442,6 +448,7 @@ Tämä laite hyväksyy 24 V DC -virtasovittimen tulon, joka toimitetaan laitteen
 Valmistaja: Mikrotikls SIA, Brivibas gatve 214i Riika, Latvia, LV1039.
 
 **Note:** Joissakin malleissa tarkista käyttäjän ja langattoman verkon salasanat tarrasta.
+
 ## FR - Français. Guide rapide
 
 :::warning
@@ -456,7 +463,7 @@ Spécifications techniques, brochures et plus d'informations sur les produits su
 Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)
 Les appareils MikroTik sont destinés à un usage professionnel. Si vous n'avez pas de qualifications, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/fr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fr.badge.png)
 
 Cet appareil accepte l'entrée d'un adaptateur d'alimentation 24 V CC, qui est fourni dans l'emballage d'origine de cet appareil.
 
@@ -488,6 +495,7 @@ Cet appareil accepte l'entrée d'un adaptateur d'alimentation 24 V CC, qui est f
 Fabricant: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettonie, LV1039.
 
 **Note:** Pour certains modèles, vérifiez les mots de passe utilisateur et sans fil sur l'autocollant.
+
 ## HR - Hrvatski. Brzi vodič
 
 :::warning
@@ -502,7 +510,7 @@ Tehničke specifikacije, brošure i više informacija o proizvodima na [https://
 Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)
 MikroTik uređaji su za profesionalnu upotrebu. Ako nemate kvalifikacije, potražite savjetnika [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/hr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hr.badge.png)
 
 Ovaj uređaj prihvaća ulaz 24-strujnog mrežnog adaptera, koji je isporučen u originalnom pakiranju ovog uređaja.
 
@@ -534,6 +542,7 @@ Ovaj uređaj prihvaća ulaz 24-strujnog mrežnog adaptera, koji je isporučen u 
 Proizvođač: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvija, LV1039.
 
 **Note:** Za neke modele provjerite korisničku i bežičnu lozinku na naljepnici.
+
 ## HU - Magyar. Gyors útmutató
 
 :::warning
@@ -548,7 +557,7 @@ Műszaki leírások, brosúrák és további információk a termékekről a [ht
 Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)
 A MikroTik eszközök professzionális használatra készültek. Ha nem rendelkezik képesítéssel, kérjen tanácsadót [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/hu.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hu.badge.png)
 
 Ez az eszköz elfogadja a 24 V-os egyenáramú adapter bemeneti adatait, amely a készülék eredeti csomagolásában található.
 
@@ -580,6 +589,7 @@ Ez az eszköz elfogadja a 24 V-os egyenáramú adapter bemeneti adatait, amely a
 Gyártó: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettország, LV1039.
 
 **Note:** Egyes modelleknél ellenőrizze a felhasználói és vezeték nélküli jelszavakat a matricán.
+
 ## IT - Italiano. Guida veloce
 
 :::warning
@@ -594,7 +604,7 @@ Specifiche tecniche, brochure e maggiori informazioni sui prodotti su [https://m
 Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)
 I dispositivi MikroTik sono per uso professionale. Se non si dispone di qualifiche, consultare un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/it.badge.png)
+![QR code for the latest online version of the manual](./img/qr/it.badge.png)
 
 Questo dispositivo accetta l'ingresso dell'alimentatore 24 V CC, fornito nella confezione originale di questo dispositivo.
 
@@ -626,6 +636,7 @@ Questo dispositivo accetta l'ingresso dell'alimentatore 24 V CC, fornito nella c
 Produttore: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettonia, LV1039.
 
 **Note:** Per alcuni modelli, controlla le password utente e wireless sull'adesivo.
+
 ## IS - Íslensku. Fljótur leiðarvísir
 
 :::warning
@@ -640,7 +651,7 @@ Tæknilýsingar, bæklingar og frekari upplýsingar um vörur á [https://mikrot
 Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is)
 MikroTik tæki eru til atvinnu notkunar. Ef þú ert ekki með hæfi vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/is.badge.png)
+![QR code for the latest online version of the manual](./img/qr/is.badge.png)
 
 Þetta tæki tekur við inngangi 24V DC rafmagns millistykki sem er að finna í upprunalegum umbúðum þessa tækis.
 
@@ -672,6 +683,7 @@ MikroTik tæki eru til atvinnu notkunar. Ef þú ert ekki með hæfi vinsamlegas
 Framleiðandi: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettlandi, LV1039.
 
 **Note:** Athugaðu notanda- og þráðlausa lykilorðin á límmiðanum fyrir sumar gerðir.
+
 ## NO - Norsk. Hurtiginnføring
 
 :::warning
@@ -686,7 +698,7 @@ Tekniske spesifikasjoner, brosjyrer og mer info om produkter på [https://mikrot
 Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)
 MikroTik-enheter er til profesjonell bruk. Hvis du ikke har kvalifikasjoner, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/no.badge.png)
+![QR code for the latest online version of the manual](./img/qr/no.badge.png)
 
 Denne enheten godtar inngangen til 24V DC-strømadapter, som følger med originalemballasjen til denne enheten.
 
@@ -718,6 +730,7 @@ Denne enheten godtar inngangen til 24V DC-strømadapter, som følger med origina
 Produsent: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvia, LV1039.
 
 **Note:** For noen modeller, sjekk bruker- og trådløse passord på klistremerket.
+
 ## LT - Lietuvis. Trumpas vadovas
 
 :::warning
@@ -732,7 +745,7 @@ Techninės specifikacijos, brošiūros ir daugiau informacijos apie gaminius ras
 Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)
 „MikroTik“ prietaisai yra skirti profesionaliam naudojimui. Jei neturite kvalifikacijos, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/lt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lt.badge.png)
 
 Šis įrenginys priima 24 V nuolatinės srovės maitinimo adapterį, pateiktą originalioje šio prietaiso pakuotėje.
 
@@ -764,6 +777,7 @@ Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informaci
 Gamintojas: Mikrotikls SIA, Brivibas gatve 214i Ryga, Latvija, LV1039.
 
 **Note:** Kai kuriuose modeliuose patikrinkite vartotojo ir belaidžio ryšio slaptažodžius ant lipduko.
+
 ## LV - Latviešu. Īsa rokasgrāmata
 
 :::warning
@@ -778,7 +792,7 @@ Tehniskās specifikācijas, brošūras un vairāk informācijas par produktiem v
 Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv)
 MikroTik ierīces ir paredzētas profesionālai lietošanai. Ja jums nav kvalifikācijas, lūdzu, meklējiet konsultanta palīdzību [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/lv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lv.badge.png)
 
 Šī ierīce darbojas ar 24 V līdzstrāvas barošanas adapteri, kas ir pieejams šīs ierīces oriģinālajā iepakojumā.
 
@@ -809,6 +823,7 @@ MikroTik ierīces ir paredzētas profesionālai lietošanai. Ja jums nav kvalifi
 Ražotājs: Mikrotikls SIA, Brīvības gatve 214i Rīga, Latvija, LV1039.
 
 **Note:** Dažiem modeļiem pārbaudiet lietotāja un bezvadu tīkla paroles uz uzlīmes.
+
 ## MT - Malti. Gwida Quick
 
 :::warning
@@ -823,7 +838,7 @@ Speċifikazzjonijiet tekniċi, fuljetti u aktar tagħrif dwar il-prodotti fuq [h
 Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)
 L-apparat MikroTik huwa għal użu professjonali. Jekk m'għandekx kwalifiki jekk jogħġbok fittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/mt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/mt.badge.png)
 
 Dan l-Apparat jaċċetta input ta ’24V DC adapter power, li huwa pprovdut fl-imballaġġ oriġinali ta’ dan l-apparat.
 
@@ -855,6 +870,7 @@ Dan l-Apparat jaċċetta input ta ’24V DC adapter power, li huwa pprovdut fl-i
 Manifattur: Mikrotikls SIA, Brivibas Gve 214i Riga, il-Latvja, LV1039.
 
 **Note:** Għal xi mudelli, iċċekkja l-utent u l-passwords mingħajr fili fuq l-istiker.
+
 ## NL - Nederlands. Snelgids
 
 :::warning
@@ -869,7 +885,7 @@ Technische specificaties, brochures en meer informatie over producten op [https:
 Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl)
 MikroTik-apparaten zijn voor professioneel gebruik. Als u geen kwalificaties hebt, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/nl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/nl.badge.png)
 
 Dit apparaat accepteert invoer van een 24V DC-voedingsadapter, die wordt geleverd in de originele verpakking van dit apparaat.
 
@@ -901,6 +917,7 @@ Dit apparaat accepteert invoer van een 24V DC-voedingsadapter, die wordt gelever
 Fabrikant: Mikrotikls SIA, Brivibas gatve 214i Riga, Letland, LV1039.
 
 **Note:** Controleer bij sommige modellen de gebruikers- en draadloze wachtwoorden op de sticker.
+
 ## PL - Polskie. Szybka porada
 
 :::warning
@@ -915,7 +932,7 @@ Dane techniczne, broszury i więcej informacji o produktach na stronie [https://
 Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)
 Urządzenia MikroTik są przeznaczone do użytku profesjonalnego. Jeśli nie masz kwalifikacji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/pl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pl.badge.png)
 
 To urządzenie akceptuje wejście zasilacza 24 V DC, który jest dostarczany w oryginalnym opakowaniu tego urządzenia.
 
@@ -947,6 +964,7 @@ To urządzenie akceptuje wejście zasilacza 24 V DC, który jest dostarczany w o
 Producent: Mikrotikls SIA, Brivibas gatve 214i Riga, Łotwa, LV1039.
 
 **Note:** W przypadku niektórych modeli sprawdź hasło użytkownika i hasło do sieci bezprzewodowej na naklejce.
+
 ## PT - Português. Guia rápido
 
 :::warning
@@ -961,7 +979,7 @@ Especificações técnicas, brochuras e mais informações sobre produtos em [ht
 O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)
 Os dispositivos MikroTik são para uso profissional. Se você não possui qualificações, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/pt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pt.badge.png)
 
 Este dispositivo aceita a entrada do adaptador de energia de 24 Vcc, fornecido na embalagem original deste dispositivo.
 
@@ -993,6 +1011,7 @@ Este dispositivo aceita a entrada do adaptador de energia de 24 Vcc, fornecido n
 Fabricante: Mikrotikls SIA, Brivibas gatve 214i Riga, Letônia, LV1039.
 
 **Note:** Para alguns modelos, verifique as senhas de usuário e sem fio no adesivo.
+
 ## RO - Română. Ghid rapid
 
 :::warning
@@ -1007,7 +1026,7 @@ Specificații tehnice, broșuri și mai multe informații despre produse la [htt
 Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro)
 Dispozitivele MikroTik sunt destinate utilizării profesionale. Dacă nu aveți calificări, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/ro.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ro.badge.png)
 
 Acest dispozitiv acceptă introducerea adaptorului de curent continuu de 24V DC, care este prevăzut în ambalajul original al acestui dispozitiv.
 
@@ -1039,6 +1058,7 @@ Acest dispozitiv acceptă introducerea adaptorului de curent continuu de 24V DC,
 Producător: Mikrotikls SIA, Brivibas gatve 214i Riga, Letonia, LV1039.
 
 **Note:** Pentru unele modele, verificați parolele de utilizator și wireless pe autocolant.
+
 ## SK - Slovenský. Stručný návod
 
 :::warning
@@ -1053,7 +1073,7 @@ Technické špecifikácie, brožúry a ďalšie informácie o produktoch nájdet
 Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk)
 Zariadenia MikroTik sú určené pre profesionálne použitie. Ak nemáte kvalifikáciu, obráťte sa na konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/sk.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sk.badge.png)
 
 Toto zariadenie prijíma vstup 24V DC napájacieho adaptéra, ktorý je súčasťou originálneho balenia tohto zariadenia.
 
@@ -1085,6 +1105,7 @@ Toto zariadenie prijíma vstup 24V DC napájacieho adaptéra, ktorý je súčas�
 Výrobca: Mikrotikls SIA, Brivibas gatve 214i Riga, Lotyšsko, LV1039.
 
 **Note:** Pri niektorých modeloch skontrolujte používateľské a bezdrôtové heslá na nálepke.
+
 ## SL - Slovenščina. Hitri vodnik
 
 :::warning
@@ -1099,7 +1120,7 @@ Tehnične specifikacije, brošure in več informacij o izdelkih na [https://mikr
 Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)
 Naprave MikroTik so namenjene profesionalni uporabi. Če nimate kvalifikacij, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/sl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sl.badge.png)
 
 Ta naprava sprejme vhod 24V napajalnika, ki je na voljo v originalni embalaži te naprave.
 
@@ -1131,6 +1152,7 @@ Ta naprava sprejme vhod 24V napajalnika, ki je na voljo v originalni embalaži t
 Proizvajalec: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvija, LV1039.
 
 **Note:** Pri nekaterih modelih preverite uporabniška in brezžična gesla na nalepki.
+
 ## SV - Svenska. Snabb guide
 
 :::warning
@@ -1145,7 +1167,7 @@ Tekniska specifikationer, broschyrer och mer information om produkter på [https
 Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)
 MikroTik-enheter är för professionellt bruk. Om du inte har behörighet, sök en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/sv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sv.badge.png)
 
 Denna enhet accepterar ingång från 24V DC-nätadapter, som finns i originalförpackningen på denna enhet.
 
@@ -1177,6 +1199,7 @@ Denna enhet accepterar ingång från 24V DC-nätadapter, som finns i originalfö
 Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 
 **Note:** För vissa modeller, kontrollera användar- och trådlösa lösenord på klistermärket.
+
 ## PRC - 中文. 快速指南
 
 :::warning
@@ -1192,7 +1215,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)
 MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/prc.badge.png)
+![QR code for the latest online version of the manual](./img/qr/prc.badge.png)
 
 本设备接受本设备原始包装中提供的24V DC电源适配器的输入。
 
@@ -1224,6 +1247,7 @@ MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https:/
 制造商：Mikrotikls SIA，拉脱维亚Brivibas gatve 214i Riga，LV1039。
 
 **Note:** 对于某些型号，请检查标签上的用户密码和无线密码。
+
 ## RU - Русский. Краткое пособие. Евразийский экономический союз информация
 
 :::warning
@@ -1238,7 +1262,7 @@ MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https:/
 Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)
 Устройства MikroTik предназначены для профессионального использования. Если у вас нет квалификации, пожалуйста, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/ru.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ru.badge.png)
 
 Данное устройство допускает ввод адаптера питания 24 В постоянного тока, который входит в оригинальную упаковку данного устройства.
 
@@ -1329,9 +1353,10 @@ MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https:/
 
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу. Информация об импортерах продукции MikroTik в Российскую Федерацию: https://mikrotik.com/buy/europe/russia
 
-![](./img/eac-mark.badge.png)
+![EAC conformity mark](./img/eac-mark.badge.png)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
+
 ## UA - Українська. Короткий посібник
 
 :::warning
@@ -1346,7 +1371,7 @@ MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https:/
 Посібник з налаштування програмного забезпечення на вашій мові з додатковою інформацією можна знайти за посиланням [https://mt.lv/help-ua](https://mt.lv/help-ua)
 Пристрої MikroTik призначені для професійного використання. Якщо у вас немає кваліфікації, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/ua.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ua.badge.png)
 
 Цей пристрій приймає вхід 24В адаптера живлення постійного струму, який надається в оригінальній упаковці цього пристрою.
 
@@ -1380,6 +1405,7 @@ MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https:/
 **Note:** Для деяких моделей перевірте пароль користувача та пароль бездротової мережі на наклейці.
 
 Робоча частота (Максимальна вихідна потужність): 2400-2483.5 МГц (20 дБм), 5150-5250 МГц (23 дБм), 5250-5350 МГц (20 дБм), 5470-5725 МГц (27 дБм).
+
 ## Federal Communication Commission Interference Statement
 
 | Model | FCC ID | Contains FCC ID |
@@ -1387,7 +1413,7 @@ MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https:/
 | RBD53GR-5HacD2HnD-US&R11e-LTE6 | TV7RBD53-5ACD2ND | TV7R11ELTE6 |
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
-![](./img/fcc-logo-ez.badge.jpg)
+![FCC logo](./img/fcc-logo-ez.badge.jpg)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one or more of the following measures:
 
@@ -1423,7 +1449,7 @@ Les dispositifs fonctionnant dans la bande de 5 150 à 5 250 MHz sont réservés
 
 ## UKCA marking
 
-![](./img/ukca-mark.badge.png)
+![UKCA mark](./img/ukca-mark.badge.png)
 
 ## CE Declaration of Conformity
 
@@ -1489,7 +1515,7 @@ This MikroTik device meets Maximum WLAN and LTE transmit power limits per ETSI r
 
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.
 
-![](./img/picto.png)
+![Restriction pictogram with the countries it applies to: AT, BE, BG, CH, CY, CZ, DE, DK, EE, EL, ES, FI, FR, HR, HU, IE, IS, IT, LI, LT, LU, LV, MT, NL, NO, PL, PT, RO, SE, SI, SK, TR and UK (NI)](./img/picto.png)
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:
 

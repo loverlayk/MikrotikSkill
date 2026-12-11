@@ -1,8 +1,8 @@
 # BaseBox-series
 
-> The Basebox is a solid and weatherproof outdoor device based on the RB912 wireless router model. It has high power wireless and one Gigabit Ethernet connector, which supports MDI-X auto-detection. The device has two...
+> User manual for the MikroTik BaseBox-series: ports, reset button, safety warnings and regulatory compliance. The Basebox is a solid and weatherproof outdoor device based on the RB912 wireless router model.
 
-![](./img/api_rb912uag-5hpnd-out.jpg)
+![BaseBox-series](./img/api_rb912uag-5hpnd-out.jpg)
 
 ## [BaseBox 5](https://mikrotik.com/product/RB912UAG-5HPnD-OUT) (RB912UAG-5HPnD-OUT)
 
@@ -49,13 +49,13 @@ BaseBox 2 model - 2.4 GHz, 802.11b/g/n.
 
 - Remove top cover;
 - Unscrew two screws on the back of the device;
-![](./img/image2020-6-9_10-13-17.webp)
+![BaseBox underside with two screws marked in red](./img/image2020-6-9_10-13-17.webp)
 - Open Ethernet port cover and withdraw it from the base of the device;
-![](./img/image2020-6-9_10-14-42.webp)
+![BaseBox with the Ethernet port cover withdrawn from the base, red arrow](./img/image2020-6-9_10-14-42.webp)
 - Unscrew the antenna connector;
-![](./img/image2020-6-9_10-16-7.webp)
+![BaseBox antenna connector with nuts and washers, numbered steps 1 and 2](./img/image2020-6-9_10-16-7.webp)
 - Withdraw the PCB plate from the base cover;
-![](./img/image2020-6-9_10-17-33.webp)
+![BaseBox PCB plate being withdrawn from the base cover, red arrow](./img/image2020-6-9_10-17-33.webp)
 - Install your modem and reassemble.
 
 ## Reset button
@@ -73,7 +73,7 @@ The device supports RouterOS v7 and above. The specific factory-installed versio
 
 ## Included parts
 
-![](./img/image2020-6-9_10-25-33.webp)
+![BaseBox included parts: 24V 0.8A power adapter, Gigabit PoE injector, DIN mount K-27 and metal ring](./img/image2020-6-9_10-25-33.webp)
 
 *DIN mount includes four screws to attach it to the back of the device.
 
@@ -83,7 +83,7 @@ To avoid pollution of the environment, please separate the device from household
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications. Operation of this equipment in a residential area is likely to cause harmful interference in which case the user will be required to correct the interference at his own expense.
 
@@ -130,7 +130,7 @@ Cet équipement est conforme aux limites d'exposition au rayonnement IC définie
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -148,7 +148,7 @@ Cet équipement est conforme aux limites d'exposition au rayonnement IC définie
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 
@@ -176,7 +176,7 @@ Por favor contacte a su distribuidor local para preguntas regionales específica
 
 Для експлуатації в Україні необхідно отримати дозвіл на експлуатацію у порядку, затвердженому рішенням НКРЗІ від 01.11.2012 № 559, зареєстрованому в Міністерстві юстиції України 03.01.2013 за № 57/22589.
 
-![](../img/ukraine.badge.webp)
+![Ukrainian conformity mark](../img/ukraine.badge.webp)
 
 ## CE Declaration of Conformity
 

@@ -1,8 +1,8 @@
 # CRS125-24G-1S-series
 
-> The device can be accessed through the IP 192.168.88.1, the username is admin and there is no password (or, for some models, check user and wireless passwords on the sticker). Please connect with your web browser to...
+> User manual for the MikroTik CRS125-24G-1S-series: powering, ports, configuration, reset button and safety.
 
-![](./img/api_crs125-24g-1s-in.webp) ![](./img/image2020-2-24_13-57-30.webp)
+![CRS125-24G-1S-IN front panel with 24 Ethernet ports and one SFP port](./img/api_crs125-24g-1s-in.webp) ![CRS125-24G-1S-2HnD-IN front panel with two antennas and 24 Ethernet ports](./img/image2020-2-24_13-57-30.webp)
 
 :::info[This article covers]
 
@@ -57,17 +57,17 @@ The device supports RouterOS software with the version number at or above what i
 
 ## Safety Notice
 
-![](../img/worddav8aafa0dcbb3328dd9f53f471f1e60640.badge.webp)
+![Electric shock hazard warning symbol](../img/worddav8aafa0dcbb3328dd9f53f471f1e60640.badge.webp)
 
 Electric shock hazard. This equipment is to be serviced by trained personnel only. This is a class A device, operating it near residential radio equipment could cause radio interference.
 
-![](./img/image2020-2-24_13-58-18.webp)
+![CRS125-24G-1S-series included parts: 24V 1.2A power adapter and USB OTG cable](./img/image2020-2-24_13-58-18.webp)
 
 CRS125-24G-1S-IN:
 
-![](./img/image2020-2-24_13-59-37.webp)
+![CRS125-24G-1S-series included parts: USB OTG cable and 24V 0.8A power adapter](./img/image2020-2-24_13-59-37.webp)
 
-![](../img/worddav5e0d6068efc4336c8967232b1a34b712.badge.webp)
+![FCC mark](../img/worddav5e0d6068efc4336c8967232b1a34b712.badge.webp)
 
  Federal Communication Commission Interference Statement
 FCC ID:TV7CRS109-8G2HND
@@ -129,7 +129,7 @@ This equipment complies with EU radiation exposure limits set forth for an uncon
 
 ** It is the customer's responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements. All MikroTik radio devices must be professionally installed!*
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ***BG. Инструкция**: Свържете адаптера на захранване, за да включите устройството. Отворете 192.168.88.1 в уеб браузър, за да настроите продукта. Повече информация в* &#123;*&#125;&#123;+&#125;https://mt.lv/help-bg*
  ***CS. Návod k použití**: Připojte napájecí adaptér k zapnutí přístroje. Otevřete 192.168.88.1 ve webovém prohlížeči pro konfiguraci produktu. Více informací najdete v* &#123;*&#125;&#123;+&#125;https://mt.lv/help-cs*

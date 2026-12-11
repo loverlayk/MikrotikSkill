@@ -4,31 +4,31 @@
 
 # MikroTik Connectivity
 
-### Summary
+## Summary
 
 MikroTik Connectivity is our new built-in eSIM solution that ensures your devices stay connected anywhere, without the need for physical SIM swaps or external activation steps. For additional info visit [https://mikrotik.com/connectivity](https://mikrotik.com/connectivity)
 
-### Activation example
+## Activation example
 
 1) Sign in to your MikroTik account, select "My devices".
 
-![](img/esim_1.png)
+![MikroTik account Add eSIM device page with no devices added](img/esim_1.png)
 
 1) Enter your device’s Serial Number – the system will detect. Choose the region and then press "Add to list".
 
-![](img/esim_2.png)
+![MikroTik account Add eSIM device page with the board serial number and the Add to list button](img/esim_2.png)
 
 1) Choose a data plan and payment method that suits your needs. Then add it to the cart.
 
-![](img/esim_3.png)
+![MikroTik account eSIM data plan choices with the Add to cart button](img/esim_3.png)
 
 1) Proceed with payment in the cart.
 
-![](img/esim_4.png)
+![MikroTik account Checkout eSIM page with the Proceed to payment button](img/esim_4.png)
 
 1) Once payment is done go back to "My devices" and you will see that the subscription is now Active.
 
-![](img/esim_5.png)
+![MikroTik account My eSIM devices list with the subscription Active](img/esim_5.png)
 
 :::info
 MikroTik eSIM profiles are preloaded, so there’s no need for an internet connection during activation. The activation itself usually takes a few minutes, but in some cases it can take even a few hours.
@@ -38,7 +38,7 @@ MikroTik eSIM profiles are preloaded, so there’s no need for an internet conne
   
 CLI:
 
-```
+```ros
 [admin@EG25-G&KNe] > /interface/lte/settings/print 
                  mode: auto    
          esim-channel: auto    
@@ -58,19 +58,19 @@ In WinBox:
 
  Go to Interfaces > LTE > Modem to select the esim SIM slot:
 
-![](img/esim_6.png)
+![WinBox LTE Modem dialog with the eSIM SIM slot selected](img/esim_6.png)
 
 Go to Interfaces > LTE > eSIM to check which is the active esim profile:
 
-![](img/esim_7.png)
+![WinBox LTE eSIM tab listing the eSIM profiles with the active one highlighted](img/esim_7.png)
 
 If you need to change the Active profile, right click on the profile and select "Activate":
 
-![](img/esim_8.png)
+![WinBox LTE eSIM tab with the profile context menu and Activate selected](img/esim_8.png)
 
-#### [Video Tutorial: Our official YT channel, MikroTips series](https://www.youtube.com/watch?v=2YxHL9A4Ys0)
+### [Video Tutorial: Our official YT channel, MikroTips series](https://www.youtube.com/watch?v=2YxHL9A4Ys0)
 
-### FAQ
+## FAQ
 
 <details>
 <summary>Is the IP address assigned to my device a public IP address?</summary>

@@ -74,7 +74,7 @@ By default, serial0 is used by the serial terminal. The port must be released be
 
 :::
 
-## Properties
+### Properties
 
 | Property | Description |
 | :-- | :-- |
@@ -87,7 +87,7 @@ By default, serial0 is used by the serial terminal. The port must be released be
 | **protocol** (*raw \| rfc2217*; Default: **rfc2217**) | RFC 2217 defines a protocol to transfer data from/to a serial device over TCP. If set to **raw**, then data is sent to serial as is. |
 | **tcp-port** (*integer [0..65535]*; Default: **0**) | TCP port on which to listen for incoming connections. |
 
-## Read-only properties
+### Read-only properties
 
 | Property | Description |
 | :-- | :-- |

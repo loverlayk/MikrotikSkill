@@ -1,8 +1,8 @@
 # hAP lite
 
-> Low cost home wireless AP with dual chain 2.4GHz wireless, powered by USB. See the hAP lite product page for full specifications and brochures.
+> User manual for the MikroTik hAP lite (RB941-2nD): first-time setup, powering, ports, mounting, configuration, reset button, accessories, specifications, safety warnings and regulatory compliance. Low cost home...
 
-![](./img/api_rb941-2nd.jpg)
+![hAP lite](./img/api_rb941-2nd.jpg)
 
 ## [hAP lite](https://mikrotik.com/product/RB941-2nD) (RB941-2nD)
 
@@ -44,7 +44,7 @@ Low cost home wireless AP with dual chain 2.4GHz wireless, powered by USB. See t
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan QR code and choose your preferred OS.
 - Install and open application.
@@ -76,7 +76,7 @@ For recovery, boot the device from the network, see [Reset button](#reset-button
 The device is designed to be used indoors and placed on a flat surface with all needed cables connecting to the front of the unit.
 Alternatively, unit can be mounted on the wall, mounting points are located on the bottom side of the device, screws are not included in the package. Screws with size 4x25 mm fit nicely, depending on your wall structure you can use dowels 6x30 mm and 6 mm drill bit if needed.
 
-![](../img/worddavf8bf854daba9c958f0ed9fe160ef901b.badge.webp)
+![Note](../img/worddavf8bf854daba9c958f0ed9fe160ef901b.badge.webp)
 
  When mounting on the wall, make sure the cable feed points downwards.
 The IP rating of this device is IPX0. Use Cat6 shielded cable.
@@ -139,7 +139,7 @@ To avoid pollution of the environment, please separate the device from household
 ## Federal Communication Commission Interference Statement
 
 **FCC ID:** TV7RB941-2ND
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 This equipment generates, uses and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
@@ -174,7 +174,7 @@ Cet équipement est conforme aux limites d'exposition au rayonnement IC définie
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -192,7 +192,7 @@ Cet équipement est conforme aux limites d'exposition au rayonnement IC définie
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

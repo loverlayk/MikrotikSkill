@@ -1,8 +1,8 @@
 # MQS
 
-> The MQS (Mobile Quick Setup) is a tiny wireless device made to simplify MikroTik device configuration in the field. It connects to your smartphone over Wi-Fi and works as a WiFi to Ethernet bridge with PoE-out, so...
+> User manual for the MikroTik MQS: first-time setup, powering, ports, mounting, LEDs, configuration, buttons, accessories, specifications, safety warnings and regulatory compliance. The MQS (Mobile Quick Setup) is a...
 
-![](./img/api_rbmqs.webp)
+![MQS](./img/api_rbmqs.webp)
 
 ## [MQS](https://mikrotik.com/product/mqs)
 
@@ -138,7 +138,7 @@ To avoid pollution of the environment, please separate the device from household
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
 
@@ -174,7 +174,7 @@ Cet équipement est conforme aux limites d'exposition au rayonnement IC définie
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -192,7 +192,7 @@ Cet équipement est conforme aux limites d'exposition au rayonnement IC définie
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

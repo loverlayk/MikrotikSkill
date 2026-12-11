@@ -1,8 +1,8 @@
 # Wireless Wire Dish
 
-> The Wireless Wire Dish is a set of two LHG 60G devices that work in the 60 GHz wireless spectrum. Factory configured in pairs for an easy first start.
+> User manual for the MikroTik Wireless Wire Dish (RBLHGG-60adkit): first-time setup, powering, ports, mounting, LEDs, configuration, buttons, accessories, specifications, safety warnings and regulatory compliance. The...
 
-![](./img/api_rblhgg-60adkit.jpg)
+![Wireless Wire Dish](./img/api_rblhgg-60adkit.jpg)
 
 ## [Wireless Wire Dish](https://mikrotik.com/product/wireless_wire_dish) (RBLHGG-60adkit)
 
@@ -45,20 +45,20 @@ The Wireless Wire Dish is a set of two LHG 60G devices that work in the 60 GHz w
 - Snap the assembled LHG unit to the grid in the appropriate locations.
 - Fix the legs in place with two self thread screws (Use Phillips screwdriver PH2).
 
-![](./img/worddavc893c24e5100f2845980f2d3e5241b28.webp)
+![LHG dish antenna front view with honeycomb grid](./img/worddavc893c24e5100f2845980f2d3e5241b28.webp)
 
 ## Mounting
 
-![](./img/worddav40164c36a87ed55c59220370705742ba.webp)
+![Pole mounting bracket with U bolt, screws, washers and nuts](./img/worddav40164c36a87ed55c59220370705742ba.webp)
 
 - Attach the mounting assembly to the back of the device with four provided screws.
 - Mount the assembled unit to the pole using the provided U bolt clamp. The clamping diameter with the provided steel clamp is 35 – 70 mm.
 
-![](./img/worddavceb76a886f913df623cb750087a845c7.webp)
+![Dish device mounted on a pole, side view](./img/worddavceb76a886f913df623cb750087a845c7.webp)
 
 - Use the Aim tool to adjust your device. See the [Wireless Wire Dish product page](https://mikrotik.com/product/wireless_wire_dish) for mounting instructions.
 
-![](./img/worddav5e6fe1d4900e51d20aa24c5099f03b9a.webp)
+![Rear of the dish device with the mounting assembly and a grounding screw](./img/worddav5e6fe1d4900e51d20aa24c5099f03b9a.webp)
 
 The device includes a grounding connection (marked ⏚) which you should connect to the grounding installation of the tower or building where the device will be used. This is to substantially reduce the risk of ESD and lightning damage. Grounding connector included in the package.
 
@@ -102,7 +102,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 The device includes precise alignment guides using LEDs. The lights indicate with arrows direction to turn the dish if looking from behind the dish to the other end of the link. When alignment LEDs turn off, leaving only the "link established" LED, it means alignment is complete. The LED lights are:
 
-![](../img/worddav18a753f3644737867efd8a4db9fa3be9.badge.webp)
+![LHG 60G LED panel with tilt up, tilt down, rotate right, rotate left, wireless, ETH, USR and PWR indicators](../img/worddav18a753f3644737867efd8a4db9fa3be9.badge.webp)
 
 - Tilt-up.
 - Tilt down.
@@ -138,13 +138,13 @@ The device supports RouterOS v7 and above. The specific factory-installed versio
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point. Scan QR code and choose your preferred OS.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
-![](../img/worddavea6671dfbffe714b2f3abe6d04e7ad04.badge.webp)
+![MikroTik mobile app icon](../img/worddavea6671dfbffe714b2f3abe6d04e7ad04.badge.webp)
 
 This device meets the Maximum TX power limit per ETSI regulations. An Operational mode in the 60 GHz band:58.32 GHz, 60.48 GHz, 62.64 GHz. This device is certified for outdoor use in Point-to-multipoint applications. In the following countries, fixed service is allowed only in part of the band:
 
-![](../img/tab.webp)
+![Restriction pictogram with the countries it applies to: AT, BE, BG, CH, CY, CZ, DE, DK, EE, EL, ES, FI, FR, HR, HU, IE, IS, IT, LI, LT, LU, LV, MT, NL, NO, PL, PT, RO, SE, SI, SK, TR and UK (NI)](../img/tab.webp)
 
 ## Federal Communication Commission Interference Statement
 
@@ -152,7 +152,7 @@ FCC ID: TV7LHGG60AD
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications. Operation of this equipment in a residential area is likely to cause harmful interference in which case the user will be required to correct the interference at his own expense.
 
@@ -191,7 +191,7 @@ Cet équipement est conforme aux limites d'exposition aux rayonnements IC établ
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -203,7 +203,7 @@ Cet équipement est conforme aux limites d'exposition aux rayonnements IC établ
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

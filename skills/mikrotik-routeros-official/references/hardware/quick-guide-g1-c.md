@@ -1,10 +1,10 @@
 # Quick Guide G1-c
 
-> Models: RB750UPr2 (hEX PoE lite), RB2011iL-IN, RB2011iL-RM, RB2011iLS-IN, RB2011UiAS-IN, RB2011UiAS-RM
+> Quick guide G1-c with first steps, safety and regulatory information for the MikroTik RB750UPr2 (hEX PoE lite), RB2011iL-IN, RB2011iL-RM, RB2011iLS-IN, RB2011UiAS-IN and RB2011UiAS-RM.
 
 **Models: RB750UPr2 (hEX PoE lite), RB2011iL-IN, RB2011iL-RM, RB2011iLS-IN, RB2011UiAS-IN, RB2011UiAS-RM**
 
-![](./img/mt_logo_arrow.png)
+![MikroTik logo](./img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -21,7 +21,7 @@ It is the end users' responsibility to follow local country regulations. All Mik
 *Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
 *MikroTik devices are for professional use. If you do not have qualifications please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/en.badge.png)
+![QR code for the latest online version of the manual](./img/qr/en.badge.png)
 
 **First steps:**
 
@@ -48,6 +48,7 @@ It is the end users' responsibility to follow local country regulations. All Mik
 - In the case of device failure, please disconnect it from power. The fastest way to do so is by unplugging the power plug from the power outlet.
 - This is a Class A product. In a domestic environment, this product might cause radio interference in which case the user might be required to take adequate measures.
 Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
+
 ## BG - Български. Бързо ръководство
 
 :::warning
@@ -62,7 +63,7 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [https://mt.lv/help-bg](https://mt.lv/help-bg)*
 *Устройствата MikroTik са за професионална употреба. Ако нямате квалификация, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/bg.badge.png)
+![QR code for the latest online version of the manual](./img/qr/bg.badge.png)
 
 **Първи стъпки:**
 
@@ -89,6 +90,7 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 - В случай на повреда на устройството, моля, изключете го от захранването. Най-бързият начин да направите това е като извадите щепсела на захранването от контакта.
 - Това е продукт от клас А. В домашна среда този продукт може да причини радиосмущения, като в този случай от потребителя може да се изисква да предприеме адекватни мерки.
 Производител: Mikrotikls SIA, Unijas 2, Рига, Латвия, LV1039.
+
 ## CS - Česko. Rychlý průvodce
 
 :::warning
@@ -103,7 +105,7 @@ Je odpovědností koncových uživatelů dodržovat místní předpisy dané zem
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)*
 *Zařízení MikroTik jsou určena pro profesionální použití. Pokud nemáte kvalifikaci, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/cs.badge.png)
+![QR code for the latest online version of the manual](./img/qr/cs.badge.png)
 
 **První kroky:**
 
@@ -130,6 +132,7 @@ Je odpovědností koncových uživatelů dodržovat místní předpisy dané zem
 - V případě poruchy zařízení jej prosím odpojte od napájení. Nejrychlejším způsobem je odpojení napájecí zástrčky ze zásuvky.
 - Toto je produkt třídy A. V domácím prostředí může tento produkt způsobit rádiové rušení. V takovém případě může být uživatel požádán, aby přijal odpovídající opatření.
 Výrobce: Mikrotikls SIA, Unijas 2, Riga, Lotyšsko, LV1039.
+
 ## DA - Dansk. Hurtig guide
 
 :::warning
@@ -144,7 +147,7 @@ Det er slutbrugernes ansvar at følge lokale landebestemmelser. Alle MikroTik-en
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)*
 *MikroTik-enheder er til professionel brug. Hvis du ikke har kvalifikationer, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/da.badge.png)
+![QR code for the latest online version of the manual](./img/qr/da.badge.png)
 
 **Første trin:**
 
@@ -171,6 +174,7 @@ Det er slutbrugernes ansvar at følge lokale landebestemmelser. Alle MikroTik-en
 - I tilfælde af fejl på enheden skal du frakoble det fra strømmen. Den hurtigste måde at gøre det er ved at tage stikket ud af stikkontakten.
 - Dette er et klasse A-produkt. I et hjemligt miljø kan dette produkt forårsage radiointerferens, i hvilket tilfælde brugeren muligvis skal træffe passende foranstaltninger.
 Producent: Mikrotikls SIA, Unijas 2, Riga, Letland, LV1039.
+
 ## DE - Deutsche. Kurzanleitung
 
 :::warning
@@ -185,7 +189,7 @@ Es liegt in der Verantwortung des Endbenutzers, die örtlichen Landesvorschrifte
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de)*
 *MikroTik-Geräte sind für den professionellen Einsatz bestimmt. Wenn Sie keine Qualifikationen haben, suchen Sie bitte einen Berater [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/de.badge.png)
+![QR code for the latest online version of the manual](./img/qr/de.badge.png)
 
 **Erste Schritte:**
 
@@ -227,7 +231,7 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)*
 *Οι συσκευές MikroTik προορίζονται για επαγγελματική χρήση. Εάν δεν έχετε τα προσόντα παρακαλώ ζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/el.badge.png)
+![QR code for the latest online version of the manual](./img/qr/el.badge.png)
 
 **Πρώτα βήματα:**
 
@@ -254,6 +258,7 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 - Σε περίπτωση βλάβης της συσκευής, αποσυνδέστε την από την τροφοδοσία. Ο ταχύτερος τρόπος είναι να αποσυνδέσετε το φις από την πρίζα.
 - Πρόκειται για προϊόν κλάσης Α. Σε οικιακό περιβάλλον, αυτό το προϊόν μπορεί να προκαλέσει ραδιοπαρεμβολές, οπότε ενδέχεται να χρειαστεί να ληφθούν τα κατάλληλα μέτρα από τον χρήστη.
 Κατασκευαστής: Mikrotikls SIA, Unijas 2, Ρίγα, Λετονία, LV1039.
+
 ## ES - Español. Guía rápida
 
 :::warning
@@ -268,7 +273,7 @@ Es responsabilidad de los usuarios finales seguir las regulaciones locales del p
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)*
 *Los dispositivos MikroTik son para uso profesional. Si no tiene calificaciones, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/es.badge.png)
+![QR code for the latest online version of the manual](./img/qr/es.badge.png)
 
 **Primeros pasos:**
 
@@ -307,6 +312,7 @@ Fabricante: Mikrotikls SIA, Unijas 2, Riga, LV-1039, Latvia.
 País De Origen: Letonia; Lituania; China (Republica Popular); Estados Unidos De America; Mexico.
 
 Por favor contacte a su distribuidor local para preguntas regionales específicas. La lista de importadores se puede encontrar en nuestra página de inicio – https://mikrotik.com/buy/latinamerica/mexico.
+
 ## ET - Eestlane. Kiirjuhend
 
 :::warning
@@ -321,7 +327,7 @@ Lõppkasutajad vastutavad kohalike riigieeskirjade järgimise eest. Kõik MikroT
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)*
 *MikroTik seadmed on mõeldud professionaalseks kasutamiseks. Kui teil pole kvalifikatsiooni, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/et.badge.png)
+![QR code for the latest online version of the manual](./img/qr/et.badge.png)
 
 **Esimesed sammud:**
 
@@ -348,6 +354,7 @@ Lõppkasutajad vastutavad kohalike riigieeskirjade järgimise eest. Kõik MikroT
 - Seadme rikke korral eraldage see vooluvõrgust. Kiireim viis selleks on pistiku pistikupesast lahti ühendamine.
 - See on A-klassi toode. Koduses keskkonnas võib see toode põhjustada raadiohäireid, sel juhul võidakse kasutajalt nõuda asjakohaste meetmete võtmist.
 Tootja: Mikrotikls SIA, Unijas 2, Riia, Läti, LV1039.
+
 ## FI - Suomalainen. Pikaopas
 
 :::warning
@@ -362,7 +369,7 @@ Loppukäyttäjien vastuulla on noudattaa paikallisia maakohtaisia ​​määrä
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)*
 *MikroTik-laitteet on tarkoitettu ammattikäyttöön. Jos sinulla ei ole pätevyyttä, ota yhteys konsulttiin [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/fi.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fi.badge.png)
 
 **Ensiaskeleet:**
 
@@ -389,6 +396,7 @@ Loppukäyttäjien vastuulla on noudattaa paikallisia maakohtaisia ​​määrä
 - Irrota laite sähkövirrasta, jos laite vioittuu. Nopein tapa tehdä tämä on irrottaa virtajohto pistorasiasta.
 - Tämä on luokan A tuote. Kotitalousympäristössä tämä tuote voi aiheuttaa radiohäiriöitä, jolloin käyttäjää saatetaan joutua toteuttamaan riittävät toimenpiteet.
 Valmistaja: Mikrotikls SIA, Unijas 2, Riika, Latvia, LV1039.
+
 ## FR - Français. Guide rapide
 
 :::warning
@@ -403,7 +411,7 @@ Il est de la responsabilité des utilisateurs finaux de suivre les réglementati
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)*
 *Les appareils MikroTik sont destinés à un usage professionnel. Si vous n'avez pas de qualifications, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/fr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fr.badge.png)
 
 **Premiers pas:**
 
@@ -430,6 +438,7 @@ Il est de la responsabilité des utilisateurs finaux de suivre les réglementati
 - En cas de panne de l'appareil, veuillez le déconnecter de l'alimentation. La façon la plus rapide de le faire est de débrancher la fiche d'alimentation de la prise de courant.
 - Ceci est un produit de classe A. Dans un environnement domestique, ce produit peut provoquer des interférences radio, auquel cas l'utilisateur peut être amené à prendre des mesures adéquates.
 Fabricant: Mikrotikls SIA, Unijas 2, Riga, Lettonie, LV1039.
+
 ## HR - Hrvatski. Brzi vodič
 
 :::warning
@@ -444,7 +453,7 @@ Odgovornost krajnjih korisnika je da slijede lokalne propise. Svi MikroTik uređ
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)*
 *MikroTik uređaji su za profesionalnu upotrebu. Ako nemate kvalifikacije, potražite savjetnika [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/hr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hr.badge.png)
 
 **Prvi koraci:**
 
@@ -471,6 +480,7 @@ Odgovornost krajnjih korisnika je da slijede lokalne propise. Svi MikroTik uređ
 - U slučaju kvara uređaja, isključite ga iz napajanja. Najbrži način za to je isključivanje utikača iz utičnice.
 - Ovo je proizvod klase A. U domaćem okruženju, ovaj proizvod može prouzročiti radio smetnje. U tom slučaju se od korisnika može tražiti da poduzme odgovarajuće mjere.
 Proizvođač: Mikrotikls SIA, Unijas 2, Riga, Latvija, LV1039.
+
 ## HU - Magyar. Gyors útmutató
 
 :::warning
@@ -485,7 +495,7 @@ A végfelhasználók felelőssége a helyi országos előírások betartása. Az
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)*
 *A MikroTik eszközök professzionális használatra készültek. Ha nem rendelkezik képesítéssel, kérjen tanácsadót [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/hu.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hu.badge.png)
 
 **Első lépések:**
 
@@ -528,7 +538,7 @@ Pengguna akhir bertanggung jawab untuk mengikuti peraturan lokal setempat. Semua
 *Panduan konfigurasi software dalam bahasa Anda dengan informasi tambahan tersedia di [https://mt.lv/help-id](https://mt.lv/help-id)*
 *Perangkat MikroTik untuk penggunaan profesional. Jika Anda tidak memiliki kualifikasi, konsultasikan dengan konsultan [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/id.badge.png)
+![QR code for the latest online version of the manual](./img/qr/id.badge.png)
 
 **Langkah pertama:**
 
@@ -556,6 +566,7 @@ Pengguna akhir bertanggung jawab untuk mengikuti peraturan lokal setempat. Semua
 - Jika terjadi kegagalan perangkat, lepaskan dari catu daya. Cara tercepat untuk melakukannya adalah dengan mencabut steker listrik dari stopkontak.
 - Untuk menghindari kontaminasi lingkungan, pisahkan perangkat dari limbah rumah tangga dan buang dengan aman, misalnya di area yang ditentukan. Biasakan diri Anda dengan prosedur untuk mengangkut peralatan Anda dengan benar ke titik pengumpulan yang ditentukan di area Anda.
 Pabrikan: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
+
 ## IT - Italiano. Guida veloce
 
 :::warning
@@ -570,7 +581,7 @@ Questo dispositivo deve essere aggiornato a RouterOS v7.10 o alla versione più 
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)*
 *I dispositivi MikroTik sono per uso professionale. Se non si dispone di qualifiche, consultare un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/it.badge.png)
+![QR code for the latest online version of the manual](./img/qr/it.badge.png)
 
 **Primi passi:**
 
@@ -597,6 +608,7 @@ Questo dispositivo deve essere aggiornato a RouterOS v7.10 o alla versione più 
 - In caso di guasto del dispositivo, scollegarlo dall'alimentazione. Il modo più rapido per farlo è scollegare la spina di alimentazione dalla presa di corrente.
 - Questo è un prodotto di classe A. In un ambiente domestico, questo prodotto potrebbe causare interferenze radio, nel qual caso all'utente potrebbe essere richiesto di adottare misure adeguate.
 Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
+
 ## IS - Íslensku. Fljótur leiðarvísir
 
 :::warning
@@ -612,7 +624,7 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 *MikroTik tæki eru til atvinnu notkunar. Ef þú ert ekki með hæfi vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 *Þetta tæki tekur við inngangi 24V DC rafmagns millistykki sem er að finna í upprunalegum umbúðum þessa tækis.*
 
-![](./img/qr/is.badge.png)
+![QR code for the latest online version of the manual](./img/qr/is.badge.png)
 
 **Fyrstu skrefin:**
 
@@ -639,6 +651,7 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 - Ef bilun í tæki, vinsamlegast aftengdu það frá rafmagni. Skjótasta leiðin til þess er með því að taka rafmagnstengið úr sambandi.
 - Þetta er A-vara. Í innlendu umhverfi gæti þessi vara valdið truflunum á útvarpi og þá gæti verið krafist þess að notandinn geri viðeigandi ráðstafanir.
 Framleiðandi: Mikrotikls SIA, Unijas 2, Riga, Lettlandi, LV1039.
+
 ## NO - Norsk. Hurtiginnføring
 
 :::warning
@@ -653,7 +666,7 @@ Det er sluttbrukernes ansvar å følge lokale lands forskrifter. Alle MikroTik-e
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)*
 *MikroTik-enheter er til profesjonell bruk. Hvis du ikke har kvalifikasjoner, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/no.badge.png)
+![QR code for the latest online version of the manual](./img/qr/no.badge.png)
 
 **Første steg:**
 
@@ -680,6 +693,7 @@ Det er sluttbrukernes ansvar å følge lokale lands forskrifter. Alle MikroTik-e
 - Ved feil på enheten må du koble den fra strømmen. Den raskeste måten å gjøre det på er ved å trekke støpselet ut av stikkontakten.
 - Dette er et produkt i klasse A. I hjemlige omgivelser kan dette produktet forårsake radioforstyrrelser, i hvilket tilfelle brukeren kan bli pålagt å treffe tilstrekkelige tiltak.
 Produsent: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
+
 ## LT - Lietuvių. Trumpas vadovas
 
 :::warning
@@ -694,7 +708,7 @@ Galutiniai vartotojai yra atsakingi už vietinių šalies įstatymų laikymąsi.
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)*
 *„MikroTik“ prietaisai yra skirti profesionaliam naudojimui. Jei neturite kvalifikacijos, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/lt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lt.badge.png)
 
 **Pirmieji žingsniai:**
 
@@ -721,6 +735,7 @@ Galutiniai vartotojai yra atsakingi už vietinių šalies įstatymų laikymąsi.
 - Sugedus įrenginiui, atjunkite jį nuo maitinimo. Greičiausias būdas tai padaryti yra atjungus maitinimo kištuką nuo maitinimo lizdo.
 - Tai yra A klasės produktas. Buitinėje aplinkoje šis gaminys gali sukelti radijo trikdžius; tokiu atveju gali reikėti vartotojo imtis tinkamų priemonių.
 Gamintojas: Mikrotikls SIA, Unijas 2, Ryga, Latvija, LV1039.
+
 ## LV - Latviešu. Īsa rokasgrāmata
 
 :::warning
@@ -735,7 +750,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus. Visām Mikr
 *Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv)*
 *MikroTik ierīces ir paredzētas profesionālai lietošanai. Ja jums nav kvalifikācijas, lūdzu, meklējiet konsultanta palīdzību [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/lv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lv.badge.png)
 
 **Pirmie soļi:**
 
@@ -762,6 +777,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus. Visām Mikr
 - Ierīces kļūmes gadījumā, lūdzu, atvienojiet to no strāvas. Ātrākais veids, kā to izdarīt, ir, atvienojot strāvas spraudni no kontaktligzdas.
 - Šis ir A klases produkts. Sadzīves apstākļos šis izstrādājums var izraisīt radio traucējumus, un tādā gadījumā lietotājam var būt jāveic atbilstoši pasākumi.
 Ražotājs: Mikrotikls SIA, Unijas 2, Rīga, Latvija, LV1039.
+
 ## MT - Malti. Gwida Quick
 
 :::warning
@@ -775,7 +791,7 @@ Hija r-responsabbiltà tal-utenti finali li jsegwu r-regolamenti lokali tal-pajj
 *Speċifikazzjonijiet tekniċi, Dikjarazzjoni Sħiħa ta' Konformità tal-UE, fuljetti, u aktar informazzjoni dwar il-prodotti fuq [https://mikrotik.com/products](https://mikrotik.com/products)*
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)*
 
-![](./img/qr/mt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/mt.badge.png)
 
 L-apparat MikroTik huwa għal użu professjonali. Jekk m'għandekx kwalifiki jekk jogħġbok fittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
@@ -804,6 +820,7 @@ L-apparat MikroTik huwa għal użu professjonali. Jekk m'għandekx kwalifiki jek
 - Fil-każ ta 'ħsara fl-apparat, jekk jogħġbok aqla' mill-enerġija. L-iktar mod mgħaġġel biex tagħmel dan huwa billi tiftaħ il-plagg tal-qawwa mill-iżbokk tad-dawl.
 - Dan huwa prodott tal-Klassi A. F'ambjent domestiku, dan il-prodott jista 'jikkawża interferenza bir-radju f'liema każ l-utent jista' jkun meħtieġ li jieħu miżuri adegwati.
 Manifattur: Mikrotikls SIA, Unijas 2, Riga, il-Latvja, LV1039.
+
 ## NL - Nederlands. Snelgids
 
 :::warning
@@ -818,7 +835,7 @@ Het is de verantwoordelijkheid van de eindgebruiker om de lokale landelijke voor
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl)*
 *MikroTik-apparaten zijn voor professioneel gebruik. Als u geen kwalificaties hebt, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/nl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/nl.badge.png)
 
 **Eerste stappen:**
 
@@ -845,6 +862,7 @@ Het is de verantwoordelijkheid van de eindgebruiker om de lokale landelijke voor
 - Koppel het apparaat los van de stroom als het defect is. De snelste manier om dit te doen is door de stekker uit het stopcontact te halen.
 - Dit is een Klasse A-product. In een huiselijke omgeving kan dit product radio-interferentie veroorzaken, in welk geval de gebruiker mogelijk passende maatregelen dient te nemen.
 Fabrikant: Mikrotikls SIA, Unijas 2, Riga, Letland, LV1039.
+
 ## PL - Polskie. Szybka porada
 
 :::warning
@@ -859,7 +877,7 @@ Użytkownicy końcowi są zobowiązani do przestrzegania lokalnych przepisów kr
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)*
 *Urządzenia MikroTik są przeznaczone do użytku profesjonalnego. Jeśli nie masz kwalifikacji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/pl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pl.badge.png)
 
 **Pierwsze kroki:**
 
@@ -886,6 +904,7 @@ Użytkownicy końcowi są zobowiązani do przestrzegania lokalnych przepisów kr
 - W przypadku awarii urządzenia odłącz je od zasilania. Najszybszym sposobem na to jest wyciągnięcie wtyczki z gniazdka.
 - To jest produkt klasy A. W środowisku domowym ten produkt może powodować zakłócenia radiowe. W takim przypadku użytkownik może zostać zobowiązany do podjęcia odpowiednich kroków.
 Producent: Mikrotikls SIA, Unijas 2, Riga, Łotwa, LV1039.
+
 ## PT - Português. Guia rápido
 
 :::warning
@@ -900,7 +919,7 @@ Este dispositivo precisa ser atualizado para o RouterOS v7.10 ou a versão mais 
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)*
 *Os dispositivos MikroTik são para uso profissional. Se você não possui qualificações, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/pt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pt.badge.png)
 
 **Primeiros passos:**
 
@@ -927,6 +946,7 @@ Este dispositivo precisa ser atualizado para o RouterOS v7.10 ou a versão mais 
 - No caso de falha do dispositivo, desconecte-o da energia. A maneira mais rápida de fazer isso é desconectando o plugue da tomada.
 - Este é um produto de classe A. Em um ambiente doméstico, este produto pode causar interferência de rádio. Nesse caso, pode ser necessário que o usuário tome as medidas adequadas.
 Fabricante: Mikrotikls SIA, Unijas 2, Riga, Letônia, LV1039.
+
 ## RO - Română. Ghid rapid
 
 :::warning
@@ -941,7 +961,7 @@ Este responsabilitatea utilizatorilor finali să urmeze reglementările locale a
 *Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro)*
 *Dispozitivele MikroTik sunt destinate utilizării profesionale. Dacă nu aveți calificări, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/ro.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ro.badge.png)
 
 **Primii pasi:**
 
@@ -968,6 +988,7 @@ Este responsabilitatea utilizatorilor finali să urmeze reglementările locale a
 - În cazul unei defecțiuni a dispozitivului, vă rugăm să îl deconectați de la alimentare. Cel mai rapid mod de a face acest lucru este prin a deconecta mufa de la priză.
 - Acesta este un produs de clasa A. Într-un mediu intern, acest produs poate provoca interferențe radio, caz în care utilizatorul ar putea fi obligat să ia măsuri adecvate.
 Producător: Mikrotikls SIA, Unijas 2, Riga, Letonia, LV1039.
+
 ## SK - Slovenský. Stručný návod
 
 :::warning
@@ -982,7 +1003,7 @@ Je na koncových užívateľoch, aby dodržiavali miestne predpisy krajiny. Vše
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk)*
 *Zariadenia MikroTik sú určené pre profesionálne použitie. Ak nemáte kvalifikáciu, obráťte sa na konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/sk.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sk.badge.png)
 
 **Prvé kroky:**
 
@@ -1009,6 +1030,7 @@ Je na koncových užívateľoch, aby dodržiavali miestne predpisy krajiny. Vše
 - V prípade poruchy zariadenia ho prosím odpojte od napájania. Najrýchlejším spôsobom je odpojenie sieťovej zástrčky zo zásuvky.
 - Toto je produkt triedy A. V domácom prostredí môže tento produkt spôsobovať rádiové rušenie. V takom prípade môže byť od používateľa požadované, aby prijal primerané opatrenia.
 Výrobca: Mikrotikls SIA, Unijas 2, Riga, Lotyšsko, LV1039.
+
 ## SL - Slovenščina. Hitri vodnik
 
 :::warning
@@ -1023,7 +1045,7 @@ Končni uporabniki so odgovorni za sledenje lokalnim predpisom. Vse naprave Mikr
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)*
 *Naprave MikroTik so namenjene profesionalni uporabi. Če nimate kvalifikacij, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/sl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sl.badge.png)
 
 **Prvi koraki:**
 
@@ -1050,6 +1072,7 @@ Končni uporabniki so odgovorni za sledenje lokalnim predpisom. Vse naprave Mikr
 - V primeru okvare naprave jo izklopite iz napajanja. Najhitreje to storite tako, da iztaknete napajalni kabel iz vtičnice.
 - To je izdelek razreda A. V domačem okolju lahko ta izdelek povzroči radijske motnje, v tem primeru se od uporabnika zahteva, da sprejme ustrezne ukrepe.
 Proizvajalec: Mikrotikls SIA, Unijas 2, Riga, Latvija, LV1039.
+
 ## SV - Svenska. Snabb guide
 
 :::warning
@@ -1064,7 +1087,7 @@ Det är slutanvändarnas ansvar att följa lokala landsregler. Alla MikroTik-enh
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)*
 *MikroTik-enheter är för professionellt bruk. Om du inte har behörighet, sök en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/sv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sv.badge.png)
 
 **Första stegen:**
 
@@ -1091,6 +1114,7 @@ Det är slutanvändarnas ansvar att följa lokala landsregler. Alla MikroTik-enh
 - Vid fel på enheten, koppla bort den från strömmen. Det snabbaste sättet är att koppla ur stickkontakten från eluttaget.
 - Detta är en klass A-produkt. I en hemmamiljö kan denna produkt orsaka radiostörningar, i vilket fall användaren kan behöva vidta lämpliga åtgärder.
 Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
+
 ## PRC - 中文. 快速指南
 
 :::warning
@@ -1105,7 +1129,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)*
 *MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/prc.badge.png)
+![QR code for the latest online version of the manual](./img/qr/prc.badge.png)
 
 **第一步：**
 
@@ -1132,6 +1156,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 - 如果设备发生故障，请断开电源。 最快的方法是从电源插座上拔下电源插头。
 - 这是A类产品。 在家庭环境中，此产品可能会造成无线电干扰，在这种情况下，可能要求用户采取适当的措施。
 制造商：Mikrotikls SIA，拉脱维亚Unijas 2, Riga，LV1039。
+
 ## RU - Русский. Краткое пособие. Евразийский экономический союз информация
 
 :::warning
@@ -1146,7 +1171,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)*
 *Устройства MikroTik предназначены для профессионального использования. Если у вас нет квалификации, пожалуйста, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/ru.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ru.badge.png)
 
 **Первые шаги:**
 
@@ -1223,9 +1248,10 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу.
 
-![](./img/eac-mark.badge.png)
+![EAC conformity mark](./img/eac-mark.badge.png)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
+
 ## UA - Українська. Короткий посібник
 
 :::warning
@@ -1240,7 +1266,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Посібник з налаштування програмного забезпечення вашою мовою з додатковою інформацією можна знайти за посиланням [https://mt.lv/help](https://mt.lv/help)*
 *Пристрої MikroTik призначені для професійного використання. Якщо у вас немає кваліфікації, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/ua.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ua.badge.png)
 
 **Перші кроки:**
 
@@ -1267,9 +1293,10 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 - У разі несправності пристрою відключіть його від електроживлення. Найшвидший спосіб це зробити — від’єднати адаптер електроживлення від розетки. Розетка має бути встановлена ​​поблизу обладнання та бути легко доступною.
 - Це продукт класу А. У побутових умовах цей продукт може спричинити радіоперешкоди, і в цьому випадку від користувача може знадобитися вжити належних заходів.
 Виробник: Mikrotikls SIA, Unijas 2, Рига, Латвія, LV1039.
+
 ## Federal Communication Commission Interference Statement
 
-![](./img/fcc-logo-ez.badge.jpg)
+![FCC logo](./img/fcc-logo-ez.badge.jpg)
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
@@ -1295,7 +1322,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 ## UKCA marking
 
-![](./img/ukca-mark.badge.png)
+![UKCA mark](./img/ukca-mark.badge.png)
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:
 

@@ -1,8 +1,8 @@
 # CRS504-4XQ-IN
 
-> Your most affordable, compact, energy-efficient doorway to the world of 100 Gigabit networking. This switch is the next step in upgrading existing 10 or 25 Gigabit networks. Multiple powering options, dual hot-swap...
+> User manual for the MikroTik CRS504-4XQ-IN: first-time setup, powering, ports, mounting, configuration, reset button, accessories and safety warnings. Your most affordable, compact, energy-efficient doorway to the...
 
-![](./img/api_crs504-4xq-in.jpg)
+![CRS504-4XQ-IN](./img/api_crs504-4xq-in.jpg)
 
 Your most affordable, compact, energy-efficient doorway to the world of 100 Gigabit networking. This switch is the next step in upgrading existing 10 or 25 Gigabit networks. Multiple powering options, dual hot-swap power supplies. See the [CRS504-4XQ-IN product page](https://mikrotik.com/product/crs504_4xq_in) for full specifications and brochures.
 
@@ -38,7 +38,7 @@ The device is designed to use indoors and it can be mounted in a rackmount enclo
 - Attach rack ears to both sides of the device and tighten four screws to secure them in place, as shown in the picture.
 - Place the device in a rackmount enclosure and align it with the holes so that the device fits conveniently.
 - Tighten screws to secure it in place.
-![](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
+![Rackmount ear attached to the side of the device with four screws](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
 
 The IP rating scale for this device is IPX0. The device has no protection from water contamination, please ensure the placement of the device in a dry and ventilated environment. We recommend shielded Cat5/6 cables for our devices. The mounting*and configuration of this device should be done by a qualified person.*
 
@@ -82,7 +82,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 The package includes the following accessories that come with the device:
 
-![](./img/image-2026-2-23_15-49-59.webp)
+![CRS504-4XQ-IN accessories: rack ears, K10 screw kit and two IEC cords](./img/image-2026-2-23_15-49-59.webp)
 
 Please visit help pages for MikroTik SFP module compatibility and configuration table: MikroTik wired interface compatibility
 

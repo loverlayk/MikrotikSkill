@@ -155,10 +155,11 @@ An example of the payload configured in MikroTik's format (non-encrypted) would 
 Starting with v**7.11**, you can use the Peripheral Device section or/and Decode-ad feature to view decoded values!
 :::
 
-```
 #### Script for decoding
+
 Add a new script under the "**System>Scripts**" tab and import the script there (for non-encrypted payloads).
 
+```ros
 # POSIX regex for filtering advertisement Bluetooth addresses. E.g. "^BC:33:AC"
 # would only include addresses which start with those 3 octets.
 # To disable this filter, set it to ""
@@ -177,7 +178,7 @@ Add a new script under the "**System>Scripts**" tab and import the script there 
 :global invertU16 do={
     :local inverted 0
     :for idx from=0 to=15 step=1 do={
-        :local mask (1 &lt;&lt; $idx)
+        :local mask (1 << $idx)
         :if ($1 & $mask = 0) do={
             :set $inverted ($inverted | $mask)
         }
@@ -288,7 +289,7 @@ Add a new script under the "**System>Scripts**" tab and import the script there 
 
 The only line that you need to alter is the:
 
-```
+```ros
 :local addressRegex "2C:C8:1B:4B:BB:0A"
 ```
 
@@ -315,7 +316,7 @@ So, if you see the temperature as **temp=25546**, the real temperature is **25.5
 
 ## iBeacon packet structure
 
-iBeacon is one of the supported advertising packet types. You can find more information about the protocol following the [link](https://en.wikipedia.org/wiki/IBeacon).
+iBeacon is one of the supported advertising packet types. For more about the protocol, see [iBeacon on Wikipedia](https://en.wikipedia.org/wiki/IBeacon).
 
 The PDU Payload, in this case, consists of "AdvA" (that is 6 octets long) and "AdvData" (a field that contains data information) fields. Legacy Bluetooth devices can only support 31 byte-long beacon messages. UUID is 16 byte-long (MikroTik default UID=b2b98de4-c81c-47c2-b14e-791b3e5587ec).
 
@@ -369,7 +370,7 @@ The PDU Payload, in this case, consists of "AdvA" (that is 6 octets long) and "A
 
 ## Eddystone-TLM packet structure
 
-Eddystone-TLM is one of the supported advertising packet types. You can find more information about the protocol following the [link](https://github.com/google/eddystone/blob/master/eddystone-tlm/tlm-plain.md).
+Eddystone-TLM is one of the supported advertising packet types. For more about the protocol, see the [Eddystone-TLM specification](https://github.com/google/eddystone/blob/master/eddystone-tlm/tlm-plain.md).
 
 The PDU Payload, in this case, consists of "AdvA" (that is 6 octets long) and "AdvData" (a field that contains data information) fields. MikroTik default CompleteUUID=03 03 aa fe; ServiceData=11 16 aa fe.
 
@@ -415,7 +416,7 @@ The PDU Payload, in this case, consists of "AdvA" (that is 6 octets long) and "A
 
 ## Eddystone-UID packet structure
 
-Eddystone-UID is one of the supported advertising packet types. You can find more information about the protocol following the [link](https://github.com/google/eddystone/blob/master/eddystone-uid/README.md).
+Eddystone-UID is one of the supported advertising packet types. For more about the protocol, see the [Eddystone-UID specification](https://github.com/google/eddystone/blob/master/eddystone-uid/README.md).
 
 The PDU Payload, in this case, consists of "AdvA" (that is 6 octets long) and "AdvData" (a field that contains data information) fields. MikroTik default CompleteUUID=03 03 aa fe; ServiceData=17 16 aa fe.
 

@@ -2,7 +2,7 @@
 
 > Our TG-BT5-OUT Bluetooth tag model has a temperature sensor built in. This means that it can be used to measure the surrounding temperature.
 
-### Introduction
+## Introduction
 
 Our [TG-BT5-OUT](https://mikrotik.com/product/tg_bt5_out) Bluetooth tag model has a temperature sensor built in. This means that it can be used to measure the surrounding temperature.
 
@@ -10,7 +10,7 @@ The temperature's value is "written" into the advertising payload that the tag i
 
 You can see/display the payloads using our [KNOT](https://mikrotik.com/product/knot) model under **IoT>Bluetooth>Advertising reports** tab:
 
-![](../../img/image2022-8-24_10-6-47.webp)
+![WinBox Bluetooth Advertising reports tab listing advertisement payloads from the tag](../../img/image2022-8-24_10-6-47.webp)
 
 The payloads will be shown in the "Advertisement (hex)" field and they will be in the **hexadecimal** format.
 
@@ -33,19 +33,19 @@ We've captured the temperature as 0x**FE80** (hex.). Keep in mind that the **two
 
 With this knowledge, we can then utilize RouterOS scripting to structure a message out of the received payloads and send it to the MQTT/HTTP server. It is suggested for the server to be responsible for the data conversion from **hexadecimal** format to **decimal** format. **But!** if you are willing to load the RouterOS device, you can perform **hexadecimal** value conversion to **decimal** format using RouterOS scripting (it will load the device and can affect RouterOS performance → we advise converting values on the server and not on the RouterOS). In this guide, we will achieve the results using MQTT post to [ThingsBoard](https://thingsboard.io/).
 
-### ThingsBoard server and MQTT configuration
+## ThingsBoard server and MQTT configuration
 
-You will require to have a ThingsBoard server up and running. You can find useful information on how to set up your server by following the [link](https://thingsboard.io/docs/installation/). You can install the server locally onto a machine or use their cloud solution.
+You will require to have a ThingsBoard server up and running. To set up your server, see the [ThingsBoard installation guide](https://thingsboard.io/docs/installation/). You can install the server locally onto a machine or use their cloud solution.
 
 After you have the server ready, you will need to configure it to be able to receive MQTT messages. Please follow the [ThingsBoard configuration](/docs/internet-of-things/mqtt/mqtt-and-thingsboard-configuration) link to set up your "device".
 
-### RouterOS configuration
+## RouterOS configuration
 
 Please check the [link over here](/docs/internet-of-things/mqtt/mqtt-and-thingsboard-configuration) on how you can set up your MQTT broker depending on the device credential used by the ThingsBoard server.
 
 After setting up your broker, confirm that the Bluetooth tag is broadcasting information as shown in the picture above under the **IoT>Bluetooth>Advertising reports** tab.
 
-#### Script
+### Script
 
 Paste in the script below (under **System>Scripts>Add**):
 
@@ -81,7 +81,7 @@ Paste in the script below (under **System>Scripts>Add**):
     :global invertU16 do={
         :local inverted 0
         :for idx from=0 to=15 step=1 do={
-            :local mask (1 &lt;&lt; $idx)
+            :local mask (1 << $idx)
             :if ($1 & $mask = 0) do={
                 :set $inverted ($inverted | $mask)
             }
@@ -195,32 +195,32 @@ Paste in the script below (under **System>Scripts>Add**):
 
 **Change the broker's name** that you have chosen for the MQTT broker within the quotation marks (in our example, we called it **tb**):
 
-```
+```ros
  :local broker "tb"
 ```
 
 The default topic used by the ThingsBoard is (you do not have to change it):
 
-```
+```ros
  :local topic "v1/devices/me/telemetry"
 ```
 
 **Change the MAC address** of the tag that you wish to monitor (in our example, we have the MAC address **2C:C8:1B:4B:BB:0A**):
 
-```
+```ros
 :local addressRegex "2C:C8:1B:4B:BB:0A"
 ```
 
 The lines below will take the payload's 14th and 15th octets and "re-structure" the values from "ABCD" to "CDAB" (per our example from the **Introduction** section, from "**5019**" to "**1950**") → basically structure the message with temperature in **hexadecimal** format:
 
-```
+```ros
     :local tempf [:pick ($adv->"data") 28 32]
     :local temp ([:pick $tempf 2 4].[:pick $tempf 0 2])
 ```
 
 Your second option is to convert the temperature from **hexadecimal** to **decimal** format using RouterOS (if you want to keep hexadecimal format - ignore this step). This can be achieved by "commenting" (adding `#`) to the previous line (or removing it altogether) and "uncommenting" (removing the `#`) from the upcoming line, like so:
 
-```
+```ros
 #  :local temp ([:pick $tempf 2 4].[:pick $tempf 0 2])
     :local temp [$from88 [:pick $ad 28 32]]
 ```
@@ -229,7 +229,7 @@ Because of the fact that floating point is not supported → every calculation b
 
 The MQTT message that we are posting is structured in the following section (you do not have to change it):
 
-```
+```ros
     :local obj "{\
         \
            \"ts\":$ts,\
@@ -244,7 +244,7 @@ The MQTT message that we are posting is structured in the following section (you
 
 The message that is structured per the example above will be displayed in JSON (the only real value we are going to focus on are "timestamp"→ "ts" and "temperature"→ "temp", so feel free to remove additional parameters). If the temperature is calculated in **hexadecimal** format, the message would look like this:
 
-```
+```json
 [
   {
     "ts": 1661333913375,
@@ -260,7 +260,7 @@ The message that is structured per the example above will be displayed in JSON (
 
 If the temperature is calculated in **decimal** format, it would look like this:
 
-```
+```json
 [
   {
     "ts": 1661333913375,
@@ -288,15 +288,15 @@ Save the script and run it:
 [admin@MikroTik] > 
 ```
 
-#### Scheduler
+### Scheduler
 
 Apply a scheduler to the script to run it with a required interval. **Please note!** If you have set up a scheduler to run the script, for example, every 2 minutes, it will mean that every received payload (broadcasted by the tag) during the 2-minute interval will be "structured" into the MQTT message. You will, most likely, not need to know the temperature of the tag every 2-5 seconds, so you can either change the MQTT message that is structured to only post the latest temperature reading or just change the **IoT>Bluetooth>Scanners** setting **Filter duplicates** to "**keep-newest**" (that way, the Bluetooth scanner will overwrite every new report from each individual tag's MAC address) and the script will only post 1 payload that was "scanned" at the moment when the script ran.
 
-#### Results
+### Results
 
 You will be able to verify the results under the **Latest telemetry** section under the device you have created for ThingsBoard (in our example, we called the "device" **KNOT**):
 
-![](../../img/image-2022-9-30_10-43-31.webp)
+![ThingsBoard Devices page with the KNOT device and the router Certificates list](../../img/image-2022-9-30_10-43-31.webp)
 
 The result is a successful MQTT post! From the screenshot above, we can see that the **temp** parameter is in **hexadecimal** format.
 
@@ -306,7 +306,7 @@ And in case, we have posted the temperature in the **decimal** format, we would 
 
 This is where [Widgets](https://thingsboard.io/docs/reference/widgets/widget-library/) come into play.
 
-### ThingsBoard widgets
+## ThingsBoard widgets
 
 After you receive the value under the **Latest telemetry** section, you can show it on the [**Widget**](https://thingsboard.io/docs/reference/widgets/widget-library/).
 
@@ -314,15 +314,15 @@ The Javascripts used in the widgets should be able to convert the data from the 
 
 Select the value you wish to display in the widget (in our example, **temp**) and click on the "**Show on widget**" button:
 
-![](../../img/image-2022-9-30_10-45-21.webp)
+![ThingsBoard KNOT latest telemetry with the temp key selected and the Show on widget button](../../img/image-2022-9-30_10-45-21.webp)
 
 You will be able to browse the widgets in the window that pops up:
 
-![](../../img/image-2022-9-30_10-47-43.webp)
+![ThingsBoard widget bundle window with a timeseries table and the Add to dashboard button](../../img/image-2022-9-30_10-47-43.webp)
 
 Click on the "**Add to dashboard**" button:
 
-![](../../img/image-2022-9-30_10-48-48.webp)
+![ThingsBoard Add widget to dashboard dialog for creating a new dashboard](../../img/image-2022-9-30_10-48-48.webp)
 
 Select a new dashboard to be created or choose an existing dashboard that you already have pre-installed/pre-made. Click on "**Add"**.
 
@@ -330,9 +330,9 @@ By applying the checkbox "**Open dashboard**" you will be redirected to the dash
 
 We have also added a second table and, as a result, our test dashboard looks like this:
 
-![](../../img/image-2022-9-30_10-50-41.webp)
+![ThingsBoard TemperatureDashboard with a timeseries table and a temp card showing the hexadecimal value 17f9](../../img/image-2022-9-30_10-50-41.webp)
 
-#### In case we post the date in hexadecimal format
+### In case we post the date in hexadecimal format
 
 Both tables will display the value in the **hexadecimal format** as "17f9" (raw value as we've sent it from the KNOT → the javascript for the table did not convert it to a decimal value yet).
 
@@ -340,19 +340,19 @@ Because of the fact that the values in our tag's payload are in signed 8.8 fixed
 
 Enter the "**Edit**" mode and click on the "**Edit widget**" button:
 
-![](../../img/image-2022-9-30_10-51-59.webp)
+![ThingsBoard temp card showing 17f9 with the Edit widget button](../../img/image-2022-9-30_10-51-59.webp)
 
 Click on the "**edit**" button to edit the parameter **temp**:
 
-![](../../img/image2022-8-24_14-23-30.webp)
+![ThingsBoard widget editor with the temp data key and its edit button highlighted](../../img/image2022-8-24_14-23-30.webp)
 
 In the popup window "**Data key configuration**" enable the checkbox "**Use data post-processing function**" and input the code shown below:
 
-![](../../img/image-2022-9-30_10-54-5.webp)
+![ThingsBoard Data key configuration with the post-processing function code for the hexadecimal temperature](../../img/image-2022-9-30_10-54-5.webp)
 
 The code:
 
-```
+```js
 function f(p){
 
 this.p = p;
@@ -388,23 +388,23 @@ Save and apply the changes.
 
 Do the same steps for the second/first table.
 
-#### In case we post the date in decimal format
+### In case we post the date in decimal format
 
 You will see the results as:
 
-![](../../img/image-2022-9-27_11-48-5.webp)
+![ThingsBoard TemperatureDashboard with a temp card showing the converted value 23628](../../img/image-2022-9-27_11-48-5.webp)
 
 Do the exact same steps from the example above, but for this scenario, **divide the result by "1000"**:
 
-![](../../img/image-2022-9-27_11-51-16.webp)
+![ThingsBoard Data key configuration with the post-processing function dividing the value by 1000](../../img/image-2022-9-27_11-51-16.webp)
 
 Save and apply the changes.
 
-#### Verification
+### Verification
 
 The end result should look like this:
 
-![](../../img/image2022-8-24_14-29-27.webp)
+![ThingsBoard TemperatureDashboard with both tables showing the decimal temperature 25 °C](../../img/image2022-8-24_14-29-27.webp)
 
 Now both tables show **decimal temperature**.
 :::info

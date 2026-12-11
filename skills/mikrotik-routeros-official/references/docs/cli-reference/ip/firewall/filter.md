@@ -27,6 +27,7 @@ Action to take if a packet is matched by the rule:
 - `tarpit` - capture and hold the connection open.
 - `fasttrack-connection` - fasttrack the connection.
 </ArgTableRow>
+
 <ArgTableRow arg="jump-target" typ="enum ()">Name of the target chain to jump to. Applicable only if `action=jump`.</ArgTableRow>
 <ArgTableRow arg="reject-with" typ="enum (icmp-network-unreachable | icmp-host-unreachable | icmp-protocol-unreachable | icmp-port-unreachable | icmp-net-prohibited | icmp-host-prohibited | tcp-reset | icmp-admin-prohibited) { icmp-network-unreachable:0, icmp-host-unreachable:1, icmp-protocol-unreachable:2, icmp-port-unreachable:3, icmp-net-prohibited:5, icmp-host-prohibited:6, tcp-reset:7, icmp-admin-prohibited:8 }">
 Specifies the [ICMP error](https://www.iana.org/assignments/icmp-parameters/icmp-parameters.xhtml) to be sent back if the packet is rejected. Applicable if `action=reject`.
@@ -40,6 +41,7 @@ Specifies the [ICMP error](https://www.iana.org/assignments/icmp-parameters/icmp
 - `tcp-reset` - sends a TCP segment with the RST flag set.
 - `icmp-admin-prohibited` - sends an ICMP address prohibited message. ICMP type 3, code 13
 </ArgTableRow>
+
 <ArgTableRow arg="hw-offload" typ="bool" syscap="crs_prestera">Enables or disables [FastTrack hardware offloading](../../../../bridging-and-switching/l3-hardware-offloading.md#offloading-fasttrack-connections). Supported only on [switches with FastTrack offloading](../../../../bridging-and-switching/l3-hardware-offloading.md) and when `action=fasttrack-connection` is set.</ArgTableRow>
 <ArgTableRow arg="tcp-flags" typ="super { !,
 , flags: multi { array-id, array-id, flag: super { !
@@ -58,6 +60,7 @@ Matches the specified TCP flags:
 - `syn` - new connection.
 - `urg` - urgent data.
 </ArgTableRow>
+
 <ArgTableRow arg="p2p" typ="super { !
 , p2p: enum (fasttrack | gnutella | direct-connect | edonkey | bit-torrent | blubster | soulseek | winmx | warez | all-p2p) { fasttrack:0x01, gnutella:0x02, direct-connect:0x03, edonkey:0x04, bit-torrent:0x05, blubster:0x06, soulseek:0x07, winmx:0x08, warez:0x09, all-p2p:0xFF }
  }">Matches some unencrypted P2P protocols. Deprecated since mostly everything is encrypted and requires deep packet inspection to identify. IPv4 only.</ArgTableRow>
@@ -72,6 +75,7 @@ Interprets the connection tracking analytics data for a particular packet:
 - `related` - a packet that is related to, but not part of an existing connection, such as ICMP errors or a packet that begins an FTP data connection.
 - `untracked` - a packet that was set to bypass connection tracking in firewall RAW tables.
 </ArgTableRow>
+
 <ArgTableRow arg="connection-nat-state" typ="super { !
 , state: ubit (srcnat, dstnat, ein-snat, ein-dnat)
  }">
@@ -108,14 +112,17 @@ Matches connections that are source-natted, destination-natted, or both. The `co
 , [high-port-weight] ,num
  }">
 Attempts to detect TCP and UDP scans. Parameters are in the following format: `WeightThreshold, DelayThreshold, LowPortWeight, HighPortWeight`.
+
 - `WeightThreshold` - total weight of the latest TCP/UDP packets with different destination ports coming from the same host to be treated as port scan sequence.
 - `DelayThreshold` - delay for the packets with different destination ports coming from the same host to be treated as possible port scan subsequence.
 - `LowPortWeight` - the weight of the packets with privileged destination port (&lt;1024).
 - `HighPortWeight` - the weight of the packets with a non-privileged destination port. IPv4 only.
 </ArgTableRow>
+
 <ArgTableRow arg="ipv4-options" typ="super { options: enum (strict-source-routing | loose-source-routing | no-source-routing | record-route | no-record-route | timestamp | no-timestamp | router-alert | no-router-alert | any | none) { strict-source-routing:0x1, loose-source-routing:0x2, no-source-routing:0x4, record-route:0x8, no-record-route:0x10, timestamp:0x20, no-timestamp:0x40, router-alert:0x80, no-router-alert:0x100, any:0x200, none:0x400 }
  }">
 Matches IPv4 header options.
+
 - `any` - matches packets with at least one of the IPv4 options.
 - `loose-source-routing` - matches packets with a loose source routing option.
 - `no-record-route` - matches packets with no record route option.
@@ -127,24 +134,29 @@ Matches IPv4 header options.
 - `strict-source-routing` - matches packets with a strict source routing option.
 - `timestamp` - matches packets with a timestamp. IPv4 only.
 </ArgTableRow>
+
 <ArgTableRow arg="src-address-type" typ="super { !
 , type: ubit (unicast, local, broadcast, multicast, blackhole)
  }">
 Matches the source address type:
+
 - `unicast` - an IP address used for point-to-point transmission.
 - `local` - the address is assigned to one of the router's interfaces.
 - `broadcast` - a packet is sent to all devices in the subnet.
 - `multicast` - a packet is forwarded to a defined group of devices.
 </ArgTableRow>
+
 <ArgTableRow arg="dst-address-type" typ="super { !
 , type: ubit (unicast, local, broadcast, multicast, blackhole)
  }">
 Matches the destination address type:
+
 - `unicast` - an IP address used for point-to-point transmission.
 - `local` - the destination address is assigned to one of the router's interfaces.
 - `broadcast` - a packet is sent to all devices in a subnet.
 - `multicast` - a packet is forwarded to a defined group of devices.
 </ArgTableRow>
+
 <ArgTableRow arg="src-address-list" typ="super { !
 , address-list: enum
  }">Matches the source address of a packet against a user-defined address list. Supports only one list.</ArgTableRow>
@@ -156,20 +168,24 @@ Matches the destination address type:
  }
  }">
 Matches packets received from HotSpot clients against various HotSpot matchers.
+
 - `auth` - matches authenticated HotSpot client packets.
 - `from-client` - matches packets coming from the HotSpot client.
 - `http` - matches HTTP requests sent to the HotSpot server.
 - `local-dst` - matches packets destined to the HotSpot server.
 - `to-client` - matches packets sent to the HotSpot client. IPv4 only.
 </ArgTableRow>
+
 <ArgTableRow arg="address-list" typ="enum ()">Name of the address list to be used. Applicable if the action is `add-dst-to-address-list` or `add-src-to-address-list`.</ArgTableRow>
 <ArgTableRow arg="address-list-timeout" typ="alt { address-list-timeout: enum (none-dynamic | none-static) { none-dynamic:0, none-static:0xffffffff }
 , address-list-timeout: time [ .. 21474836]
  }">
 How long the address stays in `address-list` after the `add-src-to-address-list` or `add-dst-to-address-list` action adds it. With a time, the rule adds a dynamic entry (`D`) that the router removes when the time ends; each new match of the rule resets the time to its full value. The maximum is `35w3d13h13m56s`. An address that is already a static entry in the list stays static.
+
 - `none-dynamic` (`0s`) - Add a dynamic entry without a timeout. It is not saved in the configuration and a reboot clears it.
 - `none-static` - Add a static entry. It is saved in the configuration and in exports, and stays after a reboot until you remove it.
 </ArgTableRow>
+
 <ArgTableRow arg="ttl" typ="super { mode: enum (equal | not-equal | less-than | greater-than) { equal:0, not-equal:1, less-than:2, greater-than:3 }
 , [value] :num [0 .. 255]
  }">Matches the packet TTL value. IPv4 only.</ArgTableRow>
@@ -258,11 +274,13 @@ How long the address stays in `address-list` after the `add-src-to-address-list`
 , [mode] [ :enum (packet | bit) { packet:0, bit:1 }]
  }">
 Matches packets up to a limited rate (packet rate or bit rate). A rule with this matcher will match until this limit is reached. Parameters are written in the following format: `rate[/time],burst:mode`.
+
 - `rate` - packet or bit count per time interval to match.
 - `time` - specifies the time interval in which the packet or bit rate cannot be exceeded (optional, 1s will be used if not specified).
 - `burst` - initial number of packets or bits to match: this number gets recharged every 10ms so burst should be at least 1/100 of a rate per second.
 - `mode` - packet or bit mode.
 </ArgTableRow>
+
 <ArgTableRow arg="dst-limit" typ="super { count: num
 , [time] [ /time]
 , [burst] ,num
@@ -270,12 +288,14 @@ Matches packets up to a limited rate (packet rate or bit rate). A rule with this
 , [expire] [ /time]
  }">
 Matches packets until a given rate is exceeded. Rate is defined as packets per time interval. As opposed to the `limit` matcher, every flow has its own limit. Flow is defined by a mode parameter. Parameters are written in the following format: `rate[/time],burst,mode[/expire]`.
+
 - `rate` - packet count per time interval per-flow to match.
 - `time` - specifies the time interval in which the packet count rate per flow cannot be exceeded (optional, 1s will be used if not specified).
 - `burst` - initial number of packets per flow to match: this number gets recharged by one every time/rate, up to this number.
 - `mode` - specifies what unique fields define flow (src-address, dst-address, src-and-dst-address, dst-address-and-port, addresses-and-dst-port).
 - `expire` - specifies interval after which flow with no packets will be allowed to be deleted (optional).
 </ArgTableRow>
+
 <ArgTableRow arg="time" typ="super { !
 , start: time [0 .. 86400]
 , [end] -time [0 .. 86400]
@@ -306,9 +326,11 @@ Matches packets until a given rate is exceeded. Rate is defined as packets per t
 , [policy] ,enum (none | ipsec) { none:0, ipsec:1 }
  }">
 Matches the policy used by IPsec. Value is written in the following format: `direction, policy`.
+
 - `in` - valid in the PREROUTING, INPUT, and FORWARD chains.
 - `out` - valid in the POSTROUTING, OUTPUT, and FORWARD chains.
 - `ipsec` - matches if the packet is subject to IPsec processing.
 - `none` - matches packets that are not subject to IPsec processing.
 </ArgTableRow>
+
 </ArgTable>

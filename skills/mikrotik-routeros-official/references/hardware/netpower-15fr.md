@@ -1,10 +1,10 @@
 # netPower 15FR
 
-> The NetPower is a weatherproof switch with the capability of using backup PoE from connected devices. See the netPower 15FR product page for full specifications and brochures.
+> User manual for the MikroTik netPower 15FR (CRS318-1Fi-15Fr-2S-OUT): first-time setup, powering, ports, mounting, configuration, buttons, accessories, safety warnings and regulatory compliance. The NetPower is a...
 
-![](./img/api_crs318-1fi-15fr-2s-out.jpg)
+![netPower 15FR](./img/api_crs318-1fi-15fr-2s-out.jpg)
 
-### netPower 15FR (CRS318-1Fi-15Fr-2S-OUT)
+## netPower 15FR (CRS318-1Fi-15Fr-2S-OUT)
 
 The NetPower is a weatherproof switch with the capability of using backup PoE from connected devices. See the [netPower 15FR product page](https://mikrotik.com/product/crs318_1fi_15fr_2s_out) for full specifications and brochures.
 
@@ -34,7 +34,7 @@ It is the customer's responsibility to follow local country regulations, includi
 
 ## Extension slots and ports
 
-![](./img/worddav7ba272fffccfbe8011e532422f238c1b.webp)
+![Front panel of the netPower 15FR with numbered callouts at the power, Ethernet and SFP+ ports](./img/worddav7ba272fffccfbe8011e532422f238c1b.webp)
 
 - DC power connector 18 – 57 V.
 - LED indicating a power state of the device.
@@ -68,7 +68,7 @@ The device accepts power in the following ways:
 - Direct-input power jack (5.5 mm outside and 2 mm inside, female, pin positive plug) accepts 18-57 V DC⎓.
 Use included DC plug to connect with your power source:
 
-![](./img/image2020-9-23_9-18-2.webp)
+![netPower 15FR DC plug with numbered callouts at the screw terminals and the plug barrel](./img/image2020-9-23_9-18-2.webp)
 
 - DC plug 2.1x5.5x12 mm to Screw Terminal 2pin.
 - Connect your power source cables to the two pins and secure them in place by tightening screws.
@@ -89,14 +89,14 @@ The device supports passive PoE from one Ethernet marked in amber color. You can
 
 - The bottom lid is secured in place with the captive screw, it can be unscrewed by hand, but do not remove the screw completely.
 - Pull the cover towards.
-![](./img/worddav1c8909b4890f8dfd660f3a544b85a7eb.webp)
+![netPower 15FR bottom lid with numbered arrows at the locking screw and the lid direction](./img/worddav1c8909b4890f8dfd660f3a544b85a7eb.webp)
 - Lift to access Ethernet ports.
 
 ## Mounting
 
 The device can be mounted in several ways: pole, wall, or ceiling. The package also includes a drill hole template with detailed mounting instructions, to help you with the drill hole marking. The device has eight mounting points for versatility use zip ties or steel clamps for mounting on the pole.
 
-![](../img/worddav781d05276d2263b81e8698dae35b0e23.webp)
+![netFiber 9 back with arrows at the mounting points and an UP marking](../img/worddav781d05276d2263b81e8698dae35b0e23.webp)
 
 When mounting outdoors, please ensure that any cable openings are directed downwards. We recommend using the POE injector and proper grounding with Cat6 shielded cable. **Mounting points:**
 
@@ -110,7 +110,7 @@ Mounting and configuration of this device should be performed by a qualified per
 
 **Mounting on the mast or pole:**
 
-![](../img/worddavd92f2926c9db0a96115f5eeeebb17d8a.webp)
+![Device mounted on a pole with a steel clamp, UP arrow marked a and an enlarged strap detail marked b](../img/worddavd92f2926c9db0a96115f5eeeebb17d8a.webp)
 
 - Insert provided steel clamps into mounting spots.
 - Attach the unit to the mast.
@@ -122,7 +122,7 @@ Mounting and configuration of this device should be performed by a qualified per
 
 - Use included a template to mark spots for drilling holes. Align accordingly, it will depend on how the device will be mounted finally.
 - Insert dowels if needed, depends on wall structure and material.
-![](../img/worddav3763ee5bb6a9fea332248fa396547e3a.webp)
+![netFiber 9 wall mounting with numbered callouts for drill holes, dowels, screws and the open cover](../img/worddav3763ee5bb6a9fea332248fa396547e3a.webp)
 - Insert screws and screw them by leaving approximately 1 cm out.
 - Attach the unit to the position.
 - Use screw holes under the bottom cover and tighten to secure in place. Extend your Ethernet cables through the openings and connect to Ethernet ports.
@@ -143,7 +143,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 The package includes the following accessories that come with the device:
 
-![](./img/image2020-2-21_14-11-28.webp)
+![netPower 15FR accessories: Hose clamp 1, Hose clamp 2, K-66 fastening set and DC to Terminal block adapter](./img/image2020-2-21_14-11-28.webp)
 
 ## Operating system support
 
@@ -155,7 +155,7 @@ To avoid pollution of the environment, please separate the device from household
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications. Operation of this equipment in a residential area is likely to cause harmful interference in which case the user will be required to correct the interference at his own expense
 
@@ -179,7 +179,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -191,7 +191,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

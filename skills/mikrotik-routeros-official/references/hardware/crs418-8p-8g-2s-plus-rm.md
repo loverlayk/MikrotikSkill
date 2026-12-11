@@ -1,8 +1,8 @@
 # CRS418-8P-8G-2S+RM
 
-> You wanted a switch that could do more. So we built one that does everything! 16x (+1) Gigabit Ethernet ports (8x with PoE-out), dual 10G uplinks, and a powerful quad-core 2.2 GHz ARM CPU. Powerful enough to replace...
+> User manual for the MikroTik CRS418-8P-8G-2S+RM: first-time setup, powering, ports, mounting, LEDs, configuration, accessories and safety warnings. You wanted a switch that could do more.
 
-![](./img/api_crs418-8p-8g-2s_rm.jpg)
+![CRS418-8P-8G-2S+RM](./img/api_crs418-8p-8g-2s_rm.jpg)
 
 You wanted a switch that could do more. So we built one that does everything! 16x (+1) Gigabit Ethernet ports (8x with PoE-out), dual 10G uplinks, and a powerful quad-core 2.2 GHz ARM CPU. Powerful enough to replace most small/medium office routers, ~3x faster than a CRS320 or a CRS328… and for a better price! See the [CRS418-8P-8G-2S+RM product page](https://mikrotik.com/product/crs418_8p_8g_2s_rm) for full specifications and brochures.
 
@@ -38,7 +38,7 @@ This is a Class A product. In a domestic environment, this product might cause r
 The device is designed for indoor use and can be either mounted in a rack enclosure using the provided rackmount brackets or simply placed on a desktop. Please attach rubber pegs on the bottom of the router if the desired placement is on the flat surface or use a Phillips screwdriver to attach rackmount ears on both sides of the device if designated use is for rackmount enclosure:
 
 - Attach rackmount ears and the rear support ears to both sides of the device and tighten four screws to secure them in place, as shown in the picture.
-![](../img/worddavea344d21c67b194482b683cafba1a738.webp)
+![Rackmount ear attached to the front of the device with two screws](../img/worddavea344d21c67b194482b683cafba1a738.webp)
 - Place the device in the rackmount enclosure and align with the holes so that the device fits conveniently.
 - Tighten screws to secure it in place.
 The device has no protection from water contamination, please ensure the placement of the device in a dry and ventilated environment.
@@ -99,7 +99,7 @@ Please visit help pages for MikroTik SFP module compatibility and configuration 
 
 Package includes the following accessories that come with the device:
 
-![](./img/image-2026-2-23_15-13-23.webp)
+![CRS418-8P-8G-2S+RM accessories: two IEC cords, K-54 kit and rack ears](./img/image-2026-2-23_15-13-23.webp)
 
 ## Operating system support
 

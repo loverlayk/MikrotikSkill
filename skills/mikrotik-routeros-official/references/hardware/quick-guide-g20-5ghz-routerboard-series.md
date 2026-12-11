@@ -1,6 +1,6 @@
 # Quick Guide G20 - 5GHz RouterBOARD series
 
-> Models: RB911G-5HPnD, RB912UAG-5HPnD, RB922UAGS-5HPacD, RB911G-5HPacD, RB911-5HnD (911 Lite5 dual), RB911-5HacD (911 Lite5 ac), RB911-5Hn (911 Lite5)
+> Quick guide G20 with first steps, safety and regulatory information for the MikroTik 5GHz RouterBOARD series.
 
 **Models:** RB911G-5HPnD, RB912UAG-5HPnD, RB922UAGS-5HPacD, RB911G-5HPacD, RB911-5HnD (911 Lite5 dual), RB911-5HacD (911 Lite5 ac), RB911-5Hn (911 Lite5)
 
@@ -21,7 +21,7 @@ It is the end users' responsibility to follow local country regulations, includi
 *Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
 *If you need help with configuration, please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/en.badge.png)
+![QR code for the latest online version of the manual](./img/qr/en.badge.png)
 
 Depending on the antenna used, you need to set its gain and set "*Installation*" to " *Indoor*" or "Outdoor", depending on the type of use. This is to ensure that the EIRP complies with the limit set by the local authorities. This is done in the Quickset menu.
 
@@ -77,7 +77,7 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [https://mt.lv/help-bg](https://mt.lv/help-bg)*
 Ако имате нужда от помощ при конфигуриране, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/bg.badge.png)
+![QR code for the latest online version of the manual](./img/qr/bg.badge.png)
 
 В зависимост от използваната антена, трябва да настроите нейното усилване и „*Installation*“ на „*Indoor*“ или „*Outdoor*“, в зависимост от типа на използване. Това е, за да се гарантира, че EIRP отговаря на ограничението, определено от местните власти. Това се прави в менюто Quickset.
 
@@ -118,6 +118,7 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039
 **Излагане на радиочестотно излъчване:** Това оборудване MikroTik отговаря на ограниченията за радиация на радиационната радиация FCC, IC и Европейския съюз, определени за неконтролирана среда. Това устройство MikroTik трябва да бъде инсталирано и експлоатирано на не по-малко от 330 сантиметра от вашето тяло, професионален потребител или широката общественост.
 
 Производител: Mikrotikls SIA, Unijas 2, Рига, Латвия, LV1039.
+
 ## CS - Česko. Rychlý průvodce
 
 :::warning
@@ -132,7 +133,7 @@ Je na koncových uživatelích, aby dodržovali místní předpisy, včetně pro
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)*
 *Pokud potřebujete pomoc s konfigurací, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/cs.badge.png)
+![QR code for the latest online version of the manual](./img/qr/cs.badge.png)
 
 V závislosti na použité anténě musíte nastavit její zisk a „*Installation*“ na „*Indoor*“ nebo „*Outdoor*“, v závislosti na typu použití. To má zajistit, že EIRP splňuje limit stanovený místními úřady. To se provádí v nabídce Quickset.
 
@@ -188,7 +189,7 @@ Det er slutbrugerens ansvar at følge lokale landets regler, herunder drift inde
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)*
 *Hvis du har brug for hjælp til konfiguration, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/da.badge.png)
+![QR code for the latest online version of the manual](./img/qr/da.badge.png)
 
 Afhængigt af den anvendte antenne skal du indstille dens forstærkning og '*Installation*' til '*Indoor*' eller '*Outdoor*', afhængigt af brugstypen. Dette er for at sikre, at EIRP overholder grænsen fastsat af de lokale myndigheder. Dette gøres i Quickset-menuen.
 
@@ -244,7 +245,7 @@ Es liegt in der Verantwortung des Endbenutzers, die örtlichen Vorschriften einz
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de)*
 *Wenn Sie Hilfe bei der Konfiguration benötigen, wenden Sie sich an einen Berater unter [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/de.badge.png)
+![QR code for the latest online version of the manual](./img/qr/de.badge.png)
 
 Je nach verwendeter Antenne müssen Sie deren Gewinn und die '*Installation*' je nach Nutzungsart auf '*Indoors*' oder '*Outdoors*' einstellen. Dadurch soll sichergestellt werden, dass die EIRP den von den lokalen Behörden festgelegten Grenzwert einhält. Dies geschieht im Quickset-Menü.
 
@@ -300,7 +301,7 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)*
 *Εάν χρειάζεστε βοήθεια σχετικά με τη διαμόρφωση, αναζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/el.badge.png)
+![QR code for the latest online version of the manual](./img/qr/el.badge.png)
 
 Ανάλογα με την κεραία που χρησιμοποιείται, πρέπει να ρυθμίσετε την απολαβή της και την '*Installation*' σε '*Indoor*' ή '*Outdoor*', ανάλογα με τον τύπο χρήσης. Αυτό γίνεται για να διασφαλιστεί ότι το EIRP πληροί το όριο που έχουν θέσει οι τοπικές αρχές. Αυτό γίνεται στο μενού Quickset.
 
@@ -356,7 +357,7 @@ Es responsabilidad del usuario final seguir las regulaciones locales del país, 
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)*
 *Si necesita ayuda con la configuración, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/es.badge.png)
+![QR code for the latest online version of the manual](./img/qr/es.badge.png)
 
 Dependiendo de la antena utilizada, debe configurar su ganancia y la '*Installation*' en '*Indoor*' o '*Outdoor*', según el tipo de uso. Esto es para garantizar que EIRP cumpla con el límite establecido por las autoridades locales. Esto se hace en el menú Quickset.
 
@@ -428,7 +429,7 @@ Lõppkasutajate kohustus on järgida kohaliku riigi seadusi, sealhulgas seadusli
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)*
 *Kui vajate konfigureerimisel abi, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/et.badge.png)
+![QR code for the latest online version of the manual](./img/qr/et.badge.png)
 
 Olenevalt kasutatavast antennist peate määrama selle võimenduse ja '*Installation*' väärtuseks '*Indoors*' või '*Outdoors*', olenevalt kasutustüübist. Selle eesmärk on tagada, et EIRP järgiks kohalike võimude kehtestatud piirmäära. Seda tehakse menüüs Quickset.
 
@@ -484,7 +485,7 @@ Loppukäyttäjien vastuulla on noudattaa paikallisia maakohtaisia ​​määrä
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)*
 *Jos tarvitset ohjeita konfiguroinnissa, kysy neuvoa- antajalta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/fi.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fi.badge.png)
 
 Käytetystä antennista riippuen sen vahvistukseksi ja '*Installation*' on asetettava '*Indoors*' tai 'O *utdoors*' käyttötyypistä riippuen. Tällä varmistetaan, että EIRP täyttää paikallisten viranomaisten asettaman rajan. Tämä tehdään Quickset-valikossa.
 
@@ -540,7 +541,7 @@ Il est de la responsabilité des utilisateurs finaux de suivre les réglementati
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)*
 *Si vous avez besoin d'aide pour la configuration, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/fr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fr.badge.png)
 
 Selon l'antenne utilisée, vous devez régler son gain et l''*Installation*' sur '*Indoor*' ou '*Outdoor*', selon le type d'utilisation. Il s'agit de s'assurer que l'EIRP respecte la limite fixée par les autorités locales. Cela se fait dans le menu Quickset.
 
@@ -596,7 +597,7 @@ Krajnji su korisnici dužni slijediti lokalne propise, uključujući rad unutar 
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)*
 *Ako vam je potrebna pomoć u vezi s konfiguracijom, potražite konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/hr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hr.badge.png)
 
 Ovisno o korištenoj anteni, morate postaviti njezino pojačanje i '*Installation*' na '*Indoors*' ili '*Outdoors*', ovisno o vrsti upotrebe. Time se osigurava da EIRP zadovoljava ograničenje koje su postavile lokalne vlasti. To se radi u izborniku Quickset.
 
@@ -652,7 +653,7 @@ A végfelhasználók felelőssége a helyi országos előírások betartása, id
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)*
 *Ha segítségre van szüksége a konfigurálás során, kérjen tanácsadót a [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/hu.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hu.badge.png)
 
 A használt antennától függően az erősítést és az '*Installation*'-t '*Indoor*' vagy '*Outdoor*' értékre kell állítani, a használat típusától függően. Ezzel biztosítható, hogy az EIRP megfeleljen a helyi hatóságok által meghatározott határértéknek. Ez a Gyorsbeállítás menüben történik.
 
@@ -709,7 +710,7 @@ Pengguna akhir bertanggung jawab untuk mengikuti peraturan negara setempat, term
 *Panduan konfigurasi untuk software dalam bahasa Anda dan informasi tambahan dapat ditemukan di [https://mt.lv/help-id](https://mt.lv/help-id)*
 *Jika Anda memerlukan bantuan dalam konfigurasi, silakan mencari konsultan [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/id.badge.png)
+![QR code for the latest online version of the manual](./img/qr/id.badge.png)
 
 Tergantung pada antena yang digunakan, Anda perlu mengatur penguatannya dan mengatur "Instalasi" ke "Indoor" atau "Outdoor", tergantung pada jenis penggunaan. Hal ini untuk memastikan bahwa EIRP mematuhi batas yang ditetapkan oleh otoritas setempat. Ini dilakukan di menu Quickset.
 
@@ -766,7 +767,7 @@ Questo dispositivo deve essere aggiornato a RouterOS v7.10.2 o all'ultima versio
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)*
 *Se hai bisogno di aiuto con la configurazione, cerca un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/it.badge.png)
+![QR code for the latest online version of the manual](./img/qr/it.badge.png)
 
 A seconda dell'antenna utilizzata, è necessario impostare il suo guadagno e *'Installation'* su '*Indoor*' o '*Outdoor*', a seconda del tipo di utilizzo. Questo per garantire che l'EIRP soddisfi il limite fissato dalle autorità locali. Questo viene fatto nel menu Quickset.
 
@@ -823,7 +824,7 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is)*
 *Ef þú þarft hjálp við stillingar, vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/is.badge.png)
+![QR code for the latest online version of the manual](./img/qr/is.badge.png)
 
 Það fer eftir loftnetinu sem notað er, þú verður að stilla styrk þess og '*Installation*' á '*Indoor*' eða '*Outdoor*', allt eftir notkunartegundinni. Þetta er til að tryggja að EIRP standist þau mörk sem sveitarfélögin setja. Þetta er gert í Quickset valmyndinni.
 
@@ -879,7 +880,7 @@ Det är slutanvändarnas ansvar att följa lokala landsregler, inklusive drift i
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)*
 *Om du behöver hjälp med konfiguration, vänligen kontakta en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/no.badge.png)
+![QR code for the latest online version of the manual](./img/qr/no.badge.png)
 
 Avhengig av antennen som brukes, må du stille inn forsterkningen og '*Installation*' til '*Indoor*' eller '*Outdoor*', avhengig av brukstypen. Dette for å sikre at EIRP holder grensen fastsatt av lokale myndigheter. Dette gjøres i Quickset-menyen.
 
@@ -935,7 +936,7 @@ Galutiniai vartotojai privalo laikytis vietos įstatymų, įskaitant veikimą te
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)*
 *Jei jums reikia pagalbos dėl konfigūravimo, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/lt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lt.badge.png)
 
 Priklausomai nuo naudojamos antenos, turite nustatyti jos stiprinimą ir nustatymą „*Installation*“ į „*Indoors*“ arba „*outdoors*“, priklausomai nuo naudojimo tipo. Taip siekiama užtikrinti, kad EIRP atitiktų vietos valdžios institucijų nustatytą ribą. Tai atliekama „Quickset“ meniu.
 
@@ -991,7 +992,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 *Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv).*
 *Ja jums nepieciešama palīdzība ar ierīces konfigurēšanu, lūdzu, konsultējieties ar konsultantiem, kontaktinformācija atrodama vietnē [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/lv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lv.badge.png)
 
 Atkarībā no izmantotās antenas ir jāiestata tās pastiprinājums un '*Installation*' uz '*Indoor*' vai '*Outdoor*' atkarībā no lietošanas veida. Tas ir paredzēts, lai nodrošinātu, ka EIRP atbilst vietējo iestāžu noteiktajam ierobežojumam. Tas tiek darīts Quickset izvēlnē.
 
@@ -1047,7 +1048,7 @@ Hija r-responsabbiltà tal-utenti finali li jsegwu r-regolamenti lokali tal-pajj
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)*
 *Jekk għandek bżonn għajnuna fil-konfigurazzjoni, jekk jogħġbok tfittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/mt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/mt.badge.png)
 
 Skont l-antenna użata, trid issettja l-gwadann tagħha u l-'*Installation*' għal '*Indoor*' jew '*Outdoor*', skond it-tip ta' użu. Dan biex jiġi żgurat li l-EIRP jilħaq il-limitu stabbilit mill-awtoritajiet lokali. Dan isir fil-menu Quickset.
 
@@ -1103,7 +1104,7 @@ Het is de verantwoordelijkheid van de eindgebruiker om de lokale landelijke voor
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl)*
 *Als je hulp nodig hebt bij het configureren, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/nl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/nl.badge.png)
 
 Afhankelijk van de gebruikte antenne, moet u de versterking en de '*Installation*' instellen op '*Indoor*' of '*Outdoor*', afhankelijk van het gebruikstype. Dit om ervoor te zorgen dat EIRP voldoet aan de door de lokale autoriteiten gestelde grens. Dit doe je in het Quickset-menu.
 
@@ -1159,7 +1160,7 @@ Użytkownicy końcowi są zobowiązani do przestrzegania lokalnych przepisów kr
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)*
 *Jeśli potrzebujesz pomocy w konfiguracji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/pl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pl.badge.png)
 
 W zależności od używanej anteny należy ustawić jej wzmocnienie i „*Installation*” na „*Indoor*” lub „*Outdoor*”, w zależności od typu użytkowania. Ma to na celu zapewnienie, że EIRP spełnia limit ustalony przez władze lokalne. Odbywa się to w menu Quickset.
 
@@ -1215,7 +1216,7 @@ Este dispositivo precisa ser atualizado para o RouterOS v7.10.2 ou a versão est
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)*
 *Se precisar de ajuda com a configuração, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/pt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pt.badge.png)
 
 Dependendo da antena utilizada, deve-se configurar seu ganho e a '*Installation*' para '*Indoor*' ou '*Outdoor*', dependendo do tipo de uso. Isso é para garantir que o EIRP atenda ao limite estabelecido pelas autoridades locais. Isso é feito no menu Quickset.
 
@@ -1271,7 +1272,7 @@ Este responsabilitatea utilizatorilor finali să urmeze reglementările locale a
 *Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro)*
 *Dacă aveți nevoie de ajutor pentru configurare, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/ro.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ro.badge.png)
 
 În funcție de antena utilizată, trebuie să setați câștigul acesteia și „*Installation*” la „*Indoor*” sau „*Outdoor*”, în funcție de tipul de utilizare. Acest lucru este pentru a ne asigura că EIRP îndeplinește limita stabilită de autoritățile locale. Acest lucru se face în meniul Quickset.
 
@@ -1327,7 +1328,7 @@ Je na konečných užívateľoch, aby dodržiavali miestne predpisy, vrátane pr
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk)*
 *Ak potrebujete pomoc s konfiguráciou, vyhľadajte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/sk.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sk.badge.png)
 
 V závislosti od použitej antény musíte nastaviť jej zisk a „*Installation*“ na „*Indoor*“ alebo „*Outdoor*“ v závislosti od typu použitia. To má zabezpečiť, aby EIRP spĺňal limit stanovený miestnymi orgánmi. Toto sa vykonáva v ponuke Quickset.
 
@@ -1383,7 +1384,7 @@ Končni uporabniki so dolžni upoštevati lokalne predpise, vključno z delovanj
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)*
 *Če potrebujete pomoč pri konfiguraciji, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/sl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sl.badge.png)
 
 Odvisno od uporabljene antene, morate nastaviti njeno ojačanje in '*Installation*' na '*Indoor*' ali '*Outdoor*', odvisno od vrste uporabe. S tem zagotovimo, da EIRP ustreza omejitvi, ki so jo določile lokalne oblasti. To naredite v meniju Quickset.
 
@@ -1439,7 +1440,7 @@ Det är slutanvändarnas ansvar att följa lokala landsregler, inklusive drift i
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)*
 *Om du behöver hjälp med konfiguration, vänligen kontakta en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/sv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sv.badge.png)
 
 Beroende på vilken antenn som används måste du ställa in dess förstärkning och '*Installation*' till '*Indoor*' eller '*Outdoor*', beroende på användningstyp. Detta för att säkerställa att EIRP uppfyller den gräns som de lokala myndigheterna har satt. Detta görs i snabbinställningsmenyn.
 
@@ -1495,7 +1496,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)*
 *如果您需要配置方面的帮助，请寻求顾问 [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/prc.badge.png)
+![QR code for the latest online version of the manual](./img/qr/prc.badge.png)
 
 根據使用的天線，您必須將其增益和“*Installation*”設置為“*Indoor*”或“*Outdoor*”，具體取決於使用類型。這是為了確保 EIRP 滿足地方當局設定的限制。這是在快速設置菜單中完成的。
 
@@ -1551,7 +1552,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)*
 *Если вам нужна помощь с настройкой, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/ru.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ru.badge.png)
 
 В зависимости от используемой антенны вы должны установить ее усиление и «*Installation*» на «*Indoor*» или «*Outdoor*», в зависимости от типа использования. Это делается для того, чтобы EIRP соответствовал пределу, установленному местными властями. Делается это в меню Quickset.
 
@@ -1645,7 +1646,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу.
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](./img/eac-mark.badge.png)
+![EAC conformity mark](./img/eac-mark.badge.png)
 
 ## UA - Українська. Короткий посібник
 
@@ -1661,7 +1662,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Посібник з налаштування програмного забезпечення вашою мовою з додатковою інформацією можна знайти за посиланням [https://mt.lv/help-ua](https://mt.lv/help-ua)*
 *Якщо вам потрібна допомога з налаштуванням, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/ua.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ua.badge.png)
 
 Залежно від використовуваної антени, ви повинні встановити її коефіцієнт підсилення та параметр «*Installation*» на «*Indoor*» або «*Outdoor*», залежно від типу використання. Це необхідно для того, щоб EIRP відповідав ліміту, встановленим місцевою владою. Це робиться в меню Quickset.
 
@@ -1697,7 +1698,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 - Розетка має бути встановлена ​​поблизу обладнання та бути легко доступною.
 - У разі несправності пристрою відключіть його від живлення. Найшвидший спосіб зробити це — від’єднати адаптер живлення від розетки.
 - Це продукт класу А. У домашньому середовищі цей продукт може спричиняти радіоперешкоди, і в цьому випадку користувачеві може знадобитися вжити відповідних заходів.
-![](./img/ua-conformity-mark.badge.jpg)
+![Ukrainian national conformity mark](./img/ua-conformity-mark.badge.jpg)
 - Щоб уникнути забруднення навколишнього середовища, відокремте пристрій від побутових відходів і утилізуйте його безпечним способом, наприклад, у спеціально відведених місцях. Ознайомтеся з процедурами належного транспортування обладнання до призначених пунктів збору у вашому регіоні.
 
 **Вплив радіочастотного випромінювання:** Це обладнання MikroTik відповідає нормам радіаційного опромінення FCC, IC та Європейського Союзу, встановленим для неконтрольованого середовища. Цей пристрій MikroTik слід встановлювати та експлуатувати не ближче 20 сантиметрів від вашого тіла, професіонала чи широкого загалу.
@@ -1713,7 +1714,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 ## Federal Communication Commission Interference Statement
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
-![](./img/fcc-logo-ez.badge.jpg)
+![FCC logo](./img/fcc-logo-ez.badge.jpg)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications. Operation of this equipment in a residential area is likely to cause harmful interference in which case the user will be required to correct the interference at his own expense
 
@@ -1747,7 +1748,7 @@ Les dispositifs fonctionnant dans la bande de 5 150 à 5 250 MHz sont réservés
 
 ## UKCA marking
 
-![](./img/ukca-mark.badge.png)
+![UKCA mark](./img/ukca-mark.badge.png)
 
 ## CE Declaration of Conformity
 
@@ -1801,7 +1802,7 @@ This MikroTik device meets Maximum transmit power limits per ETSI regulations. F
 
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.
 
-![](./img/picto.png)
+![Restriction pictogram with the countries it applies to: AT, BE, BG, CH, CY, CZ, DE, DK, EE, EL, ES, FI, FR, HR, HU, IE, IS, IT, LI, LT, LU, LV, MT, NL, NO, PL, PT, RO, SE, SI, SK, TR and UK (NI)](./img/picto.png)
 :::
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:

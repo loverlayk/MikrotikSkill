@@ -18,6 +18,7 @@ Current port state.
 - `inactive` - the port is disabled or not running
 - `disabled` - the port is administratively disabled
 </ArgTableRow>
+
 <ArgTableRow arg="port-id" typ="composite { priority: num
 , number: num
  }">Port identifier used by STP, shown as `priority.number`. The priority is the high byte of the port priority and the number is the port index.</ArgTableRow>

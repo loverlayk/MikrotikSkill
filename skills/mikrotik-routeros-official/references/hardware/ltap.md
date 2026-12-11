@@ -1,6 +1,6 @@
 # LtAP
 
-> The LtAP is a wireless access point with three SIM card slots for cellular data modems.
+> User manual for the MikroTik LtAP (RBLtAP-2HnD): first-time setup, powering, ports, mounting, LEDs, configuration, reset button, accessories, specifications, safety warnings and regulatory compliance. The LtAP is a...
 
 ## [LtAP](https://mikrotik.com/product/ltap) (RBLtAP-2HnD)
 
@@ -35,7 +35,7 @@ follow these quick steps to set up your device:
 
 ## Extension slots and ports
 
-![](./img/api_ltap-2hnd_r11e-lte7.jpg)
+![LtAP kit with the connector panel open, showing DC jack, USB, Ethernet, serial and SIM slots](./img/api_ltap-2hnd_r11e-lte7.jpg)
 
 - Built-in 2 GHz wireless access point module, AP/station/bridge/p2p modes are supported. Onboard PIF antennas built-in, as well as MMCX connectors for external antennas (software selectable).
 - Two miniPCIe slots and three SIM slots.
@@ -51,7 +51,7 @@ follow these quick steps to set up your device:
 - The door has cut-out places for all available ports, so you can guide through all necessary cables, but only break out the openings that you will use.
 - Several places for external antennas are provided on the case, use an appropriate size drill, to make them available. Be careful and measure the chosen antenna, so that it does not touch the internal PCB board when installed.
 
-![](../img/worddavea859ff4c106ecf91e733a39269a8237.webp)
+![LtAP LR8 LTE kit bottom lid and mounting plate with numbered screw positions](../img/worddavea859ff4c106ecf91e733a39269a8237.webp)
 
 The device can be used both indoors and outdoors. The IP rating scale of IP54.
 If you intend to mount outdoors, ensure that any cable openings are directed downwards. The Mounting direction is indicated on the device with an arrow pointing up. Use POE injector and proper grounding. Recommended using Cat6 shielded cable.
@@ -94,7 +94,7 @@ The power consumption under maximum load can reach 12 W without attachments. Att
 - Solid Green – state of GPS module.
 - Solid Green– the set of five green LED, shows the signal strength of the cellular network.
 
-![](../img/worddav4493bb2b243dca45caaf926c70f8b5b6.webp)
+![LtAP LR8 LTE kit front LEDs: numbered power, user and location icons and signal strength LEDs 4](../img/worddav4493bb2b243dca45caaf926c70f8b5b6.webp)
 
 ## miniPCIe slot
 
@@ -122,7 +122,7 @@ Installing a miniPCIe module should be done by a qualified person, follow safety
 - Attach a thinner thermal pad to the top of the card;
 - When using external antennas, connectors can be attached on the case sides, to make openings use a 6.5 mm drill bit, see section part 4;
 - see the picture below for reference on how to place rubber seals for best water protection;
-![](../img/worddavec21901c2798bd037d088efaaed068d8.webp)
+![Antenna connector with red rubber seal and white washer fitted through the case wall](../img/worddavec21901c2798bd037d088efaaed068d8.webp)
 - Reassembly in backorder. Tightening torque for PCB screws 0.3 Nm, case cover/enclosure screws 0.5 Nm.
 After you have reinserted the device into the case and secured it with the screws that were removed earlier, slide in the SIM cards from your mobile operator into the SIM slots, with the chips facing as shown on the port label. The slot accepts miniSIM (2FF). SIM slots 2 and 3 apply to the bottom miniPCIe slot and can be switched in RouterOS "/system routerboard sim" menu.
 
@@ -154,7 +154,7 @@ For more information about this product, specifications, pictures, downloads, an
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan QR code and choose your preferred OS.
 - Install and open application.
@@ -183,7 +183,7 @@ To avoid pollution of the environment, separate the device from household waste 
 | --- | --- |
 | RBLtAP-2HnD | TV7LTAP2HND |
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
@@ -221,7 +221,7 @@ This equipment complies with the IC radiation exposure limits set forth for an u
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -239,7 +239,7 @@ This equipment complies with the IC radiation exposure limits set forth for an u
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

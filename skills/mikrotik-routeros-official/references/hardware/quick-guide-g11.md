@@ -1,10 +1,10 @@
 # Quick Guide G11
 
-> Models: RBQRTG-2SHPnD (QRT 2), RBwAP2nD-BE (wAP BE), RBwAP2nD (wAP), RBSXTG-2HnD (SXT 2)
+> Quick guide G11 with first steps, safety and regulatory information for the MikroTik RBQRTG-2SHPnD (QRT 2), RBwAP2nD-BE (wAP BE), RBwAP2nD (wAP) and RBSXTG-2HnD (SXT 2).
 
 **Models: RBQRTG-2SHPnD (QRT 2), RBwAP2nD-BE (wAP BE), RBwAP2nD (wAP), RBSXTG-2HnD (SXT 2)**
 
-![](./img/mt_logo_arrow.png)
+![MikroTik logo](./img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -20,7 +20,7 @@ It is the end users' responsibility to follow local country regulations, includi
 *Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
 *If you need help with configuration, please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/en.badge.png)
+![QR code for the latest online version of the manual](./img/qr/en.badge.png)
 
 This Device accepts input of a 24V DC power adapter, which is provided in the original packaging of this device. This Device can be powered using a PoE injector (Provided in the packaging).
 
@@ -54,6 +54,7 @@ This Device accepts input of a 24V DC power adapter, which is provided in the or
 Manufacturer: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvia, LV1039.
 
 **Note:** For some models, check the user and wireless passwords on the sticker.
+
 ## BG - Български. Бързо ръководство
 
 :::warning
@@ -68,7 +69,7 @@ Manufacturer: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [https://mt.lv/help-bg](https://mt.lv/help-bg)*
 *Ако имате нужда от помощ при конфигуриране, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/bg.badge.png)
+![QR code for the latest online version of the manual](./img/qr/bg.badge.png)
 
 Това устройство приема вход на 24V DC адаптер за захранване, който се предлага в оригиналната опаковка на това устройство. Това устройство може да се захранва с помощта на PoE инжектор (предоставен в опаковката).
 
@@ -102,6 +103,7 @@ Manufacturer: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvia, LV1039.
 Производител: Mikrotikls SIA, Brivibas gatve 214i Рига, Латвия, LV1039.
 
 **Забележка:** За някои модели проверете потребителската и безжичната парола на стикера.
+
 ## CS - Česko. Rychlý průvodce
 
 :::warning
@@ -116,7 +118,7 @@ Technické specifikace, brožury a další informace o produktech na adrese [htt
 Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)
 *Pokud potřebujete pomoc s konfigurací, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/cs.badge.png)
+![QR code for the latest online version of the manual](./img/qr/cs.badge.png)
 
 Toto zařízení přijímá vstup 24 V DC napájecího adaptéru, který je součástí originálního balení tohoto zařízení. Toto zařízení lze napájet pomocí injektoru PoE (je součástí balení).
 
@@ -165,7 +167,7 @@ Tekniske specifikationer, brochurer og mere info om produkter på [https://mikro
 Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)
 *Hvis du har brug for hjælp til konfiguration, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/da.badge.png)
+![QR code for the latest online version of the manual](./img/qr/da.badge.png)
 
 Denne enhed accepterer input fra 24V DC-strømadapter, der leveres i denne enheds originale emballage. Denne enhed kan drives med PoE-injektor (leveres i emballagen).
 
@@ -214,7 +216,7 @@ Technische Spezifikationen, Broschüren und weitere Informationen zu Produkten f
 Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de)
 *Wenn Sie Hilfe bei der Konfiguration benötigen, wenden Sie sich an einen Berater unter [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/de.badge.png)
+![QR code for the latest online version of the manual](./img/qr/de.badge.png)
 
 Dieses Gerät akzeptiert den Eingang eines 24-V-Gleichstromadapters, das in der Originalverpackung dieses Geräts enthalten ist. Dieses Gerät kann mit einem PoE-Injektor (im Lieferumfang enthalten) mit Strom versorgt werden.
 
@@ -263,7 +265,7 @@ Hersteller: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)
 *Εάν χρειάζεστε βοήθεια σχετικά με τη διαμόρφωση, αναζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/el.badge.png)
+![QR code for the latest online version of the manual](./img/qr/el.badge.png)
 
 Αυτή η συσκευή δέχεται είσοδο τροφοδοτικού DC 24V, ο οποίος παρέχεται στην αρχική συσκευασία αυτής της συσκευής. Αυτή η συσκευή μπορεί να τροφοδοτηθεί με χρήση μπεκ PoE (Παρέχεται στη συσκευασία).
 
@@ -312,7 +314,7 @@ Especificaciones técnicas, folletos y más información sobre productos en [htt
 Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)
 *Si necesita ayuda con la configuración, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/es.badge.png)
+![QR code for the latest online version of the manual](./img/qr/es.badge.png)
 
 Este dispositivo acepta la entrada del adaptador de alimentación de 24 V CC, que se proporciona en el embalaje original de este dispositivo. Este dispositivo se puede alimentar con un inyector PoE (incluido en el paquete).
 
@@ -377,7 +379,7 @@ Tehnilised kirjeldused, brošüürid ja lisateave toodete kohta leiate aadressil
 Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)
 *Kui vajate konfigureerimisel abi, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/et.badge.png)
+![QR code for the latest online version of the manual](./img/qr/et.badge.png)
 
 See seade aktsepteerib 24 V alalisvoolu adapteri sisendit, mis on esitatud selle seadme originaalpakendis. Selle seadme toiteks saab kasutada PoE-injektorit (komplektis pakend).
 
@@ -426,7 +428,7 @@ Tekniset tiedot, esitteet ja lisätietoja tuotteista osoitteessa [https://mikrot
 Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)
 *Jos tarvitset ohjeita konfiguroinnissa, kysy neuvoa- antajalta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/fi.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fi.badge.png)
 
 Tämä laite hyväksyy 24 V DC -virtasovittimen tulon, joka toimitetaan laitteen alkuperäispakkauksessa. Tälle laitteelle voidaan saada virtaa PoE-injektorilla (toimitetaan pakkauksessa).
 
@@ -475,7 +477,7 @@ Spécifications techniques, brochures et plus d'informations sur les produits su
 Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)
 *Si vous avez besoin d'aide pour la configuration, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/fr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fr.badge.png)
 
 Cet appareil accepte l'entrée d'un adaptateur d'alimentation 24 V CC, qui est fourni dans l'emballage d'origine de cet appareil. Cet appareil peut être alimenté à l'aide d'un injecteur PoE (fourni dans l'emballage).
 
@@ -524,7 +526,7 @@ Tehničke specifikacije, brošure i više informacija o proizvodima na [https://
 Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)
 *Ako vam je potrebna pomoć u vezi s konfiguracijom, potražite konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/hr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hr.badge.png)
 
 Ovaj uređaj prihvaća ulaz 24-strujnog mrežnog adaptera, koji je isporučen u originalnom pakiranju ovog uređaja. Ovaj uređaj se može napajati pomoću PoE injektora (isporučeno u pakiranju).
 
@@ -573,7 +575,7 @@ Műszaki leírások, brosúrák és további információk a termékekről a [ht
 Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)
 *Ha segítségre van szüksége a konfigurálás során, kérjen tanácsadót a [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/hu.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hu.badge.png)
 
 Ez az eszköz elfogadja a 24 V-os egyenáramú adapter bemeneti adatait, amely a készülék eredeti csomagolásában található. Ezt az eszközt PoE injektorral lehet táplálni (a csomagolásban található).
 
@@ -622,7 +624,7 @@ Specifiche tecniche, brochure e maggiori informazioni sui prodotti su [https://m
 Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)
 *Se hai bisogno di aiuto con la configurazione, cerca un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/it.badge.png)
+![QR code for the latest online version of the manual](./img/qr/it.badge.png)
 
 Questo dispositivo accetta l'ingresso dell'alimentatore 24 V CC, fornito nella confezione originale di questo dispositivo. Questo dispositivo può essere alimentato tramite iniettore PoE (fornito nella confezione).
 
@@ -671,7 +673,7 @@ Tæknilýsingar, bæklingar og frekari upplýsingar um vörur á [https://mikrot
 Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is)
 *Ef þú þarft hjálp við stillingar, vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/is.badge.png)
+![QR code for the latest online version of the manual](./img/qr/is.badge.png)
 
 Þetta tæki tekur við inngangi 24V DC rafmagns millistykki sem er að finna í upprunalegum umbúðum þessa tækis. Hægt er að knýja þetta tæki með PoE inndælingartæki (fylgir með í umbúðunum).
 
@@ -720,7 +722,7 @@ Tekniske spesifikasjoner, brosjyrer og mer info om produkter på [https://mikrot
 Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)
 *Hvis du trenger hjelp med konfigurering, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/no.badge.png)
+![QR code for the latest online version of the manual](./img/qr/no.badge.png)
 
 Denne enheten godtar inngangen til 24V DC-strømadapter, som følger med originalemballasjen til denne enheten. Denne enheten kan drives med PoE-injektor (følger med i emballasjen).
 
@@ -769,7 +771,7 @@ Techninės specifikacijos, brošiūros ir daugiau informacijos apie gaminius ras
 Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)
 *Jei jums reikia pagalbos dėl konfigūravimo, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/lt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lt.badge.png)
 
 Šis įrenginys priima 24 V nuolatinės srovės maitinimo adapterį, pateiktą originalioje šio prietaiso pakuotėje. Šis prietaisas gali būti maitinamas naudojant „PoE“ purkštuvą (tiekiamas pakuotėje).
 
@@ -818,7 +820,7 @@ Tehniskās specifikācijas, brošūras un vairāk informācijas par produktiem v
 Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv)
 *Ja jums nepieciešama palīdzība ar konfigurēšanu, lūdzu, konsultējieties vietnē [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/lv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lv.badge.png)
 
 Šī ierīce darbojas ar 24 V līdzstrāvas barošanas adapteri, un PoE inžektoru, kas atrodas šīs ierīces oriģinālajā iepakojumā.
 
@@ -867,7 +869,7 @@ Speċifikazzjonijiet tekniċi, fuljetti u aktar tagħrif dwar il-prodotti fuq [h
 Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)
 *Jekk għandek bżonn għajnuna fil-konfigurazzjoni, jekk jogħġbok tfittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/mt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/mt.badge.png)
 
 Dan l-Apparat jaċċetta input ta ’24V DC adapter power, li huwa pprovdut fl-imballaġġ oriġinali ta’ dan l-apparat. Dan l-Apparat jista ’jitħaddem bl-użu ta’ injettur PoE (Ipprovdut fl-imballaġġ).
 
@@ -916,7 +918,7 @@ Technische specificaties, brochures en meer informatie over producten op [https:
 Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl)
 *Als je hulp nodig hebt bij het configureren, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/nl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/nl.badge.png)
 
 Dit apparaat accepteert invoer van een 24V DC-voedingsadapter, die wordt geleverd in de originele verpakking van dit apparaat. Dit apparaat kan worden gevoed met PoE-injector (meegeleverd in de verpakking).
 
@@ -965,7 +967,7 @@ Dane techniczne, broszury i więcej informacji o produktach na stronie [https://
 Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)
 *Jeśli potrzebujesz pomocy w konfiguracji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/pl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pl.badge.png)
 
 To urządzenie akceptuje wejście zasilacza 24 V DC, który jest dostarczany w oryginalnym opakowaniu tego urządzenia. To urządzenie może być zasilane za pomocą wtryskiwacza PoE (dostarczonego w opakowaniu).
 
@@ -1014,7 +1016,7 @@ Especificações técnicas, brochuras e mais informações sobre produtos em [ht
 O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)
 *Se precisar de ajuda com a configuração, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/pt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pt.badge.png)
 
 Este dispositivo aceita a entrada do adaptador de energia de 24 Vcc, fornecido na embalagem original deste dispositivo. Este dispositivo pode ser alimentado usando um injetor PoE (fornecido na embalagem).
 
@@ -1063,7 +1065,7 @@ Specificații tehnice, broșuri și mai multe informații despre produse la [htt
 Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro)
 *Dacă aveți nevoie de ajutor pentru configurare, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/ro.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ro.badge.png)
 
 Acest dispozitiv acceptă introducerea adaptorului de curent continuu de 24V DC, care este prevăzut în ambalajul original al acestui dispozitiv. Acest dispozitiv poate fi alimentat cu ajutorul unui injector PoE (furnizat în ambalaj).
 
@@ -1112,7 +1114,7 @@ Technické špecifikácie, brožúry a ďalšie informácie o produktoch nájdet
 Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk)
 *Ak potrebujete pomoc s konfiguráciou, vyhľadajte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/sk.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sk.badge.png)
 
 Toto zariadenie prijíma vstup 24V DC napájacieho adaptéra, ktorý je súčasťou originálneho balenia tohto zariadenia. Toto zariadenie je možné napájať pomocou injektora PoE (dodáva sa v balení).
 
@@ -1161,7 +1163,7 @@ Tehnične specifikacije, brošure in več informacij o izdelkih na [https://mikr
 Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)
 *Če potrebujete pomoč pri konfiguraciji, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/sl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sl.badge.png)
 
 Ta naprava sprejme vhod 24V napajalnika, ki je na voljo v originalni embalaži te naprave. To napravo lahko napajate s pomočjo PoE injektorja (ki je priložen v embalaži).
 
@@ -1210,7 +1212,7 @@ Tekniska specifikationer, broschyrer och mer information om produkter på [https
 Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)
 *Om du behöver hjälp med konfiguration, vänligen kontakta en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/sv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sv.badge.png)
 
 Denna enhet accepterar ingång från 24V DC-nätadapter, som finns i originalförpackningen på denna enhet. Enheten kan drivas med en PoE-injektor (medföljer i förpackningen).
 
@@ -1259,7 +1261,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)
 *如果您需要配置方面的帮助，请寻求顾问 [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/prc.badge.png)
+![QR code for the latest online version of the manual](./img/qr/prc.badge.png)
 
 本设备接受本设备原始包装中提供的24V DC电源适配器的输入。可以使用PoE注入器（包装中提供）为该设备供电。
 
@@ -1308,7 +1310,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)
 *Если вам нужна помощь с настройкой, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/ru.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ru.badge.png)
 
 Данное устройство допускает ввод адаптера питания 24 В постоянного тока, который входит в оригинальную упаковку данного устройства. Это устройство может получать питание от инжектора PoE (входит в комплект поставки).
 
@@ -1397,7 +1399,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу. Информация об импортерах продукции MikroTik в Российскую Федерацию: https://mikrotik.com/buy/europe/russia
 
-![](./img/eac-mark.badge.png)
+![EAC conformity mark](./img/eac-mark.badge.png)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
@@ -1417,7 +1419,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 Посібник з налаштування програмного забезпечення на вашій мові з додатковою інформацією можна знайти за посиланням [https://mt.lv/help-ua](https://mt.lv/help-ua)
 *Якщо вам потрібна допомога з налаштуванням, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/ua.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ua.badge.png)
 
 Цей пристрій приймає вхід 24В адаптера живлення постійного струму, який надається в оригінальній упаковці цього пристрою. Цей пристрій можна живити за допомогою інжектора PoE (надається в упаковці).
 
@@ -1457,9 +1459,10 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 Для експлуатації в Україні необхідно отримати дозвіл на експлуатацію у порядку, затвердженому рішенням НКРЗІ від 01.11.2012 № 559, зареєстрованому в Міністерстві юстиції України 03.01.2013 за № 57/22589.
 
 **Примітка:** Для деяких моделей перевірте пароль користувача та пароль бездротової мережі на наклейці.
+
 ## Federal Communication Commission Interference Statement
 
-![](./img/fcc-logo-ez.badge.jpg)
+![FCC logo](./img/fcc-logo-ez.badge.jpg)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
@@ -1489,7 +1492,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](./img/ukca-mark.badge.png)
+![UKCA mark](./img/ukca-mark.badge.png)
 
 ## CE Declaration of Conformity
 

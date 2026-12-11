@@ -1,8 +1,8 @@
 # SXTsq Embedded LTE4
 
-> A cost-effective outdoor LTE device with an integrated 2×2 MIMO directional antenna, Cat4 LTE modem and RouterOS v7, designed for reliable remote connectivity. Available in EU (EC25-EU) and Global (EG25-G) versions...
+> User manual for the MikroTik SXTsq Embedded LTE4 (EC25-EU&SXTsq): first-time setup, powering, mounting and grounding, configuration, reset button, accessories, specifications and safety warnings. Available in EU...
 
-![](./img/api_ec25-eu_sxtsq.jpg)
+![SXTsq Embedded LTE4](./img/api_ec25-eu_sxtsq.jpg)
 
 ## [SXTsq Embedded LTE4](https://mikrotik.com/product/sxtsq_emb_lte4) (EC25-EU&SXTsq)
 
@@ -38,7 +38,7 @@ A cost-effective outdoor LTE device with an integrated 2×2 MIMO directional ant
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan QR code and choose your preferred OS.
 - Install and open application.
@@ -65,7 +65,7 @@ For recovery purposes, it is possible to boot the device for reinstallation, see
 
 The IP rating scale for this device is IP67. When mounting outdoors, ensure that any cable openings are directed downwards. You should use POE injector and proper grounding. When using and installing this device pay attention to Maximum Permissible Exposure (MPE) safety distance with a minimum of 20 cm between the radiator and your body.
 
-![](./img/ec25-eu_sxtsq_02.webp)
+![SXTsq Embedded LTE4 Global rear with the mounting bracket and cable gland](./img/ec25-eu_sxtsq_02.webp)
 
 The device comes bundled with a metal mounting ring, which can be used on the mounting slot on the backside of the device.
 
@@ -76,9 +76,9 @@ The device comes bundled with a metal mounting ring, which can be used on the mo
 - The included ring mount allows for mounting on 3-7 cm diameter poles.
 It's recommended to secure Ethernet cable to the pole using zip ties. With the distance from the device approximately 30 cm.
 
-![](./img/ec25-eu_sxtsq_03.webp)
+![SXTsq Embedded LTE4 Global mounted on a pole, seen from the front, with the Ethernet cable pointing down](./img/ec25-eu_sxtsq_03.webp)
 
-![](./img/ec25-eu_sxtsq_04.webp)
+![SXTsq Embedded LTE4 Global mounted on a pole with a ring clamp, side view](./img/ec25-eu_sxtsq_04.webp)
 
 ## Specifications
 
@@ -156,7 +156,7 @@ Package includes the following accessories that come with the device:
 - POE Injector with shielded connector/Gigabit POE injector.
 - Hose Clamp SUS304 (Phillips type; clamping diameter range 30-70 mm).
 
-![](./img/image-2026-4-21_19-14-29.webp)
+![SXTsq accessories: 24V 0.38A power adapter, Gigabit PoE injector and hose clamp](./img/image-2026-4-21_19-14-29.webp)
 
 ## Operating system support
 

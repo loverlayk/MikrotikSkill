@@ -1,12 +1,12 @@
 # netPower Lite 7R
 
-> An outdoor reverse PoE switch with Gigabit Ethernet and 10G SFP+ ports. See the netPower Lite 7R product page for full specifications and brochures.
+> User manual for the MikroTik netPower Lite 7R (CSS610-1Gi-7R-2S+OUT): first-time setup, powering, ports, mounting, configuration, buttons, accessories, safety warnings and regulatory compliance. An outdoor reverse...
 
-![](./img/api_css610-1gi-7r-2s_out.jpg)
+![netPower Lite 7R](./img/api_css610-1gi-7r-2s_out.jpg)
 
 An outdoor reverse PoE switch with Gigabit Ethernet and 10G SFP+ ports. See the [netPower Lite 7R product page](https://mikrotik.com/product/netpower_lite_7r) for full specifications and brochures.
 
-### netPower Lite 7R (CSS610-1Gi-7R-2S+OUT)
+## netPower Lite 7R (CSS610-1Gi-7R-2S+OUT)
 
 ## Safety Warnings
 
@@ -65,7 +65,7 @@ The device supports passive PoE from Ethernet port eight. You can power MikroTik
 
 - The bottom lid is secured in place with the captive screw, it can be unscrewed by hand, but do not remove the screw completely.
 - Pull the cover towards.
-![](../img/worddav2075f2108eadfabe02671bc5d7327b4b.webp)
+![Device bottom lid with numbered arrows 1 to 3 at the captive screw, the lid and the upward direction](../img/worddav2075f2108eadfabe02671bc5d7327b4b.webp)
 - Lift to access Ethernet ports.
 
 ## Mounting
@@ -86,7 +86,7 @@ The device must be mounted by UP arrow facing upwards.
 - Attach the other end of the grounding wire to the grounded mast.
 Mounting and configuration of this device should be performed by a qualified person. **Mounting on the mast or pole:**
 
-![](../img/worddavd92f2926c9db0a96115f5eeeebb17d8a.webp)
+![Device mounted on a pole with a steel clamp, UP arrow marked a and an enlarged strap detail marked b](../img/worddavd92f2926c9db0a96115f5eeeebb17d8a.webp)
 
 - Insert provided steel clamps into mounting spots.
 - Attach the unit to the mast.
@@ -96,9 +96,9 @@ Mounting and configuration of this device should be performed by a qualified per
 **A – Always make sure to place the unit in an upwards position.** ***B - It's recommended to use electrical tape to increase friction between materials.*** **Mounting unit on the wall:**
 
 - Use included a template to mark spots for drilling holes. Align accordingly, it will depend on how the device will be mounted finally.
-![](../img/worddav3763ee5bb6a9fea332248fa396547e3a.webp)
+![netFiber 9 wall mounting with numbered callouts for drill holes, dowels, screws and the open cover](../img/worddav3763ee5bb6a9fea332248fa396547e3a.webp)
 
-![](./img/image-2026-4-16_12-20-30.webp)
+![netPower Lite 7R dimensioned drawings: front, rear and side views](./img/image-2026-4-16_12-20-30.webp)
 
 - Insert dowels if needed, depends on wall structure and material.
 - Insert screws and screw them by leaving approximately 1 cm out.
@@ -134,7 +134,7 @@ To avoid pollution of the environment, please separate the device from household
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications. Operation of this equipment in a residential area is likely to cause harmful interference in which case the user will be required to correct the interference at his own expense
 
@@ -158,7 +158,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -166,7 +166,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 Изготовитель: MikroTikls SIA, Aizkraukles iela 23, Riga, LV-1006, Латвия, support@mikrotik.com. Сделано в Китае, Латвии или Литве. Cм. на упаковке.
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу. Информация об импортерах продукции MikroTik в Российскую Федерацию: https://mikrotik.com/buy/europe/russia
 

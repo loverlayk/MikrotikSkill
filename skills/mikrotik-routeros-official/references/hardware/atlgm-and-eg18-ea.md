@@ -1,8 +1,8 @@
 # ATLGM&EG18-EA
 
-> An advanced technology level (ATL) LTE solution with wide range MIMO 4x4 antennas for fast and stable connectivity in rural and urban areas. Make the most of your mobile coverage! See the ATL LTE18 kit product page...
+> User manual for the MikroTik ATLGM&EG18-EA: first-time setup, powering, ports, mounting, configuration, reset button, accessories and safety warnings. An advanced technology level (ATL) LTE solution with wide range...
 
-![](./img/api_atlgm_eg18-ea.jpg)
+![ATLGM&EG18-EA](./img/api_atlgm_eg18-ea.jpg)
 
 ## [ATL LTE18 kit](https://mikrotik.com/product/atl18) (ATLGM&EG18-EA)
 
@@ -40,7 +40,7 @@ An advanced technology level (ATL) LTE solution with wide range MIMO 4x4 antenna
 - The device will reboot;
 - Connect again and in the **QuickSet** menu set a strong password.
 
-![](./img/image-2022-11-10_9-39-16.webp)
+![ATLGM&EG18-EA connection to a PoE injector, power outlet and computer](./img/image-2022-11-10_9-39-16.webp)
 
 ## Powering
 
@@ -70,7 +70,7 @@ For recovery purposes, it is possible to boot the device for reinstallation, see
 
 The package includes the following accessories that come with the device:
 
-![](../img/image-2022-10-4_11-52-31.webp)
+![ATLGM&EG18-EA accessories: 24 V 0.8 A power adapter, Gigabit PoE injector, hose clamp](../img/image-2022-10-4_11-52-31.webp)
 
 ## Extension slots and ports
 
@@ -93,7 +93,7 @@ The package includes the following accessories that come with the device:
 
 ## SIM slot usage
 
-![](../img/worddav1617cee4086cb64136be15fb67b20679.webp)
+![Three SIM cards: small card in an adapter, micro SIM with a check mark, large card with a cross](../img/worddav1617cee4086cb64136be15fb67b20679.webp)
 
 SIM card slot is designed to be used with Micro SIM cards.
 Nano SIM cards have different thicknesses and usage with an adapter is not recommended.

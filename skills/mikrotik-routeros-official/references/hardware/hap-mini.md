@@ -1,8 +1,8 @@
 # hAP mini
 
-> The hAP is a simple home wireless access point. It is already configured, you can simply plug in your ISP cable and start using wireless internet. Set up a password to secure your device. See the hAP mini product...
+> User manual for the MikroTik hAP mini (RB931-2nD): first-time setup, powering, ports, mounting, configuration, buttons, specifications, safety warnings and regulatory compliance. The hAP is a simple home wireless...
 
-![](./img/api_rb931-2nd.webp)
+![hAP mini](./img/api_rb931-2nd.webp)
 
 ## [hAP mini](https://mikrotik.com/product/RB931-2nD) (RB931-2nD)
 
@@ -44,7 +44,7 @@ The power consumption under maximum load can reach 3.5 W.
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan QR code and choose your preferred OS.
 - Install and open application.
@@ -163,7 +163,7 @@ Cet équipement est conforme aux limites d'exposition au rayonnement IC définie
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -181,7 +181,7 @@ Cet équipement est conforme aux limites d'exposition au rayonnement IC définie
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

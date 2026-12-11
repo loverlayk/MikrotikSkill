@@ -1,8 +1,8 @@
 # hAP ax lite LTE6
 
-> A budget-friendly Wi-Fi 6 access point with a built-in LTE modem for locations where a wired uplink is not available. The device pairs a dual-band 802.11ax radio with an FG621-EA modem and offers four Gigabit...
+> User manual for the MikroTik hAP ax lite LTE6 (L41G-2axD&FG621-EA): first-time setup, powering, configuration, buttons, specifications and safety warnings. A budget-friendly Wi-Fi 6 access point with a built-in LTE...
 
-![](./img/api_l41g-2axd.jpg)
+![hAP ax lite LTE6](./img/api_l41g-2axd.jpg)
 
 ## [hAP ax lite LTE6](https://mikrotik.com/product/hap_ax_lite_lte6) (L41G-2axD&FG621-EA)
 
@@ -27,7 +27,7 @@ A budget-friendly Wi-Fi 6 access point with a built-in LTE modem for locations w
 - Configure your computer to obtain its IP address automatically through DHCP;
 - Insert a micro SIM card into the slot, contacts facing down;
 
-![](./img/sim_card.badge.webp)
+![Three SIM cards: small card in an adapter, micro SIM with a check mark, large card with a cross](./img/sim_card.badge.webp)
 
 - The IMEI number can be found on the case and packaging labels;
 - Connect the power adapter to the DC jack;
@@ -46,7 +46,7 @@ A budget-friendly Wi-Fi 6 access point with a built-in LTE modem for locations w
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan the QR code and choose your preferred OS.
 - Install and open the application.

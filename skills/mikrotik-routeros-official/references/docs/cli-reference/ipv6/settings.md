@@ -35,6 +35,7 @@ With [L3 hardware offloading](../../bridging-and-switching/l3-hardware-offloadin
 <ArgTableRow arg="soft-max-neighbor-entries" typ="num">Set the expected maximum number of IPv6 neighbor entries the system should handle.</ArgTableRow>
 <ArgTableRow arg="max-neighbor-entries" typ="num">
 Set the maximum number of IPv6 neighbor entries. As of RouterOS version 7.1, the default value depends on installed RAM:
+
 - 1024 for 64 MiB
 - 2048 for 128 MiB
 - 4096 for 256 MiB

@@ -30,6 +30,7 @@ Whether the client verifies the certificate of the RADIUS server with `eap-peap`
 - `yes` - the certificate must be signed by a trusted authority in `/certificate`, and the client refuses a revoked certificate when `/certificate/settings` has `crl-use=yes`.
 - `yes-without-crl` - verifies the signer, but skips the revocation list even with `crl-use=yes`.
 </ArgTableRow>
+
 </ArgTable>
 
 <ArgTable c1="Read-only Argument" c2="Type" c3="Description">

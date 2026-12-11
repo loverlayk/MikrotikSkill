@@ -1,10 +1,10 @@
 # KNOT LR8G kit
 
-> IoT Gateway for the most versatile and cost-effective setups. See the KNOT LR8G kit product page for full specifications and brochures.
+> User manual for the MikroTik KNOT LR8G kit (RB924iR-2nD-BT5&BG770A&R11e-LR8G): first-time setup, powering, ports, mounting, configuration, buttons, accessories, specifications and safety warnings. IoT Gateway for the...
 
-![](./img/knot-lr8g-kit.webp)
+![KNOT LR8G kit connector side with SMA connectors and Ethernet ports](./img/knot-lr8g-kit.webp)
 
-### [KNOT LR8G kit](https://mikrotik.com/product/knot_lr8g_kit) (RB924iR-2nD-BT5&BG770A&R11e-LR8G)
+## [KNOT LR8G kit](https://mikrotik.com/product/knot_lr8g_kit) (RB924iR-2nD-BT5&BG770A&R11e-LR8G)
 
 IoT Gateway for the most versatile and cost-effective setups. See the [KNOT LR8G kit product page](https://mikrotik.com/product/knot_lr8g_kit) for full specifications and brochures.
 
@@ -44,13 +44,13 @@ IoT Gateway for the most versatile and cost-effective setups. See the [KNOT LR8G
 
 ## Key features
 
-![](./img/knot_lr9g_kit_grid_A.webp)
+![Illustration of KNOT gateways in a building sending sensor data to the cloud](./img/knot_lr9g_kit_grid_A.webp)
 
-![](./img/knot_lr9g_kit_grid_B.webp)
+![KNOT LR8G kit with labels for the SMA for LoRa, NB/CAT-M and GNSS connectors](./img/knot_lr9g_kit_grid_B.webp)
 
-![](./img/knot_lr9g_kit_grid_C.webp)
+![KNOT LR8G kit connector side with labels for Ethernet, PoE-in, PoE-out, NanoSIM slot, Modbus, MicroUSB and DC jack](./img/knot_lr9g_kit_grid_C.webp)
 
-![](./img/knot_lr9g_kit_grid_D.webp)
+![KNOT LR8G kit mounted on a DIN rail](./img/knot_lr9g_kit_grid_D.webp)
 
 ## Specifications
 
@@ -81,7 +81,7 @@ IoT Gateway for the most versatile and cost-effective setups. See the [KNOT LR8G
 
 ## Mounting
 
-![](./img/image2021-3-12_11-9-35.webp)
+![KNOT LR8 kit mounted on a DIN rail](./img/image2021-3-12_11-9-35.webp)
 
 - The device can be mounted using provided DIN rail mount set. Designed to fit standard 35 mm x 7.5 mm DIN rails. Attach it with two provided screws to the device and attach the device to the DIN rail. The DIN rail is not provided in the package.
 - Alternatively, it is possible to attach the device to a wall, using the provided screw holes on the back of the unit. The device should be mounted in a way that the cable openings are pointing downward as shown in the picture.
@@ -101,7 +101,7 @@ Mounting and configuration of this device should be done by a qualified person.
 
 ## Extension slots and ports
 
-![](./img/image2021-3-12_10-19-12.webp)
+![KNOT LR8 kit connector side with terminal block, Ethernet ports and power jack](./img/image2021-3-12_10-19-12.webp)
 
 - 2.4 GHz, 802.11b/g/n, antenna gain 1.5 dBi.
 - KNOT LR8G/9G has a GPS module inside the LR card (which does not support GLONASS, BeiDou, Galileo).
@@ -126,7 +126,7 @@ For the KNOT LR8 kit, KNOT LR8G kit, KNOT LR9 kit and KNOT LR9G kit, Bluetooth e
 
 To use an external antenna, you will need a U.FL (female) to SMA connector (pigtail) and a Bluetooth antenna (that can be attached to the SMA).
 
-![](./img/image2022-2-9_10-57-52.webp)
+![KNOT LR8 kit with a Bluetooth antenna attached to the SMA connector, case shown transparent](./img/image2022-2-9_10-57-52.webp)
 
 - Unscrew the screw between two SMA slots for CAT-M/NB and GNSS and remove the case.
 - Connect U.FL (female) pigtail to the BT slot on the board (as shown in the picture above).
@@ -134,7 +134,7 @@ To use an external antenna, you will need a U.FL (female) to SMA connector (pigt
 - Connect Bluetooth antenna to the SMA slot.
 You will need to change the antenna that you wish to use (newly connected "external" or the build-in "internal") in the RouterOS settings (under IoT→ Bluetooth→Devices→double-click on the Bluetooth interface→ in the `Antenna` field):
 
-![](./img/image2022-2-9_11-59-24.webp)
+![WinBox Bluetooth device bt1 dialog with the Antenna set to external](./img/image2022-2-9_11-59-24.webp)
 
 U.FL to SMA pigtail and the external Bluetooth antenna are not provided with the package.
 
@@ -142,7 +142,7 @@ U.FL to SMA pigtail and the external Bluetooth antenna are not provided with the
 
 Attach your antennas to the SMA connectors:
 
-![](./img/image2021-3-12_11-15-3.webp)
+![KNOT LR8 kit SMA connectors labelled NB/CAT-M and GNSS](./img/image2021-3-12_11-15-3.webp)
 
 For the KNOT LR8G kit and KNOT LR9G kit, both GPS+NB can work at the same time (the GPS module is on the LoRa card).
 
@@ -233,27 +233,27 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 GPIO pins are located on the board under the case as shown in the picture:
 
-![](./img/image2021-5-28_8-10-49.webp)
+![KNOT LR8 kit GPIO header on the board with pins 2 to 6 labelled, and the SMA connector detail](./img/image2021-5-28_8-10-49.webp)
 
 ADC input/analog input (pin2 or pin3):
 
-![](./img/image2021-5-28_8-9-54.webp)
+![Wiring diagram of the analog input on pin2 or pin3 connected to an accumulator battery](./img/image2021-5-28_8-9-54.webp)
 
 **Note:** *Analog input voltage is 0-60 V. Theoretical resolution is 4 mV (14bit ADC). Analog input impedance is approximately 72K Ohm.*
 
 Connected relays (pin4 or pin6):
 
-![](./img/image2021-7-19_9-38-11.webp)
+![Wiring diagram of the open drain output on pin6 or pin4 switching a relay from a DC source](./img/image2021-7-19_9-38-11.webp)
 
 *note: The maximum power dissipation (for digital output open drain transistor) is 0.48 W.It is recommended not to exceed 24V or 0.5A during continuous operation. Absolute maximum drain-source voltage is 30V , and the maximum amperage is 2.8A .*
 
-![](../img/open_drain_power_dissipation.webp)
+![Safe operating area graph of drain current against drain-source voltage for 1 ms to DC pulses at 25 C](../img/open_drain_power_dissipation.webp)
 
 *GPIO output has an open drain configuration. **Logical state "0"** (open transistor state) sets the output transistor in a low resistance state and the output is ~0V. **Logical state "1"** (closed transistor state) sets the output transistor in a high resistance state and the output voltage depends on the external circuit.*
 
 Tamper switch (pin5):
 
-![](./img/image2021-7-19_9-38-36.webp)
+![Wiring diagram of the tamper switch connected to digital input Pin5 and GND](./img/image2021-7-19_9-38-36.webp)
 
 **Note:** *Digital input voltage is 0-2.5 V max.*
 
@@ -279,7 +279,7 @@ The package includes the following accessories that come with the device:
 
 HGO-LTE-W antenna can be purchased separately.
 
-![](./img/image2021-9-9_10-35-2.webp)
+![HGO-LTE-W white LTE antenna](./img/image2021-9-9_10-35-2.webp)
 
 ## Operating system support
 
@@ -314,11 +314,11 @@ Navigate to `IoT` > `Bluetooth`.
 
 You can find all broadcasting devices in the `Advertising reports` tab.
 
-![](./img/image2021-2-25_10-3-42.webp)
+![WinBox Bluetooth Advertising reports tab listing received advertisements](./img/image2021-2-25_10-3-42.webp)
 
 In this menu, you can set up a filter by pressing the `Filter` icon. For example, knowing the MAC address of the device, you can set up a filter to only show specific reports.
 
-![](./img/image2021-2-25_10-8-7.webp)
+![WinBox Bluetooth Advertising reports tab with a filter applied](./img/image2021-2-25_10-8-7.webp)
 
 You can add more filter options using `+` icon.
 
@@ -330,7 +330,7 @@ Navigate to `IoT` > `MQTT`.
 
 You can add a new broker via `+` button.
 
-![](./img/image2021-2-25_10-42-38.webp)
+![WinBox MQTT window with the New Broker dialog open and empty fields](./img/image2021-2-25_10-42-38.webp)
 
 | Properties | Description |
 | --- | --- |
@@ -351,7 +351,7 @@ You can add a new broker via `+` button.
 
 After you create a broker, click the `Publish` button. This box allows you to choose a broker and specify message information.
 
-![](./img/image2021-2-25_12-16-58.webp)
+![WinBox MQTT window listing brokers, with the Publish dialog open](./img/image2021-2-25_12-16-58.webp)
 
 Select an already configured broker in the `Broker` field (scroll-down menu).
 
@@ -512,7 +512,7 @@ Script example:
 
 To run this script, the Broker should be pre-configured:
 
-![](./img/image2021-3-3_12-50-55.webp)
+![WinBox Broker Demo Device dialog with the address demo.thingsboard.io, port 1883](./img/image2021-3-3_12-50-55.webp)
 
 For example, thingsboard only requires settings that are shown in the screenshot above. When you successfully configure the broker, the only thing that needs to be changed in the script is:
 
@@ -698,7 +698,7 @@ To run the script, you can use the command line:
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan QR code and choose your preferred OS.
 - Install and open the application.
@@ -711,6 +711,6 @@ To avoid pollution of the environment, please separate the device from household
 
 **Bluetooth Qualified Product**
 
-![](../img/bluetooth-logo.webp)
+![Bluetooth logo](../img/bluetooth-logo.webp)
 
 This product has successfully completed Bluetooth Qualification Process. For more information on Bluetooth Qualified products please use the following link: https://launchstudio.bluetooth.com/Listings/Search

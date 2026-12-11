@@ -1,8 +1,8 @@
 # Wireless Wire Cube
 
-> It is the customer's responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements....
+> User manual for the MikroTik Wireless Wire Cube (CubeG-5ac60adpair): first-time setup, powering, ports, mounting and grounding, configuration, reset button, accessories, safety warnings and regulatory compliance.
 
-![](./img/api_cubeg-5ac60aypair.jpg)
+![Wireless Wire Cube](./img/api_cubeg-5ac60aypair.jpg)
 
 ## [Wireless Wire Cube](https://mikrotik.com/product/wireless_wire_cube) (CubeG-5ac60adpair)
 
@@ -42,7 +42,7 @@ It is the customer's responsibility to follow local country regulations, includi
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan QR code and choose your preferred OS.
 - Install and open application.
@@ -70,15 +70,15 @@ Choose your desired position, the device will require precise adjustment for bes
 - Mount on pole with U bolt bracket using 8 mm ratchet.
 - Place a bolt in one of the three positions, they will allow for fine adjustment, when placed in the middle you can adjust in a 23-degree range if an adjustment needs to go further replace the screw in a different position.
 
-![](../img/worddav693ac789448dcd00cfd17c035d8ab266.webp)
+![Cube 60G ac mounting steps 1 to 3 on a pole, with variants A and B of the bracket position](../img/worddav693ac789448dcd00cfd17c035d8ab266.webp)
 
 The IP rating scale for this device is IP54. When mounting outdoors, please ensure that any cable openings are directed downwards. We recommend using the POE injector and proper grounding with Cat6 shielded cable. When using and installing this device please pay attention to Maximum Permissible Exposure (MPE) safety distance with a minimum of 20 cm between the radiator and your body.
 
 Alternatively, the device can be mounted on one of the three mounting slots on the backside of the device.
 
-![](../img/worddavd6b665cd32c000b108515403acd67eda.webp)
+![Cube 60G ac back with three mounting slots marked by arrows](../img/worddavd6b665cd32c000b108515403acd67eda.webp)
 
-![](../img/worddave3c75b54fa0f2c573b7503e0b2024bbf.badge.webp)
+![Steel hose clamp](../img/worddave3c75b54fa0f2c573b7503e0b2024bbf.badge.webp)
 
 - You can use a metal ring for example.
 - Use a Phillips screwdriver to loosen the metal ring.
@@ -90,7 +90,7 @@ It's recommended to secure Ethernet cable to the pole using zip ties. With the d
 
 As an additional option, you can use "quickMOUNT-X" – mounting bracket for an easy adjustment that can be obtained separately. Product web page: https://mikrotik.com/product/qm_x
 
-![](../img/worddav82913e2fde167c5f75f73bcb9e2ecbe1.webp)
+![quickMOUNT PRO pole bracket](../img/worddav82913e2fde167c5f75f73bcb9e2ecbe1.webp)
 
  Specially designed enables vertical and horizontal adjustment on the pole.
 
@@ -140,7 +140,7 @@ The device supports RouterOS software version *v6.47.2.* The specific factory-in
 
 This device meets the Maximum TX power limit per ETSI regulations. The frequency and the maximum transmitted power in the EU are listed below: 57-66GHz: 34.92 dBm. An Operational mode in the 60 GHz band: 58.32 GHz, 60.48 GHz, 62.64 GHz. This device is certified for outdoor use in Point to Multipoint applications. In the following countries this device cannot be used in Fixed Point-to-Point applications:
 
-![](../img/tab.webp)
+![Restriction pictogram with the countries it applies to: AT, BE, BG, CH, CY, CZ, DE, DK, EE, EL, ES, FI, FR, HR, HU, IE, IS, IT, LI, LT, LU, LV, MT, NL, NO, PL, PT, RO, SE, SI, SK, TR and UK (NI)](../img/tab.webp)
 
 ## Federal Communication Commission Interference Statement
 
@@ -150,7 +150,7 @@ This device meets the Maximum TX power limit per ETSI regulations. The frequency
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications. Operation of this equipment in a residential area is likely to cause harmful interference in which case the user will be required to correct the interference at his own expense.
 
@@ -190,7 +190,7 @@ Cet équipement est conforme aux limites d'exposition aux rayonnements IC établ
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -208,7 +208,7 @@ Cet équipement est conforme aux limites d'exposition aux rayonnements IC établ
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

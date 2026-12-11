@@ -1,8 +1,8 @@
 # CRS112-8G-4S-IN
 
-> This device is a network switch with eight Gigabit Ethernet ports and four SFP ports. It is already configured, with all ports switched together. This unit is compatible with 1.25G SFP modules. See the...
+> User manual for the MikroTik CRS112-8G-4S-IN: first-time setup, powering, mounting, LEDs, configuration, reset button, accessories, specifications, safety warnings and regulatory compliance. This device is a network...
 
-![](./img/api_crs112-8g-4s-in.webp)
+![CRS112-8G-4S-IN](./img/api_crs112-8g-4s-in.webp)
 
 ## [CRS112-8G-4S-IN](https://mikrotik.com/product/CRS112-8G-4S-IN)
 
@@ -72,7 +72,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 The device is designed to use indoors and it can be mounted in a rackmount enclosure using provided rack mounts, or it can be placed on the desktop. Please use a Phillips screwdriver to attach rackmount ears on both sides of the device if the designated use is for rackmount enclosure:
 
 - Attach rack ears to both sides of the device and tighten four screws to secure them in place, as shown in the picture.
-![](../img/worddavea344d21c67b194482b683cafba1a738.webp)
+![Rackmount ear attached to the front of the device with two screws](../img/worddavea344d21c67b194482b683cafba1a738.webp)
 - Place the device in the rackmount enclosure and align it with the holes so that the device fits conveniently.
 - Tighten screws to secure it in place.
 
@@ -102,7 +102,7 @@ For more information about this product, specification and pictures please visit
 
 ## Accessories
 
-![](./img/image-2022-9-19_8-0-38.webp)
+![CRS112-8G-4S-IN accessories: 24V 0.8A power adapter, ears and K-48 fastening set](./img/image-2022-9-19_8-0-38.webp)
 
 ## Operating system support
 
@@ -114,7 +114,7 @@ To avoid pollution of the environment, please separate the device from household
 
 ## Federal Communication Commission Interference Statement
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
@@ -137,7 +137,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -149,7 +149,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

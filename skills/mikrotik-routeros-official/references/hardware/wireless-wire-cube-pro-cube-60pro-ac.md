@@ -1,8 +1,8 @@
 # Wireless Wire Cube Pro, Cube 60Pro ac
 
-> It is the customer's responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements....
+> User manual for the MikroTik Wireless Wire Cube Pro, Cube 60Pro ac: first-time setup, powering, ports, mounting, configuration, reset button, accessories and safety warnings.
 
-![](./img/api_cubeg-5ac60aypair.jpg) ![](./img/image2022-4-4_15-5-46.webp)
+![Two Cube 60Pro ac units mounted on poles](./img/api_cubeg-5ac60aypair.jpg) ![Cube 60Pro ac mounted on a pole with the Ethernet cable attached](./img/image2022-4-4_15-5-46.webp)
 
 :::info[This article covers]
 
@@ -61,7 +61,7 @@ Choose your desired position, the device will require precise adjustment for bes
 - Attach provided mount to the mast and secure with a screwdriver.
 - Attach the device to the mounting bracket and secure using provided tool.
 
-![](./img/image_pasted_at_2022-4-4_14-53.webp)
+![Cube 60Pro ac bracket on a pole secured with a clamp and screwdriver](./img/image_pasted_at_2022-4-4_14-53.webp)
 
 Even though the IP rating scale for this device is IP66, but when mounting outdoors, please ensure that any cable openings are directed downwards. We recommend using the POE injector and proper grounding with a Cat6 shielded cable. When using and installing this device please pay attention to the Maximum Permissible Exposure (MPE) safety distance with a minimum of 20 cm between the radiator and your body.
 
@@ -98,7 +98,7 @@ The device accepts DC ⎓ power from Passive PoE injectors (one power supply and
 
 ## Reset button
 
-![](./img/cubeg-5ac60aypair_reset.webp)
+![Cube 60Pro ac rear with the Ethernet port and reset button marked by red boxes](./img/cubeg-5ac60aypair_reset.webp)
 
 The routerBOOT reset button has the following functions. Press the button and apply the power, then:
 
@@ -111,7 +111,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 The package includes the following accessories that come with the device:
 
-![](./img/image2022-4-4_15-2-42.webp)
+![Accessories: 24 V 0.8 A power adapter, PoE injector and hose clamp](./img/image2022-4-4_15-2-42.webp)
 
 ## Operating system support
 
@@ -119,7 +119,7 @@ The device supports RouterOS software version *v6.49.5.* The specific factory-in
 
 ### Federal Communication Commission Interference Statement
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 FCC ID: TV7CB5A60Y
 
@@ -167,7 +167,7 @@ Cet équipement est conforme aux limites d'exposition aux rayonnements IC établ
 
 ### UKCA marking
 
-![](../img/ukca.badge.gif)
+![UKCA mark](../img/ukca.badge.gif)
 
 ### CE Declaration of Conformity
 
@@ -200,7 +200,7 @@ Cet équipement est conforme aux limites d'exposition aux rayonnements IC établ
 
 This device meets the Maximum TX power limit per ETSI regulations. The frequency is 5470-5725MHz and the maximum transmitted power is less than 27dBm. The frequency and the maximum transmitted power in the EU are listed below: 57 - 66 GHz: 34.02 dBm. An Operational mode in the 60 GHz band: 58.32 GHz, 60.48 GHz, 62.64 GHz. This device is certified for outdoor use in Point to Multipoint applications. In the following countries this device cannot be used in Fixed Point-to-Point applications:
 
-![](../img/tab.webp)
+![Restriction pictogram with the countries it applies to: AT, BE, BG, CH, CY, CZ, DE, DK, EE, EL, ES, FI, FR, HR, HU, IE, IS, IT, LI, LT, LU, LV, MT, NL, NO, PL, PT, RO, SE, SI, SK, TR and UK (NI)](../img/tab.webp)
 
 ### WiGig
 

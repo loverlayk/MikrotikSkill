@@ -21,7 +21,7 @@ This article applies to CRS1xx and CRS2xx series switches and not to MikroTik de
 | **Shaping and Scheduling** | 8 queues on each physical portShaping per port, per queue, per queue group |
 | **Access Control List** | Ingress and Egress ACL tablesUp to 128 ACL rules (limited by RouterOS)Classification based on ports, L2, L3, L4 protocol header fieldsACL actions include filtering, forwarding, and modifying the protocol header fields |
 
-### Applicable Switch models
+## Applicable Switch models
 
 ---
 
@@ -40,7 +40,7 @@ This table clarifies the main differences between Cloud Router Switch models.
 | **CRS125-24G-1S-2HnD** | QCA-8513L | 600MHz | + | - | - | 4064 |
 | **CRS109-8G-1S-2HnD** | QCA-8513L | 600MHz | + | - | - | 4064 |
 
-### Abbreviations and Explanations
+## Abbreviations and Explanations
 
 ---
 
@@ -62,7 +62,7 @@ DSCP - Differentiated Services Code Point
 
 Drop precedence - an internal CRS switch QoS attribute used for packet enqueuing or dropping.
 
-### Port Switching
+## Port Switching
 
 ---
 
@@ -76,7 +76,7 @@ Dynamic reserved VLAN entries (VLAN4091; VLAN4090; VLAN4089; etc.) are created i
 It is possible to create multiple isolated switch groups by using multiple bridges with enabled hardware offloading; this is possible only on CRS1xx/2xx series switches. For more complex setups (for example, VLAN filtering) you should use the port isolation feature instead.
 :::
 
-#### Multiple switch groups
+### Multiple switch groups
 
 The CRS1xx/2xx series switches allow you to use multiple bridges with hardware offloading; this allows you to easily isolate multiple switch groups. This can be done by simply creating multiple bridges and enabling hardware offloading.
 

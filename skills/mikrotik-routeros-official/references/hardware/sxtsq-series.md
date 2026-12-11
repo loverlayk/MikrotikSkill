@@ -1,6 +1,6 @@
 # SXTsq-series
 
-> The SXTsq is an outdoor wireless router with a built-in directional antenna. It can be used as a CPE or for point to point links (use RouterOS wireless mode "bridge" to work as a single-client AP for point to point...
+> User manual for the MikroTik SXTsq-series: first-time setup, powering, ports, grounding, configuration, buttons, accessories, specifications, safety warnings and regulatory compliance. The SXTsq is an outdoor...
 
 ![SXTsq Lite5](./img/api_sxtsq-lite5.webp)
 

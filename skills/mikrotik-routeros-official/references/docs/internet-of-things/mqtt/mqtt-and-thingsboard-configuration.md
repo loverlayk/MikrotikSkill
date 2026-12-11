@@ -4,20 +4,20 @@
 
 # MQTT and ThingsBoard configuration
 
-### Introduction
+## Introduction
 
 One of the many cloud services that you can use to monitor information that is sent by an MQTT publisher is [Thingsboard](https://thingsboard.io/). This article will demonstrate how to configure both Thingsboard and RouterOS to publish the data using the MQTT protocol. RouterOS, in this scenario, is going to act as a gateway and publish the data from the RouterBoard to the Thingsboard server. Thingsboard, in this scenario, will act as an MQTT broker (server, where data will be posted).
 
 Before we proceed with the settings, you need to either:
 
-- a) Create an account in the Thingsboard's system. You can do so by following this [link](https://thingsboard.cloud/signup). This will allow you to use the ThingsBoard cloud solution for free for a limited/test time period.
+- a) Create an account in the Thingsboard's system. You can do so on the [ThingsBoard Cloud sign-up page](https://thingsboard.cloud/signup). This will allow you to use the ThingsBoard cloud solution for free for a limited/test time period.
 - b) Set up your own server by following the [guide](https://thingsboard.io/docs/user-guide/install/installation-options/). There is a community edition that can be installed and used free of charge.
 
 :::warning
 Please consider using **SSL MQTT (TCP port 8883 and certificates)**, instead of non-SSL MQTT (TCP port 1883). If you use non-SSL MQTT, the communication between the client (MQTT publisher) and the server (MQTT broker) can be easily sniffed/packet captured, and that will compromise authentication data (such as client-ids, usernames and passwords).
 :::
 
-### Thingsboard configuration
+## Thingsboard configuration
 
 :::info
 In this guide, we will showcase local instance/server installation configuration, but the same principles apply to the cloud option.
@@ -27,35 +27,35 @@ Access the login page via your browser and log in. Go to the "**Devices**" menu.
 
 Create a new device by clicking on the add button "+" and "Add new device":
 
-![](./img/mqtt-and-thingsboard-configuration-01.webp)
+![ThingsBoard Devices page with the add button](./img/mqtt-and-thingsboard-configuration-01.webp)
 
 Enter the name of the device and click on "Add":
 
-![](./img/mqtt-and-thingsboard-configuration-02.webp)
+![ThingsBoard Add new device dialog](./img/mqtt-and-thingsboard-configuration-02.webp)
 
 By default, access token authentication is selected for the newly created device.
 
-#### Access token scenario
+### Access token scenario
 
 You can change the token by clicking on the created device and entering the "**Manage Credentials**" settings (in the "**Details**" section):
 
-![](./img/mqtt-and-thingsboard-configuration-03.webp)
+![ThingsBoard Device Credentials dialog with the access token](./img/mqtt-and-thingsboard-configuration-03.webp)
 
 This token will be used as a "username" for the MQTT publisher (in RouterOS settings).
 
-You can find more information by following the [link](https://thingsboard.io/docs/reference/mqtt-api/).
+For more information, see the [ThingsBoard MQTT API reference](https://thingsboard.io/docs/reference/mqtt-api/).
 
-#### MQTT Basic scenario
+### MQTT Basic scenario
 
 You can change the credentials type in the "**Device Credentials**" section for the specific device:
 
-![](./img/mqtt-and-thingsboard-configuration-04.webp)
+![ThingsBoard Device Credentials dialog with the MQTT Basic type](./img/mqtt-and-thingsboard-configuration-04.webp)
 
 MQTT Basic scenario allows you to specify the Client ID, Username, and Password for the MQTT authentication.
 
-You can find more information by following the [link](https://thingsboard.io/docs/user-guide/basic-mqtt/).
+For more information, see the [ThingsBoard MQTT user guide](https://thingsboard.io/docs/user-guide/basic-mqtt/).
 
-#### One-way SSL communication scenario
+### One-way SSL communication scenario
 
 :::warning
 Recommended scenario to use!
@@ -71,7 +71,7 @@ The only difference, in this case, is the communication between the device and t
 
 **When using this scenario, the communication is going to be encrypted (using SSL)**.
 
-#### X.509 (two-way SSL communication) scenario
+### X.509 (two-way SSL communication) scenario
 
 :::info
 This type of authentication requires you to use a server certificate and a client certificate for SSL communication. A server certificate must be generated and uploaded to the ThingsBoard instance.
@@ -83,19 +83,19 @@ To generate a client certificate, use [this guide](https://thingsboard.io/docs/u
 
 You can change the credentials type in the "**Device Credentials**" section for the specific device:
 
-![](./img/mqtt-and-thingsboard-configuration-05.webp)
+![ThingsBoard Device Credentials dialog with the X.509 type](./img/mqtt-and-thingsboard-configuration-05.webp)
 
 X.509 scenario uses a client certificate for authentication.
 
 Once the certificate is generated (for example, using OpenSSL), copy the RSA public key into the field and click on the "Save" button.
 
-### RouterOS configuration
+## RouterOS configuration
 
 ***note**: In order to configure MQTT, make sure that the **iot** [package](../../getting-started/installation-and-upgrade/packages.md) is installed beforehand.*
 
-#### MQTT Broker
+### MQTT Broker
 
-##### Access token scenario
+#### Access token scenario
 
 Add an MQTT broker as shown below:
 
@@ -106,7 +106,7 @@ Add an MQTT broker as shown below:
 - Change the `address` to the actual IP/domain address of your ThingsBoard server.
 - Change the `username` to the access token that you've used in the ThingsBoard settings.
 
-##### MQTT Basic scenario
+#### MQTT Basic scenario
 
 Add an MQTT broker as shown below:
 
@@ -117,7 +117,7 @@ Add an MQTT broker as shown below:
 - Change `address` to the actual IP/domain address of your ThingsBoard server;
 - Change the `username`, `password` and `client-id` to the actual values that you've used in the ThingsBoard settings.
 
-##### One-way SSL communication scenario
+#### One-way SSL communication scenario
 
 :::warning
 Recommended scenario to use!
@@ -127,7 +127,7 @@ In this scenario, RouterOS needs to have a server certificate imported into its 
 
 Drag and drop the server certificate that was installed into ThingsBoard, into the router's "File List" menu:
 
-![](./img/mqtt-and-thingsboard-configuration-06.webp)
+![WinBox File List with the uploaded server certificate file](./img/mqtt-and-thingsboard-configuration-06.webp)
 
 Import server certificate:
 
@@ -157,7 +157,7 @@ When using **SSL one-way communication** and an **MQTT Basic scenario**, add an 
 - Make sure to use `port=8883` (the MQTT SSL port that the server is listening on).
 - Make sure to enable `ssl=yes`.
 
-##### X.509 (two-way SSL communication) scenario
+#### X.509 (two-way SSL communication) scenario
 
 Drag-and-drop the certificates into the router's "Files/File List" menu →  *server certificate, client certificate, and its private key.*
 
@@ -180,7 +180,7 @@ Add an MQTT broker as shown below:
 - Make sure to use `port=8883` (the MQTT SSL port that the server is listening on).
 - Make sure to enable `ssl=yes`.
 
-#### MQTT Publish
+### MQTT Publish
 
 a) A quick MQTT publish test with a static value:
 
@@ -247,8 +247,8 @@ To run the script, you can use the command line:
 /system/script/run script1
 ```
 
-### Verification
+## Verification
 
 You can check the received/published data for the device under the "Latest telemetry" section:
 
-![](./img/mqtt-and-thingsboard-configuration-07.webp)
+![ThingsBoard device Latest telemetry tab with the published data](./img/mqtt-and-thingsboard-configuration-07.webp)

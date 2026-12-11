@@ -33,7 +33,7 @@ add address=192.168.99.1/24 interface=MGMT
 set bridge1 vlan-filtering=yes
 ```
 
-More detailed examples can be found [here](../index.md#bridge-vlan-filtering).
+More detailed examples are in [Bridge VLAN Filtering](../index.md#bridge-vlan-filtering).
 
 :::info
 RTL8367, 88E6393X, 88E6191X, 88E6190, MT7621, MT7531, and EN7523 switch chips can use hardware-offloaded VLAN filtering starting in RouterOS v7.
@@ -73,7 +73,7 @@ add address=192.168.99.1/24 interface=MGMT
 set drop-if-invalid-or-src-port-not-member-of-vlan-on-ports=ether1,ether2,ether3
 ```
 
-More detailed examples can be found [here](./crs1xx-2xx-series-switches-examples.md#vlan).
+More detailed examples are in the [VLAN section of the CRS1xx/2xx series switch examples](./crs1xx-2xx-series-switches-examples.md#vlan).
 
 ## Other devices with a built-in switch chip
 
@@ -101,7 +101,7 @@ set ether3 vlan-mode=secure vlan-header=always-strip default-vlan-id=30
 set switch1-cpu vlan-header=leave-as-is vlan-mode=secure
 ```
 
-More detailed examples can be found [here](../switch-chip-features.md#setup-examples).
+More detailed examples are in the [Switch Chip Features setup examples](../switch-chip-features.md#setup-examples).
 
 :::info Applicability & Scope
 This configuration is intended for RouterBOARD series devices (RB4xx, RB9xx, RB2011, RB3011, hAP, hEX, cAP, etc.).
@@ -141,4 +141,4 @@ add address=192.168.99.1/24 interface=MGMT
 set bridge1 vlan-filtering=yes
 ```
 
-More detailed examples can be found [here](../index.md#bridge-vlan-filtering).
+More detailed examples are in [Bridge VLAN Filtering](../index.md#bridge-vlan-filtering).

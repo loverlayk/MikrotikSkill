@@ -1,8 +1,8 @@
 # L14G-2ax-BT5-LR8&EG800K (KNOT Gateway LR8)
 
-> KNOT Gateway LR8 – connectivity that fits anywhere. Originally designed for coffee and vending machines – perfect for all kinds of industrial automation. See the KNOT Gateway LR8 product page for full specifications...
+> User manual for the MikroTik L14G-2ax-BT5-LR8&EG800K (KNOT Gateway LR8): first-time setup, powering, mounting, configuration, reset button, accessories, specifications and safety warnings. KNOT Gateway LR8 –...
 
-![](./img/knot_gateway_lr8_01.webp) ![](./img/knot_gateway_lr8_02.webp)
+![KNOT Gateway HL9 with the lower part open, showing the board and Ethernet port](./img/knot_gateway_lr8_01.webp) ![KNOT Gateway HL9 closed, white cylindrical outdoor case](./img/knot_gateway_lr8_02.webp)
 
 ## [KNOT Gateway LR8](https://mikrotik.com/product/knot_gateway_lr8) (L14G-2ax-BT5-LR8&EG800K)
 
@@ -72,15 +72,15 @@ The device is designed for outdoor use and can be mounted on either a wall or a 
 - Drill 6 mm holes corresponding to the mounting points on the back of the device, including additional holes for the security/locking points;
 - Insert screws into the anchors, leaving approximately 10 mm of the screw heads exposed;
 
-![](./img/knot_gateway_lr8_mount_03.png)
+![KNOT Gateway HL9 wall mounting: screws in anchors with the head about 10 mm out, marked B](./img/knot_gateway_lr8_mount_03.png)
 
 - Position the device and align it with the mounting points;
 
-![](./img/knot_gateway_lr8_mount_02.png)
+![KNOT Gateway HL9 attachment points with distances 80 mm, 94 mm and 63 mm](./img/knot_gateway_lr8_mount_02.png)
 
 - Secure the device to the wall by tightening the screws.
 
-![](./img/knot_gateway_lr8_mount_04.png) ![](./img/knot_gateway_lr8_mount_01.png)
+![KNOT Gateway HL9 attachment points marked and anchors installed, with screws marked A](./img/knot_gateway_lr8_mount_04.png) ![KNOT Gateway HL9 mounting hardware: 2x 30 mm screw A, 2x 40 mm screw B, 4x anchors, 2x clamps](./img/knot_gateway_lr8_mount_01.png)
 
 ### To mount the device on a pole
 
@@ -88,7 +88,7 @@ The device is designed for outdoor use and can be mounted on either a wall or a 
 - Position the device against the pole and wrap the clamps around the pole;
 - Tighten the clamps to secure the device firmly in place.
 
-![](./img/knot_gateway_lr8_mount_05.png)
+![KNOT Gateway HL9 on a pole secured with two clamps](./img/knot_gateway_lr8_mount_05.png)
 
 :::warning
 This equipment should be installed and operated with a minimum distance of 20 cm between the device and your body. The operation of this equipment in the residential environment could cause radio interference.

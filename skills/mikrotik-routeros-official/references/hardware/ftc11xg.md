@@ -1,8 +1,8 @@
 # FTC11XG
 
-> A weatherproof IP55 Fiber-to-Copper converter that transforms your 10 Gigabit SFP+ fiber connections into RJ45 10 Gigabit Ethernet. It runs a full version of SwOS Lite and has its own switch chip. See the FTC11XG...
+> User manual for the MikroTik FTC11XG: first-time setup, powering, ports, mounting, LEDs, configuration, reset button, accessories, specifications and safety warnings. A weatherproof IP55 Fiber-to-Copper converter...
 
-![](./img/api_ftc11xg.jpg)
+![FTC11XG](./img/api_ftc11xg.jpg)
 
 ## [FTC11XG](https://mikrotik.com/product/ftc11xg)
 
@@ -42,9 +42,9 @@ When mounting outdoors, ensure that any cable openings are directed downwards. U
 
 ### Mounting on the mast or pole
 
-![](../img/image-2024-5-24_12-13-23.webp)
+![FTC11XG pole mounting: bracket attached to the pole, then the device slid onto it](../img/image-2024-5-24_12-13-23.webp)
 
-![](../img/image-2024-5-24_12-10-15.webp)
+![FTC11XG pole mounting: sliding the device down onto the bracket and locking it](../img/image-2024-5-24_12-10-15.webp)
 
 - Mount the included bracket to the pole or mast using a steel hose clamp (not included), guiding it through the hole;
 - Mount and align the device on the previously installed bracket;
@@ -56,9 +56,9 @@ It is recommended to secure the Ethernet cable to the pole with zip ties, approx
 
 ### Mounting unit on the wall
 
-![](../img/image-2024-5-24_12-2-14.webp)
+![FTC11XG wall mounting: bracket fixed with screws, then the device slid onto it](../img/image-2024-5-24_12-2-14.webp)
 
-![](../img/image-2024-5-24_12-10-15.webp)
+![FTC11XG pole mounting: sliding the device down onto the bracket and locking it](../img/image-2024-5-24_12-10-15.webp)
 
 - Place the bracket at the location where you plan to install the device and mark the spots for drilling holes and, if needed, for cables. Align accordingly, depending on the final mounting position of the device;
 - Drill the holes;
@@ -76,15 +76,15 @@ Avoid mounting the device on a low ground spot, as you will not be able to attac
 - The bottom lid is secured in place with the screw;
 - Use the Philips PH2 screwdriver to unscrew it.
 
-![](../img/image-2024-5-24_12-16-1.webp)
+![Bottom of the device with the lid screw, tightening torque 0.3 N-m](../img/image-2024-5-24_12-16-1.webp)
 
 - Pull the lid in the opposite direction from the device to remove it.
 
-![](../img/image-2024-5-24_12-16-18.webp)
+![Device lid sliding off with arrows showing the direction](../img/image-2024-5-24_12-16-18.webp)
 
 - Reassemble.
 
-![](../img/image-2024-5-24_12-16-39.webp)
+![Reassembled device with arrows showing the lid position](../img/image-2024-5-24_12-16-39.webp)
 
 ## Powering
 

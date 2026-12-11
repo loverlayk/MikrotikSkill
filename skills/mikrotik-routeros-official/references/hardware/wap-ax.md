@@ -1,8 +1,8 @@
 # wAP ax
 
-> wAP ax brings fast and reliable Wi-Fi 6 to your countryside getaway or any other challenging environments, such as a rural gas station or a bus stop. See the wAP ax product page for full specifications and brochures.
+> User manual for the MikroTik wAP ax (wAPG-5HaxD2HaxD): first-time setup, powering, ports, mounting, configuration, buttons, accessories, specifications and safety warnings. wAP ax brings fast and reliable Wi-Fi 6 to...
 
-![](./img/api_wapg-5haxd2haxd.jpg)
+![wAP ax](./img/api_wapg-5haxd2haxd.jpg)
 
 ## [wAP ax](https://mikrotik.com/product/wap_ax) (wAPG-5HaxD2HaxD)
 
@@ -47,7 +47,7 @@ Install and use this device with a minimum distance of 31 cm between the radiato
 
 **Mounting on the mast or pole:**
 
-![](../img/worddavfeab95dc2851e833db4e23ae758a6c1d.webp)
+![RBFTC11 pole mounting diagram with numbered steps 1 to 6 for bracket, clamps and lid](../img/worddavfeab95dc2851e833db4e23ae758a6c1d.webp)
 
 **Use electrical tape to increase friction between the materials.**
 
@@ -59,7 +59,7 @@ Install and use this device with a minimum distance of 31 cm between the radiato
 - Close bottom latch and secure with a screw.
 - It's recommended to secure the Ethernet cable to the pole using zip ties, with a distance from the device of approximately 30 cm.
 
-![](../img/worddav69823f128bad2ec6044a62c61dae8828.webp)
+![wAP 60G wall mounting diagram with numbered steps 1 to 8 for bracket, screws, cable and lid](../img/worddav69823f128bad2ec6044a62c61dae8828.webp)
 
 **Mounting unit on the wall:**
 
@@ -74,7 +74,7 @@ Install and use this device with a minimum distance of 31 cm between the radiato
 
 ## Mounting on the ceiling
 
-![](../img/worddave5c1e23fd8f38eb305de915ea3609bb1.webp)
+![wAP 60G ceiling mounting diagram with numbered steps for the bracket and screws](../img/worddave5c1e23fd8f38eb305de915ea3609bb1.webp)
 
 A Special bracket is included in the package to mount on the drop ceiling. As it consists of two parts, to be attached on both sides of the ceiling tile.
 
@@ -93,11 +93,11 @@ A Special bracket is included in the package to mount on the drop ceiling. As it
 - The bottom lid is secured in place with the captive screw.
 - Use the Philips PH2 screwdriver to unscrew it, but do not remove the screw completely.
 
-![](../img/worddavf3ba5d4939382b486ea7200abd8d23a2.webp)
+![Bottom lid of the device with the retaining screw](../img/worddavf3ba5d4939382b486ea7200abd8d23a2.webp)
 
 - Pull the cover in the opposite direction from the device to remove it.
 
-![](../img/image2020-8-13_9-41-51.webp)
+![wAP ac with a red arrow showing the bottom lid sliding off the case](../img/image2020-8-13_9-41-51.webp)
 
 - Reassemble.
 
@@ -117,7 +117,7 @@ The power consumption under maximum load can reach 9 W. Please attach ground (ea
 - Connect the power cord to the adapter, and then plug the power cord into a power outlet.
 The grounding screw is located under the bottom lid:
 
-![](../img/image2020-8-13_9-40-12.webp)
+![wAP ac grounding screw and washer above the grounding point under the bottom lid](../img/image2020-8-13_9-40-12.webp)
 
 ## Extension slots and ports
 
@@ -186,7 +186,7 @@ To avoid pollution of the environment, please separate the device from household
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan the QR code and choose your preferred OS.
 - Install and open the application.
@@ -199,4 +199,4 @@ Use the MikroTik smartphone app to configure your router in the field, or to app
 
 The package includes the following accessories that come with the device:
 
-![](./img/image-2024-11-1_14-34-20.webp)
+![wAP ax accessories: power adapter, Gigabit PoE injector, desktop stand, K-52 fastening set, ceiling mount bracket, wAP mount, hose clamp](./img/image-2024-11-1_14-34-20.webp)

@@ -1,8 +1,8 @@
 # CRS326-24S+2Q+RM
 
-> The CRS326 is a network switch with 24 10G SFP+ ports and two QSFP+ 40G ports. The device is ready to use as a switch. See the CRS326-24S+2Q+RM product page for full specifications and brochures.
+> User manual for the MikroTik CRS326-24S+2Q+RM: first-time setup, powering, mounting, configuration, reset button, accessories, specifications and safety warnings. The CRS326 is a network switch with 24 10G SFP+ ports...
 
-![](./img/crs326-24s_2q_rm_01.webp)
+![CRS326-24S+2Q+RM front panel with 24 SFP+ ports and two QSFP+ ports](./img/crs326-24s_2q_rm_01.webp)
 
 ## [CRS326-24S+2Q+RM](https://mikrotik.com/product/crs326_24s_2q_rm)
 
@@ -41,7 +41,7 @@ The device is designed for indoor use. It can be mounted in a rackmount enclosur
 - Place the device in the rackmount enclosure and align it with the holes so that it fits conveniently;
 - Tighten the screws to secure it in place.
 
-![](../img/worddavea344d21c67b194482b683cafba1a738.webp)
+![Rackmount ear attached to the front of the device with two screws](../img/worddavea344d21c67b194482b683cafba1a738.webp)
 
 The IP rating scale for this device is IPX0. The device has no protection from water contamination, please ensure the placement of the device in a dry and ventilated environment.
 
@@ -103,7 +103,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 The package includes the following accessories that come with the device:
 
-![](./img/crs326-24s_2q_rm_02.webp)
+![CRS326-24S+2Q+RM accessories: screw and feet kit K10, two IEC cords and rack ears](./img/crs326-24s_2q_rm_02.webp)
 
 ## Operating system support
 

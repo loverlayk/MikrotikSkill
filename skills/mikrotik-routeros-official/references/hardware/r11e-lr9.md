@@ -1,8 +1,8 @@
 # R11e-LR9
 
-> R11e-LR9 - LR mPCIe Gateway module. It can be integrated into a RouterBOARD product with mPCIe slot. Requires Lora package installation to configure in RouterOS.
+> User manual for the MikroTik R11e-LR9: configuration, specifications, safety warnings and regulatory compliance. R11e-LR9 - LR mPCIe Gateway module.
 
-![](./img/api_r11e-lr9.webp)
+![R11e-LR9](./img/api_r11e-lr9.webp)
 
 R11e-LR9 - LR mPCIe Gateway module. It can be integrated into a RouterBOARD product with mPCIe slot. Requires Lora package installation to configure in RouterOS.
 
@@ -42,20 +42,20 @@ R11e-LR9 for professional use. Each of the cards comes in ESD protective packagi
 - Locate miniPCIe slot on your device;
 - Unscrew two factory attached screws;
 
-![](../img/worddav858d70e514f5f460711d36395eb0db47.webp)
+![R11e-LR2 module in the device with arrows at the two screws and the thermal pad](../img/worddav858d70e514f5f460711d36395eb0db47.webp)
 
-![](../img/worddav20cbdaef825269f3f18d531047ca6ce5.webp)
+![Thermal pad placed over the module on the board](../img/worddav20cbdaef825269f3f18d531047ca6ce5.webp)
 
 - Optionally you can use the thermal pad by placing it under the card, the thermal pad is not included in the package;
 - Install the module to the miniPCIe slot and secure it with previously removed screws. Tightening torque 0,3 Nm.
 
-![](../img/worddav1bf0c4f4ae96a27e4f57fd4fd3359c7a.webp)
+![Installing the module on the board and the board in the case](../img/worddav1bf0c4f4ae96a27e4f57fd4fd3359c7a.webp)
 
 ## Connecting to the antenna
 
 If your device does not have internal antennas, it is possible to connect to the external antennas by adding cable connectors, product code — [ACSMAUFL](https://mikrotik.com/product/acsmaufl). Please connect and disconnect the antenna, when the device is turned off!
 
-![](./img/worddav85027cfdafde63daba8ed361a5d5b66c.webp)
+![R11e-LR9 module with an arrow at the antenna connector](./img/worddav85027cfdafde63daba8ed361a5d5b66c.webp)
 
 - Attach antenna cable to the connector on the module:
 
@@ -87,7 +87,7 @@ Down port: (Usually it's 1700)
 - Click OK to save.
 - The configuration is done.
 
-## Specifications
+## Using the module in other devices
 
 The module can be installed on the miniPCIe to USB adapter and used in any of our devices with a USB slot and installed Lora package.
 
@@ -131,7 +131,7 @@ To avoid pollution of the environment, please separate the device from household
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
 

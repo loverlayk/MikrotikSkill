@@ -1,8 +1,8 @@
 # hAP be lite
 
-> The hAP be lite is a compact Wi-Fi 7 router and access point powered over USB-C. It has dual-band 802.11be radios (2.4 GHz dual-chain, 5 GHz triple-chain), Wi-Fi 7 Multi-Link Operation, three Gigabit Ethernet ports,...
+> User manual for the MikroTik hAP be lite (A42G-HbeP): first-time setup, powering, ports, configuration, buttons, specifications and safety. The hAP be lite is a compact Wi-Fi 7 router and access point powered over USB-C.
 
-![](./img/api_a42g-hbep.jpg)
+![hAP be lite](./img/api_a42g-hbep.jpg)
 
 ## [hAP be lite](https://mikrotik.com/product/hap_be_lite) (A42G-HbeP)
 

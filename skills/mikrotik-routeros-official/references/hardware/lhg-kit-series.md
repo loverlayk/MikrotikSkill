@@ -1,8 +1,8 @@
 # LHG kit-series
 
-> Exposure to Radio Frequency Radiation: This MikroTik equipment complies with the FCC, IC, and European Union radiation exposure limits set forth for an uncontrolled environment. This MikroTik device should be...
+> User manual for the MikroTik LHG kit-series: first-time setup, powering, ports, mounting, configuration, buttons, accessories, specifications, safety warnings and regulatory compliance.
 
-![](./img/api_rblhgr_r11e-lte6.webp)
+![LHG kit-series](./img/api_rblhgr_r11e-lte6.webp)
 
 :::info[This article covers]
 
@@ -70,7 +70,7 @@ Optional - to access the miniPCIe slot, the opening of the unit top cover is req
 *The mounting and configuration of this device should be done by a qualified person.*
 Follow these steps:
 
-![](../img/image2020-2-11_12-52-24.webp)
+![LHG case cover opening in four steps with a screwdriver in the slots](../img/image2020-2-11_12-52-24.webp)
 
 Additional Caution when lifting up the cover, do not force it with sharp objects.
 
@@ -83,7 +83,7 @@ Replacing a miniPCIe module should be done by a qualified person, follow safety 
 - Open the upper cover as shown in instruction previously;
 - The antenna is located underneath PCB;
 - Locate the miniPCIe slot on the PCB and remove two factory attached screws;
-![](../img/worddav1e90809e529db3204bdc0723606664be.webp)
+![LHG kit miniPCIe area on the board with numbered arrows 4, 5, 6 and 8](../img/worddav1e90809e529db3204bdc0723606664be.webp)
 - Attach provided a thick thermal pad to the card, and install the card into miniPCIe slot so that the thermal pad is between PCB and card;
 - Insert your desired card;
 - The secure card is in place using previously removed two screws;
@@ -105,7 +105,7 @@ Maximum power consumption 6 W.
 
 ## Mounting
 
-![](../img/worddav1da210ea0b3e561fb1c3ae605bd31feb.webp)
+![LHG dish mounted on a pole with metal rings and numbered arrows, with a close-up of the mounting slot](../img/worddav1da210ea0b3e561fb1c3ae605bd31feb.webp)
 
 - Slide the included metallic mounting rings into the two slots on the back of the antenna dish.
 - Attach the unit to a pole, with the Ethernet port pointing downward.
@@ -127,7 +127,7 @@ For recovery purposes, it is possible to boot the device for reinstallation, see
 
 The package includes the following accessories that come with the device:
 
-![](../img/image2020-2-11_12-55-40.webp)
+![LHG kit accessories: 24 V 0.38 A power adapter, PoE injector, two metal rings and K-LHG kit](../img/image2020-2-11_12-55-40.webp)
 
 ## Extension slots and ports
 
@@ -164,7 +164,7 @@ To avoid pollution of the environment, separate the device from household waste 
 | RBLHGR&R11e-LTE6 | TV7R11ELTE6 |
 | RBLHGR&R11e-LTE-US | TV7R11ELTE |
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
@@ -203,7 +203,7 @@ Cet equipement est conforme aux limites d'exposition au rayonnement IC definies 
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -215,7 +215,7 @@ Cet equipement est conforme aux limites d'exposition au rayonnement IC definies 
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

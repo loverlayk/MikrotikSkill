@@ -1,10 +1,10 @@
 # Quick Guide G6
 
-> Models: RB912UAG-5HPnD-OUT (BaseBox 5), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple), RB911G-5HPacD-NB (NetBox 5), RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM...
+> Quick guide G6 with first steps, safety and regulatory information for the MikroTik RB912UAG-5HPnD-OUT (BaseBox 5), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple), RB911G-5HPacD-NB (NetBox 5), RB922UAGS-5HPacT-NM...
 
 **Models: RB912UAG-5HPnD-OUT (BaseBox 5), RB921UAGS-5SHPacT-NM (NetMetal 5SHP triple), RB911G-5HPacD-NB (NetBox 5), RB922UAGS-5HPacT-NM (NetMetal 5 triple), RB922UAGS-5HPacD-NM (NetMetal 5), RB921UAGS-5SHPacD-NM (NetMetal 5SHP)**
 
-![](./img/mt_logo_arrow.png)
+![MikroTik logo](./img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -21,7 +21,7 @@ It is the end users' responsibility to follow local country regulations, includi
 *Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
 *MikroTik devices are for professional use. If you do not have qualifications please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/en.badge.png)
+![QR code for the latest online version of the manual](./img/qr/en.badge.png)
 
 Depending on the antenna used, you must set its gain and set the installation setting to '*Outdoor*'. This is to ensure that EIRP meets the limit set by the local authorities. This is done in the Quickset menu.
 
@@ -54,6 +54,7 @@ Depending on the antenna used, you must set its gain and set the installation se
 **Exposure to Radio Frequency Radiation:** This MikroTik equipment complies with the FCC, IC, and European Union radiation exposure limits set forth for an uncontrolled environment. This MikroTik device should be installed and operated no closer than 375 centimeters from your body, occupational user, or the general public.
 
 Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
+
 ## BG - Български. Бързо ръководство
 
 :::warning
@@ -68,7 +69,7 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [https://mt.lv/help-bg](https://mt.lv/help-bg)*
 *Устройствата MikroTik са за професионална употреба. Ако нямате квалификация, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/bg.badge.png)
+![QR code for the latest online version of the manual](./img/qr/bg.badge.png)
 
 В зависимост от използваната антена, трябва да зададете нейното усилване и да зададете настройката за инсталиране на '*Outdoor*. Това е за да се гарантира, че EIRP отговаря на ограничението, определено от местните власти. Това се прави в менюто за бърз набор.
 
@@ -101,6 +102,7 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 **Излагане на радиочестотно излъчване:** Това оборудване MikroTik отговаря на ограниченията за радиация на радиационната радиация FCC, IC и Европейския съюз, определени за неконтролирана среда. Това устройство MikroTik трябва да бъде инсталирано и експлоатирано на не по-малко от 375 сантиметра от вашето тяло, професионален потребител или широката общественост.
 
 Производител: Mikrotikls SIA, Unijas 2, Рига, Латвия, LV1039.
+
 ## CS - Česko. Rychlý průvodce
 
 :::warning
@@ -115,7 +117,7 @@ Je odpovědností koncových uživatelů dodržovat místní předpisy, včetně
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)*
 *Zařízení MikroTik jsou určena pro profesionální použití. Pokud nemáte kvalifikaci, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/cs.badge.png)
+![QR code for the latest online version of the manual](./img/qr/cs.badge.png)
 
 V závislosti na použité anténě musíte nastavit její zisk a nastavit instalační nastavení na „*Outdoor*“. Tím je zajištěno, že EIRP splňuje limit stanovený místními úřady. To se provádí v nabídce Quickset.
 
@@ -148,6 +150,7 @@ V závislosti na použité anténě musíte nastavit její zisk a nastavit insta
 **Vystavení vysokofrekvenčnímu záření:** Toto zařízení MikroTik splňuje limity pro ozáření FCC, IC a Evropské unie stanovené pro nekontrolované prostředí. Toto zařízení MikroTik by mělo být instalováno a provozováno ne dále než 375 centimetrů od těla, profesionálního uživatele nebo široké veřejnosti.
 
 Výrobce: Mikrotikls SIA, Unijas 2, Riga, Lotyšsko, LV1039.
+
 ## DA - Dansk. Hurtig guide
 
 :::warning
@@ -162,7 +165,7 @@ Det er slutbrugerens ansvar at følge lokale landes regler, herunder drift inden
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)*
 *MikroTik-enheder er til professionel brug. Hvis du ikke har kvalifikationer, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/da.badge.png)
+![QR code for the latest online version of the manual](./img/qr/da.badge.png)
 
 Afhængigt af den anvendte antenne skal du indstille dens forstærkning og indstille installationsindstillingen til '*Outdoor*'. Dette er for at sikre, at EIRP overholder den grænse, der er fastsat af de lokale myndigheder. Dette gøres i Quickset-menuen.
 
@@ -195,6 +198,7 @@ Afhængigt af den anvendte antenne skal du indstille dens forstærkning og indst
 **Eksponering for radiofrekvensstråling:** Dette MikroTik-udstyr overholder FCC, IC og EU's strålingseksponeringsgrænser, der er fastsat for et ukontrolleret miljø. Denne MikroTik-enhed skal installeres og betjenes ikke nærmere 375 centimeter fra din krop, erhvervsbruger eller offentligheden.
 
 Producent: Mikrotikls SIA, Unijas 2, Riga, Letland, LV1039.
+
 ## DE - Deutsche. Kurzanleitung
 
 :::warning
@@ -209,7 +213,7 @@ Es liegt in der Verantwortung des Endbenutzers, die örtlichen Vorschriften zu b
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de)*
 *MikroTik-Geräte sind für den professionellen Einsatz bestimmt. Wenn Sie keine Qualifikationen haben, suchen Sie bitte einen Berater [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/de.badge.png)
+![QR code for the latest online version of the manual](./img/qr/de.badge.png)
 
 Abhängig von der verwendeten Antenne müssen Sie die Verstärkung einstellen und die Installationseinstellung auf „*Outdoor*“ stellen. Dies soll sicherstellen, dass EIRP die von den lokalen Behörden festgelegten Grenzwerte einhält. Dies erfolgt im-Quickset-Menü.
 
@@ -242,6 +246,7 @@ Abhängig von der verwendeten Antenne müssen Sie die Verstärkung einstellen un
 **Exposition gegenüber hochfrequenter Strahlung:** Dieses MikroTik-Gerät entspricht den FCC-, IC- und EU-Grenzwerten für die Strahlenexposition in unkontrollierten Umgebungen. Dieses MikroTik-Gerät sollte nicht näher als 375 Zentimeter von Ihrem Körper, berufsmäßigen Verwender oder der Öffentlichkeit entfernt installiert und betrieben werden.
 
 Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
+
 ## EL - Ελληνικά. Γρήγορος οδηγός
 
 :::warning
@@ -256,7 +261,7 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)*
 *Οι συσκευές MikroTik προορίζονται για επαγγελματική χρήση. Εάν δεν έχετε τα προσόντα παρακαλώ ζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/el.badge.png)
+![QR code for the latest online version of the manual](./img/qr/el.badge.png)
 
 Ανάλογα με την κεραία που χρησιμοποιείται, πρέπει να ρυθμίσετε το κέρδος της και να ορίσετε τη ρύθμιση εγκατάστασης σε «*Outdoor*». Με τον τρόπο αυτό διασφαλίζεται ότι το EIRP πληροί το όριο που έχουν οριστεί από τις τοπικές αρχές. Αυτό γίνεται στο μενού Quickset.
 
@@ -289,6 +294,7 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 **Έκθεση σε ακτινοβολία ραδιοσυχνοτήτων:** Αυτός ο εξοπλισμός MikroTik συμμορφώνεται με τα όρια έκθεσης ακτινοβολίας FCC, IC και Ευρωπαϊκής Ένωσης που καθορίζονται για ανεξέλεγκτο περιβάλλον. Αυτή η συσκευή MikroTik πρέπει να εγκατασταθεί και να λειτουργήσει σε απόσταση μικρότερη από 375 εκατοστά από το σώμα σας, το επαγγελματικό χρήστη ή το ευρύ κοινό.
 
 Κατασκευαστής: Mikrotikls SIA, Unijas 2, Ρίγα, Λετονία, LV1039.
+
 ## ES - Español. Guía rápida
 
 :::warning
@@ -303,7 +309,7 @@ Es responsabilidad del usuario final seguir las regulaciones locales del país, 
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)*
 *Los dispositivos MikroTik son para uso profesional. Si no tiene calificaciones, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/es.badge.png)
+![QR code for the latest online version of the manual](./img/qr/es.badge.png)
 
 Dependiendo de la antena utilizada, debe establecer su ganancia y establecer la configuración de instalación en '*Outdoor*'. Esto es para garantizar que el PIRE cumpla con el límite establecido por las autoridades locales. Esto se hace en el menú Quickset.
 
@@ -352,6 +358,7 @@ Fabricante: Mikrotikls SIA, Unijas 2, Riga, LV-1039, Latvia.
 País De Origen: Letonia; Lituania; China (Republica Popular); Estados Unidos De America; Mexico.
 
 Por favor contacte a su distribuidor local para preguntas regionales específicas. La lista de importadores se puede encontrar en nuestra página de inicio – https://mikrotik.com/buy/latinamerica/mexico.
+
 ## ET - Eestlane. Kiirjuhend
 
 :::warning
@@ -366,7 +373,7 @@ Lõppkasutajate kohustus on järgida kohaliku riigi seadusi, sealhulgas toimimis
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)*
 *MikroTik seadmed on mõeldud professionaalseks kasutamiseks. Kui teil pole kvalifikatsiooni, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/et.badge.png)
+![QR code for the latest online version of the manual](./img/qr/et.badge.png)
 
 Sõltuvalt kasutatavast antennist peate määrama selle võimenduse ja seadma paigaldussäteteks '*Outdoor*'. Selle eesmärk on tagada, et EIRP vastaks kohalike omavalitsuste seatud piirmääradele. Seda tehakse menüüs Quickset.
 
@@ -399,6 +406,7 @@ Sõltuvalt kasutatavast antennist peate määrama selle võimenduse ja seadma pa
 **Raadiosagedusliku kiirgusega kokkupuude:** see MikroTik seade vastab FCC, IC ja Euroopa Liidu kiirguskontrolli piirnormidele, mis on kehtestatud kontrollimatu keskkonna jaoks. Seda MikroTiku seadet tuleks paigaldada ja kasutada mitte kaugemal kui 375 sentimeetrit kehast, tööga seotud kasutajast või üldsusest.
 
 Tootja: Mikrotikls SIA, Unijas 2, Riia, Läti, LV1039.
+
 ## FI - Suomalainen. Pikaopas
 
 :::warning
@@ -413,7 +421,7 @@ Loppukäyttäjien vastuulla on noudattaa paikallisia maalakeja, mukaan lukien to
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)*
 *MikroTik-laitteet on tarkoitettu ammattikäyttöön. Jos sinulla ei ole pätevyyttä, ota yhteys konsulttiin [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/fi.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fi.badge.png)
 
 Käytettävän antennin mukaan sinun on asetettava sen vahvistus ja asetettava asennusasetukseksi "*Outdoor*". Tällä varmistetaan, että EIRP noudattaa paikallisten viranomaisten asettamia rajoituksia. Tämä tehdään Quickset -valikossa.
 
@@ -446,6 +454,7 @@ Käytettävän antennin mukaan sinun on asetettava sen vahvistus ja asetettava a
 **Radiotaajuussäteilyaltistus:** Tämä MikroTik-laite on FCC: n, IC: n ja Euroopan unionin säteilyaltistusrajojen mukainen, jotka on asetettu hallitsemattomalle ympäristölle. Tämä MikroTik-laite tulisi asentaa ja käyttää vain lähempänä kuin 375 senttimetriä kehosta, ammattilaisista käyttäjistä tai yleisöstä.
 
 Valmistaja: Mikrotikls SIA, Unijas 2, Riika, Latvia, LV1039.
+
 ## FR - Français. Guide rapide
 
 :::warning
@@ -460,7 +469,7 @@ Il est de la responsabilité des utilisateurs finaux de suivre les réglementati
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)*
 *Les appareils MikroTik sont destinés à un usage professionnel. Si vous n'avez pas de qualifications, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/fr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fr.badge.png)
 
 Selon l'antenne utilisée, vous devez régler son gain et régler le paramètre d'installation sur 'O *utdoor*. Il s'agit de garantir que l'EIRP respecte la limite fixée par les autorités locales. Cela se fait dans le menu Quickset.
 
@@ -493,6 +502,7 @@ Selon l'antenne utilisée, vous devez régler son gain et régler le paramètre 
 **Exposition aux rayonnements radiofréquences:** cet équipement MikroTik est conforme aux limites d'exposition aux rayonnements FCC, IC et Union européenne établies pour un environnement non contrôlé. Cet appareil MikroTik doit être installé et utilisé à au moins 375 centimètres de votre corps, de l'utilisateur professionnel ou du grand public.
 
 Fabricant: Mikrotikls SIA, Unijas 2, Riga, Lettonie, LV1039.
+
 ## HI - हिंदी. त्वरित मार्गदर्शिका
 
 :::warning
@@ -508,7 +518,7 @@ Fabricant: Mikrotikls SIA, Unijas 2, Riga, Lettonie, LV1039.
 *अतिरिक्त जानकारी के साथ आपकी भाषा में सॉफ़्टवेयर के लिए कॉन्फ़िगरेशन मैनुअल [https://mt.lv/help](https://mt.lv/help) पर उपलब्ध है।*
 *MikroTik डिवाइस पेशेवर उपयोग के लिए हैं। यदि आपके पास योग्यता नहीं है, तो कृपया किसी सलाहकार से संपर्क करें [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/hi.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hi.badge.png)
 
 *उपयोग किए गए एंटीना के आधार पर, आपको उसका गेन सेट करना होगा और इंस्टॉलेशन सेटिंग को 'आउटडोर' पर सेट करना होगा। यह सुनिश्चित करने के लिए कि EIRP स्थानीय अधिकारियों द्वारा निर्धारित सीमा को पूरा करता है। यह क्विकसेट मेनू में किया जाता है।*
 
@@ -540,6 +550,7 @@ Fabricant: Mikrotikls SIA, Unijas 2, Riga, Lettonie, LV1039.
 **रेडियो आवृत्ति विकिरण के संपर्क में:** यह माइक्रोटिक उपकरण अनियंत्रित वातावरण के लिए निर्धारित FCC, IC और यूरोपीय संघ की विकिरण जोखिम सीमाओं का अनुपालन करता है। इस माइक्रोटिक उपकरण को आपके शरीर, व्यावसायिक उपयोगकर्ता या आम जनता से 375 सेंटीमीटर से कम दूरी पर स्थापित और संचालित नहीं किया जाना चाहिए।
 
 निर्माता: माइक्रोटिकल्स एसआईए, यूनिजास 2, रीगा, लातविया, LV1039।
+
 ## HR - Hrvatski. Brzi vodič
 
 :::warning
@@ -554,7 +565,7 @@ Odgovornost krajnjih korisnika je da slijede lokalne propise, uključujući rad 
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)*
 *MikroTik uređaji su za profesionalnu upotrebu. Ako nemate kvalifikacije, potražite savjetnika [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/hr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hr.badge.png)
 
 Ovisno o anteni koja se koristi, morate postaviti njezino i postaviti postavku instalacije na '*Outdoor*'. Time se osigurava da EIRP ispunjava ograničenje koje su postavile lokalne vlasti. To se događa u izborniku Quickset.
 
@@ -587,6 +598,7 @@ Ovisno o anteni koja se koristi, morate postaviti njezino i postaviti postavku i
 **Izloženost radiofrekvencijskom zračenju:** Ova oprema MikroTik udovoljava ograničenjima izloženosti zračenju FCC, IC i Europske unije utvrđenim za nekontrolirano okruženje. Ovaj MikroTik uređaj treba instalirati i upravljati ne više od 375 centimetara od vašeg tijela, profesionalnog korisnika ili šire javnosti.
 
 Proizvođač: Mikrotikls SIA, Unijas 2, Riga, Latvija, LV1039.
+
 ## HU - Magyar. Gyors útmutató
 
 :::warning
@@ -601,7 +613,7 @@ A végfelhasználók felelőssége a helyi országos előírások betartása, id
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)*
 *A MikroTik eszközök professzionális használatra készültek. Ha nem rendelkezik képesítéssel, kérjen tanácsadót [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/hu.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hu.badge.png)
 
 A használt antennától függően be kell állítania annak erősítését, és a telepítési beállítást "*Outdoor*"-re kell állítani. Ennek célja annak biztosítása, hogy az EIRP megfeleljen a helyi hatóságok által meghatározott határértéknek. Ez a Quickset menüben történik.
 
@@ -634,6 +646,7 @@ A használt antennától függően be kell állítania annak erősítését, és
 **Rádiófrekvencia-sugárzás:** Ez a MikroTik berendezés megfelel az FCC, IC és az Európai Unió sugárterhelési határértékeinek, amelyeket egy ellenőrizetlen környezetre vonatkoznak. Ezt a MikroTik készüléket a testétől, a munkahelyi használótól vagy a lakosságtól legfeljebb 375 centiméter távolságra kell telepíteni és működtetni.
 
 Gyártó: Mikrotikls SIA, Unijas 2, Riga, Lettország, LV1039.
+
 ## ID - Bahasa Indonesia. Panduan Cepat
 
 :::warning
@@ -648,7 +661,7 @@ Pengguna akhir bertanggung jawab untuk mengikuti peraturan negara setempat, term
 *Panduan konfigurasi untuk software dalam bahasa Anda dan informasi tambahan dapat ditemukan di [https://mt.lv/help](https://mt.lv/help)*
 *Perangkat MikroTik ditujukan untuk penggunaan profesional. Jika Anda tidak memiliki kualifikasi silakan mencari konsultan [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/id.badge.png)
+![QR code for the latest online version of the manual](./img/qr/id.badge.png)
 
 Bergantung pada antena yang digunakan, Anda harus menyetel penguatannya dan menyetel setelan pemasangan ke 'Luar Ruangan'. Hal ini untuk memastikan bahwa EIRP memenuhi batas yang ditetapkan oleh otoritas setempat. Ini dilakukan di menu Quickset.
 
@@ -681,6 +694,7 @@ Bergantung pada antena yang digunakan, Anda harus menyetel penguatannya dan meny
 **Paparan Radiasi Frekuensi Radio:** Peralatan MikroTik ini mematuhi batas paparan radiasi FCC, IC, dan Uni Eropa yang ditetapkan untuk lingkungan yang tidak terkendali. Perangkat MikroTik ini sebaiknya dipasang dan dioperasikan tidak lebih dekat dari 375 sentimeter dari tubuh Anda, pengguna pekerjaan, atau masyarakat umum.
 
 Pabrikan: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
+
 ## IT - Italiano. Guida veloce
 
 :::warning
@@ -695,7 +709,7 @@ Questo dispositivo deve essere aggiornato a RouterOS v7.10.1 o alla versione pi�
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)*
 *I dispositivi MikroTik sono per uso professionale. Se non si dispone di qualifiche, consultare un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/it.badge.png)
+![QR code for the latest online version of the manual](./img/qr/it.badge.png)
 
 A seconda dell'antenna utilizzata, è necessario impostare il suo guadagno e impostare l'impostazione di installazione su '*Outdoor*'. Questo per garantire che l'EIRP soddisfi il limite fissato dalle autorità locali. Questo viene fatto nel menu Quickset.
 
@@ -728,6 +742,7 @@ A seconda dell'antenna utilizzata, è necessario impostare il suo guadagno e imp
 **Esposizione alle radiazioni di radiofrequenza:** questa apparecchiatura MikroTik è conforme ai limiti di esposizione alle radiazioni FCC, IC e dell'Unione Europea stabiliti per un ambiente non controllato. Questo dispositivo MikroTik deve essere installato e utilizzato a una distanza non inferiore a 375 centimetri dal proprio corpo, utente professionale o pubblico.
 
 Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
+
 ## IS - Íslensku. Fljótur leiðarvísir
 
 :::warning
@@ -742,7 +757,7 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is)*
 *MikroTik tæki eru til atvinnu notkunar. Ef þú ert ekki með hæfi vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/is.badge.png)
+![QR code for the latest online version of the manual](./img/qr/is.badge.png)
 
 Það fer eftir loftnetinu sem er notað, þú verður að stilla styrk þess og stilla uppsetningarstillinguna á '*Outdoor*'. Þetta er til að tryggja að EIRP uppfylli þau mörk sem sveitarfélögin hafa sett. Þetta er gert í Quickset valmyndinni.
 
@@ -775,6 +790,7 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 **Útsetning fyrir útvarpsbylgjugeislun:** Þessi MikroTik búnaður er í samræmi við FCC, IC og geislunarmörk Evrópusambandsins sem sett eru fyrir stjórnlaust umhverfi. Þetta MikroTik tæki ætti að vera sett upp og starfrækt ekki nær 375 sentímetrum frá líkama þínum, atvinnu notanda eða almenningi.
 
 Framleiðandi: Mikrotikls SIA, Unijas 2, Riga, Lettlandi, LV1039.
+
 ## NO - Norsk. Hurtiginnføring
 
 :::warning
@@ -789,7 +805,7 @@ Det er sluttbrukernes ansvar å følge lokale lands forskrifter, inkludert drift
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)*
 *MikroTik-enheter er til profesjonell bruk. Hvis du ikke har kvalifikasjoner, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/no.badge.png)
+![QR code for the latest online version of the manual](./img/qr/no.badge.png)
 
 Avhengig av hvilken antenne du bruker, må du stille inn dens forsterkning og sette installasjonsinnstillingen til "*Outdoor*". Dette for å sikre at EIRP oppfyller grensen satt av lokale myndigheter. Dette gjøres i Quickset-menyen.
 
@@ -822,6 +838,7 @@ Avhengig av hvilken antenne du bruker, må du stille inn dens forsterkning og se
 **Eksponering for radiofrekvensstråling:** Dette MikroTik-utstyret er i samsvar med FCC, IC og EUs strålingseksponeringsgrenser som er angitt for et ukontrollert miljø. Denne MikroTik-enheten skal installeres og betjenes ikke nærmere enn 375 centimeter fra kroppen din, yrkesbrukeren eller allmennheten.
 
 Produsent: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
+
 ## LT - Lietuvis. Trumpas vadovas
 
 :::warning
@@ -836,7 +853,7 @@ Galutiniai vartotojai yra atsakingi už vietinių šalies įstatymų laikymąsi,
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)*
 *„MikroTik“ prietaisai yra skirti profesionaliam naudojimui. Jei neturite kvalifikacijos, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/lt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lt.badge.png)
 
 Priklausomai nuo naudojamos antenos, turite nustatyti jos stiprinimą ir nustatyti diegimo nustatymą į „*Outdoor*“. Tuo siekiama užtikrinti, kad EIRP atitiktų vietos valdžios nustatytą ribą. Tai atliekama „Webfig Quickset“ meniu.
 
@@ -869,6 +886,7 @@ Priklausomai nuo naudojamos antenos, turite nustatyti jos stiprinimą ir nustaty
 **Radijo dažnio spinduliuotės poveikis:** Ši „MikroTik“ įranga atitinka FCC, IC ir Europos Sąjungos radiacijos poveikio ribas, nustatytas nekontroliuojamai aplinkai. Šis „MikroTik“ prietaisas turėtų būti įmontuotas ir valdomas ne arčiau kaip 375 centimetrų atstumu nuo jūsų kūno, profesinio vartotojo ar plačiosios visuomenės.
 
 Gamintojas: Mikrotikls SIA, Unijas 2, Ryga, Latvija, LV1039.
+
 ## LV - Latviešu. Īsa rokasgrāmata
 
 :::warning
@@ -883,7 +901,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 *Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv)*
 *MikroTik ierīces ir paredzētas profesionālai lietošanai. Ja jums nav kvalifikācijas, lūdzu, meklējiet konsultanta palīdzību [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/lv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lv.badge.png)
 
 Atkarībā no izmantotās antenas jums jāiestata tās pastiprinājums un instalācijas iestatījums uz '*Outdoor*. Tas ir paredzēts, lai EIRP atbilstu vietējo iestāžu noteiktajiem ierobežojumiem. Tas tiek veikts Quickset izvēlnē.
 
@@ -916,6 +934,7 @@ Atkarībā no izmantotās antenas jums jāiestata tās pastiprinājums un instal
 **Radiofrekvences starojuma iedarbība:** Šī MikroTik iekārta atbilst FCC, IC un Eiropas Savienības radiācijas iedarbības ierobežojumiem, kas noteikti nekontrolētai videi. Šī MikroTik ierīce jāuzstāda un jādarbina ne tuvāk par 375 centimetriem no ķermeņa, profesionāla lietotāja vai plašas sabiedrības.
 
 Ražotājs: Mikrotikls SIA, Ūnijas 2, Rīga, Latvija, LV1039.
+
 ## MT - Malti. Gwida Quick
 
 :::warning
@@ -930,7 +949,7 @@ Hija r-responsabbiltà tal-utenti finali li jsegwu r-regolamenti lokali tal-pajj
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)*
 *L-apparat MikroTik huwa għal użu professjonali. Jekk m'għandekx kwalifiki jekk jogħġbok fittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/mt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/mt.badge.png)
 
 Jiddependi fuq l-antenna użata, trid tissettja l-gwadann tagħha u ssettja l-issettjar tal-installazzjoni għal '*Outdoor*. Dan biex jiżgura li l-EIRP jilħaq il-limitu stabbilit mill-awtoritajiet lokali. Dan isir fil-menu tal-Webfig Quickset.
 
@@ -963,6 +982,7 @@ Jiddependi fuq l-antenna użata, trid tissettja l-gwadann tagħha u ssettja l-is
 **Esponiment għal Radjazzjoni ta 'Frekwenza tar-Radju:** Dan it-tagħmir MikroTik jikkonforma mal-limiti ta' esponiment ta 'FCC, IC u l-Unjoni Ewropea għar-radjazzjoni stabbiliti għal ambjent mhux kontrollat. Dan l-apparat MikroTik għandu jkun installat u jitħaddem mhux eqreb minn 375 ċentimetru minn ġismek, l-utent okkupazzjonali jew il-pubbliku ġenerali.
 
 Manifattur: Mikrotikls SIA, Unijas 2, Riga, il-Latvja, LV1039.
+
 ## NL - Nederlands. Snelgids
 
 :::warning
@@ -977,7 +997,7 @@ Het is de verantwoordelijkheid van de eindgebruiker om de lokale landelijke voor
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl)*
 *MikroTik-apparaten zijn voor professioneel gebruik. Als u geen kwalificaties hebt, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/nl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/nl.badge.png)
 
 Afhankelijk van de gebruikte antenne, moet u de versterking instellen en de installatie-instelling op '*Outdoor*' zetten. Dit is om ervoor te zorgen dat EIRP voldoet aan de limiet die door de lokale autoriteiten is vastgesteld. Dit gebeurt in het Quickset-menu.
 
@@ -1010,6 +1030,7 @@ Afhankelijk van de gebruikte antenne, moet u de versterking instellen en de inst
 **Blootstelling aan radiofrequente straling:** deze MikroTik-apparatuur voldoet aan de FCC-, IC- en EU-limieten voor blootstelling aan straling die zijn vastgelegd voor een ongecontroleerde omgeving. Dit MikroTik-apparaat moet worden geïnstalleerd en bediend op niet meer dan 375 centimeter van uw lichaam, beroepsgebruiker of het grote publiek.
 
 Fabrikant: Mikrotikls SIA, Unijas 2, Riga, Letland, LV1039.
+
 ## PL - Polskie. Szybka porada
 
 :::warning
@@ -1024,7 +1045,7 @@ Użytkownicy końcowi są zobowiązani do przestrzegania lokalnych przepisów kr
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)*
 *Urządzenia MikroTik są przeznaczone do użytku profesjonalnego. Jeśli nie masz kwalifikacji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/pl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pl.badge.png)
 
 W zależności od zastosowanej anteny należy ustawić jej wzmocnienie i ustawić ustawienie instalacji na '*Outdoor*'. Ma to na celu zapewnienie, że EIRP spełnia limit określony przez władze lokalne. Odbywa się to w menu szybkiego zestawu.
 
@@ -1057,6 +1078,7 @@ W zależności od zastosowanej anteny należy ustawić jej wzmocnienie i ustawi�
 **Ekspozycja na promieniowanie o częstotliwości radiowej:** To urządzenie MikroTik jest zgodne z limitami ekspozycji na promieniowanie FCC, IC i Unii Europejskiej określonymi dla niekontrolowanego środowiska. To urządzenie MikroTik powinno być instalowane i obsługiwane nie bliżej niż 375 centymetrów od ciała, użytkownika zawodowego lub ogółu społeczeństwa.
 
 Producent: Mikrotikls SIA, Unijas 2, Riga, Łotwa, LV1039.
+
 ## PT - Português. Guia rápido
 
 :::warning
@@ -1071,7 +1093,7 @@ Este dispositivo precisa ser atualizado para o RouterOS v7.10.1 ou a versão mai
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)*
 *Os dispositivos MikroTik são para uso profissional. Se você não possui qualificações, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/pt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pt.badge.png)
 
 Dependendo da antena usada, você deve definir seu ganho e definir a configuração de instalação para '*Outdoor*'. Isso é para garantir que o PIRP atenda ao limite estabelecido pelas autoridades locais. Isso é feito no menu Quickset.
 
@@ -1104,6 +1126,7 @@ Dependendo da antena usada, você deve definir seu ganho e definir a configuraç
 **Exposição à radiação de radiofrequência:** Este equipamento MikroTik está em conformidade com os limites de exposição à radiação da FCC, IC e União Europeia estabelecidos para um ambiente não controlado. Este dispositivo MikroTik deve ser instalado e operado a menos de 375 centímetros de seu corpo, usuário ocupacional ou público em geral.
 
 Fabricante: Mikrotikls SIA, Unijas 2, Riga, Letônia, LV1039.
+
 ## RO - Română. Ghid rapid
 
 :::warning
@@ -1118,7 +1141,7 @@ Este responsabilitatea utilizatorilor finali să urmeze reglementările locale a
 *Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro)*
 *Dispozitivele MikroTik sunt destinate utilizării profesionale. Dacă nu aveți calificări, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/ro.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ro.badge.png)
 
 În funcție de antena folosită, trebuie să setați câștigul acesteia și să setați setarea de instalare la „*Outdoor*”. Acest lucru se asigură că EIRP respectă limita stabilită de autoritățile locale. Acest lucru se face în meniul Quickset.
 
@@ -1151,6 +1174,7 @@ Este responsabilitatea utilizatorilor finali să urmeze reglementările locale a
 **Expunerea la radiații de frecvență radio:** Acest echipament MikroTik respectă limitele de expunere la radiații FCC, IC și Uniunea Europeană stabilite pentru un mediu necontrolat. Acest dispozitiv MikroTik ar trebui instalat și funcționat la cel mult 375 centimetri de corpul dvs., de utilizatorul ocupațional sau de publicul larg.
 
 Producător: Mikrotikls SIA, Unijas 2, Riga, Letonia, LV1039.
+
 ## SK - Slovenský. Stručný návod
 
 :::warning
@@ -1165,7 +1189,7 @@ Je na koncových užívateľoch, aby dodržiavali miestne predpisy krajiny, vrá
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk)*
 *Zariadenia MikroTik sú určené pre profesionálne použitie. Ak nemáte kvalifikáciu, obráťte sa na konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/sk.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sk.badge.png)
 
 V závislosti od použitej antény musíte nastaviť jej a nastaviť inštalačné nastavenie na „*Outdoor*“. Tým sa zabezpečí, aby EIRP spĺňal limit stanovený miestnymi orgánmi. Toto sa vykonáva v ponuke Quickset.
 
@@ -1198,6 +1222,7 @@ V závislosti od použitej antény musíte nastaviť jej a nastaviť inštalačn
 **Vystavenie vysokofrekvenčnému žiareniu:** Toto zariadenie MikroTik spĺňa limity vystavenia žiareniu FCC, IC a Európskej únie stanovené pre nekontrolované prostredie. Toto zariadenie MikroTik by malo byť nainštalované a prevádzkované nie ďalej ako 375 centimetrov od vášho tela, profesionálneho používateľa alebo širokej verejnosti.
 
 Výrobca: Mikrotikls SIA, Unijas 2, Riga, Lotyšsko, LV1039.
+
 ## SL - Slovenščina. Hitri vodnik
 
 :::warning
@@ -1212,7 +1237,7 @@ Končni uporabniki so odgovorni za sledenje lokalnim predpisom, vključno z delo
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)*
 *Naprave MikroTik so namenjene profesionalni uporabi. Če nimate kvalifikacij, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/sl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sl.badge.png)
 
 Glede na uporabljeno anteno morate nastaviti njeno ojačanje in nastavitev namestitve na "*Outdoor*". Tako bi zagotovili, da bo EIRP izpolnjeval omejitev, ki so jo postavile lokalne oblasti. To se naredi v meniju Quickfset.
 
@@ -1245,6 +1270,7 @@ Glede na uporabljeno anteno morate nastaviti njeno ojačanje in nastavitev names
 **Izpostavljenost radiofrekvenčnim sevanjem:** Ta oprema MikroTik ustreza mejam izpostavljenosti sevanju FCC, IC in Evropske unije, določenim za nenadzorovano okolje. To napravo MikroTik je treba namestiti in uporabljati največ 375 centimetrov od vašega telesa, poklicnega uporabnika ali splošne javnosti.
 
 Proizvajalec: Mikrotikls SIA, Unijas 2, Riga, Latvija, LV1039.
+
 ## SV - Svenska. Snabb guide
 
 :::warning
@@ -1259,7 +1285,7 @@ Det är slutanvändarnas ansvar att följa lokala landsregler, inklusive drift i
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)*
 *MikroTik-enheter är för professionellt bruk. Om du inte har behörighet, sök en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/sv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sv.badge.png)
 
 Beroende på vilken antenn som används måste du ställa in förstärkningen och ställa in installationsinställningen till "*Outdoor*". Detta för att säkerställa att EIRP uppfyller gränsen som fastställts av de lokala myndigheterna. Detta görs i Quickset-menyn.
 
@@ -1292,6 +1318,7 @@ Beroende på vilken antenn som används måste du ställa in förstärkningen oc
 **Exponering för radiofrekvensstrålning:** Denna MikroTik-utrustning överensstämmer med FCC, IC och Europeiska unionens strålningsexponeringsgränser som anges för en okontrollerad miljö. Denna MikroTik-enhet ska installeras och användas högst 375 centimeter från din kropp, yrkesanvändare eller allmänheten.
 
 Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
+
 ## PRC - 中文. 快速指南
 
 :::warning
@@ -1306,7 +1333,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)
 MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https://mikrotik.com/consultants](https://mikrotik.com/consultants)
 
-![](./img/qr/prc.badge.png)
+![QR code for the latest online version of the manual](./img/qr/prc.badge.png)
 
 根據使用的天線，您必須設置其增益並將安裝設置設置為“*Outdoor*”。 这是为了确保EIRP符合地方当局设定的限制。 这是在Webfig Quickset菜单中完成的。
 
@@ -1354,7 +1381,7 @@ MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https:/
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)*
 *Устройства MikroTik предназначены для профессионального использования. Если у вас нет квалификации, пожалуйста, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/ru.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ru.badge.png)
 
 В зависимости от используемой антенны, вы должны установить ее усиление и установить настройку установки на «*Outdoor*». Это должно гарантировать соответствие EIRP пределу, установленному местными властями. Это делается в меню Quickset.
 
@@ -1442,9 +1469,10 @@ MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https:/
 
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу.
 
-![](./img/eac-mark.badge.png)
+![EAC conformity mark](./img/eac-mark.badge.png)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
+
 ## UA - Українська. Короткий посібник
 
 :::warning
@@ -1461,7 +1489,7 @@ MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https:/
 *Посібник з налаштування програмного забезпечення вашою мовою з додатковою інформацією можна знайти за посиланням [https://mt.lv/help](https://mt.lv/help)*
 *Якщо вам потрібна допомога з налаштуванням, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/ua.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ua.badge.png)
 
 Залежно від використовуваної антени, потрібно встановити її посилення та встановити для параметра встановлення значення «*Outdoor*». Це потрібно для того, щоб EIRP відповідав межі, встановленій місцевою владою. Це робиться в меню Quickset.
 
@@ -1500,9 +1528,10 @@ MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https:/
 Справжнім Mikrotikls SIA заявляє, що маршрутизатор відповідає основним вимогам та іншим відповідним положенням директиви 2014/53/EC, а також суттєвим вимогам Технічного регламенту радіообладнання, затвердженого постановою Кабінету Міністрів України від 24 травня 2017 року № 355.
 
 Для експлуатації в Україні необхідно отримати дозвіл на експлуатацію у порядку, затвердженому рішенням НКРЗІ від 01.11.2012 № 559, зареєстрованому в Міністерстві юстиції України 03.01.2013 за № 57/22589.
+
 ## Federal Communication Commission Interference Statement
 
-![](./img/fcc-logo-ez.badge.jpg)
+![FCC logo](./img/fcc-logo-ez.badge.jpg)
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications. Operation of this equipment in a residential area is likely to cause harmful interference in which case the user will be required to correct the interference at his own expense.
@@ -1559,7 +1588,7 @@ The same type of antenna and lower antenna gain than those listed above may also
 
 ## UKCA marking
 
-![](./img/ukca-mark.badge.png)
+![UKCA mark](./img/ukca-mark.badge.png)
 
 ## CE Declaration of Conformity
 
@@ -1623,7 +1652,7 @@ IP54
 :::warning
 Please, test your antenna with our device in accreditation laboratory to be in compliance with EU rules.
 
-![](./img/picto.png)
+![Restriction pictogram with the countries it applies to: AT, BE, BG, CH, CY, CZ, DE, DK, EE, EL, ES, FI, FR, HR, HU, IE, IS, IT, LI, LT, LU, LV, MT, NL, NO, PL, PT, RO, SE, SI, SK, TR and UK (NI)](./img/picto.png)
 :::
 
 \#83672

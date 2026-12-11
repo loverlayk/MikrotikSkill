@@ -1,10 +1,10 @@
 # wAP LR2 kit
 
-> The wAP is a small weatherproof device with an integrated LR2 card.
+> User manual for the MikroTik wAP LR2 kit (RBwAPR-2nD&R11e-LR2): first-time setup, powering, ports, mounting, configuration, buttons, accessories, antennas, safety warnings and regulatory compliance. The wAP is a...
 
-![](./img/api_rbwapr-2nd_r11e-lr2.jpg)
+![wAP LR2 kit](./img/api_rbwapr-2nd_r11e-lr2.jpg)
 
-### [wAP LR2 kit](https://mikrotik.com/product/wap_lr2) (RBwAPR-2nD&R11e-LR2)
+## [wAP LR2 kit](https://mikrotik.com/product/wap_lr2) (RBwAPR-2nD&R11e-LR2)
 
 The wAP is a small weatherproof device with an integrated LR2 card.
 
@@ -43,7 +43,7 @@ The wAP is a small weatherproof device with an integrated LR2 card.
 - Set the router password.
 - The following RouterOS "npk" packages are required for the core functionality of the product: lora, system.
 
-![](../img/image2020-2-28_11-58-38.webp)
+![WinBox Quick Set with Country, Wi-Fi password, Check For Updates and system password fields circled](../img/image2020-2-28_11-58-38.webp)
 
 ## Extension slots and ports
 
@@ -79,7 +79,7 @@ Mounting on the mast or pole:
 
 It's recommended to use electrical tape to increase friction between materials.
 
-![](../img/worddavfeab95dc2851e833db4e23ae758a6c1d.webp)
+![RBFTC11 pole mounting diagram with numbered steps 1 to 6 for bracket, clamps and lid](../img/worddavfeab95dc2851e833db4e23ae758a6c1d.webp)
 
 - Mount plastic tie straps to steel bracket guiding them through holes.
 - Mount bracket to the device.
@@ -91,7 +91,7 @@ It's recommended to secure an Ethernet cable to the pole using zip ties. With th
 
 Mounting unit on the wall:
 
-![](../img/worddav69823f128bad2ec6044a62c61dae8828.webp)
+![wAP 60G wall mounting diagram with numbered steps 1 to 8 for bracket, screws, cable and lid](../img/worddav69823f128bad2ec6044a62c61dae8828.webp)
 
 - Use included a template to mark spots for drilling holes. And if needed for Ethernet cable. Align accordingly, it will depend on how the device will be mounted finally.
 - Insert dowels if needed, depends on wall structure and material.
@@ -106,7 +106,7 @@ Avoid mounting the device on the low ground spot, as you won't be able to attach
 
 Mounting on the ceiling:
 
-![](../img/worddave5c1e23fd8f38eb305de915ea3609bb1.webp)
+![wAP 60G ceiling mounting diagram with numbered steps for the bracket and screws](../img/worddave5c1e23fd8f38eb305de915ea3609bb1.webp)
 
 A Special bracket is included in the package to mount on the drop ceiling. As it consists of two parts, to be attached on both sides of the ceiling tile.
 
@@ -124,15 +124,15 @@ A Special bracket is included in the package to mount on the drop ceiling. As it
 
 - The bottom lid is secured in place with the captive screw.
 
-![](../img/worddavf9d64e5d4da7d1db76c0a479e1959fd3.webp)
+![wAP LR2 kit case with an arrow at the bottom lid](../img/worddavf9d64e5d4da7d1db76c0a479e1959fd3.webp)
 
 - Use a Torx T20 screwdriver to unscrew it, but do not remove the screw completely.
 
-![](../img/worddav808b8a4013f2b26d3a99b4b85417f536.webp)
+![wAP LR2 kit bottom lid with the captive Torx screw](../img/worddav808b8a4013f2b26d3a99b4b85417f536.webp)
 
 - Pull the cover in the opposite direction from the device to remove it.
 
-![](./img/image-2022-9-30_7-54-59.webp)
+![wAP LR2 kit with the bottom lid sliding off, arrow showing direction](./img/image-2022-9-30_7-54-59.webp)
 
 - Reassemble.
 
@@ -168,7 +168,7 @@ For recovery purposes, it is possible to boot the device for reinstallation, see
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan QR code and choose your preferred OS.
 - Install and open application.
@@ -192,18 +192,18 @@ To confirm how the antennas are attached:
 
 - Open the bottom door (see "").
 
-![](./img/image-2022-9-30_7-56-33.webp)
+![wAP LR2 kit with the screw removed from the board to take out the upper case](./img/image-2022-9-30_7-56-33.webp)
 
 - Use the PH2 screwdriver to remove the screw.
 - Disassemble the upper case from the bottom by sliding them to opposite sides.
 
-![](./img/image-2022-9-30_7-57-9.webp)
+![wAP LR2 kit with the board sliding out of the upper case](./img/image-2022-9-30_7-57-9.webp)
 
 - An internal antenna will use the uFL connector and SMA (for the external antenna) will be connected via the MMCX connector as per the pictures below.
 
-![](./img/image-2022-9-30_8-4-9.webp)
+![R11e-LR2 card with the antenna cable connected to the uFL connector](./img/image-2022-9-30_8-4-9.webp)
 
-![](./img/image-2022-9-30_8-4-47.webp)
+![R11e-LR2 card with the antenna cable connected via the MMCX connector](./img/image-2022-9-30_8-4-47.webp)
 
 - Reassembly.
 **The software is responsible for selecting the antenna used by the device.**
@@ -212,7 +212,7 @@ Make sure that the right connector is used by the module in the software setting
 
 In order to do that, go to the device's GUI and check which connector is used under **LoRa* → *Devices* → "Double-click" on the gateway → Under the "**Antenna**" section:
 
-![](../img/image-2022-9-29_10-42-57.webp)
+![Antenna section with uFL and MMCX options, uFL selected](../img/image-2022-9-29_10-42-57.webp)
 
 If you wish to use an internal antenna, leave uFL selected. If you wish to use an external antenna that is connected to the SMA slot, select MMCX.
 
@@ -247,7 +247,7 @@ To avoid pollution of the environment, please separate the device from household
 
 ## UKCA marking
 
-![](../img/ukca.badge.gif)
+![UKCA mark](../img/ukca.badge.gif)
 
 ## Eurasian Conformity Mark
 
@@ -265,7 +265,7 @@ To avoid pollution of the environment, please separate the device from household
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

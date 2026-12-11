@@ -234,7 +234,7 @@ With `add-dns-entries=yes`, the server adds a dynamic DNS entry (type A) for eac
 
 The server creates one entry for each distinct host name. If several clients send the same host name, only the first bound lease gets an entry. The others are skipped and the collision is logged in the `dhcp,debug` topic:
 
-```
+```text
 dhcp,debug <server> failed to add dns entry for IP <address>: entry exists
 ```
 

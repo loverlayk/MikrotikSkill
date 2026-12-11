@@ -25,7 +25,7 @@ Even though loop-protect can work on interfaces that are added to a bridge, it i
 | **loop-protect-send-interval** (*time interval*; Default: **5s**) | Sets how often loop protect packets are sent on the selected interface. |
 | **loop-protect-disable-time** (*time interval \| 0*; Default: **5m**) | Sets how long the selected interface is disabled when a loop is detected. **0** - forever. |
 
-### Read-only properties
+## Read-only properties
 
 | Property | Description |
 | :-- | :-- |

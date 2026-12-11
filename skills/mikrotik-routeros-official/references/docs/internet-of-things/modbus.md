@@ -2,20 +2,20 @@
 
 > You can find more information about this protocol by following this link.
 
-### Introduction
+## Introduction
 
 :::warning
 Currently, only the [KNOT](https://mikrotik.com/product/knot), [KNOT LR8G kit](https://mikrotik.com/product/knot_lr8g_kit) and [KNOT LR9G kit](https://mikrotik.com/product/knot_lr9g_kit) support Modbus protocol (have RS-485 port).
 :::
 One of the protocols that is widely used in IoT architectures is called Modbus.
 
-![](./img/image2021-3-30_10-57-11.webp)
+![Diagram of a Modbus TCP client linked over TCP/IP to RS485 gateways connected to an energy meter, PLC and sensors](./img/image2021-3-30_10-57-11.webp)
 
 You can find more information about this protocol by following this link.
 
 The Modbus-supported device should be connected to the RS485 port. A two-wire connection (A+/B-) is supported by the device (a 2-pin terminal block).
 
-![](./img/image2021-3-22_15-40-37.webp)
+![Device with the two-pin A+ and B- terminal block, the Reset button and the Modbus label](./img/image2021-3-22_15-40-37.webp)
 
 It is important to note that both pins should not be mixed up. Inverting the "A" and "B" connections (incorrect polarisation) will result in communication failure.
 
@@ -26,9 +26,9 @@ The KNOT supports:
 - **Modbus TCP server scenario**, which allows you to use 3d-party Modbus clients to send function code commands to the KNOT's IP address using Modbus TCP/IP connection (TCP port 502). You can use any Modbus Client software (there are plenty on the internet) or it can be easily written/configured in Python. In this case, the KNOT "translates/bridges" Modbus TCP/IP requests to Modbus RTU.
 - **Modbus RTU controller scenario **(available only starting with v**7.10**), which allows you to send function code commands directly from the RouterOS command line via Modbus/RTU.
 
-#### Modbus TCP packet structure
+### Modbus TCP packet structure
 
-You can find more information on Modbus packet structure using this [link](https://en.wikipedia.org/wiki/Modbus).
+For more about the Modbus packet structure, see [Modbus on Wikipedia](https://en.wikipedia.org/wiki/Modbus).
 
 The query packet consists of Transaction ID, Protocol, Length, Unit ID, Function Code and Function Parameters fields and the maximum size is 260 bytes.
 
@@ -40,7 +40,7 @@ The query packet consists of Transaction ID, Protocol, Length, Unit ID, Function
 - Function Parameters/data - usually specifies register address, data length and data to be written in case the "write" function is used.
 Default Unit ID, Function Codes and Parameters can be found in the datasheet for the specific product. Answer messages are structured similarly and should be described in the product-datasheet as well.
 
-### Configuration
+## Configuration
 
 **Sub-menu:** `/iot modbus`
 
@@ -78,7 +78,7 @@ Additionally, when you want to allow Modbus clients to communicate with the Modb
 | **interframe-gap** (*integer;* Default: 0) | Modbus is "half-duplex" → either Tx or Rx window is open at a time. Per the standard, after Tx-ing, a 3.5-character (which varies for different baud rates) silence interval must follow. However, not all Modbus Slave devices follow the rule, and they can start Tx-ing back much sooner or later. This can result in bits of information lost and failed communication. This parameter can be used in cases where "slave" devices do not follow the standard's rule. `interframe-gap=0` represents `~4 ms` 3.5-character gap. |
 | **rx-switch-offset** (integer;) | Defines how fast Modbus window switches (the pin's direction) from Tx to Rx. |
 
-### Sending function code commands via Modbus RTU
+## Sending function code commands via Modbus RTU
 
 Available only starting with v**7.10.** This is meant for the "**Modbus RTU**" scenario. This feature allows sending function code commands (supports all function codes) directly from RouterOS. For the "Modbus TCP" scenario, you have to use 3d-party software to send function code commands.
 
@@ -105,7 +105,7 @@ An example of sending function code 3 command using the "transceive" feature:
 
 From the output above, we can tell that Modbus connected device replied with a value "100" or data "01030164" (01→ address; 03→ function code; 01→ number of bytes; 64 (hex to dec=100)→ the reply).
 
-### Sending function code "3" command via Modbus TCP
+## Sending function code "3" command via Modbus TCP
 
 Specifically for function code 3 (this will not work for any other function codes), you can use an additional option, like shown below:
 
@@ -118,7 +118,7 @@ Specifically for function code 3 (this will not work for any other function code
 
 Parameters that can vary are "reg-addr" (address in the data string), "num-regs" (data string command to the register/number of registers), and "slave-id" (device address or unit ID). All of them depend on which values are supported by the MODBUS-connected device.
 
-### Modbus security
+## Modbus security
 
 Available starting with v**7.12**.
 

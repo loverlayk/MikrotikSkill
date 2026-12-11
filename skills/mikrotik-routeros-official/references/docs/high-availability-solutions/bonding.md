@@ -82,6 +82,8 @@ The device at the other end, usually a switch, must run LACP on the same links. 
 - LACP balances the outgoing traffic over the active ports by a hash of the packet headers, and accepts incoming traffic on any active port. `transmit-hash-policy` selects the fields of the hash: the Ethernet addresses, the VLAN tag, and with the layer 3 policies the IP addresses.
 - Do not use ARP monitoring with LACP: the other device can send all ARP answers through one port because of its own hash.
 - `lacp-rate=1sec` makes the devices exchange LACP packets every second in place of every 30 seconds.
+- `lacp-strict=yes` makes `min-links` count only the slaves in the active aggregator in the collecting and distributing state, so the bond does not report running for a partner that does not run LACP. Use it together with `min-links`.
+- The time the bond spends down matters when the bond is a bridge port. With the default `lacp-strict=no` and a `min-links` of 1, the bond reports running as soon as one slave's link is up, before LACP negotiates, so the bridge port can forward before the partner's LACP and BPDU state is ready. `lacp-strict=yes` keeps the bond down until `min-links` slaves have negotiated.
 - The `layer-3-and-4` hash policy is not fully compatible with LACP: see the [Linux bonding documentation](https://www.kernel.org/doc/Documentation/networking/bonding.txt).
 
 ### balance-xor

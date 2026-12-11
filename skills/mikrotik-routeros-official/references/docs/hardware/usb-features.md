@@ -27,7 +27,7 @@ For example, turn off USB port power for 10 seconds:
 
 RouterBoards with multiple USB buses also require a bus to be specified in order to do a USB power reset.  
 
-## Available properties
+## Available properties on devices with multiple USB buses
 
 - duration (*time*; Default: "3s") - Time interval of how long power is turned off.
 - bus (*integer*; Default: 1) - USB bus where power reset is applied.

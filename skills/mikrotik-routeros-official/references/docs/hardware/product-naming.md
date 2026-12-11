@@ -136,7 +136,7 @@ If the board has built-in wireless, then all its features are represented in the
 
 ## Example
 
-# 3 decode [C52iG-5HaxD2HaxD-TC](https://mikrotik.com/product/hap_ax2) naming
+## 3 decode [C52iG-5HaxD2HaxD-TC](https://mikrotik.com/product/hap_ax2) naming
 
 - C - Cypress series CPU.
 - 5 - Wired interfaces.

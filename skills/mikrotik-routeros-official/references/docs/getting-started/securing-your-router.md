@@ -134,6 +134,7 @@ If you open remote access, you **must** also:
 - Restrict access to specific source addresses where possible.
 - Keep RouterOS updated to the latest stable release.
 - Monitor logs for unexpected WireGuard peers and failed logins.
+
 :::
 
 You can also limit a specific user account to certain source addresses with the **Allowed Address** property:

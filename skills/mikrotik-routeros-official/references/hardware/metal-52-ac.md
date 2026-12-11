@@ -1,8 +1,8 @@
 # Metal 52 ac
 
-> The RBMetalG-52SHPacn Metal comes preinstalled in an outdoor case, with a built-in wireless interface, an N-Male antenna connector, and one 10/100/1000 Ethernet connector which supports MDI-X auto-detection. The...
+> User manual for the MikroTik Metal 52 ac (RBMetalG-52SHPacn): first-time setup, powering, mounting, configuration, reset button, accessories, antennas, specifications, safety warnings and regulatory compliance.
 
-![](./img/api_rbmetalg-52shpacn.jpg)
+![Metal 52 ac](./img/api_rbmetalg-52shpacn.jpg)
 
 ## [Metal 52 ac](https://mikrotik.com/product/RBMetalG-52SHPacn) (RBMetalG-52SHPacn)
 
@@ -44,7 +44,7 @@ The RBMetalG-52SHPacn Metal comes preinstalled in an outdoor case, with a built-
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan QR code and choose your preferred OS.
 - Install and open applications.
@@ -77,7 +77,7 @@ If you wish to tighten the device to a pole, you can do it with the provided mou
 
 An electric tape can be used to increase friction between materials use it between clamps and the mounting surface. It will help to hold the device in place. The mounting hose clamp is provided with the package.
 
-![](./img/worddavf5a8cf421819be79f2a5417d747f35e8.webp)
+![Metal 52 ac antenna on a pole with two hose clamps, arrows at the clamps and cable](./img/worddavf5a8cf421819be79f2a5417d747f35e8.webp)
 
 - Guide hose clamp through the opening on the back of the device.
 - Attach to the pole or mast.
@@ -90,7 +90,7 @@ Warning! This equipment should be installed and operated with a minimum distance
 
 ## Opening Ethernet cover
 
-![](./img/worddav8f4f2884da477614d5663d2acf605a67.webp)
+![Metal 52 ac with the Ethernet cover opened](./img/worddav8f4f2884da477614d5663d2acf605a67.webp)
 
 - To open the cover, release clips for both fasteners and cover will be free to open.
 - Guide your Ethernet cable through the rubber seal in the cover opening.
@@ -100,7 +100,7 @@ Warning! This equipment should be installed and operated with a minimum distance
 
 Attach antenna by screwing it to the connector located on the device.
 
-![](./img/worddav92a3a3aca28e0514117bff8b914d1056.webp)
+![Metal 52 ac antenna connector on the device](./img/worddav92a3a3aca28e0514117bff8b914d1056.webp)
 
 Please connect and disconnect the antenna, when the device is turned off!
 
@@ -144,7 +144,7 @@ To avoid pollution of the environment, please separate the device from household
 
 This equipment has been tested and found to comply with the
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 This equipment generates, uses and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
@@ -190,7 +190,7 @@ Les dispositifs fonctionnant dans la bande de 5 150 à 5 250 MHz sont réservés
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -208,7 +208,7 @@ Les dispositifs fonctionnant dans la bande de 5 150 à 5 250 MHz sont réservés
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 
@@ -255,6 +255,6 @@ Hereby, Mikrotīkls SIA declares that the radio equipment type RBMetalG-52SHPacn
 
 This MikroTik device meets Maximum WLAN transmit power limits per ETSI regulations. For more detailed information see Declaration of Conformity above / Dieses MikroTik-Gerät erfüllt die maximalen WLAN- Sendeleistung Grenzwerte gemäß ETSI-Bestimmungen. Weitere Informationen finden Sie oben unter Konformitätserklärung / Cet appareil MikroTik respecte les limites maximales de puissance de transmission WLAN conformément aux réglementations ETSI. Pour plus d'informations, voir la déclaration de conformité ci-dessus / Questo dispositivo MikroTik è conforme ai limiti massimi di potenza di trasmissione WLAN in conformità con le normative ETSI. Per ulteriori informazioni, consultare la dichiarazione di conformità sopra / Este dispositivo MikroTik cumple con los límites máximos de potencia de transmisión WLAN de acuerdo con las regulaciones ETSI. Para obtener más información, consulte la declaración de conformidad anterior / Это устройство MikroTik соответствует максимальным пределам мощности передачи WLAN в соответствии с правилами ETSI. Для получения дополнительной информации см. Декларацию соответствия выше.
 
-![](../img/image2020-2-6_16-24-10.badge.webp)
+![Read the instructions pictogram](../img/image2020-2-6_16-24-10.badge.webp)
 
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.

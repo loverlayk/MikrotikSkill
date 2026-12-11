@@ -1,8 +1,8 @@
 # CCR2004-1G-2XS-PCIe
 
-> A smart PCIe network interface card that adds full-fledged router capabilities to your servers. The smart and easy way to create 25 Gigabit networks if you want to save space in your server room! See the...
+> User manual for the MikroTik CCR2004-1G-2XS-PCIe: first-time setup, powering, configuration, specifications, safety warnings and regulatory compliance. A smart PCIe network interface card that adds full-fledged...
 
-![](./img/api_ccr2004-1g-2xs-pcie.jpg)
+![CCR2004-1G-2XS-PCIe](./img/api_ccr2004-1g-2xs-pcie.jpg)
 
 ## [CCR2004-1G-2XS-PCIe](https://mikrotik.com/product/ccr2004_1g_2xs_pcie)
 
@@ -59,7 +59,7 @@ By default, the PCIe interface will show up as four virtual Ethernet interfaces.
 
 ## Reset
 
-![](./img/ccr2004_pcie.badge.webp)
+![CCR2004-1G-2XS-PCIe card with a red arrow at the reset contact](./img/ccr2004_pcie.badge.webp)
 
 To reset this device to factory settings you must turn off your PC.
 
@@ -69,7 +69,7 @@ To reset this device to factory settings you must turn off your PC.
 
 ## Included Parts
 
-![](./img/image2022-4-4_13-51-27.webp)
+![High bracket for the PCIe card](./img/image2022-4-4_13-51-27.webp)
 
 ## Operating system support
 
@@ -79,7 +79,7 @@ The device supports RouterOS v7 and above. The specific factory-installed versio
 
 https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net.git/commit/?id=bf8e59fd315f
 
-![](../img/worddavf8766f69b74dff1d087a9fa824cd1a00.badge.webp)
+![Electric shock hazard warning symbol](../img/worddavf8766f69b74dff1d087a9fa824cd1a00.badge.webp)
 
 ## Safety notice
 
@@ -89,7 +89,7 @@ To avoid pollution of the environment, please separate the device from household
 
 ### Federal Communication Commission Interference Statement
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
@@ -115,7 +115,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 ### UKCA marking
 
-![](../img/ukca.badge.gif)
+![UKCA mark](../img/ukca.badge.gif)
 
 ## Eurasian Conformity Mark
 
@@ -125,7 +125,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу.
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 

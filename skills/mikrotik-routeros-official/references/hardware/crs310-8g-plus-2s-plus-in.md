@@ -1,8 +1,8 @@
 # CRS310-8G+2S+IN
 
-> Take advantage of the blazing fast 2.5/10 Gigabit combo and upgrade your workspace! This switch can utilize the full potential of RouterOS v7: run VLANs, Jumbo frames, link aggregation, ACL rules, and so much more!...
+> User manual for the MikroTik CRS310-8G+2S+IN: first-time setup, powering, mounting, LEDs, configuration, reset button, accessories, specifications and safety warnings. Take advantage of the blazing fast 2.5/10...
 
-![](./img/api_crs310-8g_2s_in.jpg)
+![CRS310-8G+2S+IN](./img/api_crs310-8g_2s_in.jpg)
 
 ## [CRS310-8G+2S+IN](https://mikrotik.com/product/crs310_8g_2s_in)
 
@@ -35,7 +35,7 @@ Take advantage of the blazing fast 2.5/10 Gigabit combo and upgrade your workspa
 
 ## Mounting
 
-![](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
+![Rackmount ear attached to the side of the device with four screws](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
 
 The device is designed to use indoors and it can be mounted in a rackmount enclosure using provided rack mounts, or it can be placed on the desktop. Please attach rubber pegs on the bottom of the router if the desired placement is on the flat surface or use a Phillips screwdriver to attach rackmount ears on both sides of the device if the designated use is for rackmount enclosure.
 
@@ -99,7 +99,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 The package includes the following accessories that come with the device:
 
-![](../img/image2020-2-24_14-15-21.webp)
+![Accessories: 24V 1.2A power adapter, K48 screw kit and ears](../img/image2020-2-24_14-15-21.webp)
 
 Please visit the wiki pages for the MikroTik SFP module compatibility table: MikroTik wired interface compatibility.
 

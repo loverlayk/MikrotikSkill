@@ -54,6 +54,7 @@ This property has no effect when `protocol-mode` is set to `none`.
 - `no` - non-edge port without discovery, takes part in learning and listening and waits for BPDU agreement, so it can stay non-forwarding indefinitely if no BPDU arrives
 - `no-discover` - non-edge port with discovery, can become an edge port if no BPDU is received
 </ArgTableRow>
+
 <ArgTableRow arg="point-to-point" typ="enum (auto | yes | no) { auto:0, yes:1, no:2 }">
 Whether the port connects to a single other bridge over a point-to-point link, which skips the check that waits for BPDUs from other devices and speeds up (R/M)STP convergence. Set to `no` only where several devices can be reached through the link, such as a hub or a wireless medium. With a full-duplex Ethernet link, `auto` enables point-to-point operation.
 
@@ -68,6 +69,7 @@ Default: auto.
 - `no` - disables MAC learning
 - `auto` - uses the Wireless registration table instead of MAC learning when the port is a Wireless interface in `ap-bridge`, `bridge` or `wds-slave` mode with bridge mode disabled
 </ArgTableRow>
+
 <ArgTableRow arg="horizon" typ="num">
 Split horizon group. Ports in the same group do not forward traffic to each other, which prevents bridging loops. Split horizon is a software feature and disables hardware offloading on the port.
 
@@ -166,6 +168,7 @@ Default: normal.
 - `fixed` - ignores all MRP messages and stays registered (IN) in every configured VLAN
 - `normal` - processes MRP messages according to the standard
 </ArgTableRow>
+
 <ArgTableRow arg="mvrp-applicant-state" typ="enum (normal-participant | non-participant)">
 MVRP applicant behavior of the port.
 
@@ -174,6 +177,7 @@ Default: normal-participant.
 - `non-participant` - the port sends no MRP messages
 - `normal-participant` - the port takes part in MRP exchanges normally
 </ArgTableRow>
+
 <ArgTableRow arg="multicast-router" typ="enum (disabled | temporary-query | permanent) { disabled:0, temporary-query:1, permanent:2 }">
 Whether the port is treated as a multicast router port, where unregistered multicast streams and IGMP/MLD membership reports are sent. Use it to steer membership reports to selected ports for multicast routing or proxying.
 
@@ -183,6 +187,7 @@ Default: temporary-query. This property only has an effect when `igmp-snooping` 
 - `permanent` - the port is always treated as a multicast router, unregistered multicast and membership reports are sent to it regardless of what is connected
 - `temporary-query` - the multicast router state is detected automatically from IGMP/MLD queries
 </ArgTableRow>
+
 <ArgTableRow arg="fast-leave" typ="bool">
 Stops forwarding multicast traffic to the port as soon as an IGMP/MLD leave message is received, without first checking whether other clients still need the group.
 
@@ -199,6 +204,7 @@ Current port state.
 - `inactive` - the port is disabled or not running
 - `disabled` - the port is administratively disabled
 </ArgTableRow>
+
 <ArgTableRow arg="port-id" typ="composite { priority: num
 , number: num
  }">Port identifier used by STP, shown as `priority.number`. The priority is the high byte of the port priority and the number is the port index.</ArgTableRow>
@@ -211,6 +217,7 @@ Port role assigned by the (R/M)STP algorithm.
 - `alternate-port` - the port faces the root bridge but is not forwarding, it is a backup path to the root
 - `backup-port` - the port faces away from the root bridge and backs up another designated port on the same segment
 </ArgTableRow>
+
 <ArgTableRow arg="edge-port" typ="bool">Whether the port is currently an edge port.</ArgTableRow>
 <ArgTableRow arg="edge-port-discovery" typ="bool">Whether the port is set to detect automatically that it is an edge port.</ArgTableRow>
 <ArgTableRow arg="point-to-point-port" typ="bool">Whether the link to the neighboring bridge is full-duplex (`yes`) or half-duplex (`no`).</ArgTableRow>

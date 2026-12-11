@@ -1,8 +1,8 @@
 # IAQM-THC2PV-W and IAQM-THC2PV-G
 
-> IAQM-THC2PV-W (white) and IAQM-THC2PV-G (grey), IAQM-THC2V-W (white) and IAQM-THC2V-G (grey), IAQM-THC2P-W (white) and IAQM-THC2P-G (grey) is an air quality sensor device that measures temperature (°C/°F), relative...
+> User manual for the MikroTik IAQM-THC2PV-W and IAQM-THC2PV-G: mounting, safety warnings and regulatory compliance.
 
-![](./img/iaqm_1.webp) ![](./img/iaqm_grey_1.webp)
+![IAQM-THC2PV-W white air quality monitor showing temperature, CO2, PM2.5 and humidity](./img/iaqm_1.webp) ![IAQM-THC2PV-G dark grey air quality monitor showing temperature, CO2, PM2.5 and humidity](./img/iaqm_grey_1.webp)
 
 IAQM-THC2PV-W (white) and IAQM-THC2PV-G (grey), IAQM-THC2V-W (white) and IAQM-THC2V-G (grey), IAQM-THC2P-W (white) and IAQM-THC2P-G (grey) is an air quality sensor device that measures temperature (°C/°F), relative humidity (RH), carbon dioxide (CO₂) and optionally particulate matter (PM) or volatile organic compounds (VOC).
 
@@ -74,7 +74,7 @@ For instructions on how to pair the device with smart home systems compatible wi
 
 Scan the QR Code to open the manual: https://mt.lv/claire-help
 
-![](./img/iaqm-thc2pv-qr-code.png)
+![QR code linking to the Claire manual](./img/iaqm-thc2pv-qr-code.png)
 
 ## Button controls
 
@@ -248,7 +248,7 @@ After pairing, you will be asked to set up multiple devices/sensors (you can put
 5. Attach the device to the mounting bracket.
 6. For public installations, secure the device using the included security screw. Use a T9 Torx drive bit to tighten the screw.
 
-![](./img/iaqm-mounting-instruction-1.webp)
+![Wall mounting of the device in Position 1 and Position 2, with bracket, screws and wall plugs](./img/iaqm-mounting-instruction-1.webp)
 
 ## Eurasian Conformity Mark
 
@@ -258,11 +258,11 @@ After pairing, you will be asked to set up multiple devices/sensors (you can put
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## CE Declaration of Conformity
 
-![](./img/ce-logo.jpg)
+![CE mark](./img/ce-logo.jpg)
 
 Manufacturer: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
 
@@ -270,7 +270,7 @@ Hereby, Mikrotīkls SIA declares that the radio equipment IAQM-THC2PV-W and IAQM
 
 ## UK compliance notice
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 The CE marking on this device satisfies the requirements of applicable UK regulations.
 
@@ -282,7 +282,7 @@ The CE marking on this device satisfies the requirements of applicable UK regula
 
 **Bluetooth Qualified Product**
 
-![](../img/bluetooth-logo.webp)
+![Bluetooth logo](../img/bluetooth-logo.webp)
 
 This product has successfully completed Bluetooth Qualification Process. For more information on Bluetooth Qualified products please use the following link: https://launchstudio.bluetooth.com/Listings/Search
 

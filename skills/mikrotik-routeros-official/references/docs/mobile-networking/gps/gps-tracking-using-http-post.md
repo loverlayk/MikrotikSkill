@@ -102,4 +102,4 @@ map.fitBounds(polyline.getBounds());
 
 ## Result
 
-![](./img/gps-tracking-using-http-post-01.webp)
+![Web map showing a marker at the router location](./img/gps-tracking-using-http-post-01.webp)

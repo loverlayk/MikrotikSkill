@@ -1,12 +1,12 @@
 # CRS518-16XS-2XQ-RM
 
-> A 100 Gigabit switch for enterprise networks and data centers. Hot-swappable parts and insane port density with 1.2 Tbps switching capacity! See the CRS518-16XS-2XQ-RM product page for full specifications and brochures.
+> User manual for the MikroTik CRS518-16XS-2XQ-RM: first-time setup, powering, ports, mounting, configuration, reset button, accessories and safety warnings. A 100 Gigabit switch for enterprise networks and data centers.
 
-![](./img/api_crs518-16xs-2xq-rm.jpg)
+![CRS518-16XS-2XQ-RM](./img/api_crs518-16xs-2xq-rm.jpg)
 
 A 100 Gigabit switch for enterprise networks and data centers. Hot-swappable parts and insane port density with 1.2 Tbps switching capacity! See the [CRS518-16XS-2XQ-RM product page](https://mikrotik.com/product/crs518_16xs_2xq) for full specifications and brochures.
 
-### CRS518-16XS-2XQ
+## CRS518-16XS-2XQ
 
 ## Safety Warnings
 
@@ -40,7 +40,7 @@ The device is designed to use indoors and it can be mounted in a rackmount enclo
 - Attach rack ears to both sides of the device and tighten four screws to secure them in place, as shown in the picture.
 - Place the device in a rackmount enclosure and align with the holes so that the device fits conveniently.
 - Tighten screws to secure it in place.
-![](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
+![Rackmount ear attached to the side of the device with four screws](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
 
 The IP rating scale for this device is IPX0. The device has no protection from water contamination, please ensure the placement of the device in a dry and ventilated environment. We recommend shielded Cat5/6 cables for our devices. The mounting*and configuration of this device should be done by a qualified person.*
 
@@ -94,7 +94,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 Package includes the following accessories that come with the device:
 
-![](./img/image-2026-2-23_16-8-26.webp)
+![CRS518-16XS-2XQ-RM accessories: rack ears for CRS518-16XS-2XQ, two IEC cords and K-54 kit](./img/image-2026-2-23_16-8-26.webp)
 
 Please visit help pages for MikroTik SFP module compatibility and configuration table: MikroTik wired interface compatibility
 

@@ -1,8 +1,8 @@
 # LHG 60G
 
-> The LHG 60G device works in the 60 GHz wireless spectrum, the operating temperature of these devices is from -40°C up to +70°C. Each device has one gigabit Ethernet port and can be powered with PoE.
+> User manual for the MikroTik LHG 60G (RBLHGG-60ad): first-time setup, powering, ports, LEDs, configuration, buttons, accessories, specifications, safety warnings and regulatory compliance. The LHG 60G device works in...
 
-![](./img/api_rblhgg-60ad.jpg)
+![LHG 60G](./img/api_rblhgg-60ad.jpg)
 
 ## [LHG 60G](https://mikrotik.com/product/lhg_60g) (RBLHGG-60ad)
 
@@ -65,7 +65,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 The device includes precise alignment guides using LEDs. The lights indicate with arrows direction to turn the dish if looking from behind the dish to the other end of the link. When alignment LEDs turn off, leaving only the "link established" LED, it means alignment is complete. The LED lights are:
 
-![](../img/worddav18a753f3644737867efd8a4db9fa3be9.badge.webp)
+![LHG 60G LED panel with tilt up, tilt down, rotate right, rotate left, wireless, ETH, USR and PWR indicators](../img/worddav18a753f3644737867efd8a4db9fa3be9.badge.webp)
 
 - Tilt-up.
 - Tilt down.
@@ -101,13 +101,13 @@ The device supports RouterOS v7 and above. The specific factory-installed versio
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point. Scan QR code and choose your preferred OS.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
-![](../img/worddavea6671dfbffe714b2f3abe6d04e7ad04.badge.webp)
+![MikroTik mobile app icon](../img/worddavea6671dfbffe714b2f3abe6d04e7ad04.badge.webp)
 
 This device meets the Maximum TX power limit per ETSI regulations. The frequency and the maximum transmitted power in EU are listed below: 57-66GHz: 34.92 dBm. An Operational mode in the 60 GHz band: 58.32 GHz, 60.48 GHz, 62.64 GHz. This device is certified for outdoor use in Point to Multipoint applications. In the following countries this device cannot be used in Fixed Point-to-Point applications:
 
-![](../img/tab.webp)
+![Restriction pictogram with the countries it applies to: AT, BE, BG, CH, CY, CZ, DE, DK, EE, EL, ES, FI, FR, HR, HU, IE, IS, IT, LI, LT, LU, LV, MT, NL, NO, PL, PT, RO, SE, SI, SK, TR and UK (NI)](../img/tab.webp)
 
 ## Federal Communication Commission interference statement
 
@@ -119,7 +119,7 @@ This equipment has been tested and found to comply with the limits for a Class A
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications. Operation of this equipment in a residential area is likely to cause harmful interference in which case the user will be required to correct the interference at his own expense.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 **FCC Caution:** Any changes or modifications not expressly approved by the party responsible for compliance could void the user's authority to operate this equipment.
 This device complies with Part 15 of the FCC Rules. Operation is subject to the following two conditions: (1) This device may not cause harmful interference, and (2) this device must accept any interference received, including interference that may cause undesired operation. This device and its antenna must not be co-located or operation in conjunction with any other antenna or transmitter.
@@ -153,7 +153,7 @@ Cet équipement est conforme aux limites d'exposition aux rayonnements IC établ
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -165,7 +165,7 @@ Cet équipement est conforme aux limites d'exposition aux rayonnements IC établ
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

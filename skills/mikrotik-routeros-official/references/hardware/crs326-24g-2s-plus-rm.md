@@ -1,8 +1,8 @@
 # CRS326-24G-2S+RM
 
-> 24 Gigabit port switch with 2 x SFP+ cages in 1U rackmount case, Dual boot (RouterOS or SwOS). See the CRS326-24G-2S+RM product page for full specifications and brochures.
+> User manual for the MikroTik CRS326-24G-2S+RM: first-time setup, powering, mounting, configuration, reset button, specifications and safety warnings. 24 Gigabit port switch with 2 x SFP+ cages in 1U rackmount case,...
 
-![](./img/api_crs326-24g-2s_rm.jpg)
+![CRS326-24G-2S+RM](./img/api_crs326-24g-2s_rm.jpg)
 
 ## [CRS326-24G-2S+RM](https://mikrotik.com/product/CRS326-24G-2SplusRM)
 
@@ -39,7 +39,7 @@ The device is designed to use indoors and it can be mounted in a rackmount enclo
 
 - Attach rack ears to both sides of the device and tighten four screws to secure them in place, as shown in the picture.
 
-![](../img/worddavea344d21c67b194482b683cafba1a738.webp)
+![Rackmount ear attached to the front of the device with two screws](../img/worddavea344d21c67b194482b683cafba1a738.webp)
 
 - Place the device in a rackmount enclosure and align with the holes so that the device fits conveniently.
 - Tighten screws to secure it in place.
@@ -111,7 +111,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 Use Ethernet 1 port when connecting to **Netinstall**.
 
-![](./img/image2020-2-24_13-33-13.webp)
+![CRS326-24G-2S+RM included parts: 24V 1.2A power adapter and rack ears](./img/image2020-2-24_13-33-13.webp)
 
 ## Operating system support
 

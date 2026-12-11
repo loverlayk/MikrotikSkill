@@ -1,8 +1,8 @@
 # CCR2004-16G-2S+
 
-> This powerful and affordable router crushes all previous CCR models in single-core performance. 16x Gigabit Ethernet ports, USB, 2x10G SFP+ cages, active cooling and the best single-core performance per watt & best...
+> User manual for the MikroTik CCR2004-16G-2S+: first-time setup, powering, mounting, reset button, specifications and safety warnings. This powerful and affordable router crushes all previous CCR models in single-core...
 
-![](./img/api_ccr2004-16g-2s_.jpg)
+![CCR2004-16G-2S+](./img/api_ccr2004-16g-2s_.jpg)
 
 ## [CCR2004-16G-2S+](https://mikrotik.com/product/ccr2004_16g_2splus)
 
@@ -35,7 +35,7 @@ This powerful and affordable router crushes all previous CCR models in single-co
 
 ## Powering
 
-![](./img/image2021-7-28_15-49-48.webp)
+![CCR2004-16G-2S+ rear panel with two power supplies and fans](./img/image2021-7-28_15-49-48.webp)
 
 The device has dual integrated power supply units AC **⏦** 100-240V with standard IEC compatible sockets with Maximum power consumption of 48 W.
 
@@ -68,7 +68,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 The device is designed to use indoors and it can be mounted in a rackmount enclosure using provided rack mounts, or it can be placed on the desktop. Use a Phillips screwdriver to attach rackmount ears on both sides of the device if designated use is for rackmount enclosure:
 
-![](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
+![Rackmount ear attached to the side of the device with four screws](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
 
 - Attach rack ears to both sides of the device and tighten four screws to secure them in place, as shown on the picture to the right;
 - Place the device in rackmount enclosure and align with the holes so that the device fits conveniently;
@@ -77,7 +77,7 @@ The device has no protection from water contamination. Install it in a dry and v
 
 ## Included Parts
 
-![](./img/image2021-7-28_15-45-35.webp)
+![Included parts: two power cords, rackmount bracket white and fastening set](./img/image2021-7-28_15-45-35.webp)
 
 - PLUG1-2_ EU/US power cord, JL3-JL38C (D03+QT3) H05VV-F 3x0.75mm2 1.83m
 - SET1_ Fastening set K-57

@@ -1,8 +1,8 @@
 # NetMetal ac²
 
-> Exposure to Radio Frequency Radiation: This MikroTik equipment complies with the FCC, IC, and European Union radiation exposure limits set forth for an uncontrolled environment. This MikroTik device should be...
+> User manual for the MikroTik NetMetal ac² (RBD23UGS-5HPacD2HnD-NM): first-time setup, ports, reset button, accessories, antennas, specifications, safety warnings and regulatory compliance.
 
-![](./img/api_rbd23ugs-5hpacd2hnd-nm.webp)
+![NetMetal ac²](./img/api_rbd23ugs-5hpacd2hnd-nm.webp)
 
 ## [NetMetal ac²](https://mikrotik.com/product/netmetal_ac2) (RBD23UGS-5HPacD2HnD-NM)
 
@@ -78,19 +78,19 @@ This NetMetal version is without modem installed. To install the module you will
 1. Use a wrist grounding strap when unpacking and working with electrical components to avoid electrical discharge (ESD) damage.
 2. Remove four screws using the HEX3 screwdriver.
 
-![](../img/worddav1df83a206909e5f05e7831eb898fefda.webp)
+![NetMetal ac² with the top cover lifted and arrows at the four screws to remove](../img/worddav1df83a206909e5f05e7831eb898fefda.webp)
 
 1. Remove the top cover by lifting it.
 2. Locate the miniPCIe slot on the PCB and remove two factory attached screws.
 
-![](../img/worddav77de0b747bcb46617a85b764f359e306.webp)
+![NetMetal ac² board with the miniPCIe slot marked by an arrow](../img/worddav77de0b747bcb46617a85b764f359e306.webp)
 
 1. Attach provided a thick thermal pad to the card, and install the card into miniPCIe slot so that the thermal pad is between PCB and card.
 2. Secure the card in place using previously removed two screws.
 3. Attach the grey uFL connector to the MAIN antenna connector of the modem, attach the black cable to the secondary (or AUX) connector.
 4. Attach a thinner thermal pad to the top of the card.
 
-![](../img/image_15.webp)
+![NetMetal ac² housing with two cable holes marked for SMA connectors](../img/image_15.webp)
 
 1. Drill holes for SMA connectors.
 2. Guide through the card cables.
@@ -175,7 +175,7 @@ This equipment complies with the FCC RF radiation exposure limits set forth for 
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -193,7 +193,7 @@ This equipment complies with the FCC RF radiation exposure limits set forth for 
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 
@@ -240,6 +240,6 @@ Hereby, Mikrotīkls SIA declares that the radio equipment type RouterBOARD is in
 
 This MikroTik device meets Maximum WLAN transmit power limits per ETSI regulations. For more detailed information see Declaration of Conformity above / Dieses MikroTik-Gerät erfüllt die maximalen WLAN- Sendeleistung Grenzwerte gemäß ETSI-Bestimmungen. Weitere Informationen finden Sie oben unter Konformitätserklärung / Cet appareil MikroTik respecte les limites maximales de puissance de transmission WLAN conformément aux réglementations ETSI. Pour plus d'informations, voir la déclaration de conformité ci-dessus / Questo dispositivo MikroTik è conforme ai limiti massimi di potenza di trasmissione WLAN in conformità con le normative ETSI. Per ulteriori informazioni, consultare la dichiarazione di conformità sopra / Este dispositivo MikroTik cumple con los límites máximos de potencia de transmisión WLAN de acuerdo con las regulaciones ETSI. Para obtener más información, consulte la declaración de conformidad anterior / Это устройство MikroTik соответствует максимальным пределам мощности передачи WLAN в соответствии с правилами ETSI. Для получения дополнительной информации см. Декларацию соответствия выше.
 
-![](../img/image2020-2-6_16-24-10.badge.webp)
+![Read the instructions pictogram](../img/image2020-2-6_16-24-10.badge.webp)
 
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.

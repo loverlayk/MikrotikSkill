@@ -1,8 +1,8 @@
 # LHG XL HP5
 
-> Dual chain eXtra Large High Power 27dBi 5GHz CPE/Point-to-Point Integrated Antenna. See the LHG XL HP5 product page for full specifications and brochures.
+> User manual for the MikroTik LHG XL HP5 (RBLHG-5HPnD-XL): first-time setup, powering, ports, buttons, safety warnings and regulatory compliance. Dual chain eXtra Large High Power 27dBi 5GHz CPE/Point-to-Point...
 
-![](./img/api_rblhg-5hpnd-xl.jpg)
+![LHG XL HP5](./img/api_rblhg-5hpnd-xl.jpg)
 
 ## [LHG XL HP5](https://mikrotik.com/product/RBLHG-5HPnD-XL) (RBLHG-5HPnD-XL)
 
@@ -76,7 +76,7 @@ To avoid pollution of the environment, please separate the device from household
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
 
@@ -115,7 +115,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA Marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -129,7 +129,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 Изготовитель: MikroTikls SIA, Aizkraukles iela 23, Riga, LV-1006, Латвия, support@mikrotik.com. Сделано в Китае, Латвии или Литве. Cм. на упаковке.
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 

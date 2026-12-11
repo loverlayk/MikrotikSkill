@@ -1,6 +1,6 @@
 # hAP be³ Media
 
-> The hAP be³ Media is a Wi-Fi 7 router, access point and media hub in one device. It has triple-band 2x2 MIMO radios (2.4, 5 and 6 GHz), five 2.5 Gigabit Ethernet ports, a quad-core ARM CPU, 2 GB of RAM and 512 MB of...
+> User manual for the MikroTik hAP be³ Media (MA53UG+HbeH): first-time setup, powering, ports, configuration, buttons, specifications and safety. The hAP be³ Media is a Wi-Fi 7 router, access point and media hub in one...
 
 ![hAP be³ Media](./img/hap_be3_media.webp)
 

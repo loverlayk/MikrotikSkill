@@ -1,8 +1,8 @@
 # CCR2116-12G-4S+
 
-> Forget about CPU limitations in 10G setups with this powerful 16-core ARM CPU based CCR. Double the performance of our previous 36- core CCR, 6x faster BGP performance. Includes an M.2 PCIe slot. See the...
+> User manual for the MikroTik CCR2116-12G-4S+: first-time setup, powering, ports, mounting, LEDs, configuration, buttons, accessories, specifications and safety warnings. Forget about CPU limitations in 10G setups...
 
-![](./img/api_ccr2116-12g-4s_.jpg)
+![CCR2116-12G-4S+](./img/api_ccr2116-12g-4s_.jpg)
 
 ## [CCR2116-12G-4S+](https://mikrotik.com/product/ccr2116_12g_4splus)
 
@@ -96,7 +96,7 @@ Recommended are NVMe M.2 2280mm M key SSD disks with no capacity limitations.
 
 The device is designed to use indoors and it can be mounted in a rackmount enclosure using provided rack mounts, or it can be placed on the desktop. Use a Phillips screwdriver to attach rackmount ears on both sides of the device if designated use is for rackmount enclosure:
 
-![](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
+![Rackmount ear attached to the side of the device with four screws](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
 
 - Attach rack ears to both sides of the device and tighten four screws to secure them in place, as shown in the picture.
 - Place the device in a rackmount enclosure and align with the holes so that the device fits conveniently.

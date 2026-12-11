@@ -1,8 +1,8 @@
 # SXT 6
 
-> The SXT 6 is an outdoor wireless router with a built-in directional antenna. It can be used as a CPE or for point to point links (use RouterOS wireless mode "bridge" to work as a single-client AP for point to point...
+> User manual for the MikroTik SXT 6 (RBSXTG-6HPnD): first-time setup, powering, ports, mounting and grounding, configuration, reset button, accessories, specifications, safety warnings and regulatory compliance. The...
 
-![](./img/api_rbsxtg-6hpnd.webp)
+![SXT 6](./img/api_rbsxtg-6hpnd.webp)
 
 ## [SXT 6](https://mikrotik.com/product/rbsxtg_6hpnd) (RBSXTG-6HPnD)
 
@@ -57,7 +57,7 @@ The device only accepts 7-30 V power from Passive PoE injectors (one power suppl
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan QR code and choose your preferred OS.
 - Install and open application.
@@ -70,7 +70,7 @@ Use the MikroTik smartphone app to configure your router in the field, or to app
 
 SXT designed to be mounted on the pole, the package includes a mounting bracket and steel clamp:
 
-![](../img/worddavbae388682174df4be665d7d83254d054.webp)
+![SXT on a pole with mounting bracket and steel clamp, numbered arrows 1 to 5 and a down arrow](../img/worddavbae388682174df4be665d7d83254d054.webp)
 
 - With the clip pointed forward, slide the mounting bracket into the rail on the bottom of the case, until the clip clicks into place;
 - Guide the clamp through the opening in the bracket;
@@ -132,4 +132,4 @@ To avoid pollution of the environment, please separate the device from household
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)

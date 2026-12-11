@@ -4,7 +4,7 @@
 
 # Dual SIM Application
 
-### Summary
+## Summary
 
 The first script example shows how to switch between SIM slots in case mobile roaming is detected for LtAP mini devices. This could be useful for mobile vehicle applications, where cars, buses or trains could drive abroad and should use two SIM cards (one for a home network, the other for a roaming network). Since RouterOS has a roaming status in the LTE monitor (displayed only when roaming), we can use this in RouterOS scripts to change SIM cards accordingly.
 
@@ -12,36 +12,36 @@ The second script example shows how to switch between the SIM cards in case a mo
 
 **Note:** Keep in mind that these are just examples of how to utilize dual SIM slots. For real-life production environments, proper testing should be carried out, so try to optimize them and add new features according to your needs.
 
-### Initial settings
+## Initial settings
 
 First, make sure you have correctly set up LTE network parameters (provided by the mobile network operator) for each SIM card. You can use the default APN profile or create two separate ones, follow this link -  [LTE/5G#Quicksetupexample](./lte-5g.md#quick-setup-example). This example uses the default APN profile.
 
 After that, enable data roaming for connecting to other countries' data-providers with the following command. This allows us to keep track of roaming status.
 
-```
+```ros
 /interface/lte/set [find name=lte1] allow-roaming=yes
 
 ```
 
 Then, choose which SIM slots will be used for home and roaming networks. In this example, we use slot "down" for home and slot "up" for roaming network. Some device models like SXT have SIM slots named "a" and "b" instead of "up" and "down". Use the following command to switch between active slots.
 
-### Command in RouterOS v6 version
+## Command in RouterOS v6 version
 
-```
+```ros
 /system/routerboard/modem/set sim-slot=down
 
 ```
 
-### Command in RouterOS v7 version
+## Command in RouterOS v7 version
 
-```
+```ros
 /interface/lte/settings/set sim-slot=down
 
 ```
 
 After changing SIM slots, the LTE modem will be restarted. It can take some time (depending on the modem and board around 30 seconds) to fully initialize it, so make sure you test your modem.
 
-### Roaming script example
+## Roaming script example
 
 Now create a script that will run with a scheduler. This script will go through a few key points:
 
@@ -51,7 +51,7 @@ Now create a script that will run with a scheduler. This script will go through 
 
 Let's call this script "roamingScript", and see below the source:
 
-```
+```ros
 {
 # Setup and read current values, "up" SIM slot will be used for roaming, "down" for home network
 :global simSlot [/interface/lte/settings/get sim-slot]
@@ -112,7 +112,7 @@ Let's call this script "roamingScript", and see below the source:
 
 ```
 
-### Failover script example
+## Failover script example
 
 Now create a script that will run with a scheduler. This script will go through a few key points:
 
@@ -124,7 +124,7 @@ Now create a script that will run with a scheduler. This script will go through 
 
 Let's call this script "failoverScript", and see below the source:
 
-```
+```ros
 {
 # Setup and read current values
 :global simSlot [/interface/lte/settings/get sim-slot]
@@ -184,16 +184,16 @@ Let's call this script "failoverScript", and see below the source:
 }
 ```
 
-### Setting up scheduler
+## Setting up scheduler
 
 Lastly, create your scheduler that will run the previously created script. Choose a proper scheduler interval, so two or more events do not overlap with each other. For this example above, 3 minutes will be enough.
 
-```
+```ros
 /system/scheduler/add interval=3m on-event=roamingScript name=Roaming
 
 ```
 
-```
+```ros
 /system/scheduler/add interval=3m on-event=failoverScript name=Failover
 
 ```

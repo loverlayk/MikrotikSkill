@@ -4,13 +4,13 @@
 
 # Fail-over PtP CLI example
 
-### Summary
+## Summary
 
 This example shows how to configure an automatic fail-over (bonding) 5Ghz link in combination with 60Ghz devices in CLI.  
 When a connection between 60Ghz wireless is lost, it will automatically use the bonded interface.  
 The example is done from an empty configuration state with the [[WinBox](https://mikrotik.com/download)] utility
 
-### Connect to the device step by step
+## Connect to the device step by step
 
 - After configuration reset - only mac-telnet is possible.
    Connect to the device by connecting to its MAC address or use WinBox New terminal to find the device MAC address of the W60G device by issuing command:
@@ -35,7 +35,7 @@ Trying C4:AD:34:84:EE:5D...
 Connected to C4:AD:34:84:EE:5D
 ```
 
-### Configure bridge
+## Configure bridge
 
 - Add a new bridge and assign bridge members to it by issuing the following command:
 
@@ -51,11 +51,11 @@ Flags: X - disabled, R - running
  0 R name="bridge" mtu=auto actual-mtu=1500 l2mtu=65535 arp=enabled arp-timeout=auto mac-address=1A:7F:BB:41:B0:94 protocol-mode=rstp  fast-forward=yes igmp-snooping=no auto-mac=yes ageing-time=5m priority=0x8000 max-message-age=20s forward-delay=15s transmit-hold-count=6  vlan-filtering=no dhcp-snooping=no
 ```
 
-### Set up 60Ghz wireless connection
+## Set up 60Ghz wireless connection
 
 All previously explained steps are identical to Bridge and Station devices. When configuring the wireless interface different modes need to be used.  
 
-#### For bridge device
+### For bridge device
 
 - Choose SSID, password, frequency and choose bridge mode option that will act as a **bridge** for the setup. Please see the example.
 - Enable W60G interface after required parameters have been set.
@@ -68,7 +68,7 @@ Flags: X - disabled, R - running
 [admin@MikroTik] > /interface/w60g/enable wlan60-1
 ```
 
-#### For station device
+### For station device
 
 - Choose the same SSID, Password, and frequency as the bridge device and choose the station-bridge mode option that will act as a **station** for the setup, please see the example.
 - Enable the W60G interface after the required parameters have been set.
@@ -81,9 +81,9 @@ Flags: X - disabled, R - running
 [admin@MikroTik] > /interface/w60g/enable wlan60-1 
 ```
 
-### Set up 5Ghz wireless connection
+## Set up 5Ghz wireless connection
 
-#### For bridge device
+### For bridge device
 
 - Choose SSID, Password, frequency and choose a bridge mode option that will act as a **bridge** for the setup, please see the example.
 - Enable the 5GHz interface after required parameters have been set.
@@ -94,7 +94,7 @@ Flags: X - disabled, R - running
 [admin@MikroTik] > /interface/wireless/enable wlan1 
 ```
 
-#### For station device
+### For station device
 
 - Choose the same SSID, Password, and frequency as the bridge device and choose station-bridge mode option that will act as a **station** for the setup. Please see the example.
 - Enable W60G interface after required parameters have been set.
@@ -105,7 +105,7 @@ Flags: X - disabled, R - running
 [admin@MikroTik] > /interface/wireless/enable wlan1 
 ```
 
-### Configure bridge and bonding
+## Configure bridge and bonding
 
 - Configure bonding and assign slave interfaces. In this setup it is selected as the built-in wlan1 interface, but it can also be an ether interface in other kinds of setups.
 
@@ -133,11 +133,11 @@ Flags: X - disabled, I - inactive, D - dynamic, H - hw-offload
 1     bond1                                  bridge                             yes     1     0x80         10                 10       none |
 ```
 
-### Additional configuration
+## Additional configuration
 
 The link should be established after all previously explained steps are done. It's recommended to set up an administrator password on both devices.
 
-### Troubleshooting
+## Troubleshooting
 
 Ensure the connection is established to the correct device by checking the device settings like serial number and model name by issuing a command:
 

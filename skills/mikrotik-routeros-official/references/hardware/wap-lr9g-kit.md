@@ -1,10 +1,10 @@
 # wAP LR9G kit
 
-> The wAP is a small weatherproof device with an integrated LR9 card for UDP packet forwarding to the chosen server.
+> User manual for the MikroTik wAP LR9G kit (RBwAPR-2nD&R11e-LR9G): first-time setup, powering, ports, mounting, configuration, buttons, accessories, antennas and safety warnings. The wAP is a small weatherproof device...
 
-![](./img/api_rbwapr-2nd_r11e-lr9g.jpg)
+![wAP LR9G kit](./img/api_rbwapr-2nd_r11e-lr9g.jpg)
 
-### [wAP LR9G kit](https://mikrotik.com/product/wap_lr9g_kit) (RBwAPR-2nD&R11e-LR9G)
+## [wAP LR9G kit](https://mikrotik.com/product/wap_lr9g_kit) (RBwAPR-2nD&R11e-LR9G)
 
 The wAP is a small weatherproof device with an integrated LR9 card for UDP packet forwarding to the chosen server.
 
@@ -43,11 +43,11 @@ The wAP is a small weatherproof device with an integrated LR9 card for UDP packe
 - Set up your router password in the bottom field;
 - Find *LR Gateway ID* on the label within the product and register it in your Network Server.
 
-![](../img/image2020-2-28_11-58-38.webp)
+![WinBox Quick Set with Country, Wi-Fi password, Check For Updates and system password fields circled](../img/image2020-2-28_11-58-38.webp)
 
 ## Extension slots and ports
 
-![](../img/worddavce41d1c1b9075684fc0706decb6269dd.webp)
+![wAP LR8G kit panel with Ethernet port, connector, LEDs, RESET and SIM, numbered 1 to 5](../img/worddavce41d1c1b9075684fc0706decb6269dd.webp)
 
 - 10/100 Ethernet port, supporting automatic cross/straight cable correction (Auto MDI/X). Either straight or crossover cable can be used for connecting to other network devices.
 - External SMA antenna connector already connected to the LR9G card that is used for LoRa frequencies.
@@ -84,7 +84,7 @@ Mounting on the mast or pole:
 
 It's recommended to use electrical tape to increase friction between materials.
 
-![](../img/worddavfeab95dc2851e833db4e23ae758a6c1d.webp)
+![RBFTC11 pole mounting diagram with numbered steps 1 to 6 for bracket, clamps and lid](../img/worddavfeab95dc2851e833db4e23ae758a6c1d.webp)
 
 - Mount plastic tie straps to steel bracket guiding them through holes.
 - Mount the bracket to the device.
@@ -97,7 +97,7 @@ It's recommended to secure the Ethernet cable to the pole using zip ties. The di
 
 Mounting unit on the wall:
 
-![](../img/worddav69823f128bad2ec6044a62c61dae8828.webp)
+![wAP 60G wall mounting diagram with numbered steps 1 to 8 for bracket, screws, cable and lid](../img/worddav69823f128bad2ec6044a62c61dae8828.webp)
 
 - Use included a template to mark spots for drilling holes. And if needed for Ethernet cable. Align accordingly, it will depend on how the device will be mounted finally.
 - Insert dowels if needed, depending on the wall structure and material.
@@ -112,7 +112,7 @@ Avoid mounting the device on the low ground spot, as you won't be able to attach
 
 Mounting on the ceiling:
 
-![](../img/worddave5c1e23fd8f38eb305de915ea3609bb1.webp)
+![wAP 60G ceiling mounting diagram with numbered steps for the bracket and screws](../img/worddave5c1e23fd8f38eb305de915ea3609bb1.webp)
 
 A Special bracket is included in the package to mount on the drop ceiling. As it consists of two parts, to be attached on both sides of the ceiling tile.
 
@@ -130,15 +130,15 @@ A Special bracket is included in the package to mount on the drop ceiling. As it
 
 - The bottom lid is secured in place with the captive screw.
 
-![](../img/worddavf9d64e5d4da7d1db76c0a479e1959fd3.webp)
+![wAP LR2 kit case with an arrow at the bottom lid](../img/worddavf9d64e5d4da7d1db76c0a479e1959fd3.webp)
 
 - Use a Torx T20 screwdriver to unscrew it, but do not remove the screw completely.
 
-![](../img/worddav808b8a4013f2b26d3a99b4b85417f536.webp)
+![wAP LR2 kit bottom lid with the captive Torx screw](../img/worddav808b8a4013f2b26d3a99b4b85417f536.webp)
 
 - Pull the cover in the opposite direction from the device to remove it.
 
-![](../img/worddava4a960260b39a8f742893b001ac9fb6e.webp)
+![wAP LR8G kit with the bottom lid sliding off](../img/worddava4a960260b39a8f742893b001ac9fb6e.webp)
 
 - Reassemble.
 
@@ -178,7 +178,7 @@ For recovery purposes, it is possible to boot the device for reinstallation.
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan the QR code and choose your preferred OS.
 - Install and open the application.
@@ -198,16 +198,16 @@ Please connect and disconnect the antenna, when the device is turned off!
 
 - Open the bottom door (see "").
 
-![](../img/worddavf67a4b9754755d04092c86219cdb377a.webp)
+![wAP LR8G kit with the screw removed to open the case](../img/worddavf67a4b9754755d04092c86219cdb377a.webp)
 
 - Use the PH2 screwdriver to remove the screw.
 - Disassemble the upper case from the bottom by sliding them to opposite sides.
 
-![](../img/worddav8f16e9c2ada96b6e6050e385c459f37d.webp)
+![wAP LR8G kit with the board sliding out of the upper case](../img/worddav8f16e9c2ada96b6e6050e385c459f37d.webp)
 
 - Locate the internal antenna cable and attach it to the LR card (connector labeled "RFIO"):
 
-![](../img/image-2025-5-27_16-0-54.webp)
+![R11e-LR G card with the cable on the RFIO connector and the GPS connector circled](../img/image-2025-5-27_16-0-54.webp)
 
 - The other connector (labeled "GPS"), is used for connecting GPS antennas.
 - Reassembly.

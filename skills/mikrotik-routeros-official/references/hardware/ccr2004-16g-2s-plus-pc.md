@@ -1,8 +1,8 @@
 # CCR2004-16G-2S+PC
 
-> Up to 300% faster than the previous CCR1009 routers - in a blissful silence! Luxury you deserve for the price you can afford. 16x Gigabit Ethernet ports, 2x10G SFP+ cages. See the CCR2004-16G-2S+PC product page for...
+> User manual for the MikroTik CCR2004-16G-2S+PC: first-time setup, powering, mounting, configuration, reset button, specifications and safety warnings. Up to 300% faster than the previous CCR1009 routers - in a...
 
-![](./img/api_ccr2004-16g-2s_pc.jpg)
+![CCR2004-16G-2S+PC](./img/api_ccr2004-16g-2s_pc.jpg)
 
 ## [CCR2004-16G-2S+PC](https://mikrotik.com/product/ccr2004_16g_2s_pc)
 
@@ -18,7 +18,7 @@ Up to 300% faster than the previous CCR1009 routers - in a blissful silence! Lux
 - In the case of device failure, please disconnect it from power. The fastest way to do so is by unplugging the power plug from the power outlet.
 - This is a Class A product. In a domestic environment, this product might cause radio interference in which case the user might be required to take adequate measures
 
-![](../img/electric-shock.badge.webp)
+![Electric shock warning symbol, lightning bolt in a yellow triangle](../img/electric-shock.badge.webp)
 
  Electric shock hazard. This equipment is to be serviced by trained personnel only
 
@@ -78,7 +78,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 The device is designed to use indoors and it can be mounted in a rackmount enclosure using provided rack mounts, or it can be placed on the desktop. Use a Phillips screwdriver to attach rackmount ears on both sides of the device if designated use is for rackmount enclosure:
 
-![](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
+![Rackmount ear attached to the side of the device with four screws](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
 
 - Attach rack ears to both sides of the device and tighten four screws to secure them in place, as shown in the picture to the right;
 - Place the device in rackmount enclosure and align with the holes so that the device fits conveniently;
@@ -87,7 +87,7 @@ The device has no protection from water contamination. Install it in a dry and v
 
 ## Included Parts
 
-![](./img/image2022-4-8_10-50-19.webp)
+![Included parts: 48 V 0.95 A power adapter, rackmount bracket and fastening set](./img/image2022-4-8_10-50-19.webp)
 
 ## Operating system support
 
@@ -95,7 +95,7 @@ The device supports RouterOS v7 and above. The specific factory-installed versio
 
 ### Federal Communication Commission Interference Statement
 
-![](./img/fcc-logo_black.badge.webp)
+![FCC logo](./img/fcc-logo_black.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
@@ -125,7 +125,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ### UKCA marking
 
-![](../img/ukca.badge.gif)
+![UKCA mark](../img/ukca.badge.gif)
 
 | **(EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:** | | | | |
 | --- | --- | --- | --- | --- |

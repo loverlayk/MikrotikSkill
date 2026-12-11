@@ -1,8 +1,8 @@
 # Chateau LTE6 ax
 
-> The Chateau is a home router to be used with a cellular network provider sim card. See the Chateau LTE6 ax product page for full specifications and brochures.
+> User manual for the MikroTik Chateau LTE6 ax (S53UG+5HaxD2HaxD-TC&FG621-EA): first-time setup, powering, mounting, LEDs, configuration, buttons, accessories, antennas, specifications and safety warnings. The Chateau...
 
-![](./img/api_s53ug_5haxd2haxd-tc_fg621-ea.webp)
+![Chateau LTE6 ax](./img/api_s53ug_5haxd2haxd-tc_fg621-ea.webp)
 
 ## [Chateau LTE6 ax](https://mikrotik.com/product/chateau_lte6_ax) (S53UG+5HaxD2HaxD-TC&FG621-EA)
 
@@ -26,13 +26,13 @@ The Chateau is a home router to be used with a cellular network provider sim car
 
 follow these quick steps to set up your device:
 
-![](../img/worddav7baaa636a1fa9d377c8759957ef10026.webp)
+![Chateau 5G ax rear ports connected to a power adapter and a computer](../img/worddav7baaa636a1fa9d377c8759957ef10026.webp)
 
 - Connect your computer to one of the Ethernet ports;
 - Optional - Connect external antennas to the SMA connector (The antennas are not provided in the package, see "");
 - Insert a micro SIM card into the slot located under the device;
 
-![](../img/worddav3516d54390ed95be0ac48ad263d97ab1.webp)
+![Chateau 5G ax inserting a micro SIM card into the slot, arrow showing direction](../img/worddav3516d54390ed95be0ac48ad263d97ab1.webp)
 
 - Connect the power adapter to the DC jack;
 - Once the device is powered on and the PC is connected to the device, open http://192.168.88.1 in your web browser to start the configuration;
@@ -51,7 +51,7 @@ follow these quick steps to set up your device:
 
 Use your smartphone to access your router through WiFi.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Insert the SIM card and power on the device.
 - Scan the QR code with your smartphone and choose your preferred OS.
@@ -118,13 +118,13 @@ The Default configuration for the Mode button is dark mode - to turn off all LED
 
 The Sync button is located on the top of the unit. The WPS Sync button, if configured on the wireless interface, can be used to connect new clients.
 
-![](../img/worddav5849550989789eb95a4b8e4d12bd44b3.badge.webp)
+![WPS button symbol](../img/worddav5849550989789eb95a4b8e4d12bd44b3.badge.webp)
 
 - Press and hold the WPS button for 1 – 5 seconds to enable WPS for wireless interfaces.
 
 ## Front LED status
 
-![](../img/image2022-6-13_14-45.webp)
+![Front LED symbols: wireless, Ethernet, system and signal strength indicators numbered 1 to 4](../img/image2022-6-13_14-45.webp)
 
 - Wireless network activity.
 - Ethernet port activity.
@@ -141,7 +141,7 @@ When LTE is not connected to the network, the system LED will blink red to indic
 
 ## SIM slot usage
 
-![](../img/worddav1617cee4086cb64136be15fb67b20679.webp)
+![Three SIM cards: small card in an adapter, micro SIM with a check mark, large card with a cross](../img/worddav1617cee4086cb64136be15fb67b20679.webp)
 
 SIM card slot is designed to be used with Micro SIM cards.
 Nano SIM cards have different thicknesses and usage with an adapter is not recommended.

@@ -1,8 +1,8 @@
 # TG-BT5-IN
 
-> TG-BT5-IN is ready to use Bluetooth Tag with a preinstalled battery. The software manual you can find under each product in the Support and Downloads sections https://mikrotik.com/products. See the TG-BT5-IN product...
+> User manual for the MikroTik TG-BT5-IN: safety warnings and regulatory compliance. TG-BT5-IN is ready to use Bluetooth Tag with a preinstalled battery.
 
-![](./img/api_tg-bt5-in.jpg)
+![TG-BT5-IN](./img/api_tg-bt5-in.jpg)
 
 TG-BT5-IN is ready to use Bluetooth Tag with a preinstalled battery. The software manual you can find under each product in the Support and Downloads sections https://mikrotik.com/products. See the [TG-BT5-IN product page](https://mikrotik.com/product/tg_bt5_in) for full specifications and brochures.
 
@@ -22,7 +22,7 @@ MikroTik Tag advertisement formats
 
 ## Indoor slim rectangular shape - TG-BT5-IN
 
-![](./img/image2021-9-9_8-56-45.badge.webp)
+![TG-BT5-IN white slim rectangular Bluetooth tag](./img/image2021-9-9_8-56-45.badge.webp)
 
 - Temperature range -20..+60°C.
 - Built-in accelerometer.
@@ -71,7 +71,7 @@ When the device wakes from the factory sleep for the first time, it has this def
 
 The magnet is used on the reed switch to change the tag's operating modes as described above. As soon as the magnet is detected (the reed switch is activated), the LED will start flashing for the next 5 seconds (first 5 seconds) and, then, stop. It can help you identify that 5 seconds have passed and that you can remove the magnet to enter configuration mode.
 
-![](./img/image2021-3-9_11-7-7.webp)
+![TG-BT5-IN tag back label, plain and with a metal disc placed on it and the LED lit green](./img/image2021-3-9_11-7-7.webp)
 
 ## Initial steps
 
@@ -81,23 +81,23 @@ For Android devices, you can find it following the link.
 
 - Upon the first login, you will see the list of the nearby devices (devices in either advertising mode or configuration mode):
 
-![](../img/image2021-3-9_11-13-41.webp)
+![MikroTik Beacon Manager app main screen](../img/image2021-3-9_11-13-41.webp)
 
 To "wake up" the tag from the factory sleep mode, the reed switch should be activated for 3-10 seconds.
 
 - As soon as the device "wakes up", it will show up in the "MikroTik Beacon Manager" list. Select the tag and you can begin configuring it by pressing the "CONFIG ONLY" button:
 
-![](../img/image2021-6-8_14-35-17.webp)
+![MikroTik Beacon Manager app list of detected tags](../img/image2021-6-8_14-35-17.webp)
 
-![](../img/image2021-6-8_14-35-39.webp)
+![MikroTik Beacon Manager app asking to save the device, with CONFIG ONLY, CANCEL and SAVE buttons](../img/image2021-6-8_14-35-39.webp)
 
 - Right after that, you will need to put a magnet over the device for 10 seconds (this is the step where the device is set to the configuration mode):
 
-![](../img/image2021-3-9_11-22-47.webp)
+![MikroTik Beacon Manager app Connecting screen asking to hold a magnet next to the tag](../img/image2021-3-9_11-22-47.webp)
 
 - After a short wind up time, the device should be ready to be configured:
 
-![](../img/image2021-3-9_11-32-30.webp)
+![MikroTik Beacon Manager app device info and status of a TG-BT5-IN tag](../img/image2021-3-9_11-32-30.webp)
 
 The app will show general information about the tag in the "Status" tab and will allow you to alter the tag's setting using the "Settings" tab (as shown in the screenshot above).
 
@@ -111,7 +111,7 @@ To avoid pollution of the environment, please separate the device from household
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one or more of the following measures:
 
@@ -143,7 +143,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -155,7 +155,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 
@@ -192,6 +192,6 @@ Hereby, Mikrotīkls SIA declares that the radio equipment type TG-BT5-IN is in c
 
 **Bluetooth Qualified Product
 
-![](../img/bluetooth-logo.webp)
+![Bluetooth logo](../img/bluetooth-logo.webp)
 
 This product has successfully completed Bluetooth Qualification Process. For more information on Bluetooth Qualified products please use the following link: https://launchstudio.bluetooth.com/Listings/Search

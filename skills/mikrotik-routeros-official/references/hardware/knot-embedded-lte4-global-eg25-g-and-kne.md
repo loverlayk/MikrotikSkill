@@ -1,10 +1,10 @@
 # KNOT Embedded LTE4 Global EG25-G&KNe
 
-> KNOT Embedded LTE4 is now available in a Global (EG25-G) version with expanded LTE band support for North America and other international markets. Industrial LTE/BLE/GNSS connectivity that fits anywhere. Originally...
+> User manual for the MikroTik KNOT Embedded LTE4 Global EG25-G&KNe: first-time setup, powering, mounting, configuration, buttons, accessories and specifications. KNOT Embedded LTE4 is now available in a Global...
 
-![](./img/api_eg25-g_kne.jpg)
+![KNOT Embedded LTE4 Global EG25-G&KNe](./img/api_eg25-g_kne.jpg)
 
-### [KNOT Embedded LTE4 Global](https://mikrotik.com/product/knot_emb_lte4_global) (EG25-G&KNe)
+## [KNOT Embedded LTE4 Global](https://mikrotik.com/product/knot_emb_lte4_global) (EG25-G&KNe)
 
 KNOT Embedded LTE4 is now available in a Global (EG25-G) version with expanded LTE band support for North America and other international markets. Industrial LTE/BLE/GNSS connectivity that fits anywhere. Originally designed for coffee and vending machines – perfect for all kinds of industrial automation. See the [KNOT Embedded LTE4 Global EG25-G&KNe product page](https://mikrotik.com/product/knot_emb_lte4_global) for full specifications and brochures.
 
@@ -49,9 +49,9 @@ KNOT Embedded LTE4 is now available in a Global (EG25-G) version with expanded L
 
 ## Mounting
 
-![](../img/knot_embedded_lte4_02.webp)
+![KNOT Embedded LTE4 mounted on a DIN rail, front view with SMA connectors](../img/knot_embedded_lte4_02.webp)
 
-![](../img/knot_embedded_lte4_03.webp)
+![KNOT Embedded LTE4 mounted on a DIN rail, angled view](../img/knot_embedded_lte4_03.webp)
 
 - The device can be mounted using the provided K-91 fastening set either on the back or on the side of the device using the DIN rail mount set. It is designed to fit standard 35 mm × 7.5 mm DIN rails. Attach the mount to the device using the two provided screws, then attach the device to the DIN rail. The DIN rail is not included in the package.
 - Alternatively, it is possible to attach the device to a wall, using the provided screw holes on the back of the unit. The device should be mounted in a way that the cable openings are pointing downward as shown in the picture.
@@ -126,25 +126,25 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 GPIO pins are located on the board under the case as shown in the picture:
 
-![](../img/ec25_02.webp)
+![KNOT Embedded LTE4 GPIO header on the board with pins 2, 4 and 6 marked, enlarged in a circle](../img/ec25_02.webp)
 
 ### ADC input/analog input (pin2)
 
-![](../img/ec25_01.webp)
+![Wiring diagram of the analog input on pin2 connected to an accumulator battery](../img/ec25_01.webp)
 
 **note:** *Analog input voltage is 0-24 V. Theoretical resolution is 1.5 mV (14bit ADC). Analog input impedance is approximately 72K Ohm.*
 
 #### Connected relays (pin4)
 
-![](../img/ec25_03.webp)
+![Wiring diagram of the open drain output on pin4 switching a relay from a DC source](../img/ec25_03.webp)
 
 **note:** The maximum power dissipation (for digital output open drain transistor) is 0.48 W.It is recommended not to exceed 24V or 0.5A during continuous operation. Absolute maximum drain-source voltage is 30V , and the maximum amperage is 2.8A .*
 
-![](../img/open_drain_power_dissipation.webp)
+![Safe operating area graph of drain current against drain-source voltage for 1 ms to DC pulses at 25 C](../img/open_drain_power_dissipation.webp)
 
 #### Tamper switch (pin6)
 
-![](../img/ec25_04.webp)
+![Wiring diagram of the tamper switch connected to digital input pin6 and GND](../img/ec25_04.webp)
 
 **note:** *Digital input voltage is 0-24 V max.*
 
@@ -156,13 +156,13 @@ To receive a logical "1" on the pin, the voltage should be between 1.2-24V.
 
 The package includes the following accessories that come with the device:
 
-![](../img/image-2026-2-25_11-19-51.webp)
+![KNOT Embedded accessories: K-91 fastening set and 5 V 0.8 A power adapter](../img/image-2026-2-25_11-19-51.webp)
 
 ### Antennas can be purchased separately
 
 | **HGO-LTE-W** | **ACGPSA** |
 | --- | --- |
-| ![](../img/image-2026-2-25_12-33-38.webp) | ![](../img/image-2026-2-25_12-33-22.webp) |
+| ![White LTE antenna that can be purchased separately](../img/image-2026-2-25_12-33-38.webp) | ![GNSS puck antenna with cable and SMA connector](../img/image-2026-2-25_12-33-22.webp) |
 
 ## Operating system support
 

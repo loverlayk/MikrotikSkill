@@ -1,6 +1,6 @@
 # RB951-series
 
-> The RB951 series is a family of home wireless access points with a 2.4 GHz 802.11b/g/n radio, a built-in switch and a RouterOS Level 4 license. The RB951Ui-2HnD has five 10/100 Ethernet ports and PoE-out on Ether5,...
+> User manual for the MikroTik RB951-series: first-time setup, powering, ports, configuration, buttons, specifications, safety warnings and regulatory compliance. The RB951 series is a family of home wireless access...
 
 :::info[This article covers]
 
@@ -9,7 +9,7 @@
 
 :::
 
-![](./img/api_rb951ui-2hnd.jpg)
+![RB951-series](./img/api_rb951ui-2hnd.jpg)
 
 The RB951 series is a family of home wireless access points with a 2.4 GHz 802.11b/g/n radio, a built-in switch and a RouterOS Level 4 license. The RB951Ui-2HnD has five 10/100 Ethernet ports and PoE-out on Ether5, and the RB951G-2HnD has five Gigabit Ethernet ports. See the [RB951Ui-2HnD](https://mikrotik.com/product/RB951Ui-2HnD) and [RB951G-2HnD](https://mikrotik.com/product/RB951G-2HnD) product pages for full specifications and brochures.
 
@@ -180,7 +180,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications. Operation of this equipment in a residential area is likely to cause harmful interference in which case the user will be required to correct the interference at his own expense.
 
@@ -213,7 +213,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -231,7 +231,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

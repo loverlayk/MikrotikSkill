@@ -1,8 +1,8 @@
 # LHG XL 2
 
-> Dual chain 21dBi 2.4GHz CPE/Point-to-Point Integrated Antenna for longer distances. See the LHG XL 2 product page for full specifications and brochures.
+> User manual for the MikroTik LHG XL 2 (RBLHG-2nD-XL): first-time setup, ports, mounting, buttons, safety warnings and regulatory compliance. Dual chain 21dBi 2.4GHz CPE/Point-to-Point Integrated Antenna for longer...
 
-![](./img/api_rblhg-2nd-xl.webp)
+![LHG XL 2](./img/api_rblhg-2nd-xl.webp)
 
 ## [LHG XL 2](https://mikrotik.com/product/lhg_xl_2) (RBLHG-2nD-XL)
 
@@ -106,7 +106,7 @@ This equipment complies with the IC radiation exposure limits set forth for an u
 
 ## UKCA Marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -122,7 +122,7 @@ This equipment complies with the IC radiation exposure limits set forth for an u
 
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу. Информация об импортерах продукции MikroTik в Российскую Федерацию: https://mikrotik.com/buy/europe/russia
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 

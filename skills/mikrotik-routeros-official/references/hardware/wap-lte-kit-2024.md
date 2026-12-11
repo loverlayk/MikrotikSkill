@@ -1,8 +1,8 @@
 # wAP LTE kit (2024)
 
-> Exposure to Radio Frequency Radiation: This MikroTik equipment complies with the FCC, IC, and European Union radiation exposure limits set forth for an uncontrolled environment. This MikroTik device should be...
+> User manual for the MikroTik wAP LTE kit (2024) (RBwAPR-2nD&EC200A-EU): first-time setup, powering, ports, mounting, configuration, buttons, accessories and safety warnings.
 
-![](./img/api_wapr-2nd_ec200a-eu.jpg)
+![wAP LTE kit (2024)](./img/api_wapr-2nd_ec200a-eu.jpg)
 
 ## [wAP LTE kit (2024)](https://mikrotik.com/product/wap_lte_kit) (RBwAPR-2nD&EC200A-EU)
 
@@ -41,7 +41,7 @@
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan QR code and choose your preferred OS.
 - Install and open application.
@@ -61,7 +61,7 @@ When using and installing this device pay attention to Maximum Permissible Expos
 
 **Mounting on the mast or pole:**
 
-![](../img/worddavfeab95dc2851e833db4e23ae758a6c1d.webp)
+![RBFTC11 pole mounting diagram with numbered steps 1 to 6 for bracket, clamps and lid](../img/worddavfeab95dc2851e833db4e23ae758a6c1d.webp)
 
 ** It's recommended to use electrical tape to increase friction between materials.*
 
@@ -72,11 +72,11 @@ When using and installing this device pay attention to Maximum Permissible Expos
 - Guide Ethernet cable through the opening and connect to the Ethernet port.
 - Close bottom latch and secure with a screw.
 
-![](../img/worddavf8bf854daba9c958f0ed9fe160ef901b.badge.webp)
+![Note](../img/worddavf8bf854daba9c958f0ed9fe160ef901b.badge.webp)
 
  It's recommended to secure Ethernet cable to the pole using zip ties. With the distance from the device approximately 30 cm.
 
-![](../img/worddav69823f128bad2ec6044a62c61dae8828.webp)
+![wAP 60G wall mounting diagram with numbered steps 1 to 8 for bracket, screws, cable and lid](../img/worddav69823f128bad2ec6044a62c61dae8828.webp)
 
 **Mounting unit on the wall:**
 
@@ -91,7 +91,7 @@ When using and installing this device pay attention to Maximum Permissible Expos
 
 Avoid mounting the device on the low ground spot, as you won't be able to attach and close the bottom latch. **Mounting on the ceiling:**
 
-![](../img/worddave5c1e23fd8f38eb305de915ea3609bb1.webp)
+![wAP 60G ceiling mounting diagram with numbered steps for the bracket and screws](../img/worddave5c1e23fd8f38eb305de915ea3609bb1.webp)
 
 A Special bracket is included in the package to mount on the drop ceiling. As it consists of two parts, to be attached on both sides of the ceiling tile.
 
@@ -110,11 +110,11 @@ Continue assembling in the same manner if mounting on the wall.
 - The bottom lid is secured in place with the captive screw.
 - Use the Philips PH2 screwdriver to unscrew it, but do not remove the screw completely.
 
-![](../img/worddavf3ba5d4939382b486ea7200abd8d23a2.webp)
+![Bottom lid of the device with the retaining screw](../img/worddavf3ba5d4939382b486ea7200abd8d23a2.webp)
 
 - Pull the cover in the opposite direction from the device to remove it.
 
-![](../img/worddav87ed2c7da078f68a3e635bdf96ad1bf5.webp)
+![Bottom lid sliding off the device, arrow shows the removal direction](../img/worddav87ed2c7da078f68a3e635bdf96ad1bf5.webp)
 
 - Reassemble.
 
@@ -160,6 +160,6 @@ The device supports RouterOS v7 and above. The specific factory-installed versio
 
 Package includes the following accessories that come with the device:
 
-![](../img/image2020-7-6_10-22-22.webp)
+![wAP LTE kit accessories: power adapter, PoE injector, plastic zip ties, automotive adapter cable, desktop stand, mount bracket and thermal pad](../img/image2020-7-6_10-22-22.webp)
 
 To avoid pollution of the environment, separate the device from household waste and dispose of it in a safe manner, such as in designated waste disposal sites. Familiarize yourself with the procedures for the proper transportation of the equipment to the designated disposal sites in your area.

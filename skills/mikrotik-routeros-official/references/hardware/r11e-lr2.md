@@ -1,8 +1,8 @@
 # R11e-LR2
 
-> R11e-LR2 - LR mPCIe Gateway module. It can be integrated into a RouterBOARD product with mPCIe slot. Requires LR package installation to configure in RouterOS.
+> User manual for the MikroTik R11e-LR2: configuration, specifications, safety warnings and regulatory compliance. R11e-LR2 - LR mPCIe Gateway module.
 
-![](./img/api_r11e-lr2.jpg)
+![R11e-LR2](./img/api_r11e-lr2.jpg)
 
 R11e-LR2 - LR mPCIe Gateway module. It can be integrated into a RouterBOARD product with mPCIe slot. Requires LR package installation to configure in RouterOS.
 
@@ -44,13 +44,13 @@ R11e-LR2 for professional use. Each of the cards comes in ESD protective packagi
 - Locate miniPCIe slot on your device;
 - Unscrew two factory attached screws;
 
-![](../img/worddav858d70e514f5f460711d36395eb0db47.webp)
+![R11e-LR2 module in the device with arrows at the two screws and the thermal pad](../img/worddav858d70e514f5f460711d36395eb0db47.webp)
 
-![](../img/worddav20cbdaef825269f3f18d531047ca6ce5.webp)
+![Thermal pad placed over the module on the board](../img/worddav20cbdaef825269f3f18d531047ca6ce5.webp)
 
 - Install the module to the miniPCIe slot and secure it with previously removed screws. Tightening torque 0,3 Nm.
 
-![](../img/worddav1bf0c4f4ae96a27e4f57fd4fd3359c7a.webp)
+![Installing the module on the board and the board in the case](../img/worddav1bf0c4f4ae96a27e4f57fd4fd3359c7a.webp)
 
 ## Connecting to the antenna
 
@@ -65,17 +65,17 @@ We recommend using TOF-2400-8V-4 Omni antenna
 
 When using UFL connector, attach the antenna cable to the connector shown below:
 
-![](./img/image-2022-9-29_10-13-16.webp)
+![R11e-LR2 module with an arrow at the uFL antenna connector](./img/image-2022-9-29_10-13-16.webp)
 
 When using MMCX connector, attach the antenna cable to the connector shown below:
 
-![](./img/image-2022-9-29_10-33-31.webp)
+![R11e-LR2 module with an arrow at the MMCX antenna connector](./img/image-2022-9-29_10-33-31.webp)
 
 After you attach the antenna, you can turn the device on. Make sure that the right connector is used by the module in the software settings.
 
 In order to do that, go to the device's GUI and check which connector is used under **LoRa* → *Devices* → "Double-click" on the gateway → Under the "**Antenna**" section:
 
-![](../img/image-2022-9-29_10-42-57.webp)
+![Antenna section with uFL and MMCX options, uFL selected](../img/image-2022-9-29_10-42-57.webp)
 
 ## Configuration for RouterOS
 
@@ -102,7 +102,7 @@ Down port: (Usually it's 1700)
 - Click OK to save.
 - The configuration is done.
 
-## Specifications
+## Using the module in other devices
 
 The module can be installed on the miniPCIe to USB adapter and used in any of our devices with a USB slot and installed Lora package.
 
@@ -116,7 +116,7 @@ To avoid pollution of the environment, please separate the device from household
 
 ## UKCA marking
 
-![](../img/ukca.badge.gif)
+![UKCA mark](../img/ukca.badge.gif)
 
 ## Eurasian Conformity Mark
 
@@ -128,7 +128,7 @@ To avoid pollution of the environment, please separate the device from household
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

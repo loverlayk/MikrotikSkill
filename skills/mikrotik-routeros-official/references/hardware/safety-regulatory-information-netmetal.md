@@ -1,8 +1,8 @@
 # Safety and regulatory information - NetMetal ax
 
-> This document covers the model: L23UGSR-5HaxD2HaxD-NM(NetMetal ax).
+> Safety and regulatory information for the MikroTik NetMetal ax.
 
-![](./img/mt_logo_arrow.png)
+![MikroTik logo](./img/mt_logo_arrow.png)
 
 ## EN - English - Safety and Regulatory information
 
@@ -21,7 +21,7 @@ This is a wireless network device. You can find the product model name on the ca
 *MikroTik devices are for professional use. If you do not have qualifications please seek a consultant https://mikrotik.com/consultants*
 *Depending on the antenna used, you must set its gain and set the installation setting to 'Outdoor'. This is to ensure that EIRP meets the limit set by the local authorities. This is done in the Quickset, CPE menu.*
 
-![](./img/qr/en.badge.png)
+![QR code for the latest online version of the manual](./img/qr/en.badge.png)
 
 **Safety Information:**
 
@@ -56,7 +56,7 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 *Устройствата MikroTik са за професионална употреба. Ако нямате квалификация, моля, потърсете консултант https://mikrotik.com/consultants*
 *В зависимост от използваната антена, трябва да настроите нейното усилване и да зададете настройката за инсталиране на 'Outdoor'. Това е, за да се гарантира, че EIRP отговаря на ограничението, определено от местните власти. Това се прави в менюто Quickset, CPE.*
 
-![](./img/qr/bg.badge.png)
+![QR code for the latest online version of the manual](./img/qr/bg.badge.png)
 
 **Информация за безопасност:**
 
@@ -91,7 +91,7 @@ Toto je bezdrátové síťové zařízení. Název modelu produktu najdete na �
 *Zařízení MikroTik jsou určena pro profesionální použití. Pokud nemáte kvalifikaci, vyhledejte konzultanta https://mikrotik.com/consultants*
 *V závislosti na použité anténě musíte nastavit její zisk a nastavit instalační nastavení na „Outdoor“. To má zajistit, že EIRP splňuje limit stanovený místními úřady. To se provádí v nabídce Quickset, CPE.*
 
-![](./img/qr/cs.badge.png)
+![QR code for the latest online version of the manual](./img/qr/cs.badge.png)
 
 **Bezpečná informace:**
 
@@ -126,7 +126,7 @@ Dette er trådløs netværksenhed. Du kan finde produktmodelnavnet på sagetike
 *MikroTik-enheder er til professionel brug. Hvis du ikke har kvalifikationer, bedes du kontakte en konsulent https://mikrotik.com/consultants*
 *Afhængigt af den anvendte antenne skal du indstille dens forstærkning og indstille installationsindstillingen til 'Outdoor'. Dette er for at sikre, at EIRP overholder grænsen fastsat af de lokale myndigheder. Dette gøres i Quickset, CPE-menuen.*
 
-![](./img/qr/da.badge.png)
+![QR code for the latest online version of the manual](./img/qr/da.badge.png)
 
 **Sikkerhedsoplysninger:**
 
@@ -161,7 +161,7 @@ Dies ist ein drahtloses Netzwerkgerät. Den Produktmodellnamen finden Sie auf d
 *MikroTik-Geräte sind für den professionellen Einsatz bestimmt. Wenn Sie keine Qualifikationen haben, suchen Sie bitte einen Berater https://mikrotik.com/consultants*
 *Je nach verwendeter Antenne müssen Sie deren Verstärkung einstellen und die Installationseinstellung auf „Outdoor“ stellen. Dadurch soll sichergestellt werden, dass die EIRP den von den lokalen Behörden festgelegten Grenzwert einhält. Dies geschieht im Quickset, CPE-Menü.*
 
-![](./img/qr/de.badge.png)
+![QR code for the latest online version of the manual](./img/qr/de.badge.png)
 
 **Sicherheitsinformation:**
 
@@ -196,7 +196,7 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Οι συσκευές MikroTik προορίζονται για επαγγελματική χρήση. Εάν δεν έχετε τα προσόντα παρακαλώ ζητήστε έναν σύμβουλο https://mikrotik.com/consultants*
 *Ανάλογα με την κεραία που χρησιμοποιείται, πρέπει να ρυθμίσετε το κέρδος της και να ορίσετε τη ρύθμιση εγκατάστασης σε «Outdoor». Αυτό γίνεται για να διασφαλιστεί ότι το EIRP πληροί το όριο που έχουν θέσει οι τοπικές αρχές. Αυτό γίνεται στο μενού Quickset, CPE.*
 
-![](./img/qr/el.badge.png)
+![QR code for the latest online version of the manual](./img/qr/el.badge.png)
 
 **Οδηγίες ασφαλείας:**
 
@@ -231,7 +231,7 @@ Este es un dispositivo de red inalámbrica. Puede encontrar el nombre del model
 *Los dispositivos MikroTik son para uso profesional. Si no tiene calificaciones, busque un consultor https://mikrotik.com/consultants*
 *Dependiendo de la antena utilizada, debe configurar su ganancia y establecer la configuración de instalación en 'Outdoor'. Esto es para garantizar que EIRP cumpla con el límite establecido por las autoridades locales. Esto se hace en el menú Quickset, CPE.*
 
-![](./img/qr/es.badge.png)
+![QR code for the latest online version of the manual](./img/qr/es.badge.png)
 
 **Información de seguridad:**
 
@@ -282,7 +282,7 @@ See on traadita võrguseade. Toote mudeli nime leiate kohvri sildilt (ID).
 *MikroTik seadmed on mõeldud professionaalseks kasutamiseks. Kui teil pole kvalifikatsiooni, pöörduge konsultandi poole https://mikrotik.com/consultants*
 *Olenevalt kasutatavast antennist peate määrama selle võimenduse ja seadma paigaldussäteteks 'Outdoor'. Selle eesmärk on tagada, et EIRP järgiks kohalike võimude kehtestatud piirmäära. Seda tehakse menüüs Quickset, CPE.*
 
-![](./img/qr/et.badge.png)
+![QR code for the latest online version of the manual](./img/qr/et.badge.png)
 
 **Ohutusteave:**
 
@@ -317,7 +317,7 @@ Tämä on langaton verkkolaite. Tuotemallin nimi löytyy kotelon etiketistä (I
 *MikroTik-laitteet on tarkoitettu ammattikäyttöön. Jos sinulla ei ole pätevyyttä, ota yhteys konsulttiin https://mikrotik.com/consultants*
 *Käytetystä antennista riippuen sinun on asetettava sen vahvistus ja asetettava asennusasetukseksi "Outdoor". Tällä varmistetaan, että EIRP täyttää paikallisten viranomaisten asettaman rajan. Tämä tehdään Quickset, CPE -valikossa.*
 
-![](./img/qr/fi.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fi.badge.png)
 
 **Turvallisuustieto:**
 
@@ -352,7 +352,7 @@ Il s'agit d'un périphérique réseau sans fil. Vous pouvez trouver le nom du m
 *Les appareils MikroTik sont destinés à un usage professionnel. Si vous n'avez pas de qualifications, veuillez consulter un consultant https://mikrotik.com/consultants*
 *En fonction de l'antenne utilisée, vous devez régler son gain et régler le paramètre d'installation sur 'Outdoor'. Il s'agit de s'assurer que l'EIRP respecte la limite fixée par les autorités locales. Cela se fait dans le menu Quickset, CPE.*
 
-![](./img/qr/fr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fr.badge.png)
 
 **Information sur la sécurité:**
 
@@ -387,7 +387,7 @@ Ovo je bežični mrežni uređaj. Naziv modela proizvoda možete pronaći na na
 *MikroTik uređaji su za profesionalnu upotrebu. Ako nemate kvalifikacije, potražite savjetnika https://mikrotik.com/consultants*
 *Ovisno o korištenoj anteni, morate postaviti njezino pojačanje i postaviti postavku instalacije na 'Outdoor'. Time se osigurava da EIRP zadovoljava ograničenje koje su postavile lokalne vlasti. To se radi u Quickset, CPE izborniku.*
 
-![](./img/qr/hr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hr.badge.png)
 
 **Sigurnosne informacije:**
 
@@ -422,7 +422,7 @@ Ez a vezeték nélküli hálózati eszköz. A terméktípus nevét a tok címk�
 *A MikroTik eszközök professzionális használatra készültek. Ha nem rendelkezik képesítéssel, kérjen tanácsadót https://mikrotik.com/consultants*
 *A használt antennától függően be kell állítania az erősítést, és a telepítési beállítást "Outdoor"-re kell állítani. Ezzel biztosítható, hogy az EIRP megfeleljen a helyi hatóságok által meghatározott határértéknek. Ez a Quickset, CPE menüben történik.*
 
-![](./img/qr/hu.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hu.badge.png)
 
 **Biztonsági információk:**
 
@@ -457,7 +457,7 @@ Ini adalah perangkat jaringan nirkabel. Anda dapat menemukan nama jenis produk p
 *Perangkat MikroTik untuk penggunaan profesional. Jika Anda tidak memiliki kualifikasi silahkan mencari konsultan https://mikrotik.com/consultants*
 Tergantung pada antena yang digunakan, Anda harus mengatur penguatannya dan mengatur pengaturan instalasi ke 'Outdoor'. Ini untuk memastikan bahwa EIRP memenuhi batas yang ditetapkan oleh otoritas lokal. Ini dilakukan di menu Quickset, CPE.
 
-![](./img/qr/id.badge.png)
+![QR code for the latest online version of the manual](./img/qr/id.badge.png)
 
 **Informasi keselamatan:**
 
@@ -492,7 +492,7 @@ Questo è un dispositivo di rete wireless. È possibile trovare il nome del mod
 *I dispositivi MikroTik sono per uso professionale. Se non si dispone di qualifiche, consultare un consulente https://mikrotik.com/consultants*
 *A seconda dell'antenna utilizzata, è necessario impostarne il guadagno e impostare l'impostazione di installazione su 'Outdoor'. Questo per garantire che l'EIRP soddisfi il limite fissato dalle autorità locali. Questo viene fatto nel menu Quickset, CPE.*
 
-![](./img/qr/it.badge.png)
+![QR code for the latest online version of the manual](./img/qr/it.badge.png)
 
 **Informazioni sulla sicurezza:**
 
@@ -527,7 +527,7 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 *MikroTik tæki eru til atvinnu notkunar. Ef þú ert ekki með hæfi vinsamlegast leitaðu til ráðgjafa https://mikrotik.com/consultants*
 *Það fer eftir loftnetinu sem er notað, þú verður að stilla styrk þess og stilla uppsetningarstillinguna á 'Outdoor'. Þetta er til að tryggja að EIRP standist þau mörk sem sveitarfélögin setja. Þetta er gert í Quickset, CPE valmyndinni.*
 
-![](./img/qr/is.badge.png)
+![QR code for the latest online version of the manual](./img/qr/is.badge.png)
 
 **Öryggisupplýsingar:**
 
@@ -562,7 +562,7 @@ Dette er trådløs nettverksenhet. Du kan finne produktmodellnavnet på etikett
 *MikroTik-enheter er til profesjonell bruk. Hvis du ikke har kvalifikasjoner, kan du søke en konsulent https://mikrotik.com/consultants*
 *Avhengig av antennen som brukes, må du stille inn forsterkningen og sette installasjonsinnstillingen til "Outdoor". Dette for å sikre at EIRP holder grensen fastsatt av lokale myndigheter. Dette gjøres i Quickset, CPE-menyen.*
 
-![](./img/qr/no.badge.png)
+![QR code for the latest online version of the manual](./img/qr/no.badge.png)
 
 **Sikkerhetsinformasjon:**
 
@@ -597,7 +597,7 @@ Tai yra belaidžio tinklo įrenginys. Produkto modelio pavadinimą galite rasti
 *„MikroTik“ prietaisai yra skirti profesionaliam naudojimui. Jei neturite kvalifikacijos, kreipkitės į konsultantą https://mikrotik.com/consultants*
 *Priklausomai nuo naudojamos antenos, turite nustatyti jos stiprinimą ir nustatyti diegimo nustatymą į „Outdoor“. Taip siekiama užtikrinti, kad EIRP atitiktų vietos valdžios institucijų nustatytą ribą. Tai atliekama meniu Quickset, CPE.*
 
-![](./img/qr/lt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lt.badge.png)
 
 **Saugumo informacija:**
 
@@ -632,7 +632,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 *MikroTik ierīces ir paredzētas profesionālai lietošanai. Ja jums nav kvalifikācijas, lūdzu, meklējiet konsultanta palīdzību https://mikrotik.com/consultants*
 *Atkarībā no izmantotās antenas ir jāiestata tās pastiprinājums un instalācijas iestatījums uz 'Outdoor'. Tas ir paredzēts, lai nodrošinātu, ka EIRP atbilst vietējo iestāžu noteiktajam ierobežojumam. Tas tiek darīts izvēlnē Quickset, CPE.*
 
-![](./img/qr/lv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lv.badge.png)
 
 **Drošības informācija:**
 
@@ -667,7 +667,7 @@ Dan huwa Apparat tan-Netwerk Wireless. Tista 'ssib l-isem tal-mudell tal-prodot
 *L-apparat MikroTik huwa għal użu professjonali. Jekk m'għandekx kwalifiki jekk jogħġbok fittex konsulent https://mikrotik.com/consultants*
 *Skont l-antenna użata, trid issettja l-gwadann tagħha u ssettja l-issettjar tal-installazzjoni għal 'Outdoor'. Dan biex jiġi żgurat li l-EIRP jilħaq il-limitu stabbilit mill-awtoritajiet lokali. Dan isir fil-Quickset, menu CPE.*
 
-![](./img/qr/mt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/mt.badge.png)
 
 **Informazzjoni dwar is-Sikurezza:**
 
@@ -702,7 +702,7 @@ Dit is een draadloos netwerkapparaat. U kunt de naam van het productmodel vinde
 *MikroTik-apparaten zijn voor professioneel gebruik. Als u geen kwalificaties hebt, zoek dan een consultant https://mikrotik.com/consultants*
 *Afhankelijk van de gebruikte antenne, moet u de versterking instellen en de installatie-instelling op 'Outdoor' zetten. Dit om ervoor te zorgen dat EIRP voldoet aan de door de lokale autoriteiten gestelde grens. Dit doet u in het Quickset, CPE-menu.*
 
-![](./img/qr/nl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/nl.badge.png)
 
 **Veiligheidsinformatie:**
 
@@ -737,7 +737,7 @@ To jest urządzenie sieci bezprzewodowej. Nazwę modelu produktu można znaleź
 *Urządzenia MikroTik są przeznaczone do użytku profesjonalnego. Jeśli nie masz kwalifikacji, poszukaj konsultanta https://mikrotik.com/consultants*
 *W zależności od używanej anteny należy ustawić jej wzmocnienie i ustawić ustawienie instalacji na 'Outdoor'. Ma to na celu zapewnienie, że EIRP spełnia limit ustalony przez władze lokalne. Odbywa się to w menu Quickset, CPE.*
 
-![](./img/qr/pl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pl.badge.png)
 
 **Informacje dotyczące bezpieczeństwa:**
 
@@ -772,7 +772,7 @@ Este é o dispositivo de rede sem fio. Você pode encontrar o nome do modelo do
 *Os dispositivos MikroTik são para uso profissional. Se você não possui qualificações, procure um consultor https://mikrotik.com/consultants*
 *Dependendo da antena usada, você deve definir seu ganho e definir a configuração de instalação para 'Outdoor'. Isso é para garantir que o EIRP atenda ao limite estabelecido pelas autoridades locais. Isso é feito no menu Quickset, CPE.*
 
-![](./img/qr/pt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pt.badge.png)
 
 **Informação de Segurança:**
 
@@ -807,7 +807,7 @@ Acesta este dispozitivul de rețea wireless. Puteți găsi numele modelului pro
 *Dispozitivele MikroTik sunt destinate utilizării profesionale. Dacă nu aveți calificări, vă rugăm să căutați un consultant https://mikrotik.com/consultants*
 *În funcție de antena utilizată, trebuie să setați câștigul acesteia și să setați setarea de instalare la „Outdoor”. Acest lucru este pentru a ne asigura că EIRP îndeplinește limita stabilită de autoritățile locale. Acest lucru se face în meniul Quickset, CPE.*
 
-![](./img/qr/ro.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ro.badge.png)
 
 **Informații de siguranță:**
 
@@ -842,7 +842,7 @@ Toto je bezdrôtové sieťové zariadenie. Názov modelu produktu nájdete na �
 *Zariadenia MikroTik sú určené pre profesionálne použitie. Ak nemáte kvalifikáciu, obráťte sa na konzultanta https://mikrotik.com/consultants*
 *V závislosti od použitej antény musíte nastaviť jej zisk a nastaviť inštalačné nastavenie na „Outdoor“. To má zabezpečiť, aby EIRP spĺňal limit stanovený miestnymi orgánmi. Toto sa vykonáva v ponuke Quickset, CPE.*
 
-![](./img/qr/sk.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sk.badge.png)
 
 **Bezpečnostné informácie:**
 
@@ -877,7 +877,7 @@ To je brezžična omrežna naprava. Ime modela izdelka najdete na nalepki (ID).
 *Naprave MikroTik so namenjene profesionalni uporabi. Če nimate kvalifikacij, poiščite svetovalca https://mikrotik.com/consultants*
 *Glede na uporabljeno anteno morate nastaviti njeno ojačenje in nastavitev namestitve na "Outdoor". S tem zagotovimo, da EIRP ustreza omejitvi, ki so jo določile lokalne oblasti. To se naredi v meniju Quickset, CPE.*
 
-![](./img/qr/sl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sl.badge.png)
 
 **Varnostne informacije:**
 
@@ -912,7 +912,7 @@ Det här är trådlöst nätverksenhet. Du hittar produktmodellnamnet på etike
 *MikroTik-enheter är för professionellt bruk. Om du inte har behörighet, sök en konsult https://mikrotik.com/consultants*
 *Beroende på vilken antenn som används måste du ställa in dess förstärkning och ställa in installationsinställningen till "Outdoor". Detta för att säkerställa att EIRP uppfyller den gräns som de lokala myndigheterna har satt. Detta görs i Quickset, CPE-menyn.*
 
-![](./img/qr/sv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sv.badge.png)
 
 **Säkerhetsinformation:**
 
@@ -947,7 +947,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *MikroTik设备是专业用途。 如果您没有资格，请寻求顾问https://mikrotik.com/consultants*
 *根據使用的天線，您必須設置其增益並將安裝設置設置為“Outdoor”。這是為了確保 EIRP 滿足地方當局設定的限制。這是在 Quickset、CPE 菜單中完成的。*
 
-![](./img/qr/prc.badge.png)
+![QR code for the latest online version of the manual](./img/qr/prc.badge.png)
 
 **安全信息：**
 
@@ -982,7 +982,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Устройства MikroTik предназначены для профессионального использования. Если у вас нет квалификации, пожалуйста, обратитесь к консультанту https://mikrotik.com/consultants*
 *В зависимости от используемой антенны необходимо настроить ее коэффициент усиления и установить настройку установки на «Outdoor». Это делается для того, чтобы EIRP соответствовал пределу, установленному местными властями. Делается это в меню Quickset, CPE.*
 
-![](./img/qr/ru.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ru.badge.png)
 
 **Информация по технике безопасности:**
 
@@ -1046,7 +1046,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу.
 
-![](./img/eac-mark.badge.png)
+![EAC conformity mark](./img/eac-mark.badge.png)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
@@ -1067,7 +1067,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Пристрої MikroTik призначені для професійного використання. Якщо у вас немає кваліфікації, зверніться до консультанта https://mikrotik.com/consultants*
 *Залежно від використовуваної антени, ви повинні встановити її посилення та встановити для параметра встановлення значення «Outdoor». Це необхідно для того, щоб EIRP відповідав ліміту, встановленим місцевою владою. Це робиться в меню Quickset, CPE.*
 
-![](./img/qr/ua.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ua.badge.png)
 
 **Інформація про безпеку:**
 
@@ -1100,7 +1100,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 Експлуатація цього радіообладнання у зазначеному складі та технічними характеристиками здійснюється за дозволом на експлуатацію (Рішення НКРЗІ No844 від 23.12.2014 р. зареєстровано у Міністерстві юстиції України 19.02.2015 р. за No 201/26646), з урахуванням змін до положення про порядок і форму ведення реєстру радіоелектронних засобів та випромінювальних пристроїв, що можуть застосовуватися на території України в смугах радіочастот загального користування, затвердженого рішенням НКРЗІ 03.04.2018 р. за No 188, зареєстрованого Міністерстві Юстиції України 07.06.2018 р. за No 688/32140. Надання виробником радіообладнання інформації для споживачів (користувачів) щодо наявності вимог отримання дозволу на експлуатацію згідно рішення НКРЗІ No77 від 13.02.2018 р., зареєстроване Міністерстві Юстиції України 12.03.2018р. за No 284/31736.
 
-![](./img/ua-conformity-mark.badge.jpg)
+![Ukrainian national conformity mark](./img/ua-conformity-mark.badge.jpg)
 
 ## Federal Communication Commission Interference Statement
 
@@ -1109,7 +1109,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 | L23UGSR-5HaxD2HaxD-NM-US | TV7L23AX52 |
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
-![](./img/fcc-logo-ez.badge.jpg)
+![FCC logo](./img/fcc-logo-ez.badge.jpg)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications. Operation of this equipment in a residential area is likely to cause harmful interference in which case the user will be required to correct the interference at his own expense
 
@@ -1197,7 +1197,7 @@ The same type of antenna and lower antenna gain than those listed above in the t
 
 ## UKCA marking
 
-## ![](./img/ukca-mark.badge.png)
+## ![UKCA mark](./img/ukca-mark.badge.png)
 
 ## CE Declaration of Conformity
 
@@ -1256,7 +1256,7 @@ This MikroTik device meets Maximum TX power limits per ETSI regulations. For mor
 
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.
 
-![](./img/tab.png)
+![Restriction pictogram with the countries it applies to: AT, BE, BG, CH, CY, CZ, DE, DK, EE, EL, ES, FI, FR, HR, HU, IE, IS, IT, LI, LT, LU, LV, MT, NL, NO, PL, PT, RO, SE, SI, SK, TR and UK (NI)](./img/tab.png)
 :::
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:

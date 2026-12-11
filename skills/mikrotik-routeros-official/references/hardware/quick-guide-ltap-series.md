@@ -1,8 +1,8 @@
 # Quick Guide - LtAP series
 
-> It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements....
+> Quick guide for the MikroTik LtAP series: first steps, safety and regulatory information.
 
-![](./img/mt_logo_arrow.png)
+![MikroTik logo](./img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -21,7 +21,7 @@ This Quick Guide covers models: RBLtAP-2HnD (LtAP), RBLtAP-2HnD&R11e-LTE (LtAP L
 *Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
 *If you need help with configuration, please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/en.badge.png)
+![QR code for the latest online version of the manual](./img/qr/en.badge.png)
 
 This Device accepts input of 24V DC, 1.2 A power adapter, which is provided in the original packaging of this device. Alternatively, it's possible to use a PoE injector together with the power source in the range of 12-30 V (direct current) or an Automotive DC port together with a power source of 12-30 V (direct current).
 
@@ -71,7 +71,7 @@ Manufacturer: Mikrotikls SIA, Brivibas gatve 214i Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [https://mt.lv/help-bg](https://mt.lv/help-bg)*
 *Ако имате нужда от помощ при конфигуриране, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/bg.badge.png)
+![QR code for the latest online version of the manual](./img/qr/bg.badge.png)
 
 Това устройство приема вход на 24V DC, 1.2 A адаптер за захранване, който се предлага в оригиналната опаковка на това устройство. Освен това е възможно да използвате PoE инжектор заедно с източника на захранване в диапазон 12-30 V (постоянен ток) или Automotive DC порт заедно с източник на захранване 12-30 V (постоянен ток).
 
@@ -121,7 +121,7 @@ Technické specifikace, brožury a další informace o produktech na adrese [htt
 Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)
 *Pokud potřebujete pomoc s konfigurací, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/cs.badge.png)
+![QR code for the latest online version of the manual](./img/qr/cs.badge.png)
 
 Toto zařízení přijímá vstup 24 V DC, 1,2 A napájecí adaptér, který je dodáván v originálním balení tohoto zařízení. Alternativně je možné použít vstřikovač PoE společně se zdrojem energie v rozsahu 12-30 V (stejnosměrný proud) nebo automobilovým stejnosměrným portem společně se zdrojem energie 12-30 V (stejnosměrný proud).
 
@@ -171,7 +171,7 @@ Tekniske specifikationer, brochurer og mere info om produkter på [https://mikro
 Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)
 *Hvis du har brug for hjælp til konfiguration, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/da.badge.png)
+![QR code for the latest online version of the manual](./img/qr/da.badge.png)
 
 Denne enhed accepterer indgang på 24V DC, 1,2 A strømadapter, der leveres i denne enheds originale emballage. Alternativt er det muligt at bruge PoE-injektor sammen med strømkilden i området 12-30 V (jævnstrøm) eller Automotive DC-port sammen med strømkilden 12-30 V (jævnstrøm).
 
@@ -221,7 +221,7 @@ Technische Spezifikationen, Broschüren und weitere Informationen zu Produkten f
 Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de)
 *Wenn Sie Hilfe bei der Konfiguration benötigen, wenden Sie sich an einen Berater unter [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/de.badge.png)
+![QR code for the latest online version of the manual](./img/qr/de.badge.png)
 
 Dieses Gerät akzeptiert den Eingang von 24 V DC, 1,2 A Netzteil, das in der Originalverpackung dieses Geräts enthalten ist. Alternativ ist es möglich, den PoE-Injektor zusammen mit der Stromquelle im Bereich von 12 bis 30 V (Gleichstrom) oder den Kfz-Gleichstromanschluss zusammen mit der Stromquelle 12 bis 30 V (Gleichstrom) zu verwenden.
 
@@ -271,7 +271,7 @@ Hersteller: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)
 *Εάν χρειάζεστε βοήθεια σχετικά με τη διαμόρφωση, αναζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/el.badge.png)
+![QR code for the latest online version of the manual](./img/qr/el.badge.png)
 
 Αυτή η συσκευή δέχεται είσοδο τροφοδοτικού 24V DC, 1.2 A, ο οποίος παρέχεται στην αρχική συσκευασία αυτής της συσκευής. Εναλλακτικά, είναι δυνατή η χρήση εγχυτήρα PoE μαζί με την πηγή ισχύος στην περιοχή 12-30 V (συνεχές ρεύμα) ή τη θύρα DC αυτοκινήτου μαζί με την πηγή ισχύος 12-30 V (συνεχές ρεύμα).
 
@@ -321,7 +321,7 @@ Especificaciones técnicas, folletos y más información sobre productos en [htt
 Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)
 *Si necesita ayuda con la configuración, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/es.badge.png)
+![QR code for the latest online version of the manual](./img/qr/es.badge.png)
 
 Este dispositivo acepta la entrada de 24 V CC, un adaptador de alimentación de 1,2 A, que se proporciona en el embalaje original de este dispositivo. Alternativamente, es posible usar el inyector PoE junto con la fuente de alimentación en el rango de 12-30 V (corriente continua) o el puerto DC automotriz junto con la fuente de alimentación de 12-30 V (corriente continua).
 
@@ -389,7 +389,7 @@ Tehnilised kirjeldused, brošüürid ja lisateave toodete kohta leiate aadressil
 Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)
 *Kui vajate konfigureerimisel abi, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/et.badge.png)
+![QR code for the latest online version of the manual](./img/qr/et.badge.png)
 
 See seade võtab vastu 24 V alalisvoolu, 1,2 toiteadapterit, mis on selle seadme originaalpakendis. Teise võimalusena on võimalik kasutada PoE-injektorit koos toiteallikaga vahemikus 12-30 V (alalisvool) või autotööstuse alalisvoolu porti koos toiteallikaga 12-30 V (alalisvoolu).
 
@@ -439,7 +439,7 @@ Tekniset tiedot, esitteet ja lisätietoja tuotteista osoitteessa [https://mikrot
 Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)
 *Jos tarvitset ohjeita konfiguroinnissa, kysy neuvoa- antajalta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/fi.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fi.badge.png)
 
 Tämä laite hyväksyy 24 V DC: n, 1.2 A: n virtalähteen tulon, joka toimitetaan laitteen alkuperäispakkauksessa. Vaihtoehtoisesti on mahdollista käyttää PoE-injektoria yhdessä teholähteen kanssa alueella 12-30 V (tasavirta) tai Automotive DC-porttia yhdessä teholähteen 12-30 V (tasavirta) kanssa.
 
@@ -489,7 +489,7 @@ Spécifications techniques, brochures et plus d'informations sur les produits su
 Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)
 *Si vous avez besoin d'aide pour la configuration, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/fr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fr.badge.png)
 
 Cet appareil accepte l'entrée d'un adaptateur d'alimentation 24 V CC, 1,2 A, fourni dans l'emballage d'origine de cet appareil. Alternativement, il est possible d'utiliser l' injecteur PoE avec la source d'alimentation dans la plage 12-30 V (courant continu) ou le port DC automobile avec la source d'alimentation 12-30 V (courant continu).
 
@@ -539,7 +539,7 @@ Tehničke specifikacije, brošure i više informacija o proizvodima na [https://
 Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)
 *Ako vam je potrebna pomoć u vezi s konfiguracijom, potražite konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/hr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hr.badge.png)
 
 Ovaj uređaj prihvaća ulaz od 24 V DC, 1,2 A ispravljač struje, koji je isporučen u originalnom pakiranju ovog uređaja. Alternativno, moguće je koristiti PoE injektor zajedno sa izvorom napajanja u rasponu 12-30 V (istosmjerna struja) ili Automotive DC port zajedno s izvorom napajanja 12-30 V (istosmjerna struja).
 
@@ -589,7 +589,7 @@ Műszaki leírások, brosúrák és további információk a termékekről a [ht
 Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)
 *Ha segítségre van szüksége a konfigurálás során, kérjen tanácsadót a [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/hu.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hu.badge.png)
 
 Ez az eszköz 24 V DC, 1.2 A tápfeszültség adaptert fogad be, amelyet a készülék eredeti csomagolásában talál. Alternatív megoldásként a PoE befecskendező szelep is használható a 12-30 V (egyenáramú) áramforrással vagy az autóipari DC porttal együtt a 12-30 V (egyenáram) áramforrással.
 
@@ -639,7 +639,7 @@ Specifiche tecniche, brochure e maggiori informazioni sui prodotti su [https://m
 Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)
 *Se hai bisogno di aiuto con la configurazione, cerca un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/it.badge.png)
+![QR code for the latest online version of the manual](./img/qr/it.badge.png)
 
 Questo dispositivo accetta l'ingresso di un alimentatore da 24 V CC, 1,2 A, fornito nella confezione originale di questo dispositivo. In alternativa, è possibile utilizzare l' iniettore PoE insieme alla fonte di alimentazione nel range 12-30 V (corrente continua) o la porta DC automobilistica insieme alla fonte di alimentazione 12-30 V (corrente continua).
 
@@ -689,7 +689,7 @@ Tæknilýsingar, bæklingar og frekari upplýsingar um vörur á [https://mikrot
 Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is)
 *Ef þú þarft hjálp við stillingar, vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/is.badge.png)
+![QR code for the latest online version of the manual](./img/qr/is.badge.png)
 
 Þetta tæki tekur við inngangi 24V DC, 1,2 rafmagns millistykki, sem er að finna í upprunalegum umbúðum þessa tækis. Einnig er mögulegt að nota PoE inndælingartæki ásamt aflgjafa á bilinu 12-30 V (jafnstraumur) eða Automotive DC tengi ásamt aflgjafa 12-30 V (jafnstraumur).
 
@@ -739,7 +739,7 @@ Tekniske spesifikasjoner, brosjyrer og mer info om produkter på [https://mikrot
 Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)
 *Hvis du trenger hjelp med konfigurering, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/no.badge.png)
+![QR code for the latest online version of the manual](./img/qr/no.badge.png)
 
 Denne enheten godtar inngangen til 24V DC, 1,2 A strømadapter, som følger med originalemballasjen til denne enheten. Alternativt er det mulig å bruke PoE-injektor sammen med strømkilden i området 12-30 V (likestrøm) eller Automotive DC-port sammen med strømkilden 12-30 V (likestrøm).
 
@@ -789,7 +789,7 @@ Techninės specifikacijos, brošiūros ir daugiau informacijos apie gaminius ras
 Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)
 *Jei jums reikia pagalbos dėl konfigūravimo, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/lt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lt.badge.png)
 
 Šis prietaisas priima 24 V DC, 1,2 A maitinimo adapterį, pateiktą originalioje šio prietaiso pakuotėje. Taip pat galima naudoti „ PoE“ purkštuvą kartu su energijos šaltiniu, kurio diapazonas yra 12–30 V (nuolatinė srovė), arba automobilinės nuolatinės srovės prievadą, kartu su 12–30 V (nuolatinės srovės) maitinimo šaltiniu.
 
@@ -839,7 +839,7 @@ Tehniskās specifikācijas, brošūras un vairāk informācijas par produktiem v
 Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv)
 *Ja jums nepieciešama palīdzība ar ierīces konfigurēšanu, lūdzu, konsultējieties ar konsultantiem, kontaktinformācija atrodama vietnē [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/lv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lv.badge.png)
 
 Šī ierīce darbojas ar 24 V, 1.2 A, līdzstrāvas barošanas adapteri, kas ir pieejams šīs ierīces oriģinālajā iepakojumā. PoE inžektoru kas pievienots līdzstrāvas enerģijas avotam, diapazonā no 12 līdz 30 V, vai transportlīdzekļa līdzstrāvas elektriskajā ķēdē, 12-30 V diapazonā.
 
@@ -889,7 +889,7 @@ Speċifikazzjonijiet tekniċi, fuljetti u aktar tagħrif dwar il-prodotti fuq [h
 Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)
 *Jekk għandek bżonn għajnuna fil-konfigurazzjoni, jekk jogħġbok tfittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/mt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/mt.badge.png)
 
 Dan l-Apparat jaċċetta input ta ’24V DC, 1.2 A adapter tal-enerġija, li huwa pprovdut fl-imballaġġ oriġinali ta’ dan l-apparat. Alternattivament, huwa possibbli li tuża injettur PoE flimkien mas-sors ta 'enerġija fil-firxa 12-30 V (kurrent dirett) jew il-port tal-Karozzi DC flimkien mas-sors ta' enerġija 12-30 V (kurrent dirett).
 
@@ -939,7 +939,7 @@ Technische specificaties, brochures en meer informatie over producten op [https:
 Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl)
 *Als je hulp nodig hebt bij het configureren, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/nl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/nl.badge.png)
 
 Dit apparaat accepteert invoer van 24 V DC, 1,2 A voedingsadapter, die wordt geleverd in de originele verpakking van dit apparaat. Als alternatief is het mogelijk om de PoE-injector samen met de stroombron in het bereik van 12-30 V (gelijkstroom) of Automotive DC-poort samen met de stroombron 12-30 V (gelijkstroom) te gebruiken.
 
@@ -992,7 +992,7 @@ Dane techniczne, broszury i więcej informacji o produktach na stronie [https://
 Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)
 *Jeśli potrzebujesz pomocy w konfiguracji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/pl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pl.badge.png)
 
 To urządzenie akceptuje napięcie wejściowe zasilacza 24 V DC, 1,2 A, który znajduje się w oryginalnym opakowaniu tego urządzenia. Alternatywnie można zastosować wtryskiwacz PoE ze źródłem zasilania w zakresie 12–30 V (prąd stały) lub samochodowy port DC wraz ze źródłem zasilania 12–30 V (prąd stały).
 
@@ -1042,7 +1042,7 @@ Especificações técnicas, brochuras e mais informações sobre produtos em [ht
 O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)
 *Se precisar de ajuda com a configuração, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/pt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pt.badge.png)
 
 Este dispositivo aceita a entrada de um adaptador de energia de 24 Vcc, 1,2 A, fornecido na embalagem original deste dispositivo. Como alternativa, é possível usar o injetor PoE em conjunto com a fonte de energia na faixa de 12 a 30 V (corrente contínua) ou a porta CC automotiva, juntamente com a fonte de energia de 12 a 30 V (corrente contínua).
 
@@ -1092,7 +1092,7 @@ Specificații tehnice, broșuri și mai multe informații despre produse la [htt
 Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro).
 *Dacă aveți nevoie de ajutor pentru configurare, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/ro.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ro.badge.png)
 
 Acest dispozitiv acceptă introducerea de 24V DC, 1.2 A adaptor de alimentare, care este prevăzut în ambalajul original al acestui dispozitiv. În mod alternativ, este posibil să utilizați injectorul PoE împreună cu sursa de alimentare în intervalul 12-30 V (curent continuu) sau portul CC automobilist împreună cu sursa de alimentare 12-30 V (curent continuu).
 
@@ -1142,7 +1142,7 @@ Technické špecifikácie, brožúry a ďalšie informácie o produktoch nájdet
 Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk).
 *Ak potrebujete pomoc s konfiguráciou, vyhľadajte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/sk.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sk.badge.png)
 
 Toto zariadenie akceptuje vstup 24 V DC, 1,2 A napájací adaptér, ktorý sa dodáva v pôvodnom balení tohto zariadenia. Alternatívne je možné použiť vstrekovač PoE spolu so zdrojom energie v rozsahu 12-30 V (jednosmerný prúd) alebo automobilovým jednosmerným portom spolu so zdrojom energie 12-30 V (jednosmerný prúd).
 
@@ -1192,7 +1192,7 @@ Tehnične specifikacije, brošure in več informacij o izdelkih na [https://mikr
 Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)
 *Če potrebujete pomoč pri konfiguraciji, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/sl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sl.badge.png)
 
 Ta naprava sprejme vhod 24V DC, 1,2 A napajalnika, ki je na voljo v originalni embalaži te naprave. Lahko pa uporabite PoE injektor skupaj z virom energije v območju 12-30 V (enosmerni tok) ali avtomobilskim enosmernim priključkom skupaj z virom napajanja 12-30 V (enosmerni tok).
 
@@ -1242,7 +1242,7 @@ Tekniska specifikationer, broschyrer och mer information om produkter på [https
 Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)
 *Om du behöver hjälp med konfiguration, vänligen kontakta en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/sv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sv.badge.png)
 
 Denna enhet accepterar ingång från 24V DC, 1,2 A strömadapter, som finns i originalförpackningen på denna enhet. Alternativt är det möjligt att använda PoE-injektor tillsammans med kraftkällan i området 12-30 V (likström) eller Automotive DC-port tillsammans med strömkällan 12-30 V (likström).
 
@@ -1292,7 +1292,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)
 *如果您需要配置方面的帮助，请寻求顾问 [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/prc.badge.png)
+![QR code for the latest online version of the manual](./img/qr/prc.badge.png)
 
 本设备接受24V DC，1.2 A电源适配器的输入，该输入在该设备的原始包装中提供。另外，也可以将 PoE注入器与12-30 V（直流）范围内的电源一起使用，或将汽车DC端口与12-30 V（直流电）之间的电源一起使用。
 
@@ -1342,7 +1342,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)
 *Если вам нужна помощь с настройкой, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/ru.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ru.badge.png)
 
 Это устройство принимает вход 24 В постоянного тока, адаптер питания 1,2 А, который входит в оригинальную упаковку этого устройства. В качестве альтернативы можно использовать инжектор PoE вместе с источником питания в диапазоне 12-30 В (постоянный ток) или автомобильный порт постоянного тока вместе с источником питания 12-30 В (постоянный ток).
 
@@ -1432,7 +1432,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу. Информация об импортерах продукции MikroTik в Российскую Федерацию: https://mikrotik.com/buy/europe/russia
 
-![](./img/eac-mark.badge.png)
+![EAC conformity mark](./img/eac-mark.badge.png)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
@@ -1452,7 +1452,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 Посібник з налаштування програмного забезпечення на вашій мові з додатковою інформацією можна знайти за посиланням [https://mt.lv/help](https://mt.lv/help)
 *Якщо вам потрібна допомога з налаштуванням, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/ua.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ua.badge.png)
 
 Цей пристрій приймає вхід 24 В постійного струму, 1,2 А адаптер живлення, який надається в оригінальній упаковці цього пристрою. Крім того, можливо використовувати інжектор PoE разом із джерелом живлення в діапазоні 12-30 В (постійний струм) або автомобільним порту постійного струму разом із джерелом живлення 12-30 В (постійний струм).
 
@@ -1496,7 +1496,7 @@ Tillverkare: Mikrotikls SIA, Brivibas gatve 214i Riga, Lettland, LV1039.
 | RBLtAP-2HnD&R11e-4G | TV7LTAP2HND | TV7R11E4G |
 | RBLtAP-2HnD&R11e-LTE6 | TV7LTAP2HND | TV7R11ELTE6 |
 
-![](./img/fcc-logo-ez.badge.jpg)
+![FCC logo](./img/fcc-logo-ez.badge.jpg)
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one or more of the following measures:
@@ -1531,7 +1531,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](./img/ukca-mark.badge.png)
+![UKCA mark](./img/ukca-mark.badge.png)
 
 ## CE Declaration of Conformity
 

@@ -1,6 +1,6 @@
 # RB1100-series
 
-> The RB1100 is a rack-mountable Ethernet router with 13 Gigabit Ethernet ports. Two of the ports provide bypass functionality. Both the RB1100AHx4 and the RB1100AHx4 Dude Edition use this platform.
+> User manual for the MikroTik RB1100-series: first-time setup, powering, ports, configuration, reset button, specifications, safety warnings and regulatory compliance. The RB1100 is a rack-mountable Ethernet router...
 
 :::info[This article covers]
 
@@ -9,7 +9,7 @@
 
 :::
 
-![](./img/api_rb1100dx4.jpg) ![](./img/image2020-3-2_14-2-29.webp)
+![RB1100AHx4 front panel with Ethernet ports](./img/api_rb1100dx4.jpg) ![RB1100 series 1U rack unit with a row of Ethernet ports](./img/image2020-3-2_14-2-29.webp)
 
 The RB1100 is a rack-mountable Ethernet router with 13 Gigabit Ethernet ports. Two of the ports provide bypass functionality. Both the [RB1100AHx4](https://mikrotik.com/product/rb1100ahx4) and the [RB1100AHx4 Dude Edition](https://mikrotik.com/product/RB1100Dx4) use this platform.
 
@@ -108,7 +108,7 @@ For more information about this product, specification and pictures please visit
 
 The device supports RouterOS v7 and above. The specific factory-installed version is listed in `/system resource`. Other operating systems have not been tested.
 
-![](../img/worddavf8766f69b74dff1d087a9fa824cd1a00.badge.webp)
+![Electric shock hazard warning symbol](../img/worddavf8766f69b74dff1d087a9fa824cd1a00.badge.webp)
 
 ## Safety notice
 
@@ -118,7 +118,7 @@ To avoid pollution of the environment, please separate the device from household
 
 ## Federal Communication Commission Interference Statement
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
@@ -141,7 +141,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -153,7 +153,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

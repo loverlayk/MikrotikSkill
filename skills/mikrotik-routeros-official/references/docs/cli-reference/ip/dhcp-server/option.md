@@ -23,11 +23,13 @@ Value of the option. The value is converted according to how it is written:
 - `0x0a0a` - A hex value is sent as it is.
 
 Parts can be combined, for example `0x01'vards'$(HOSTNAME)`. These variables can be used:
+
 - `$(HOSTNAME)` - The router's identity.
 - `$(NETWORK_GATEWAY)` - The first gateway of the matching network (`/ip/dhcp-server/network`), filled in when the option is sent.
 - `$(RADIUS_MT_STR1)`, `$(RADIUS_MT_STR2)` - MikroTik RADIUS attributes 24 and 25.
 - `$(REMOTE_ID)` - Remote ID of the relay agent information (option 82).
 </ArgTableRow>
+
 <ArgTableRow arg="force" typ="bool">Whether to send the option even when the client did not ask for it in its parameter request list (option 55). Without it, the option is sent only to clients that ask for it. Default: no.</ArgTableRow>
 </ArgTable>
 

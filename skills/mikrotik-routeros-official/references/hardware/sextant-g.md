@@ -1,8 +1,8 @@
 # SEXTANT G
 
-> The RouterBOARD SEXTANT G comes as a complete set and includes a built-in 802.11n dual chain wireless device and a dual-polarization 18 dBi antenna. It has one Gigabit Ethernet connector which supports MDI-X...
+> User manual for the MikroTik SEXTANT G (RBSEXTANTG-5HPnD): powering, mounting, configuration, reset button and regulatory compliance. The RouterBOARD SEXTANT G comes as a complete set and includes a built-in 802.11n...
 
-![](./img/api_rbsextantg-5hpnd.webp)
+![SEXTANT G](./img/api_rbsextantg-5hpnd.webp)
 
 ## [SEXTANT G](https://mikrotik.com/product/RBSEXTANTG-5HPnD) (RBSEXTANTG-5HPnD)
 
@@ -46,7 +46,7 @@ The device supports RouterOS v7 and above. The specific factory-installed versio
 
 FCC ID: TV7RB912G-5HPNDM
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 This equipment generates, uses and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
@@ -79,7 +79,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -97,7 +97,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

@@ -1,6 +1,6 @@
 # wAP kit-series
 
-> This device needs to be upgraded to RouterOS v6.44.6 or the latest version to ensure compliance with local authority regulations.
+> User manual for the MikroTik wAP kit-series: first-time setup, powering, ports, mounting, configuration, buttons, safety warnings and regulatory compliance.
 
 :::info[This article covers]
 
@@ -14,7 +14,7 @@ This device needs to be upgraded to RouterOS v6.44.6 or the latest version to en
 
 It is the customer's responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements. All MikroTik radio devices must be professionally installed.
 
-![](./img/api_wap-lte-kit.webp)
+![wAP kit-series](./img/api_wap-lte-kit.webp)
 
 ## Safety Warnings
 
@@ -57,7 +57,7 @@ It is the customer's responsibility to follow local country regulations, includi
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan QR code and choose your preferred OS.
 - Install and open application.
@@ -92,7 +92,7 @@ Maximum power consumption at 24 V is 6 W without miniPCIe, and 8 W with a full l
 The device can be mounted in several ways: pole, wall, ceiling or it can be placed in specially designed MikroTik holder which comes with the package. The package also includes a drill hole template with detailed mounting instructions, to help you with the Ethernet cable installation and attachment to a ceiling or a wall. Steel bracket to put on the other side of a dropdown ceiling tile and two screws and wall anchors. Zip ties or steel clamps for mounting on the pole.
 The IP rating scale for this device is IP54. When mounting outdoors, ensure that any cable openings are directed downwards. You should use the POE injector and proper grounding with Cat6 shielded cable. When using and installing this device pay attention to Maximum Permissible Exposure (MPE) safety distance with a minimum of 35 cm between the radiator and your body. **Mounting on the mast or pole:**
 
-![](../img/worddavfeab95dc2851e833db4e23ae758a6c1d.webp)
+![RBFTC11 pole mounting diagram with numbered steps 1 to 6 for bracket, clamps and lid](../img/worddavfeab95dc2851e833db4e23ae758a6c1d.webp)
 
 ** It's recommended to use electrical tape to increase friction between materials.*
 
@@ -105,7 +105,7 @@ The IP rating scale for this device is IP54. When mounting outdoors, ensure that
 
 It's recommended to secure Ethernet cable to the pole using zip ties. With the distance from the device approximately 38 cm.
 
-![](../img/worddav69823f128bad2ec6044a62c61dae8828.webp)
+![wAP 60G wall mounting diagram with numbered steps 1 to 8 for bracket, screws, cable and lid](../img/worddav69823f128bad2ec6044a62c61dae8828.webp)
 
 **Mounting unit on the wall:**
 
@@ -120,7 +120,7 @@ It's recommended to secure Ethernet cable to the pole using zip ties. With the d
 
 Avoid mounting the device on the low ground spot, as you won't be able to attach and close the bottom latch. **Mounting on the ceiling:**
 
-![](../img/worddave5c1e23fd8f38eb305de915ea3609bb1.webp)
+![wAP 60G ceiling mounting diagram with numbered steps for the bracket and screws](../img/worddave5c1e23fd8f38eb305de915ea3609bb1.webp)
 
 A Special bracket is included in the package to mount on the drop ceiling. As it consists of two parts, to be attached on both sides of the ceiling tile.
 
@@ -140,11 +140,11 @@ Continue assembling in the same manner if mounting on the wall.
 - The bottom lid is secured in place with the captive screw.
 - Use the Philips PH2 screwdriver to unscrew it, but do not remove the screw completely.
 
-![](../img/worddavf3ba5d4939382b486ea7200abd8d23a2.webp)
+![Bottom lid of the device with the retaining screw](../img/worddavf3ba5d4939382b486ea7200abd8d23a2.webp)
 
 - Pull the cover in the opposite direction from the device to remove it.
 
-![](../img/worddav87ed2c7da078f68a3e635bdf96ad1bf5.webp)
+![Bottom lid sliding off the device, arrow shows the removal direction](../img/worddav87ed2c7da078f68a3e635bdf96ad1bf5.webp)
 
 - Reassemble.
 
@@ -206,7 +206,7 @@ To avoid pollution of the environment, separate the device from household waste 
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications. Operation of this equipment in a residential area is likely to cause harmful interference in which case the user will be required to correct the interference at his own expense
 
@@ -250,7 +250,7 @@ Cet equipement est conforme aux limites d'exposition au rayonnement IC definies 
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -268,7 +268,7 @@ Cet equipement est conforme aux limites d'exposition au rayonnement IC definies 
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

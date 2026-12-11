@@ -20,7 +20,7 @@ RouterOS v7.15 or later is required to support all QoS features:
 4. Active Queue Management: **WRED** (Weighted Random Early Detection), **ECN** notification and processing, **PFC** (Priority-based Flow Control).
 5. Traffic shaping.
 
-### QoS Changes in RouterOS v7.23
+## QoS Changes in RouterOS v7.23
 
 RouterOS v7.23 introduces significant changes to Quality of Service (QoS) offloading. These changes simplify the configuration process and add support for "lossless" traffic classes. Although hardware resources are finite, active queue management using ECN and/or PFC can prevent packet loss when all connected devices support these features and are properly configured. Previous RouterOS versions already supported ECN and PFC, but v7.23 streamlines how you set them up.
 
@@ -28,7 +28,7 @@ RouterOS v7.23 introduces significant changes to Quality of Service (QoS) offloa
 Not all devices support lossless traffic. Check the QoS Device Support table.
 :::
 
-#### Configuration Change Summary
+### Configuration Change Summary
 
 - QoS Settings: most changes were set to "auto" by default, allowing RouterOS to pick the best known settings for the setup.
 - QoS Settings: added `lossless-traffic-class` and `lossless-buffers`, allowing explicit specification of lossless traffic and the reservation of queue resources for it. The user can leave those fields as "auto" as well.
@@ -129,7 +129,9 @@ The trunk port receives both types of QoS traffic. To differentiate between them
 set sfp-sfpplus1 trust-l3=trust trust-l2=trust
 ```
 
-> **Note:** If you are running RouterOS version 7.23 or later, the VLAN priority and IP DSCP mapping is created automatically, so this step is not required. If you are using an earlier RouterOS version, you must manually create the VLAN priority and IP DSCP mapping with the QoS profile:
+:::note
+If you are running RouterOS version 7.23 or later, the VLAN priority and IP DSCP mapping is created automatically, so this step is not required. If you are using an earlier RouterOS version, you must manually create the VLAN priority and IP DSCP mapping with the QoS profile:
+:::
 
 ```routeros
 /interface/ethernet/switch/qos/map/ip
@@ -668,9 +670,9 @@ Each pause threshold applies to one ingress port. The switch also limits the fil
 
 The default thresholds, `auto`, are chosen to work in most configurations. Thresholds and ECN tuned for one kind of traffic work better for that traffic: for RDMA between NVIDIA DGX Spark units, see [NVIDIA DGX Spark clusters](../user-guides/nvidia-dgx-spark/).
 
-PFC receive needs the egress rate of all associated queues to calculate the pause time. The switch takes it from the link speed: for traffic class 3, `egress-rate-queue3-actual` in `/interface/ethernet/switch/qos/port/print detail` shows the rate in use. If a port shows no rate there, or a `;;;` comment line in `print`, set the rate by hand, even if it matches the wire speed. For example, for PFC on traffic class 3 on two 10 Gbit/s ports:
+PFC receive needs the egress rate of all associated queues to calculate the pause time. For a PFC-enabled traffic class without a set rate, the switch uses the link speed. The derived rate is in `egress-rate-queueX-actual` (replace X with the queue number) in `/interface/ethernet/switch/qos/port/print detail`, and the field appears once a PFC profile enables the traffic class. That rate is not stored in the configuration, so it does not appear in `export`. A rate set with `egress-rate-queueX` overrides the link speed and is the rate PFC receive uses. For example, PFC on traffic class 3 on two 10 Gbit/s ports works with no rate set:
 
 ```routeros
 /interface/ethernet/switch/qos/priority-flow-control/add name=pfctc3 traffic-class=3 rx=yes
-/interface/ethernet/switch/qos/port/set sfp-sfpplus1,sfp-sfpplus2 pfc=pfctc3 egress-rate-queue3=10G
+/interface/ethernet/switch/qos/port/set sfp-sfpplus1,sfp-sfpplus2 pfc=pfctc3
 ```

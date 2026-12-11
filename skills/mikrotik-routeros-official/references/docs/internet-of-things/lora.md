@@ -26,7 +26,7 @@ MikroTik LoRaWAN gateways are devices that have an R11e-LR**x** miniPCIe card an
 
 The primary design for the MikroTik gateway devices is to operate as LoRaWAN devices. To achieve this, simply configure/select a correct server in the LoRa interface settings. A few examples can be found in the [user guides section](./user-guides/index.md).
 
-#### Non-LoRaWAN setup
+## Non-LoRaWAN setup
 
 However, if you do not wish to use a LoRaWAN network/topology, and you wish to forward "raw LoRa" payloads to your own server, you have an option to do so. You can use [MQTT](../mqtt/index.md) or [HTTP post](../../system-information-and-utilities/fetch.md) to forward received payloads to your MQTT/HTTP server, but it will require additional [scripting](../../developer-guides/scripting/index.md). The script will have to collect information (payloads) from the `IoT>LoRa>Traffic` tab, store those payloads as variables, structure an MQTT/HTTP message out of the variables and post it.
 

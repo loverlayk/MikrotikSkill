@@ -1,8 +1,8 @@
 # CSS610-8P-2S+IN
 
-> Your compact, affordable PoE powerhouse with 8x Gigabit PoE-out ports and 2x 10 Gigabit SFP+ ports. See the CSS610-8P-2S+IN product page for full specifications and brochures.
+> User manual for the MikroTik CSS610-8P-2S+IN: first-time setup, powering, ports, mounting, LEDs, configuration, buttons, specifications and safety warnings. Your compact, affordable PoE powerhouse with 8x Gigabit...
 
-![](./img/api_css610-8p-2s_in.jpg)
+![CSS610-8P-2S+IN](./img/api_css610-8p-2s_in.jpg)
 
 Your compact, affordable PoE powerhouse with 8x Gigabit PoE-out ports and 2x 10 Gigabit SFP+ ports. See the [CSS610-8P-2S+IN product page](https://mikrotik.com/product/css610_8p_2s_in) for full specifications and brochures.
 
@@ -59,7 +59,7 @@ PoE-Out high voltage varies depending on the power supply: if an AC power supply
 
 The power supply will be determined by a device and given the appropriate Voltage if it's low the LED will light Green if the requirement is the high LED will light red, and none when no power is required for the client device.
 
-![](./img/image2022-8-11_11-42-6.webp)
+![CSS610-8P-2S+IN Ethernet ports 1 to 8 with PoE out LEDs for 49-57 V and 28 V](./img/image2022-8-11_11-42-6.webp)
 
 ## Configuration
 
@@ -88,7 +88,7 @@ The device is designed to use indoors and it can be mounted in a rackmount enclo
 
 - Attach rack ears to both sides of the device and tighten four screws to secure them in place, as shown in the picture.
 
-![](../img/worddavea344d21c67b194482b683cafba1a738.webp)
+![Rackmount ear attached to the front of the device with two screws](../img/worddavea344d21c67b194482b683cafba1a738.webp)
 
 - Place the device in a rackmount enclosure and align with the holes so that the device fits conveniently.
 - Tighten screws to secure it in place.
@@ -107,7 +107,7 @@ To avoid pollution of the environment, please separate the device from household
 
 ### Federal Communication Commission Interference Statement
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
@@ -137,7 +137,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ### UKCA marking
 
-![](../img/ukca.badge.gif)
+![UKCA mark](../img/ukca.badge.gif)
 
 | **(EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques/ (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:** | | |
 | --- | --- | --- |

@@ -1,8 +1,8 @@
 # PWR-LINE PRO
 
-> The PWR-LINE PRO is a power-line adapter for places where your signal or your cable cannot reach. It establishes Ethernet connectivity over the regular electrical wiring by using the HomePlug AV 2 standard and...
+> User manual for the MikroTik PWR-LINE PRO (PL7510Gi): first-time setup, powering, ports, mounting, LEDs, accessories, specifications, safety warnings and regulatory compliance. The PWR-LINE PRO is a power-line...
 
-![](./img/api_pl7510gi.webp)
+![PWR-LINE PRO](./img/api_pl7510gi.webp)
 
 ## [PWR-LINE PRO](https://mikrotik.com/product/pl7510gi) (PL7510Gi)
 
@@ -39,7 +39,7 @@ The PWR-LINE PRO mounts on a wall with four provided screws:
 4. Mount the PWR-LINE PRO, close the top cover, and tighten the center screw with a force of 0.5-0.7 Nm;
 5. Attach the provided 3M sticker to the cover center screw.
 
-![](./img/worddav13b07ccc36495505f1c37c0ba209610c.webp)
+![PWR-LINE PRO housing with a screw in a recess marked by an arrow](./img/worddav13b07ccc36495505f1c37c0ba209610c.webp)
 
 ## Powering
 
@@ -65,7 +65,7 @@ Check the input power rating of the powered device before you enable PoE-out. Th
 
 ### PWR connection button (sync)
 
-![](./img/worddav08d9ca6f6be1797a7cabf822647ed3a5.webp)
+![PWR-LINE PRO connectors: power socket and Ethernet port, arrow at the sync button](./img/worddav08d9ca6f6be1797a7cabf822647ed3a5.webp)
 
 - Hold 0.5-3 seconds. The device tries to communicate with another PWR-LINE PRO device for 120 seconds. A blinking amber LED indicates search mode. Do the same on the other PWR device so they synchronize. Press the button again to cancel the search.
 - Hold 5-8 seconds. The device generates a new security key. Use this to remove a PWR-LINE PRO device from an existing PWR network.
@@ -74,7 +74,7 @@ Check the input power rating of the powered device before you enable PoE-out. Th
 
 ### LED lights
 
-![](./img/worddav276f95c1532ccfd4e70dc72d0fcb54ed.webp)
+![PWR-LINE PRO indicator panel with LEDs numbered 1 to 4 and the PoE ON slot numbered 5](./img/worddav276f95c1532ccfd4e70dc72d0fcb54ed.webp)
 
 - Blue LED indicates that the device is powered on.
 - Amber LED indicates that the device is paired. A blinking amber LED indicates search mode, activated with the sync button.
@@ -119,7 +119,7 @@ To avoid pollution of the environment, please separate the device from household
 
 ## Federal Communication Commission Interference Statement
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
@@ -144,7 +144,7 @@ Le présent appareil est conforme aux CNR d'Industrie Canada applicables aux app
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -156,7 +156,7 @@ Le présent appareil est conforme aux CNR d'Industrie Canada applicables aux app
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

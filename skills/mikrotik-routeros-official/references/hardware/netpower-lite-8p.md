@@ -1,12 +1,12 @@
 # netPower Lite 8P
 
-> Low-cost. Tough. And always ON! Compact PoE switch with built-in UPS and smart battery charger – because your CCTV cameras and access points deserve true off-the-grid resilience. See the netPower Lite 8P product page...
+> User manual for the MikroTik netPower Lite 8P (CSS610-8P-2S+OUT): first-time setup, powering, ports, mounting, configuration, buttons, accessories and safety warnings. Compact PoE switch with built-in UPS and smart...
 
-![](./img/api_css610-8p-2s_out.jpg)
+![netPower Lite 8P](./img/api_css610-8p-2s_out.jpg)
 
 Low-cost. Tough. And always ON! Compact PoE switch with built-in UPS and smart battery charger – because your CCTV cameras and access points deserve true off-the-grid resilience. See the [netPower Lite 8P product page](https://mikrotik.com/product/netpower_lite_ups) for full specifications and brochures.
 
-### netPower Lite 8P (CSS610-8P-2S+OUT)
+## netPower Lite 8P (CSS610-8P-2S+OUT)
 
 ## Safety Warnings
 
@@ -65,7 +65,7 @@ The CSS610-8P-2S+OUT has a PoE-Out output power limit of 120W. At the same time,
 
 The battery charger is configured under the SwOS Lite Health tab. The charger operates in 3 steps- the bulk, absorption and float phases, which are configured by the charger parameters.
 
-![](./img/netpower_lite_8p_battery.webp)
+![Graph of battery charger voltage and current over time through the bulk, absorption and float phases](./img/netpower_lite_8p_battery.webp)
 
 **Voltage Preset** allows for the selection of pre-defined float and charge voltages for the 4 relevant battery chemistries or, optionally, setting custom thresholds for the Charge and Float voltages.
 
@@ -123,7 +123,7 @@ Afterwards, connect the battery polarity outputs according to the green battery 
 
 Beware of connecting the chosen DC supply into the battery terminal. The battery input is not rated for voltages above 32V!
 
-![](./img/netpower_lite_8p_front.webp)
+![Front panel of the netPower Lite 8P with the battery terminals, external temperature sensor and ports](./img/netpower_lite_8p_front.webp)
 
 The battery negative terminal must not be connected to the board or DC supply ground potential! The negative terminal **must be isolated** from ground potential as it is used for current measurement and charger feedback. Otherwise, the battery status will be measured improperly and the charger will function abnormally.Under full load of 120W Poe-Out output power and a 24V battery, average discharge currents of 6A can be expected.
 
@@ -198,11 +198,11 @@ Use the three-pin connector included in the kit to connect the external temperat
 
 Ensure that the wire colors match the corresponding port colors on the terminal, as indicated by the labels on the device housing.
 
-![](./img/image-2025-12-10_13-0-22.webp)
+![External temperature terminal labels: GND blue, DQ yellow and VDD red](./img/image-2025-12-10_13-0-22.webp)
 
 Incorrect wiring can cause the temperature sensor to malfunction.The temperature reading can be found under the "Health" tab in SwOS Lite.
 
-![](./img/image-2025-12-10_14-7-9.webp)
+![SwOS Lite Health tab with temperature, PSU and battery readings and charger settings](./img/image-2025-12-10_14-7-9.webp)
 
 ## Configuration
 
@@ -227,7 +227,7 @@ The device supports PoE-OUT 802.3af/at from Ethernet ports Ether1-Ether8.
 
 - The bottom lid is secured in place with the captive screw, it can be unscrewed by hand, but do not remove the screw completely.
 - Pull the cover towards.
-![](../img/worddav2075f2108eadfabe02671bc5d7327b4b.webp)
+![Device bottom lid with numbered arrows 1 to 3 at the captive screw, the lid and the upward direction](../img/worddav2075f2108eadfabe02671bc5d7327b4b.webp)
 - Lift to access Ethernet ports.
 
 ## Mounting
@@ -248,7 +248,7 @@ The device must be mounted by UP arrow facing upwards.
 - Attach the other end of the grounding wire to the grounded mast.
 Mounting and configuration of this device should be performed by a qualified person. **Mounting on the mast or pole:**
 
-![](../img/worddavd92f2926c9db0a96115f5eeeebb17d8a.webp)
+![Device mounted on a pole with a steel clamp, UP arrow marked a and an enlarged strap detail marked b](../img/worddavd92f2926c9db0a96115f5eeeebb17d8a.webp)
 
 - Insert provided steel clamps into mounting spots.
 - Attach the unit to the mast.
@@ -260,7 +260,7 @@ Mounting and configuration of this device should be performed by a qualified per
 **Mounting unit on the wall:**
 
 - Use included a template to mark spots for drilling holes. Align accordingly, it will depend on how the device will be mounted finally.
-![](../img/worddav3763ee5bb6a9fea332248fa396547e3a.webp)
+![netFiber 9 wall mounting with numbered callouts for drill holes, dowels, screws and the open cover](../img/worddav3763ee5bb6a9fea332248fa396547e3a.webp)
 - Insert dowels if needed, depends on wall structure and material.
 - Insert screws and screw them by leaving approximately 1 cm out.
 - Attach the unit to the position.

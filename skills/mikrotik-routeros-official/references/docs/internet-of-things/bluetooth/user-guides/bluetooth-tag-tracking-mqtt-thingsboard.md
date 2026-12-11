@@ -6,7 +6,7 @@
 
 Bluetooth interface implementation in RouterOS allows the device to capture Bluetooth advertising packets that are broadcasted over 37, 38, and 39 advertising channels. More information can be found in the [guide here](../index.md).
 
-Bluetooth tags like, for example, [TG-BT5-IN](https://mikrotik.com/product/tg_bt5_in) and [TG-BT5-OUT](https://mikrotik.com/product/tg_bt5_out), do exactly that. They broadcast advertising payloads over the mentioned channels. To understand what kind of information is stored in the payload, make sure to check the [link](https://help.mikrotik.com/docs/display/UM/MikroTik+Tag+advertisement+formats#heading-MikroTikPDUPayloadstructure). The tags can be configured (using the [MikroTik Beacon Manager](https://help.mikrotik.com/docs/display/UM/MikroTik+Beacon+Manager) app) to broadcast the payloads automatically, with an interval and/or when a movement, tilt, or free-fall trigger is detected. In simple terms, the tag will "tell" (broadcast to) all the surrounding Bluetooth scanners (like the [KNOT](https://mikrotik.com/product/knot)) information about itself periodically.
+Bluetooth tags like, for example, [TG-BT5-IN](https://mikrotik.com/product/tg_bt5_in) and [TG-BT5-OUT](https://mikrotik.com/product/tg_bt5_out), do exactly that. They broadcast advertising payloads over the mentioned channels. To understand what kind of information is stored in the payload, see [MikroTik PDU Payload structure](../mikrotik-beacon-manager/mikrotik-tag-advertisement-formats.md#mikrotik-pdu-payload-structure). The tags can be configured (using the [MikroTik Beacon Manager](https://help.mikrotik.com/docs/display/UM/MikroTik+Beacon+Manager) app) to broadcast the payloads automatically, with an interval and/or when a movement, tilt, or free-fall trigger is detected. In simple terms, the tag will "tell" (broadcast to) all the surrounding Bluetooth scanners (like the [KNOT](https://mikrotik.com/product/knot)) information about itself periodically.
 
 When the payload is broadcasted by the tag, and the tag is within the KNOT's Bluetooth operating range, the KNOT will capture and display the payload under its "scanner" Bluetooth interface section. It would look like this:
 
@@ -32,7 +32,7 @@ You will need a server where the data is going to be stored and visualized. In t
 
 ThingsBoard has a cloud solution and different local installation options (on different OS). Since we've added a [container](../../../containers/index.md) feature, it became possible to also run the platform within RouterOS. In order to do that, you will need a RouterOS device that has at least 2 GB RAM to spare or 1 GB RAM to spare with minimal load, has the option to increase storage (for example, an additional USB port), and is either ARM64 or AMD64 architecture. Consider using a [CHR](../../../getting-started/routeros-licensing/chr/index.md) machine, as it could be a good fit.
 
-### Setup requirements
+## Setup requirements
 
 - A running ThingsBoard server.
 - 2+ [KNOT](https://mikrotik.com/product/knot)s with access to the server's network via ethernet, Wi-Fi, or cellular connection (the number of units required depends on the size of the area that needs to be covered).
@@ -72,12 +72,12 @@ In this example, we will showcase a basic topology, when two KNOTs are used and 
 
 ##### ThingsBoard preparation
 
-Check the guide over [here](../../mqtt/mqtt-and-thingsboard-configuration.md) to understand how ThingsBoard and RouterOS can be set up to utilize MQTT communication.
+To set up ThingsBoard and RouterOS for MQTT communication, see [MQTT and ThingsBoard configuration](../../mqtt/mqtt-and-thingsboard-configuration.md).
 
 :::tip
 This example will showcase an [access-token](../../mqtt/mqtt-and-thingsboard-configuration.md#access-token-scenario-1) scenario for simplicity reasons, but you can use other available options as well. For the production environment, it is suggested to use SSL-MQTT, as non-SSL-MQTT can be easily packet captured and inspected.
 
-To understand how to implement SSL-MQTT communication on the instance that is run with the [container](../../../containers/index.md), check the guide linked [here](../../../containers/user-guides/container-thingsboard-mqtt-http-server.md) ([HTTPS and MQTT over TLS](../../../containers/user-guides/container-thingsboard-mqtt-http-server.md#https-and-mqtt-over-tls) section).
+To understand how to implement SSL-MQTT communication on the instance that is run with the [container](../../../containers/index.md), see [HTTPS and MQTT over TLS](../../../containers/user-guides/container-thingsboard-mqtt-http-server.md#https-and-mqtt-over-tls) in the ThingsBoard container guide.
 :::
 
 Create 2 KNOTs under the ThingsBoard GUI and make them "gateways".
@@ -126,7 +126,7 @@ The list can be chaotic. Random payloads can appear on the list as the scanner c
  3 bt1       adv-noconn-ind  2023-03-08 12:41:46 public       DC:2C:6E:0F:C0:3D        -43dBm         22 15ff4f090100b88cffffffffffff401709c42c000064   
 ```
 
-To figure out how to decipher the payload, please check the guide [here](https://help.mikrotik.com/docs/display/UM/MikroTik+Tag+advertisement+formats#heading-Scriptfordecoding).
+To decode the payload, see [Script for decoding](../mikrotik-beacon-manager/mikrotik-tag-advertisement-formats.md#script-for-decoding).
 
 ###### MQTT broker
 
@@ -249,33 +249,45 @@ There are certain script lines that you need to pay attention to.
 
 The broker name configuration line is where you need to input the MQTT broker name that you have set:
 
->      :local broker "tb"
+```ros
+:local broker "tb"
+```
 
 You need to input a correct topic used by the MQTT broker. Check [ThingsBoard documentation](https://thingsboard.io/docs/reference/gateway-mqtt-api/) for more details. By default, the topic should be:
 
->      :local topic "v1/gateway/telemetry"
+```ros
+:local topic "v1/gateway/telemetry"
+```
 
 The MAC address filtering option is inside the script itself. You can type in all 6 octets of the MAC address (to apply the filter to 1 specific tag), or you can filter the list using a few/couple of octets, like "^BC:33:AC" (to apply the filter, so that only MAC addresses that begin with "BC:33:AC:..." would be processed):
 
->     :local addressRegex "DC:2C:6E:0F:C0:3D"
+```ros
+:local addressRegex "DC:2C:6E:0F:C0:3D"
+```
 
 Payload content/data line. It allows you to filter the list, per specific payload content, like "[manufacturer data](https://help.mikrotik.com/docs/display/UM/MikroTik+Tag+advertisement+formats#heading-MikroTikPDUPayloadstructure)". For example, "15ff4f09" would discard all payloads that are not MikroTik format payloads:
 
->     :local advertisingDataRegex "15ff4f09"
+```ros
+:local advertisingDataRegex "15ff4f09"
+```
 
 RSSI signal strength filtering option. This filtering option was mentioned in the "[Scenario explanation](#scenario-explanation)" section. This filter allows you to ignore any payload that has RSSI weaker than the configured value. For example, "-40" would only include Bluetooth advertisements that have signal strength stronger than -40dBm:
 
->     :local rssiThreshold "-40"
+```ros
+:local rssiThreshold "-40"
+```
 
 KNOT identifier line. You will need to change it for each unique KNOT. For example, name your first KNOT →  KNOT\_A and your second KNOT →  KNOT\_B:
 
-> :local gwName "KNOT\_A"
+```ros
+:local gwName "KNOT_A"
+```
 
 The rest of the script does not need to be changed/altered
 
 How does the script work when you run it? The script "inspects" the "Advertising reports" tab (payload list tab) using the filters applied and structures a JSON message. An example of the JSON message would be:
 
-```
+```json
 {
   "2C:C8:1B:4B:BB:0A": [
     {
@@ -394,12 +406,12 @@ In this example, we will showcase a basic topology with 2 warehouses, 1 vehicle/
 
 ##### ThingsBoard preparation
 
-Check the guide over [here](../../mqtt/mqtt-and-thingsboard-configuration.md) to understand how ThingsBoard and RouterOS can be set up to utilize MQTT communication.
+To set up ThingsBoard and RouterOS for MQTT communication, see [MQTT and ThingsBoard configuration](../../mqtt/mqtt-and-thingsboard-configuration.md).
 
 :::tip
 This example will showcase the [access-token](../../mqtt/mqtt-and-thingsboard-configuration.md#access-token-scenario-1) scenario for simplicity reasons, but you can use other available options as well. For the production environment, it is suggested to use SSL-MQTT, as non-SSL-MQTT can be easily packet captured and inspected.
 
-To understand how to implement SSL-MQTT communication on the instance that is run with the [container](../../../containers/index.md), check the guide linked [here](../../../containers/user-guides/container-thingsboard-mqtt-http-server.md) ([HTTPS and MQTT over TLS](../../../containers/user-guides/container-thingsboard-mqtt-http-server.md#https-and-mqtt-over-tls) section).
+To understand how to implement SSL-MQTT communication on the instance that is run with the [container](../../../containers/index.md), see [HTTPS and MQTT over TLS](../../../containers/user-guides/container-thingsboard-mqtt-http-server.md#https-and-mqtt-over-tls) in the ThingsBoard container guide.
 :::
 
 Create 3 KNOTs under the ThingsBoard GUI and make them "gateways".
@@ -448,7 +460,7 @@ The list can be chaotic. Random payloads can appear on the list as the scanner c
  3 bt1       adv-noconn-ind  2023-03-08 12:41:46 public       DC:2C:6E:0F:C0:3D        -43dBm         22 15ff4f090100b88cffffffffffff401709c42c000064   
 ```
 
-To figure out how to decipher the payload, please check the guide [here](https://help.mikrotik.com/docs/display/UM/MikroTik+Tag+advertisement+formats#heading-Scriptfordecoding).
+To decode the payload, see [Script for decoding](../mikrotik-beacon-manager/mikrotik-tag-advertisement-formats.md#script-for-decoding).
 
 ###### MQTT broker
 
@@ -566,33 +578,45 @@ There are certain script lines that you need to pay attention to.
 
 Broker name configuration line, where you need to input the MQTT broker name that you have set:
 
->      :local broker "tb"
+```ros
+:local broker "tb"
+```
 
 You need to input a correct topic used by the MQTT broker. Check [ThingsBoard documentation](https://thingsboard.io/docs/reference/gateway-mqtt-api/) for more details and by default, the topic should be:
 
->      :local topic "v1/gateway/telemetry"
+```ros
+:local topic "v1/gateway/telemetry"
+```
 
 MAC address filtering option inside the script itself. You can type in all 6 octets of the MAC address (to apply the filter to 1 specific tag), or you can filter the list using a few/couple of octets, like "^BC:33:AC" (to apply the filter, so that only MAC addresses that begin with "BC:33:AC:..." would be processed):
 
->     :local addressRegex "DC:2C:6E:0F:C0:3D"
+```ros
+:local addressRegex "DC:2C:6E:0F:C0:3D"
+```
 
 Payload content/data line. Allows you to filter the list, per specific payload content, like "[manufacturer data](https://help.mikrotik.com/docs/display/UM/MikroTik+Tag+advertisement+formats#heading-MikroTikPDUPayloadstructure)". For example, "15ff4f09" would discard all payloads that are not MikroTik format payloads:
 
->     :local advertisingDataRegex "15ff4f09"
+```ros
+:local advertisingDataRegex "15ff4f09"
+```
 
 RSSI signal strength filtering option. This filtering option was mentioned in the "[Scenario explanation](#scenario-explanation)" section. This filter allows you to ignore any payload that has RSSI weaker than the configured value. For example, "-40" would only include Bluetooth advertisements that have signal strength stronger than -40dBm:
 
->     :local rssiThreshold "-40"
+```ros
+:local rssiThreshold "-40"
+```
 
 KNOT identifier line. You will need to change it for each unique KNOT. For example, ID your first KNOT as "1", your second KNOT as "2" and your third KNOT as "3":
 
-> :local gwName "1"
+```ros
+:local gwName "1"
+```
 
 The rest of the script does not need to be changed/altered
 
 How does the script work when you run it? The script "inspects" the "Advertising reports" tab (payload list tab) using the filters applied and structures a JSON message. An example of the JSON message would be:
 
-```
+```json
 {
   "2C:C8:1B:4B:BB:0A": [
     {
@@ -757,7 +781,7 @@ In case you wish to add temperature reports to the structured message, use the s
 
 In this case, the JSON message would look like this:
 
-```
+```json
 {
   "2C:C8:1B:4B:BB:0A": [
     {

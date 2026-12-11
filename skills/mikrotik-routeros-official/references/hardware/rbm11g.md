@@ -1,8 +1,8 @@
 # RBM11G
 
-> OEM board with a Gigabit Ethernet port and a miniPCIe slot for an 802.11 wireless card or a 3G/LTE modem. See the RBM11G product page for full specifications and brochures.
+> User manual for the MikroTik RBM11G: powering, ports, mounting, reset button, specifications, safety warnings and regulatory compliance. OEM board with a Gigabit Ethernet port and a miniPCIe slot for an 802.11...
 
-![](./img/api_rbm11g.webp)
+![RBM11G](./img/api_rbm11g.webp)
 
 ## [RBM11G](https://mikrotik.com/product/m11g)
 
@@ -112,9 +112,9 @@ The device supports RouterOS v7 and above. The specific factory-installed versio
 
 ## MikroTik mobile app
 
-![](../img/worddavec48bf5aa3b860afa9fcb97cf4aca652.webp)
+![Download on the App Store](../img/worddavec48bf5aa3b860afa9fcb97cf4aca652.webp)
 
-![](../img/worddavea6671dfbffe714b2f3abe6d04e7ad04.badge.webp)
+![MikroTik mobile app icon](../img/worddavea6671dfbffe714b2f3abe6d04e7ad04.badge.webp)
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
@@ -124,7 +124,7 @@ To avoid pollution of the environment, please separate the device from household
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
 
@@ -149,7 +149,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -161,7 +161,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

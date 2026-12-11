@@ -1,8 +1,8 @@
 # CRS326-24G-2S+IN
 
-> 24 Gigabit ports, 2 SFP+ cages and a desktop case – server room power for your home! See the CRS326-24G-2S+IN product page for full specifications and brochures.
+> User manual for the MikroTik CRS326-24G-2S+IN: first-time setup, powering, mounting, configuration, reset button, accessories, specifications and safety warnings. 24 Gigabit ports, 2 SFP+ cages and a desktop case –...
 
-![](./img/api_crs326-24g-2s_in.jpg)
+![CRS326-24G-2S+IN](./img/api_crs326-24g-2s_in.jpg)
 
 ## [CRS326-24G-2S+IN](https://mikrotik.com/product/crs326_24g_2s_in)
 
@@ -103,7 +103,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 ## Accessories
 
-![](./img/image2020-4-28_15-30-50.webp)
+![CRS326-24G-2S+IN accessories: 24V 1.2A power adapter](./img/image2020-4-28_15-30-50.webp)
 
 ## Operating system support
 

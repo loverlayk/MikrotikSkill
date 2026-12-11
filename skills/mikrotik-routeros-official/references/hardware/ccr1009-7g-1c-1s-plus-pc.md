@@ -1,8 +1,8 @@
 # CCR1009-7G-1C-1S+PC
 
-> Cloud Core Router - Fully independent Ethernet ports each with a direct connection to the CPU. See the CCR1009-7G-1C-1S+PC product page for full specifications and brochures.
+> User manual for the MikroTik CCR1009-7G-1C-1S+PC: first-time setup, reset button, accessories, specifications, safety warnings and regulatory compliance. Cloud Core Router - Fully independent Ethernet ports each with...
 
-![](./img/api_ccr1009-7g-1c-1s_pc.webp)
+![CCR1009-7G-1C-1S+PC](./img/api_ccr1009-7g-1c-1s_pc.webp)
 
 ## [CCR1009-7G-1C-1S+PC](https://mikrotik.com/product/CCR1009-7G-1C-1SplusPC)
 
@@ -65,7 +65,7 @@ For more information about this product, specification and pictures please visit
 
 The device supports RouterOS v7 and above. The specific factory-installed version is listed in `/system resource`. Other operating systems have not been tested.
 
-![](../img/worddavf8766f69b74dff1d087a9fa824cd1a00.badge.webp)
+![Electric shock hazard warning symbol](../img/worddavf8766f69b74dff1d087a9fa824cd1a00.badge.webp)
 
 ## Safety notice
 
@@ -75,7 +75,7 @@ To avoid pollution of the environment, please separate the device from household
 
 ## Federal Communication Commission Interference Statement
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
@@ -98,7 +98,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 ## UKCA Marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -106,7 +106,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 Изготовитель: MikroTikls SIA, Aizkraukles iela 23, Riga, LV-1006, Латвия, support@mikrotik.com. Сделано в Китае, Латвии или Литве. Cм. на упаковке.
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу.
 

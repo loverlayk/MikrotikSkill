@@ -1,8 +1,8 @@
 # CCR1072-1G-8S+
 
-> The CCR1072-1G-8S+ is a high-performance multicore router with eight SFP+ cages. Ports are directly connected to a Tilera 72 core CPU and assisted by 16 GB of built-in ECC RAM. See the CCR1072-1G-8S+ product page for...
+> User manual for the MikroTik CCR1072-1G-8S+: first-time setup, powering, ports, mounting, configuration, reset button, accessories, specifications, safety warnings and regulatory compliance. The CCR1072-1G-8S+ is a...
 
-![](./img/api_ccr1072-1g-8s_.webp)
+![CCR1072-1G-8S+](./img/api_ccr1072-1g-8s_.webp)
 
 ## [CCR1072-1G-8S+](https://mikrotik.com/product/CCR1072-1G-8Splus)
 
@@ -42,7 +42,7 @@ The device is designed to use indoors and it can be mounted in a rackmount enclo
 - Place the device in rackmount enclosure and align with the holes so that the device fits conveniently;
 - Tighten screws to secure it in place.
 
-![](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
+![Rackmount ear attached to the side of the device with four screws](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
 
 The device has no protection from water contamination. Install it in a dry and ventilated environment. Use Cat6 cables.
 *Mounting and configuration of this device should be done by a qualified person.*
@@ -94,7 +94,7 @@ For more information about this product, specification and pictures please visit
 
 The device supports RouterOS v7 and above. The specific factory-installed version is listed in `/system resource`. Other operating systems have not been tested.
 
-![](../img/worddav8aafa0dcbb3328dd9f53f471f1e60640.badge.webp)
+![Electric shock hazard warning symbol](../img/worddav8aafa0dcbb3328dd9f53f471f1e60640.badge.webp)
 
 Safety Notice
 Electric shock hazard. This equipment is to be serviced by trained personnel only. This is a class A device, operating it near residential radio equipment could cause radio interference.
@@ -103,11 +103,11 @@ Electric shock hazard. This equipment is to be serviced by trained personnel onl
 
 To avoid pollution of the environment, please separate the device from household waste and dispose of it in a safe manner, such as in designated waste disposal sites. Familiarize yourself with the procedures for the proper transportation of the equipment to the designated disposal sites in your area.
 
-![](./img/image2020-3-2_15-27-11.webp)
+![Included parts: screw and feet kit K10, rackmount ears and two IEC cords](./img/image2020-3-2_15-27-11.webp)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -119,7 +119,7 @@ To avoid pollution of the environment, please separate the device from household
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

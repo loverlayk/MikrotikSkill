@@ -59,6 +59,7 @@ A change restarts the session.
 <ArgTableRow arg="input.attr-error-handling" typ="enum (default | revised)"></ArgTableRow>
 <ArgTableRow arg="input.affinity" typ="enum (main | alone | remote-as | instance | afi | vrf)" unset="1">
 Which routing process runs the input (receiving) of the session. Read more in [Routing Protocol Multi-core Support](../../../../user-guides/routing-and-networking-protocols/routing-protocol-multi-core-support/).
+
 - `alone` - The input of each session runs in a process of its own. Most likely the best option when there are a lot of cores and a lot of peers.
 - `afi`, `instance`, `vrf`, `remote-as` - Try to run the input of a new session in a process with sessions that have the same address family, instance, VRF or remote AS.
 - `main` - Run the input in the main process. Could potentially increase performance on single-core devices, and possibly on multi-core devices with a small number of cores.

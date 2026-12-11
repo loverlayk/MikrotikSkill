@@ -1,8 +1,8 @@
 # RB3011UiAS-RM
 
-> RB3011UiAS-RM is a rackmount wired router with ten Gigabit Ethernet ports, an SFP cage, USB 3.0, an LCD panel, and PoE-out on Ether10. See the RB3011UiAS-RM product page for full specifications and brochures.
+> User manual for the MikroTik RB3011UiAS-RM: first-time setup, powering, ports, mounting, configuration, reset button, accessories, specifications, safety warnings and regulatory compliance. RB3011UiAS-RM is a...
 
-![](./img/api_rb3011uias-rm.webp)
+![RB3011UiAS-RM](./img/api_rb3011uias-rm.webp)
 
 ## [RB3011UiAS-RM](https://mikrotik.com/product/RB3011UiAS-RM)
 
@@ -59,7 +59,7 @@ The power consumption under maximum load can reach 30 W.
 
 ## Mounting
 
-![](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
+![Rackmount ear attached to the side of the device with four screws](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
 
 The device is designed for indoor use and can be mounted in a rackmount enclosure using provided rack mounts, or it can be placed on the desktop. Please attach rubber pegs on the bottom of the router if the desired placement is on the flat surface or use a Phillips screwdriver to attach rackmount ears on both sides of the device if designated use is for rackmount enclosure:
 
@@ -94,7 +94,7 @@ The package includes the following accessories that come with the device:
 - 1U rackmount bracket black.
 - Fastening set for RB2011 rackmount case K-19 v3.
 
-![](./img/image2020-3-2_13-53-56.webp)
+![Included parts: 24V 1.2A power adapter](./img/image2020-3-2_13-53-56.webp)
 
 Please see the [MikroTik SFP module compatibility table](/docs/wired-connections/mikrotik-wired-interface-compatibility).
 
@@ -112,7 +112,7 @@ To avoid pollution of the environment, please separate the device from household
 
 ## Federal Communication Commission Interference Statement
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
@@ -140,7 +140,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -152,7 +152,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

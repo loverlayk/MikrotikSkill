@@ -1,8 +1,8 @@
 # hAP ac3
 
-> A wireless dual-band router with 5 Gigabit Ethernet ports and external high gain antennas for more coverage. See the hAP ac³ product page for full specifications and brochures.
+> User manual for the MikroTik hAP ac3 (RBd53iG-5HacD2HnD): first-time setup, powering, ports, mounting, configuration, buttons, accessories, specifications, safety warnings and regulatory compliance. A wireless...
 
-![](./img/api_rbd53ig-5hacd2hnd.jpg)
+![hAP ac3](./img/api_rbd53ig-5hacd2hnd.jpg)
 
 ## [hAP ac³](https://mikrotik.com/product/hap_ac3) (RBd53iG-5HacD2HnD)
 
@@ -43,7 +43,7 @@ A wireless dual-band router with 5 Gigabit Ethernet ports and external high gain
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan QR code and choose your preferred OS.
 - Install and open the application.
@@ -64,9 +64,9 @@ The power consumption under maximum load can reach 12 W, with attachments 30 W.
 
 - The base plate comes with the package. To assemble it, follow these instructions.
 - Place the small tip of the base plate into the case on the bottom of the device and fold it down.
-![](../img/worddav24b1d64ed0ba87fc5941c2aed74b449f.webp)
+![hAP ac³ base plate mounting steps 1 and 2: placing the tip and folding it down](../img/worddav24b1d64ed0ba87fc5941c2aed74b449f.webp)
 - While holding with both hands, use fingers to slightly press it and push down till it locks, follow the sequence on the illustration.
-![](../img/worddav40dc0e9fa688e8691a7bca47fa547ad6.webp)
+![hAP ac³ base plate mounting step 3: pressing down at points A and B till it locks](../img/worddav40dc0e9fa688e8691a7bca47fa547ad6.webp)
 
 ## Configuration
 
@@ -87,7 +87,7 @@ The device is designed to be used indoors and placed on a flat surface with all 
 The mounting base can be attached to the wall with the provided screws:
 
 - Attach the base to the wall, using provided screws;
-![](../img/image2020-9-16_11-28.webp)
+![hAP ac³ mounting base with red arrows at the hook and the screw hole](../img/image2020-9-16_11-28.webp)
 - Attach the unit to the mounting base by following previous instructions in the base plate section.*For optimal performance, ensure good airflow and place the device on the stand in an open space.*
 Warning! This equipment should be installed and operated with a minimum distance of 20 cm between the device and your body. The operation of this equipment in the residential environment could cause radio interference.
 
@@ -117,7 +117,7 @@ The **front blue LED button**, enables WPS mode.
 
 The package includes the following accessories that come with the device:
 
-![](./img/image2021-3-12_8-51-33.webp)
+![Accessories: 24V 1.5A power adapter, base leg and pads, K-47 fastening set, HGO indoor antenna kit](./img/image2021-3-12_8-51-33.webp)
 
 ## Specifications
 
@@ -225,7 +225,7 @@ This equipment complies with the IC radiation exposure limits set forth for an u
 
 ## UKCA Marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -243,7 +243,7 @@ This equipment complies with the IC radiation exposure limits set forth for an u
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 
@@ -290,7 +290,7 @@ Hereby, Mikrotīkls SIA declares that the radio equipment type RBD53iG-5HacD2HnD
 :::warning
 This MikroTik device meets Maximum WLAN transmit power limits per ETSI regulations. For more detailed information see Declaration of Conformity above / Dieses MikroTik-Gerät erfüllt die maximalen WLAN Sendeleistung Grenzwerte gemäß ETSI-Bestimmungen. Weitere Informationen finden Sie oben unter Konformitätserklärung / Cet appareil MikroTik respecte les limites maximales de puissance de transmission WLAN conformément aux réglementations ETSI. Pour plus d'informations, voir la déclaration de conformité ci-dessus / Questo dispositivo MikroTik è conforme ai limiti massimi di potenza di trasmissione WLAN in conformità con le normative ETSI. Per ulteriori informazioni, consultare la dichiarazione di conformità sopra / Este dispositivo MikroTik cumple con los límites máximos de potencia de transmisión WLAN de acuerdo con las regulaciones ETSI. Para obtener más información, consulte la declaración de conformidad anterior / Это устройство MikroTik соответствует максимальным пределам мощности передачи WLAN в соответствии с правилами ETSI. Для получения дополнительной информации см. Декларацию соответствия выше.
 
-![](../img/image2020-2-6_16-24-10.badge.webp)
+![Read the instructions pictogram](../img/image2020-2-6_16-24-10.badge.webp)
 
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.
 :::

@@ -4,9 +4,9 @@
 
 # Distance guide
 
-![](./img/distance-guide-01.webp)
+![Chart of recommended distances between 60 GHz LHG, nRAY, Cube and wAP series: 1500 m plus, 800 m, 500 m and 200 m](./img/distance-guide-01.webp)
 
-![](./img/distance-guide-02.webp)![](./img/distance-guide-03.webp)
+![wAP 60Gx3 AP with 180 degree coverage and up to 8 devices, with LHG, nRAY, Cube and wAP series at set distances](./img/distance-guide-02.webp)![60 GHz point-to-multipoint coverage: wAP 60G AP, 60° angle, up to 8 devices, ranges 200, 500 and 800 m](./img/distance-guide-03.webp)
 
 For Point To Multi Point as an **AP** device with license level 4 or higher is required.
 

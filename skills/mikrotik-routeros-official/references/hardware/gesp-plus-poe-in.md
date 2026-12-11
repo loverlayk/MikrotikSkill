@@ -1,8 +1,8 @@
 # GESP+POE-IN
 
-> GESP+PoE is a passive PoE injector with surge protection. Combine it with the GESP devices for maximum security and peace of mind. See the GESP+POE-IN product page for full specifications and brochures.
+> User manual for the MikroTik GESP+POE-IN: mounting, LEDs, accessories, specifications and safety warnings. GESP+PoE is a passive PoE injector with surge protection.
 
-![](./img/api_gesp_poe-in.jpg)
+![GESP+POE-IN](./img/api_gesp_poe-in.jpg)
 
 ## [GESP+POE-IN](https://mikrotik.com/product/gesp_poe_in)
 
@@ -21,7 +21,7 @@ GESP+PoE is a passive PoE injector with surge protection. Combine it with the GE
 
 - Connect to your host device with the RJ45 Ethernet connector end;
 
-![](./img/image2021-7-29_8-42-39.webp)
+![GESP+POE-IN injector with numbered arrows at the cables and the RJ45 connector](./img/image2021-7-29_8-42-39.webp)
 
 - Secure the grounding to your rackmount or another grounded source;
 - Use an Ethernet cable to connect the device on the mast, to deliver PoE;
@@ -33,7 +33,7 @@ For maximum protection, use a surge protector on both ends of long cables. Don't
 
 You can attach the device to a wall or mast using the provided bracket:
 
-![](./img/image2021-7-29_8-49-38.webp)
+![Wall bracket with screw and dowel](./img/image2021-7-29_8-49-38.webp)
 
 - Guide the screw through the bracket and secure it to the wall, use a dowel depending on the wall material;
 - Clip the device to the bracket.

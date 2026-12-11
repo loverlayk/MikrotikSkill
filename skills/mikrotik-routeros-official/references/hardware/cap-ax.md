@@ -1,8 +1,8 @@
 # cAP ax
 
-> The best-selling ceiling access point is back – stronger than ever! A new generation of wireless greatness for your office, hotel, mall, or any other setups in crowded areas. Modern quad-core CPU, 1GB of RAM, 2x...
+> User manual for the MikroTik cAP ax (cAPGi-5HaxD2HaxD): first-time setup, powering, ports, mounting, configuration, buttons, accessories, specifications, safety warnings and regulatory compliance. The best-selling...
 
-![](./img/api_capgi-5haxd2haxd.jpg)
+![cAP ax](./img/api_capgi-5haxd2haxd.jpg)
 
 ## [cAP ax](https://mikrotik.com/product/cap_ax) (cAPGi-5HaxD2HaxD)
 
@@ -59,7 +59,7 @@ It is possible to attach the device to a wall or ceiling, using the provided mou
 - Use drill bit if necessary with provided dowels;
 - Connect needed cables to the device;
 - Attach the device to the mounting bracket by sliding.
-![](./img/image-2023-4-4_15-23-48.webp)
+![Rear of the cAP ax with mounting slots and labels ETH 1, ETH 2, RESET and 18-57 VDC](./img/image-2023-4-4_15-23-48.webp)
 
 *Mounting and configuration of this device should be done by a qualified person.*
 Warning! This equipment should be installed and operated with a minimum distance of 30 cm between the device and your body. Operation of this equipment in the residential environment could cause radio interference.
@@ -96,7 +96,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 ## Mode button
 
-![](../img/image-2023-4-4_15-1.webp)
+![Mode button on the cAP ax](../img/image-2023-4-4_15-1.webp)
 
 The action of the mode buttons can be configured from RouterOS software to execute any user-supplied RouterOS script. You can also disable this button. By default, the buttons will enable "dark mode", which disables LED lights. The mode button can be configured in the RouterOS menu /system routerboard mode-button.
 
@@ -104,7 +104,7 @@ The action of the mode buttons can be configured from RouterOS software to execu
 
 The package includes the following accessories that come with the device:
 
-![](./img/image-2023-4-4_15-0-0.webp)
+![Accessories: 48 V 0.95 A power adapter, Gigabit PoE injector, ceiling mount, mounting bracket and fastening set](./img/image-2023-4-4_15-0-0.webp)
 
 ## Specifications
 
@@ -153,7 +153,7 @@ To avoid pollution of the environment, please separate the device from household
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan the QR code and choose your preferred OS.
 - Install and open the application.
@@ -183,7 +183,7 @@ The device must have a lock package (firmware version from the manufacturer) app
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one or more of the following measures:
 
@@ -226,7 +226,7 @@ Les dispositifs fonctionnant dans la bande de 5 150 à 5 250 MHz sont réservés
 
 ## UKCA marking
 
-![](../img/ukca.badge.gif)
+![UKCA mark](../img/ukca.badge.gif)
 
 ## CE Declaration of Conformity
 
@@ -273,7 +273,7 @@ This MikroTik device meets Maximum WLAN transmit power limits per ETSI regulatio
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.
 :::
 
-![](../img/picto.webp)
+![Table of country codes with a book icon marked with an exclamation mark](../img/picto.webp)
 
 Restrictions to 5 GHz only.
 

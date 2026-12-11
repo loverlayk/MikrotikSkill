@@ -39,7 +39,7 @@ There are different PDU types:
 - ADV\_DIRECT\_IND (where payload consists of AdvA [6octets] + TargetA [6octets], where TargetA is the device address field to which the PDU is addressed, and which is used for connectable, directed advertising).
 - Etc.
 
-You can find more information about the packet structure over [here](https://www.bluetooth.com/specifications/specs/core-specification/) (Bluetooth specifications).
+The packet structure is described in the [Bluetooth Core Specification](https://www.bluetooth.com/specifications/specs/core-specification/).
 
 The main application for the Bluetooth interface in RouterOS is to monitor Bluetooth advertising packets (scanner feature) that are broadcast by other devices (like for example, [Bluetooth tags](https://help.mikrotik.com/docs/display/UM/TG-BT5-IN)) or broadcast advertising packets (advertiser feature).
 

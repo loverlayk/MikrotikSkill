@@ -1,8 +1,8 @@
 # Chateau LTE7
 
-> Our most versatile home router, featuring the new CAT7 modem and a speedy quad-core CPU for all your household network security and management tasks. Dual-band, dual-chain Wi-Fi, 5x Gigabit ports, and full RouterOS...
+> User manual for the MikroTik Chateau LTE7 (D53G-5HacD2HnD-TC&R11e-LTE7): first-time setup, ports, mounting, LEDs, configuration, buttons, accessories and specifications. Our most versatile home router, featuring the...
 
-![](./img/api_d53g-5hacd2hnd-tc_r11e-lte7.jpg)
+![Chateau LTE7](./img/api_d53g-5hacd2hnd-tc_r11e-lte7.jpg)
 
 ## [Chateau LTE7](https://mikrotik.com/product/chateau_lte7) (D53G-5HacD2HnD-TC&R11e-LTE7)
 
@@ -12,11 +12,11 @@ Our most versatile home router, featuring the new CAT7 modem and a speedy quad-c
 
 follow these quick steps to set up your device:
 
-![](../img/worddav7baaa636a1fa9d377c8759957ef10026.webp)
+![Chateau 5G ax rear ports connected to a power adapter and a computer](../img/worddav7baaa636a1fa9d377c8759957ef10026.webp)
 
 - Insert a SIM card into the slot as indicated on the device;
 
-![](../img/worddav3516d54390ed95be0ac48ad263d97ab1.webp)
+![Chateau 5G ax inserting a micro SIM card into the slot, arrow showing direction](../img/worddav3516d54390ed95be0ac48ad263d97ab1.webp)
 
 - Connect the device to the power source;
 - Connect to the device through either one of the Ethernet ports or the wireless network "MikroTik-..." (ensure to check the wireless passwords on the sticker);
@@ -35,7 +35,7 @@ follow these quick steps to set up your device:
 
 Use your smartphone to access your router through WiFi.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Insert a SIM card into the slot as indicated on the device and power on the device; if you want to use eSIM, read the eSIM section;
 - Scan the QR code and choose your preferred OS.
@@ -47,7 +47,7 @@ Use your smartphone to access your router through WiFi.
 
 ## Extension slots and ports
 
-![](../img/worddavd0961c18bb0f22cd866ada98df04a668.webp)
+![Chateau 5G ax rear view with numbered ports and parts, 1 to 8](../img/worddavd0961c18bb0f22cd866ada98df04a668.webp)
 
 - (link) for Micro SIM card.
 - Mode button.
@@ -166,13 +166,13 @@ The button can also be configured in RouterOS to execute user-defined scripts.
 
 The sync button is located on the top of the unit. WPS Sync button, if configured on the wireless interface, can be used to connect new clients.
 
-![](../img/worddav5849550989789eb95a4b8e4d12bd44b3.badge.webp)
+![WPS button symbol](../img/worddav5849550989789eb95a4b8e4d12bd44b3.badge.webp)
 
 - Press and hold the WPS button for 1 – 5 seconds to enable WPS for wireless interfaces.
 
 ## Front LED status
 
-![](../img/image2022-6-13_14-45.webp)
+![Front LED symbols: wireless, Ethernet, system and signal strength indicators numbered 1 to 4](../img/image2022-6-13_14-45.webp)
 
 - Wireless network activity.
 - Ethernet port activity.
@@ -189,7 +189,7 @@ When LTE is not connected to the network, the system LED will blink red to indic
 
 ## SIM slot usage
 
-![](../img/worddav1617cee4086cb64136be15fb67b20679.webp)
+![Three SIM cards: small card in an adapter, micro SIM with a check mark, large card with a cross](../img/worddav1617cee4086cb64136be15fb67b20679.webp)
 
 SIM card slot is designed to use with Micro SIM cards.
 Nano SIM cards have different thicknesses, usage with an adapter is not recommended.
@@ -218,10 +218,10 @@ The package includes the following accessories that come with the device:
 In case there is a need to access PCB, the back cover can be removed.
 
 - Remove center screw;
-![](../img/image2021-4-20_14-1-27.webp)
+![Chateau 5G ax rear with red arrows at the screw and the edges to pry the back cover](../img/image2021-4-20_14-1-27.webp)
 - Use a small screwdriver to pry open backplate in marked spots;
 - Continue to pry it open by going up;
-![](../img/image2021-4-20_14-5-54.webp)
+![Chateau 5G ax side view with red arrows at the back cover edge](../img/image2021-4-20_14-5-54.webp)
 - At the end lift off the whole backplate.
 
 ## Operating system support

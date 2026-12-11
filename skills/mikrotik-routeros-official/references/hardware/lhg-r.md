@@ -1,10 +1,10 @@
 # LHG R
 
-> LHG R without factory installed modem, you can choose your own solution.
+> User manual for the MikroTik LHG R (RBLHGR): first-time setup, powering, ports, mounting, configuration, buttons, accessories, specifications, safety warnings and regulatory compliance. LHG R without factory...
 
 ## [LHG R](https://mikrotik.com/product/rblhgr) (RBLHGR)
 
-![](./img/api_rblhgr.webp)
+![LHG R dish antenna with a honeycomb grid and bracket](./img/api_rblhgr.webp)
 
 LHG R without factory installed modem, you can choose your own solution.
 
@@ -63,7 +63,7 @@ To access the miniPCIe slot, the opening of the unit's top cover is required. As
 *Mounting and configuration of this device should be done by a qualified person.*
 Follow these steps:
 
-![](../img/image2020-2-11_12-52-24.webp)
+![LHG case cover opening in four steps with a screwdriver in the slots](../img/image2020-2-11_12-52-24.webp)
 
 Additional Caution when lifting up the cover, do not force it with sharp objects.
 
@@ -77,7 +77,7 @@ In this case, an internal antenna is not connected (located inside the enclosure
 - The antenna is located underneath PCB.
 - Locate the miniPCIe slot on the PCB and remove two factory attached screws.
 - Attach provided a thick thermal pad to the card, and install the card into miniPCIe slot so that the thermal pad is between PCB and card.
-![](../img/worddav1e90809e529db3204bdc0723606664be.webp)
+![LHG kit miniPCIe area on the board with numbered arrows 4, 5, 6 and 8](../img/worddav1e90809e529db3204bdc0723606664be.webp)
 - Insert your desired card.
 - The secure card in place using previously removed two screws.
 - Attach the black uFL connector to the MAIN antenna connector of the modem, attach the gray cable to the DIV connector.
@@ -94,7 +94,7 @@ The package also contains a grounding cable connector and a 5-degree angle adapt
 
 ## Mounting
 
-![](../img/worddav1da210ea0b3e561fb1c3ae605bd31feb.webp)
+![LHG dish mounted on a pole with metal rings and numbered arrows, with a close-up of the mounting slot](../img/worddav1da210ea0b3e561fb1c3ae605bd31feb.webp)
 
 - Slide the included metallic mounting rings into the two slots on the back of the antenna dish.
 - Attach the unit to a pole, with the Ethernet port pointing downward.
@@ -131,7 +131,7 @@ For more information about this product, specification and pictures visit our we
 
 ## Accessories
 
-![](../img/image2020-2-11_12-55-40.webp)
+![LHG kit accessories: 24 V 0.38 A power adapter, PoE injector, two metal rings and K-LHG kit](../img/image2020-2-11_12-55-40.webp)
 
 ## Operating system support
 
@@ -139,11 +139,11 @@ The device supports RouterOS v7 and above. The specific factory-installed versio
 
 ## MikroTik mobile app
 
-![](../img/worddavea6671dfbffe714b2f3abe6d04e7ad04.badge.webp)
+![MikroTik mobile app icon](../img/worddavea6671dfbffe714b2f3abe6d04e7ad04.badge.webp)
 
-![](../img/worddavec48bf5aa3b860afa9fcb97cf4aca652.webp)
+![Download on the App Store](../img/worddavec48bf5aa3b860afa9fcb97cf4aca652.webp)
 
-![](../img/worddave70ad1e3c5acf51ccbd4a9d382cadd85.webp)
+![Get it on Google Play](../img/worddave70ad1e3c5acf51ccbd4a9d382cadd85.webp)
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
@@ -151,7 +151,7 @@ To avoid pollution of the environment, separate the device from household waste 
 
 ## Federal Communication Commission Interference Statement
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
@@ -183,7 +183,7 @@ Cet equipement est conforme aux limites d'exposition au rayonnement IC definies 
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -195,7 +195,7 @@ Cet equipement est conforme aux limites d'exposition au rayonnement IC definies 
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

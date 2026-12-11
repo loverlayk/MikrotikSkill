@@ -1,10 +1,10 @@
 # LtAP LR8 LTE6 kit
 
-> Exposure to Radio Frequency Radiation: This MikroTik equipment complies with the European Union radiation exposure limits set forth for an uncontrolled environment. This MikroTik device should be installed and...
+> User manual for the MikroTik LtAP LR8 LTE6 kit (LtAP-2HnD&FG621-EA&LR8): first-time setup, ports, mounting, configuration, reset button, accessories and safety warnings.
 
-![](./img/api_ltap-2hnd_r11e-lte7.jpg)
+![LtAP LR8 LTE6 kit](./img/api_ltap-2hnd_r11e-lte7.jpg)
 
-### [LtAP LR8 LTE6 kit](https://mikrotik.com/product/ltap_lr8g_lte6_kit) (LtAP-2HnD&FG621-EA&LR8)
+## [LtAP LR8 LTE6 kit](https://mikrotik.com/product/ltap_lr8g_lte6_kit) (LtAP-2HnD&FG621-EA&LR8)
 
 ## Safety Warnings
 
@@ -42,7 +42,7 @@ Please follow these quick steps to set up your device:
 
 ## Extension slots and ports
 
-![](../img/image2020-11-6_7-8-39.webp)
+![LtAP LR8 LTE kit connectors: DC jack, USB, Gigabit Ethernet, 3 MiniSIM slots, SMA for LoRa, RS232, automotive, GPS antenna SMA](../img/image2020-11-6_7-8-39.webp)
 
 - Built-in 2 GHz wireless access point module, AP/station/bridge/p2p modes are supported. Onboard PIF antennas built-in, as well as MMCX connectors for external antennas (software selectable).
 - Two miniPCIe slots and three SIM slots.
@@ -59,7 +59,7 @@ Please follow these quick steps to set up your device:
 - The door has cut-out places for all available ports, so you can guide through all necessary cables, but please only break out the openings that you will use.
 - Several places for external antennas are provided on the case, use an appropriate size drill, to make them available. Be careful and measure the chosen antenna, so that it does not touch the internal PCB board when installed.
 
-![](../img/worddavea859ff4c106ecf91e733a39269a8237.webp)
+![LtAP LR8 LTE kit bottom lid and mounting plate with numbered screw positions](../img/worddavea859ff4c106ecf91e733a39269a8237.webp)
 
 The device can be used both indoors and outdoors. The IP rating scale of IP54.
 
@@ -73,7 +73,7 @@ We recommend clicking the "Check for updates" button and updating your RouterOS 
 
 - Reassembly in backorder. Tightening torque for PCB screws 0.3 Nm, case cover/enclosure screws 0.5 Nm.
 
-![](../img/worddavec21901c2798bd037d088efaaed068d8.webp)
+![Antenna connector with red rubber seal and white washer fitted through the case wall](../img/worddavec21901c2798bd037d088efaaed068d8.webp)
 
 After you have reinserted the device into the case and secured it with the screws that were removed earlier, slide in the SIM cards from your mobile operator into the SIM slots, with the chips facing as shown on the port label. The slot accepts miniSIM (2FF). SIM slots 2 and 3 apply to the bottom miniPCIe slot and can be switched in RouterOS "/system routerboard sim" menu.
 
@@ -100,7 +100,7 @@ The device supports RouterOS v7 and above. The specific factory-installed versio
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan QR code and choose your preferred OS.
 - Install and open application.

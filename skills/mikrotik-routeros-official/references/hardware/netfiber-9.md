@@ -1,12 +1,12 @@
 # netFiber 9
 
-> A remarkable outdoor switch for setting up an optical 10G network that can even perform some light routing. The spiritual successor to the beloved FiberBox. Gigabit Ethernet, SFP/SFP+, PoE. See the netFiber 9 product...
+> User manual for the MikroTik netFiber 9 (CRS310-1G-5S-4S+OUT): first-time setup, powering, ports, mounting, configuration, buttons, accessories, safety warnings and regulatory compliance. A remarkable outdoor switch...
 
-![](./img/api_crs310-1g-5s-4s_out.jpg)
+![netFiber 9](./img/api_crs310-1g-5s-4s_out.jpg)
 
 A remarkable outdoor switch for setting up an optical 10G network that can even perform some light routing. The spiritual successor to the beloved FiberBox. Gigabit Ethernet, SFP/SFP+, PoE. See the [netFiber 9 product page](https://mikrotik.com/product/netfiber_9) for full specifications and brochures.
 
-### netFiber 9 (CRS310-1G-5S-4S+OUT)
+## netFiber 9 (CRS310-1G-5S-4S+OUT)
 
 ## Safety Warnings
 
@@ -34,7 +34,7 @@ It is the customer's responsibility to follow local country regulations, includi
 
 ## Extension slots and ports
 
-![](./img/image2021-7-1_12-44-5.webp)
+![netFiber 9 internal plate with power jack and ports](./img/image2021-7-1_12-44-5.webp)
 
 - DC power connector 18 – 57 V.
 - LED indicating a power state of the device.
@@ -68,7 +68,7 @@ The power consumption under maximum load can reach 10 W, with attachments 16.3 W
 
 - The bottom lid is secured in place with the captive screw, it can be unscrewed by hand, but do not remove the screw completely.
 - Pull the cover towards.
-![](../img/worddav2075f2108eadfabe02671bc5d7327b4b.webp)
+![Device bottom lid with numbered arrows 1 to 3 at the captive screw, the lid and the upward direction](../img/worddav2075f2108eadfabe02671bc5d7327b4b.webp)
 - Lift to access Ethernet ports.
 
 ## Mounting
@@ -77,9 +77,9 @@ The device can be mounted in several ways: pole, wall, or ceiling. The package a
 
 The IP rating scale for this device is IP54. When mounting outdoors, please ensure that any cable openings are directed downwards.
 
-![](../img/worddav781d05276d2263b81e8698dae35b0e23.webp)
+![netFiber 9 back with arrows at the mounting points and an UP marking](../img/worddav781d05276d2263b81e8698dae35b0e23.webp)
 
-![](./img/image2021-10-29_13-25-50.webp)
+![netFiber 9 mounted on a pole with two metal straps](./img/image2021-10-29_13-25-50.webp)
 
  **Mounting points:**
 
@@ -95,7 +95,7 @@ The installation infrastructure (towers and masts), as well as the router itself
 - Attach the other end of the grounding wire to the grounded mast.
 The mounting and configuration of this device should be performed by a qualified person. **Mounting on the mast or pole:**
 
-![](../img/worddavd92f2926c9db0a96115f5eeeebb17d8a.webp)
+![Device mounted on a pole with a steel clamp, UP arrow marked a and an enlarged strap detail marked b](../img/worddavd92f2926c9db0a96115f5eeeebb17d8a.webp)
 
 - Insert provided steel clamps into mounting spots.
 - Attach the unit to the mast.
@@ -105,7 +105,7 @@ The mounting and configuration of this device should be performed by a qualified
 **A – Always make sure to place the unit in an upwards position.** ***B - It's recommended to use electrical tape to increase friction between materials.*** **Mounting unit on the wall:**
 
 - Use included a template to mark spots for drilling holes. Align accordingly, it will depend on how the device will be mounted finally.
-![](../img/worddav3763ee5bb6a9fea332248fa396547e3a.webp)
+![netFiber 9 wall mounting with numbered callouts for drill holes, dowels, screws and the open cover](../img/worddav3763ee5bb6a9fea332248fa396547e3a.webp)
 - Insert dowels if needed, depending on wall structure and material.
 - Insert screws and screw them by leaving approximately 1 cm out.
 - Attach the unit to the position.
@@ -140,7 +140,7 @@ To avoid pollution of the environment, please separate the device from household
 
 ## Federal Communication Commission Interference Statement
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
@@ -170,7 +170,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](../img/ukca.badge.gif)
+![UKCA mark](../img/ukca.badge.gif)
 
 ## Eurasian Conformity Mark
 
@@ -182,7 +182,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

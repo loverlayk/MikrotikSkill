@@ -1,8 +1,8 @@
 # RB2011iL-RM
 
-> RB2011iL-RM is a rackmount wired router with five Gigabit and five Fast Ethernet ports, and PoE-out on Ether10. See the RB2011iL-RM product page for full specifications and brochures.
+> User manual for the MikroTik RB2011iL-RM: first-time setup, powering, ports, mounting, configuration, reset button, specifications, safety warnings and regulatory compliance. RB2011iL-RM is a rackmount wired router...
 
-![](./img/api_rb2011il-rm.webp)
+![RB2011iL-RM](./img/api_rb2011il-rm.webp)
 
 ## [RB2011iL-RM](https://mikrotik.com/product/RB2011iL-RM)
 
@@ -93,7 +93,7 @@ Netinstall port for the reinstallation and recovery is on ether1.
 
 For more information about this product, specifications and pictures please visit our web page: https://mikrotik.com/product/RB2011iL-RM
 
-![](./img/image2020-2-26_11-54-44.webp)
+![Included parts: 24V 1.2A power adapter](./img/image2020-2-26_11-54-44.webp)
 
 ## Operating system support
 
@@ -105,7 +105,7 @@ To avoid pollution of the environment, please separate the device from household
 
 ## Federal Communication Commission Interference Statement
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
@@ -128,7 +128,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -140,7 +140,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

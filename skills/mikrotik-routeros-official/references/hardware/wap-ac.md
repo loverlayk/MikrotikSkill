@@ -1,8 +1,8 @@
 # wAP ac
 
-> The wAP ac is a small dual-band weatherproof wireless access point for mounting on a pole, wall, or the ceiling. The new revision features 2x Gigabit Ethernet ports, enhanced wireless antenna performance, more RAM,...
+> User manual for the MikroTik wAP ac (RBwAPG-5HacD2HnD): first-time setup, powering, ports, mounting, configuration, buttons, accessories, specifications, safety warnings and regulatory compliance. The wAP ac is a...
 
-![](./img/api_rbwapg-5hact2hnd.webp) ![](./img/image2020-2-18_10-27-55.webp)
+![wAP ac outdoor access point, white case, front view](./img/api_rbwapg-5hact2hnd.webp) ![wAP ac in black case, front view](./img/image2020-2-18_10-27-55.webp)
 
 ## [wAP ac](https://mikrotik.com/product/wap_ac) (RBwAPG-5HacD2HnD)
 
@@ -50,7 +50,7 @@ Install and use this device with a minimum distance of 31 cm between the radiato
 
 **Mounting on the mast or pole:**
 
-![](../img/worddavfeab95dc2851e833db4e23ae758a6c1d.webp)
+![RBFTC11 pole mounting diagram with numbered steps 1 to 6 for bracket, clamps and lid](../img/worddavfeab95dc2851e833db4e23ae758a6c1d.webp)
 
 **Use electrical tape to increase friction between the materials.**
 
@@ -62,7 +62,7 @@ Install and use this device with a minimum distance of 31 cm between the radiato
 - Close bottom latch and secure with a screw.
  It's recommended to secure Ethernet cable to the pole using zip ties. With the distance from the device approximately 30 cm.
 
-![](../img/worddav69823f128bad2ec6044a62c61dae8828.webp)
+![wAP 60G wall mounting diagram with numbered steps 1 to 8 for bracket, screws, cable and lid](../img/worddav69823f128bad2ec6044a62c61dae8828.webp)
 
 **Mounting unit on the wall:**
 
@@ -77,7 +77,7 @@ Install and use this device with a minimum distance of 31 cm between the radiato
 
 Avoid mounting the device on the low ground spot, as you won't be able to attach and close the bottom latch. **Mounting on the ceiling:**
 
-![](../img/worddave5c1e23fd8f38eb305de915ea3609bb1.webp)
+![wAP 60G ceiling mounting diagram with numbered steps for the bracket and screws](../img/worddave5c1e23fd8f38eb305de915ea3609bb1.webp)
 
 A Special bracket is included in the package to mount on the drop ceiling. As it consists of two parts, to be attached on both sides of the ceiling tile.
 
@@ -96,11 +96,11 @@ Continue assembling in the same manner if mounting on the wall.
 - The bottom lid is secured in place with the captive screw.
 - Use the Philips PH2 screwdriver to unscrew it, but do not remove the screw completely.
 
-![](../img/worddavf3ba5d4939382b486ea7200abd8d23a2.webp)
+![Bottom lid of the device with the retaining screw](../img/worddavf3ba5d4939382b486ea7200abd8d23a2.webp)
 
 - Pull the cover in the opposite direction from the device to remove it.
 
-![](../img/image2020-8-13_9-41-51.webp)
+![wAP ac with a red arrow showing the bottom lid sliding off the case](../img/image2020-8-13_9-41-51.webp)
 
 - Reassemble.
 
@@ -119,11 +119,11 @@ The power consumption under maximum load can reach 10 W. Please attach ground (e
 - Connect the power cord to the adapter, and then plug the power cord into a power outlet.
 The grounding screw is located under the bottom lid:
 
-![](../img/image2020-8-13_9-40-12.webp)
+![wAP ac grounding screw and washer above the grounding point under the bottom lid](../img/image2020-8-13_9-40-12.webp)
 
 ## Extension slots and ports
 
-![](../img/image2020-11-6_8-57-28.webp)
+![wAP ac with the bottom lid removed, showing two Ethernet ports and the DC jack](../img/image2020-11-6_8-57-28.webp)
 
 - Integrated two Wireless modules operating at 2.4 GHz and 5 GHz, supporting AP/CPE/P2P/repeater modes.
 - Two 10/100/1000 Ethernet ports, supporting automatic cross/straight cable correction (Auto MDI/X). Either straight or crossover cable can be used for connecting to other network devices.
@@ -206,7 +206,7 @@ The device must have a lock package (firmware version from the manufacturer) app
 
 The package includes the following accessories that come with the device:
 
-![](./img/image2020-8-13_9-35-39.webp)
+![wAP ac accessories: desktop stand, 24V 0.8A power adapter, plastic zip tie, Gigabit PoE injector, wAP mount](./img/image2020-8-13_9-35-39.webp)
 
 ## Federal Communication Commission Interference Statement
 
@@ -215,7 +215,7 @@ The package includes the following accessories that come with the device:
 | RBwAPG-5HacD2HnD-US | TV7WAPGR5AC2D |
 | RBwAPG-5HacD2HnD-BE-US | TV7WAPGR5AC2D |
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
@@ -263,7 +263,7 @@ Cet équipement est conforme aux limites d'exposition au rayonnement IC définie
 
 ## UKCA Marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -281,7 +281,7 @@ Cet équipement est conforme aux limites d'exposition au rayonnement IC définie
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 
@@ -328,7 +328,7 @@ Hereby, Mikrotīkls SIA declares that the radio equipment type RouterBOARD is in
 :::warning
 This MikroTik device meets Maximum WLAN transmit power limits per ETSI regulations. For more detailed information see Declaration of Conformity above / Dieses MikroTik-Gerät erfüllt die maximalen WLAN Sendeleistung Grenzwerte gemäß ETSI-Bestimmungen. Weitere Informationen finden Sie oben unter Konformitätserklärung / Cet appareil MikroTik respecte les limites maximales de puissance de transmission WLAN conformément aux réglementations ETSI. Pour plus d'informations, voir la déclaration de conformité ci-dessus / Questo dispositivo MikroTik è conforme ai limiti massimi di potenza di trasmissione WLAN in conformità con le normative ETSI. Per ulteriori informazioni, consultare la dichiarazione di conformità sopra / Este dispositivo MikroTik cumple con los límites máximos de potencia de transmisión WLAN de acuerdo con las regulaciones ETSI. Para obtener más información, consulte la declaración de conformidad anterior / Это устройство MikroTik соответствует максимальным пределам мощности передачи WLAN в соответствии с правилами ETSI. Для получения дополнительной информации см. Декларацию соответствия выше.
 
-![](../img/image2020-2-6_16-24-10.badge.webp)
+![Read the instructions pictogram](../img/image2020-2-6_16-24-10.badge.webp)
 
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.
 :::

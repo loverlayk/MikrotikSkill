@@ -1,8 +1,8 @@
 # RB2011UiAS-2HnD-IN
 
-> The RouterBOARD 2011UiAS-2HnD has most features and interfaces from all our Wireless routers. It has an Atheros 600 MHz 74K MIPS processor, 128 MB of RAM, five Gigabit LAN ports, five Fast Ethernet LAN ports and an...
+> User manual for the MikroTik RB2011UiAS-2HnD-IN: first-time setup, powering, ports, mounting, configuration, buttons, accessories, specifications, safety warnings and regulatory compliance. The RouterBOARD...
 
-![](./img/api_rb2011uias-2hnd-in.webp)
+![RB2011UiAS-2HnD-IN](./img/api_rb2011uias-2hnd-in.webp)
 
 ## [RB2011UiAS-2HnD-IN](https://mikrotik.com/product/RB2011UiAS-2HnD-IN) (RB2011UiAS-2HnD-IN)
 
@@ -155,11 +155,11 @@ To avoid pollution of the environment, please separate the device from household
 
 ## MikroTik mobile app
 
-![](../img/worddave70ad1e3c5acf51ccbd4a9d382cadd85.webp)
+![Get it on Google Play](../img/worddave70ad1e3c5acf51ccbd4a9d382cadd85.webp)
 
-![](../img/worddavec48bf5aa3b860afa9fcb97cf4aca652.webp)
+![Download on the App Store](../img/worddavec48bf5aa3b860afa9fcb97cf4aca652.webp)
 
-![](../img/worddavea6671dfbffe714b2f3abe6d04e7ad04.badge.webp)
+![MikroTik mobile app icon](../img/worddavea6671dfbffe714b2f3abe6d04e7ad04.badge.webp)
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
@@ -180,7 +180,7 @@ The device must have a lock package (firmware version from the manufacturer) app
 **FCC ID:** TV7RB2011-2HND
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications. Operation of this equipment in a residential area is likely to cause harmful interference in which case the user will be required to correct the interference at his own expense.
 
@@ -209,7 +209,7 @@ Cet équipement est conforme aux limites d'exposition au rayonnement IC définie
 
 ## UKCA Marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -227,7 +227,7 @@ Cet équipement est conforme aux limites d'exposition au rayonnement IC définie
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

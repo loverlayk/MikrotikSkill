@@ -1,8 +1,8 @@
 # LHG Lite60
 
-> The LHG Lite 60 is an outdoor wireless router with a built-in directional antenna that works in the 60GHz spectrum. It can be used as a CPE to connect to MikroTik devices that work in 60GHz access point mode.
+> User manual for the MikroTik LHG Lite60 (RBLHG-60ad): powering, ports, buttons, safety warnings and regulatory compliance. The LHG Lite 60 is an outdoor wireless router with a built-in directional antenna that works...
 
-![](./img/api_rblhg-60ad.webp)
+![LHG Lite60](./img/api_rblhg-60ad.webp)
 
 ## [LHG Lite60](https://mikrotik.com/product/lhg_lite60) (RBLHG-60ad)
 

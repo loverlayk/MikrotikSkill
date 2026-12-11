@@ -1,8 +1,8 @@
 # CRS317-1G-16S+RM
 
-> Smart Switch, 1 x Gigabit LAN, 16 x SFP+ cages, Dual Core 800MHz CPU, 1GB RAM, 1U rackmount passive cooling case, Dual Power Supplies. See the CRS317-1G-16S+RM product page for full specifications and brochures.
+> User manual for the MikroTik CRS317-1G-16S+RM: first-time setup, powering, mounting, configuration, reset button, accessories, specifications and safety warnings. Smart Switch, 1 x Gigabit LAN, 16 x SFP+ cages, Dual...
 
-![](./img/api_crs317-1g-16s_rm.jpg)
+![CRS317-1G-16S+RM](./img/api_crs317-1g-16s_rm.jpg)
 
 ## [CRS317-1G-16S+RM](https://mikrotik.com/product/crs317_1g_16s_rm)
 
@@ -39,7 +39,7 @@ The device is designed to use indoors and it can be mounted in a rackmount enclo
 
 - Attach rack ears to both sides of the device and tighten four screws to secure them in place, as shown in the picture.
 - Place the device in the rackmount enclosure and align with the holes so that the device fits conveniently.
-![](../img/worddavea344d21c67b194482b683cafba1a738.webp)
+![Rackmount ear attached to the front of the device with two screws](../img/worddavea344d21c67b194482b683cafba1a738.webp)
 - Tighten screws to secure it in place.
 
 The IP rating scale for this device is IP0. The device has no protection from water contamination, please ensure the placement of the device in a dry and ventilated environment.
@@ -106,7 +106,7 @@ CRS317-1G-16S+ has built-in backup SwOS firmware which can be loaded in case sta
 
 Package includes the following accessories that come with the device:
 
-![](./img/image2020-2-24_14-33-13.webp)
+![CRS317-1G-16S+RM accessories: two IEC cords and rack ears](./img/image2020-2-24_14-33-13.webp)
 
 Please visit the wiki pages for the MikroTik SFP module compatibility table: MikroTik wired interface compatibility.
 

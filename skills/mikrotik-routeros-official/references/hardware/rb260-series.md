@@ -1,8 +1,8 @@
 # RB260-series
 
-> The CSS106 is a network switch with five Ethernet ports and one SFP, it is powered by the SwOS operating system. It is already configured, with all ports switched together. We recommend you to set up a password to...
+> User manual for the MikroTik RB260-series: powering, configuration, buttons, safety warnings and regulatory compliance. The CSS106 is a network switch with five Ethernet ports and one SFP, it is powered by the SwOS...
 
-![](./img/api_css106-1g-4p-1s.jpg) ![](./img/image2020-2-20_14-3-0.webp)
+![RB260-series switch with five Ethernet ports and one SFP port, angled view](./img/api_css106-1g-4p-1s.jpg) ![RB260-series switch, angled view](./img/image2020-2-20_14-3-0.webp)
 
 :::info[This article covers]
 
@@ -72,15 +72,15 @@ See [Reset](/docs/bridging-and-switching/swos/css106#reset) in the SwOS manual.
 
 The CSS runs SwOS, which is the only supported OS for this device. See the [SwOS manual](/docs/bridging-and-switching/swos) for more information.
 
-![](./img/image2020-2-20_14-3-40.webp)
+![RB260-series included parts: 12V 1A power adapter](./img/image2020-2-20_14-3-40.webp)
 
 ### GSP Models
 
-![](./img/image2020-2-20_14-4-16.webp)
+![24V 2.5A power adapter shown for the RB260 series GSP models](./img/image2020-2-20_14-4-16.webp)
 
 ## Federal Communication Commission Interference Statement
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
@@ -107,7 +107,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -119,7 +119,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

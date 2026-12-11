@@ -2,7 +2,7 @@
 
 > Cellular connection and GNSS can not work simultaneously (WWAN and GNSS Rx chains in the BG77 module share certain hardware blocks, meaning the module does not support concurrent operation of WWAN and GNSS.). That is...
 
-# Overview
+## Overview
 
 Cellular connection and GNSS can not work simultaneously (WWAN and GNSS Rx chains in the BG77 module share certain hardware blocks, meaning the module does not support concurrent operation of WWAN and GNSS.). That is why the ***at+qgpscfg="priority",(0-1)*** command was introduced. With the help of the command, you can manually change the priority for one or the other.
 
@@ -61,7 +61,7 @@ default-route-distance=1 use-peer-dns=yes keepalive-timeout=30 allow=pap,chap,ms
 
 The script below should be configured with a scheduler. The scheduler will make sure that the script is initiated each ***x*** hours/minutes (whenever you need it).
 
-```
+```ros
 :global lat
 :global lon
 :global spd
@@ -120,7 +120,7 @@ Do not forget to alter the "/tool fetch" part of the script accordingly to your 
 
 You can also use MQTT instead of HTTP post. In order to do that, change the "/tool fetch" part of the configuration from:
 
-```
+```ros
 /tool fetch http-method=post output=user http-header-field="content-type:application/json" http-data="[\
 {\
                 \"payload\":{\
@@ -135,7 +135,7 @@ You can also use MQTT instead of HTTP post. In order to do that, change the "/to
 
 To MQTT:
 
-```
+```ros
 /iot mqtt publish broker="AWS" topic="my/test/topic" message="{\
                                  \"lat\":$lat,\
                                   \"lng\":$lon,\
@@ -148,7 +148,7 @@ Alter the broker, topic, and message as you see fit. You can find more informati
 
 For example, if the MQTT server/broker is AWS, the posted result would look like this:
 
-![](./img/image2021-8-30_14-8-26.webp)
+![AWS IoT MQTT test client subscribed to a topic, showing a JSON message with lat, lng, speed and altitude](./img/image2021-8-30_14-8-26.webp)
 
 ## Switch to GNSS when no outgoing traffic is detected using scripts and scheduler
 
@@ -160,7 +160,7 @@ The 2nd script can be used to enable WWAN priority and to publish the GPS coordi
 
 This script below will automatically create a scheduler:
 
-```
+```ros
 /system scheduler
 add name="GPS/WWAN enabler" on-event=":delay 30s\r\
     \n\r\
@@ -237,7 +237,7 @@ Copy all the lines above and paste them into a new script. Run the script and yo
 
 The raw script looks like this:
 
-```
+```ros
 :local pppName ppp-out1
 :local pppModemInitInit "AT+QGPSCFG=\"priority\",1"
 :local gpsCmd "AT+QGPSCFG=\"priority\",0"
@@ -301,13 +301,13 @@ The first condition is that both ppp interface (Interfaces>Interface) and GPS (S
 
 The second condition is that AT command "***AT+QGPSCFG="priority",1***" is configured for the ppp interface under the "Modem Init" field:
 
-![](./img/image2021-8-30_12-10-52.webp)
+![WinBox Interface list with the ppp-out1 PPP Client dialog and the modem init string](./img/image2021-8-30_12-10-52.webp)
 
 What this is going to do, is send a WWAN priority command whenever ppp connection gets successfully established.
 
 Lastly, the third condition, is that "dial on demand" is enabled for the ppp interface:
 
-![](./img/image2021-8-30_12-27-59.webp)
+![WinBox PPP Client dialog with Dial On Demand, Use Peer DNS and Add Default Route enabled](./img/image2021-8-30_12-27-59.webp)
 
 This is required because otherwise, when "dial on demand" is disabled → ppp interface will automatically send the AT command with a WWAN priority setting (attempt to establish the connection), whenever the port is enabled back on. When "dial on demand" is enabled → after the interface gets enabled back on, ppp connection will not be established and the AT command for WWAN priority will not be sent until outgoing packets are detected.
 
@@ -321,7 +321,7 @@ Once all 3 conditions are met and the scheduler is ready, reboot the device for 
 
 The second script is used to collect GPS coordinates and send them further to the server.
 
-```
+```ros
 :global lat
 :global lon
 :global spd
@@ -360,7 +360,7 @@ The "/tool fetch" part of the script should be configured accordingly to your se
 
 You can also use MQTT instead of HTTP post. If you wish to do that, change the "/tool fetch" part, from:
 
-```
+```ros
 /tool fetch http-method=post output=user http-header-field="content-type:application/json" http-data="[\
 {\
                 \"payload\":{\
@@ -375,8 +375,8 @@ You can also use MQTT instead of HTTP post. If you wish to do that, change the "
 
 To:
 
-```
-/iot mqtt publish broker="AWS" topic="my/test/topic" message="&#123;\
+```ros
+/iot mqtt publish broker="AWS" topic="my/test/topic" message="{\
                                  \"lat\":$lat,\
                                   \"lng\":$lon,\
                                    \"speed\":$spd,\
@@ -388,4 +388,4 @@ Do not forget to alter the broker, topic, and message as you see fit. You can fi
 
 For example, if the MQTT server is AWS, the result would look like this:
 
-![](./img/image2021-8-30_14-8-26.webp)
+![AWS IoT MQTT test client subscribed to a topic, showing a JSON message with lat, lng, speed and altitude](./img/image2021-8-30_14-8-26.webp)

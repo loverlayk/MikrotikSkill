@@ -4,6 +4,10 @@
 
 # CMR
 
+:::info
+CMR is under active development: menus, parameters, and behavior can change between RouterOS versions.
+:::
+
 CMR is a centralized monitoring platform for fleets of RouterOS devices, allowing updates, monitoring, and alert management across the whole fleet.
 
 :::info

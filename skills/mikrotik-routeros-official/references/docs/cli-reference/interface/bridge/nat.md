@@ -75,6 +75,7 @@ Default: accept.
  }
  }">
 Ethernet payload type (MAC-level protocol). To match protocol type for VLAN encapsulated frames (0x8100 or 0x88a8), a vlan-encap property should be used.
+
 - 802.2 - 802.2 Frames (0x0004)
 - arp - Address Resolution Protocol (0x0806)
 - homeplug-av - HomePlug AV MME (0x88E1)
@@ -95,6 +96,7 @@ Ethernet payload type (MAC-level protocol). To match protocol type for VLAN enca
 - service-vlan - Provider Bridging (IEEE 802.1ad) & Shortest Path Bridging IEEE 802.1aq (0x88A8)
 - vlan - VLAN-tagged frame (IEEE 802.1Q) and Shortest Path Bridging IEEE 802.1aq with NNI compatibility (0x8100)
 </ArgTableRow>
+
 <ArgTableRow arg="src-address" typ="super { !
 , address: ipAddr
 , [netmask] /num [ .. 32]
@@ -121,6 +123,7 @@ Ethernet payload type (MAC-level protocol). To match protocol type for VLAN enca
 , protocol: enum ()
  }">
 IP protocol (only if MAC protocol is set to IPv4)
+
 - dccp - Datagram Congestion Control Protocol
 - ddp - Datagram Delivery Protocol
 - egp - Exterior Gateway Protocol
@@ -160,6 +163,7 @@ IP protocol (only if MAC protocol is set to IPv4)
 - xns-idp - Xerox Network Systems Internet Datagram Protocol
 - xtp - Xpress Transport Protocol
 </ArgTableRow>
+
 <ArgTableRow arg="packet-mark" typ="super { !
 , mark: enum
  }">Match packets with a certain packet mark.</ArgTableRow>
@@ -167,20 +171,24 @@ IP protocol (only if MAC protocol is set to IPv4)
 , type: enum (host | broadcast | multicast | other-host) { host:0, broadcast:1, multicast:2, other-host:3 }
  }">
 MAC frame type:
+
 - broadcast - broadcast MAC packet
 - host - packet is destined to the bridge itself
 - multicast - multicast MAC packet
 - other-host - packet is destined to some other unicast address, not to the bridge itself
 </ArgTableRow>
+
 <ArgTableRow arg="limit" typ="super { count: num
 , [time] [ /time]
 , [burst] ,num
  }">
 Matches packets up to a limited rate. A rule using this matcher will match until this limit is reached.
+
 - count - maximum average packet rate, measured in packets per second (pps), unless followed by Time option
 - time - specifies the time interval over which the packet rate is measured
 - burst - number of packets to match in a burst
 </ArgTableRow>
+
 <ArgTableRow arg="802.3-sap" typ="super { !
 , sap: num [ .. 0xff]
  }">DSAP (Destination Service Access Point) and SSAP (Source Service Access Point) are 2 one-byte fields, which identify the network protocol entities which use the link-layer service. These bytes are always equal. Two hexadecimal digits may be specified here to match an SAP byte.</ArgTableRow>
@@ -193,6 +201,7 @@ Matches packets up to a limited rate. A rule using this matcher will match until
  }
  }">
 ARP opcode (packet type)
+
 - arp-nak - negative ARP reply (rarely used, mostly in ATM networks)
 - drarp-error - Dynamic RARP error code, saying that an IP address for the given MAC address can not be allocated
 - drarp-reply - Dynamic RARP reply, with a temporary IP address assignment for a host
@@ -204,6 +213,7 @@ ARP opcode (packet type)
 - request - standard ARP request to a known IP address to find out unknown MAC address
 - request-reverse - reverse ARP (RARP) request to a known MAC address to find out the unknown IP address (intended to be used by hosts to find out their own IP address, similarly to DHCP service)
 </ArgTableRow>
+
 <ArgTableRow arg="arp-hardware-type" typ="super { !
 , type: num [ .. 0xffff]
  }">ARP hardware type. This is normally Ethernet (Type 1).</ArgTableRow>
@@ -245,18 +255,22 @@ ARP opcode (packet type)
  }
  }">
 The BPDU type:
+
 - config - configuration BPDU
 - tcn - topology change notification
 </ArgTableRow>
+
 <ArgTableRow arg="stp-flags" typ="super { !
 , type: alt { type-name: enum (topology-change | topology-change-ack) { topology-change:1, topology-change-ack:0x80 }
 , type-number: num [ .. 255]
  }
  }">
 The BPDU (Bridge Protocol Data Unit) flags. Bridges exchange configuration messages named BPDU periodically for preventing loops
+
 - topology-change - topology change flag is set when a bridge detects port state change, to force all other bridges to drop their host tables and recalculate network topology
 - topology-change-ack - topology change acknowledgment flag is sent in replies to the notification packets
 </ArgTableRow>
+
 <ArgTableRow arg="stp-root-priority" typ="super { !
 , min: num [0 .. 65535]
 , [max] -num [0 .. 65535]

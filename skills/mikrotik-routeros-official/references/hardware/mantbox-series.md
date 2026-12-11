@@ -1,6 +1,6 @@
 # mANTBox-series
 
-> Exposure to Radio Frequency Radiation: This MikroTik equipment complies with the FCC, IC, and European Union radiation exposure limits set forth for an uncontrolled environment. This MikroTik device should be...
+> User manual for the MikroTik mANTBox-series: first-time setup, powering, ports, mounting and grounding, configuration, buttons and safety warnings.
 
 :::info[This article covers]
 
@@ -57,15 +57,15 @@ We recommend clicking the "Check for updates" button and updating your RouterOS 
 The mANTbox 12s and 15s come with a QuickMount adapter that can be attached to a wall using the included screws, or attached to a pole, using the included metal mounting ring. The QuickMount allows the device to be adjusted horizontally and vertically.
 
 - Attach the quick mount to the back of the device.
-![](./img/api_rb911g-2hpnd-12s.jpg)
+![mANTBox on a pole with the quickMOUNT bracket](./img/api_rb911g-2hpnd-12s.jpg)
 
 ## [mANTBox 2 12s](https://mikrotik.com/product/mantbox_2_12s) (RB911G-2HPnD-12S)
 
-![](../img/image2021-7-22_9-4.webp)
+![mANT antenna on a pole with the bracket, numbered arrows at the bolts and clamp](../img/image2021-7-22_9-4.webp)
 
 - Attach the device to the pole.
 - Secure it with a provided steel clamp. Clamping diameter 35 – 70 mm.
-![](../img/worddavbee2264a8d91f96c975d7d0af07a339c.webp)
+![Close-up of the quickMOUNT PRO bracket on a pole](../img/worddavbee2264a8d91f96c975d7d0af07a339c.webp)
 - Please avoid connecting a loose Ethernet cable to the Ethernet port, secure the cable to a wall or the pole, so that the cable weight is not pulling the port. It is recommended to secure the Ethernet cable less than 2m from the device. This is to ensure that the cable doesn't damage the port by its weight, or doesn't fall out.
 We recommend using Cat6 shielded cables.
 Warning! This equipment should be installed and operated with a minimum distance of 25 cm between the device and your body. The operation of this equipment in the residential environment could cause radio interference.
@@ -75,7 +75,7 @@ The mANTbox 19s comes with metal pole brackets, that clamp around metal poles.
 - Attach the mount base to the back of the device.
 - Attach the device with mounting brackets to the pole.
 - Secure the device with brackets and screws.
-![](../img/image2021-7-22_9-2.webp)
+![mANT 19S antenna on a pole with brackets, numbered arrows at the bolts](../img/image2021-7-22_9-2.webp)
 - Adjust needed alignment.
 
 Please avoid connecting a loose Ethernet cable to the Ethernet port, secure the cable to a wall or the pole, so that the cable weight is not pulling the port. It is recommended to secure the Ethernet cable less than 2m from the device. This is to ensure that the cable doesn't damage the port by its weight, or doesn't fall out. It is possible to connect a grounding wire to the device, by opening the lid, a grounding screw is provided there.
@@ -84,7 +84,7 @@ Please avoid connecting a loose Ethernet cable to the Ethernet port, secure the 
 
 The installation infrastructure (towers and masts), as well as the router itself, must be properly grounded. The device includes a grounding wire attachment screw behind the case door. Attach your grounding wire to the grounding screw, then attach the other end of the grounding wire to the grounded mast. This is to substantially reduce the risk of ESD and lightning damage.
 
-![](../img/worddav7ca13fa72560ae9ce7d8dbef055be732.webp)
+![Wing nut at the grounding screw behind the case door, with the ground symbol](../img/worddav7ca13fa72560ae9ce7d8dbef055be732.webp)
 
 The device includes a grounding connection (marked ⏚).
 
@@ -92,7 +92,7 @@ The device includes a grounding connection (marked ⏚).
 
 To open the cover, please turn the captive screw by hand anti-clockwise and lift it.
 
-![](../img/worddavce347c89359a31e48fd71beb99b6331b.webp)
+![Drawing of the antenna cover with the captive screw](../img/worddavce347c89359a31e48fd71beb99b6331b.webp)
 
 ## Extension slots and ports
 
@@ -167,7 +167,7 @@ Les dispositifs fonctionnant dans la bande de 5 150 à 5 250 MHz sont réservés
 
 ### UKCA Marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ### Eurasian Conformity Mark
 
@@ -185,7 +185,7 @@ Les dispositifs fonctionnant dans la bande de 5 150 à 5 250 MHz sont réservés
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ### Norma Oficial Mexicana
 
@@ -276,7 +276,7 @@ This equipment complies with the IC radiation exposure limits set forth for an u
 
 ### UKCA Marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ### Eurasian Conformity Mark
 
@@ -294,7 +294,7 @@ This equipment complies with the IC radiation exposure limits set forth for an u
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ### Norma Oficial Mexicana
 

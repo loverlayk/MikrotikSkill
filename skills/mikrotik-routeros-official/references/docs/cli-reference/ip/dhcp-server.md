@@ -46,7 +46,7 @@ Whether to add a dynamic DNS entry (`/ip/dns/static`, type A) for the address of
 
 One entry is created for each distinct name. If several bound leases send the same host name, only the first entry is created. A later lease with the same name does not replace it and does not add another entry. The skipped add is logged in the `dhcp,debug` topic:
 
-```
+```text
 dhcp,debug <server> failed to add dns entry for IP <address>: entry exists
 ```
 
@@ -55,6 +55,7 @@ The entry belongs to the lease that created it. When that lease is released or e
 <ArgTableRow arg="add-dns-entries-suffix" typ="string">Domain appended to the client host name in the DNS entries created by `add-dns-entries`, for example `laptop.lan`. Used only with `add-dns-entries=yes`. When the network has no `domain`, the server also sends this suffix as the domain name (option 15). It cannot be empty. Default: lan.</ArgTableRow>
 <ArgTableRow arg="authoritative" typ="enum (no | after-10sec-delay | after-2sec-delay | yes)">
 How the server answers requests for addresses it cannot give, so that such clients start over sooner:
+
 - `yes` (default) - Answer with DHCPNAK.
 - `no` - Ignore broadcast requests for such addresses, for example from a rebinding client, so another server can answer them.
 - `after-2sec-delay`, `after-10sec-delay` - For broadcast requests, behave as `no` while the `secs` field of the request is below 2 or 10 seconds, and as `yes` after that. To ignore all requests below a threshold, use `delay-threshold`.
@@ -64,10 +65,12 @@ Unicast renewal requests are always answered: with DHCPNAK when the requested ad
 <ArgTableRow arg="always-broadcast" typ="bool">Whether to broadcast replies even when the client has not set the broadcast flag. With `no`, replies follow the client's broadcast flag. Default: no.</ArgTableRow>
 <ArgTableRow arg="use-radius" typ="enum (no | yes | accounting)">
 Whether to use a RADIUS server (a `/radius` entry with `service=dhcp`) for leases:
+
 - `no` (default) - Do not use RADIUS.
 - `yes` - Authorize leases and send accounting through RADIUS. While the server waits for the RADIUS reply, the lease has the `authorizing` status and the client gets no address.
 - `accounting` - Use RADIUS for accounting only.
 </ArgTableRow>
+
 <ArgTableRow arg="client-mac-limit" typ="enum (unlimited) { unlimited:0xffffffff }">Maximum number of leases that clients with the same MAC address can get. Default: unlimited.</ArgTableRow>
 <ArgTableRow arg="conflict-detection" typ="bool">Whether to check an address with ARP and ICMP before offering it. When another host answers, the server logs a warning, keeps the address as a lease with the `conflict` status for the lease time, and offers another free address. Addresses of static leases are not checked. Default: yes.</ArgTableRow>
 <ArgTableRow arg="use-framed-as-classless" typ="bool">Whether to send the Framed-Route attributes received from RADIUS to the client as classless static routes (option 121). When both Framed-Route and Classless-Static-Route are received, Classless-Static-Route is used. Default: yes.</ArgTableRow>
@@ -75,6 +78,7 @@ Whether to use a RADIUS server (a `/radius` entry with `service=dhcp`) for lease
 <ArgTableRow arg="lease-script" typ="alt { script: string
  }">
 Script to run when a lease is bound, and when it is released or expires. The script receives these variables:
+
 - `leaseBound` - `1` when the lease was bound, `0` when it was released or expired.
 - `leaseServerName` - Name of the DHCP server.
 - `leaseActMAC` - MAC address of the client.
@@ -83,6 +87,7 @@ Script to run when a lease is bound, and when it is released or expires. The scr
 - `lease-options` - Array of the options sent to the client, indexed by option code.
 - `lease-agent-circuit-id`, `lease-agent-remote-id` - Circuit ID and remote ID from the relay agent information option (option 82), when the request came through a relay that adds it.
 </ArgTableRow>
+
 <ArgTableRow arg="insert-queue-before" typ="enum (first | bottom) { first:0, bottom:0xffffffff }">Where to place the dynamic simple queues created for leases with a `rate-limit`: `first` (default) at the top of `/queue/simple`, `bottom` at the end, or before the named queue.</ArgTableRow>
 <ArgTableRow arg="parent-queue" typ="enum (none) { none:0 }">Parent of the dynamic simple queues created for leases with a `rate-limit`. Default: none.</ArgTableRow>
 <ArgTableRow arg="dhcp-option-set" typ="enum (none)">Option set (`/ip/dhcp-server/option/sets`) to send to the clients of this server. Options of a lease take precedence over those of the server, and options of the server over those of the network. Default: none.</ArgTableRow>

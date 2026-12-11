@@ -129,7 +129,7 @@ Depending on RouterOS configuration, different type-length-values (TLVs) can be 
 - `dying-gasp` sends a discovery packet with TTL=0 before a graceful reboot, shutdown or upgrade so neighbors remove the entry immediately.
 - `add-dns-entries` creates dynamic DNS entries for discovered neighbors by identity. See [DNS](../../network-management/dns/). Only one entry is created for each identity and record type. When several neighbors announce the same identity, the first entry stays and later adds are skipped and logged in the `discover,debug` topic:
 
-  ```
+  ```text
   discover,debug neighbour:<identity>@<mac> DNS add <name>@<address> failed: entry already exists
   ```
 

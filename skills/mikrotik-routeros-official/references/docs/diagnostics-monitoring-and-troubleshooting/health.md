@@ -158,6 +158,18 @@ All readings are approximate. Their purpose is to inform users about possible or
 
 ## Monitor health and get alerts
 
+### Fault LEDs
+
+Some devices can signal a hardware fault with an LED. Use the `fan-fault` LED type to light an LED when a fan stops working:
+
+```ros
+/system/leds/add leds=led1 type=fan-fault
+```
+
+On PoE out devices the `poe-fault` type is used with the device's dedicated PoE fault LED (it is not assigned like the other statuses); it lights the PoE fault LED when the PoE out budget is close to the maximum supported limit.
+
+See the [LEDs](../../hardware/leds/) page for the full list of LED types and device support.
+
 ### SNMP trap
 
 For SNMP-based monitoring, enable the `temp-exception` trap generator. The router then sends an SNMP trap when the temperature reaches 100 C or the value set with `cpu-overtemp-threshold`. See the [SNMP](../snmp/) page for details.

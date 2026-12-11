@@ -1,8 +1,8 @@
 # LHGG LTE6 kit
 
-> Exposure to Radio Frequency Radiation: This MikroTik equipment complies with the FCC, IC, and European Union radiation exposure limits set forth for an uncontrolled environment. This MikroTik device should be...
+> User manual for the MikroTik LHGG LTE6 kit (RBLHGGR&R11e-LTE6): first-time setup, powering, ports, mounting, configuration, buttons, accessories, safety warnings and regulatory compliance.
 
-![](./img/api_lhggr_r11e-lte7.jpg)
+![LHGG LTE6 kit](./img/api_lhggr_r11e-lte7.jpg)
 
 ## [LHGG LTE6 kit](https://mikrotik.com/product/lhgg_lte6_kit) (RBLHGGR&R11e-LTE6)
 
@@ -49,7 +49,7 @@ Optional - to access the miniPCIe slot, the opening of the unit top cover is req
 *Mounting and configuration of this device should be done by a qualified person.*
 Follow these steps:
 
-![](../img/image2020-2-11_12-52-24.webp)
+![LHG case cover opening in four steps with a screwdriver in the slots](../img/image2020-2-11_12-52-24.webp)
 
 Additional Caution when lifting up the cover, do not force it with sharp objects.
 
@@ -60,7 +60,7 @@ Replacing a miniPCIe module should be done by a qualified person, follow safety 
 
 - Use a wrist grounding strap when unpacking and working with electrical components to avoid electrical discharge (ESD) damage;
 - Open the upper cover as shown in instruction previously;
-![](../img/worddav1e90809e529db3204bdc0723606664be.webp)
+![LHG kit miniPCIe area on the board with numbered arrows 4, 5, 6 and 8](../img/worddav1e90809e529db3204bdc0723606664be.webp)
 - The antenna is located underneath PCB;
 - Locate the miniPCIe slot on the PCB and remove two factory attached screws;
 - Attach provided a thick thermal pad to the card, and install the card into miniPCIe slot so that thermal pad is between PCB and card;
@@ -84,7 +84,7 @@ Maximum power consumption 6 W.
 
 ## Mounting
 
-![](../img/worddav1da210ea0b3e561fb1c3ae605bd31feb.webp)
+![LHG dish mounted on a pole with metal rings and numbered arrows, with a close-up of the mounting slot](../img/worddav1da210ea0b3e561fb1c3ae605bd31feb.webp)
 
 - Slide the included metallic mounting rings into the two slots on the back of the antenna dish.
 - Attach the unit to a pole, with the Ethernet port pointing downward.
@@ -116,7 +116,7 @@ Package includes the following accessories and parts that come with the device:
 
 ## Extension slots and ports
 
-![](./img/image2020-11-6_10-1-22.webp)
+![LHGG LTE6 kit connector area with Gigabit Ethernet and SIM slot labelled](./img/image2020-11-6_10-1-22.webp)
 
 - One Gigabit Ethernet port, supporting automatic cross/straight cable correction (Auto MDI/X). Either straight or crossover cable can be used for connecting to other network devices. The Ethernet port accepts 9-30 V DC powering from a passive PoE injector.
 - MiniPCIe slot with LTE6 modem.
@@ -149,7 +149,7 @@ To avoid pollution of the environment, separate the device from household waste 
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications. Operation of this equipment in a residential area is likely to cause harmful interference in which case the user will be required to correct the interference at his own expense.
 
@@ -177,7 +177,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -189,7 +189,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 
@@ -236,6 +236,6 @@ Hereby, Mikrotīkls SIA declares that the radio equipment type RBLHGGR&R11e-LTE6
 
 This MikroTik device meets Maximum WLAN and LTE transmit power limits per ETSI regulations. For more detailed information see Declaration of Conformity above / Dieses MikroTik-Gerät erfüllt die maximalen WLAN- und LTE-Sendeleistung Grenzwerte gemäß ETSI-Bestimmungen. Weitere Informationen finden Sie oben unter Konformitätserklärung / Cet appareil MikroTik respecte les limites maximales de puissance de transmission WLAN et LTE conformément aux réglementations ETSI. Pour plus d'informations, voir la déclaration de conformité ci-dessus / Questo dispositivo MikroTik è conforme ai limiti massimi di potenza di trasmissione WLAN e LTE in conformità con le normative ETSI. Per ulteriori informazioni, consultare la dichiarazione di conformità sopra / Este dispositivo MikroTik cumple con los límites máximos de potencia de transmisión WLAN y LTE de acuerdo con las regulaciones ETSI. Para obtener más información, consulte la declaración de conformidad anterior / Это устройство MikroTik соответствует максимальным пределам мощности передачи WLAN и LTE в соответствии с правилами ETSI. Для получения дополнительной информации см. Декларацию соответствия выше.
 
-![](../img/image2020-2-6_16-24-10.badge.webp)
+![Read the instructions pictogram](../img/image2020-2-6_16-24-10.badge.webp)
 
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.

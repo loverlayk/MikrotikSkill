@@ -1,8 +1,8 @@
 # hEX
 
-> 5x Gigabit Ethernet, Dual Core 880MHz CPU, 256MB RAM, USB, microSD, RouterOS L4. See the hEX product page for full specifications and brochures.
+> User manual for the MikroTik hEX (RB750Gr3): first-time setup, powering, ports, mounting, configuration, buttons, accessories, specifications, safety warnings and regulatory compliance. 5x Gigabit Ethernet, Dual Core...
 
-![](./img/api_rb750gr3.jpg)
+![hEX](./img/api_rb750gr3.jpg)
 
 ## [hEX](https://mikrotik.com/product/RB750Gr3) (RB750Gr3)
 
@@ -41,7 +41,7 @@
 This device is designed for use indoors by placing it on the flat surface or mounting on the wall, mounting points are shown in the picture below, screws are not included in the package. Screws with size 4x25 mm fit nicely, depending on your wall structure you can use dowels 6x30 mm and 6 mm drill bit if needed.
 When mounting on the wall, ensure that the cable feed is pointing downwards. Use Cat6 cable. The IP rating of this device is IPX0.
 
-![](../img/worddavf2e4f64c859e4b5d2e499182a8f2d4e2.webp)
+![Underside of the hEX lite with two wall mounting slots marked by lines](../img/worddavf2e4f64c859e4b5d2e499182a8f2d4e2.webp)
 
 ## Powering
 
@@ -102,7 +102,7 @@ To avoid pollution of the environment, please separate the device from household
 
 ## Federal Communication Commission Interference Statement
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
@@ -132,7 +132,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -144,7 +144,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

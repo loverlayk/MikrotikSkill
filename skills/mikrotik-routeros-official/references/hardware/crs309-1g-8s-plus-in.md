@@ -1,8 +1,8 @@
 # CRS309-1G-8S+IN
 
-> This device is a network switch with eight SFP+ ports and one-gigabit port. It is already configured, with all ports switched together. See the CRS309-1G-8S+IN product page for full specifications and brochures.
+> User manual for the MikroTik CRS309-1G-8S+IN: first-time setup, powering, mounting, LEDs, configuration, reset button, accessories, specifications and safety warnings. This device is a network switch with eight SFP+...
 
-![](./img/api_crs309-1g-8s_in.jpg)
+![CRS309-1G-8S+IN](./img/api_crs309-1g-8s_in.jpg)
 
 ## [CRS309-1G-8S+IN](https://mikrotik.com/product/crs309_1g_8s_in)
 
@@ -37,7 +37,7 @@
 
 ## Mounting
 
-![](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
+![Rackmount ear attached to the side of the device with four screws](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
 
 The device is designed to use indoors and it can be mounted in a rackmount enclosure using provided rack mounts, or it can be placed on the desktop. Please attach rubber pegs on the bottom of the router if the desired placement is on the flat surface or use a Phillips screwdriver to attach rackmount ears on both sides of the device if designated use is for rackmount enclosure.
 
@@ -105,7 +105,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 Package includes the following accessories that come with the device:
 
-![](../img/image2020-2-24_14-15-21.webp)
+![Accessories: 24V 1.2A power adapter, K48 screw kit and ears](../img/image2020-2-24_14-15-21.webp)
 
 See the [MikroTik wired interface compatibility](/docs/wired-connections/mikrotik-wired-interface-compatibility) table for supported SFP modules.
 

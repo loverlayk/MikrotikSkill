@@ -1,8 +1,8 @@
 # CRS328-24P-4S+RM
 
-> 24 port Gigabit Ethernet router/switch with four 10Gbps SFP+ ports in 1U rackmount case, Dual Boot and PoE output, 500W. See the CRS328-24P-4S+RM product page for full specifications and brochures.
+> User manual for the MikroTik CRS328-24P-4S+RM: first-time setup, powering, ports, mounting, LEDs, configuration, buttons, accessories and safety warnings. 24 port Gigabit Ethernet router/switch with four 10Gbps SFP+...
 
-![](./img/api_crs328-24p-4s_rm.jpg)
+![CRS328-24P-4S+RM](./img/api_crs328-24p-4s_rm.jpg)
 
 24 port Gigabit Ethernet router/switch with four 10Gbps SFP+ ports in 1U rackmount case, Dual Boot and PoE output, 500W. See the [CRS328-24P-4S+RM product page](https://mikrotik.com/product/crs328_24p_4s_rm) for full specifications and brochures.
 
@@ -36,7 +36,7 @@ It is the customer's responsibility to follow local country regulations, includi
 The device is designed to use indoors and it can be mounted in a rackmount enclosure using provided rack mounts, or it can be placed on the desktop. Please attach rubber pegs on the bottom of the router if the desired placement is on the flat surface or use a Phillips screwdriver to attach rackmount ears on both sides of the device if designated use is for rackmount enclosure:
 
 - Attach rack ears to both sides of the device and tighten four screws to secure them in place, as shown in the picture.
-![](../img/worddavea344d21c67b194482b683cafba1a738.webp)
+![Rackmount ear attached to the front of the device with two screws](../img/worddavea344d21c67b194482b683cafba1a738.webp)
 - Place the device in the rackmount enclosure and align with the holes so that the device fits conveniently.
 - Tighten screws to secure it in place.
 The device has no protection from water contamination, please ensure the placement of the device in a dry and ventilated environment.
@@ -110,7 +110,7 @@ Please visit help pages for MikroTik SFP module compatibility table: MikroTik wi
 
 Package includes the following accessories that come with the device:
 
-![](../img/image2020-2-24_14-29-25.webp)
+![CRS320-8P-8B-4S+RM accessories: IEC cord and rackmount ears](../img/image2020-2-24_14-29-25.webp)
 
 ## Operating system support
 

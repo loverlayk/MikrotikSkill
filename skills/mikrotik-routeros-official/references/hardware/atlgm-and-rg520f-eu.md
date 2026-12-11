@@ -1,8 +1,8 @@
 # ATLGM&RG520F-EU
 
-> Our first outdoor 5G device with built-in eSIM support, powerful directional antennas, and a cutting-edge Release 16 modem – ideal for rural, urban, and IoT deployments. With Gigabit Ethernet, PoE-in, and instant...
+> User manual for the MikroTik ATLGM&RG520F-EU: first-time setup, powering, ports, mounting, configuration, reset button, accessories and safety warnings. Our first outdoor 5G device with built-in eSIM support,...
 
-![](./img/api_atlgm_rg520f-eu.jpg)
+![ATLGM&RG520F-EU](./img/api_atlgm_rg520f-eu.jpg)
 
 ## [ATL 5G R16](https://mikrotik.com/product/atl_5g_r16) (ATLGM&RG520F-EU)
 
@@ -40,7 +40,7 @@ Our first outdoor 5G device with built-in eSIM support, powerful directional ant
 - By upgrading your RouterOS software to the latest version, you can ensure optimal performance, stability, and security updates;
 - Set up your router password.
 
-![](./img/lmt_atl_poe.webp)
+![ATLGM&RG520F-EU connection to a PoE injector, power outlet and computer](./img/lmt_atl_poe.webp)
 
 ## Powering
 
@@ -79,7 +79,7 @@ For recovery purposes, it is possible to boot the device for reinstallation, see
 
 The package includes the following accessories that come with the device:
 
-![](../img/image-2022-10-4_11-52-31.webp)
+![ATLGM&EG18-EA accessories: 24 V 0.8 A power adapter, Gigabit PoE injector, hose clamp](../img/image-2022-10-4_11-52-31.webp)
 
 ## Extension slots and ports
 
@@ -110,7 +110,7 @@ The package includes the following accessories that come with the device:
 
 ## SIM slot usage
 
-![](../img/worddav1617cee4086cb64136be15fb67b20679.webp)
+![Three SIM cards: small card in an adapter, micro SIM with a check mark, large card with a cross](../img/worddav1617cee4086cb64136be15fb67b20679.webp)
 
 SIM card slot is designed to be used with Micro SIM cards.
 Nano SIM cards have different thicknesses and usage with an adapter is not recommended.

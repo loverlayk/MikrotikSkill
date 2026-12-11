@@ -1,8 +1,8 @@
 # Safety and Regulatory information - CSS326-24G-2S+RM
 
-> This Document covers the model: CSS326-24G-2S+RM.
+> Safety and regulatory information for the MikroTik CSS326-24G-2S+RM.
 
-![](./img/mt_logo_arrow.png)
+![MikroTik logo](./img/mt_logo_arrow.png)
 
 ## EN - English - Safety and Regulatory information
 
@@ -20,7 +20,7 @@ This is a Network Device. You can find the product model name on the case label 
 *Configuration manual for software in your language with additional information can be found at https://mt.lv/help*
 *MikroTik devices are for professional use. If you do not have qualifications, please seek a consultant https://mikrotik.com/consultants*
 
-![](./img/qr/en.badge.png)
+![QR code for the latest online version of the manual](./img/qr/en.badge.png)
 
 **Safety Information:**
 
@@ -50,7 +50,7 @@ Manufacturer: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на https://mt.lv/help-bg*
 *Устройствата MikroTik са за професионална употреба. Ако нямате квалификация, моля, потърсете консултант https://mikrotik.com/consultants*
 
-![](./img/qr/bg.badge.png)
+![QR code for the latest online version of the manual](./img/qr/bg.badge.png)
 
 **Информация за безопасност:**
 
@@ -80,7 +80,7 @@ Je odpovědností koncových uživatelů dodržovat místní předpisy. Všechna
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese https://mt.lv/help-cs*
 *Zařízení MikroTik jsou určena pro profesionální použití. Pokud nemáte kvalifikaci, vyhledejte konzultanta https://mikrotik.com/consultants*
 
-![](./img/qr/cs.badge.png)
+![QR code for the latest online version of the manual](./img/qr/cs.badge.png)
 
 **Bezpečná informace:**
 
@@ -110,7 +110,7 @@ Det er slutbrugerens ansvar at følge lokale landes regler. Alle MikroTik-enhede
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på https://mt.lv/help-da*
 *MikroTik-enheder er til professionel brug. Hvis du ikke har kvalifikationer, bedes du kontakte en konsulent https://mikrotik.com/consultants*
 
-![](./img/qr/da.badge.png)
+![QR code for the latest online version of the manual](./img/qr/da.badge.png)
 
 **Sikkerhedsoplysninger:**
 
@@ -140,7 +140,7 @@ Es liegt in der Verantwortung des Endbenutzers, die örtlichen Vorschriften zu b
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter https://mt.lv/help-de*
 *MikroTik-Geräte sind für den professionellen Einsatz bestimmt. Wenn Sie keine Qualifikationen haben, suchen Sie bitte einen Berater https://mikrotik.com/consultants*
 
-![](./img/qr/de.badge.png)
+![QR code for the latest online version of the manual](./img/qr/de.badge.png)
 
 **Sicherheitsinformation:**
 
@@ -170,7 +170,7 @@ Hersteller: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση https://mt.lv/help-el*
 *Οι συσκευές MikroTik προορίζονται για επαγγελματική χρήση. Εάν δεν έχετε τα προσόντα παρακαλώ ζητήστε έναν σύμβουλο https://mikrotik.com/consultants*
 
-![](./img/qr/el.badge.png)
+![QR code for the latest online version of the manual](./img/qr/el.badge.png)
 
 **Οδηγίες ασφαλείας:**
 
@@ -200,7 +200,7 @@ Es responsabilidad del usuario final seguir las regulaciones locales del país. 
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en https://mt.lv/help-es*
 *Los dispositivos MikroTik son para uso profesional. Si no tiene calificaciones, busque un consultor https://mikrotik.com/consultants*
 
-![](./img/qr/es.badge.png)
+![QR code for the latest online version of the manual](./img/qr/es.badge.png)
 
 **Información de seguridad:**
 
@@ -242,7 +242,7 @@ Lõppkasutajad vastutavad kohalike riigieeskirjade järgimise eest. Kõik MikroT
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt https://mt.lv/help-et*
 *MikroTik seadmed on mõeldud professionaalseks kasutamiseks. Kui teil pole kvalifikatsiooni, pöörduge konsultandi poole https://mikrotik.com/consultants*
 
-![](./img/qr/et.badge.png)
+![QR code for the latest online version of the manual](./img/qr/et.badge.png)
 
 **Ohutusteave:**
 
@@ -272,7 +272,7 @@ Loppukäyttäjien vastuulla on noudattaa paikallisia maalakeja. Kaikkien MikroTi
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa https://mt.lv/help-fi*
 *MikroTik-laitteet on tarkoitettu ammattikäyttöön. Jos sinulla ei ole pätevyyttä, ota yhteys konsulttiin https://mikrotik.com/consultants*
 
-![](./img/qr/fi.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fi.badge.png)
 
 **Turvallisuustieto:**
 
@@ -302,7 +302,7 @@ Il est de la responsabilité des utilisateurs finaux de suivre les réglementati
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur https://mt.lv/help-fr*
 *Les appareils MikroTik sont destinés à un usage professionnel. Si vous n'avez pas de qualifications, veuillez consulter un consultant https://mikrotik.com/consultants*
 
-![](./img/qr/fr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fr.badge.png)
 
 **Information sur la sécurité:**
 
@@ -332,7 +332,7 @@ Odgovornost krajnjih korisnika je da slijede lokalne propise. Svi MikroTik uređ
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na https://mt.lv/help-hr*
 *MikroTik uređaji su za profesionalnu upotrebu. Ako nemate kvalifikacije, potražite savjetnika https://mikrotik.com/consultants*
 
-![](./img/qr/hr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hr.badge.png)
 
 **Sigurnosne informacije:**
 
@@ -362,7 +362,7 @@ A végfelhasználók felelőssége a helyi országos előírások betartása. Az
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: https://mt.lv/help-hu*
 *A MikroTik eszközök professzionális használatra készültek. Ha nem rendelkezik képesítéssel, kérjen tanácsadót https://mikrotik.com/consultants*
 
-![](./img/qr/hu.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hu.badge.png)
 
 **Biztonsági információk:**
 
@@ -392,7 +392,7 @@ Ini adalah Perangkat Jaringan. Anda dapat menemukan nama model produk pada label
 *Panduan konfigurasi untuk software dalam bahasa Anda dengan informasi tambahan dapat ditemukan di https://mt.lv/help*
 *Perangkat MikroTik untuk penggunaan profesional. Jika Anda tidak memiliki kualifikasi silahkan mencari konsultan https://mikrotik.com/consultants*
 
-![](./img/qr/id.badge.png)
+![QR code for the latest online version of the manual](./img/qr/id.badge.png)
 
 **Informasi keselamatan:**
 
@@ -422,7 +422,7 @@ Questo dispositivo deve essere aggiornato a SwOS v2.16 o all'ultima versione per
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo https://mt.lv/help-it*
 *I dispositivi MikroTik sono per uso professionale. Se non si dispone di qualifiche, consultare un consulente https://mikrotik.com/consultants*
 
-![](./img/qr/it.badge.png)
+![QR code for the latest online version of the manual](./img/qr/it.badge.png)
 
 **Informazioni sulla sicurezza:**
 
@@ -452,7 +452,7 @@ Produttore: Mikrotikls SIA, Unijas iela 2, Riga, Lettonia, LV1039.
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á https://mt.lv/help-is*
 *MikroTik tæki eru til atvinnu notkunar. Ef þú ert ekki með hæfi vinsamlegast leitaðu til ráðgjafa https://mikrotik.com/consultants*
 
-![](./img/qr/is.badge.png)
+![QR code for the latest online version of the manual](./img/qr/is.badge.png)
 
 **Öryggisupplýsingar:**
 
@@ -482,7 +482,7 @@ Det er sluttbrukernes ansvar å følge lokale lands forskrifter. Alle MikroTik-e
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på https://mt.lv/help-no*
 *MikroTik-enheter er til profesjonell bruk. Hvis du ikke har kvalifikasjoner, kan du søke en konsulent https://mikrotik.com/consultants*
 
-![](./img/qr/no.badge.png)
+![QR code for the latest online version of the manual](./img/qr/no.badge.png)
 
 **Sikkerhetsinformasjon:**
 
@@ -512,7 +512,7 @@ Galutiniai vartotojai yra atsakingi už vietinių šalies įstatymų laikymąsi.
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje https://mt.lv/help-lt*
 *„MikroTik“ prietaisai yra skirti profesionaliam naudojimui. Jei neturite kvalifikacijos, kreipkitės į konsultantą https://mikrotik.com/consultants*
 
-![](./img/qr/lt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lt.badge.png)
 
 **Saugumo informacija:**
 
@@ -542,7 +542,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus. Visām Mikr
 *Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē https://mt.lv/help-lv*
 *MikroTik ierīces ir paredzētas profesionālai lietošanai. Ja jums nav kvalifikācijas, lūdzu, meklējiet konsultanta palīdzību https://mikrotik.com/consultants*
 
-![](./img/qr/lv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lv.badge.png)
 
 **Drošības informācija:**
 
@@ -572,7 +572,7 @@ Dan id-Dokument ikopri l-mudell: CSS326-24G-2S+RM.
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq https://mt.lv/help-mt*
 *L-apparat MikroTik huwa għal użu professjonali. Jekk m'għandekx kwalifiki jekk jogħġbok fittex konsulent https://mikrotik.com/consultants*
 
-![](./img/qr/mt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/mt.badge.png)
 
 **Informazzjoni dwar is-Sikurezza:**
 
@@ -602,7 +602,7 @@ Het is de verantwoordelijkheid van de eindgebruiker om de lokale landelijke voor
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op https://mt.lv/help-nl*
 *MikroTik-apparaten zijn voor professioneel gebruik. Als u geen kwalificaties hebt, zoek dan een consultant https://mikrotik.com/consultants*
 
-![](./img/qr/nl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/nl.badge.png)
 
 **Veiligheidsinformatie:**
 
@@ -632,7 +632,7 @@ Użytkownicy końcowi są zobowiązani do przestrzegania lokalnych przepisów kr
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie https://mt.lv/help-pl*
 *Urządzenia MikroTik są przeznaczone do użytku profesjonalnego. Jeśli nie masz kwalifikacji, poszukaj konsultanta https://mikrotik.com/consultants*
 
-![](./img/qr/pl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pl.badge.png)
 
 **Informacje dotyczące bezpieczeństwa:**
 
@@ -662,7 +662,7 @@ Este dispositivo deve ser atualizado para SwOS v2.16 ou a versão mais recente p
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em https://mt.lv/help-pt*
 *Os dispositivos MikroTik são para uso profissional. Se você não possui qualificações, procure um consultor https://mikrotik.com/consultants*
 
-![](./img/qr/pt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pt.badge.png)
 
 **Informação de Segurança:**
 
@@ -692,7 +692,7 @@ Este responsabilitatea utilizatorilor finali să urmeze reglementările locale a
 *Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la https://mt.lv/help-ro*
 *Dispozitivele MikroTik sunt destinate utilizării profesionale. Dacă nu aveți calificări, vă rugăm să căutați un consultant https://mikrotik.com/consultants*
 
-![](./img/qr/ro.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ro.badge.png)
 
 **Informații de siguranță:**
 
@@ -722,7 +722,7 @@ Je na koncových užívateľoch, aby dodržiavali miestne predpisy krajiny. Vše
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na https://mt.lv/help-sk*
 *Zariadenia MikroTik sú určené pre profesionálne použitie. Ak nemáte kvalifikáciu, obráťte sa na konzultanta https://mikrotik.com/consultants*
 
-![](./img/qr/sk.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sk.badge.png)
 
 **Bezpečnostné informácie:**
 
@@ -752,7 +752,7 @@ Končni uporabniki so odgovorni za sledenje lokalnim predpisom. Vse naprave Mikr
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu https://mt.lv/help-sl*
 *Naprave MikroTik so namenjene profesionalni uporabi. Če nimate kvalifikacij, poiščite svetovalca https://mikrotik.com/consultants*
 
-![](./img/qr/sl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sl.badge.png)
 
 **Varnostne informacije:**
 
@@ -782,7 +782,7 @@ Det är slutanvändarnas ansvar att följa lokala landsregler. Alla MikroTik-enh
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på https://mt.lv/help-sv*
 *MikroTik-enheter är för professionellt bruk. Om du inte har behörighet, sök en konsult https://mikrotik.com/consultants*
 
-![](./img/qr/sv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sv.badge.png)
 
 **Säkerhetsinformation:**
 
@@ -812,7 +812,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *可以在以下位置找到使用您的语言的软件配置手册以及更多信息 https://mt.lv/help-zh*
 *MikroTik设备是专业用途。 如果您没有资格，请寻求顾问https://mikrotik.com/consultants*
 
-![](./img/qr/prc.badge.png)
+![QR code for the latest online version of the manual](./img/qr/prc.badge.png)
 
 **安全信息：**
 
@@ -842,7 +842,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу https://mt.lv/help-ru*
 *Устройства MikroTik предназначены для профессионального использования. Если у вас нет квалификации, пожалуйста, обратитесь к консультанту https://mikrotik.com/consultants*
 
-![](./img/qr/ru.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ru.badge.png)
 
 **Информация по технике безопасности:**
 
@@ -901,7 +901,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу.
 
-![](./img/eac-mark.badge.png)
+![EAC conformity mark](./img/eac-mark.badge.png)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
@@ -921,7 +921,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *Посібник з налаштування програмного забезпечення на вашій мові з додатковою інформацією можна знайти за посиланням https://mt.lv/help*
 *Пристрої MikroTik призначені для професійного використання. Якщо у вас немає кваліфікації, зверніться до консультанта https://mikrotik.com/consultants*
 
-![](./img/qr/ua.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ua.badge.png)
 
 **Інформація про безпеку:**
 
@@ -934,14 +934,14 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 - У разі несправності пристрою відключіть його від електроживлення. Найшвидший спосіб це зробити — від’єднати адаптер електроживлення від розетки.
 - Щоб уникнути забруднення навколишнього середовища, відокремте пристрій від побутових відходів та утилізуйте його безпечним способом, наприклад, у відведених місцях. Ознайомтесь із процедурами належного транспортування обладнання до визначених пунктів збору у вашому районі.
 
-![](./img/ua-conformity-mark.badge.jpg)
+![Ukrainian national conformity mark](./img/ua-conformity-mark.badge.jpg)
 Виробник: Mikrotikls SIA, Unijas iela 2, Рига, Латвія, LV1039.
 
 ## Federal Communication Commission Interference Statement
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
-![](./img/fcc-logo-ez.badge.jpg)
+![FCC logo](./img/fcc-logo-ez.badge.jpg)
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one or more of the following measures:
 
 - Reorient or relocate the receiving antenna.
@@ -968,7 +968,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-## ![](./img/ukca-mark.badge.png)
+## ![UKCA mark](./img/ukca-mark.badge.png)
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:
 

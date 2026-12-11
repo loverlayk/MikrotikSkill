@@ -1,8 +1,8 @@
 # CSS318-16G-2S+IN
 
-> With 16 Gigabit Ethernet ports and 2 SFP+ 10G uplink ports, you get all the connectivity you need without unnecessary bulk. Stack two units side by side in a single 1U rack space for even greater flexibility and...
+> User manual for the MikroTik CSS318-16G-2S+IN: first-time setup, powering, ports, mounting, configuration, buttons, accessories and safety warnings. With 16 Gigabit Ethernet ports and 2 SFP+ 10G uplink ports, you get...
 
-![](./img/api_css318-16g-2s_in.jpg)
+![CSS318-16G-2S+IN](./img/api_css318-16g-2s_in.jpg)
 
 With 16 Gigabit Ethernet ports and 2 SFP+ 10G uplink ports, you get all the connectivity you need without unnecessary bulk. Stack two units side by side in a single 1U rack space for even greater flexibility and scalability. See the [CSS318-16G-2S+IN product page](https://mikrotik.com/product/css318_16g_2s_in) for full specifications and brochures.
 
@@ -50,7 +50,7 @@ The device is designed to use indoors and it can be mounted in a rackmount enclo
 
 - Attach rack ears to both sides of the device and tighten four screws to secure them in place, as shown in the picture.
 
-![](../img/worddavea344d21c67b194482b683cafba1a738.webp)
+![Rackmount ear attached to the front of the device with two screws](../img/worddavea344d21c67b194482b683cafba1a738.webp)
 
 - Place the device in a rackmount enclosure and align with the holes so that the device fits conveniently.
 - Tighten screws to secure it in place.
@@ -65,7 +65,7 @@ Hold this button during boot time until the LED light starts to flash. Release t
 
 The package includes the following accessories that come with the device:
 
-![](./img/image-2025-8-11_14-43-32.webp)
+![CSS318-16G-2S+IN accessories: IEC cord, screw set of four and CSS rack ears](./img/image-2025-8-11_14-43-32.webp)
 
 ## Operating system support
 

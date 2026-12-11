@@ -1,8 +1,8 @@
 # Chateau LTE18 ax
 
-> The best home AP just got even better. Generation 6 version of the Chateau LTE18. Much faster wireless, improved CPU, and now – with 2.5 Gigabit Ethernet! See the Chateau LTE18 ax product page for full specifications...
+> User manual for the MikroTik Chateau LTE18 ax (S53UG+5HaxD2HaxD-TC&EG18-EA): first-time setup, powering, ports, mounting, LEDs, configuration, buttons, accessories, antennas and safety warnings. The best home AP just...
 
-![](./img/api_s53ug_5haxd2haxd-tc_eg18-ea.jpg)
+![Chateau LTE18 ax](./img/api_s53ug_5haxd2haxd-tc_eg18-ea.jpg)
 
 ## [Chateau LTE18 ax](https://mikrotik.com/product/chateaulte18_ax) (S53UG+5HaxD2HaxD-TC&EG18-EA)
 
@@ -27,12 +27,12 @@ The best home AP just got even better. Generation 6 version of the Chateau LTE18
 
 follow these quick steps to set up your device:
 
-![](../img/worddav7baaa636a1fa9d377c8759957ef10026.webp)
+![Chateau 5G ax rear ports connected to a power adapter and a computer](../img/worddav7baaa636a1fa9d377c8759957ef10026.webp)
 
 - Connect external antennas to the SMA connector (The antennas are provided in the package, see "Antenna usage");
 - Insert a micro SIM card into the slot located under the device, the SIM card is not provided with the package;
 
-![](../img/worddav3516d54390ed95be0ac48ad263d97ab1.webp)
+![Chateau 5G ax inserting a micro SIM card into the slot, arrow showing direction](../img/worddav3516d54390ed95be0ac48ad263d97ab1.webp)
 
 - Connect the device to the power source;
 - Connect to the device through either one of the Ethernet ports or the wireless network "MikroTik-..." (ensure to check the wireless passwords on the sticker);
@@ -51,7 +51,7 @@ follow these quick steps to set up your device:
 
 Use your smartphone to access your router through WiFi.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Insert the SIM card and power it on the device.
 - Scan the QR code with your smartphone and choose your preferred OS.
@@ -64,7 +64,7 @@ Use your smartphone to access your router through WiFi.
 
 ## Extension slots and ports
 
-![](../img/worddavd0961c18bb0f22cd866ada98df04a668.webp)
+![Chateau 5G ax rear view with numbered ports and parts, 1 to 8](../img/worddavd0961c18bb0f22cd866ada98df04a668.webp)
 
 - Reset button.
 - Powering DC jack 2.0 mm.
@@ -138,13 +138,13 @@ The Default configuration for the Mode button is dark mode - to turn off all LED
 
 The sync button is located on the top of the unit. The WPS Sync button, if configured on the wireless interface, can be used to connect new clients.
 
-![](../img/worddav5849550989789eb95a4b8e4d12bd44b3.badge.webp)
+![WPS button symbol](../img/worddav5849550989789eb95a4b8e4d12bd44b3.badge.webp)
 
 - Press and hold the WPS button for 1 – 5 seconds to enable WPS for wireless interfaces.
 
 ## Front LED status
 
-![](../img/image2022-6-13_14-45.webp)
+![Front LED symbols: wireless, Ethernet, system and signal strength indicators numbered 1 to 4](../img/image2022-6-13_14-45.webp)
 
 - Wireless network activity.
 - Ethernet port activity.
@@ -161,7 +161,7 @@ When LTE is not connected to the network, the system LED will blink red to indic
 
 ## SIM slot usage
 
-![](../img/worddav1617cee4086cb64136be15fb67b20679.webp)
+![Three SIM cards: small card in an adapter, micro SIM with a check mark, large card with a cross](../img/worddav1617cee4086cb64136be15fb67b20679.webp)
 
 SIM card slot is designed to use with Micro SIM cards.
 Nano SIM cards have different thicknesses, usage with an adapter is not recommended.

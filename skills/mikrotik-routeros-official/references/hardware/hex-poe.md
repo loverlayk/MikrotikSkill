@@ -1,8 +1,8 @@
 # hEX PoE
 
-> hEX PoE is a powerful five-port Gigabit Ethernet router with an SFP port capable of powering other devices. See the hEX PoE product page for full specifications and brochures.
+> User manual for the MikroTik hEX PoE (RB960PGS): first-time setup, powering, ports, mounting, configuration, reset button, accessories, specifications, safety warnings and regulatory compliance. hEX PoE is a powerful...
 
-![](./img/api_rb960pgs.jpg)
+![hEX PoE](./img/api_rb960pgs.jpg)
 
 ## [hEX PoE](https://mikrotik.com/product/RB960PGS) (RB960PGS)
 
@@ -37,7 +37,7 @@ hEX PoE is a powerful five-port Gigabit Ethernet router with an SFP port capable
 
 This device is designed for use indoors by placing it on the flat surface or mounting on the wall, mounting points are shown in the picture below, screws are not included in the package. Screws with size 4x25 mm fit nicely, depending on your wall structure you can use dowels 6x30 mm and 6 mm drill bit if needed.
 
-![](./img/worddav3f3934cffd44a99cc534059801b8ef69.webp)
+![Underside of the hEX PoE with wall mounting slots and the serial label](./img/worddav3f3934cffd44a99cc534059801b8ef69.webp)
 
 When mounting on the wall, ensure that the cable feed is pointing downwards. Use Cat6 cable. The IP rating of this device is IPX0.
 
@@ -89,7 +89,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 The package includes the following accessories that come with the device:
 
-![](./img/image2020-2-26_11-42-36.webp)
+![Accessories: 24V 2.5A power adapter and IEC cord](./img/image2020-2-26_11-42-36.webp)
 
 ## Specifications
 
@@ -105,7 +105,7 @@ To avoid pollution of the environment, please separate the device from household
 
 ## Federal Communication Commission Interference Statement
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
@@ -135,7 +135,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA Marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -147,7 +147,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

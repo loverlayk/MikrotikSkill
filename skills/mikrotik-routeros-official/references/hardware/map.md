@@ -1,8 +1,8 @@
 # mAP
 
-> The mAP 2nD is a small wireless AP device with 2 Ethernet ports, Ether1 supports powering by PoE, Ether2 supports PoE output for powering another device. Depending on software configuration, it can function as a...
+> User manual for the MikroTik mAP (RBmAP2nD): first-time setup, powering, ports, mounting, buttons, specifications, safety warnings and regulatory compliance. The mAP 2nD is a small wireless AP device with 2 Ethernet...
 
-![](./img/api_rbmap2nd.jpg)
+![mAP](./img/api_rbmap2nd.jpg)
 
 ## [mAP](https://mikrotik.com/product/RBmAP2nD) (RBmAP2nD)
 
@@ -61,7 +61,7 @@ Under maximum load, the power consumption of this device is 4 W (when not using 
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan QR code and choose your preferred OS.
 - Install and open application.
@@ -157,7 +157,7 @@ The device must have a lock package (firmware version from the manufacturer) app
 ## Federal Communication Commission Interference Statement
 
 **FCC ID:** TV7RBMAP2ND
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 This equipment generates, uses and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
@@ -192,7 +192,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -210,7 +210,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

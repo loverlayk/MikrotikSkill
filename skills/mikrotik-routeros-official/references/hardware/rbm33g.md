@@ -1,8 +1,8 @@
 # RBM33G
 
-> Powerful OEM board with three Gigabit LAN and two miniPCIe slots. See the RBM33G product page for full specifications and brochures.
+> User manual for the MikroTik RBM33G: powering, ports, mounting, configuration, reset button, accessories, specifications, safety warnings and regulatory compliance. Powerful OEM board with three Gigabit LAN and two...
 
-![](./img/api_rbm33g.jpg)
+![RBM33G](./img/api_rbm33g.jpg)
 
 ## [RBM33G](https://mikrotik.com/product/rbm33g)
 
@@ -106,13 +106,13 @@ For more information about this product, specification and pictures please visit
 
 Located right next to the USB 3.0 port. When loaded, the jumper enables the USB 3.0 port. Remove the jumper to switch the USB 2.0 lines to the J10 (central) miniPCIe slot (USB 3.0 lines remain enabled to the USB port). This is required if you need to use two cellular modems in the device. Normally you can use the LTE modem in the J8 (left-hand side) slot and use an 802.11 wireless card in the J10 slot. In this case, you can leave the jumper on, as most wireless cards operate on a PCI express. Removing the jumper enables the use of a secondary cellular modem in the central J10 slot, but disables the USB 2.0 functionality of the USB port, while USB 3.0 can still be used on the USB port. Refer to the diagram below:
 
-![](./img/worddav7580c65454a975a1bd142059249d5dff.webp)
+![Block diagram of the RBM33G USB lines: CPU to miniPCIe0 and, through a jumper, to miniPCIe1 and the USB Type A connector](./img/worddav7580c65454a975a1bd142059249d5dff.webp)
 
 ## Boot configuration jumpers
 
 Default jumper configuration for MikroTik RouterOS boot:
 
-![](./img/image2020-6-9_10-47-47.webp)
+![RBM33G board with a red arrow at the default boot jumper position and a jumper layout diagram](./img/image2020-6-9_10-47-47.webp)
 
 ## MiniPCIe, SIM slot usage
 
@@ -130,7 +130,7 @@ Slide in the SIM cards from your mobile operator into the SIM slots. Each miniPC
 
 M33 pinout is shown below:
 
-![](./img/image2021-5-28_11-39-20.webp)
+![RBM33G board photo next to the GPIO pinout table](./img/image2021-5-28_11-39-20.webp)
 
 All output pins are open drain.
 
@@ -176,7 +176,7 @@ The device supports RouterOS v7 and above. The specific factory-installed versio
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan QR code and choose your preferred OS.
 - Install and open the application.
@@ -191,7 +191,7 @@ To avoid pollution of the environment, please separate the device from household
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
 
@@ -216,7 +216,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -228,7 +228,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

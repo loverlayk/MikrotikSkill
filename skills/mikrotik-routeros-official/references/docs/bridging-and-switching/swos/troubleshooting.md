@@ -80,7 +80,7 @@ If the manual upload fails, connect to the device using a serial console cable w
 
 At the boot menu prompt, select:
 
-```
+```text
 p - boot primary SwOS
 ```
 
@@ -102,7 +102,7 @@ The device will reset the RouterOS configuration to factory defaults and boot in
 
 Once booted into RouterOS, SwOS can be upgraded directly without using the web interface. The following command fetches and installs the latest available SwOS firmware for the device:
 
-```
+```ros
 /system swos upgrade
 ```
 
@@ -112,7 +112,7 @@ Internet access is required for this command to resolve and download the correct
 
 Starting with RouterOS **v7.17**, the `device-mode` policy restricts OS transitions between SwOS and RouterOS on dual-boot hardware. If the upgrade command fails or OS switching is blocked, explicitly permit the transition with:
 
-```
+```ros
 /system/device-mode/update routerboard=yes
 ```
 
@@ -122,7 +122,7 @@ This command must be executed in RouterOS before re-attempting the SwOS upgrade 
 
 After the SwOS firmware has been successfully updated from RouterOS, set the default boot target back to SwOS and reboot the device:
 
-```
+```ros
 /system routerboard settings set boot-os=swos
 /system reboot
 ```

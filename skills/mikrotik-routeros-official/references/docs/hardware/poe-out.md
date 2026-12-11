@@ -82,7 +82,7 @@ SwOS interface provides basic PoE out configuration and monitoring options, see 
 | **power-cycle-host-alive** (*yes \| no*) | Shows if the monitored host is reachable (shown when the [power-cycle-ping](#power-cycle-settings) feature is enabled). Read-only. |
 | **power-cycle-after** (*time*) | Shows the time, after which the port will be power-cycled (shown when the [power-cycle-ping](#power-cycle-settings) feature is enabled). Read-only. |
 
-#### PoE out statuses
+### PoE out statuses
 
 - **powered-on** - Power is applied to the port, and PoE out is operating normally.
 - **waiting-for-load** - The PSE attempts to detect whether power can be applied to the port. For powering, there should be resistance in the range from 3kΩ to 26.5kΩ.
@@ -116,7 +116,7 @@ When monitoring a **PoE in** port (`port-type: poe-in`), the monitor shows infor
 /interface/ethernet/poe/monitor ether1
 ```
 
-```
+```text
               name: ether1
          port-type: poe-in
 ```
@@ -156,7 +156,7 @@ To get a very specific OID value, use the `snmp-get` tool (displays current mA o
 
 PoE events are [logged](../diagnostics-monitoring-and-troubleshooting/log/index.md) by default. PoE out state changes use the `poe-out` topic, PoE in events (for example, LLDP power negotiation on boards that are powered with PoE) use the `poe-in` topic. Important events (for example, overload or short-circuit) are logged with the "warning" topic, informational state changes with the "info" topic, for example:
 
-```
+```text
 2026-10-08 11:42:45 poe-out,info ether16 detected poe-out status: on
 ```
 
@@ -166,7 +166,7 @@ The `poe-out` and `poe-in` topics follow the standard [logging](../diagnostics-m
 
 Detailed LLDP power negotiation messages use the "debug" topic, for example:
 
-```
+```text
 06:56:50 poe-out,debug ether4 LLDP TLV 25.0W request denied : hw-limit
 ```
 
@@ -398,7 +398,7 @@ The PD on ether1 is monitored with ICMP pings. If the host at 192.168.88.10 does
 /interface/ethernet/poe/monitor ether9
 ```
 
-```
+```text
                 name: ether9
              poe-out: auto-on
       poe-out-status: powered-on
@@ -416,7 +416,7 @@ Review the PoE out budget and the read-only power limits of the device with the 
 /interface/ethernet/poe settings print
 ```
 
-```
+```text
                jack-max-power: 96W
                2pin-max-power: 150W
    routerboard-max-self-power: 20W

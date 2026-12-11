@@ -4,19 +4,19 @@
 
 # PtP GUI example
 
-### Summary
+## Summary
 
 This example shows how to configure a transparent wireless bridge in the GUI from one W60G device to another.
 
 Example is done from an empty configuration state with the [[WinBox](https://mikrotik.com/download)] utility
 
-### Connect to the device
+## Connect to the device
 
 After configuration reset - only mac-telnet is possible. In the main WinBox screen press on Neighbours, choose your device's MAC address and press Connect:
 
-![](./img/ptp-gui-example-01.webp)
+![WinBox login window with the Neighbors tab and the device MAC address highlighted](./img/ptp-gui-example-01.webp)
 
-### Configure bridge
+## Configure bridge
 
 Add a new bridge and assign bridge members to it. This will allow passing traffic from Ethernet to W60G interface without routing:
 
@@ -24,7 +24,7 @@ Add a new bridge and assign bridge members to it. This will allow passing traffi
 2. Press on "+" to add a new bridge;
 3. Apply your changes.
 
-![](./img/ptp-gui-example-02.webp)
+![WinBox Bridge menu with the add button and the new bridge dialog with Apply highlighted](./img/ptp-gui-example-02.webp)
 
 Add interface members (ether1 and wlan60-1) to newly created bridge:
 
@@ -33,11 +33,11 @@ Add interface members (ether1 and wlan60-1) to newly created bridge:
 3. Select the correct interfaces;
 4. Apply the settings.
 
-![](./img/ptp-gui-example-03.webp)
+![WinBox Bridge Ports dialog adding the wlan60-1 interface to bridge1](./img/ptp-gui-example-03.webp)
 
-![](./img/ptp-gui-example-04.webp)
+![WinBox Bridge Ports dialog adding the ether1 interface to bridge1](./img/ptp-gui-example-04.webp)
 
-### Set up wireless connection
+## Set up wireless connection
 
 All previously explained steps are identical to **bridge** and **station** devices. Different modes need to be used when configuring wireless interfaces.
 
@@ -51,7 +51,7 @@ Configure **bridge** device as follows:
 6. Apply your changes;
 7. Press enable to start transmitting.
 
-![](./img/ptp-gui-example-05.webp)
+![WinBox wlan60-1 wireless dialog in bridge mode with SSID, password, region and Enable highlighted](./img/ptp-gui-example-05.webp)
 
 Configure **station** device as follows:
 
@@ -62,9 +62,9 @@ Configure **station** device as follows:
 5. Apply your changes;
 6. Press enable to start transmitting.
 
-![](./img/ptp-gui-example-06.webp)
+![WinBox wlan60-1 dialog with mode station bridge, SSID, password and region highlighted, plus Apply and Enable](./img/ptp-gui-example-06.webp)
 
-### Additional configuration
+## Additional configuration
 
 Interfaces, when enabled from greyed out, will become active.
 

@@ -1,8 +1,8 @@
 # RB5009UPr+S+IN
 
-> A new version of our popular heavy-duty RB5009 router with PoE-in and PoE-out on all ports. Perfect for small and medium ISPs. 2.5 Gigabit Ethernet & 10 Gigabit SFP+, numerous powering options. See the RB5009UPr+S+IN...
+> User manual for the MikroTik RB5009UPr+S+IN: first-time setup, powering, ports, mounting, LEDs, configuration, reset button, accessories, specifications and safety warnings. A new version of our popular heavy-duty...
 
-![](./img/api_rb5009upr_s_in.jpg)
+![RB5009UPr+S+IN](./img/api_rb5009upr_s_in.jpg)
 
 ## [RB5009UPr+S+IN](https://mikrotik.com/product/rb5009upr_s_in)
 
@@ -64,7 +64,7 @@ RouterOS includes many configuration options in addition to what is described in
 
 The device is designed to use indoors and it can be mounted on the wall, or it can be placed on the desktop.
 
-![](../img/image2021-7-28_16-1-26.webp)
+![RB5009 with a red arrow at the mounting hole on the side](../img/image2021-7-28_16-1-26.webp)
 
 - Find the designed mounting holes on both sides of the device, as shown in the picture;
 - Use provided screws to secure the device to the wall;
@@ -80,7 +80,7 @@ If desired placement is rackmount, additional brackets can be purchased separate
 
 ### RB5009 rackmount kit K-79
 
-![](../img/image2021-7-28_16-8-26.webp)
+![RB5009 and L009 rackmount kit K-79, two views](../img/image2021-7-28_16-8-26.webp)
 
 ## Extension slots and ports
 

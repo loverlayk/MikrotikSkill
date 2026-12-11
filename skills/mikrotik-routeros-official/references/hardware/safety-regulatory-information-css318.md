@@ -1,8 +1,8 @@
 # Safety and Regulatory information - CSS318-16G-2S+IN
 
-> This Document covers the model: CSS318-16G-2S+IN.
+> Safety and regulatory information for the MikroTik CSS318-16G-2S+IN.
 
-![](./img/mt_logo_arrow.png)
+![MikroTik logo](./img/mt_logo_arrow.png)
 
 ## EN - English - Safety and Regulatory information
 
@@ -20,7 +20,7 @@ This is a Network Device. You can find the product model name on the case label 
 *Configuration manual for software in your language with additional information can be found at https://mt.lv/help*
 *MikroTik devices are for professional use. If you do not have qualifications, please seek a consultant https://mikrotik.com/consultants*
 
-![](./img/qr/en.badge.png)
+![QR code for the latest online version of the manual](./img/qr/en.badge.png)
 
 **Safety Information:**
 
@@ -33,7 +33,7 @@ This is a Network Device. You can find the product model name on the case label 
 - In the case of device failure, please disconnect it from power. The fastest way to do so is by unplugging the power adapter from the power outlet.
 - To avoid contamination of the environment, separate the device from household waste and dispose of it in a safe manner, for example, in designated areas. Become familiar with procedures for properly transporting the equipment to designated collection points in your area.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Electric shock hazard. This equipment is to be serviced by trained personnel only
 
 Manufacturer: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
@@ -54,7 +54,7 @@ Manufacturer: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на https://mt.lv/help-bg*
 *Устройствата MikroTik са за професионална употреба. Ако нямате квалификация, моля, потърсете консултант https://mikrotik.com/consultants*
 
-![](./img/qr/bg.badge.png)
+![QR code for the latest online version of the manual](./img/qr/bg.badge.png)
 
 **Информация за безопасност:**
 
@@ -67,7 +67,7 @@ Manufacturer: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
 - В случай на повреда на устройството, моля, изключете го от захранването. Най-бързият начин да направите това е чрез изключване на захранващия адаптер от контакта.
 - За да избегнете замърсяване на околната среда, отделете устройството от битовите отпадъци и го изхвърлете по безопасен начин, например на определени места. Запознайте се с процедурите за правилно транспортиране на оборудването до определените пунктове за събиране във вашия район.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Опасност от токов удар Това оборудване трябва да се обслужва само от обучен персонал
 
 Производител: Mikrotikls SIA, Unijas iela 2, Рига, Латвия, LV1039.
@@ -88,7 +88,7 @@ Je odpovědností koncových uživatelů dodržovat místní předpisy. Všechna
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese https://mt.lv/help-cs*
 *Zařízení MikroTik jsou určena pro profesionální použití. Pokud nemáte kvalifikaci, vyhledejte konzultanta https://mikrotik.com/consultants*
 
-![](./img/qr/cs.badge.png)
+![QR code for the latest online version of the manual](./img/qr/cs.badge.png)
 
 **Bezpečná informace:**
 
@@ -101,7 +101,7 @@ Je odpovědností koncových uživatelů dodržovat místní předpisy. Všechna
 - V případě poruchy zařízení jej prosím odpojte od napájení. Nejrychlejším způsobem je odpojení napájecího adaptéru ze zásuvky.
 - Abyste zabránili znečištění životního prostředí, oddělte zařízení od domácího odpadu a zlikvidujte jej bezpečným způsobem, například na určených místech. Seznamte se s postupy správné přepravy zařízení na určená sběrná místa ve vaší oblasti.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Nebezpečí úrazu elektrickým proudem. Servis tohoto zařízení smí provádět pouze vyškolený personál
 
 Výrobce: Mikrotikls SIA, Unijas iela 2, Riga, Lotyšsko, LV1039.
@@ -122,7 +122,7 @@ Det er slutbrugerens ansvar at følge lokale landes regler. Alle MikroTik-enhede
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på https://mt.lv/help-da*
 *MikroTik-enheder er til professionel brug. Hvis du ikke har kvalifikationer, bedes du kontakte en konsulent https://mikrotik.com/consultants*
 
-![](./img/qr/da.badge.png)
+![QR code for the latest online version of the manual](./img/qr/da.badge.png)
 
 **Sikkerhedsoplysninger:**
 
@@ -135,7 +135,7 @@ Det er slutbrugerens ansvar at følge lokale landes regler. Alle MikroTik-enhede
 - I tilfælde af fejl på enheden skal du frakoble det fra strømmen. Den hurtigste måde at gøre det er ved at tage stikket ud af stikkontakten.
 - For at undgå forurening af miljøet skal apparatet adskilles fra husholdningsaffald og bortskaffes på en sikker måde, f.eks. I bestemte områder. Bliv fortrolig med procedurer til korrekt transport af udstyr til udpegede indsamlingssteder i dit område.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Risiko for elektrisk stød. Dette udstyr må kun serviceres af uddannet personale
 
 Producent: Mikrotikls SIA, Unijas iela 2, Riga, Letland, LV1039.
@@ -156,7 +156,7 @@ Es liegt in der Verantwortung des Endbenutzers, die örtlichen Vorschriften zu b
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter https://mt.lv/help-de*
 *MikroTik-Geräte sind für den professionellen Einsatz bestimmt. Wenn Sie keine Qualifikationen haben, suchen Sie bitte einen Berater https://mikrotik.com/consultants*
 
-![](./img/qr/de.badge.png)
+![QR code for the latest online version of the manual](./img/qr/de.badge.png)
 
 **Sicherheitsinformation:**
 
@@ -169,7 +169,7 @@ Es liegt in der Verantwortung des Endbenutzers, die örtlichen Vorschriften zu b
 - Trennen Sie das Gerät bei einem Stromausfall vom Stromnetz. Der schnellste Weg, dies zu tun, besteht darin, das Netzteil aus der Steckdose zu ziehen.
 - Um eine Kontamination der Umwelt zu vermeiden, trennen Sie das Gerät vom Hausmüll und entsorgen Sie es auf sichere Weise, z. B. in dafür vorgesehenen Bereichen. Machen Sie sich mit den Verfahren für den ordnungsgemäßen Transport der Geräte zu bestimmten Sammelstellen in Ihrer Nähe vertraut.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Stromschlaggefahr. Dieses Gerät darf nur von geschultem Personal gewartet werden
 
 Hersteller: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
@@ -190,7 +190,7 @@ Hersteller: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση https://mt.lv/help-el*
 *Οι συσκευές MikroTik προορίζονται για επαγγελματική χρήση. Εάν δεν έχετε τα προσόντα παρακαλώ ζητήστε έναν σύμβουλο https://mikrotik.com/consultants*
 
-![](./img/qr/el.badge.png)
+![QR code for the latest online version of the manual](./img/qr/el.badge.png)
 
 **Οδηγίες ασφαλείας:**
 
@@ -203,7 +203,7 @@ Hersteller: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 - Σε περίπτωση βλάβης της συσκευής, αποσυνδέστε την από την τροφοδοσία. Ο ταχύτερος τρόπος είναι να αποσυνδέσετε το τροφοδοτικό από την πρίζα.
 - Για να αποφύγετε τη μόλυνση του περιβάλλοντος, διαχωρίστε τη συσκευή από οικιακά απορρίμματα και απορρίψτε την με ασφαλή τρόπο, για παράδειγμα, σε καθορισμένες περιοχές. Εξοικειωθείτε με τις διαδικασίες για τη σωστή μεταφορά του εξοπλισμού σε καθορισμένα σημεία συλλογής στην περιοχή σας.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Κίνδυνος ηλεκτροπληξίας. Αυτός ο εξοπλισμός πρέπει να συντηρείται μόνο από εκπαιδευμένο προσωπικό
 
 Κατασκευαστής: Mikrotikls SIA, Unijas iela 2, Ρίγα, Λετονία, LV1039.
@@ -224,7 +224,7 @@ Es responsabilidad del usuario final seguir las regulaciones locales del país. 
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en https://mt.lv/help-es*
 *Los dispositivos MikroTik son para uso profesional. Si no tiene calificaciones, busque un consultor https://mikrotik.com/consultants*
 
-![](./img/qr/es.badge.png)
+![QR code for the latest online version of the manual](./img/qr/es.badge.png)
 
 **Información de seguridad:**
 
@@ -237,7 +237,7 @@ Es responsabilidad del usuario final seguir las regulaciones locales del país. 
 - En caso de falla del dispositivo, desconéctelo de la alimentación. La forma más rápida de hacerlo es desconectando el adaptador de alimentación de la toma de corriente.
 - Para evitar la contaminación del medio ambiente, separe el dispositivo de la basura doméstica y deséchelo de manera segura, por ejemplo, en las áreas designadas. Familiarícese con los procedimientos para transportar correctamente el equipo a los puntos de recolección designados en su área.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Peligro de descarga eléctrica. Este equipo debe ser reparado solo por personal capacitado
 
 Fabricante: Mikrotikls SIA, Unijas iela 2, Riga, Letonia, LV1039.
@@ -270,7 +270,7 @@ Lõppkasutajad vastutavad kohalike riigieeskirjade järgimise eest. Kõik MikroT
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt https://mt.lv/help-et*
 *MikroTik seadmed on mõeldud professionaalseks kasutamiseks. Kui teil pole kvalifikatsiooni, pöörduge konsultandi poole https://mikrotik.com/consultants*
 
-![](./img/qr/et.badge.png)
+![QR code for the latest online version of the manual](./img/qr/et.badge.png)
 
 **Ohutusteave:**
 
@@ -283,7 +283,7 @@ Lõppkasutajad vastutavad kohalike riigieeskirjade järgimise eest. Kõik MikroT
 - Seadme rikke korral eraldage see vooluvõrgust. Kiireim viis selleks on toiteadapteri pistikupesast lahti ühendamine.
 - Keskkonna saastumise vältimiseks eraldage seade olmejäätmetest ja utiliseerige see ohutult, näiteks selleks ettenähtud kohtades. Tutvuge seadmete nõuetekohase transportimise protseduuridega teie piirkonnas asuvatesse kogumispunktidesse.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Elektrilöögi oht. Seda seadet tohivad hooldada ainult koolitatud töötajad
 
 Tootja: Mikrotikls SIA, Unijas iela 2, Riia, Läti, LV1039.
@@ -304,7 +304,7 @@ Loppukäyttäjien vastuulla on noudattaa paikallisia maalakeja. Kaikkien MikroTi
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa https://mt.lv/help-fi*
 *MikroTik-laitteet on tarkoitettu ammattikäyttöön. Jos sinulla ei ole pätevyyttä, ota yhteys konsulttiin https://mikrotik.com/consultants*
 
-![](./img/qr/fi.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fi.badge.png)
 
 **Turvallisuustieto:**
 
@@ -317,7 +317,7 @@ Loppukäyttäjien vastuulla on noudattaa paikallisia maalakeja. Kaikkien MikroTi
 - Irrota laite sähkövirrasta, jos laite vioittuu. Nopein tapa tehdä tämä on irrottaa virtalähde pistorasiasta.
 - Ympäristön saastumisen välttämiseksi erota laite kotitalousjätteestä ja hävitä se turvallisella tavalla esimerkiksi määrätyillä alueilla. Tutustu toimenpiteisiin, joilla laite kuljetetaan asianmukaisesti alueellesi määritettyihin keräyspisteisiin.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Sähköiskun vaara. Laitteita saa huoltaa vain koulutettu henkilöstö
 
 Valmistaja: Mikrotikls SIA, Unijas iela 2, Riika, Latvia, LV1039.
@@ -338,7 +338,7 @@ Il est de la responsabilité des utilisateurs finaux de suivre les réglementati
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur https://mt.lv/help-fr*
 *Les appareils MikroTik sont destinés à un usage professionnel. Si vous n'avez pas de qualifications, veuillez consulter un consultant https://mikrotik.com/consultants*
 
-![](./img/qr/fr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fr.badge.png)
 
 **Information sur la sécurité:**
 
@@ -351,7 +351,7 @@ Il est de la responsabilité des utilisateurs finaux de suivre les réglementati
 - En cas de panne de l'appareil, veuillez le déconnecter de l'alimentation. La façon la plus rapide de le faire est de débrancher l'adaptateur secteur de la prise de courant.
 - Pour éviter la contamination de l'environnement, séparez l'appareil des déchets ménagers et éliminez-le de manière sûre, par exemple dans des zones désignées. Familiarisez-vous avec les procédures pour transporter correctement l'équipement vers les points de collecte désignés dans votre région.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Risque de choc électrique. Cet équipement doit être entretenu uniquement par du personnel qualifié
 
 Fabricant: Mikrotikls SIA, Unijas iela 2, Riga, Lettonie, LV1039.
@@ -372,7 +372,7 @@ Odgovornost krajnjih korisnika je da slijede lokalne propise. Svi MikroTik uređ
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na https://mt.lv/help-hr*
 *MikroTik uređaji su za profesionalnu upotrebu. Ako nemate kvalifikacije, potražite savjetnika https://mikrotik.com/consultants*
 
-![](./img/qr/hr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hr.badge.png)
 
 **Sigurnosne informacije:**
 
@@ -385,7 +385,7 @@ Odgovornost krajnjih korisnika je da slijede lokalne propise. Svi MikroTik uređ
 - U slučaju kvara uređaja, isključite ga iz napajanja. Najbrži način za to je isključivanjem mrežnog adaptera iz utičnice.
 - Da biste izbjegli onečišćenje okoliša, odvojite uređaj od kućnog otpada i odložite ga na siguran način, na primjer, na za to predviđena mjesta. Upoznajte se s postupcima pravilnog transporta opreme do određenih sabirnih mjesta u vašem području.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Opasnost od strujnog udara. Ovu opremu smije servisirati samo obučeno osoblje
 
 Proizvođač: Mikrotikls SIA, Unijas iela 2, Riga, Latvija, LV1039.
@@ -406,7 +406,7 @@ A végfelhasználók felelőssége a helyi országos előírások betartása. Az
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: https://mt.lv/help-hu*
 *A MikroTik eszközök professzionális használatra készültek. Ha nem rendelkezik képesítéssel, kérjen tanácsadót https://mikrotik.com/consultants*
 
-![](./img/qr/hu.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hu.badge.png)
 
 **Biztonsági információk:**
 
@@ -419,7 +419,7 @@ A végfelhasználók felelőssége a helyi országos előírások betartása. Az
 - Eszköz meghibásodása esetén kérjük, húzza ki a tápkábelt. A leggyorsabb módszer erre az, ha a hálózati adaptert kihúzza a konnektorból.
 - A környezet szennyeződésének elkerülése érdekében különítse el a készüléket a háztartási hulladéktól, és biztonságos módon dobja el, például a kijelölt területekre. Ismerje meg a berendezés megfelelő szállítási eljárásait a környéken található gyűjtőhelyekre.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Áramütés veszélye. Ezt a berendezést csak képzett személyzet javíthatja
 
 Gyártó: Mikrotikls SIA, Unijas iela 2, Riga, Lettország, LV1039.
@@ -440,7 +440,7 @@ Ini adalah Perangkat Jaringan. Anda dapat menemukan nama model produk pada label
 *Panduan konfigurasi untuk software dalam bahasa Anda dengan informasi tambahan dapat ditemukan di https://mt.lv/help*
 *Perangkat MikroTik untuk penggunaan profesional. Jika Anda tidak memiliki kualifikasi silahkan mencari konsultan https://mikrotik.com/consultants*
 
-![](./img/qr/id.badge.png)
+![QR code for the latest online version of the manual](./img/qr/id.badge.png)
 
 **Informasi keselamatan:**
 
@@ -453,7 +453,7 @@ Ini adalah Perangkat Jaringan. Anda dapat menemukan nama model produk pada label
 - Jika terjadi kegagalan perangkat, harap putuskan sambungan dari daya. Cara tercepat untuk melakukannya adalah dengan mencabut adaptor daya dari stopkontak.
 - Untuk menghindari kontaminasi lingkungan, pisahkan perangkat dari limbah rumah tangga dan buang dengan cara yang aman, misalnya di area yang ditentukan. Pahami prosedur untuk mengangkut peralatan dengan benar ke titik pengumpulan yang ditentukan di area Anda.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 Bahaya sengatan listrik. Peralatan ini hanya boleh diservis oleh personel terlatih
 
 Pabrikan: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
@@ -474,7 +474,7 @@ Questo dispositivo deve essere aggiornato a SwOS v2.16 o all'ultima versione per
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo https://mt.lv/help-it*
 *I dispositivi MikroTik sono per uso professionale. Se non si dispone di qualifiche, consultare un consulente https://mikrotik.com/consultants*
 
-![](./img/qr/it.badge.png)
+![QR code for the latest online version of the manual](./img/qr/it.badge.png)
 
 **Informazioni sulla sicurezza:**
 
@@ -487,7 +487,7 @@ Questo dispositivo deve essere aggiornato a SwOS v2.16 o all'ultima versione per
 - In caso di guasto del dispositivo, scollegarlo dall'alimentazione. Il modo più rapido per farlo è scollegare l'alimentatore dalla presa di corrente.
 - Per evitare la contaminazione dell'ambiente, separare il dispositivo dai rifiuti domestici e smaltirlo in modo sicuro, ad esempio, in aree designate. Acquisire familiarità con le procedure per trasportare correttamente l'attrezzatura ai punti di raccolta designati nella propria zona.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Rischio di scosse elettriche. Questa apparecchiatura deve essere riparata solo da personale qualificato
 
 Produttore: Mikrotikls SIA, Unijas iela 2, Riga, Lettonia, LV1039.
@@ -508,7 +508,7 @@ Produttore: Mikrotikls SIA, Unijas iela 2, Riga, Lettonia, LV1039.
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á https://mt.lv/help-is*
 *MikroTik tæki eru til atvinnu notkunar. Ef þú ert ekki með hæfi vinsamlegast leitaðu til ráðgjafa https://mikrotik.com/consultants*
 
-![](./img/qr/is.badge.png)
+![QR code for the latest online version of the manual](./img/qr/is.badge.png)
 
 **Öryggisupplýsingar:**
 
@@ -521,7 +521,7 @@ Produttore: Mikrotikls SIA, Unijas iela 2, Riga, Lettonia, LV1039.
 - Ef bilun í tæki, vinsamlegast aftengdu það frá rafmagni. Skjótasta leiðin til þess er með því að taka rafmagnstengið úr sambandi.
 - Til að koma í veg fyrir mengun umhverfisins skaltu aðskilja tækið frá heimilissorpi og farga því á öruggan hátt, til dæmis á afmörkuðum svæðum. Kynntu þér verklagsreglur til að flytja búnaðinn rétt til tilnefndra söfnunarstaða á þínu svæði.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Hætta á raflosti. Þessum búnaði er einungis heimilt að nota af þjálfuðum starfsmönnum
 
 Framleiðandi: Mikrotikls SIA, Unijas iela 2, Riga, Lettlandi, LV1039.
@@ -542,7 +542,7 @@ Det er sluttbrukernes ansvar å følge lokale lands forskrifter. Alle MikroTik-e
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på https://mt.lv/help-no*
 *MikroTik-enheter er til profesjonell bruk. Hvis du ikke har kvalifikasjoner, kan du søke en konsulent https://mikrotik.com/consultants*
 
-![](./img/qr/no.badge.png)
+![QR code for the latest online version of the manual](./img/qr/no.badge.png)
 
 **Sikkerhetsinformasjon:**
 
@@ -555,7 +555,7 @@ Det er sluttbrukernes ansvar å følge lokale lands forskrifter. Alle MikroTik-e
 - Ved feil på enheten må du koble den fra strømmen. Den raskeste måten å gjøre det på er ved å trekke ut strømadapteren fra stikkontakten.
 - For å unngå forurensning av miljøet, må du skille enheten fra husholdningsavfall og kaste den på en sikker måte, for eksempel i bestemte områder. Bli kjent med prosedyrer for riktig transport av utstyret til utpekte innsamlingssteder i ditt område.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Fare for elektrisk støt. Dette utstyret skal kun repareres av trent personell
 
 Produsent: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
@@ -576,7 +576,7 @@ Galutiniai vartotojai yra atsakingi už vietinių šalies įstatymų laikymąsi.
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje https://mt.lv/help-lt*
 *„MikroTik“ prietaisai yra skirti profesionaliam naudojimui. Jei neturite kvalifikacijos, kreipkitės į konsultantą https://mikrotik.com/consultants*
 
-![](./img/qr/lt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lt.badge.png)
 
 **Saugumo informacija:**
 
@@ -589,7 +589,7 @@ Galutiniai vartotojai yra atsakingi už vietinių šalies įstatymų laikymąsi.
 - Sugedus įrenginiui, atjunkite jį nuo maitinimo. Greičiausias būdas tai padaryti yra atjungus maitinimo adapterį nuo maitinimo lizdo.
 - Kad išvengtumėte aplinkos užteršimo, atskirkite prietaisą nuo buitinių atliekų ir saugiai išmeskite, pavyzdžiui, tam skirtose vietose. Susipažinkite su procedūromis, kaip tinkamai transportuoti įrangą į paskirtus surinkimo punktus jūsų vietovėje.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Elektros šoko pavojus. Šią įrangą turi prižiūrėti tik apmokytas personalas
 
 Gamintojas: Mikrotikls SIA, Unijas iela 2, Ryga, Latvija, LV1039.
@@ -610,7 +610,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus. Visām Mikr
 *Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē https://mt.lv/help-lv*
 *MikroTik ierīces ir paredzētas profesionālai lietošanai. Ja jums nav kvalifikācijas, lūdzu, meklējiet konsultanta palīdzību https://mikrotik.com/consultants*
 
-![](./img/qr/lv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lv.badge.png)
 
 **Drošības informācija:**
 
@@ -623,7 +623,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus. Visām Mikr
 - Ierīces kļūmes gadījumā, lūdzu, atvienojiet to no strāvas. Ātrākais veids, kā to izdarīt, ir, atvienojot strāvas adapteri no kontaktligzdas.
 - Lai izvairītos no vides piesārņošanas, atdaliet ierīci no sadzīves atkritumiem un atbrīvojieties no tās drošā un paredzētā veidā, piemēram, noteiktās vietās. Iepazīstieties ar kārtību, kā pareizi transportēt aprīkojumu uz noteiktajiem savākšanas punktiem jūsu apkārtnē.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Elektriskās strāvas trieciena risks. Šo aprīkojumu drīkst apkalpot tikai apmācīts personāls.
 
 Ražotājs: Mikrotikls SIA, Ūnijas iela 2, Rīga, Latvija, LV1039.
@@ -644,7 +644,7 @@ Dan id-Dokument ikopri l-mudell: CSS318-16G-2S+IN.
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq https://mt.lv/help-mt*
 *L-apparat MikroTik huwa għal użu professjonali. Jekk m'għandekx kwalifiki jekk jogħġbok fittex konsulent https://mikrotik.com/consultants*
 
-![](./img/qr/mt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/mt.badge.png)
 
 **Informazzjoni dwar is-Sikurezza:**
 
@@ -657,7 +657,7 @@ Dan id-Dokument ikopri l-mudell: CSS318-16G-2S+IN.
 - Fil-każ ta 'ħsara fl-apparat, jekk jogħġbok aqla' mill-enerġija. L-iktar mod mgħaġġel biex tagħmel dan huwa billi tiftaħ l-adapter tal-enerġija mill-iżbokk tad-dawl.
 - Biex tevita l-kontaminazzjoni ta 'l-ambjent, issepara l-apparat mill-iskart domestiku u armih b'mod sigur, per eżempju, f'żoni magħżula. Sir familjari mal-proċeduri biex it-tagħmir jiġi ttrasportat sewwa għal punti magħżula tal-ġbir fl-inħawi tiegħek.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Periklu ta 'xokk elettriku. Dan it-tagħmir għandu jkun innotifikat minn persunal imħarreġ biss
 
 Manifattur: Mikrotikls SIA, Unijas iela 2, Riga, il-Latvja, LV1039.
@@ -678,7 +678,7 @@ Het is de verantwoordelijkheid van de eindgebruiker om de lokale landelijke voor
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op https://mt.lv/help-nl*
 *MikroTik-apparaten zijn voor professioneel gebruik. Als u geen kwalificaties hebt, zoek dan een consultant https://mikrotik.com/consultants*
 
-![](./img/qr/nl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/nl.badge.png)
 
 **Veiligheidsinformatie:**
 
@@ -691,7 +691,7 @@ Het is de verantwoordelijkheid van de eindgebruiker om de lokale landelijke voor
 - Koppel het apparaat los van de stroom als het defect is. De snelste manier om dit te doen is door de stroomadapter uit het stopcontact te halen.
 - Om milieuverontreiniging te voorkomen, dient u het apparaat van het huisvuil te scheiden en op een veilige manier af te voeren, bijvoorbeeld in daarvoor bestemde ruimtes. Zorg dat u vertrouwd raakt met de procedures voor het correct vervoeren van de apparatuur naar aangewezen inzamelpunten in uw omgeving.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Gevaar voor elektrische schokken. Deze apparatuur mag alleen worden onderhouden door opgeleid personeel
 
 Fabrikant: Mikrotikls SIA, Unijas iela 2, Riga, Letland, LV1039.
@@ -712,7 +712,7 @@ Użytkownicy końcowi są zobowiązani do przestrzegania lokalnych przepisów kr
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie https://mt.lv/help-pl*
 *Urządzenia MikroTik są przeznaczone do użytku profesjonalnego. Jeśli nie masz kwalifikacji, poszukaj konsultanta https://mikrotik.com/consultants*
 
-![](./img/qr/pl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pl.badge.png)
 
 **Informacje dotyczące bezpieczeństwa:**
 
@@ -725,7 +725,7 @@ Użytkownicy końcowi są zobowiązani do przestrzegania lokalnych przepisów kr
 - W przypadku awarii urządzenia odłącz je od zasilania. Najszybszym sposobem jest odłączenie zasilacza od gniazdka elektrycznego.
 - Aby uniknąć zanieczyszczenia środowiska, oddziel urządzenie od odpadów domowych i utylizuj je w bezpieczny sposób, na przykład w wyznaczonych miejscach. Zapoznaj się z procedurami prawidłowego transportu sprzętu do wyznaczonych punktów zbiórki w Twojej okolicy.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Zagrożenie porażeniem prądem elektrycznym. Sprzęt ten może być serwisowany wyłącznie przez przeszkolony personel
 
 Producent: Mikrotikls SIA, Unijas iela 2, Riga, Łotwa, LV1039.
@@ -746,7 +746,7 @@ Este dispositivo deve ser atualizado para SwOS v2.16 ou a versão mais recente p
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em https://mt.lv/help-pt*
 *Os dispositivos MikroTik são para uso profissional. Se você não possui qualificações, procure um consultor https://mikrotik.com/consultants*
 
-![](./img/qr/pt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pt.badge.png)
 
 **Informação de Segurança:**
 
@@ -759,7 +759,7 @@ Este dispositivo deve ser atualizado para SwOS v2.16 ou a versão mais recente p
 - No caso de falha do dispositivo, desconecte-o da energia. A maneira mais rápida de fazer isso é desconectando o adaptador de energia da tomada.
 - Para evitar a contaminação do meio ambiente, separe o dispositivo do lixo doméstico e descarte-o de maneira segura, por exemplo, em áreas designadas. Familiarize-se com os procedimentos para o transporte adequado do equipamento aos pontos de coleta designados em sua área.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Perigo de choque elétrico. Este equipamento deve ser reparado apenas por pessoal treinado
 
 Fabricante: Mikrotikls SIA, Unijas iela 2, Riga, Letônia, LV1039.
@@ -780,7 +780,7 @@ Este responsabilitatea utilizatorilor finali să urmeze reglementările locale a
 *Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la https://mt.lv/help-ro*
 *Dispozitivele MikroTik sunt destinate utilizării profesionale. Dacă nu aveți calificări, vă rugăm să căutați un consultant https://mikrotik.com/consultants*
 
-![](./img/qr/ro.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ro.badge.png)
 
 **Informații de siguranță:**
 
@@ -793,7 +793,7 @@ Este responsabilitatea utilizatorilor finali să urmeze reglementările locale a
 - În cazul unei defecțiuni a dispozitivului, vă rugăm să îl deconectați de la alimentare. Cel mai rapid mod de a face acest lucru este prin a deconecta adaptorul de alimentare de la priza electrică.
 - Pentru a evita contaminarea mediului, separați dispozitivul de deșeurile menajere și aruncați-le într-un mod sigur, de exemplu, în zonele desemnate. Familiarizați-vă cu procedurile pentru transportul corespunzător al echipamentelor la punctele de colectare desemnate din zona dumneavoastră.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Pericol de electrocutare. Acest echipament va fi deservit doar de personal instruit
 
 Producător: Mikrotikls SIA, Unijas iela 2, Riga, Letonia, LV1039.
@@ -814,7 +814,7 @@ Je na koncových užívateľoch, aby dodržiavali miestne predpisy krajiny. Vše
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na https://mt.lv/help-sk*
 *Zariadenia MikroTik sú určené pre profesionálne použitie. Ak nemáte kvalifikáciu, obráťte sa na konzultanta https://mikrotik.com/consultants*
 
-![](./img/qr/sk.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sk.badge.png)
 
 **Bezpečnostné informácie:**
 
@@ -827,7 +827,7 @@ Je na koncových užívateľoch, aby dodržiavali miestne predpisy krajiny. Vše
 - V prípade poruchy zariadenia ho prosím odpojte od napájania. Najrýchlejším spôsobom je odpojenie sieťového adaptéra zo sieťovej zásuvky.
 - Aby ste zabránili kontaminácii životného prostredia, odpojte prístroj od domáceho odpadu a zneškodnite ho bezpečným spôsobom, napríklad na určených miestach. Oboznámte sa s postupmi správnej prepravy zariadenia na určené zberné miesta vo vašej oblasti.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Nebezpečenstvo úrazu elektrickým prúdom. Servis tohto zariadenia smie vykonávať iba vyškolený personál
 
 Výrobca: Mikrotikls SIA, Unijas iela 2, Riga, Lotyšsko, LV1039.
@@ -848,7 +848,7 @@ Končni uporabniki so odgovorni za sledenje lokalnim predpisom. Vse naprave Mikr
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu https://mt.lv/help-sl*
 *Naprave MikroTik so namenjene profesionalni uporabi. Če nimate kvalifikacij, poiščite svetovalca https://mikrotik.com/consultants*
 
-![](./img/qr/sl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sl.badge.png)
 
 **Varnostne informacije:**
 
@@ -861,7 +861,7 @@ Končni uporabniki so odgovorni za sledenje lokalnim predpisom. Vse naprave Mikr
 - V primeru okvare naprave jo izklopite iz napajanja. Najhitreje to storite tako, da napajalnik odklopite iz vtičnice.
 - Da se izognete onesnaženju okolja, napravo ločite od gospodinjskih odpadkov in jo varno odvrzite, na primer na določena mesta. Spoznajte postopke za pravilen prevoz opreme do določenih zbirnih mest na vašem območju.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Nevarnost električnega udara To opremo lahko servisira samo usposobljeno osebje
 
 Proizvajalec: Mikrotikls SIA, Unijas iela 2, Riga, Latvija, LV1039.
@@ -882,7 +882,7 @@ Det är slutanvändarnas ansvar att följa lokala landsregler. Alla MikroTik-enh
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på https://mt.lv/help-sv*
 *MikroTik-enheter är för professionellt bruk. Om du inte har behörighet, sök en konsult https://mikrotik.com/consultants*
 
-![](./img/qr/sv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sv.badge.png)
 
 **Säkerhetsinformation:**
 
@@ -895,7 +895,7 @@ Det är slutanvändarnas ansvar att följa lokala landsregler. Alla MikroTik-enh
 - Vid fel på enheten, koppla bort den från strömmen. Det snabbaste sättet är att koppla ur nätadaptern från eluttaget.
 - För att undvika förorening av miljön, separera enheten från hushållsavfall och kassera den på ett säkert sätt, till exempel i avsedda områden. Bli bekant med procedurer för korrekt transport av utrustningen till utsedda uppsamlingsställen i ditt område.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Risk för elektrisk chock. Denna utrustning ska endast utföras av utbildad personal
 
 Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
@@ -916,7 +916,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *可以在以下位置找到使用您的语言的软件配置手册以及更多信息 https://mt.lv/help-zh*
 *MikroTik设备是专业用途。 如果您没有资格，请寻求顾问https://mikrotik.com/consultants*
 
-![](./img/qr/prc.badge.png)
+![QR code for the latest online version of the manual](./img/qr/prc.badge.png)
 
 **安全信息：**
 
@@ -929,7 +929,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 - 如果设备发生故障，请断开电源。 最快的方法是从电源插座上拔下电源适配器。
 - 为避免污染环境，请将设备与生活垃圾分开，并以安全的方式进行处置，例如在指定区域。熟悉将设备正确运输到您所在地区指定收集点的过程。
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  触电危险。 本设备只能由经过培训的人员进行维修
 
 制造商：Mikrotikls SIA，拉脱维亚Unijas iela 2, Riga，LV1039。
@@ -950,7 +950,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу https://mt.lv/help-ru*
 *Устройства MikroTik предназначены для профессионального использования. Если у вас нет квалификации, пожалуйста, обратитесь к консультанту https://mikrotik.com/consultants*
 
-![](./img/qr/ru.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ru.badge.png)
 
 **Информация по технике безопасности:**
 
@@ -1004,7 +1004,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 
 - Во избежание загрязнения окружающей среды необходимо отделить устройство от бытовых отходов и утилизировать его безопасным способом, например в специально отведенных местах. Ознакомьтесь с процедурами надлежащей транспортировки оборудования к специальным местам утилизации в вашем регионе.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Опасность поражения электрическим током. Это оборудование должно обслуживаться только обученным персоналом.
 
 Производитель: Mikrotikls SIA, улица Унияс 2, Рига, Латвия, LV1039.
@@ -1015,7 +1015,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу.
 
-![](./img/eac-mark.badge.png)
+![EAC conformity mark](./img/eac-mark.badge.png)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
@@ -1035,7 +1035,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *Посібник з налаштування програмного забезпечення на вашій мові з додатковою інформацією можна знайти за посиланням https://mt.lv/help*
 *Пристрої MikroTik призначені для професійного використання. Якщо у вас немає кваліфікації, зверніться до консультанта https://mikrotik.com/consultants*
 
-![](./img/qr/ua.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ua.badge.png)
 
 **Інформація про безпеку:**
 
@@ -1048,14 +1048,14 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 - У разі несправності пристрою відключіть його від електроживлення. Найшвидший спосіб це зробити — від’єднати адаптер електроживлення від розетки.
 - Щоб уникнути забруднення навколишнього середовища, відокремте пристрій від побутових відходів та утилізуйте його безпечним способом, наприклад, у відведених місцях. Ознайомтесь із процедурами належного транспортування обладнання до визначених пунктів збору у вашому районі.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Небезпека ураження електричним струмом Це обладнання має обслуговуватися тільки навченим персоналом
 
 Виробник: Mikrotikls SIA, Unijas iela 2, Рига, Латвія, LV1039.
 
 ## Federal Communication Commission Interference Statement
 
-![](./img/fcc-logo-ez.badge.jpg)
+![FCC logo](./img/fcc-logo-ez.badge.jpg)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
@@ -1085,7 +1085,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-## ![](./img/ukca-mark.badge.png)
+## ![UKCA mark](./img/ukca-mark.badge.png)
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:
 

@@ -1,8 +1,8 @@
 # hAP ax lite
 
-> The smallest model in the hAP ax series. It has a dual-band 802.11ax radio, four Gigabit Ethernet ports and a USB-C power input. See the hAP ax lite product page for full specifications and brochures.
+> User manual for the MikroTik hAP ax lite (L41G-2axD): first-time setup, powering, ports, mounting, configuration, reset button, accessories, specifications and safety warnings. The smallest model in the hAP ax series.
 
-![](./img/api_l41g-2axd.jpg)
+![hAP ax lite](./img/api_l41g-2axd.jpg)
 
 ## [hAP ax lite](https://mikrotik.com/product/hap_ax_lite) (L41G-2axD)
 
@@ -44,7 +44,7 @@ The smallest model in the hAP ax series. It has a dual-band 802.11ax radio, four
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan QR code and choose your preferred OS.
 - Install and open application.

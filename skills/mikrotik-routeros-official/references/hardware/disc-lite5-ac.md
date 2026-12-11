@@ -1,8 +1,8 @@
 # Disc Lite5 ac
 
-> The DISC is an outdoor wireless system with a built-in directional antenna. It can be used as a CPE or for Point to Point links.
+> User manual for the MikroTik Disc Lite5 ac (RBDiscG-5acD): first-time setup, powering, ports, mounting, reset button, accessories, specifications, safety warnings and regulatory compliance. The DISC is an outdoor...
 
-![](./img/api_rbdiscg-5acd.webp)
+![Disc Lite5 ac](./img/api_rbdiscg-5acd.webp)
 
 ## [DISC Lite5 ac](https://mikrotik.com/product/disc_lite5_ac) (RBDiscG-5acD)
 
@@ -52,7 +52,7 @@ For recovery purposes, it is possible to boot the device from the network, see a
 
 The device comes bundled with a metal mounting ring, which can be used on either side of the product (two mounting slots available). The third, central mount point is compatible with the quickMount Pro (not included).
 
-![](../img/image2020-10-9_14-22-52.webp)
+![Disc Lite5 ac mounted on a pole in three steps with the quickMOUNT PRO](../img/image2020-10-9_14-22-52.webp)
 
 ## Extension slots and ports
 
@@ -86,11 +86,11 @@ The device supports RouterOS v7 and above. The specific factory-installed versio
 
 ## MikroTik mobile app
 
-![](../img/worddavea6671dfbffe714b2f3abe6d04e7ad04.badge.webp)
+![MikroTik mobile app icon](../img/worddavea6671dfbffe714b2f3abe6d04e7ad04.badge.webp)
 
-![](../img/worddavec48bf5aa3b860afa9fcb97cf4aca652.webp)
+![Download on the App Store](../img/worddavec48bf5aa3b860afa9fcb97cf4aca652.webp)
 
-![](../img/worddave70ad1e3c5acf51ccbd4a9d382cadd85.webp)
+![Get it on Google Play](../img/worddave70ad1e3c5acf51ccbd4a9d382cadd85.webp)
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
@@ -98,7 +98,7 @@ To avoid pollution of the environment, please separate the device from household
 
 ## Federal Communication Commission Interference Statement
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 | Model | FCCID |
 | --- | --- |
@@ -135,7 +135,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 ## UKCA Marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -153,7 +153,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

@@ -1,8 +1,8 @@
 # PowerBox Pro
 
-> The PowerBox Pro is an outdoor device with five Gigabit Ethernet ports and PoE power output on ports 2-5 (1 A maximum per port, 2 A total maximum). See the PowerBox Pro product page for full specifications and brochures.
+> User manual for the MikroTik PowerBox Pro (RB960PGS-PB): first-time setup, powering, ports, mounting, configuration, reset button, specifications, safety warnings and regulatory compliance. The PowerBox Pro is an...
 
-![](./img/api_rb960pgs-pb.jpg)
+![PowerBox Pro](./img/api_rb960pgs-pb.jpg)
 
 ## [PowerBox Pro](https://mikrotik.com/product/RB960PGS-PB) (RB960PGS-PB)
 
@@ -43,7 +43,7 @@ The power consumption of this device without attachments is 6 W, Max power consu
 
 It is possible to attach the device to a DIN rail, using provided DIN rail bracket and screws. Since the device has a weatherproof outdoor case, you can mount it on a pole, with provided two zip ties or a steel clamp. The ground cable needs to be attached to a specially designed screw on the backside of the unit.
 
-![](./img/image2020-3-17_15-51-2.webp)
+![PowerBox Pro mounted on a pole with Ethernet ports facing down](./img/image2020-3-17_15-51-2.webp)
 
 Please make sure to mount the device with the Ethernet ports facing down.
 
@@ -86,7 +86,7 @@ For more information about this product, specification and pictures please visit
 
 The device supports RouterOS v7 and above. The specific factory-installed version is listed in `/system resource`. Other operating systems have not been tested.
 
-![](./img/image2020-2-26_11-36-24.webp)
+![Included parts: 24V 2.5A power adapter, DIN mount K-27, IEC cord, Gigabit PoE injector and two metal rings](./img/image2020-2-26_11-36-24.webp)
 
 ## Safety notice
 
@@ -94,7 +94,7 @@ To avoid pollution of the environment, please separate the device from household
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -106,7 +106,7 @@ To avoid pollution of the environment, please separate the device from household
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

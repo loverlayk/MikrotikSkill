@@ -1325,6 +1325,7 @@ In this example, SW1 and SW2 are DHCP Snooping and Option 82-enabled devices. Bo
 Create a bridge with VLAN filtering and assign the interfaces.
 
 On SW1:
+
 - ether1 is an untagged access port for DHCP clients.
 - ether2 is the trusted tagged uplink to SW2.
 
@@ -1339,6 +1340,7 @@ add bridge=bridge tagged=ether2 vlan-ids=10
 ```
 
 On SW2:
+
 - ether1 is the trusted tagged uplink from SW1.
 - ether2 is the trusted tagged port to the DHCP server.
 - ether3 is an untagged access port with an unauthorized (rogue) DHCP server connected to it. Leave it untrusted.

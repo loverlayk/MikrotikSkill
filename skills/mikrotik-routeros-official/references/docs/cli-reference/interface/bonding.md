@@ -40,10 +40,12 @@ Only `802.3ad` (LACP), `balance-xor` (static LAG) and `active-backup` bonding mo
 <ArgTableRow arg="primary" typ="iface_enum { none:0 }">Controls the primary interface between active slave ports, works only for `active-backup`, `balance-tlb` and `balance-alb` modes. For `active-backup` mode, it controls which running interface is supposed to send and receive the traffic. For `balance-tlb` mode, it controls which running interface is supposed to receive all the traffic, but for `balance-alb` mode, it controls which interface is supposed to receive the unbalanced traffic (the non-IPv4 traffic). When none of the interfaces are selected as primary, device will automatically select the interface that is configured as the first one.</ArgTableRow>
 <ArgTableRow arg="link-monitoring" typ="enum (none | arp | mii) { none:0, arp:1, mii:2 }">
 Method to use for monitoring the link. Some bonding modes require specific link monitoring to work properly.
+
 - `arp` - uses ARP to determine whether the remote interface is reachable.
 - `mii` - uses Media Independent Interface to determine link status. Link status determination relies on the device driver.
 - `none` - no link monitoring.
 </ArgTableRow>
+
 <ArgTableRow arg="arp-interval" typ="time">Time in milliseconds defines how often to monitor ARP requests.</ArgTableRow>
 <ArgTableRow arg="arp-ip-targets" typ="multi { array-id, arp-target: ipAddr
  }">IP target address which will be monitored if link-monitoring is set to arp. Multiple IP addresses can be specified, separated by a comma.</ArgTableRow>
@@ -53,21 +55,28 @@ Method to use for monitoring the link. Some bonding modes require specific link 
 <ArgTableRow arg="lacp-rate" typ="enum (30secs | 1sec) { 30secs:0, 1sec:1 }">LACP rate specifies how often to exchange LACPDUs between bonding peers. `1sec` - short timeout. `30secs` - long timeout.</ArgTableRow>
 <ArgTableRow arg="transmit-hash-policy" typ="enum (layer-2 | layer-3-and-4 | layer-2-and-3 | encap-2-and-3 | encap-3-and-4) { layer-2:0, layer-3-and-4:1, layer-2-and-3:2, encap-2-and-3:3, encap-3-and-4:4 }">
 Selects the transmit hash policy for slave selection in balance-xor and 802.3ad modes.
+
 - `layer-2` - Uses XOR of hardware MAC addresses to generate the hash. This algorithm will place all traffic to a particular network peer on the same slave. This algorithm is 802.3ad compliant.
 - `layer-2-and-3` - This policy uses a combination of layer2 and layer3 protocol information to generate the hash. Uses XOR of hardware MAC addresses and IP addresses to generate the hash. This algorithm will place all traffic to a particular network peer on the same slave. For non-IP traffic, the formula is the same as for the layer2 transmit hash policy. This policy is intended to provide a more balanced distribution of traffic than layer2 alone, especially in environments where a layer3 gateway device is required to reach most destinations. This algorithm is 802.3ad compliant.
 - `layer-3-and-4` - This policy uses upper layer protocol information, when available, to generate the hash. This allows for traffic to a particular network peer to span multiple slaves, although a single connection will not span multiple slaves. For fragmented TCP or UDP packets and all other IP protocol traffic, the source and destination port information is omitted. For non-IP traffic, the formula is the same as for the layer2 transmit hash policy. This algorithm is not fully 802.3ad compliant.
 - `encap-2-and-3` - This policy works like the layer-2-and-3 method for distributing traffic, but uses a process to also analyze the encapsulated packet headers. If an encapsulation protocol (like tunneling) is used, it may select the inner headers instead of the outer ones. RouterOS can use this feature when tunnels like 6to4, GRE, GRE6, IPIP, IPIP6, PPPoE, or PPTP are run over a bonding interface.
 - `encap-3-and-4` - This policy works like the layer-3-and-4 method for distributing traffic, but uses a process to also analyze the encapsulated packet headers. If an encapsulation protocol (like tunneling) is used, it may select the inner headers instead of the outer ones. RouterOS can use this feature when tunnels like 6to4, GRE, GRE6, IPIP, IPIP6, PPPoE, or PPTP are run over a bonding interface.
 </ArgTableRow>
+
 <ArgTableRow arg="min-links" typ="num">How many active slave links needed for bonding to become active.</ArgTableRow>
 <ArgTableRow arg="mlag-id" typ="num">Changes [MLAG](../../../high-availability-solutions/multi-chassis-link-aggregation-group.md) ID for bonding interface. The same MLAG ID should be used on both peer devices to successfully create a single MLAG.  The [`mlag-peer-port`](../bridge/bridge.md#mlag-peer-port) should not be configured with the MLAG ID.</ArgTableRow>
 <ArgTableRow arg="lacp-user-key" typ="num">Specifies the upper 10 bits of the port key. The lower 6 bits are automatically assigned based on individual port link speed and duplex.</ArgTableRow>
 <ArgTableRow arg="lacp-mode" typ="enum (passive | active) { passive:0, active:1 }">
 Specifies whether ports actively or passively participates in the LACP.
+
 - `active` - ports actively initiate LACP communication.
 - `passive` - ports only respond to LACP messages.
 </ArgTableRow>
-<ArgTableRow arg="lacp-strict" typ="bool"></ArgTableRow>
+
+<ArgTableRow arg="lacp-strict" typ="bool">
+When enabled, `min-links` counts only the slaves in the active aggregator in the collecting and distributing state. The bond reports running only when that many slaves have finished LACP negotiation. When disabled, it counts the slaves in the active aggregator with a working link, which without an LACP partner is usually one. Use it together with `min-links`. See [Bonding](../../../high-availability-solutions/bonding.md). Only in `802.3ad` mode.  
+Default: no.
+</ArgTableRow>
 <ArgTableRow arg="lacp-system-id" typ="macAddr">Specifies the LACP system ID used for LACP negotiations.</ArgTableRow>
 <ArgTableRow arg="lacp-system-priority" typ="num">Specifies the LACP system priority used for LACP negotiations.</ArgTableRow>
 <ArgTableRow arg="esi" typ="object { esi-value: super { byte0: string

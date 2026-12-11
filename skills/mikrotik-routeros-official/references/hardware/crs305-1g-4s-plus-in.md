@@ -1,8 +1,8 @@
 # CRS305-1G-4S+IN
 
-> This device is a 10 Gigabit SFP+ switch, powered by RouterOS. It features two redundant DC inputs. The device has four SFP+ cages (modules are not included) for high-performance 10GbE connectivity (1.25 Gbit modules...
+> User manual for the MikroTik CRS305-1G-4S+IN: first-time setup, powering, ports, mounting, configuration, reset button, accessories, specifications and safety warnings. This device is a 10 Gigabit SFP+ switch,...
 
-![](./img/api_crs305-1g-4s_in.jpg)
+![CRS305-1G-4S+IN](./img/api_crs305-1g-4s_in.jpg)
 
 ## [CRS305-1G-4S+IN](https://mikrotik.com/product/crs305_1g_4s_in)
 
@@ -37,7 +37,7 @@ This device is a 10 Gigabit SFP+ switch, powered by RouterOS. It features two re
 
 This device is designed for use indoors by placing it on the flat surface or mounting on the wall when mounting on the wall, please ensure that cable feed is pointing downwards. We recommend using Cat5/6 shielded cable for our devices. The distance measured in mm.
 
-![](./img/image2020-3-23_11-20-49.webp)
+![CRS305-1G-4S+IN dimensioned drawing of the bottom with mounting holes and a side view](./img/image2020-3-23_11-20-49.webp)
 
 ## Powering
 
@@ -112,7 +112,7 @@ For more information about this product, specification and pictures please visit
 
 Package includes the following accessories that come with the device:
 
-![](./img/image2020-2-21_13-57-37.webp)
+![CRS305-1G-4S+IN accessories: 24V 0.8A power adapter](./img/image2020-2-21_13-57-37.webp)
 
 See the [MikroTik wired interface compatibility](/docs/wired-connections/mikrotik-wired-interface-compatibility) table for supported SFP modules.
 

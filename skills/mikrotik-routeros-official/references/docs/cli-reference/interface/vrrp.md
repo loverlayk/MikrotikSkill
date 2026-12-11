@@ -44,10 +44,12 @@ A shorter interval increases the rate of Advertisement packets, allowing faster 
 <ArgTableRow arg="preemption-mode" typ="bool">Whether the current master yields the master role to a router with a higher priority that appears later. When set to `yes`, the master yields; when set to `no`, the master keeps the role until it fails, even if a higher-priority router is available. The setting on a backup does not change this decision. Default: `yes`.</ArgTableRow>
 <ArgTableRow arg="authentication" typ="enum (none | simple | ah) { none:0, simple:1, ah:2 }">
 Authentication method to use for VRRPv2 advertisement packets. RFC 5798 deprecates authentication for VRRPv3. Default: `none`.
+
 - `none` - Use only in low-security networks, for example, two VRRP nodes on a LAN.
 - `ah` - IP Authentication Header. This algorithm provides strong protection against configuration errors, replay attacks, and packet corruption or modification. You should use it when you have limited control over the administration of nodes on a LAN. HMAC-MD5 is used.
 - `simple` - Uses a clear-text password. Protects against accidental misconfiguration of routers on a local network.
 </ArgTableRow>
+
 <ArgTableRow arg="password" typ="string">Password required for authentication. Can be ignored if authentication is not used.</ArgTableRow>
 <ArgTableRow arg="on-backup" typ="alt { script: string
  }">Script to execute when the node is switched to the backup state.</ArgTableRow>
@@ -60,6 +62,7 @@ Authentication method to use for VRRPv2 advertisement packets. RFC 5798 deprecat
 <ArgTableRow arg="v3-checksum-as-v2" typ="bool">
 Controls whether the VRRPv3 IPv4 checksum is calculated with or without the IPv4 pseudoheader.
 Different vendors interpret RFC 5798 section 5.2.8 differently regarding the pseudoheader in IPv4 checksum calculation. Linux-based implementations (including FRR) include the pseudoheader for both IPv4 and IPv6, while Cisco includes it only for IPv6.
+
 - `no` (default) - Include the IPv4 pseudoheader in the checksum calculation. Compatible with other Linux-based VRRPv3 implementations.
 - `yes` - Exclude the IPv4 pseudoheader from the checksum calculation. Use this setting for compatibility with Cisco and other vendors that do not include the pseudoheader for IPv4.
 
@@ -71,11 +74,13 @@ All VRRP routers in the same Virtual Router must use the same value for this set
 <ArgTableRow arg="remote-address" typ="ipAddr">
 Specifies the remote address of the other VRRP router for connection tracking synchronization. If not set, the system autodetects the remote address through VRRP. The remote address is used only if `sync-connection-tracking` is enabled. Default: `0.0.0.0`.
 Explicitly setting a remote address has the following benefits:
+
 - Connection tracking synchronization starts faster because there is no need to wait for VRRP's initial message exchange to detect the remote address.
 - VRRP master election is faster.
 - Connection tracking data can be sent through a different network interface, for example, a dedicated secure line between two routers.
 Sync connection tracking uses UDP port 8275 by default.
 </ArgTableRow>
+
 <ArgTableRow arg="connection-tracking-mode" typ="enum (passive-active | active-active) { passive-active:0, active-active:1 }">
 Specifies the mode for connection tracking synchronization. This setting is relevant only when `sync-connection-tracking` is enabled. Default: `passive-active`.
 - `passive-active` - Use this mode for traditional VRRP setups, where one master and one or more backup routers are used. In this mode, only the master device performs connection tracking synchronization by sending updates to the backup devices. Backup devices do not send connection tracking data.

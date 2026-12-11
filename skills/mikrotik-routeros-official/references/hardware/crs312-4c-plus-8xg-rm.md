@@ -1,8 +1,8 @@
 # CRS312-4C+8XG-RM
 
-> CRS312-4C+8XG is an 8-port Gigabit Ethernet switch with four 10g Ethernet / SFP+, combo ports. Includes all basic functionality for a managed switch and more. See the CRS312-4C+8XG-RM product page for full...
+> User manual for the MikroTik CRS312-4C+8XG-RM: first-time setup, powering, mounting, configuration, reset button, accessories, specifications and safety warnings. CRS312-4C+8XG is an 8-port Gigabit Ethernet switch...
 
-![](./img/api_crs312-4c_8xg-rm.jpg)
+![CRS312-4C+8XG-RM](./img/api_crs312-4c_8xg-rm.jpg)
 
 ## [CRS312-4C+8XG-RM](https://mikrotik.com/product/crs312_4c_8xg_rm)
 
@@ -40,7 +40,7 @@ The device is designed to use indoors and it can be mounted in a rackmount enclo
 - Attach rack ears to both sides of the device and tighten four screws to secure them in place, as shown in the picture.
 - Place the device in a rackmount enclosure and align with the holes so that the device fits conveniently.
 - Tighten screws to secure it in place.
-![](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
+![Rackmount ear attached to the side of the device with four screws](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
 
 The IP rating scale for this device is IPX0. The device has no protection from water contamination, please ensure the placement of the device in a dry and ventilated environment. We recommend shielded Cat5/6 cables for our devices. *Mounting and configuration of this device should be done by a qualified person.*
 

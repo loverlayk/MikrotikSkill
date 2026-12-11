@@ -1,8 +1,8 @@
 # RB912UAG-series
 
-> 912UAG series router for professional use. Each of the devices comes in ESD protective packaging. When handling electrical equipment please observe the following safety precautions:
+> User manual for the MikroTik RB912UAG-series: powering, ports, mounting, configuration, reset button, safety warnings and regulatory compliance.
 
-![](./img/api_rb912uag-2hpnd.jpg)
+![RB912UAG-series](./img/api_rb912uag-2hpnd.jpg)
 
 :::info[This article covers]
 
@@ -123,7 +123,7 @@ Cet équipement est conforme aux limites d'exposition au rayonnement IC définie
 
 ## UKCA Marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -141,7 +141,7 @@ Cet équipement est conforme aux limites d'exposition au rayonnement IC définie
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

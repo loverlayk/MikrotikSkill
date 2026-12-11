@@ -1,8 +1,8 @@
 # CRS-series
 
-> The CRS is a highly configurable switch, powered by RouterOS.
+> User manual for the MikroTik CRS-series: powering, ports, configuration, reset button and regulatory compliance. The CRS is a highly configurable switch, powered by RouterOS.
 
-![](./img/api_crs109-8g-1s-2hnd-in.webp) ![](./img/image2020-2-24_14-4-35.webp)
+![CRS109-8G-1S-2HnD-IN front panel with two antennas, eight Ethernet ports and one SFP port](./img/api_crs109-8g-1s-2hnd-in.webp) ![Front of a CRS-series switch](./img/image2020-2-24_14-4-35.webp)
 
 :::info[This article covers]
 
@@ -153,7 +153,7 @@ Manufacturer: MikroTikls SIA, Brivibas gatve 214i Riga, Latvia, LV1039.
 | SL | Mikrotīkls SIA potrjuje, da je tip radijske opreme RouterBOARD skladen z Direktivo 2014/53/EU. Celotno besedilo izjave EU o skladnosti je na voljo na naslednjem spletnem naslovu: https://mikrotik.com/products |
 | SV | Härmed försäkrar Mikrotīkls SIA att denna typ av radioutrustning RouterBOARD överensstämmer med direktiv 2014/53/EU. Den fullständiga texten till EU-försäkran om överensstämmelse finns på följande webbadress: https://mikrotik.com/products |
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 **BG. Инструкция**: Свържете адаптера на захранване, за да включите устройството. Отворете 192.168.88.1 в уеб браузър, за да настроите продукта. Повече информация в &#123;+&#125;https://mt.lv/help-bg
 

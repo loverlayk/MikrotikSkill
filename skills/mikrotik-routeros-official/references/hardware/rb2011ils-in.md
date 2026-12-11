@@ -1,8 +1,8 @@
 # RB2011iLS-IN
 
-> RB2011iLS-IN is an indoor wired router with five Gigabit and five Fast Ethernet ports, an SFP cage, and PoE-out on Ether10. See the RB2011iLS-IN product page for full specifications and brochures.
+> User manual for the MikroTik RB2011iLS-IN: first-time setup, powering, ports, mounting, configuration, reset button, specifications, safety warnings and regulatory compliance. RB2011iLS-IN is an indoor wired router...
 
-![](./img/api_rb2011ils-in.webp)
+![RB2011iLS-IN](./img/api_rb2011ils-in.webp)
 
 ## [RB2011iLS-IN](https://mikrotik.com/product/RB2011iLS-IN)
 
@@ -63,7 +63,7 @@ The device is designed to be used indoors and placed on a flat surface with all 
 Alternatively, the unit can be mounted on the wall, the kit can be obtained separately, please visit our product page for detailed info: https://mikrotik.com/product/RBWMK
 Grounding screw is located on the backside of the device case, please connect it accordingly to efficient ground.
 
-![](../img/worddavf8bf854daba9c958f0ed9fe160ef901b.badge.webp)
+![Note](../img/worddavf8bf854daba9c958f0ed9fe160ef901b.badge.webp)
 
 When mounting on the wall, please ensure that cable feed is pointing downwards.
 The IP rating of this device is IPX0. Use Cat6 shielded cables.
@@ -91,7 +91,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 For more information about this product, specification and pictures please visit our web page: https://mikrotik.com/product/RB2011iLS-IN
 
-![](./img/image2020-2-26_11-56-51.webp)
+![Included parts: 24V 1.2A power adapter](./img/image2020-2-26_11-56-51.webp)
 
 ## Operating system support
 
@@ -103,7 +103,7 @@ To avoid pollution of the environment, please separate the device from household
 
 ## Federal Communication Commission Interference Statement
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
@@ -126,7 +126,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -138,7 +138,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

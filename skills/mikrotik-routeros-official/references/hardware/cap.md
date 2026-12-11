@@ -1,8 +1,8 @@
 # cAP
 
-> The cAP is a small AP device with one Ethernet port, it supports powering by PoE and optionally can be managed by the CAPsMAN management server. See the cAP product page for full specifications and brochures.
+> User manual for the MikroTik cAP (RBcAP2nD): first-time setup, powering, ports, mounting, configuration, buttons, accessories, specifications, safety warnings and regulatory compliance. The cAP is a small AP device...
 
-![](./img/api_rbcap2nd.jpg)
+![cAP](./img/api_rbcap2nd.jpg)
 
 ## [cAP](https://mikrotik.com/product/RBcAP2nD) (RBcAP2nD)
 
@@ -57,7 +57,7 @@ The power consumption under maximum load can reach 4 W.
 
 It is possible to attach the device to a wall or ceiling, using the provided mounting bracket on the back of the unit.
 
-![](../img/worddav95a69c0ad5351019124b7ee90610095e.webp)
+![cAP ac mounting bracket on a ceiling panel with screws and cable](../img/worddav95a69c0ad5351019124b7ee90610095e.webp)
 
 - Attach the mounting bracket to the wall or ceiling with provided three screws.
 - Use a 5 mm drill bid if necessary with provided dowels.
@@ -192,7 +192,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -210,7 +210,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

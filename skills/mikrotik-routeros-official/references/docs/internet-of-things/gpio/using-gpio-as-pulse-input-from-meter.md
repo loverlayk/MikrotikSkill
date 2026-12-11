@@ -4,7 +4,7 @@
 
 Some water, energy or other meters have pulse outputs. The specification of the meter describes how many pulses represents one integer measurement unit. For example, the energy meter we used to create this manual generates 1000 pulses to represent 1kWh, so each pulse is 1Wh. You can use the digital GPIO input of the KNOT (pin5) to read these pulses and count the energy consumed behind the energy meter. In order to do so, it requires to create a simple MOSFET schematic and connect everything as in the following image:
 
-![](./img/circuit.png)
+![Circuit diagram connecting the meter pulse output to the KNOT GPIO pin5 through resistors and a transistor, with +24V and GND pin1](./img/circuit.png)
 
 The next step is to write a RouterOS script that is executed on every pulse received:
 

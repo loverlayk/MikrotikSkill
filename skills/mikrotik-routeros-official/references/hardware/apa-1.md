@@ -1,8 +1,8 @@
 # APA-1
 
-> APA-1 is an automotive power adapter with overvoltage protection and other safety features to protect your LtAP and other devices from aggressive vehicle environments. See the APA-1 product page for full...
+> User manual for the MikroTik APA-1: powering, mounting, accessories, specifications, safety warnings and regulatory compliance. APA-1 is an automotive power adapter with overvoltage protection and other safety...
 
-![](./img/api_apa-1.jpg)
+![APA-1](./img/api_apa-1.jpg)
 
 ## [APA-1](https://mikrotik.com/product/apa_1)
 
@@ -31,13 +31,13 @@ Input and output connection scheme:
 - IN — positive DC terminal;
 - EN — enable the voltage-down converter. High level (9-60 V DC) switches it on, low level (0-1.2 V DC) switches it off. You can connect it to the vehicle ignition to enable the converter. By default, the jumper enables the voltage-down converter.
 
-![](./img/image-2024-3-1_11-35-3.webp)
+![APA-1 block diagram with input, protection, filter, DC/DC converter and 5 V, 12 V, 24 V, pass and out outputs](./img/image-2024-3-1_11-35-3.webp)
 
 - PASS — pass-through mode, the input voltage after the protection circuit. The EN input does not affect the PASS output. You can use the OUT and PASS outputs at the same time, but the 3 A input fuse limits the current, so the output power budget depends on the input voltage level.
 
 Voltage selection jumper scheme:
 
-![](./img/image-2024-3-1_11-43-25.webp)
+![APA-1 voltage selection jumper positions for 5 V, 12 V and 24 V](./img/image-2024-3-1_11-43-25.webp)
 
 Place the jumpers according to the picture for the required voltage.
 
@@ -47,7 +47,7 @@ Place the jumpers according to the picture for the required voltage.
 - Dimensions 86 × 16 × 31 mm;
 - Operating temperature -40 °C to +85 °C.
 
-![](./img/image-2024-3-1_11-17-53.webp)
+![APA-1 with wall bracket, screw and dowel](./img/image-2024-3-1_11-17-53.webp)
 
 ## Accessories
 
@@ -74,7 +74,7 @@ For more information about this product, specification and pictures please visit
 
 ## Symbols on the Product
 
-![](./img/image-2024-3-1_11-45-43.webp)
+![APA-1 top view with input 12-48 VDC label, CE mark and symbols](./img/image-2024-3-1_11-45-43.webp)
 
 The following symbols may appear on the product:
 
@@ -82,13 +82,13 @@ The following symbols may appear on the product:
 - CE marking.
 - Do not dispose of electronic equipment as unsorted municipal waste. Please use a separate collection facility or contact the supplier from which this instrument was purchased.
 
-![](../img/worddav52c4293afc9b44bc001266abd48299fe.badge.webp)
+![WEEE crossed-out wheeled bin symbol](../img/worddav52c4293afc9b44bc001266abd48299fe.badge.webp)
 
 ## Federal Communication Commission Interference Statement
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications. Operation of this equipment in a residential area is likely to cause harmful interference in which case the user will be required to correct the interference at his own expense.
 
@@ -110,7 +110,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -122,7 +122,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 
@@ -141,7 +141,7 @@ Por favor contacte a su distribuidor local para preguntas regionales específica
 
 ## CE Declaration of Conformity
 
-![](../img/image2020-8-6_14-52-54.badge.webp)
+![CE mark](../img/image2020-8-6_14-52-54.badge.webp)
 
 Manufacturer: MikroTikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
 

@@ -14,15 +14,15 @@ After the server is up and running, log into the ChirpStack management portal.
 
 Navigate to "Tenant>Gateways" section and "Add gateway":
 
-![](./img/chirpstack_reg_gw.png)
+![ChirpStack Gateways page with no gateways and the Add gateway button](./img/chirpstack_reg_gw.png)
 
 Name the device, and enter "Gateway ID":
 
-![](./img/chirpstack_reg_gw_2.png)
+![ChirpStack Add gateway form with the gateway ID field](./img/chirpstack_reg_gw_2.png)
 
 In RouterOS, the **Gateway EUI** value can be found under "**IoT>LoRa>Devices>Gateway ID**"):
 
-![](./img/chirpstack-01.webp)
+![WinBox LoRa Device dialog with the gateway enabled and its gateway ID](./img/chirpstack-01.webp)
 
 ### Connecting gateway
 
@@ -74,7 +74,7 @@ In RouterOS, you can confirm that the gateway connected using logs:
 
 You should see "forwarder is ready" message:
 
-```
+```text
  2026-06-15 14:31:09 lora,info [FWD] gateway-0 forwarder started
  2026-06-15 14:31:22 lora,info [FWD] gateway-0 forwarder is ready
  2026-06-15 14:31:41 lora,debug [FWD] gateway-0, Rx, Freq 868.100, CRC Error
@@ -83,7 +83,7 @@ You should see "forwarder is ready" message:
 
 On the ChirpStack portal, check status under the "Gateway" dashboard ("Tenant>Gateway" section):
 
-![](./img/chirpstack_reg_gw3.png)
+![ChirpStack Gateways list showing the gateway as online](./img/chirpstack_reg_gw3.png)
 
 ## Node registration
 
@@ -91,16 +91,16 @@ On the ChirpStack portal, check status under the "Gateway" dashboard ("Tenant>Ga
 
 Add a new ["Device Profile"](https://www.chirpstack.io/docs/chirpstack/use/device-profiles.html):
 
-![](./img/chirpstack_device_profile.png)
+![ChirpStack Add device profile page with region, MAC version and regional parameters](./img/chirpstack_device_profile.png)
 
 Configure "*Region*", "*MAC version*", "*Regional parameters revision*", "*ADR algorithm*" and other settings, depending on what your node/sensor supports.
 Optionally, you can enable different classes (like Class B).
 
-MikroTik **TG-LR** tag's information can be found [here](/hardware/tg-lr-setup-guide).
+For the MikroTik **TG-LR** tag, see the [TG-LR setup guide](/hardware/tg-lr-setup-guide).
 
 Add "Payload codec":
 
-![](./img/chirpstack_device_profile2.png)
+![ChirpStack Add device profile Codec tab with a JavaScript payload codec](./img/chirpstack_device_profile2.png)
 
 - Select "JavaScript functions";
 - Copy/Paste the content of the [provided script **tg-lrx2-2.0-ul-dec.js**](/hardware/tg-lr-setup-guide#quickstart-guide) into the "Codec functions" field and "Submit".
@@ -109,7 +109,7 @@ Add "Payload codec":
 
 Add a new ["Application"](https://www.chirpstack.io/docs/chirpstack/use/applications.html):
 
-![](./img/chirpstack_appli.png)
+![ChirpStack Add application form with a name field](./img/chirpstack_appli.png)
 
 ### Create device
 
@@ -117,13 +117,13 @@ If you are using **TG-LR** MikroTik tags, find "**JoinEUI**", "**DevEUI**" and "
 
 Add a new ["Device"](https://www.chirpstack.io/docs/chirpstack/use/devices.html) under previously created "Application":
 
-![](./img/chirpstack_device.png)
+![ChirpStack Add device form with Device EUI, Join EUI and device profile](./img/chirpstack_device.png)
 
 Input "**Device EUI**", "**Join EUI**", select previously created "Device profile" and "Submit".
 
 Lastly:
 
-![](./img/chirpstack_device2.png)
+![ChirpStack device Keys page with the Application key field](./img/chirpstack_device2.png)
 
 Input "**Application key**" and "Submit".
 
@@ -147,8 +147,8 @@ End device will send "Join-request" packet and will expect "Join-accept" in retu
 
 In RouterOS, you can see the exchange in the "**IoT>LoRa>Traffic**" tab:
 
-![](./img/joinreq_joinacpt.png)
+![WinBox LoRa Traffic tab showing the join exchange](./img/joinreq_joinacpt.png)
 
 On the portal, you should be able to confirm registration per the "LoRaWAN frames" tab:
 
-![](./img/chirpstack_verification.png)
+![ChirpStack device LoRaWAN frames tab listing the join frames](./img/chirpstack_verification.png)

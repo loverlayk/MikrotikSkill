@@ -1,8 +1,8 @@
 # SXTsq-5axD
 
-> A compact outdoor Wi-Fi 6 CPE with a powerful 16 dBi antenna, AP mode, and multiple mounting options — perfect for masts, poles, or rooftop deployments.
+> User manual for the MikroTik SXTsq-5axD: first-time setup, powering, ports, grounding, configuration, reset button, accessories and safety warnings. A compact outdoor Wi-Fi 6 CPE with a powerful 16 dBi antenna, AP...
 
-![](./img/api_sxtsq-5axd.jpg)
+![SXTsq-5axD](./img/api_sxtsq-5axd.jpg)
 
 ## [SXTsq 5 ax](https://mikrotik.com/product/sxtsq_5ax) (SXTsq-5axD)
 
@@ -42,7 +42,7 @@ A compact outdoor Wi-Fi 6 CPE with a powerful 16 dBi antenna, AP mode, and multi
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan QR code and choose your preferred OS.
 - Install and open application.
@@ -59,7 +59,7 @@ More information about using RouterOS and connecting to this device in our docum
 
 The IP rating scale for this device is IP55. When mounting outdoors, please ensure that any cable openings are directed downwards. We recommend using POE injector and proper grounding. When using and installing this device please pay attention to Maximum Permissible Exposure (MPE) safety distance with a minimum of 20 cm between the radiator and your body.
 
-![](../img/worddavd6b665cd32c000b108515403acd67eda.webp)
+![Cube 60G ac back with three mounting slots marked by arrows](../img/worddavd6b665cd32c000b108515403acd67eda.webp)
 
 The device comes bundled with a metal mounting ring, which can be used on one of the three mounting slots on the backside of the device.
 
@@ -71,9 +71,9 @@ The device comes bundled with a metal mounting ring, which can be used on one of
 It's recommended to secure Ethernet cable to the pole using zip ties. With the distance from the device approximately 30 cm.
 As an additional option, you can use "quickMOUNT-X" – mounting bracket for easy adjustment that can be obtained separately. Product web page: https://mikrotik.com/product/qm_x
 
-![](../img/worddav82913e2fde167c5f75f73bcb9e2ecbe1.webp)
+![quickMOUNT PRO pole bracket](../img/worddav82913e2fde167c5f75f73bcb9e2ecbe1.webp)
 
-![](../img/worddav54d34b3370ebf3c1b17c8d9ef492bb90.webp)
+![SXTsq-5axD mounted on a pole with the quickMOUNT-X bracket](../img/worddav54d34b3370ebf3c1b17c8d9ef492bb90.webp)
 
  Specially designed for the SQ series enables vertical and horizontal adjustment on the pole.
 

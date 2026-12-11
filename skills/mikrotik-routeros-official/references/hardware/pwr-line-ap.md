@@ -1,6 +1,6 @@
 # PWR-LINE AP
 
-> The PWR-LINE AP is a small wireless access point with a single Ethernet port, a built-in 2.4 GHz 802.11b/g/n WiFi access point, and integrated PWR-LINE support. It is an accessory to your existing network for places...
+> User manual for the MikroTik PWR-LINE AP: first-time setup, powering, ports, buttons, specifications, safety warnings and regulatory compliance. The PWR-LINE AP is a small wireless access point with a single Ethernet...
 
 :::info[This article covers]
 
@@ -9,7 +9,7 @@
 
 :::
 
-![](./img/api_pwr-line-ap.webp)
+![PWR-LINE AP](./img/api_pwr-line-ap.webp)
 
 The PWR-LINE AP is a small wireless access point with a single Ethernet port, a built-in 2.4 GHz 802.11b/g/n WiFi access point, and integrated PWR-LINE support. It is an accessory to your existing network for places where your signal or your cable cannot reach, for example homes with thick walls. Plug the main unit into one of the LAN ports of your MikroTik router and add another one further in your premises. The units link together through the power lines, so you extend wireless coverage without installing LAN cables. You can install up to eight PWR-LINE devices. See the [PWR-LINE AP product page](https://mikrotik.com/product/pwr_line_ap) for full specifications and brochures.
 
@@ -112,7 +112,7 @@ To avoid pollution of the environment, please separate the device from household
 FCC ID: TV7PL64112ND
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
 
@@ -130,7 +130,7 @@ Le présent appareil est conforme aux CNR d'Industrie Canada applicables aux app
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -148,7 +148,7 @@ Le présent appareil est conforme aux CNR d'Industrie Canada applicables aux app
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

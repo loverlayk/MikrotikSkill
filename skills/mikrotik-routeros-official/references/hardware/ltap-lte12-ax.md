@@ -1,8 +1,8 @@
 # LtAP LTE12 ax
 
-> The LtAP LTE12 ax is a rugged wireless access point with an LTE Category 12 modem, dual-band Wi-Fi 6, eSIM support, and built-in GPS.
+> User manual for the MikroTik LtAP LTE12 ax (LtAP-5HaxT2HaxD&EG120K-EA): first-time setup, powering, ports, mounting, LEDs, configuration, reset button, accessories, specifications and safety warnings. The LtAP LTE12...
 
-![](./img/ltap-lte12-ax_02.webp)
+![LtAP LTE12 ax black outdoor case, front view](./img/ltap-lte12-ax_02.webp)
 
 ## [LtAP LTE12 ax](https://mikrotik.com/product/ltap_lte12) (LtAP-5HaxT2HaxD&EG120K-EA)
 
@@ -41,7 +41,7 @@ The LtAP LTE12 ax is a rugged wireless access point with an LTE Category 12 mode
 
 ## Extension slots and ports
 
-![](./img/ltap-lte12-ax_01.webp)
+![LtAP LTE12 ax connector panel with Ethernet ports, terminal blocks and USB](./img/ltap-lte12-ax_01.webp)
 
 - Dual-band Wi-Fi 6 access point module: 2.4 GHz 802.11b/g/n/ax 2x2 and 5 GHz 802.11a/n/ac/ax 3x3; AP/station/bridge/p2p modes are supported. Onboard antennas are built in (6 dBi at 2.4 GHz, 7.5 dBi at 5 GHz); dedicated drilling spots allow adding SMA connectors for external antennas.
 - One miniPCIe slot and two Nano SIM slots, with eSIM support.
@@ -104,7 +104,7 @@ The device can be mounted on a wall or on a pole, either horizontally or vertica
 2. Drill holes at the marked positions and insert wall anchors if necessary.
 3. Secure the device to the wall using the appropriate screws and the provided mounting hardware.
 
-![](./img/ltap-lte12-ax_03.webp)
+![LtAP LTE12 ax rear with heat sink fins for wall mounting](./img/ltap-lte12-ax_03.webp)
 
 ### Vertical pole mounting
 
@@ -113,7 +113,7 @@ The device can be mounted on a wall or on a pole, either horizontally or vertica
 3. Position the device against the pole and wrap the hose clamps around it.
 4. Tighten the hose clamps to secure the device firmly in place.
 
-![](./img/ltap-lte12-ax_05.webp)
+![LtAP LTE12 ax with mounting brackets next to a vertical pole](./img/ltap-lte12-ax_05.webp)
 
 ### Horizontal pole mounting
 
@@ -122,7 +122,7 @@ The device can be mounted on a wall or on a pole, either horizontally or vertica
 3. Position the device against the pole and wrap the hose clamps around it.
 4. Tighten the hose clamps to secure the device firmly in place.
 
-![](./img/ltap-lte12-ax_04.webp)
+![LtAP LTE12 ax with mounting brackets next to a horizontal pole](./img/ltap-lte12-ax_04.webp)
 
 Mounting and configuration of this device should be done by a qualified person.
 
@@ -148,7 +148,7 @@ For recovery purposes, it is possible to boot the device for reinstallation. See
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan QR code and choose your preferred OS.
 - Install and open application.
@@ -201,7 +201,48 @@ Maximum power consumption is 21 W, or 15 W without attachments. Attach the groun
 - LTE LED – shows the LTE interface status and activity.
 - PWR LED – the device is powered on.
 
-![](./img/ltap-lte12-ax_06.webp)
+![LtAP LTE12 ax black case with front status LEDs](./img/ltap-lte12-ax_06.webp)
+
+## miniPCIe slot
+
+### SIM card connectivity
+
+The device has two SIM slots. SIM slot 1 connects to the soldered-on modem, and SIM slot 2 connects to a card in the miniPCIe slot. This wiring is fixed and cannot be changed in RouterOS.
+
+The miniPCIe slot supports PCIe and USB 2.0 cards. It shares the USB 2.0 type A port, so use either the USB port or the miniPCIe slot, not both. To use the miniPCIe slot with a USB type miniPCIe card, switch the USB connection to the slot:
+
+```ros
+/system routerboard usb set type=mini-PCIe
+```
+
+This disables the USB 2.0 type A port on the front of the device.
+
+Eject the SIM tray with the SIM ejector and insert the SIM card with the chip facing down. Use SIM slot 1 for the onboard modem and SIM slot 2 for a card in the miniPCIe slot. The tray accepts nanoSIM (4FF).
+
+The built-in eSIM module can connect to the onboard modem or to a modem in the miniPCIe slot. Select the target with `sim-link`:
+
+```ros
+/interface/lte/settings/set sim-link=esim-to-onboard
+/interface/lte/settings/set sim-link=esim-to-expansion
+```
+
+The default value `esim-disconnected` connects the eSIM to neither slot.
+
+### Modem installation
+
+The LtAP LTE12 ax has a soldered-on modem and no modem in the miniPCIe slot. Internal antennas are present and connected for the onboard modem only. Installing a miniPCIe module should be done by a qualified person, follow safety precautions when handling electrical equipment. The device has one miniPCIe slot.
+
+1. Use a wrist grounding strap when you unpack and work with electrical components to avoid electrical discharge (ESD) damage.
+2. Remove two screws on the front top segment of the case and lift off the lid.
+3. Remove 11 screws on the back of the case and remove the rest of the case.
+4. Lift the hinged segment on the right side of the inner frame, with the front of the device facing you.
+5. Locate the miniPCIe slot and remove the two factory-attached screws.
+6. Attach the provided thick thermal pad to the card, and install the card into the miniPCIe slot so that the thermal pad sits between the PCB and the card.
+7. Secure the card with the two previously removed screws.
+8. Connect the internal antenna cables to the modem. If you install external antennas, punch out the plastic knockout above the GNSS connector and guide the antenna cables through the openings.
+9. Apply silicone rubber to the antenna connectors to secure them in place.
+10. Using external antennas, attach the connectors on the front lid or on the back of the case. Use a 6.5 mm drill bit to make the openings.
+11. Reassemble in reverse order. Tightening torque for PCB screws 0.5 Nm, case cover/enclosure screws 1 Nm. After you reinsert the device into the case and secure it with the screws that were removed earlier, slide the SIM cards from your mobile operator into the SIM slots, with the chips facing down and the SIM cards level with the slot. The slot accepts nanoSIM (4FF). SIM slot 1 is wired to the soldered-on modem and slot 2 to the PCIe module.
 
 ## Reset button
 
@@ -224,7 +265,7 @@ Package includes accessories that come with the device:
 - K-97 fastening set.
 - SIM ejector tool.
 
-![](./img/ltap-lte12-ax_07.webp)
+![LtAP LTE12 ax accessories: 24V 1.2A power adapter, 2 hose clamps, SIM ejector tool, K-97 fastening set](./img/ltap-lte12-ax_07.webp)
 
 ## Operating system support
 

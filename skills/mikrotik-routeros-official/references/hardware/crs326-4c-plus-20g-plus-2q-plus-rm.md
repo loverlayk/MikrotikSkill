@@ -1,8 +1,8 @@
 # CRS326-4C+20G+2Q+RM
 
-> The CRS326-4C+20G+2Q+RM is a network switch with twenty 2.5G Ethernet ports, four 2.5/10G SFP+ ports and one 100M and two 40G QSFP+ ports. The device is ready to use as a switch. See the CRS326-4C+20G+2Q+RM product...
+> User manual for the MikroTik CRS326-4C+20G+2Q+RM: first-time setup, powering, ports, mounting, configuration, reset button, accessories and safety warnings. The CRS326-4C+20G+2Q+RM is a network switch with twenty...
 
-![](./img/api_crs326-4c_20g_2q_rm.jpg)
+![CRS326-4C+20G+2Q+RM](./img/api_crs326-4c_20g_2q_rm.jpg)
 
 The CRS326-4C+20G+2Q+RM is a network switch with twenty 2.5G Ethernet ports, four 2.5/10G SFP+ ports and one 100M and two 40G QSFP+ ports. The device is ready to use as a switch. See the [CRS326-4C+20G+2Q+RM product page](https://mikrotik.com/product/crs326_4c_20g_2q_rm) for full specifications and brochures.
 
@@ -18,7 +18,7 @@ The socket-outlet shall be installed near the equipment and shall be easily acce
 In the case of device failure, please disconnect it from power. The fastest way to do so is by unplugging the power adapter from the power outlet.
 To avoid contamination of the environment, separate the device from household waste and dispose of it in a safe manner, for example, in designated areas. Become familiar with procedures for properly transporting the equipment to designated collection points in your area.
 
-![](../img/electric-shock.badge.webp)
+![Electric shock warning symbol, lightning bolt in a yellow triangle](../img/electric-shock.badge.webp)
 
  Electric shock hazard. This equipment is to be serviced by trained personnel only
 
@@ -41,7 +41,7 @@ The device is designed to use indoors and it can be mounted in a rackmount enclo
 - Attach rack ears to both sides of the device and tighten four screws to secure them in place, as shown in the picture.
 - Place the device in a rackmount enclosure and align with the holes so that the device fits conveniently.
 - Tighten screws to secure it in place.
-![](../img/worddavea344d21c67b194482b683cafba1a738.webp)
+![Rackmount ear attached to the front of the device with two screws](../img/worddavea344d21c67b194482b683cafba1a738.webp)
 
 The IP rating scale for this device is IP20. The device has no protection from water contamination, please ensure the placement of the device in a dry and ventilated environment.
 Mounting and configuration of this device should be done by a qualified person.
@@ -99,7 +99,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 Package includes the following accessories that come with the device:
 
-![](../img/image2020-2-24_14-43-42.webp)
+![CRS326-4C+20G+2Q+RM accessories: screw and feet kit K10, two IEC cords and rack ears](../img/image2020-2-24_14-43-42.webp)
 
 ## Operating system support
 

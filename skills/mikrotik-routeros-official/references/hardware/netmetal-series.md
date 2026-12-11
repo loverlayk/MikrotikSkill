@@ -1,8 +1,8 @@
 # NetMetal-series
 
-> The NetMetal is a solid and waterproof outdoor device. It has a high power wireless interface, and one Gigabit Ethernet connector, which supports MDI-X auto-detection. The device has two or three RP-SMA connectors...
+> User manual for the MikroTik NetMetal-series: first-time setup, powering, ports, mounting, configuration, buttons and regulatory compliance. The NetMetal is a solid and waterproof outdoor device.
 
-![](./img/api_rb922uags-5hpacd-nm.jpg)
+![NetMetal-series](./img/api_rb922uags-5hpacd-nm.jpg)
 
 ## [NetMetal 5](https://mikrotik.com/product/RB922UAGS-5HPacD-NM) (RB922UAGS-5HPacD-NM)
 
@@ -40,16 +40,16 @@ When mounting, please ensure that the cable feed is pointing downwards.
 The IP rating scale of this device is IP66. We recommend using Cat6 shielded cables.
 Warning! This equipment should be installed and operated with a minimum distance of 20 cm between the device and your body. Operation of this equipment in the residential environment could cause radio interference.Mounting and configuration of this device should be done by a qualified person.The mounting hose clamp is provided with the package.
 
-![](../img/worddav3ec521bfbc324e6d0ab5f0edb062be26.webp)
+![NetMetal ax on a pole with a hose clamp, TOP and BOTTOM marked](../img/worddav3ec521bfbc324e6d0ab5f0edb062be26.webp)
 
 - Guide hose clamp through the opening on the back of the device.
 - Attach to the pole or mast.
 - Align and secure by hose clamp screw using HEX3 screwdriver.
 - The device should be always placed by TOP cover facing upwards.
-![](../img/worddavda4208862be213501829bfab8cb074be.webp)
+![NetMetal ax on a pole, hose clamp through the opening on the back of the device](../img/worddavda4208862be213501829bfab8cb074be.webp)
 - When mounting on the DIN rail, please find a special bracket in the package and secure it with four screws to the back of the unit.
 
-![](../img/worddav3d7e2b3fdb928200b1ee79547d0ae2a1.webp)
+![Back of the NetMetal ax with the DIN rail bracket secured by four screws](../img/worddav3d7e2b3fdb928200b1ee79547d0ae2a1.webp)
 
 - With the attached mounting bracket you will be able to slide the device on the DIN rail.
 
@@ -87,7 +87,7 @@ To avoid pollution of the environment, please separate the device from household
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications. Operation of this equipment in a residential area is likely to cause harmful interference in which case the user will be required to correct the interference at his own expense.
 
@@ -147,7 +147,7 @@ Approved Antenna Table:
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -165,7 +165,7 @@ Approved Antenna Table:
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

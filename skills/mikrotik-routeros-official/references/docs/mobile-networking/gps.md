@@ -8,7 +8,7 @@ This section covers GPS tracking examples. Use it to send RouterOS GPS data to H
 
 <DocCardList />
 
-### Summary
+## Summary
 
 **Package requirement:** `gps`
 **Sub-menu:** `/system/gps`
@@ -16,7 +16,7 @@ This section covers GPS tracking examples. Use it to send RouterOS GPS data to H
 
 Global Positioning System (GPS) is used for determining the precise location of a GPS receiver.
 
-### Configuration Properties
+## Configuration Properties
 
 | Property | Description |
 | :-- | :-- |
@@ -29,7 +29,7 @@ Global Positioning System (GPS) is used for determining the precise location of 
 | **port** (*string*; Default: ) | Name of the USB/Serial port where the GPS receiver is connected |
 | **set-system-time** (*yes \| no*; Default: **no**) | Whether to set the router's date and time to the one received from GPS. |
 
-### Monitoring Status
+## Monitoring Status
 
 **Command:** `/system/gps/monitor`
 
@@ -57,7 +57,7 @@ Starting with the 7.1rc3 firmware release, a new parameter was added, called "da
 | **horizontal-dilution** (*decimal*) | Horizontal dilution of precision (HDOP); |
 | **data-age** (integer) | The time that has passed since the device received the last NMEA message |
 
-### Basic examples
+## Basic examples
 
 Check port usage, as only one instance can use the serial port simultaneously:
 

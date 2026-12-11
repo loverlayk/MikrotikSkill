@@ -6,7 +6,7 @@
 
 ***note**: In order to access GPIO settings, make sure that the **iot** [package](../../getting-started/installation-and-upgrade/packages/) is installed beforehand.*
 
-You can find more information about GPIO by following the [link](https://en.wikipedia.org/wiki/General-purpose_input/output).
+For more about GPIO, see [General-purpose input/output on Wikipedia](https://en.wikipedia.org/wiki/General-purpose_input/output).
 
 GPIO stands for General-Purpose Input/Output. It is a digital signal pin/pins on the routerboard that allows you to send/receive the signal. It can be useful in different scenarios, like:
 
@@ -23,7 +23,7 @@ GPIO stands for General-Purpose Input/Output. It is a digital signal pin/pins on
 
 :::
 
-### RouterOS configuration
+## RouterOS configuration
 
 **GPIO settings are available only using the CLI.**
 
@@ -38,7 +38,7 @@ GPIO settings are divided into:
 In our examples, we are using [KNOT](https://mikrotik.com/product/knot) as a reference device (with x2 analog input pins, x2 digital output pins and x1 digital input pin). Other devices may have a different pinout but the same principles apply.
 :::
 
-#### Analog pin
+### Analog pin
 
 **Sub-menu:** `/iot/gpio/analog`
 
@@ -70,7 +70,7 @@ Offset ::= [-]Num[mV]
  1 pin3                                                                                             0mV          0mV 
 ```
 
-#### Digital pin
+### Digital pin
 
 **Sub-menu:** `/iot/gpio/digital`
 
@@ -120,9 +120,9 @@ Flags: X - disabled
  2   pin6                                        output    0     
 ```
 
-### Different scenarios
+## Different scenarios
 
-#### Controlling relays
+### Controlling relays
 
 One of the scenarios for the GPIO implementation is "controlling other relays" using digital output pins. Basically, sending a "0" or "1" signal to the unit that is connected to the pin. To automate the process, you can use a [scheduler](../../system-information-and-utilities/scheduler/), which will run the script at specific times.
 
@@ -156,7 +156,7 @@ As a result, the device will automatically send a signal to the 4th pin (digital
 
 You can change the scheduled time as you see fit (depending on the requirements).
 
-#### Monitoring input signal
+### Monitoring input signal
 
 Another scenario is to "monitor input signal" using the digital input pins. You need a script that will initiate e-mail notification or MQTT/HTTPS (fetch) publish whenever the "INPUT" value changes for the pin with the direction="input" (whenever the RouterOS device receives a signal "0 or 1" from another device connected to the pin).
 
@@ -231,7 +231,7 @@ if (!$gpioscriptrunning) do=\{:set $gpioscriptrunning true;
 
 If the GPIO pin state changes more than once within milli/microseconds - the script above is going to make sure that e-mail notification is not sent more than once.
 
-#### Monitoring voltage
+### Monitoring voltage
 
 Last but not least is to "monitor voltage" using the analog pins.  You need a script that will read/monitor voltage on schedule and then send the data via e-mail, MQTT or HTTPS (fetch).
 

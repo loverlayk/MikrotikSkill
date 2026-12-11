@@ -55,10 +55,12 @@ Choose how RouterBOOT loads the operating system:
 
 Etherboot mode is a special state for a MikroTik device. You can use it to reinstall the device with Netinstall.  
 You can put the device into Etherboot mode in several ways, depending on the device you use:
+
 1. Press the Reset button and power on the device. Wait until the USR LED blinks, then stays on, and then turns off. Release the Reset button. The device boots in bootp mode to reinstall RouterOS with Netinstall.
 2. Use the serial console. When the device boots, press and hold <kbd>Control</kbd>+<kbd>E</kbd> until the device shows that it is trying the bootp protocol.
 3. Use the serial console. Press any key while the device boots, and then press <kbd>O</kbd>, <kbd>1</kbd>, and <kbd>X</kbd>.
 </ArgTableRow>
+
 <ArgTableRow arg="preboot-etherboot" typ="alt { symbolic-names: enum (disabled) { disabled:0 }
 , timeout: time [1 .. 30]
  }">Enables preboot-etherboot, which runs before the regular boot device. It works the same as `boot-device=etherboot`, but has an additional timeout value. If an IP address is not received from the Netinstall server before the timeout expires, the regular boot process starts.The preboot-etherboot configuration is stored in the BIOS, so downgrading RouterOS to an earlier version does not disable it. You can disable it from the RouterOS menu or by resetting the BIOS.Because etherboot accepts IP addresses from any BOOTP/DHCP server, use preboot-etherboot-server to start etherboot only when the address is received from the specified Netinstall server.</ArgTableRow>
@@ -81,9 +83,11 @@ You can put the device into Etherboot mode in several ways, depending on the dev
 <ArgTableRow arg="gpio-function" typ="ubit (serial1)">Specific setting for M33 devices. By default, pins 12, 13, 15, and 16 are configured for use of the second `serial1` port. You can reassign them for GPIO use in the `/iot/gpio/digital` menu.</ArgTableRow>
 <ArgTableRow arg="protected-routerboot" typ="enum (disabled | enabled)">
 Disables access to the RouterBOOT configuration over the serial console and prevents the reset button from changing boot mode (Netinstall is disabled). You can access RouterOS only with a known RouterOS user account with administrative privileges. You can disable this setting only from within RouterOS. If you lose the RouterOS password, recovery requires a full device reformat with the reset button timing procedure.
+
 - **enabled** — secure mode. RouterOS is accessible only with a valid admin-level account. Serial input is ignored, Etherboot is disabled, and RouterBOOT settings cannot be changed.
 - **disabled** — normal operation. RouterBOOT settings are accessible through the serial console, and the reset button can be used to enter Netinstall mode.
 </ArgTableRow>
+
 <ArgTableRow arg="reformat-hold-button" typ="time">
 Defines the minimum time the reset button must be held at power-on to trigger a full device reformat. The hold time must be longer than this value, but shorter than `reformat-hold-button-max`. When triggered, the device performs a complete reset operation:
 - RouterOS, all files, and configuration are permanently erased (NAND reformat).

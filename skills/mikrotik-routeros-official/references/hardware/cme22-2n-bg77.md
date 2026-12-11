@@ -1,12 +1,12 @@
 # CME22-2n-BG77
 
-> A rugged low-cost, low-bandwidth modem to connect Ethernet devices to CAT-M mobile network... on the tightest budget ever! See the CME Gateway product page for full specifications and brochures.
+> User manual for the MikroTik CME22-2n-BG77: powering, ports, mounting and grounding, configuration, buttons, accessories and safety warnings. A rugged low-cost, low-bandwidth modem to connect Ethernet devices to...
 
-![](./img/api_cme22-2n-bg77.jpg)
+![CME22-2n-BG77](./img/api_cme22-2n-bg77.jpg)
 
 A rugged low-cost, low-bandwidth modem to connect Ethernet devices to CAT-M mobile network... on the tightest budget ever! See the [CME Gateway product page](https://mikrotik.com/product/cme_gateway) for full specifications and brochures.
 
-### [CME Gateway](https://mikrotik.com/product/cme_gateway) (CME22-2n-BG77)
+## [CME Gateway](https://mikrotik.com/product/cme_gateway) (CME22-2n-BG77)
 
 ## Safety Warnings
 
@@ -40,7 +40,7 @@ A rugged low-cost, low-bandwidth modem to connect Ethernet devices to CAT-M mobi
 - The backside of the device has 2 holes, where you can input the metal ring.
 - Unscrew the metal ring to loosen it, put one end of the metal ring into the hole and wrap the ring around the pole or a mast, then screw the metal ring to tighten it up - see. 1.
 
-![](./img/image-2023-10-31_16-28-14.webp)
+![CME22-2n-BG77 pole mounting: numbered arrows at the clamp ring on the pole and at the bottom lid screws](./img/image-2023-10-31_16-28-14.webp)
 
 - Unscrew the two screws under the bottom lid. When they are loose, slightly pull down the bottom lid to open access to Ethernet ports, SIM slot and reset button - see. 2.
 
@@ -214,7 +214,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 The package includes the following accessories that come with the device:
 
-![](./img/image-2023-10-30_12-30-30.webp)
+![CME22-2n-BG77 accessories: 48 V 0.95 A power adapter, Gigabit PoE injector, metal ring](./img/image-2023-10-30_12-30-30.webp)
 
 ## Operating system support
 

@@ -1,8 +1,8 @@
 # GPeR
 
-> Gigabit Passive Ethernet Repeater. It extends an Ethernet cable by an additional hop (less than 100-150 m to regular network devices, and up to 210 m to another GPeR unit), up to 1,500 m. See the GPeR product page...
+> User manual for the MikroTik GPeR: first-time setup, powering, ports, mounting, LEDs, accessories, specifications, safety warnings and regulatory compliance. Gigabit Passive Ethernet Repeater.
 
-![](./img/api_gper.jpg)
+![GPeR](./img/api_gper.jpg)
 
 ## [GPeR](https://mikrotik.com/product/gper)
 
@@ -46,7 +46,7 @@ The maximum allowed length of a Cat6 Ethernet cable between the GPeR and the pow
 
 If the destination device does not support PoE powering, you can disable the power passthrough manually by removing both jumpers on the "**PoE out**" side. This works only if "PoE in" is served by a passive PoE source, because an 802.3af/at switch will not be able to power the GPeR itself.
 
-![](./img/worddav1600ed06c220116c4db9e8f148bef5a9.webp)
+![GPeR with the jumpers removed from the PoE out side, horizontal jumper placement marked by an asterisk](./img/worddav1600ed06c220116c4db9e8f148bef5a9.webp)
 
 When reattaching the jumpers, note the horizontal placement shown in the picture. When all four jumpers are connected, GPeR works in both directions.
 
@@ -56,7 +56,7 @@ The device is designed for indoor use, and its IP rating is IPX0. You can attach
 
 Use the [GPeR IP67 Case](https://mikrotik.com/product/gper_ip67_case) when you install the device outdoors.
 
-![](./img/worddav2ee3cd8fdebf867728370649b352b02a.webp)
+![GPeR with the wall bracket, screw and dowel](./img/worddav2ee3cd8fdebf867728370649b352b02a.webp)
 
 Use Cat5/6 cable.
 
@@ -92,19 +92,19 @@ The package includes the following accessories:
 
 Dimensions are in millimeters.
 
-![](./img/image2021-4-27_10-10-7.webp)
+![GPeR dimensions in millimeters, side and top views with PoE in and PoE out](./img/image2021-4-27_10-10-7.webp)
 
 The IP68 case can be obtained separately, https://mikrotik.com/product/gper_ip67_case
 
-![](./img/image2021-4-27_10-16-8.webp)
+![GPeR IP67 case dimensions in millimeters, 178.5 long](./img/image2021-4-27_10-16-8.webp)
 
 For more information about this product, specification and pictures please visit our web page: https://mikrotik.com/product/gper
 
 ## MikroTik mobile app
 
-![](../img/worddavea6671dfbffe714b2f3abe6d04e7ad04.badge.webp)
+![MikroTik mobile app icon](../img/worddavea6671dfbffe714b2f3abe6d04e7ad04.badge.webp)
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 Use the MikroTik smartphone app to configure your routers in the field through GPeR, or to apply the most basic initial settings for your MikroTik home access points. Scan the QR code and choose your preferred OS.
 
@@ -112,7 +112,7 @@ Use the MikroTik smartphone app to configure your routers in the field through G
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
 
@@ -138,7 +138,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -150,7 +150,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

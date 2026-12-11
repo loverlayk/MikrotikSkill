@@ -1,6 +1,6 @@
 # Groove-series
 
-> The RouterBOARD Groove comes preinstalled in an outdoor case, with a built-in wireless interface, an N-Male antenna connector, and one 10/100 Ethernet connector which supports MDI-X auto-detection. The device is...
+> User manual for the MikroTik Groove-series: first-time setup, powering, mounting, configuration, reset button, safety warnings and regulatory compliance. The RouterBOARD Groove comes preinstalled in an outdoor case,...
 
 :::info[This article covers]
 
@@ -10,7 +10,7 @@
 
 :::
 
-![](./img/api_rbgroovea-52hpn.jpg)
+![Groove-series](./img/api_rbgroovea-52hpn.jpg)
 
 The RouterBOARD Groove comes preinstalled in an outdoor case, with a built-in wireless interface, an
 N-Male antenna connector, and one 10/100 Ethernet connector which supports MDI-X auto-detection.
@@ -170,7 +170,7 @@ The same type of antenna and lower antenna gain as those listed above may also b
 
 ## UKCA Marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -188,7 +188,7 @@ The same type of antenna and lower antenna gain as those listed above may also b
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 
@@ -237,6 +237,6 @@ Hereby, Mikrotīkls SIA declares that the radio equipment type RouterBOARD is in
 
 This MikroTik device meets Maximum TX power limits per ETSI regulations. For more detailed information see Declaration of Conformity above / Dieses MikroTik-Gerät erfüllt die maximalen Sendeleistungsgrenzwerte gemäß ETSI-Bestimmungen. Weitere Informationen finden Sie oben in der Konformitätserklärung. Nähere Informationen finden Sie oben in der Konformitätserklärung / Cet appareil MikroTik respecte les limites de puissance TX maximale via les réglementations ETSI. Pour plus d'informations, voir la déclaration de conformité ci-dessus / Questo dispositivo MikroTik soddisfa i limiti di potenza massima TX tramite le normative ETSI. Per informazioni più dettagliate consultare la Dichiarazione di conformità sopra / Este dispositivo MikroTik cumple con los límites máximos de potencia TX a través de las normas ETSI. Para obtener información más detallada, consulte la Declaración de conformidad anterior / Это устройство MikroTik соответствует ограничениям максимальной мощности передачи согласно правилам ETSI. Для получения более подробной информации см. Декларацию соответствия выше.
 
-![](../img/image2020-2-6_16-24-10.badge.webp)
+![Read the instructions pictogram](../img/image2020-2-6_16-24-10.badge.webp)
 
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.

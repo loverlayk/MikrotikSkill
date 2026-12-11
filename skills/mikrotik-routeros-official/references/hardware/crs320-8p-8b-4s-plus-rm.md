@@ -1,8 +1,8 @@
 # CRS320-8P-8B-4S+RM
 
-> The first MikroTik high-power PoE++ switch – for easy and cost-effective powering of industry standard 802.3af/at/bt devices. Forget about countless power cables – create a cleaner space with PoE++! See the...
+> User manual for the MikroTik CRS320-8P-8B-4S+RM: first-time setup, powering, ports, mounting, LEDs, configuration, reset button, accessories, specifications and safety warnings. The first MikroTik high-power PoE++...
 
-![](./img/api_crs320-8p-8b-4s_rm.jpg)
+![CRS320-8P-8B-4S+RM](./img/api_crs320-8p-8b-4s_rm.jpg)
 
 ## [CRS320-8P-8B-4S+RM](https://mikrotik.com/product/crs320_8p_8b_4s_rm)
 
@@ -40,7 +40,7 @@ The first MikroTik high-power PoE++ switch – for easy and cost-effective power
 The device is designed to use indoors and it can be mounted in a rackmount enclosure using provided rack mounts, or it can be placed on the desktop. Please attach rubber pegs on the bottom of the router if the desired placement is on the flat surface or use a Phillips screwdriver to attach rackmount ears on both sides of the device if designated use is for rackmount enclosure:
 
 - Attach rack ears to both sides of the device and tighten four screws to secure them in place, as shown in the picture.
-![](../img/worddavea344d21c67b194482b683cafba1a738.webp)
+![Rackmount ear attached to the front of the device with two screws](../img/worddavea344d21c67b194482b683cafba1a738.webp)
 - Place the device in the rackmount enclosure and align with the holes so that the device fits conveniently.
 - Tighten screws to secure it in place.
 The device has no protection from water contamination, please ensure the placement of the device in a dry and ventilated environment.
@@ -98,13 +98,13 @@ Unlike our previous 802.3 af/at Power Sourcing Equipment, this is our first PoE 
 
 An **802.3 af/at/bt** device, such as the CRS504-4XQ-OUT, CRS510-8XS-2XQ-IN, or CRS504-4XQ-IN , can be connected to one of the **8B** ports, but it shouldn't be additionally connected with a grounded **PSU**.
 
-![](./img/case1.webp)
+![Use case 1: CRS320-8P-8B-4S+RM 8B ports power CRS504 and CRS510 devices, link to a grounded PSU crossed out](./img/case1.webp)
 
 #### Use case 2
 
 To power a Passive PoE device, the RBGPOE-CON-HP should be used. Grounded or floating **PSU** can be used for redundancy.
 
-![](./img/case2.webp)
+![Use case 2: CRS320-8P-8B-4S+RM feeding a NetMetal ax through RBGPOE-CON-HP, with a grounded or floating PSU](./img/case2.webp)
 
 #### Use case 3 - Special cases for 802.3 af/at Powered Device with non-isolated PoE
 
@@ -113,7 +113,7 @@ To power a Passive PoE device, the RBGPOE-CON-HP should be used. Grounded or flo
 - Grounded PSU can't be used for Powered Devices at the same time.
 - An SFP cage, USB and RS232 ports should not have a connection to the ground.
 
-![](./img/case3.webp)
+![Case 3 diagram: CRS320-8P-8B-4S+RM with non-isolated PDs, grounded PSU and RBGPOE-CON-HP](./img/case3.webp)
 
 ## Reset button
 
@@ -176,7 +176,7 @@ For more information about this product, specification and pictures please visit
 
 Package includes the following accessories that come with the device:
 
-![](../img/image2020-2-24_14-29-25.webp)
+![CRS320-8P-8B-4S+RM accessories: IEC cord and rackmount ears](../img/image2020-2-24_14-29-25.webp)
 
 See the [MikroTik wired interface compatibility](/docs/wired-connections/mikrotik-wired-interface-compatibility) table for supported SFP modules.
 

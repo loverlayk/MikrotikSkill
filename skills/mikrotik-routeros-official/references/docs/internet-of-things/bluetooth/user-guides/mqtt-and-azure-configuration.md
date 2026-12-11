@@ -2,39 +2,39 @@
 
 > Publish MikroTik MQTT data to Microsoft Azure IoT, covering Azure account setup, device credentials, and MQTT broker configuration.
 
-### Introduction
+## Introduction
 
 One of the many cloud services that you can use to monitor information that is sent by an MQTT publisher is Microsoft [Azure](https://azure.microsoft.com/en-us). This article will demonstrate how to configure both Azure and RouterOS to publish the data using the MQTT protocol. RouterOS, in this scenario, is going to act as a gateway and publish the data that is broadcasted by the BLEtag to the cloud (Azure). Azure, in this scenario, will act as an MQTT broker and MQTT subscriber (server, where data will be posted/shown).
 
-Before we proceed with the settings, you need to create an account in the Azure system. You can find more information on how to do that following this [link](https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account?icid=azurefreeaccount).
+Before we proceed with the settings, you need to create an account in the Azure system. To learn how, see [Azure account options](https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account?icid=azurefreeaccount).
 
-Azure has many different options and services that they provide and many of those options/services have a pricelist. You can find more information about pricing following the [link](https://www.azure.cn/en-us/pricing/).
+Azure has many different options and services that they provide and many of those options/services have a pricelist. See [Azure pricing](https://www.azure.cn/en-us/pricing/) for details.
 
-### Azure configuration
+## Azure configuration
 
 Once you have a subscription setup (Azure Portal>All Services>Subscriptions), you will need to configure a resource group, an IoT hub, a certificate, and a device.
 
-#### Resource Group
+### Resource Group
 
 Go to All Services>Resource groups and create one.
 
-![](../../img/azure_resources.png)
+![Azure portal Create a resource group page with subscription, resource group name and region fields](../../img/azure_resources.png)
 
 Link your IoT Hub to the previously created resource group. Do not forget to check/set up "Networking" (Network connectivity) and Management (a [subscription tier](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-scaling)) tabs.
 
-You can find more information over [here](https://learn.microsoft.com/en-us/azure/iot-hub/iot-concepts-and-iot-hub).
+For more information, see [IoT concepts and Azure IoT Hub](https://learn.microsoft.com/en-us/azure/iot-hub/iot-concepts-and-iot-hub).
 
-#### IoT Hub
+### IoT Hub
 
 Navigate to All services>IoT Hub and create one.
 
-![](../../img/azure_iothub.png)
+![Azure portal Create IoT hub page with subscription, resource group, region and IoT hub name fields](../../img/azure_iothub.png)
 
 Link your IoT Hub to the previously created resource group. Do not forget to check/set up "Networking" (Network connectivity) and Management (a subscription tier) tabs.
 
 You can find more information over here.
 
-#### Certificates
+### Certificates
 
 In this example, we will be focusing on [X.509 CA-signed](https://learn.microsoft.com/en-us/azure/iot-edge/how-to-authenticate-downstream-device?view=iotedge-2020-11#x509-ca-signed-authentication) authentication.
 
@@ -42,62 +42,62 @@ You can use [Microsoft-supplied scripts](https://learn.microsoft.com/en-us/azure
 
 After generating RootCA, go to IoT Hub>Certificates and add the certificate there:
 
-![](../../img/image2021-6-1_9-46-36.webp)
+![Azure IoT Hub Certificates page with the Add button highlighted](../../img/image2021-6-1_9-46-36.webp)
 
 After successfully adding RootCA, you will need to [prove possession](https://learn.microsoft.com/en-us/azure/iot-hub/tutorial-x509-test-certs?tabs=windows) (verify it).
 
 It is well described and shown in the [tutorial (step 3)](https://learn.microsoft.com/en-us/azure/iot-hub/tutorial-x509-test-certs?tabs=windows#step-3---prove-possession) if you are using scripts or [tutorial (step 7)](https://learn.microsoft.com/en-us/azure/iot-hub/tutorial-x509-test-certs?tabs=windows#step-7---demonstrate-proof-of-possession) if you are using open ssl.
 
-Once the certificate is successfully verified, you will need to create the [device certificate](https://learn.microsoft.com/en-us/azure/iot-hub/tutorial-x509-test-certs?tabs=windows#step-4---create-a-new-device) (or follow this [link](https://learn.microsoft.com/en-us/azure/iot-hub/tutorial-x509-test-certs?tabs=windows#step-8---create-a-device-in-your-iot-hub) if you are using open ssl).
+Once the certificate is successfully verified, you will need to create the [device certificate](https://learn.microsoft.com/en-us/azure/iot-hub/tutorial-x509-test-certs?tabs=windows#step-4---create-a-new-device) (or [create a device in your IoT hub](https://learn.microsoft.com/en-us/azure/iot-hub/tutorial-x509-test-certs?tabs=windows#step-8---create-a-device-in-your-iot-hub) if you are using OpenSSL).
 
-#### Devices
+### Devices
 
 Navigate to your IoT Hub>IoT Devices and add a new device:
 
-![](../../img/image2021-6-1_10-1-41.webp)
+![Azure Create a device form with Device ID, X.509 CA Signed authentication and IoT hub connection enabled](../../img/image2021-6-1_10-1-41.webp)
 
 Pay attention to the "Device ID" field. The Device ID should match the "Common name" for the device certificate.
 
 Chose `Authentication type=X.509 CA Signed` and save the setting.
 
-You can now generate the last required certificate - the [device certificate](https://learn.microsoft.com/en-us/azure/iot-hub/tutorial-x509-test-certs?tabs=windows#step-4---create-a-new-device) (or follow this [link](https://learn.microsoft.com/en-us/azure/iot-hub/tutorial-x509-test-certs?tabs=windows#step-8---create-a-device-in-your-iot-hub) if you are using open ssl).
+You can now generate the last required certificate - the [device certificate](https://learn.microsoft.com/en-us/azure/iot-hub/tutorial-x509-test-certs?tabs=windows#step-4---create-a-new-device) (or [create a device in your IoT hub](https://learn.microsoft.com/en-us/azure/iot-hub/tutorial-x509-test-certs?tabs=windows#step-8---create-a-device-in-your-iot-hub) if you are using OpenSSL).
 
 With this, the Azure part of the configuration is complete.
 
-### RouterOS configuration
+## RouterOS configuration
 
 :::info
 In order to configure MQTT, make sure that **iot** package is installed beforehand.
 :::
 In our example, we are using [KNOT](https://mikrotik.com/product/knot) as a gateway and a script (created specifically for the KNOT) to publish the data. In your specific application scenario, you can use any RouterOS device (with iot package installed) to post any data that you need.
 
-#### Certificates
+### Certificates
 
 Since we are using an SSL connection, we will require the previously generated device certificate and its private key. We will also be using [Baltimore CyberTrust Root certificate](https://learn.microsoft.com/en-us/azure/security/fundamentals/azure-certificate-authority-details?tabs=root-and-subordinate-cas-list).
 
 Go to the "Files" menu and add there the following certificates - *Baltimore CyberTrust Root certificate, previously generated device certificate, and its private key*.
 
-![](../../img/image2021-6-1_10-34-22.webp)
+![WinBox File List with the Baltimore CyberTrust root certificate and the device certificate and key files](../../img/image2021-6-1_10-34-22.webp)
 
 Go to System>Certificates and import all 3 files (via the "Import" button - one by one):
 
-![](../../img/image2021-6-1_10-36-54.webp)
+![WinBox Certificates list with the imported root and device certificates](../../img/image2021-6-1_10-36-54.webp)
 
 :::info
 *Double-check that the "Common Name" matches the Device ID that was configured for the device on the Azure portal. In our case, the Device ID is "testor" and it matches the "Common Name" field.*
 :::
 Make sure that both certificates are trusted (T) and that the private key (K) was added to the device certificate.
 
-#### MQTT Broker
+### MQTT Broker
 
 Navigate to IoT>MQTT and add a new broker ("+" button):
 
-![](../../img/image2021-6-1_10-44-13.webp)
+![WinBox MQTT broker dialog named Azure with the Azure IoT Hub address, port 8883, SSL, username, client ID and certificate](../../img/image2021-6-1_10-44-13.webp)
 
 - Name the broker in the "Name" field (for example, **Azure**).
 - Type in/paste Azure hostname address into the "Address" field (you can find the hostname in the IoT Hub>Overview menu):
 
-![](../../img/image2021-6-1_10-24-10.webp)
+![Azure IoT Hub Overview page with the hostname highlighted](../../img/image2021-6-1_10-24-10.webp)
 
 - Configure the port used by the broker in the "Port" field and enable SSL via SSL checkbox (Azure, in this case, uses **8883** and, since we use certificates, it requires to **enable SSL**).
 - The "Username" field should be configured the following way - `{iothubhostname}/{device_id}/?api-version=2018-06-30`, where `{iothubhostname}` is the hostname for your IoT hub and `{device_id}` is the Device ID that was set up on the Azure portal (same as the "Common Name" for the certificate and in our example, it is "testor").
@@ -105,11 +105,11 @@ Navigate to IoT>MQTT and add a new broker ("+" button):
 - "Client Id" should be the same as the Device's ID (in our example, **testor**).
 - Since SSL is used, the certificate must be selected in the "Certificate" field (select the device certificate).
 
-You can find more information about the required settings over [here](https://learn.microsoft.com/en-us/azure/iot-hub/iot-mqtt-connect-to-iot-hub#using-the-mqtt-protocol-directly-as-a-device).
+The required settings are described in [Using the MQTT protocol directly as a device](https://learn.microsoft.com/en-us/azure/iot-hub/iot-mqtt-connect-to-iot-hub#using-the-mqtt-protocol-directly-as-a-device).
 
 Click on "Apply" and "OK" to finish setting up the broker.
 
-#### MQTT Publish with a script
+### MQTT Publish with a script
 
 In order to publish data from the Bluetooth tag (in our example, TG-BT5-IN) to Azure, we will be using the script. Script example is shown below.
 
@@ -253,17 +253,17 @@ Every line that begins with the symbol `#` is instructional and it describes the
 
 2 script lines should be taken into account:
 
-```
+```ros
 :local broker "Azure"
 ```
 
 line, where you should specify the broker's name within the quotation marks `""` (in our example, **Azure**).
 
-```
+```ros
 :local topic "devices/testor/messages/events/"
 ```
 
-line, where you should specify the correct topic within the quotation marks `""`. The topic `devices/{device_id}/messages/events/` is used for publishing by Azure by default (as described in the manual [here](https://learn.microsoft.com/en-us/azure/iot-hub/iot-mqtt-connect-to-iot-hub#for-azure-iot-tools)). Do not forget to change the `{device_id}` part to the "Device ID" that was configured on your Azure portal.
+line, where you should specify the correct topic within the quotation marks `""`. The topic `devices/{device_id}/messages/events/` is used for publishing by Azure by default (as described in [Azure's MQTT documentation](https://learn.microsoft.com/en-us/azure/iot-hub/iot-mqtt-connect-to-iot-hub#for-azure-iot-tools)). Do not forget to change the `{device_id}` part to the "Device ID" that was configured on your Azure portal.
 
 The rest of the script configuration depends on the overall requirements. The script explains which exact parameters are configured to be published.
 
@@ -271,11 +271,11 @@ Navigate to System>Scripts, add a new script there, and paste the script that is
 
 To run the script, you can use the command line:
 
-```
+```ros
 /system script run script1
 ```
 
-### Verification
+## Verification
 
 There are many different ways to view the received/published message on the Azure portal. Please check Azure tutorials on the options you have.
 
@@ -285,8 +285,8 @@ Download the program and connect it to your [IoT Hub](https://marketplace.visual
 
 Once the IoT Hub is added, you can start monitoring the endpoint:
 
-![](../../img/image2021-6-14_10-47-6.webp)
+![Visual Studio Code Azure IoT Hub device menu with Start Monitoring Built-in Event Endpoint highlighted](../../img/image2021-6-14_10-47-6.webp)
 
 And you can view published messages in the "OUTPUT" section as shown in the screenshot below:
 
-![](../../img/image2021-6-1_11-39-43.webp)
+![Visual Studio Code output showing JSON messages received from the device on the IoT Hub](../../img/image2021-6-1_11-39-43.webp)

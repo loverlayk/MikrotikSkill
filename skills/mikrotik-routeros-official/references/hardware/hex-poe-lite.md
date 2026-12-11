@@ -1,8 +1,8 @@
 # hEX PoE lite
 
-> The hEX PoE lite is a router with five Ethernet ports. It has one USB 2.0 port and supports PoE power output to ports 2-5 (500 mA maximum per port). See the hEX PoE lite product page for full specifications and...
+> User manual for the MikroTik hEX PoE lite (RB750UPr2): first-time setup, powering, ports, configuration, reset button, specifications, safety warnings and regulatory compliance. The hEX PoE lite is a router with five...
 
-![](./img/api_rb750upr2.jpg)
+![hEX PoE lite](./img/api_rb750upr2.jpg)
 
 ## [hEX PoE lite](https://mikrotik.com/product/RB750UPr2) (RB750UPr2)
 
@@ -80,7 +80,7 @@ To avoid pollution of the environment, please separate the device from household
 
 ## Federal Communication Commission Interference Statement
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
@@ -103,7 +103,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 ## UKCA Marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -115,7 +115,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

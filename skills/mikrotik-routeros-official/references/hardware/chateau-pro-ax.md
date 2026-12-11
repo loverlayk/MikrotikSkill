@@ -1,8 +1,8 @@
 # Chateau PRO ax
 
-> A Wi-Fi 6 home access point for the advanced users – it comes with an exceptionally powerful wireless system and a matching CPU. See the Chateau PRO ax product page for full specifications and brochures.
+> User manual for the MikroTik Chateau PRO ax (H53UiG-5HaxQ2HaxQ): first-time setup, powering, ports, mounting, LEDs, configuration, buttons, accessories, specifications and safety warnings. A Wi-Fi 6 home access point...
 
-![](./img/api_h53uig-5haxq2haxq.jpg)
+![Chateau PRO ax](./img/api_h53uig-5haxq2haxq.jpg)
 
 ## [Chateau PRO ax](https://mikrotik.com/product/chateau_pro_ax) (H53UiG-5HaxQ2HaxQ)
 
@@ -45,7 +45,7 @@ A Wi-Fi 6 home access point for the advanced users – it comes with an exceptio
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan the QR code and choose your preferred OS.
 - Install and open the application.
@@ -92,13 +92,13 @@ The Default configuration for the Mode button is dark mode - to turn off all LED
 
 The sync button is located on the top of the unit. WPS Sync button, if configured on the wireless interface, can be used to connect new clients.
 
-![](../img/worddav5849550989789eb95a4b8e4d12bd44b3.badge.webp)
+![WPS button symbol](../img/worddav5849550989789eb95a4b8e4d12bd44b3.badge.webp)
 
 - Press and hold the WPS button for 1 – 5 seconds to enable WPS for wireless interfaces.
 
 ## Front LED status
 
-![](../img/image2022-6-13_14-45.webp)
+![Front LED symbols: wireless, Ethernet, system and signal strength indicators numbered 1 to 4](../img/image2022-6-13_14-45.webp)
 
 - Wireless network activity.
 - Ethernet port activity.

@@ -1,6 +1,6 @@
 # LHG-series
 
-> Exposure to Radio Frequency Radiation: This MikroTik equipment complies with the FCC, IC, and European Union radiation exposure limits set forth for an uncontrolled environment. This MikroTik device should be...
+> User manual for the MikroTik LHG-series: first-time setup, powering, ports, mounting, configuration, reset button, accessories, specifications, safety warnings and regulatory compliance.
 
 :::info[This article covers]
 
@@ -47,40 +47,40 @@
 
 - Attach the two legs to the LHG case.
 
-![](./img/api_rblhg-5nd.jpg)
+![LHG dish with two legs attached, front view](./img/api_rblhg-5nd.jpg)
 
 ## [LHG 5](https://mikrotik.com/product/RBLHG-5nD) (RBLHG-5nD)
 
 - Snap the assembled LHG unit to the grid in the appropriate locations.
 - Fix the legs in place with two self-thread screws (Use Phillips screwdriver PH2).
-![](../img/image2021-7-22_11-1-5.webp)
+![LHG-5axD leg socket with a red arrow at the attachment point](../img/image2021-7-22_11-1-5.webp)
 
 The device is designed to be mounted on the pole using zip ties or steel clamps as shown in the picture. The clamping diameter with provided steel clamps is 35 – 70 mm.
 
-![](../img/image2021-7-22_10-56-42.webp)
+![LHG-5axD on a pole with two clamps, numbered arrows at the device, the pole and the clamps](../img/image2021-7-22_10-56-42.webp)
 
 - Guide provided steel clamps through the unit.
 - Attach the device to the pole.
 - Align and tighten the clamps to secure the device.Optional: If required, before mounting the unit, you can insert the included 5-degree adjustment adapter into the top or bottom slot where the mounting ring is inserted. This will create an additional upward or downward angle when the unit is tightened to a vertical pole.
 
-![](../img/worddav0145d1f797f63ac04a8fcff37dee1617.webp)
+![LHG-5axD mounting ring slot where the adapter is inserted, top or bottom](../img/worddav0145d1f797f63ac04a8fcff37dee1617.webp)
 
 The device includes a grounding connection (marked ⏚) which you should connect to the grounding installation of the tower or building where the device will be used. This is to substantially reduce the risk of ESD and lightning damage.
 Warning! This equipment should be installed and operated with a minimum distance of 40 cm between the device and your body. The operation of this equipment in the residential environment could cause radio interference.
 
 Connect the Ethernet cable to the Ethernet port located under the door and guide through the leg as shown in the picture:
 
-![](../img/image2021-7-22_11-6-14.webp)
+![LHG-5axD rear with the cable running under the door and through the leg](../img/image2021-7-22_11-6-14.webp)
 
 Additional mounting brackets can be purchased separately:
 
 LHG mount
 
-![](./img/image2021-7-22_11-10-57.webp)
+![LHG mount bracket with U bolt, nuts and screws](./img/image2021-7-22_11-10-57.webp)
 
 solidMOUNT
 
-![](./img/image2021-7-22_11-11-40.webp)
+![solidMOUNT bracket with U bolt, screws and hex key](./img/image2021-7-22_11-11-40.webp)
 
 ## Powering
 
@@ -139,11 +139,11 @@ The device supports RouterOS v7 and above. The specific factory-installed versio
 
 ## MikroTik mobile app
 
-![](../img/worddavea6671dfbffe714b2f3abe6d04e7ad04.badge.webp)
+![MikroTik mobile app icon](../img/worddavea6671dfbffe714b2f3abe6d04e7ad04.badge.webp)
 
-![](../img/worddavec48bf5aa3b860afa9fcb97cf4aca652.webp)
+![Download on the App Store](../img/worddavec48bf5aa3b860afa9fcb97cf4aca652.webp)
 
-![](../img/worddave70ad1e3c5acf51ccbd4a9d382cadd85.webp)
+![Get it on Google Play](../img/worddave70ad1e3c5acf51ccbd4a9d382cadd85.webp)
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
@@ -158,7 +158,7 @@ To avoid pollution of the environment, please separate the device from household
 | LHG 5 ac | TV7LHG5ACD |
 | LHG HP5 | TV7LHG5HPND |
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 **LHG 5** and **LHG 5 ac** has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
@@ -208,7 +208,7 @@ Les dispositifs fonctionnant dans la bande de 5 150 a 5 250 MHz sont reserves un
 
 ## UKCA Marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -224,7 +224,7 @@ Les dispositifs fonctionnant dans la bande de 5 150 a 5 250 MHz sont reserves un
 
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу.
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
@@ -274,6 +274,6 @@ Hereby, Mikrotīkls SIA declares that the radio equipment type RouterBOARD is in
 
 This MikroTik device meets Maximum TX power limits per ETSI regulations. For more detailed information see Declaration of Conformity above / Dieses MikroTik-Gerät erfüllt die maximalen Sendeleistungsgrenzwerte gemäß ETSI-Bestimmungen. Weitere Informationen finden Sie oben in der Konformitätserklärung. Nähere Informationen finden Sie oben in der Konformitätserklärung / Cet appareil MikroTik respecte les limites de puissance TX maximale via les réglementations ETSI. Pour plus d'informations, voir la déclaration de conformité ci-dessus / Questo dispositivo MikroTik soddisfa i limiti di potenza massima TX tramite le normative ETSI. Per informazioni più dettagliate consultare la Dichiarazione di conformità sopra / Este dispositivo MikroTik cumple con los límites máximos de potencia TX a través de las normas ETSI. Para obtener información más detallada, consulte la Declaración de conformidad anterior / Это устройство MikroTik соответствует ограничениям максимальной мощности передачи согласно правилам ETSI. Для получения более подробной информации см. Декларацию соответствия выше.
 
-![](../img/image2020-2-6_16-24-10.badge.webp)
+![Read the instructions pictogram](../img/image2020-2-6_16-24-10.badge.webp)
 
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.

@@ -1,8 +1,8 @@
 # CSS326-24G-2S+RM
 
-> The CSS is a switch with 24 Gigabit Ethernet ports and two SFP+ ports. All ports are connected through a switch chip. The device runs SwOS operating system, specifically made for Switches. See the CSS326-24G-2S+RM...
+> User manual for the MikroTik CSS326-24G-2S+RM: first-time setup, powering, ports, mounting, reset button, specifications and safety warnings. The CSS is a switch with 24 Gigabit Ethernet ports and two SFP+ ports.
 
-![](./img/api_css326-24g-2s_rm.jpg)
+![CSS326-24G-2S+RM](./img/api_css326-24g-2s_rm.jpg)
 
 The CSS is a switch with 24 Gigabit Ethernet ports and two SFP+ ports. All ports are connected through a switch chip. The device runs SwOS operating system, specifically made for Switches. See the [CSS326-24G-2S+RM product page](https://mikrotik.com/product/CSS326-24G-2SplusRM) for full specifications and brochures.
 
@@ -58,7 +58,7 @@ The device is designed to use indoors and it can be mounted in a rackmount enclo
 
 - Attach rack ears to both sides of the device and tighten four screws to secure them in place, as shown in the picture.
 
-![](../img/worddavea344d21c67b194482b683cafba1a738.webp)
+![Rackmount ear attached to the front of the device with two screws](../img/worddavea344d21c67b194482b683cafba1a738.webp)
 
 - Place the device in a rackmount enclosure and align with the holes so that the device fits conveniently.
 - Tighten screws to secure it in place.

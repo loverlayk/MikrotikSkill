@@ -51,6 +51,7 @@ Redistribute DNS server information using RADVD.
 - `yes` - advertise DNS servers installed on the router.
 - `self` - advertise the interface link-local address as the DNS service provider.
 </ArgTableRow>
+
 <ArgTableRow arg="managed-address-configuration" typ="bool">Indicates whether hosts should use stateful autoconfiguration (DHCPv6) to obtain addresses. See [RFC 3315](https://tools.ietf.org/html/rfc3315).</ArgTableRow>
 <ArgTableRow arg="other-configuration" typ="bool">Indicates whether hosts should use stateful autoconfiguration to obtain additional information, excluding addresses. See [RFC 3315](https://tools.ietf.org/html/rfc3315).</ArgTableRow>
 <ArgTableRow arg="dns" typ="multi { address: address (flags=6)

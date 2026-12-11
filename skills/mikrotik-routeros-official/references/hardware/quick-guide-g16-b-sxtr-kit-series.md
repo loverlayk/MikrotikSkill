@@ -1,10 +1,10 @@
 # Quick Guide G16-b - SXTR kit series
 
-> Models: RBSXTR&R11e-LTE6 (SXT LTE6 kit), RBSXTR&R11e-LTE-US (SXT LTE kit), RBSXTR&R11e-LTE (SXT LTE kit), RBSXTR&R11e-4G (SXT 4G kit)
+> Quick guide G16-b with first steps, safety and regulatory information for the MikroTik RBSXTR&R11e-LTE6 (SXT LTE6 kit), RBSXTR&R11e-LTE-US (SXT LTE kit), RBSXTR&R11e-LTE (SXT LTE kit) and RBSXTR&R11e-4G (SXT 4G kit).
 
 **Models: RBSXTR&R11e-LTE6 (SXT LTE6 kit), RBSXTR&R11e-LTE-US (SXT LTE kit), RBSXTR&R11e-LTE (SXT LTE kit), RBSXTR&R11e-4G (SXT 4G kit)**
 
-![](./img/mt_logo_arrow.png)
+![MikroTik logo](./img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -21,7 +21,7 @@ It is the end users' responsibility to follow local country regulations, includi
 *Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
 *If you need help with configuration, please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/en.badge.png)
+![QR code for the latest online version of the manual](./img/qr/en.badge.png)
 
 This device accepts input of 24 V DC, 1.2 A power adapter connected to PoE, which is provided in the original packaging of this device. When using a PoE injector and a different power source, the range is 12-57 V (direct current).
 
@@ -55,6 +55,7 @@ This device accepts input of 24 V DC, 1.2 A power adapter connected to PoE, whic
 **Exposure to Radio Frequency Radiation:** This MikroTik equipment complies with the FCC, IC, and European Union radiation exposure limits set forth for an uncontrolled environment. This MikroTik device should be installed and operated no closer than 120 centimeters from your body, occupational user, or the general public.
 
 Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
+
 ## BG - Български. Бързо ръководство
 
 :::warning
@@ -69,7 +70,7 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [https://mt.lv/help-bg](https://mt.lv/help-bg)*
 *Ако имате нужда от помощ при конфигуриране, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/bg.badge.png)
+![QR code for the latest online version of the manual](./img/qr/bg.badge.png)
 
 Това устройство приема вход от 24 V DC, 1.2 A захранващ адаптер, свързан към PoE, който се предлага в оригиналната опаковка на това устройство. Когато използвате PoE инжектор и различен източник на захранване, обхватът е 12-57 V (постоянен ток).
 
@@ -103,6 +104,7 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 **Излагане на радиочестотно излъчване:** Това оборудване MikroTik отговаря на ограниченията за радиация на радиационната радиация FCC, IC и Европейския съюз, определени за неконтролирана среда. Това устройство MikroTik трябва да бъде инсталирано и експлоатирано на не по-малко от 120 сантиметра от вашето тяло, професионален потребител или широката общественост.
 
 Производител: Mikrotikls SIA, Unijas 2, Рига, Латвия, LV1039.
+
 ## CS - Česko. Rychlý průvodce
 
 :::warning
@@ -118,7 +120,7 @@ Tento Stručný průvodce se týká modelu: RBSXTR&R11e-LTE6 (SXT LTE6 kit), RBS
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)*
 *Pokud potřebujete pomoc s konfigurací, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/cs.badge.png)
+![QR code for the latest online version of the manual](./img/qr/cs.badge.png)
 
 Toto zařízení přijímá vstup 24 V DC, 1.2 A napájecí adaptér připojený k PoE, který je součástí originálního balení tohoto zařízení. Při použití injektoru PoE a jiného zdroje energie je dosah 12-57 V (stejnosměrný proud).
 
@@ -152,6 +154,7 @@ Toto zařízení přijímá vstup 24 V DC, 1.2 A napájecí adaptér připojený
 **Vystavení vysokofrekvenčnímu záření:** Toto zařízení MikroTik splňuje limity pro ozáření FCC, IC a Evropské unie stanovené pro nekontrolované prostředí. Toto zařízení MikroTik by mělo být instalováno a provozováno dále než 120 centimetrů od těla, profesionálního uživatele nebo široké veřejnosti.
 
 Výrobce: Mikrotikls SIA, Unijas 2, Riga, Lotyšsko, LV1039.
+
 ## DA - Dansk. Hurtig guide
 
 :::warning
@@ -166,7 +169,7 @@ Det er slutbrugerens ansvar at følge lokale landets regler, herunder drift inde
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)*
 *Hvis du har brug for hjælp til konfiguration, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/da.badge.png)
+![QR code for the latest online version of the manual](./img/qr/da.badge.png)
 
 Denne enhed accepterer indgang på 24 V DC, 1,2 En strømadapter, der er tilsluttet PoE, og som leveres i denne enheds originale emballage. Når du bruger en PoE-injektor og en anden strømkilde, er området 12-57 V (jævnstrøm).
 
@@ -200,6 +203,7 @@ Denne enhed accepterer indgang på 24 V DC, 1,2 En strømadapter, der er tilslut
 **Eksponering for radiofrekvensstråling:** Dette MikroTik-udstyr overholder FCC, IC og EU's strålingseksponeringsgrænser, der er fastsat for et ukontrolleret miljø. Denne MikroTik-enhed skal installeres og betjenes ikke nærmere 120 centimeter fra din krop, erhvervsbruger eller offentligheden.
 
 Producent: Mikrotikls SIA, Unijas 2, Riga, Letland, LV1039.
+
 ## DE - Deutsche. Kurzanleitung
 
 :::warning
@@ -215,7 +219,7 @@ Diese Kurzanleitung behandelt das Modell: RBSXTR&R11e-LTE6 (SXT LTE6 kit), RBSXT
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de)*
 *Wenn Sie Hilfe bei der Konfiguration benötigen, wenden Sie sich an einen Berater unter [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/de.badge.png)
+![QR code for the latest online version of the manual](./img/qr/de.badge.png)
 
 Dieses Gerät akzeptiert Eingänge von 24 V DC, 1,2 A Netzteil, das an PoE angeschlossen ist und in der Originalverpackung dieses Geräts enthalten ist. Bei Verwendung eines PoE-Injektors und einer anderen Stromquelle liegt der Bereich zwischen 12 und 57 V (Gleichstrom).
 
@@ -249,6 +253,7 @@ Dieses Gerät akzeptiert Eingänge von 24 V DC, 1,2 A Netzteil, das an PoE anges
 **Exposition gegenüber hochfrequenter Strahlung:** Dieses MikroTik-Gerät entspricht den FCC-, IC- und EU-Grenzwerten für die Strahlenexposition in unkontrollierten Umgebungen. Dieses MikroTik-Gerät sollte nicht näher als 120 Zentimeter von Ihrem Körper, berufsmäßigen Verwender oder der Öffentlichkeit entfernt installiert und betrieben werden.
 
 Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
+
 ## EL - Ελληνικά. Γρήγορος οδηγός
 
 :::warning
@@ -264,7 +269,7 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)*
 *Εάν χρειάζεστε βοήθεια με τη διαμόρφωση, αναζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/el.badge.png)
+![QR code for the latest online version of the manual](./img/qr/el.badge.png)
 
 Αυτή η συσκευή δέχεται είσοδο τροφοδοτικού 24 V DC, 1.2 A συνδεδεμένο με PoE, ο οποίος παρέχεται στην αρχική συσκευασία αυτής της συσκευής. Όταν χρησιμοποιείτε εγχυτήρα PoE και διαφορετική πηγή ισχύος, το εύρος είναι 12-57 V (συνεχές ρεύμα).
 
@@ -298,6 +303,7 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 **Έκθεση σε ακτινοβολία ραδιοσυχνοτήτων:** Αυτός ο εξοπλισμός MikroTik συμμορφώνεται με τα όρια έκθεσης ακτινοβολίας FCC, IC και Ευρωπαϊκής Ένωσης που καθορίζονται για ανεξέλεγκτο περιβάλλον. Αυτή η συσκευή MikroTik πρέπει να εγκατασταθεί και να λειτουργήσει σε απόσταση μικρότερη από 120 εκατοστά από το σώμα σας, το επαγγελματικό χρήστη ή το ευρύ κοινό.
 
 Κατασκευαστής: Mikrotikls SIA, Unijas 2, Ρίγα, Λετονία, LV1039.
+
 ## ES - Español. Guía rápida
 
 :::warning
@@ -313,7 +319,7 @@ Esta guía rápida cubre el modelo: RBSXTR&R11e-LTE6 (SXT LTE6 kit), RBSXTR&R11e
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)*
 *Si necesita ayuda con la configuración, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/es.badge.png)
+![QR code for the latest online version of the manual](./img/qr/es.badge.png)
 
 Este dispositivo acepta entradas de 24 V CC, un adaptador de corriente de 1.2 A conectado a PoE, que se proporciona en el embalaje original de este dispositivo. Cuando se usa un inyector PoE y una fuente de alimentación diferente, el rango es de 12-57 V (corriente continua).
 
@@ -361,6 +367,7 @@ Fabricante: Mikrotikls SIA, Unijas 2, Riga, LV-1039, Latvia.
 País De Origen: Letonia; Lituania; China (Republica Popular); Estados Unidos De America; Mexico.
 
 Por favor contacte a su distribuidor local para preguntas regionales específicas. La lista de importadores se puede encontrar en nuestra página de inicio – https://mikrotik.com/buy/latinamerica/mexico.
+
 ## ET - Eestlane. Kiirjuhend
 
 :::warning
@@ -376,7 +383,7 @@ See lühijuhend hõlmab mudelit: RBSXTR&R11e-LTE6 (SXT LTE6 kit), RBSXTR&R11e-LT
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)*
 *Kui vajate seadistamisel abi, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/et.badge.png)
+![QR code for the latest online version of the manual](./img/qr/et.badge.png)
 
 See seade võtab vastu 24 V alalisvoolu, 1.2 PoE-ga ühendatud toiteadapterit, mis on selle seadme originaalpakendis. Kui kasutate PoE pihusti ja teist toiteallikaga, vahemik on 12-57 V (alalisvool).
 
@@ -410,6 +417,7 @@ See seade võtab vastu 24 V alalisvoolu, 1.2 PoE-ga ühendatud toiteadapterit, m
 **Raadiosagedusliku kiirgusega kokkupuude:** see MikroTik seade vastab FCC, IC ja Euroopa Liidu kiirguskontrolli piirnormidele, mis on kehtestatud kontrollimatu keskkonna jaoks. Seda MikroTiku seadet tuleks paigaldada ja kasutada mitte kaugemal kui 120 sentimeetrit kehast, tööga seotud kasutajast või üldsusest.
 
 Tootja: Mikrotikls SIA, Unijas 2, Riia, Läti, LV1039.
+
 ## FI - Suomalainen. Pikaopas
 
 :::warning
@@ -425,7 +433,7 @@ Tämä pikaopas kattaa mallin: RBSXTR&R11e-LTE6 (SXT LTE6 kit), RBSXTR&R11e-LTE-
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)*
 *Jos tarvitset apua konfiguroinnissa, kysy neuvoa antajalta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/fi.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fi.badge.png)
 
 Tämä laite hyväksyy PoE: hen kytketyn 24 V DC: n, 1.2 virtalähteen, joka on laitteen alkuperäispakkauksessa. Käytettäessä PoE-injektoria ja toista virtalähdettä, alue on 12-57 V (tasavirta).
 
@@ -459,6 +467,7 @@ Tämä laite hyväksyy PoE: hen kytketyn 24 V DC: n, 1.2 virtalähteen, joka on 
 **Radiotaajuussäteilyaltistus:** Tämä MikroTik-laite on FCC: n, IC: n ja Euroopan unionin säteilyaltistusrajojen mukainen, jotka on asetettu hallitsemattomalle ympäristölle. Tämä MikroTik-laite tulisi asentaa ja käyttää vain lähempänä kuin 120 senttimetriä kehosta, ammattilaisista käyttäjistä tai yleisöstä.
 
 Valmistaja: Mikrotikls SIA, Unijas 2, Riika, Latvia, LV1039.
+
 ## FR - Français. Guide rapide
 
 :::warning
@@ -473,7 +482,7 @@ Il est de la responsabilité des utilisateurs finaux de suivre les réglementati
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)*
 *Si vous avez besoin d'aide pour la configuration, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/fr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fr.badge.png)
 
 Cet appareil accepte une entrée d'alimentation 24 V CC, 1.2 A connectée à PoE, qui est fournie dans l'emballage d'origine de cet appareil. Lorsque vous utilisez un injecteur PoE et une source d'alimentation différente, la plage est de 12 à 57 V (courant continu).
 
@@ -507,6 +516,7 @@ Cet appareil accepte une entrée d'alimentation 24 V CC, 1.2 A connectée à PoE
 **Exposition aux rayonnements radiofréquences:** cet équipement MikroTik est conforme aux limites d'exposition aux rayonnements FCC, IC et Union européenne établies pour un environnement non contrôlé. Cet appareil MikroTik doit être installé et utilisé à au moins 120 centimètres de votre corps, de l'utilisateur professionnel ou du grand public.
 
 Fabricant: Mikrotikls SIA, Unijas 2, Riga, Lettonie, LV1039.
+
 ## HR - Hrvatski. Brzi vodič
 
 :::warning
@@ -522,7 +532,7 @@ Ovaj kratki vodič pokriva model: RBSXTR&R11e-LTE6 (SXT LTE6 kit), RBSXTR&R11e-L
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)*
 *Ako vam je potrebna pomoć u vezi s konfiguracijom, potražite savjetnika [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/hr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hr.badge.png)
 
 Ovaj uređaj prihvaća ulaz od 24 V DC, 1.2 A adapter za napajanje spojen na PoE, koji je isporučen u originalnom pakiranju ovog uređaja. Kada koristite PoE injektor i drugi izvor napajanja, raspon je 12-57 V (istosmjerna struja).
 
@@ -556,6 +566,7 @@ Ovaj uređaj prihvaća ulaz od 24 V DC, 1.2 A adapter za napajanje spojen na PoE
 **Izloženost radiofrekvencijskom zračenju:** Ova oprema MikroTik udovoljava ograničenjima izloženosti zračenju FCC, IC i Europske unije utvrđenim za nekontrolirano okruženje. Ovaj MikroTik uređaj treba instalirati i upravljati ne više od 120 centimetara od vašeg tijela, profesionalnog korisnika ili šire javnosti.
 
 Proizvođač: Mikrotikls SIA, Unijas 2, Riga, Latvija, LV1039.
+
 ## HU - Magyar. Gyors útmutató
 
 :::warning
@@ -571,7 +582,7 @@ Ez a Gyors útmutató a következőre vonatkozik: RBSXTR&R11e-LTE6 (SXT LTE6 kit
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)*
 *Ha segítségre van szüksége a konfigurálás során, kérjen tanácsadót a [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/hu.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hu.badge.png)
 
 Ez az eszköz elfogadja a 24 V DC, 1.2 A PoE-hez csatlakoztatott hálózati adaptert, amelyet az eszköz eredeti csomagolásában talál. Amikor egy PoE injektorral és egy másik áramforrás, a tartomány 12-57 V (egyenáram).
 
@@ -605,6 +616,7 @@ Ez az eszköz elfogadja a 24 V DC, 1.2 A PoE-hez csatlakoztatott hálózati adap
 **Rádiófrekvencia-sugárzás:** Ez a MikroTik berendezés megfelel az FCC, IC és az Európai Unió sugárterhelési határértékeinek, amelyeket egy ellenőrizetlen környezetre vonatkoznak. Ezt a MikroTik készüléket a testétől, a munkahelyi használótól vagy a lakosságtól legfeljebb 120 centiméter távolságra kell telepíteni és működtetni.
 
 Gyártó: Mikrotikls SIA, Unijas 2, Riga, Lettország, LV1039.
+
 ## IT - Italiano. Guida veloce
 
 :::warning
@@ -620,7 +632,7 @@ Questa guida rapida copre il modello: RBSXTR&R11e-LTE6 (SXT LTE6 kit), RBSXTR&R1
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)*
 *Se hai bisogno di aiuto con la configurazione, consulta un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/it.badge.png)
+![QR code for the latest online version of the manual](./img/qr/it.badge.png)
 
 Questo dispositivo accetta input di 24 V DC, 1.2 A adattatore di alimentazione collegato a PoE, fornito nella confezione originale di questo dispositivo. Quando si utilizza un iniettore PoE e una fonte di alimentazione diversa, l'intervallo è 12-57 V (corrente continua).
 
@@ -656,6 +668,7 @@ Questo dispositivo accetta input di 24 V DC, 1.2 A adattatore di alimentazione c
 Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 
 \#
+
 ## IS - Íslensku. Fljótur leiðarvísir
 
 :::warning
@@ -671,7 +684,7 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is)*
 *Ef þú þarft hjálp við stillingar, vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/is.badge.png)
+![QR code for the latest online version of the manual](./img/qr/is.badge.png)
 
 Þetta tæki tekur inntak 24 V DC, 1.2 rafmagns millistykki sem er tengt við PoE, sem er í upprunalegum umbúðum þessa tækis. Þegar þú notar PoE inndælingartæki og annan aflgjafa er sviðið 12-57 V (jafnstraumur).
 
@@ -705,6 +718,7 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 **Útsetning fyrir útvarpsbylgjugeislun:** Þessi MikroTik búnaður er í samræmi við FCC, IC og geislunarmörk Evrópusambandsins sem sett eru fyrir stjórnlaust umhverfi. Þetta MikroTik tæki ætti að vera sett upp og starfrækt ekki nær 120 sentímetrum frá líkama þínum, atvinnu notanda eða almenningi.
 
 Framleiðandi: Mikrotikls SIA, Unijas 2, Riga, Lettlandi, LV1039.
+
 ## NO - Norsk. Hurtiginnføring
 
 :::warning
@@ -719,7 +733,7 @@ Det er sluttbrukerens ansvar å følge lokale landsbestemmelser, inkludert drift
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)*
 *Hvis du trenger hjelp med konfigurering, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/no.badge.png)
+![QR code for the latest online version of the manual](./img/qr/no.badge.png)
 
 Denne enheten aksepterer inngang på 24 V DC, 1.2 En strømadapter koblet til PoE, som følger med originalemballasjen til denne enheten. Når du bruker en PoE-injektor og en annen strømkilde, er rekkevidden 12-57 V (likestrøm).
 
@@ -753,6 +767,7 @@ Denne enheten aksepterer inngang på 24 V DC, 1.2 En strømadapter koblet til Po
 **Eksponering for radiofrekvensstråling:** Dette MikroTik-utstyret er i samsvar med FCC, IC og EUs strålingseksponeringsgrenser som er angitt for et ukontrollert miljø. Denne MikroTik-enheten skal installeres og betjenes ikke nærmere enn 120 centimeter fra kroppen din, yrkesbrukeren eller allmennheten.
 
 Produsent: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
+
 ## LT - Lietuvis. Trumpas vadovas
 
 :::warning
@@ -768,7 +783,7 @@ Galutiniai vartotojai privalo laikytis vietos įstatymų, įskaitant veikimą te
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)*
 *Jei jums reikia pagalbos dėl konfigūracijos, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/lt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lt.badge.png)
 
 Šis prietaisas priima 24 V DC, 1.2 maitinimo adapterį, prijungtą prie „PoE“, pateiktą originalioje šio prietaiso pakuotėje. Naudojant „PoE“ purkštuvą ir kitą energijos šaltinį, diapazonas yra 12–57 V (nuolatinė srovė).
 
@@ -802,6 +817,7 @@ Galutiniai vartotojai privalo laikytis vietos įstatymų, įskaitant veikimą te
 **Radijo dažnio spinduliuotės poveikis:** Ši „MikroTik“ įranga atitinka FCC, IC ir Europos Sąjungos radiacijos poveikio ribas, nustatytas nekontroliuojamai aplinkai. Šis „MikroTik“ prietaisas turėtų būti įmontuotas ir valdomas ne arčiau kaip 120 centimetrų atstumu nuo jūsų kūno, profesinio vartotojo ar plačiosios visuomenės.
 
 Gamintojas: Mikrotikls SIA, Unijas 2, Ryga, Latvija, LV1039.
+
 ## LV - Latviešu. Īsa rokasgrāmata
 
 :::warning
@@ -817,7 +833,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 *Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv)*
 *Ja jums ir nepieciešama palīdzība ierīces uzstādīšanā, lūdzu, konsultējieties ar konsultantiem [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/lv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lv.badge.png)
 
 Šī ierīce darbojas ar 24 V DC, 1.2 barošanas adapteri, kas tiek pievienots PoE inžektoram, atrodas šīs ierīces oriģinālajā iepakojumā. Izmantojot PoE inžektoru ar citu enerģijas avotu, ierīce darbojas līdzstrāvas diapazonā 12-57 V.
 
@@ -851,6 +867,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 **Radiofrekvences starojuma iedarbība:** Šī MikroTik iekārta atbilst FCC, IC un Eiropas Savienības radiācijas iedarbības ierobežojumiem, kas noteikti nekontrolētai videi. Šī MikroTik ierīce jāuzstāda un jādarbina ne tuvāk par 120 centimetriem no ķermeņa, profesionāla lietotāja vai plašas sabiedrības.
 
 Ražotājs: Mikrotikls SIA, Ūnijas 2, Rīga, Latvija, LV1039.
+
 ## MT - Malti. Gwida Quick
 
 :::warning
@@ -866,7 +883,7 @@ Din il-Gwida Quick tkopri l-mudell: RBSXTR&R11e-LTE6 (SXT LTE6 kit), RBSXTR&R11e
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)*
 *Jekk għandek bżonn għajnuna fil-konfigurazzjoni, jekk jogħġbok tfittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/mt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/mt.badge.png)
 
 Dan l-apparat jaċċetta input ta ’24 V DC, 1.2 A adapter tal-enerġija konness mal-PoE, li huwa pprovdut fl-imballaġġ oriġinali ta’ dan l-apparat. Meta tuża injettur PoE u sors ta 'enerġija differenti, il-firxa hija 12-57 V (kurrent dirett).
 
@@ -900,6 +917,7 @@ Dan l-apparat jaċċetta input ta ’24 V DC, 1.2 A adapter tal-enerġija konnes
 **Esponiment għal Radjazzjoni ta 'Frekwenza tar-Radju:** Dan it-tagħmir MikroTik jikkonforma mal-limiti ta' esponiment ta 'FCC, IC u l-Unjoni Ewropea għar-radjazzjoni stabbiliti għal ambjent mhux kontrollat. Dan l-apparat MikroTik għandu jkun installat u jitħaddem mhux eqreb minn 120 ċentimetru minn ġismek, l-utent okkupazzjonali jew il-pubbliku ġenerali.
 
 Manifattur: Mikrotikls SIA, Unijas 2, Riga, il-Latvja, LV1039.
+
 ## NL - Nederlands. Snelgids
 
 :::warning
@@ -914,7 +932,7 @@ Het is de verantwoordelijkheid van de eindgebruiker om de lokale landelijke voor
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl)*
 *Als u hulp nodig heeft bij het configureren, zoek dan een adviseur [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/nl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/nl.badge.png)
 
 Dit apparaat accepteert invoer van 24 V DC, 1.2 A voedingsadapter aangesloten op PoE, die wordt geleverd in de originele verpakking van dit apparaat. Bij gebruik van een PoE-injector en een andere stroombron is het bereik 12-57 V (gelijkstroom).
 
@@ -948,6 +966,7 @@ Dit apparaat accepteert invoer van 24 V DC, 1.2 A voedingsadapter aangesloten op
 **Blootstelling aan radiofrequente straling:** deze MikroTik-apparatuur voldoet aan de FCC-, IC- en EU-limieten voor blootstelling aan straling die zijn vastgelegd voor een ongecontroleerde omgeving. Dit MikroTik-apparaat moet worden geïnstalleerd en bediend op niet meer dan 120 centimeter van uw lichaam, beroepsgebruiker of het grote publiek.
 
 Fabrikant: Mikrotikls SIA, Unijas 2, Riga, Letland, LV1039.
+
 ## PL - Polskie. Szybka porada
 
 :::warning
@@ -963,7 +982,7 @@ Niniejszy Krótki przewodnik obejmuje model: RBSXTR&R11e-LTE6 (SXT LTE6 kit), RB
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)*
 *Jeśli potrzebujesz pomocy w konfiguracji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/pl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pl.badge.png)
 
 To urządzenie akceptuje wejście zasilacza 24 V DC, 1.2 A podłączonego do PoE, który jest dostarczany w oryginalnym opakowaniu tego urządzenia. W przypadku stosowania wtryskiwacza PoE i innego źródła zasilania zakres wynosi 12–57 V (prąd stały).
 
@@ -997,6 +1016,7 @@ To urządzenie akceptuje wejście zasilacza 24 V DC, 1.2 A podłączonego do PoE
 **Ekspozycja na promieniowanie o częstotliwości radiowej:** To urządzenie MikroTik jest zgodne z limitami ekspozycji na promieniowanie FCC, IC i Unii Europejskiej określonymi dla niekontrolowanego środowiska. To urządzenie MikroTik powinno być instalowane i obsługiwane nie bliżej niż 120 centymetrów od ciała, użytkownika zawodowego lub ogółu społeczeństwa.
 
 Producent: Mikrotikls SIA, Unijas 2, Riga, Łotwa, LV1039.
+
 ## PT - Português. Guia rápido
 
 :::warning
@@ -1012,7 +1032,7 @@ Este Guia Rápido abrange o modelo: RBSXTR&R11e-LTE6 (SXT LTE6 kit), RBSXTR&R11e
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)*
 *Se precisar de ajuda com a configuração, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/pt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pt.badge.png)
 
 Este dispositivo aceita entrada de 24 V DC,1.2 A adaptador de energia conectado ao PoE, que é fornecido na embalagem original deste dispositivo. Ao usar um injetor PoE e uma fonte de energia diferente, a faixa é de 12 a 57 V (corrente contínua).
 
@@ -1046,6 +1066,7 @@ Este dispositivo aceita entrada de 24 V DC,1.2 A adaptador de energia conectado 
 **Exposição à radiação de radiofrequência:** Este equipamento MikroTik está em conformidade com os limites de exposição à radiação da FCC, IC e União Europeia estabelecidos para um ambiente não controlado. Este dispositivo MikroTik deve ser instalado e operado a menos de 120 centímetros de seu corpo, usuário ocupacional ou público em geral.
 
 Fabricante: Mikrotikls SIA, Unijas 2, Riga, Letônia, LV1039.
+
 ## RO - Română. Ghid rapid
 
 :::warning
@@ -1061,7 +1082,7 @@ Acest Ghid rapid acoperă modelul: RBSXTR&R11e-LTE6 (SXT LTE6 kit), RBSXTR&R11e-
 *Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro)*
 *Dacă aveți nevoie de ajutor pentru configurare, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/ro.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ro.badge.png)
 
 Acest dispozitiv acceptă introducerea de 24 V DC, 1.2 Un adaptor de alimentare conectat la PoE, care este prevăzut în ambalajul original al acestui dispozitiv. Când utilizați un injector PoE și o altă sursă de alimentare, domeniul este de 12-57 V (curent continuu).
 
@@ -1095,6 +1116,7 @@ Acest dispozitiv acceptă introducerea de 24 V DC, 1.2 Un adaptor de alimentare 
 **Expunerea la radiații de frecvență radio:** Acest echipament MikroTik respectă limitele de expunere la radiații FCC, IC și Uniunea Europeană stabilite pentru un mediu necontrolat. Acest dispozitiv MikroTik ar trebui instalat și funcționat la cel mult 120 centimetri de corpul dvs., de utilizatorul ocupațional sau de publicul larg.
 
 Producător: Mikrotikls SIA, Unijas 2, Riga, Letonia, LV1039.
+
 ## SK - Slovenský. Stručný návod
 
 :::warning
@@ -1110,7 +1132,7 @@ Táto Stručná príručka sa týka modelu: RBSXTR&R11e-LTE6 (SXT LTE6 kit), RBS
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk)*
 *Ak potrebujete pomoc s konfiguráciou, obráťte sa na konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/sk.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sk.badge.png)
 
 Toto zariadenie prijíma vstup 24 V DC, 1.2 A napájacieho adaptéra pripojeného k PoE, ktorý sa dodáva v pôvodnom balení tohto zariadenia. Pri použití injektora PoE a iného zdroja energie je dosah 12-57 V (jednosmerný prúd).
 
@@ -1144,6 +1166,7 @@ Toto zariadenie prijíma vstup 24 V DC, 1.2 A napájacieho adaptéra pripojenéh
 **Vystavenie vysokofrekvenčnému žiareniu:** Toto zariadenie MikroTik spĺňa limity vystavenia žiareniu FCC, IC a Európskej únie stanovené pre nekontrolované prostredie. Toto zariadenie MikroTik by malo byť nainštalované a prevádzkované ďalej ako 120 centimetrov od vášho tela, profesionálneho používateľa alebo širokej verejnosti.
 
 Výrobca: Mikrotikls SIA, Unijas 2, Riga, Lotyšsko, LV1039.
+
 ## SL - Slovenščina. Hitri vodnik
 
 :::warning
@@ -1159,7 +1182,7 @@ Ta hitri vodnik zajema model: RBSXTR&R11e-LTE6 (SXT LTE6 kit), RBSXTR&R11e-LTE-U
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)*
 *Če potrebujete pomoč pri konfiguraciji, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/sl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sl.badge.png)
 
 Ta naprava sprejema vhod 24 V DC, 1.2 A napajalnika, priključen na PoE, ki je na voljo v originalni embalaži te naprave. Pri uporabi PoE injektorja in drugega vira napajanja je območje 12-57 V (enosmerni tok).
 
@@ -1193,6 +1216,7 @@ Ta naprava sprejema vhod 24 V DC, 1.2 A napajalnika, priključen na PoE, ki je n
 **Izpostavljenost radiofrekvenčnim sevanjem:** Ta oprema MikroTik ustreza mejam izpostavljenosti sevanju FCC, IC in Evropske unije, določenim za nenadzorovano okolje. To napravo MikroTik je treba namestiti in uporabljati največ 120 centimetrov od vašega telesa, poklicnega uporabnika ali splošne javnosti.
 
 Proizvajalec: Mikrotikls SIA, Unijas 2, Riga, Latvija, LV1039.
+
 ## SV - Svenska. Snabb guide
 
 :::warning
@@ -1207,7 +1231,7 @@ Det är slutanvändarnas ansvar att följa lokala landsregler, inklusive drift i
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)*
 *Om du behöver hjälp med konfiguration, sök en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/sv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sv.badge.png)
 
 Denna enhet accepterar ingång på 24 V DC, 1.2 En strömadapter ansluten till PoE, som finns i originalförpackningen på denna enhet. När du använder en PoE-injektor och en annan strömkälla är intervallet 12-57 V (likström).
 
@@ -1241,6 +1265,7 @@ Denna enhet accepterar ingång på 24 V DC, 1.2 En strömadapter ansluten till P
 **Exponering för radiofrekvensstrålning:** Denna MikroTik-utrustning överensstämmer med FCC, IC och Europeiska unionens strålningsexponeringsgränser som anges för en okontrollerad miljö. Denna MikroTik-enhet ska installeras och användas högst 120 centimeter från din kropp, yrkesanvändare eller allmänheten.
 
 Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
+
 ## PRC - 中文. 快速指南
 
 :::warning
@@ -1256,7 +1281,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)*
 *如果您需要配置方面的帮助，请咨询顾问 [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/prc.badge.png)
+![QR code for the latest online version of the manual](./img/qr/prc.badge.png)
 
 该设备接受连接到PoE的24 V DC，1.2 A电源适配器的输入，该适配器在该设备的原始包装中提供。当使用 PoE注入器和其他电源时，范围是12-57 V（直流电）。
 
@@ -1290,6 +1315,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 **射频辐射暴露：** 此MikroTik设备符合针对不受控制的环境所设定的FCC，IC和欧盟辐射暴露限制。 此MikroTik设备的安装和操作距离您的身体，职业用户或公众的距离不得超过120厘米。
 
 制造商：Mikrotikls SIA，拉脱维亚Unijas 2, Riga，LV1039。
+
 ## RU - Русский. Краткое пособие. Евразийский экономический союз информация
 
 :::warning
@@ -1305,7 +1331,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)*
 *Если вам нужна помощь с настройкой, пожалуйста, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/ru.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ru.badge.png)
 
 Это устройство принимает вход 24 В постоянного тока, адаптер питания 1.2 А, подключенный к PoE, который входит в оригинальную упаковку этого устройства. При использовании инжектора PoE и другого источника питания диапазон составляет 12-57 В (постоянный ток).
 
@@ -1387,9 +1413,10 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу.
 
-![](./img/eac-mark.badge.png)
+![EAC conformity mark](./img/eac-mark.badge.png)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
+
 ## UA - Українська. Короткий посібник
 
 :::warning
@@ -1407,7 +1434,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Посібник з налаштування програмного забезпечення на вашій мові з додатковою інформацією можна знайти за посиланням [https://mt.lv/help](https://mt.lv/help)*
 *Якщо вам потрібна допомога з налаштуванням, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/ua.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ua.badge.png)
 
 Цей пристрій приймає вхід 24 В постійного струму, 1.2 А адаптер живлення, підключений до PoE, який передбачений в оригінальній упаковці цього пристрою. При використанні інжектора PoE та іншого джерела живлення діапазон становить 12-57 В (постійний струм).
 
@@ -1443,6 +1470,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 Виробник: Mikrotikls SIA, Unijas 2, Рига, Латвія, LV1039.
 
 Справжнім Mikrotikls SIA заявляє, що маршрутизатор відповідає основним вимогам та іншим відповідним положенням директиви 2014/53/EC, а також суттєвим вимогам Технічного регламенту радіообладнання, затвердженого постановою Кабінету Міністрів України від 24 травня 2017 року № 355.
+
 ## Federal Communication Commission Interference Statement
 
 | Model | Contains FCC ID |
@@ -1451,7 +1479,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 | RBSXTR&R11e-4G | TV7R11E4G |
 | RBSXTR&R11e-LTE6 | TV7R11ELTE6 |
 
-![](./img/fcc-logo-ez.badge.jpg)
+![FCC logo](./img/fcc-logo-ez.badge.jpg)
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications. Operation of this equipment in a residential area is likely to cause harmful interference in which case the user will be required to correct the interference at his own expense.
@@ -1482,7 +1510,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 ## UKCA marking
 
-![](./img/ukca-mark.badge.png)
+![UKCA mark](./img/ukca-mark.badge.png)
 
 ## CE Declaration of Conformity
 

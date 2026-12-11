@@ -1,8 +1,8 @@
 # GPEN11
 
-> A power injector that can be mounted on a wall, for powering your uplink devices with PoE power. The GPEN11 is part of the GPEN (Gigabit Passive Ethernet Network) concept, which aims to replace GPON installations...
+> User manual for the MikroTik GPEN11: first-time setup, powering, ports, mounting, accessories, specifications, safety warnings and regulatory compliance. A power injector that can be mounted on a wall, for powering...
 
-![](./img/api_gpen11.jpg)
+![GPEN11](./img/api_gpen11.jpg)
 
 ## [GPEN11](https://mikrotik.com/product/gpen11)
 
@@ -54,7 +54,7 @@ Ether2 provides passive PoE with a low-voltage current limit of 2 A and a maximu
 
 Step 1. Step 2.
 
-![](./img/worddav47830b57cc82ce64e708e8d674f211dc.webp)
+![GPEN11 mounting steps 1 and 2 with numbered callouts for screws and wall holes](./img/worddav47830b57cc82ce64e708e8d674f211dc.webp)
 
 **Step 3:**
 
@@ -70,7 +70,7 @@ Step 1. Step 2.
 
 Step 3. Step 4.
 
-![](./img/worddavca8539b7a5b7a23eb80fe30adad19225.webp)
+![GPEN11 mounting steps 3 and 4 with numbered callouts for cable connection and cover](./img/worddavca8539b7a5b7a23eb80fe30adad19225.webp)
 
 When mounting on the wall, ensure that the cable feed is pointing downwards.
 The IP rating of this device is IPX0. Use Cat6 shielded cables.
@@ -109,7 +109,7 @@ For more information about this product, specification and pictures please visit
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -121,7 +121,7 @@ For more information about this product, specification and pictures please visit
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 
@@ -140,7 +140,7 @@ Por favor contacte a su distribuidor local para preguntas regionales específica
 
 ## CE Declaration of Conformity
 
-![](./img/ce.badge.webp)
+![CE mark](./img/ce.badge.webp)
 
 Manufacturer: MikroTikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
 

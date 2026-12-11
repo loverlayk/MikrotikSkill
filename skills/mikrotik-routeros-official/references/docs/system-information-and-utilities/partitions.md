@@ -19,7 +19,7 @@ Once you've confirmed the new configuration is stable, you can use the "Save Con
 Repartitioning of the NAND requires the latest bootloader version
 :::
 
-#### Requirements and Limits
+## Requirements and Limits
 
 - Starting from RouterOS 7.20beta2, the minimum storage size for repartitioning is 128 MiB.
 - Minimum RouterOS partition size during repartitioning: 60 MiB.
@@ -31,7 +31,7 @@ For devices where the Partitions menu is supposed to be hidden, but were previou
 
 - The Partitions menu will then be hidden after reboot.
 
-#### Example
+## Example
 
 For a device with 128 MiB NAND that previously had 4\*32 MiB partitions, where RouterOS fits within 32 MiB, the behavior after upgrading, starting from RouterOS 7.20beta2, will be as follows:
 

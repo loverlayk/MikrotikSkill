@@ -1,8 +1,8 @@
 # CRS354-48P-4S+2Q+RM
 
-> The CRS354 is a network switch with 48 Gigabit ports supporting PoE out for your devices, four 10G SFP+ ports, two 40G QSFP+ ports. The device is ready to use as a switch. See the CRS354-48P-4S+2Q+RM product page for...
+> User manual for the MikroTik CRS354-48P-4S+2Q+RM: first-time setup, powering, ports, mounting, configuration, reset button, accessories and safety warnings. The CRS354 is a network switch with 48 Gigabit ports...
 
-![](./img/api_crs354-48p-4s_2q_rm.jpg)
+![CRS354-48P-4S+2Q+RM](./img/api_crs354-48p-4s_2q_rm.jpg)
 
 The CRS354 is a network switch with 48 Gigabit ports supporting PoE out for your devices, four 10G SFP+ ports, two 40G QSFP+ ports. The device is ready to use as a switch. See the [CRS354-48P-4S+2Q+RM product page](https://mikrotik.com/product/crs354_48p_4s_2q_rm) for full specifications and brochures.
 
@@ -43,7 +43,7 @@ The device is designed to use indoors and it can be mounted in a rackmount enclo
 - Attach the rear left bracket.
 - Attach long brackets to the rackmount and install the device with the holes so that the device fits conveniently.
 - If needed, install cable management brackets.
-![](../img/image2020-3-16_10-32.webp)
+![CCR2216 rackmount in six steps: front ears, rear cable guide brackets and the device installed in the rack](../img/image2020-3-16_10-32.webp)
 
 Please ensure the placement of the device in a dry and ventilated environment. Ingress rating IP20.
 We recommend Cat6 cables for our devices.
@@ -111,7 +111,7 @@ Please visit help pages for MikroTik SFP module compatibility and configuration 
 
 The package includes the following accessories that come with the device:
 
-![](./img/image-2026-2-23_15-8-5.webp)
+![CRS354-48P-4S+2Q+RM accessories: IEC cord, cable management brackets, rackmount ears and support ears, K-48 fastening set](./img/image-2026-2-23_15-8-5.webp)
 
 ## Operating system support
 

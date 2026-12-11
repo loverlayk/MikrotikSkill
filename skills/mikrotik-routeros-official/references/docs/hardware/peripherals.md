@@ -24,7 +24,7 @@ RouterOS v7 supports the following cellular modems:
 - Third-party modems may require configuration adjustments before they can be used with RouterOS.
 - For mini-PCIe modems with a USB3.0 interface installed in a mini-PCIe slot with PCIe/USB2.0 support, the USB speed must be limited to USB2.0, or the mini-PCIe shared PCIe/USB3.0 pin must be isolated. See the picture below the table.
 
-## Cellular modems
+## Supported modems
 
 | Model | vendor-id | device-id | Tested RouterOS version | Comments | Format |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -127,7 +127,7 @@ Not all modems are listed. Localized and locked units may have compatibility iss
 
 For some modems with USB3.0 support in some cases USB3.0 pins need to be isolated to ensure correct initialization:
 
-![](./img/peripherals-01.webp)
+![miniPCIe card edge connector with a red cross over part of the contacts](./img/peripherals-01.webp)
 
 ## SFP modules
 

@@ -1,8 +1,8 @@
 # hEX S
 
-> hEX S is a six-port wired Gigabit router with SFP port and PoE output. See the hEX S product page for full specifications and brochures.
+> User manual for the MikroTik hEX S (RB760iGS): first-time setup, powering, ports, mounting, configuration, buttons, accessories, specifications, safety warnings and regulatory compliance. hEX S is a six-port wired...
 
-![](./img/api_rb760igs.jpg)
+![hEX S](./img/api_rb760igs.jpg)
 
 ## [hEX S](https://mikrotik.com/product/hex_s) (RB760iGS)
 
@@ -85,7 +85,7 @@ The action of the mode buttons can be configured from RouterOS software to execu
 
 Package includes the following accessories that come with the device:
 
-![](../img/image2020-2-26_11-40-33.webp)
+![Accessories: 24V 1.2A power adapter](../img/image2020-2-26_11-40-33.webp)
 
 Please see the [MikroTik SFP module compatibility table](/docs/wired-connections/mikrotik-wired-interface-compatibility).
 
@@ -103,7 +103,7 @@ To avoid pollution of the environment, please separate the device from household
 
 ## Federal Communication Commission Interference Statement
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 This equipment generates, uses and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
@@ -129,7 +129,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -141,7 +141,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

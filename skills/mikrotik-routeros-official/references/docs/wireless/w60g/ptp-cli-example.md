@@ -4,13 +4,13 @@
 
 # PtP CLI example
 
-### Summary
+## Summary
 
 This example shows how to configure a transparent wireless bridge in CLI from one W60G device to another.
 
 The example is done from an empty configuration state with the [[WinBox](https://mikrotik.com/download)] utility
 
-### Connect to the device step by step
+## Connect to the device step by step
 
 - After configuration reset - only mac-telnet is possible.
    Connect to the device by connecting to its MAC address or use WinBox New terminal to find device MAC address of the W60G device by issuing command:
@@ -35,7 +35,7 @@ Trying C4:AD:34:84:EE:5D...
 Connected to C4:AD:34:84:EE:5D
 ```
 
-### Configure bridge
+## Configure bridge
 
 - Add a new bridge and assign bridge members to it by issuing the following command:
 
@@ -63,11 +63,11 @@ Flags: X - disabled, I - inactive, D - dynamic, H - hw-offload
 1 I   wlan60-1                               bridge                                     1     0x80         10                 10       none
 ```
 
-### Set up wireless connection
+## Set up wireless connection
 
 All previously explained steps are identical to Bridge and Station devices. When configuring the wireless interface different modes need to be used.  
   
-#### For bridge device
+### For bridge device
 
 - Choose SSID, Password, frequency and choose bridge mode option that will act as a **bridge** for the setup, please see the example;
 - Enable W60G interface after required parameters have been set:
@@ -80,7 +80,7 @@ Flags: X - disabled, R - running
 [admin@MikroTik] > /interface/w60g/enable wlan60-1
 ```
 
-#### For station device
+### For station device
 
 - Choose the same SSID, password, and frequency as the bridge device and choose the station-bridge mode option that will act as a **station** for the setup, please see the example;
 - Enable the W60G interface after required parameters have been set:
@@ -93,11 +93,11 @@ Flags: X - disabled, R - running
 [admin@MikroTik] > /interface/w60g/enable wlan60-1
 ```
 
-### Additional configuration
+## Additional configuration
 
 The link should be established after all previously explained steps are done. It's recommended to set up administrator's password on both devices.
 
-### Troubleshooting
+## Troubleshooting
 
 Ensure the connection is established to the correct device by checking the device settings like serial number and model name by issuing a command:
 

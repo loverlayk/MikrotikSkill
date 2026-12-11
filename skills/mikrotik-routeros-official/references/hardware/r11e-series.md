@@ -1,8 +1,8 @@
 # R11e series
 
-> R11e-LTE-US is a Cat-4 modem. It can be integrated into any MikroTik product that has a miniPCI-e slot.
+> User manual for the MikroTik R11e series: configuration, specifications and regulatory compliance.
 
-![](./img/api_r11e-lte-us.webp) ![](./img/image2020-5-21_15-37-13.webp)
+![R11e-LTE-US modem, top view](./img/api_r11e-lte-us.webp) ![R11e-LTE-US modem, top and bottom view](./img/image2020-5-21_15-37-13.webp)
 R11e-LTE-US is a Cat-4 modem. It can be integrated into any MikroTik product that has a miniPCI-e slot.
 
 :::info[This article covers]
@@ -37,7 +37,7 @@ R11e-TE-US for professional use. Each of the cards comes in ESD protective packa
 - Optionally you can use the thermal pad by placing it under the card, the thermal pad is not included in the package;
 - Install the module to the miniPCIe slot and secure it with previously removed screws. Tightening torque 0,3 Nm;
 - Attach antenna cables to the connectors on the module:
-![](./img/image2020-5-22_7-59-2.webp)
+![R11e-LTE-US modem with red arrows at the two antenna connectors](./img/image2020-5-22_7-59-2.webp)
 
 When installing outdoors ensure that the device case is waterproof and is designed for outdoor use.
 *Mounting and configuration of this device should be done by a qualified person.*
@@ -61,7 +61,7 @@ The module supports RouterOS. Other operating systems have not been tested.
 | R11e-4G | TV7R11E4G |
 | R11e-LTE6 | TV7R11ELTE6 |
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
@@ -110,7 +110,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Norma Oficial Mexicana
 

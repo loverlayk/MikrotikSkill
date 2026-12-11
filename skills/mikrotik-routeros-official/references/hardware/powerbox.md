@@ -1,8 +1,8 @@
 # PowerBox
 
-> The PowerBox is an outdoor device with five Ethernet ports. Package includes IEC cord, steel clamp, PoE injector, 24 V power adapter, and DIN mount. See the PowerBox product page for full specifications and brochures.
+> User manual for the MikroTik PowerBox (RB750P-PBr2): first-time setup, powering, ports, mounting, configuration, reset button, accessories, specifications, safety warnings and regulatory compliance. The PowerBox is...
 
-![](./img/api_rb750p-pbr2.webp)
+![PowerBox](./img/api_rb750p-pbr2.webp)
 
 ## [PowerBox](https://mikrotik.com/product/RB750P-PBr2) (RB750P-PBr2)
 
@@ -36,7 +36,7 @@ The PowerBox is an outdoor device with five Ethernet ports. Package includes IEC
 
 It is possible to attach the device to a DIN rail, using provided DIN rail bracket and screws. Since the device has a weatherproof outdoor case, you can mount it on a pole, with a provided steel clamp.
 
-![](./img/image2020-3-17_15-55-16.webp)
+![PowerBox mounted on a pole with a steel clamp](./img/image2020-3-17_15-55-16.webp)
 
 Please make sure to mount the device with the Ethernet ports facing down.
 
@@ -88,7 +88,7 @@ For more information about this product, specification and pictures please visit
 
 The device supports RouterOS v7 and above. The specific factory-installed version is listed in `/system resource`. Other operating systems have not been tested.
 
-![](./img/image2020-2-26_11-35-51.webp)
+![Included parts: IEC cord, metal ring, PoE injector, 24V 2.5A power adapter and DIN mount K-27](./img/image2020-2-26_11-35-51.webp)
 
 ## Safety notice
 
@@ -96,7 +96,7 @@ To avoid pollution of the environment, please separate the device from household
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -108,7 +108,7 @@ To avoid pollution of the environment, please separate the device from household
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

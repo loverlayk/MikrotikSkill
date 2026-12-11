@@ -1,10 +1,10 @@
 # wAP LR9 kit
 
-> The wAP is a small weatherproof device with an integrated LR9 card for UDP packet forwarding to the chosen server.
+> User manual for the MikroTik wAP LR9 kit (RBwAPR-2nD&R11e-LR9): first-time setup, powering, ports, mounting, configuration, buttons, accessories, antennas, safety warnings and regulatory compliance. The wAP is a...
 
-![](./img/api_rbwapr-2nd_r11e-lr9.webp)
+![wAP LR9 kit](./img/api_rbwapr-2nd_r11e-lr9.webp)
 
-### [wAP LR9 kit](https://mikrotik.com/product/wap_lr9_kit) (RBwAPR-2nD&R11e-LR9)
+## [wAP LR9 kit](https://mikrotik.com/product/wap_lr9_kit) (RBwAPR-2nD&R11e-LR9)
 
 The wAP is a small weatherproof device with an integrated LR9 card for UDP packet forwarding to the chosen server.
 
@@ -45,7 +45,7 @@ The wAP is a small weatherproof device with an integrated LR9 card for UDP packe
 
 ## Extension slots and ports
 
-![](./img/api_rbwapr-2nd_r11e-lr9.webp)
+![wAP LR9 kit with the bottom lid open](./img/api_rbwapr-2nd_r11e-lr9.webp)
 
 - 10/100 Ethernet port, supporting automatic cross/straight cable correction (Auto MDI/X). Either straight or crossover cable can be used for connecting to other network devices.
 - External SMA antenna connector already connected to the LR card.
@@ -81,7 +81,7 @@ Mounting on the mast or pole:
 
 It's recommended to use electrical tape to increase friction between materials.
 
-![](../img/worddavfeab95dc2851e833db4e23ae758a6c1d.webp)
+![RBFTC11 pole mounting diagram with numbered steps 1 to 6 for bracket, clamps and lid](../img/worddavfeab95dc2851e833db4e23ae758a6c1d.webp)
 
 - Mount plastic tie straps to steel brackets guiding them through holes.
 - Mount bracket to the device.
@@ -94,7 +94,7 @@ It's recommended to secure Ethernet cable to the pole using zip ties. With the d
 
 Mounting unit on the wall:
 
-![](../img/worddav69823f128bad2ec6044a62c61dae8828.webp)
+![wAP 60G wall mounting diagram with numbered steps 1 to 8 for bracket, screws, cable and lid](../img/worddav69823f128bad2ec6044a62c61dae8828.webp)
 
 - Use included a template to mark spots for drilling holes. And if needed for Ethernet cable. Align accordingly, it will depend on how the device will be mounted finally.
 - Insert dowels if needed, depends on wall structure and material.
@@ -109,7 +109,7 @@ Avoid mounting the device on the low ground spot, as you won't be able to attach
 
 Mounting on the ceiling:
 
-![](../img/worddave5c1e23fd8f38eb305de915ea3609bb1.webp)
+![wAP 60G ceiling mounting diagram with numbered steps for the bracket and screws](../img/worddave5c1e23fd8f38eb305de915ea3609bb1.webp)
 
 A Special bracket is included in the package to mount on the drop ceiling. As it consists of two parts, to be attached on both sides of the ceiling tile.
 
@@ -127,15 +127,15 @@ A Special bracket is included in the package to mount on the drop ceiling. As it
 
 - The bottom lid is secured in place with the captive screw.
 
-![](../img/worddavf9d64e5d4da7d1db76c0a479e1959fd3.webp)
+![wAP LR2 kit case with an arrow at the bottom lid](../img/worddavf9d64e5d4da7d1db76c0a479e1959fd3.webp)
 
 - Use Torx T20 screwdriver to unscrew it, but do not remove the screw completely.
 
-![](../img/worddav808b8a4013f2b26d3a99b4b85417f536.webp)
+![wAP LR2 kit bottom lid with the captive Torx screw](../img/worddav808b8a4013f2b26d3a99b4b85417f536.webp)
 
 - Pull the cover in the opposite direction from the device to remove it.
 
-![](../img/worddava4a960260b39a8f742893b001ac9fb6e.webp)
+![wAP LR8G kit with the bottom lid sliding off](../img/worddava4a960260b39a8f742893b001ac9fb6e.webp)
 
 - Reassemble.
 
@@ -171,7 +171,7 @@ For recovery purposes, it is possible to boot the device for reinstallation, see
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan QR code and choose your preferred OS.
 - Install and open application.
@@ -191,16 +191,16 @@ Please connect and disconnect the antenna, when the device is turned off!
 
 - Open bottom door (see "").
 
-![](../img/worddavf67a4b9754755d04092c86219cdb377a.webp)
+![wAP LR8G kit with the screw removed to open the case](../img/worddavf67a4b9754755d04092c86219cdb377a.webp)
 
 - Use PH2 screwdriver to remove the screw.
 - Disassemble upper case from the bottom by sliding them to opposite sides.
 
-![](../img/worddav8f16e9c2ada96b6e6050e385c459f37d.webp)
+![wAP LR8G kit with the board sliding out of the upper case](../img/worddav8f16e9c2ada96b6e6050e385c459f37d.webp)
 
 - Locate internal antenna cable and replace it with the SMA cable connector on the LR card.
 
-![](./img/worddavce79cc29fac317a3e01b591d10b87029.webp)
+![R11e-LR9 card with the antenna cable and SMA connector, with the connector circled](./img/worddavce79cc29fac317a3e01b591d10b87029.webp)
 
 - Reassembly.
 
@@ -239,7 +239,7 @@ To avoid pollution of the environment, please separate the device from household
 | --- | --- | --- |
 | RBwAPR-2nD&R11e-LoRa9 | TV7WAPR2ND | TV7LR9 |
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
@@ -272,7 +272,7 @@ Cet équipement est conforme aux limites d'exposition au rayonnement IC définie
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -290,7 +290,7 @@ Cet équipement est conforme aux limites d'exposition au rayonnement IC définie
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

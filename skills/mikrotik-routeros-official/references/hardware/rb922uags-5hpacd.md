@@ -1,8 +1,8 @@
 # RB922UAGS-5HPacD
 
-> 720 MHz CPU, 128 MB RAM, 1x Gigabit Ethernet, 1x SFP cage, 1x miniPCIe, 1x SIM, onboard 802.11ac two-chain 5 GHz wireless, RouterOS L4. See the RB922UAGS-5HPacD product page for full specifications and brochures.
+> User manual for the MikroTik RB922UAGS-5HPacD: powering, ports, configuration, reset button, specifications, safety warnings and regulatory compliance. 720 MHz CPU, 128 MB RAM, 1x Gigabit Ethernet, 1x SFP cage, 1x...
 
-![](./img/api_rb922uags-5hpacd.jpg)
+![RB922UAGS-5HPacD](./img/api_rb922uags-5hpacd.jpg)
 
 ## [RB922UAGS-5HPacD](https://mikrotik.com/product/RB922UAGS-5HPacD)
 
@@ -110,7 +110,7 @@ To avoid pollution of the environment, please separate the device from household
 
 FCC ID: TV7RB922-5HPACTM
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 This equipment generates, uses and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
@@ -143,7 +143,7 @@ This equipment complies with the IC radiation exposure limits set forth for an u
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -161,7 +161,7 @@ This equipment complies with the IC radiation exposure limits set forth for an u
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

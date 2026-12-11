@@ -48,11 +48,11 @@ After you log into the portal, to start, follow the steps from the [playbook](ht
 
 a) Create an application, under "**Home>Device management>Applications**", by clicking on the "**Add application**" button, name it, and "**Create**" it:
 
-![](./img/kaa-iot-setup-01.webp)
+![Kaa IoT Applications page with the Add application button highlighted](./img/kaa-iot-setup-01.webp)
 
 b) Create a device, under "**Home>Device management>Devices**", by clicking on the "**Add device**" button, name it, and "**Create**" it:
 
-![](./img/kaa-iot-setup-02.webp)
+![Kaa IoT Add new device dialog with the endpoint token field](./img/kaa-iot-setup-02.webp)
 
 Input your own "Endpoint token" or let the system auto-generate one for you. Make sure to "save" it (because you will not be able to access it again).
 
@@ -142,7 +142,7 @@ The JSON message will look like this:
 
 ### Using MQTT to post the data
 
-In order to use a one-way SSL MQTT scenario, get the root certificate from "**Home>Device management>Credentials**" by clicking on the "**Get root certificate**" button. More info can be found [here](https://www.kaaiot.com/docs/tutorials/getting-started/authenticating-client-with-tls-certificate).
+In order to use a one-way SSL MQTT scenario, get the root certificate from "**Home>Device management>Credentials**" by clicking on the "**Get root certificate**" button. Kaa describes this in [Authenticating a client with a TLS certificate](https://www.kaaiot.com/docs/tutorials/getting-started/authenticating-client-with-tls-certificate).
 
 Upload the ca.pem certificate file to RouterOS and import it using:
 
@@ -240,12 +240,12 @@ The JSON message will look like this:
 
 To visualize previously posted data, go to "**Home>Solutions>Your\_Solution>Dashboards>Your\_Dashboard**" and click on "**Add widget**":
 
-![](./img/kaa-iot-setup-03.webp)
+![Kaa IoT Add widget dialog with the widget types](./img/kaa-iot-setup-03.webp)
 
 Select a widget type (we will use "**Device management**"), and a pre-set widget (we will use "**Endpoint metadata**").
 
 "**Edit**" the widget and choose your "Endpoint ID" under "**Data source>Endpoint ID**". From here, you can customize the dashboard further:
 
-![](./img/kaa-iot-setup-04.webp)
+![Kaa IoT Home dashboard with an Endpoint metadata widget](./img/kaa-iot-setup-04.webp)
 
 And so, you can create your own scripts that collect information that is important to you instead, and then just apply a [scheduler](../../system-information-and-utilities/scheduler.md) to run the script with an interval of your choice. Maybe you want to collect GPS coordinates from your [LTAP](https://mikrotik.com/product/ltap#fndtn-specifications) and visualize them using the "map" widget? It is only up to you!

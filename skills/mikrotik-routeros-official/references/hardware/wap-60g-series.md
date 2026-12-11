@@ -1,6 +1,6 @@
 # wAP 60G series
 
-> wAP60G devices work in the 60GHz wireless spectrum, the operating temperature of these devices is from -40°C up to +70°C. The devices have a one-gigabit ethernet port and can be powered from a power jack or from...
+> User manual for the MikroTik wAP 60G series: first-time setup, powering, mounting, configuration, buttons, safety warnings and regulatory compliance. wAP60G devices work in the 60GHz wireless spectrum, the operating...
 
 :::info[This article covers]
 
@@ -64,7 +64,7 @@ In case the IP connection is not available, the WinBox utility can also be used 
 
 **Mounting on the mast or pole:**
 
-![](./img/api_rbwapg-60adkit.jpg)
+![Wireless Wire retail box with two white wAP 60G units](./img/api_rbwapg-60adkit.jpg)
 
 **It's recommended to use electrical tape to increase friction between materials.**
 
@@ -76,7 +76,7 @@ In case the IP connection is not available, the WinBox utility can also be used 
 - Close bottom latch and secure with a screw.
  It's recommended to secure an Ethernet cable to the pole using zip ties. With the distance from the device approximately 30 cm.
 
-![](../img/worddav69823f128bad2ec6044a62c61dae8828.webp)
+![wAP 60G wall mounting diagram with numbered steps 1 to 8 for bracket, screws, cable and lid](../img/worddav69823f128bad2ec6044a62c61dae8828.webp)
 
 **Mounting unit on the wall:**
 
@@ -93,7 +93,7 @@ Avoid mounting the device on the low ground spot, as you won't be able to attach
 
 **Mounting on the ceiling:**
 
-![](../img/worddave5c1e23fd8f38eb305de915ea3609bb1.webp)
+![wAP 60G ceiling mounting diagram with numbered steps for the bracket and screws](../img/worddave5c1e23fd8f38eb305de915ea3609bb1.webp)
 
 A Special bracket is included in the package to mount on the drop ceiling. As it consists of two parts, to be attached on both sides of the ceiling tile.
 
@@ -112,11 +112,11 @@ Continue assembling in the same manner if mounting on the wall.
 - The bottom lid is secured in place with the captive screw.
 - Use the Philips PH2 screwdriver to unscrew it, but do not remove the screw completely.
 
-![](../img/worddavf3ba5d4939382b486ea7200abd8d23a2.webp)
+![Bottom lid of the device with the retaining screw](../img/worddavf3ba5d4939382b486ea7200abd8d23a2.webp)
 
 - Pull the cover in the opposite direction from the device to remove it.
 
-![](../img/worddav87ed2c7da078f68a3e635bdf96ad1bf5.webp)
+![Bottom lid sliding off the device, arrow shows the removal direction](../img/worddav87ed2c7da078f68a3e635bdf96ad1bf5.webp)
 
 - Reassemble.
 
@@ -131,7 +131,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 ## Included items
 
-![](./img/image2021-1-14_10-53-54.webp)
+![Included items: metal ring, zip tie, desktop stand, 24 V power adapter, mount bracket and Gigabit PoE injector](./img/image2021-1-14_10-53-54.webp)
 
 ## Operating system support
 
@@ -141,7 +141,7 @@ The device supports RouterOS v7 and above. The specific factory-installed versio
 
 This device meets the Maximum TX power limit per ETSI regulations. The operational mode in the 60 GHz band: 58.32 GHz, 60.48 GHz, 62.64 GHz. This device is certified for outdoor use in Point to Multipoint applications. In the following countries this device cannot be used in Fixed Point-to-Point applications:
 
-![](../img/tab.webp)
+![Restriction pictogram with the countries it applies to: AT, BE, BG, CH, CY, CZ, DE, DK, EE, EL, ES, FI, FR, HR, HU, IE, IS, IT, LI, LT, LU, LV, MT, NL, NO, PL, PT, RO, SE, SI, SK, TR and UK (NI)](../img/tab.webp)
 
 ## Federal Communication Commission Interference Statement
 
@@ -154,7 +154,7 @@ This device meets the Maximum TX power limit per ETSI regulations. The operation
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications. Operation of this equipment in a residential area is likely to cause harmful interference in which case the user will be required to correct the interference at his own expense.
 
@@ -198,7 +198,7 @@ Cet appareil ne doit pas être utilisé sur un avion, sauf dans les conditions �
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -210,7 +210,7 @@ Cet appareil ne doit pas être utilisé sur un avion, sauf dans les conditions �
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

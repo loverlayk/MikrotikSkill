@@ -1,8 +1,8 @@
 # CRS304-4XG-IN
 
-> This is a compact and powerful device designed to simplify your 10 Gigabit network setups. It comes equipped with 4x10G Ethernet ports that are ready to use right out of the box. See the CRS304-4XG-IN product page...
+> User manual for the MikroTik CRS304-4XG-IN: first-time setup, powering, ports, mounting, configuration, reset button, accessories, specifications and safety warnings. This is a compact and powerful device designed to...
 
-![](./img/api_crs304-4xg-in.jpg)
+![CRS304-4XG-IN](./img/api_crs304-4xg-in.jpg)
 
 ## [CRS304-4XG-IN](https://mikrotik.com/product/crs304_4xg_in)
 
@@ -36,9 +36,9 @@ This is a compact and powerful device designed to simplify your 10 Gigabit netwo
 
 This indoor switch offers multiple mounting options, including a side DIN rail mount and standard screw points on the back for easy integration. The DIN rail mount can also be repositioned to the back.
 
-![](./img/image-2024-9-27_13-50-47.webp)
+![CRS304-4XG-IN dimensioned side view with the DIN rail mount](./img/image-2024-9-27_13-50-47.webp)
 
-![](./img/image-2024-9-27_13-50-5.webp)
+![CRS304-4XG-IN dimensioned drawing with DIN rail and wall mounting options](./img/image-2024-9-27_13-50-5.webp)
 
 ## Powering
 
@@ -106,7 +106,7 @@ For more information about this product, specification and pictures please visit
 
 Package includes the following accessories that come with the device:
 
-![](./img/image-2024-9-27_13-25-52.webp)
+![CRS304-4XG-IN accessories: 48 V 0.95 A power adapter and fastening set with DIN rail mount](./img/image-2024-9-27_13-25-52.webp)
 
 ## Operating system support
 

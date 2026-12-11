@@ -1,8 +1,8 @@
 # Quick Guide - NetMetal 5 series
 
-> It is the end users' responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements....
+> Quick guide for the MikroTik NetMetal 5 series: first steps, safety and regulatory information.
 
-![](./img/mt_logo_arrow.png)
+![MikroTik logo](./img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -21,7 +21,7 @@ This "NetMetal 5" series Quick Guide covers models: RB922UAGS-5HPacT-NM (NetMeta
 *Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
 *MikroTik devices are for professional use. If you do not have qualifications please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/en.badge.png)
+![QR code for the latest online version of the manual](./img/qr/en.badge.png)
 
 Depending on the antenna used, you must set its gain and set the installation setting to '*Outdoor*'. This is to ensure that EIRP meets the limit set by the local authorities.
 
@@ -76,7 +76,7 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [https://mt.lv/help-bg](https://mt.lv/help-bg)*
 *Устройствата MikroTik са за професионална употреба. Ако нямате квалификация, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/bg.badge.png)
+![QR code for the latest online version of the manual](./img/qr/bg.badge.png)
 
 В зависимост от използваната антена, трябва да зададете нейното усилване и да зададете настройката за инсталиране на '*Outdoor*'. Това е за да се гарантира, че EIRP отговаря на ограничението, определено от местните власти.
 
@@ -131,7 +131,7 @@ Tato rychlá příručka „NetMetal 5“ zahrnuje modely: RB922UAGS-5HPacT-NM (
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)*
 *Zařízení MikroTik jsou určena pro profesionální použití. Pokud nemáte kvalifikaci, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/cs.badge.png)
+![QR code for the latest online version of the manual](./img/qr/cs.badge.png)
 
 V závislosti na použité anténě musíte nastavit její zisk a nastavit instalační nastavení na „*Outdoor*“. Tím je zajištěno, že EIRP splňuje limit stanovený místními úřady.
 
@@ -186,7 +186,7 @@ Denne "NetMetal 5" serie hurtigvejledning dækker modeller: RB922UAGS-5HPacT-NM 
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)*
 *MikroTik-enheder er til professionel brug. Hvis du ikke har kvalifikationer, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/da.badge.png)
+![QR code for the latest online version of the manual](./img/qr/da.badge.png)
 
 Afhængigt af den anvendte antenne skal du indstille dens forstærkning og indstille installationsindstillingen til '*Outdoor*'. Dette er for at sikre, at EIRP overholder den grænse, der er fastsat af de lokale myndigheder.
 
@@ -241,7 +241,7 @@ Diese "NetMetal 5"-Serie Kurzanleitung behandelt Modelle: RB922UAGS-5HPacT-NM (N
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de)*
 *MikroTik-Geräte sind für den professionellen Einsatz bestimmt. Wenn Sie keine Qualifikationen haben, suchen Sie bitte einen Berater [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/de.badge.png)
+![QR code for the latest online version of the manual](./img/qr/de.badge.png)
 
 Abhängig von der verwendeten Antenne müssen Sie die Verstärkung einstellen und die Installationseinstellung auf „*Outdoor*“ stellen. Dies soll sicherstellen, dass EIRP die von den lokalen Behörden festgelegten Grenzwerte einhält.
 
@@ -296,7 +296,7 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)*
 *Οι συσκευές MikroTik προορίζονται για επαγγελματική χρήση. Εάν δεν έχετε τα προσόντα παρακαλώ ζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/el.badge.png)
+![QR code for the latest online version of the manual](./img/qr/el.badge.png)
 
 Ανάλογα με την κεραία που χρησιμοποιείται, πρέπει να ρυθμίσετε το κέρδος της και να ορίσετε τη ρύθμιση εγκατάστασης σε «*Outdoor*». Με τον τρόπο αυτό διασφαλίζεται ότι το EIRP πληροί το όριο που έχουν οριστεί από τις τοπικές αρχές.
 
@@ -351,7 +351,7 @@ Esta serie de guías rápidas "NetMetal 5" cubre los modelos: RB922UAGS-5HPacT-N
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)*
 *Los dispositivos MikroTik son para uso profesional. Si no tiene calificaciones, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/es.badge.png)
+![QR code for the latest online version of the manual](./img/qr/es.badge.png)
 
 Dependiendo de la antena utilizada, debe establecer su ganancia y establecer la configuración de instalación en '*Outdoor*'. Esto es para garantizar que el PIRE cumpla con el límite establecido por las autoridades locales.
 
@@ -422,7 +422,7 @@ See "NetMetal 5" seeria lühijuhend hõlmab mudeleid: RB922UAGS-5HPacT-NM (NetMe
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)*
 *MikroTik seadmed on mõeldud professionaalseks kasutamiseks. Kui teil pole kvalifikatsiooni, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/et.badge.png)
+![QR code for the latest online version of the manual](./img/qr/et.badge.png)
 
 Sõltuvalt kasutatavast antennist peate määrama selle võimenduse ja seadma paigaldussäteteks '*Outdoor*'. Selle eesmärk on tagada, et EIRP vastaks kohalike omavalitsuste seatud piirmääradele.
 
@@ -477,7 +477,7 @@ Tämä "NetMetal 5" -sarjan pikaopas kattaa mallit: RB922UAGS-5HPacT-NM (NetMeta
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)*
 *MikroTik-laitteet on tarkoitettu ammattikäyttöön. Jos sinulla ei ole pätevyyttä, ota yhteys konsulttiin [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/fi.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fi.badge.png)
 
 Käytettävän antennin mukaan sinun on asetettava sen vahvistus ja asetettava asennusasetukseksi "*Outdoor*". Tällä varmistetaan, että EIRP noudattaa paikallisten viranomaisten asettamia rajoituksia.
 
@@ -532,7 +532,7 @@ Cette série de guides rapides "NetMetal 5" couvre les modèles : RB922UAGS-5HPa
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)*
 *Les appareils MikroTik sont destinés à un usage professionnel. Si vous n'avez pas de qualifications, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/fr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fr.badge.png)
 
 Selon l'antenne utilisée, vous devez régler son gain et régler le paramètre d'installation sur 'O *utdoor*'. Il s'agit de garantir que l'EIRP respecte la limite fixée par les autorités locales.
 
@@ -587,7 +587,7 @@ Ovaj kratki vodič serije "NetMetal 5" obuhvaća modele: RB922UAGS-5HPacT-NM (Ne
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)*
 *MikroTik uređaji su za profesionalnu upotrebu. Ako nemate kvalifikacije, potražite savjetnika [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/hr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hr.badge.png)
 
 Ovisno o korištenoj anteni, morate postaviti njezino pojačanje i postaviti postavku instalacije na '*Outdoor*'. Time se osigurava da EIRP ispunjava ograničenje koje su postavile lokalne vlasti.
 
@@ -642,7 +642,7 @@ Ez a "NetMetal 5" sorozat Gyors útmutató a következő modellekre terjed ki: R
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)*
 *A MikroTik eszközök professzionális használatra készültek. Ha nem rendelkezik képesítéssel, kérjen tanácsadót [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/hu.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hu.badge.png)
 
 A használt antennától függően be kell állítania annak erősítését, és a telepítési beállítást "*Outdoor*"-re kell állítani. Ennek célja annak biztosítása, hogy az EIRP megfeleljen a helyi hatóságok által meghatározott határértéknek.
 
@@ -697,7 +697,7 @@ Panduan mulai cepat seri "NetMetal 5" ini mencakup model: RB922UAGS-5HPacT-NM (N
 *Panduan konfigurasi software dalam bahasa Anda dengan informasi tambahan tersedia di [https://mt.lv/help-id](https://mt.lv/help-id)*
 *Perangkat MikroTik untuk penggunaan profesional. Jika Anda tidak memiliki kualifikasi, konsultasikan dengan konsultan [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/id.badge.png)
+![QR code for the latest online version of the manual](./img/qr/id.badge.png)
 
 *Bergantung pada antena yang digunakan, Anda perlu menyetel penguatannya dan menyetel setelan penginstalan ke 'Outdoor'. Ini untuk memastikan bahwa EIRP memenuhi batas yang ditetapkan oleh otoritas lokal.*
 
@@ -752,7 +752,7 @@ Questa serie di guide rapide "NetMetal 5" copre i modelli: RB922UAGS-5HPacT-NM (
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)*
 *I dispositivi MikroTik sono per uso professionale. Se non si dispone di qualifiche, consultare un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/it.badge.png)
+![QR code for the latest online version of the manual](./img/qr/it.badge.png)
 
 A seconda dell'antenna utilizzata, è necessario impostare il suo guadagno e impostare l'impostazione di installazione su '*Outdoor*'. Questo per garantire che l'EIRP soddisfi il limite fissato dalle autorità locali.
 
@@ -807,7 +807,7 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is)*
 *MikroTik tæki eru til atvinnu notkunar. Ef þú ert ekki með hæfi vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/is.badge.png)
+![QR code for the latest online version of the manual](./img/qr/is.badge.png)
 
 Það fer eftir loftnetinu sem er notað, þú verður að stilla styrk þess og stilla uppsetningarstillinguna á '*Outdoor*'. Þetta er til að tryggja að EIRP uppfylli þau mörk sem sveitarfélögin hafa sett.
 
@@ -862,7 +862,7 @@ Denne "NetMetal 5" hurtigveiledningsserien dekker modellene: RB922UAGS-5HPacT-NM
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)*
 *MikroTik-enheter er til profesjonell bruk. Hvis du ikke har kvalifikasjoner, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/no.badge.png)
+![QR code for the latest online version of the manual](./img/qr/no.badge.png)
 
 Avhengig av hvilken antenne du bruker, må du stille inn dens forsterkning og sette installasjonsinnstillingen til "*Outdoor*". Dette for å sikre at EIRP oppfyller grensen satt av lokale myndigheter.
 
@@ -917,7 +917,7 @@ Is „NetMetal 5“ serijos trumpasis vadovas apima modelius: RB922UAGS-5HPacT-N
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)*
 *„MikroTik“ prietaisai yra skirti profesionaliam naudojimui. Jei neturite kvalifikacijos, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/lt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lt.badge.png)
 
 Priklausomai nuo naudojamos antenos, turite nustatyti jos stiprinimą ir nustatyti diegimo nustatymą į „*Outdoor*“. Tuo siekiama užtikrinti, kad EIRP atitiktų vietos valdžios nustatytą ribą.
 
@@ -972,7 +972,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 *Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv)*
 *MikroTik ierīces ir paredzētas profesionālai lietošanai. Ja jums nav kvalifikācijas, lūdzu, meklējiet konsultanta palīdzību [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/lv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lv.badge.png)
 
 Atkarībā no izmantotās antenas jums jāiestata tās pastiprinājums un instalācijas iestatījums uz '*Outdoor*'. Tas ir paredzēts, lai EIRP atbilstu vietējo iestāžu noteiktajiem ierobežojumiem.
 
@@ -1027,7 +1027,7 @@ Din is-serje "NetMetal 5" Gwida ta 'malajr tkopri mudelli: RB922UAGS-5HPacT-NM (
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)*
 *L-apparat MikroTik huwa għal użu professjonali. Jekk m'għandekx kwalifiki jekk jogħġbok fittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/mt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/mt.badge.png)
 
 Jiddependi fuq l-antenna użata, trid tissettja l-gwadann tagħha u ssettja l-issettjar tal-installazzjoni għal '*Outdoor*'. Dan biex jiżgura li l-EIRP jilħaq il-limitu stabbilit mill-awtoritajiet lokali.
 
@@ -1082,7 +1082,7 @@ Deze "NetMetal 5" serie snelgidsen behandelt modellen: RB922UAGS-5HPacT-NM (NetM
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl)*
 *MikroTik-apparaten zijn voor professioneel gebruik. Als u geen kwalificaties hebt, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/nl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/nl.badge.png)
 
 Afhankelijk van de gebruikte antenne, moet u de versterking instellen en de installatie-instelling op '*Outdoor*' zetten. Dit is om ervoor te zorgen dat EIRP voldoet aan de limiet die door de lokale autoriteiten is vastgesteld.
 
@@ -1137,7 +1137,7 @@ Niniejsza skrócona instrukcja „NetMetal 5” obejmuje modele: RB922UAGS-5HPac
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)*
 *Urządzenia MikroTik są przeznaczone do użytku profesjonalnego. Jeśli nie masz kwalifikacji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/pl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pl.badge.png)
 
 W zależności od zastosowanej anteny należy ustawić jej wzmocnienie i ustawić ustawienie instalacji na '*Outdoor*'. Ma to na celu zapewnienie, że EIRP spełnia limit określony przez władze lokalne.
 
@@ -1192,7 +1192,7 @@ Este Guia Rápido da série "NetMetal 5" abrange modelos: RB922UAGS-5HPacT-NM (N
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)*
 *Os dispositivos MikroTik são para uso profissional. Se você não possui qualificações, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/pt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pt.badge.png)
 
 Dependendo da antena usada, você deve definir seu ganho e definir a configuração de instalação para '*Outdoor*'. Isso é para garantir que o PIRP atenda ao limite estabelecido pelas autoridades locais.
 
@@ -1247,7 +1247,7 @@ Acest Ghid rapid seria "NetMetal 5" acoperă modele: RB922UAGS-5HPacT-NM (NetMet
 *Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro)*
 *Dispozitivele MikroTik sunt destinate utilizării profesionale. Dacă nu aveți calificări, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/ro.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ro.badge.png)
 
 În funcție de antena folosită, trebuie să setați câștigul acesteia și să setați setarea de instalare la „*Outdoor*”. Acest lucru se asigură că EIRP respectă limita stabilită de autoritățile locale.
 
@@ -1302,7 +1302,7 @@ Táto stručná príručka „NetMetal 5“ zahŕňa modely: RB922UAGS-5HPacT-NM
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk)*
 *Zariadenia MikroTik sú určené pre profesionálne použitie. Ak nemáte kvalifikáciu, obráťte sa na konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/sk.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sk.badge.png)
 
 V závislosti od použitej antény musíte nastaviť jej zisk a nastaviť inštalačné nastavenie na „*Outdoor*“. Tým sa zabezpečí, aby EIRP spĺňal limit stanovený miestnymi orgánmi.
 
@@ -1357,7 +1357,7 @@ Ta hitri vodnik serije "NetMetal 5" zajema modele: RB922UAGS-5HPacT-NM (NetMetal
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)*
 *Naprave MikroTik so namenjene profesionalni uporabi. Če nimate kvalifikacij, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/sl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sl.badge.png)
 
 Glede na uporabljeno anteno morate nastaviti njeno ojačanje in nastavitev namestitve na "*Outdoor*". Tako bi zagotovili, da bo EIRP izpolnjeval omejitev, ki so jo postavile lokalne oblasti.
 
@@ -1412,7 +1412,7 @@ Den här "NetMetal 5" snabbguideserien täcker modellerna: RB922UAGS-5HPacT-NM (
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)*
 *MikroTik-enheter är för professionellt bruk. Om du inte har behörighet, sök en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/sv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sv.badge.png)
 
 Beroende på vilken antenn som används måste du ställa in förstärkningen och ställa in installationsinställningen till "*Outdoor*". Detta för att säkerställa att EIRP uppfyller gränsen som fastställts av de lokala myndigheterna.
 
@@ -1462,7 +1462,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 *这是无线网络设备。* *您可以在包装箱标签（ID）上找到产品型号名称。*
 
-![](./img/qr/prc.badge.png)
+![QR code for the latest online version of the manual](./img/qr/prc.badge.png)
 
 请访问[https://mt.lv/um-zh](https://mt.lv/um-zh) 上的用户手册页面，以获取最新的用户手册。 或使用手机扫描QR码。
 
@@ -1527,7 +1527,7 @@ MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https:/
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)*
 *Устройства MikroTik предназначены для профессионального использования. Если у вас нет квалификации, пожалуйста, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/ru.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ru.badge.png)
 
 В зависимости от используемой антенны, вы должны установить ее усиление и установить настройку установки на «*Outdoor*». Это должно гарантировать соответствие EIRP пределу, установленному местными властями.
 
@@ -1619,7 +1619,7 @@ MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https:/
 
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу.
 
-![](./img/eac-mark.badge.png)
+![EAC conformity mark](./img/eac-mark.badge.png)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
@@ -1640,7 +1640,7 @@ MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https:/
 *Посібник з налаштування програмного забезпечення вашою мовою з додатковою інформацією можна знайти за посиланням [https://mt.lv/help-ua](https://mt.lv/help-ua)*
 *Пристрої MikroTik призначені для професійного використання. Якщо у вас немає кваліфікації, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/ua.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ua.badge.png)
 
 Залежно від використовуваної антени, потрібно встановити її посилення та встановити для параметра встановлення значення «Outdoor». Це потрібно для того, щоб EIRP відповідав межі, встановленій місцевою владою.
 
@@ -1685,11 +1685,11 @@ MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https:/
 
 Для експлуатації в Україні необхідно отримати дозвіл на експлуатацію у порядку, затвердженому рішенням НКРЗІ від 01.11.2012 № 559, зареєстрованому в Міністерстві юстиції України 03.01.2013 за № 57/22589.
 
-![](./img/ua-conformity-mark.badge.jpg)
+![Ukrainian national conformity mark](./img/ua-conformity-mark.badge.jpg)
 
 ## Federal Communication Commission Interference Statement
 
-![](./img/fcc-logo-ez.badge.jpg)
+![FCC logo](./img/fcc-logo-ez.badge.jpg)
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications. Operation of this equipment in a residential area is likely to cause harmful interference in which case the user will be required to correct the interference at his own expense.
@@ -1754,7 +1754,7 @@ The same type of antenna and lower antenna gain than those listed above may also
 
 ## UKCA marking
 
-![](./img/ukca-mark.badge.png)
+![UKCA mark](./img/ukca-mark.badge.png)
 
 ## CE Declaration of Conformity
 

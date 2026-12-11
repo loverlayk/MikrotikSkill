@@ -1,8 +1,8 @@
 # CRS520-4XS-16XQ-RM
 
-> An ultra-fast enterprise switch with extra processing power due to the CCR series CPU & the best price per 100 Gigabit port on the market! See the CRS520-4XS-16XQ-RM product page for full specifications and brochures.
+> User manual for the MikroTik CRS520-4XS-16XQ-RM: first-time setup, powering, ports, mounting, LEDs, configuration, accessories and safety warnings. An ultra-fast enterprise switch with extra processing power due to...
 
-![](./img/api_crs520-4xs-16xq-rm.jpg)
+![CRS520-4XS-16XQ-RM](./img/api_crs520-4xs-16xq-rm.jpg)
 
 An ultra-fast enterprise switch with extra processing power due to the CCR series CPU & the best price per 100 Gigabit port on the market! See the [CRS520-4XS-16XQ-RM product page](https://mikrotik.com/product/crs520_4xs_16xq_rm) for full specifications and brochures.
 
@@ -38,7 +38,7 @@ This is a Class A product. In a domestic environment, this product might cause r
 The device is designed to use indoors and it can be mounted in a rackmount enclosure using provided rack mounts, or it can be placed on the desktop. Please attach rubber pegs on the bottom of the router if the desired placement is on the flat surface or use a Phillips screwdriver to attach rackmount ears on both sides of the device if designated use is for rackmount enclosure:
 
 - Attach rackmount ears and the rear support ears to both sides of the device and tighten four screws to secure them in place, as shown in the picture.
-![](../img/worddavea344d21c67b194482b683cafba1a738.webp)
+![Rackmount ear attached to the front of the device with two screws](../img/worddavea344d21c67b194482b683cafba1a738.webp)
 - Place the device in the rackmount enclosure and align with the holes so that the device fits conveniently.
 - Tighten screws to secure it in place.
 The device has no protection from water contamination, please ensure the placement of the device in a dry and ventilated environment.
@@ -94,7 +94,7 @@ Please visit help pages for MikroTik SFP module compatibility and configuration 
 
 Package includes the following accessories that come with the device:
 
-![](./img/image-2026-2-23_16-17-10.webp)
+![CRS520-4XS-16XQ-RM accessories: two IEC cords, rackmount rear support ears, cable management brackets, K-82 fastening set and rackmount ears](./img/image-2026-2-23_16-17-10.webp)
 
 ## Operating system support
 

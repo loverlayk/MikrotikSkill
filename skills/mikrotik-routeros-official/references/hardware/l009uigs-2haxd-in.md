@@ -1,8 +1,8 @@
 # L009UiGS-2HaxD-IN
 
-> L009 is more than just a router. This product line is up to 4 times faster than RB2011, it has a modern ARM CPU with container support, an innovative enclosure that allows mounting up to four routers in a single 1U...
+> User manual for the MikroTik L009UiGS-2HaxD-IN: first-time setup, powering, ports, mounting, LEDs, configuration, buttons, accessories, specifications and safety warnings. L009 is more than just a router.
 
-![](./img/api_l009uigs-2haxd-in.jpg)
+![L009UiGS-2HaxD-IN](./img/api_l009uigs-2haxd-in.jpg)
 
 ## [L009UiGS-2HaxD-IN](https://mikrotik.com/product/l009uigs_2haxd_in) (L009UiGS-2HaxD-IN)
 
@@ -67,7 +67,7 @@ For recovery, boot the device from the network, see [Buttons and jumpers](#butto
 
 The device is designed to use indoors and it can be mounted on the wall, or it can be placed on the desktop.
 
-![](./img/2266_hi_res.webp)
+![L009UiGS-2HaxD-IN router with two external antennas, red case and Ethernet ports on the front](./img/2266_hi_res.webp)
 
 - Find the designed mounting holes on both sides of the device, as shown in the picture;
 - Use provided screws to secure the device to the wall;
@@ -82,7 +82,7 @@ If desired placement is rackmount, additional brackets can be purchased separate
 
 ### RB5009/L009 rackmount kit K-79
 
-![](../img/image2021-7-28_16-8-26.webp)
+![RB5009 and L009 rackmount kit K-79, two views](../img/image2021-7-28_16-8-26.webp)
 
 ## Extension slots and ports
 

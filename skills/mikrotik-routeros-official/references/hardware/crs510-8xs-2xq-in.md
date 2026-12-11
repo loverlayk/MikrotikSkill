@@ -1,8 +1,8 @@
 # CRS510-8XS-2XQ-IN
 
-> A versatile 100 Gigabit switch that offers speed, value, and diverse connectivity options. 2x 100 Gigabit QSFP28 ports, 8x 25 Gigabit SFP28 ports, dual hot-swap power supplies. See the CRS510-8XS-2XQ-IN product page...
+> User manual for the MikroTik CRS510-8XS-2XQ-IN: first-time setup, powering, ports, mounting, configuration, reset button, accessories and safety warnings. A versatile 100 Gigabit switch that offers speed, value, and...
 
-![](./img/api_crs510-8xs-2xq-in.jpg)
+![CRS510-8XS-2XQ-IN](./img/api_crs510-8xs-2xq-in.jpg)
 
 A versatile 100 Gigabit switch that offers speed, value, and diverse connectivity options. 2x 100 Gigabit QSFP28 ports, 8x 25 Gigabit SFP28 ports, dual hot-swap power supplies. See the [CRS510-8XS-2XQ-IN product page](https://mikrotik.com/product/crs510_8xs_2xq_in) for full specifications and brochures.
 
@@ -38,7 +38,7 @@ The device is designed to use indoors and it can be mounted in a rackmount enclo
 - Attach rack ears to both sides of the device and tighten four screws to secure them in place, as shown in the picture.
 - Place the device in a rackmount enclosure and align it with the holes so that the device fits conveniently.
 - Tighten screws to secure it in place.
-![](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
+![Rackmount ear attached to the side of the device with four screws](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
 
 The IP rating scale for this device is IPX0. The device has no protection from water contamination, please ensure the placement of the device in a dry and ventilated environment. We recommend shielded Cat5/6 cables for our devices. The mounting*and configuration of this device should be done by a qualified person.*
 
@@ -91,7 +91,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 The package includes the following accessories that come with the device:
 
-![](./img/image-2026-2-23_16-5-40.webp)
+![CRS510-8XS-2XQ-IN accessories: two IEC cords, rack ears for CRS510, K10 screw kit and connector plug](./img/image-2026-2-23_16-5-40.webp)
 
 Please visit help pages for MikroTik SFP module compatibility and configuration table: MikroTik wired interface compatibility
 

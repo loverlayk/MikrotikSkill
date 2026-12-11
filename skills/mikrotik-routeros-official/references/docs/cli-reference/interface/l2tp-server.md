@@ -1,6 +1,6 @@
 # l2tp-server
 
-> An interface is created for each tunnel that is established to the given server. There are two types of interfaces in the L2TP server's configuration: - Static interfaces are added administratively if there is a need...
+> An interface is created for each tunnel that is established to the given server. There are two types of interfaces in the L2TP server's configuration:
 
 -----------
 
@@ -8,6 +8,7 @@
 **Type:** Directory
 
 An interface is created for each tunnel that is established to the given server. There are two types of interfaces in the L2TP server's configuration:
+
 - Static interfaces are added administratively if there is a need to reference the particular interface name (in firewall rules or elsewhere) created for the particular user.
 - Dynamic interfaces are added to this list automatically whenever a user is connected and its username does not match any existing static entry (or in case the entry is active already, as there cannot be two separate tunnel interfaces referenced by the same name).
 

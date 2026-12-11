@@ -1,8 +1,8 @@
 # LHG XL 52 ac
 
-> Extremely powerful dual-band backbone / CPE for long-distance connection without downtime. See the LHG XL 52 ac product page for full specifications and brochures.
+> User manual for the MikroTik LHG XL 52 ac (RBLHGG-5HPacD2HPnD-XL): first-time setup, powering, ports, mounting and grounding, LEDs, configuration, reset button, accessories, specifications, safety warnings and...
 
-![](./img/api_rblhgg-5hpacd2hpnd-xl.webp)
+![LHG XL 52 ac](./img/api_rblhgg-5hpacd2hpnd-xl.webp)
 
 ## [LHG XL 52 ac](https://mikrotik.com/product/lhg_xl_52_ac) (RBLHGG-5HPacD2HPnD-XL)
 
@@ -70,7 +70,7 @@ The device needs to be assembled from four parts, LHG dish, two legs and, the ma
 - Attach the assembly to the dish.
 - Secure with provided screws using PH2 screwdriver.
 
-![](./img/worddav61cd17a566c83d79b84043238ea9e373.webp)
+![LHG XL 52 ac mounting assembly in three numbered steps](./img/worddav61cd17a566c83d79b84043238ea9e373.webp)
 
 ## Mounting
 
@@ -82,13 +82,13 @@ Warning! This equipment should be installed and operated with a minimum distance
 
 The Mounting assembly is provided with the package.
 
-![](./img/worddav9c650eb882eea979dad94be4aebb985f.webp)
+![LHG XL 52 ac mounting bracket on a pole in three numbered steps](./img/worddav9c650eb882eea979dad94be4aebb985f.webp)
 
 - Attach the mounting assembly to the back of the dish using four screws.
 - Attach the unit to the pole using U clamp placing washers and nuts in order as shown on the illustration.
 - Align the unit accordingly to the signal and secure nuts.
 - The device should be always placed by UP arrow facing upwards.
-![](./img/worddav877a913dbe9d4fcd0d6d8588a71601a5.webp)
+![LHG XL 52 ac positioning on the pole: correct (OK) with the UP arrow facing up, wrong (NOT OK) rotated](./img/worddav877a913dbe9d4fcd0d6d8588a71601a5.webp)
 
 ## Grounding
 
@@ -101,7 +101,7 @@ Please secure all loose Ethernet cables and antenna cables to the pole or mast a
 RouterOS allows configuring each LED's activity the way that the user wishes. It is possible to configure the LEDs to display wireless strength, blink the LEDs on interface traffic activity and many other options. For further information please visit the [LEDs](/docs/hardware/leds) manual page.
 Default factory configuration for this device:
 
-![](./img/worddavc09eede38783257951c6108699e12d44.badge.webp)
+![LHG XL 52 ac front status LED panel with signal bars, SFP, ETH, user and power LEDs](./img/worddavc09eede38783257951c6108699e12d44.badge.webp)
 
 - Green LED the fourth level of signal strength.
 - Green LED the third level of signal strength.
@@ -167,7 +167,7 @@ To avoid pollution of the environment, please separate the device from household
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
 
@@ -206,7 +206,7 @@ Cet équipement est conforme aux limites d'exposition au rayonnement IC définie
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -224,7 +224,7 @@ Cet équipement est conforme aux limites d'exposition au rayonnement IC définie
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

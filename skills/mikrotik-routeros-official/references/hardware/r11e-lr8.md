@@ -1,6 +1,6 @@
 # R11e-LR8
 
-> R11e-LR8 - LR mPCIe Gateway module. It can be integrated into a RouterBOARD product with mPCIe slot. Requires LR package installation to configure in RouterOS.
+> User manual for the MikroTik R11e-LR8: configuration, specifications, safety warnings and regulatory compliance. R11e-LR8 - LR mPCIe Gateway module.
 
 R11e-LR8 - LR mPCIe Gateway module. It can be integrated into a RouterBOARD product with mPCIe slot. Requires LR package installation to configure in RouterOS.
 
@@ -40,14 +40,14 @@ R11e-LR8 for professional use. Each of the cards comes in ESD protective packagi
 - Locate miniPCIe slot on your device;
 - Unscrew two factory attached screws;
 
-![](./img/api_r11e-lr8.webp)
+![R11e-LR8 module, top view](./img/api_r11e-lr8.webp)
 
-![](../img/worddav20cbdaef825269f3f18d531047ca6ce5.webp)
+![Thermal pad placed over the module on the board](../img/worddav20cbdaef825269f3f18d531047ca6ce5.webp)
 
 - Optionally you can use the thermal pad by placing it under the card, the thermal pad is not included in the package;
 - Install the module to the miniPCIe slot and secure it with previously removed screws. Tightening torque 0,3 Nm.
 
-![](../img/worddav1bf0c4f4ae96a27e4f57fd4fd3359c7a.webp)
+![Installing the module on the board and the board in the case](../img/worddav1bf0c4f4ae96a27e4f57fd4fd3359c7a.webp)
 
 ## Connecting to the antenna
 
@@ -55,7 +55,7 @@ If your device does not have internal antennas, it is possible to connect to the
 
 - Attach antenna cable to the connector on the module:
 
-![](./img/worddavfcc1b0763a7284c8fe1df74ccad220aa.webp)
+![R11e-LR8 module with an arrow at the antenna connector](./img/worddavfcc1b0763a7284c8fe1df74ccad220aa.webp)
 
 When installing outdoors please ensure that the device case is waterproof and is designed for outdoor use. The IP rating scale for this device is IP0.
 *Mounting and configuration of this device should be done by a qualified person.*
@@ -85,7 +85,7 @@ Down port: (Usually it's 1700)
 - Click OK to save.
 - The configuration is done.
 
-## Specifications
+## Using the module in other devices
 
 The module can be installed on the miniPCIe to USB adapter and used in any of our devices with a USB slot and installed Lora package.
 
@@ -127,7 +127,7 @@ To avoid pollution of the environment, please separate the device from household
 
 ## UKCA marking
 
-![](../img/ukca.badge.gif)
+![UKCA mark](../img/ukca.badge.gif)
 
 ## Eurasian Conformity Mark
 
@@ -139,7 +139,7 @@ To avoid pollution of the environment, please separate the device from household
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

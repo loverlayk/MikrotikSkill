@@ -1,8 +1,8 @@
 # R11e-LR9G
 
-> R11e-LR9G - LR mPCIe Gateway module. It can be integrated into a RouterBOARD product with mPCIe slot. Requires LR package installation to configure in RouterOS.
+> User manual for the MikroTik R11e-LR9G: configuration, specifications and safety warnings. R11e-LR9G - LR mPCIe Gateway module.
 
-![](./img/api_r11e-lr9g.jpg)
+![R11e-LR9G](./img/api_r11e-lr9g.jpg)
 
 R11e-LR9G - LR mPCIe Gateway module. It can be integrated into a RouterBOARD product with mPCIe slot. Requires LR package installation to configure in RouterOS.
 
@@ -46,14 +46,14 @@ R11e-LR9G for professional use. Each of the cards comes in ESD protective packag
 - Locate miniPCIe slot on your device;
 - Unscrew two factory attached screws;
 
-![](../img/worddav858d70e514f5f460711d36395eb0db47.webp)
+![R11e-LR2 module in the device with arrows at the two screws and the thermal pad](../img/worddav858d70e514f5f460711d36395eb0db47.webp)
 
-![](../img/worddav20cbdaef825269f3f18d531047ca6ce5.webp)
+![Thermal pad placed over the module on the board](../img/worddav20cbdaef825269f3f18d531047ca6ce5.webp)
 
 - Optionally you can use the thermal pad by placing it under the card, the thermal pad is not included in the package;
 - Install the module to the miniPCIe slot and secure it with previously removed screws. Tightening torque 0,3 Nm.
 
-![](../img/worddav1bf0c4f4ae96a27e4f57fd4fd3359c7a.webp)
+![Installing the module on the board and the board in the case](../img/worddav1bf0c4f4ae96a27e4f57fd4fd3359c7a.webp)
 
 ## Connecting to the antenna
 
@@ -61,7 +61,7 @@ If your device does not have internal antennas, it is possible to connect to the
 
 Attach LoRa antenna cable to the "RFIO"-labeled connector for LoRa usage, and attach GPS antenna cable to the "GPS"-labeled connector for GPS usage:
 
-![](../img/image-2025-5-27_15-59-42.webp)
+![R11e-LR8G module with red arrows at the two antenna connectors](../img/image-2025-5-27_15-59-42.webp)
 
 When installing outdoors please ensure that the device case is waterproof and is designed for outdoor use. The IP rating scale for this device is IP0.
 *Mounting and configuration of this device should be done by a qualified person.*
@@ -91,7 +91,7 @@ Down port: (for LoRa UDP, 1700)
 - Click OK to save.
 - The configuration is done.
 
-## Specifications
+## Using the module in other devices
 
 The module can be installed on the miniPCIe to USB adapter and used in any of our devices with a USB slot and installed Lora package.
 
@@ -101,11 +101,11 @@ This warning only applies to mPCIe cards that are already preinstalled in MikroT
 
 ## Pinout
 
-![](../img/image-2024-9-4_14-1-44.webp)
+![R11e-LR8G module pinout of connector J300 with pin numbers and signal names](../img/image-2024-9-4_14-1-44.webp)
 
 ## Block diagram
 
-![](../img/image-2025-10-13_9-8-28.webp)
+![R11e-LR8G block diagram with the miniPCIe interface, processors, transceivers and DC/DC](../img/image-2025-10-13_9-8-28.webp)
 
 ## Operating system support
 

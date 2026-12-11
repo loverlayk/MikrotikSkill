@@ -1,8 +1,8 @@
 # Safety and regulatory information - Chateau LTE6
 
-> It is the end user's responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements....
+> Safety and regulatory information for the MikroTik Chateau LTE6.
 
-![](../img/mt_logo_arrow.png)
+![MikroTik logo](../img/mt_logo_arrow.png)
 
 ## EN - English - Safety and Regulatory information
 
@@ -21,7 +21,7 @@ This document covers the model: D53G-5HacD2HnD-TC&FG621-EA (Chateau LTE6).
 *Configuration manual for software in your language with additional information can be found at https://mt.lv/help*
 *MikroTik devices are for professional use. If you do not have qualifications please seek a consultant https://mikrotik.com/consultants*
 
-![](../img/qr/en.badge.png)
+![QR code for the latest online version of the manual](../img/qr/en.badge.png)
 
 **Safety Information:**
 
@@ -57,7 +57,7 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на https://mt.lv/help-bg*
 *Устройствата MikroTik са за професионална употреба. Ако нямате квалификация, моля, потърсете консултант https://mikrotik.com/consultants*
 
-![](../img/qr/bg.badge.png)
+![QR code for the latest online version of the manual](../img/qr/bg.badge.png)
 
 **Информация за безопасност:**
 
@@ -93,7 +93,7 @@ Tento dokument se týká modelu: D53G-5HacD2HnD-TC&FG621-EA (Chateau LTE6).
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese https://mt.lv/help-cs*
 *Zařízení MikroTik jsou určena pro profesionální použití. Pokud nemáte kvalifikaci, vyhledejte konzultanta https://mikrotik.com/consultants*
 
-![](../img/qr/cs.badge.png)
+![QR code for the latest online version of the manual](../img/qr/cs.badge.png)
 
 **Bezpečná informace:**
 
@@ -129,7 +129,7 @@ Dette dokument dækker modellen: D53G-5HacD2HnD-TC&FG621-EA (Chateau LTE6).
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på https://mt.lv/help-da*
 *MikroTik-enheder er til professionel brug. Hvis du ikke har kvalifikationer, bedes du kontakte en konsulent https://mikrotik.com/consultants*
 
-![](../img/qr/da.badge.png)
+![QR code for the latest online version of the manual](../img/qr/da.badge.png)
 
 **Sikkerhedsoplysninger:**
 
@@ -165,7 +165,7 @@ Dieses Dokument behandelt das Modell: D53G-5HacD2HnD-TC&FG621-EA (Chateau LTE6).
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter https://mt.lv/help-de*
 *MikroTik-Geräte sind für den professionellen Einsatz bestimmt. Wenn Sie keine Qualifikationen haben, suchen Sie bitte einen Berater https://mikrotik.com/consultants*
 
-![](../img/qr/de.badge.png)
+![QR code for the latest online version of the manual](../img/qr/de.badge.png)
 
 **Sicherheitsinformation:**
 
@@ -201,7 +201,7 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση https://mt.lv/help-el*
 *Οι συσκευές MikroTik προορίζονται για επαγγελματική χρήση. Εάν δεν έχετε τα προσόντα παρακαλώ ζητήστε έναν σύμβουλο https://mikrotik.com/consultants*
 
-![](../img/qr/el.badge.png)
+![QR code for the latest online version of the manual](../img/qr/el.badge.png)
 
 **Οδηγίες ασφαλείας:**
 
@@ -237,7 +237,7 @@ Este documento cubre el modelo: D53G-5HacD2HnD-TC&FG621-EA (Chateau LTE6).
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en https://mt.lv/help-es*
 *Los dispositivos MikroTik son para uso profesional. Si no tiene calificaciones, busque un consultor https://mikrotik.com/consultants*
 
-![](../img/qr/es.badge.png)
+![QR code for the latest online version of the manual](../img/qr/es.badge.png)
 
 **Información de seguridad:**
 
@@ -292,7 +292,7 @@ See dokument hõlmab mudelit: D53G-5HacD2HnD-TC&FG621-EA (Chateau LTE6).
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt https://mt.lv/help-et*
 *MikroTik seadmed on mõeldud professionaalseks kasutamiseks. Kui teil pole kvalifikatsiooni, pöörduge konsultandi poole https://mikrotik.com/consultants*
 
-![](../img/qr/et.badge.png)
+![QR code for the latest online version of the manual](../img/qr/et.badge.png)
 
 **Ohutusteave:**
 
@@ -328,7 +328,7 @@ Tämä asiakirja kattaa mallin: D53G-5HacD2HnD-TC&FG621-EA (Chateau LTE6).
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa https://mt.lv/help-fi*
 *MikroTik-laitteet on tarkoitettu ammattikäyttöön. Jos sinulla ei ole pätevyyttä, ota yhteys konsulttiin https://mikrotik.com/consultants*
 
-![](../img/qr/fi.badge.png)
+![QR code for the latest online version of the manual](../img/qr/fi.badge.png)
 
 **Turvallisuustieto:**
 
@@ -364,7 +364,7 @@ Ce document couvre le modèle : D53G-5HacD2HnD-TC&FG621-EA (Chateau LTE6).
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur https://mt.lv/help-fr*
 *Les appareils MikroTik sont destinés à un usage professionnel. Si vous n'avez pas de qualifications, veuillez consulter un consultant https://mikrotik.com/consultants*
 
-![](../img/qr/fr.badge.png)
+![QR code for the latest online version of the manual](../img/qr/fr.badge.png)
 
 **Information sur la sécurité:**
 
@@ -400,7 +400,7 @@ Ovaj dokument pokriva model: D53G-5HacD2HnD-TC&FG621-EA (Chateau LTE6).
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na https://mt.lv/help-hr*
 *MikroTik uređaji su za profesionalnu upotrebu. Ako nemate kvalifikacije, potražite savjetnika https://mikrotik.com/consultants*
 
-![](../img/qr/hr.badge.png)
+![QR code for the latest online version of the manual](../img/qr/hr.badge.png)
 
 **Sigurnosne informacije:**
 
@@ -436,7 +436,7 @@ Ez a dokumentum a következő modellre vonatkozik: D53G-5HacD2HnD-TC&FG621-EA (C
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: https://mt.lv/help-hu*
 *A MikroTik eszközök professzionális használatra készültek. Ha nem rendelkezik képesítéssel, kérjen tanácsadót https://mikrotik.com/consultants*
 
-![](../img/qr/hu.badge.png)
+![QR code for the latest online version of the manual](../img/qr/hu.badge.png)
 
 **Biztonsági információk:**
 
@@ -472,7 +472,7 @@ Questo documento riguarda il modello: D53G-5HacD2HnD-TC&FG621-EA (Chateau LTE6).
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo https://mt.lv/help-it*
 *I dispositivi MikroTik sono per uso professionale. Se non si dispone di qualifiche, consultare un consulente https://mikrotik.com/consultants*
 
-![](../img/qr/it.badge.png)
+![QR code for the latest online version of the manual](../img/qr/it.badge.png)
 
 **Informazioni sulla sicurezza:**
 
@@ -508,7 +508,7 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á https://mt.lv/help-is*
 *MikroTik tæki eru til atvinnu notkunar. Ef þú ert ekki með hæfi vinsamlegast leitaðu til ráðgjafa https://mikrotik.com/consultants*
 
-![](../img/qr/is.badge.png)
+![QR code for the latest online version of the manual](../img/qr/is.badge.png)
 
 **Öryggisupplýsingar:**
 
@@ -544,7 +544,7 @@ Dette dokumentet dekker modellen: D53G-5HacD2HnD-TC&FG621-EA (Chateau LTE6).
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på https://mt.lv/help-no*
 *MikroTik-enheter er til profesjonell bruk. Hvis du ikke har kvalifikasjoner, kan du søke en konsulent https://mikrotik.com/consultants*
 
-![](../img/qr/no.badge.png)
+![QR code for the latest online version of the manual](../img/qr/no.badge.png)
 
 **Sikkerhetsinformasjon:**
 
@@ -580,7 +580,7 @@ Galutiniai vartotojai yra atsakingi už vietinių šalies įstatymų laikymąsi,
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje https://mt.lv/help-lt*
 *„MikroTik“ prietaisai yra skirti profesionaliam naudojimui. Jei neturite kvalifikacijos, kreipkitės į konsultantą https://mikrotik.com/consultants*
 
-![](../img/qr/lt.badge.png)
+![QR code for the latest online version of the manual](../img/qr/lt.badge.png)
 
 **Saugumo informacija:**
 
@@ -616,7 +616,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus, ieskaitot d
 *Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē https://mt.lv/help-lv*
 *MikroTik ierīces ir paredzētas profesionālai lietošanai. Ja jums nav kvalifikācijas, lūdzu, meklējiet konsultanta palīdzību https://mikrotik.com/consultants*
 
-![](../img/qr/lv.badge.png)
+![QR code for the latest online version of the manual](../img/qr/lv.badge.png)
 
 **Drošības informācija:**
 
@@ -652,7 +652,7 @@ Dan id-dokument ikopri l-mudell: D53G-5HacD2HnD-TC&FG621-EA (Chateau LTE6).
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq https://mt.lv/help-mt*
 *L-apparat MikroTik huwa għal użu professjonali. Jekk m'għandekx kwalifiki jekk jogħġbok fittex konsulent https://mikrotik.com/consultants*
 
-![](../img/qr/mt.badge.png)
+![QR code for the latest online version of the manual](../img/qr/mt.badge.png)
 
 **Informazzjoni dwar is-Sikurezza:**
 
@@ -688,7 +688,7 @@ Dit document heeft betrekking op het model: D53G-5HacD2HnD-TC&FG621-EA (Chateau 
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op https://mt.lv/help-nl*
 *MikroTik-apparaten zijn voor professioneel gebruik. Als u geen kwalificaties hebt, zoek dan een consultant https://mikrotik.com/consultants*
 
-![](../img/qr/nl.badge.png)
+![QR code for the latest online version of the manual](../img/qr/nl.badge.png)
 
 **Veiligheidsinformatie:**
 
@@ -724,7 +724,7 @@ Ten dokument dotyczy modelu: D53G-5HacD2HnD-TC&FG621-EA (Chateau LTE6).
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie https://mt.lv/help-pl*
 *Urządzenia MikroTik są przeznaczone do użytku profesjonalnego. Jeśli nie masz kwalifikacji, poszukaj konsultanta https://mikrotik.com/consultants*
 
-![](../img/qr/pl.badge.png)
+![QR code for the latest online version of the manual](../img/qr/pl.badge.png)
 
 **Informacje dotyczące bezpieczeństwa:**
 
@@ -760,7 +760,7 @@ Este documento abrange o modelo: D53G-5HacD2HnD-TC&FG621-EA (Chateau LTE6).
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em https://mt.lv/help-pt*
 *Os dispositivos MikroTik são para uso profissional. Se você não possui qualificações, procure um consultor https://mikrotik.com/consultants*
 
-![](../img/qr/pt.badge.png)
+![QR code for the latest online version of the manual](../img/qr/pt.badge.png)
 
 **Informação de Segurança:**
 
@@ -796,7 +796,7 @@ Acest document acoperă modelul: D53G-5HacD2HnD-TC&FG621-EA (Chateau LTE6).
 *Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la https://mt.lv/help-ro*
 *Dispozitivele MikroTik sunt destinate utilizării profesionale. Dacă nu aveți calificări, vă rugăm să căutați un consultant https://mikrotik.com/consultants*
 
-![](../img/qr/ro.badge.png)
+![QR code for the latest online version of the manual](../img/qr/ro.badge.png)
 
 **Informații de siguranță:**
 
@@ -832,7 +832,7 @@ Tento dokument sa vzťahuje na model: D53G-5HacD2HnD-TC&FG621-EA (Chateau LTE6).
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na https://mt.lv/help-sk*
 *Zariadenia MikroTik sú určené pre profesionálne použitie. Ak nemáte kvalifikáciu, obráťte sa na konzultanta https://mikrotik.com/consultants*
 
-![](../img/qr/sk.badge.png)
+![QR code for the latest online version of the manual](../img/qr/sk.badge.png)
 
 **Bezpečnostné informácie:**
 
@@ -868,7 +868,7 @@ Ta dokument zajema model: D53G-5HacD2HnD-TC&FG621-EA (Chateau LTE6).
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu https://mt.lv/help-sl*
 *Naprave MikroTik so namenjene profesionalni uporabi. Če nimate kvalifikacij, poiščite svetovalca https://mikrotik.com/consultants*
 
-![](../img/qr/sl.badge.png)
+![QR code for the latest online version of the manual](../img/qr/sl.badge.png)
 
 **Varnostne informacije:**
 
@@ -904,7 +904,7 @@ Detta dokument täcker modellen: D53G-5HacD2HnD-TC&FG621-EA (Chateau LTE6).
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på https://mt.lv/help-sv*
 *MikroTik-enheter är för professionellt bruk. Om du inte har behörighet, sök en konsult https://mikrotik.com/consultants*
 
-![](../img/qr/sv.badge.png)
+![QR code for the latest online version of the manual](../img/qr/sv.badge.png)
 
 **Säkerhetsinformation:**
 
@@ -932,7 +932,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *本文档涵盖型号：D53G-5HacD2HnD-TC&FG621-EA (Chateau LTE6).*
 
 *这是无线网络设备。* *您可以在包装箱标签（ID）上找到产品型号名称。
-![](../img/qr/prc.badge.png)
+![QR code for the latest online version of the manual](../img/qr/prc.badge.png)
 *
 
 *请访问https://mt.lv/um-zh 上的用户手册页面，以获取最新的用户手册。 或使用手机扫描QR码。*
@@ -978,7 +978,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Наиболее важные технические характеристики этого продукта можно найти на последней странице этого Краткого руководства.*
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу https://mt.lv/help-ru*
 
-![](../img/qr/ru.badge.png)
+![QR code for the latest online version of the manual](../img/qr/ru.badge.png)
 
 *Если вам нужна помощь с настройкой, обратитесь к консультанту https://mikrotik.com/consultants*
 
@@ -1051,7 +1051,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу.
 
-![](../img/eac-mark.badge.png)
+![EAC conformity mark](../img/eac-mark.badge.png)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
@@ -1074,7 +1074,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Посібник з налаштування програмного забезпечення на вашій мові з додатковою інформацією можна знайти за посиланням https://mt.lv/help*
 *Пристрої MikroTik призначені для професійного використання. Якщо у вас немає кваліфікації, зверніться до консультанта https://mikrotik.com/consultants*
 
-![](../img/qr/ua.badge.png)
+![QR code for the latest online version of the manual](../img/qr/ua.badge.png)
 
 **Інформація про безпеку:**
 
@@ -1101,7 +1101,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 ## UKCA marking
 
-![](../img/ukca-mark.badge.png)
+![UKCA mark](../img/ukca-mark.badge.png)
 
 ## CE Declaration of Conformity
 
@@ -1168,7 +1168,7 @@ This MikroTik device meets Maximum transmit power limits per ETSI regulations. F
 
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. Please see the table below! / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. Siehe Tabelle unten! / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. Veuillez consulter le tableau ci-dessous ! / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. Si prega di consultare la tabella qui sotto! / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. ¡Consulte la tabla a continuación! / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц. Пожалуйста, смотрите таблицу ниже!
 
-![](../img/picto.png)
+![Restriction pictogram with the countries it applies to: AT, BE, BG, CH, CY, CZ, DE, DK, EE, EL, ES, FI, FR, HR, HU, IE, IS, IT, LI, LT, LU, LV, MT, NL, NO, PL, PT, RO, SE, SI, SK, TR and UK (NI)](../img/picto.png)
 :::
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:

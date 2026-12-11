@@ -1,8 +1,8 @@
 # DynaDish 6
 
-> The Dynadish 6 uses the same effective antenna design and enclosure as our successful 5 GHz model, but this new device operates in the licensed 6GHz frequency. This means less interference than the often saturated 5...
+> User manual for the MikroTik DynaDish 6 (RBDynaDishG-6HnD): first-time setup, powering, buttons, safety warnings and regulatory compliance. The Dynadish 6 uses the same effective antenna design and enclosure as our...
 
-![](./img/api_rbdynadishg-6hnd.webp)
+![DynaDish 6](./img/api_rbdynadishg-6hnd.webp)
 
 ## [DynaDish 6](https://mikrotik.com/product/dynadish_6) (RBDynaDishG-6HnD)
 
@@ -95,7 +95,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 ## UKCA Marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -107,7 +107,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

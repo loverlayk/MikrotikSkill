@@ -90,7 +90,7 @@ The Screens menu allows you to configure the display timing for each slide in th
 
 **Sub-menu:** `/lcd/pin`
 
-![](./img/lcd-touchscreen-01.webp)
+![LCD touchscreen PIN code entry keypad with digits 1 to 9, 0 and enter and backspace keys](./img/lcd-touchscreen-01.webp)
 
 The PIN code protects sensitive menus on the LCD screen. The PIN is requested when Read-Only mode is disabled and you attempt to add an IP address, reset, or reboot the router. The default PIN is **1234**.
 
@@ -105,7 +105,7 @@ Since v6.0, LCD has a menu structure. Menu screens consist of buttons that are u
 
 ### Startup
 
-![](./img/lcd-touchscreen-02.webp)
+![LCD startup screen: Secure your router message with user admin, local IP 192.168.88.1 and ether1 address](./img/lcd-touchscreen-02.webp)
 
 If the router has default configuration - user named "admin" with no password, then a warning on LCD will appear. This screen shows IPs assigned to the interfaces which could be used to connect to the router. Otherwise, the Main menu screen is displayed after booting up.
 
@@ -120,13 +120,13 @@ The Interfaces menu displays all the Ethernet and Wireless interfaces. Bandwidth
 
 |  |  |  |  |
 | :-- | :-- | :-- | :-- |
-| ![](./img/lcd-info.jpg)  Info  | ![](./img/lcd-registration-table.jpg)  Registration Table  | ![](./img/lcd-addresses.jpg)  Addresses  | ![](./img/lcd-stats.jpg)  Stats selection  |
+| ![LCD interface info screen for ether1 with port, MAC, status link-ok, negotiation done and speed 100Mbps](./img/lcd-info.jpg)  Info  | ![LCD registration table screen with a Back button and two MAC address entries](./img/lcd-registration-table.jpg)  Registration Table  | ![LCD addresses screen with Add button, address 192.168.88.1/24 and edit and disable buttons](./img/lcd-addresses.jpg)  Addresses  | ![LCD stats screen with Back, Bandwidth and Packets buttons](./img/lcd-stats.jpg)  Stats selection  |
 
 ### Stats
 
 The Stats screen shows single interface graphs for RX and TX. Values are updated from right to left (newest to oldest). The Info that is shown: RX/TX rate and packets.
 
-![](./img/lcd-touchscreen-03.webp)
+![LCD graph of ether1 tx and rx bandwidth from 50Mbps to 200Mbps](./img/lcd-touchscreen-03.webp)
 
 The interface name is shown at the top right; it is trimmed if it's too long (last characters are cut off). The top right corner shows the time interval for the values. The following time values are available:
 
@@ -135,7 +135,7 @@ The interface name is shown at the top right; it is trimmed if it's too long (la
 - **Daily** - shows values for the last days. Unit = hour. Vertical lines separate 1 day. Total values: 12 + 12 + 3.
 - **Weekly** - shows values for the last weeks. Unit = day. Vertical lines separate 1 week. Total values: 7 + 7 + 4.
 
-## Motions
+#### Motions
 
 - Tap - tapping the finger against the touch screen without moving it too much.
   - If a tap lands in the top right corner of the screen (square box 1/4 of the screen height), info time interval is changed: Min -> Hour -> Daily -> Weekly -> Min...
@@ -148,11 +148,11 @@ The interface name is shown at the top right; it is trimmed if it's too long (la
 
 ### All Interface Graph Screen
 
-![](./img/lcd-touchscreen-04.webp)
+![LCD all interface graph screen with small bandwidth bars for sfp1 to sfp4 and ether1 to ether12](./img/lcd-touchscreen-04.webp)
 
 The All interface graph screen shows the RX/TX bandwidth usage of all interfaces. The max values are calculated like this - for Ethernet interfaces it's the negotiated rate or set speed. For wireless interfaces it's calculated from used band, channel-width and chain count using the theoretical values. The goal of this screen is to see how values are related to each other for a single interface.
 
-## Motions
+#### Motions
 
 - Swipe/drag:
   - Up - Back (to Stats screen).
@@ -176,11 +176,11 @@ The Submenu `/lcd/screen` Informative Slideshow screen cycles through screens wi
 
 |  |  |  |
 | :-- | :-- | :-- |
-| ![](./img/lcd-system.jpg)  System  | ![](./img/lcd-resources.jpg)  Resources  | ![](./img/lcd-health.jpg)  Health  |
+| ![LCD system screen showing uptime, RouterOS version, model CR1036-12G and identity MikroTik](./img/lcd-system.jpg)  System  | ![LCD resources screen showing storage, CPU load and memory](./img/lcd-resources.jpg)  Resources  | ![LCD health screen with voltage, current, fan speed, temperatures and power](./img/lcd-health.jpg)  Health  |
 
 ### Log
 
-![](./img/lcd-touchscreen-05.webp)
+![LCD log screen with a Back button and a router rebooted without proper shutdown entry](./img/lcd-touchscreen-05.webp)
 The Log screen shows the 5 last log entries where log action=echo.
 
 ### Reboot and Reset Configuration

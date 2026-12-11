@@ -1,6 +1,6 @@
 # PWR-LINE
 
-> The PWR-LINE is a power adapter with a built-in USB cable and PWR-LINE support, for MikroTik products with a microUSB port, such as hAP mini or hAP lite. When you plug it into an electrical outlet and connect the USB...
+> User manual for the MikroTik PWR-LINE: first-time setup, powering, buttons, specifications, safety warnings and regulatory compliance. The PWR-LINE is a power adapter with a built-in USB cable and PWR-LINE support,...
 
 :::info[This article covers]
 
@@ -9,7 +9,7 @@
 
 :::
 
-![](./img/api_pwr-line.webp)
+![PWR-LINE](./img/api_pwr-line.webp)
 
 The PWR-LINE is a power adapter with a built-in USB cable and PWR-LINE support, for MikroTik products with a microUSB port, such as hAP mini or hAP lite. When you plug it into an electrical outlet and connect the USB cable to power your device, it forms an Ethernet connection with another PWR-LINE compatible device further in your premises, over the regular electrical wiring, by using the HomePlug AV standard. You can install more PWR-LINE devices to further build your network.
 
@@ -72,7 +72,7 @@ To avoid pollution of the environment, please separate the device from household
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
 
@@ -93,7 +93,7 @@ Le présent appareil est conforme aux CNR d'Industrie Canada applicables aux app
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -105,7 +105,7 @@ Le présent appareil est conforme aux CNR d'Industrie Canada applicables aux app
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

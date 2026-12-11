@@ -1,8 +1,8 @@
 # NetBox 5 ax
 
-> A Wi-Fi 6 upgrade of the popular NetBox 5. AP/CPE/Point-to-point – it can do it all! PoE-in, DC jack, Gigabit Ethernet, durable outdoor enclosure, modern dual-core ARM CPU, Wi-Fi-6 5GHz wireless. See the NetBox 5 ax...
+> User manual for the MikroTik NetBox 5 ax (L11UG-5HaxD-NB): first-time setup, powering, ports, mounting and grounding, LEDs, configuration, reset button, accessories, antennas, specifications, safety warnings and...
 
-![](./img/api_l11ug-5haxd-nb.jpg)
+![NetBox 5 ax](./img/api_l11ug-5haxd-nb.jpg)
 
 ## [NetBox 5 ax](https://mikrotik.com/product/netbox_5_ax) (L11UG-5HaxD-NB)
 
@@ -55,7 +55,7 @@ The device consumes a maximum of 6W without attachments. Under maximum load, its
 
 ## Removing upper cover
 
-![](./img/j7mcbnfag2.webp)
+![NetBox 5 ax upper cover with numbered arrows at the release points](./img/j7mcbnfag2.webp)
 
 - To remove the upper cover, press both side clips.
 - Pull cover to the side while holding the body. When assembling please not mark on the top cover or reference.
@@ -65,9 +65,9 @@ The device consumes a maximum of 6W without attachments. Under maximum load, its
 - To open the bottom cover, unscrew the locking screw.
 - Pull cover slightly from the device body.
 
-![](./img/mwnqrcs73t.webp)
+![NetBox 5 ax bottom cover with numbered arrows at the locking screw and the pull direction](./img/mwnqrcs73t.webp)
 
-![](./img/7zm1im4syi.webp)
+![NetBox 5 ax bottom cover lifted open, numbered arrow 3](./img/7zm1im4syi.webp)
 
 - Lift it, but do not remove it completely.
 
@@ -93,10 +93,10 @@ The Mounting hose clamp is provided with the package.
 - Align and secure with hose clamp screw using PH2 screwdriver.
 - The device should be always placed by TOP cover facing upwards.
 
-![](./img/qhpfcd9zqn_1.webp)
+![NetBox 5 ax on a pole with TOP and BOTTOM marked, detail of the mounting clamp screw](./img/qhpfcd9zqn_1.webp)
 
 - Connect your antenna.
-![](../img/worddav6a9b2ec884d66093bb9a9912f9baf702.webp)
+![NetBox 5 ax mounted on a pole beside an antenna, numbered arrows at the clamps and antenna cable](../img/worddav6a9b2ec884d66093bb9a9912f9baf702.webp)
 
 - The antenna is no provided with the device only for illustration purposes.
 
@@ -107,7 +107,7 @@ Please secure all loose Ethernet cables and antenna cables to the pole or mast a
 
 ### Mounting using DIN rail
 
-![](./img/i6tx7djdpt.webp)
+![Back of the NetBox 5 ax with red arrows at the four screws of the DIN rail bracket](./img/i6tx7djdpt.webp)
 
 When mounting on the DIN rail, please find a special bracket in the package and secure it with four screws to the back of the unit. With the attached mounting bracket you will be able to slide the device on the DIN rail.
 
@@ -115,12 +115,12 @@ When mounting on the DIN rail, please find a special bracket in the package and 
 
 The LEDs are located under the bottom cover.
 
-![](./img/wlnmsbmkak.webp)
+![Drawing of the NetBox 5 ax bottom with the cover open, LED row outlined in red beside the Ethernet port](./img/wlnmsbmkak.webp)
 
 RouterOS allows configuring each LED's activity the way that the user wishes. It is possible to configure the LEDs to display wireless strength, blink the LEDs on interface traffic activity and many other options. See the [LEDs](/docs/hardware/leds) page for further information.
 Default factory configuration for this device:
 
-![](../img/worddavfc8cb32c664b6251e59a76428f25b4f9.webp)
+![Status LED panel: numbered LEDs 1 to 8 labeled PWR, USR, ETH and four signal strength bars](../img/worddavfc8cb32c664b6251e59a76428f25b4f9.webp)
 
 - Solid Blue – The device is powered on.
 - Solid Green – Indicates the device's state while powering it up into different modes, such as resetting the configuration or booting device for the Netinstall utility.
@@ -153,7 +153,7 @@ The package includes the following accessories that come with the device:
 
 ## Antenna usage
 
-![](../img/worddav924941d40b3c71d5ac11b9a901f5f797.badge.webp)
+![Blue antenna cable with SMA connectors at both ends, coiled in a loop](../img/worddav924941d40b3c71d5ac11b9a901f5f797.badge.webp)
 
 To connect to the external antenna please use, the "Flex-guide" - can be obtained separately. A super low loss 50cm long RPSMA cable for superior connection quality, suited for indoor and outdoor use, this cable provides superior matching and loss values. https://mikrotik.com/product/ACRPSMA
 SMA connectors located under the upper cover (see [Removing upper cover](#removing-upper-cover)) to access them.
@@ -182,7 +182,7 @@ To avoid pollution of the environment, please separate the device from household
 | --- | --- |
 | RBDisc-5nD | TV7RB922-5HPACTM |
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
@@ -240,7 +240,7 @@ The same type of antenna and lower antenna gain than those listed above may also
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -258,7 +258,7 @@ The same type of antenna and lower antenna gain than those listed above may also
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

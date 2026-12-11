@@ -1,8 +1,8 @@
 # hEX refresh
 
-> The classic hEX refresh: same price, twice the performance! The staple of affordable routing for every home is back – stronger than ever due to the modern ARM CPU and extra RAM. See the hEX refresh product page for...
+> User manual for the MikroTik hEX refresh (E50UG): first-time setup, ports, configuration, buttons, accessories, specifications and safety warnings. The classic hEX refresh: same price, twice the performance!
 
-![](./img/api_e50ug.jpg)
+![hEX refresh](./img/api_e50ug.jpg)
 
 ## [hEX refresh](https://mikrotik.com/product/hex_2024) (E50UG)
 

@@ -1,8 +1,8 @@
 # CCR1036-8G-2S+-series
 
-> The CCR1036-8G-2S+ is an industrial-grade router with a 36-core CPU, in a 1U rackmount case with eight Gigabit Ethernet ports, two SFP+ cages for 10G, a serial console port and dual redundant power supplies. It...
+> User manual for the MikroTik CCR1036-8G-2S+-series: first-time setup, powering, mounting, LEDs, reset button, specifications, safety warnings and regulatory compliance. The CCR1036-8G-2S+ is an industrial-grade...
 
-![](./img/api_ccr1036-8g-2s_.webp) ![](./img/image2020-3-2_15-25-24.webp)
+![CCR1036-8G-2S+ front panel](./img/api_ccr1036-8g-2s_.webp) ![CCR1036-8G-2S+ front panel with Ethernet and SFP+ ports](./img/image2020-3-2_15-25-24.webp)
 
 :::info[This article covers]
 
@@ -56,7 +56,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 The device is designed to use indoors and it can be mounted in a rackmount enclosure using provided rack mounts, or it can be placed on the desktop. Use a Phillips screwdriver to attach rackmount ears on both sides of the device if designated use is for rackmount enclosure:
 
-![](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
+![Rackmount ear attached to the side of the device with four screws](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
 
 - Attach rack ears to both sides of the device and tighten four screws to secure them in place, as shown on the picture to the right;
 - Place the device in rackmount enclosure and align with the holes so that the device fits conveniently;
@@ -111,7 +111,7 @@ Also please note, that by default you should use m.2 2280 form factor SSD.
 The CCR1036 models have PCIe Gen 2.0 x4 connection to the M.2 slot.
 Recommended are NVMe M.2 2280mm M key SSD disks with a capacity of up to 1TB.
 
-![](../img/worddavf8766f69b74dff1d087a9fa824cd1a00.badge.webp)
+![Electric shock hazard warning symbol](../img/worddavf8766f69b74dff1d087a9fa824cd1a00.badge.webp)
 
 ## Safety notice
 
@@ -121,7 +121,7 @@ To avoid pollution of the environment, please separate the device from household
 
 ## Federal Communication Commission Interference Statement
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
@@ -144,7 +144,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -156,7 +156,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

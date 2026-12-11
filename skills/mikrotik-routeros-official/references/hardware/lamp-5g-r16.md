@@ -1,8 +1,8 @@
 # LAMP 5G R16
 
-> A rugged outdoor 5G device that uses omnidirectional antennas and built-in eSIM support to automatically connect to the best available tower – no antenna alignment or physical SIM swaps required. IP67, maritime...
+> User manual for the MikroTik LAMP 5G R16 (LAMPGM&RG520F-EU): first-time setup, powering, ports, mounting and grounding, configuration, reset button, accessories, specifications and safety warnings. A rugged outdoor...
 
-![](./img/lamp_5g_r16-01.webp)
+![LAMP 5G R16 outdoor unit on a pole mounting bracket](./img/lamp_5g_r16-01.webp)
 
 ## [LAMP 5G R16](https://mikrotik.com/product/lamp_5g_r16) (LAMPGM&RG520F-EU)
 
@@ -47,17 +47,17 @@ A rugged outdoor 5G device that uses omnidirectional antennas and built-in eSIM 
 
 ## Mounting
 
-![](./img/lamp-mounting-05.png)
+![LAMP 5G R16 bottom with cable gland steps 1 and 2, Micro SIM slot and grounding screw](./img/lamp-mounting-05.png)
 
 ### Pole Mounting
 
 - Attach the mounting bracket to the device using the supplied screws.
 
-![](./img/lamp-mounting-01.png)
+![LAMP 5G R16 with the mounting bracket attached using screws](./img/lamp-mounting-01.png)
 
 - Secure the bracket to the pole using the U-bolt and supplied washers and nuts.
 
-![](./img/lamp-mounting-02.png)
+![LAMP 5G R16 on a pole 25-60 mm, bracket held with U-bolt, washers and nuts](./img/lamp-mounting-02.png)
 
 - Attach the unit to a pole, with the Ethernet port pointing downward.
 - Use a PH2 screwdriver to tighten the rings.
@@ -67,15 +67,15 @@ A rugged outdoor 5G device that uses omnidirectional antennas and built-in eSIM 
 
 - Attach the mounting bracket to the device using the supplied screws.
 
-![](./img/lamp-mounting-01.png)
+![LAMP 5G R16 with the mounting bracket attached using screws](./img/lamp-mounting-01.png)
 
 - Drill Ø 6 mm holes for the wall plugs.
 
-![](./img/lamp-mounting-03.png)
+![LAMP 5G R16 bracket fixed to the wall with screws](./img/lamp-mounting-03.png)
 
 - Insert the wall plugs and secure the mounting bracket to the wall using the supplied screws.
 
-![](./img/lamp-mounting-04.png)
+![LAMP 5G R16 mounted vertically on a pole with the Ethernet cable at the bottom](./img/lamp-mounting-04.png)
 
 :::warning
 Mount the product vertically, as shown.

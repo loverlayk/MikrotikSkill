@@ -1,8 +1,8 @@
 # mAP lite
 
-> Tiny 2.4 GHz dual-chain access point with a 650 MHz CPU, 64 MB of RAM and one Ethernet port. See the mAP lite product page for full specifications and brochures.
+> User manual for the MikroTik mAP lite (RBmAPL-2nD): first-time setup, powering, ports, buttons, specifications, safety warnings and regulatory compliance. Tiny 2.4 GHz dual-chain access point with a 650 MHz CPU, 64...
 
-![](./img/api_rbmapl-2nd.jpg)
+![mAP lite](./img/api_rbmapl-2nd.jpg)
 
 ## [mAP lite](https://mikrotik.com/product/RBmAPL-2nD) (RBmAPL-2nD)
 
@@ -110,7 +110,7 @@ To avoid pollution of the environment, please separate the device from household
 ## Federal Communication Commission Interference Statement
 
 **FCC ID:** TV7MAPL2ND
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 This equipment generates, uses and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
@@ -146,7 +146,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -164,7 +164,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

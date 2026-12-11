@@ -1,8 +1,8 @@
 # GPEN21
 
-> A smart power injector that serves as an advanced software controlled repeater. It powers your uplink devices over PoE and provides interface management and monitoring, GPEN link fault detection, VLAN support, SNMP...
+> User manual for the MikroTik GPEN21: first-time setup, powering, ports, mounting, buttons, accessories, specifications, safety warnings and regulatory compliance. A smart power injector that serves as an advanced...
 
-![](./img/api_gpen21.jpg)
+![GPEN21](./img/api_gpen21.jpg)
 
 ## [GPEN21](https://mikrotik.com/product/gpen21)
 
@@ -61,7 +61,7 @@ The mode button can be configured in RouterOS to execute a user-supplied script.
 
 Step 1. Step 2.
 
-![](./img/worddav364d05ed132147ae43ef8e6d7628fe62.webp)
+![GPEN21 mounting steps 1 and 2 with numbered callouts for screws and wall holes](./img/worddav364d05ed132147ae43ef8e6d7628fe62.webp)
 
 **Step 3:**
 
@@ -75,7 +75,7 @@ Step 1. Step 2.
 - Secure the cover with the screw;
 - Use the sticker to cover the screw location.
 
-![](./img/worddavd319029085f922f16db5a41d29647bd0.webp)
+![GPEN21 mounting steps 3 and 4 with numbered callouts for cable connection and cover](./img/worddavd319029085f922f16db5a41d29647bd0.webp)
 
 Step 3. Step 4.
 
@@ -145,7 +145,7 @@ To avoid pollution of the environment, please separate the device from household
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
 
@@ -174,7 +174,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -186,7 +186,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

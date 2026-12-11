@@ -1,8 +1,8 @@
 # GPeRx4
 
-> Split a single high-power PoE-out port into multiple standard PoE connections with the compact and durable GPeRx4. It splits a single 90 W PoE-out port into three 30 W PoE-out ports for cameras, access points, and...
+> User manual for the MikroTik GPeRx4: first-time setup, powering, ports, mounting and grounding, LEDs, configuration, reset button, accessories, specifications, safety warnings and regulatory compliance. Split a...
 
-![](./img/api_gper14i.jpg)
+![GPeRx4](./img/api_gper14i.jpg)
 
 ## [GPeRx4](https://mikrotik.com/product/gperx4)
 
@@ -115,11 +115,11 @@ The package includes the following accessories:
 | **Certification** | CE, EAC, ROHS |
 | **IP rating** | IP68 |
 
-![](./img/sliding_enclosure-01.webp)
+![GPeRx4 enclosure dimensions, height 280 mm](./img/sliding_enclosure-01.webp)
 
-![](./img/sliding_enclosure-03.webp)
+![GPeRx4 enclosure with the direction arrow and width 75 mm](./img/sliding_enclosure-03.webp)
 
-![](./img/sliding_enclosure-02.webp)
+![GPeRx4 enclosure side view with dimensions 70 and 14.5 mm](./img/sliding_enclosure-02.webp)
 
 For more information about this product, specification, and pictures, please visit our web page: https://mikrotik.com/product/gperx4
 
@@ -146,7 +146,7 @@ To avoid pollution of the environment, please separate the device from household
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one or more of the following measures:
 
@@ -175,7 +175,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -187,7 +187,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

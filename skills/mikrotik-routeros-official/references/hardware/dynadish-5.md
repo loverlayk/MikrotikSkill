@@ -1,10 +1,10 @@
 # DynaDish 5
 
-> Exposure to Radio Frequency Radiation: This MikroTik equipment complies with the FCC, IC, and European Union radiation exposure limits set forth for an uncontrolled environment. This MikroTik device should be...
+> User manual for the MikroTik DynaDish 5 (RBDynaDishG-5HacDr3): first-time setup, powering, ports, mounting, configuration, buttons, safety warnings and regulatory compliance.
 
-### DynaDish 5 (RBDynaDishG-5HacDr3)
+## DynaDish 5 (RBDynaDishG-5HacDr3)
 
-![](./img/api_rbdynadishg-5hacd.webp)
+![DynaDish 5 front, round white dish with the MikroTik logo](./img/api_rbdynadishg-5hacd.webp)
 
 ## [DynaDish 5](https://mikrotik.com/product/RBDynaDishG-5HacDr3) (RBDynaDishG-5HacD)
 
@@ -60,11 +60,11 @@ When mounting, please ensure that the cable feed is pointing downwards.
 The IP rating scale of this device is IP54. We recommend using Cat6 shielded cables.The mounting and configuration of this device should be done by a qualified person.
 
 - Attach provided mounting bracket with four screws to the device;
-![](./img/image2021-7-22_10-20-25.webp)
+![DynaDish 5 rear with numbered arrows at the mounting bracket screws and the cable gland](./img/image2021-7-22_10-20-25.webp)
 - Attach to the pole or mast;
 - Secure position with two screws;
 - Align as needed and secure screws in step 3.
-![](./img/image2021-7-22_10-29-12.webp)
+![DynaDish 5 side view on the mounting bracket, numbered arrows at the bracket slot and cable gland](./img/image2021-7-22_10-29-12.webp)
 - Note, the position of the ethernet cable must face down.Please secure all loose Ethernet cables and antenna cables to the pole or mast approximately 30cm from the device, so that the cable weight is not pulling the ports and connectors.
 
 ## Buttons and jumpers
@@ -78,7 +78,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 ## Included parts
 
-![](./img/image2021-7-22_10-18-37.webp)
+![DynaDish 5 included parts: 24V 0.8A power adapter, Gigabit PoE injector, Dynadish mount and U bolt kit](./img/image2021-7-22_10-18-37.webp)
 
 ## Operating system support
 
@@ -92,7 +92,7 @@ FCC ID: TV7DYNADISHGAC
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications. Operation of this equipment in a residential area is likely to cause harmful interference in which case the user will be required to correct the interference at his own expense.
 
@@ -118,7 +118,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 ## UKCA Marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -134,7 +134,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 
@@ -183,6 +183,6 @@ Hereby, Mikrotīkls SIA declares that the radio equipment type RBDynaDishG-5HacD
 
 This MikroTik device meets Maximum TX power limits per ETSI regulations. For more detailed information see Declaration of Conformity above / Dieses MikroTik-Gerät erfüllt die maximalen Sendeleistungsgrenzwerte gemäß ETSI-Bestimmungen. Weitere Informationen finden Sie oben in der Konformitätserklärung. Nähere Informationen finden Sie oben in der Konformitätserklärung / Cet appareil MikroTik respecte les limites de puissance TX maximale via les réglementations ETSI. Pour plus d'informations, voir la déclaration de conformité ci-dessus / Questo dispositivo MikroTik soddisfa i limiti di potenza massima TX tramite le normative ETSI. Per informazioni più dettagliate consultare la Dichiarazione di conformità sopra / Este dispositivo MikroTik cumple con los límites máximos de potencia TX a través de las normas ETSI. Para obtener información más detallada, consulte la Declaración de conformidad anterior / Это устройство MikroTik соответствует ограничениям максимальной мощности передачи согласно правилам ETSI. Для получения более подробной информации см. Декларацию соответствия выше.
 
-![](../img/image2020-2-6_16-24-10.badge.webp)
+![Read the instructions pictogram](../img/image2020-2-6_16-24-10.badge.webp)
 
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.

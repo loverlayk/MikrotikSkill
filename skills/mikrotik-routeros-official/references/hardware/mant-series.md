@@ -1,6 +1,6 @@
 # mANT series
 
-> The mANT is a dual-polarization sector antenna with two RP-SMA connectors and a 120° beamwidth. It comes in two sizes, the 15 dBi model and the 19 dBi model, and is a companion for the BaseBox, NetBox, NetMetal, and...
+> User manual for the MikroTik mANT series: first-time setup, mounting and grounding, accessories, specifications, safety warnings and regulatory compliance. The mANT is a dual-polarization sector antenna with two...
 
 :::info[This article covers]
 
@@ -9,7 +9,7 @@
 
 :::
 
-![](./img/api_mtas-5g-19d120.webp)
+![mANT series](./img/api_mtas-5g-19d120.webp)
 
 The mANT is a dual-polarization sector antenna with two RP-SMA connectors and a 120° beamwidth. It comes in two sizes, the 15 dBi model and the 19 dBi model, and is a companion for the BaseBox, NetBox, NetMetal, and other outdoor wireless devices. See the [mANT 15s](https://mikrotik.com/product/MTAS-5G-15D120) and [mANT 19S](https://mikrotik.com/product/MTAS-5G-19D120) product pages for full specifications and brochures.
 
@@ -40,15 +40,15 @@ The mANT is a dual-polarization sector antenna with two RP-SMA connectors and a 
 
 The mANT 15s comes with a quickMOUNT PRO adapter, which attaches to a wall with the included screws or to a pole with the included metal mounting ring. The QuickMount allows the antenna to be adjusted horizontally and vertically.
 
-![](./img/api_mtas-5g-15d120.webp)
+![mANT 15s antenna on a pole with the quickMOUNT PRO bracket](./img/api_mtas-5g-15d120.webp)
 
 1. Attach the QuickMount to the back of the antenna;
 2. Attach the antenna to the pole;
 3. Secure it with the provided steel clamp. Clamping diameter 35-70 mm.
 
-![](../img/image2021-7-22_9-4.webp)
+![mANT antenna on a pole with the bracket, numbered arrows at the bolts and clamp](../img/image2021-7-22_9-4.webp)
 
-![](../img/worddavbee2264a8d91f96c975d7d0af07a339c.webp)
+![Close-up of the quickMOUNT PRO bracket on a pole](../img/worddavbee2264a8d91f96c975d7d0af07a339c.webp)
 
 Avoid connecting a loose Ethernet cable to the Ethernet port. Secure the cable to a wall or the pole, less than 2 m from the antenna, so the cable weight does not pull on the port or make the connector fall out. Use Cat6 shielded cables.
 
@@ -61,7 +61,7 @@ The mANT 19S comes with metal pole brackets that clamp around metal poles.
 3. Secure the antenna with the brackets and screws;
 4. Adjust the alignment.
 
-![](../img/image2021-7-22_9-2.webp)
+![mANT 19S antenna on a pole with brackets, numbered arrows at the bolts](../img/image2021-7-22_9-2.webp)
 
 Avoid connecting loose cables to the connectors. Secure the cable to a wall or the pole, less than 2 m from the antenna, so the cable weight does not pull on the connectors or make them fall out.
 
@@ -69,7 +69,7 @@ Avoid connecting loose cables to the connectors. Secure the cable to a wall or t
 
 The installation infrastructure (towers and masts), as well as the router itself, must be properly grounded. The antenna has a grounding wire attachment screw behind the case door. Attach your grounding wire to the grounding screw, then attach the other end to the grounded mast. This substantially reduces the risk of ESD and lightning damage.
 
-![](./img/image2021-7-22_13-6-26.webp)
+![Open case door with the cable connectors and a red arrow at the grounding screw](./img/image2021-7-22_13-6-26.webp)
 
 The antenna includes a grounding connection (marked ⏚).
 
@@ -77,11 +77,11 @@ The antenna includes a grounding connection (marked ⏚).
 
 To open the cover, turn the captive screw by hand anti-clockwise and lift it.
 
-![](../img/worddavce347c89359a31e48fd71beb99b6331b.webp)
+![Drawing of the antenna cover with the captive screw](../img/worddavce347c89359a31e48fd71beb99b6331b.webp)
 
 ## Included parts
 
-![](./img/image2021-7-22_13-5-51.webp)
+![Included parts: quickMOUNT PRO, K-41 screw kit and metal ring](./img/image2021-7-22_13-5-51.webp)
 
 - The mANT 15s comes with quickMOUNT PRO.
 - The mANT 19S comes with metallic U-bolt type mounts.
@@ -90,7 +90,7 @@ To open the cover, turn the captive screw by hand anti-clockwise and lift it.
 
 The flex-guide cable can be purchased separately:
 
-![](./img/image2021-7-22_13-17-10.webp)
+![Blue flex-guide cable with connectors at both ends](./img/image2021-7-22_13-17-10.webp)
 
 ## Specifications
 
@@ -118,7 +118,7 @@ To avoid pollution of the environment, please separate the device from household
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -130,7 +130,7 @@ To avoid pollution of the environment, please separate the device from household
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

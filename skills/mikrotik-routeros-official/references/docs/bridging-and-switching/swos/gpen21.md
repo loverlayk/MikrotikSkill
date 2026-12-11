@@ -62,9 +62,12 @@ Description of buttons in SwOS configuration tool:
 - **Restore Backup** - restore device using a selected backup file
 - **Save Backup** - generate and download the backup file from the device
 
-> **Note:** Each device has its own firmware which cannot be installed on other series models!
->
-> - GPEN21 supports SwOS Lite v2.13 and newer.
+:::note
+Each device has its own firmware which cannot be installed on other series models!
+
+- GPEN21 supports SwOS Lite v2.13 and newer.
+
+:::
 
 ---
 
@@ -77,7 +80,9 @@ System Tab performs the following functions:
 - Configuration reset
 - Backup and restore configuration
 
-> **Note:** SwOS uses a simple algorithm to ensure TCP/IP communication - it just replies to the same IP and MAC address packet came from. This way there is no need for Default Gateway on the device itself.
+:::note
+SwOS uses a simple algorithm to ensure TCP/IP communication - it just replies to the same IP and MAC address packet came from. This way there is no need for Default Gateway on the device itself.
+:::
 
 ![Gpen21 system](./img/gpen21-02.webp)
 
@@ -150,7 +155,9 @@ Forwarding Tab provides advanced forwarding options among device ports, port loc
 | **Broadcast Storm Control** | `Storm Rate` - Limit the number of broadcast packets transmitted by an interface. The rate is measured in bits per second (bps).`Limit Unknown Unicast` - Include unicast packets without an entry in the host table in `Storm Rate` limitation. |
 | **Bandwidth Limit** | `Ingress Rate` - Limit traffic entering this port (bps)`Egress Rate` - Limit traffic leaving this port (bps) |
 
-> **Note:** It is possible to limit ingress/egress traffic per port basis. The policer is used for ingress traffic, the shaper is used for egress traffic. The ingress policer controls the received traffic with packet drops — everything that exceeds the defined limit will get dropped. This can affect the TCP congestion control mechanism on end hosts and achieved bandwidth can be actually less than defined. The egress shaper tries to queue packets that exceed the limit instead of dropping them. Eventually, it will also drop packets when the output queue gets full; however, it should allow utilizing the defined throughput better.
+:::note
+It is possible to limit ingress/egress traffic per port basis. The policer is used for ingress traffic, the shaper is used for egress traffic. The ingress policer controls the received traffic with packet drops — everything that exceeds the defined limit will get dropped. This can affect the TCP congestion control mechanism on end hosts and achieved bandwidth can be actually less than defined. The egress shaper tries to queue packets that exceed the limit instead of dropping them. Eventually, it will also drop packets when the output queue gets full; however, it should allow utilizing the defined throughput better.
+:::
 
 ---
 

@@ -1,8 +1,8 @@
 # NetMetal ax
 
-> The Mars rover of networking. Our toughest long-range outdoor access point – now with Wi-Fi 6! See the NetMetal ax product page for full specifications and brochures.
+> User manual for the MikroTik NetMetal ax (L23UGSR-5HaxD2HaxD-NM): first-time setup, powering, ports, mounting and grounding, LEDs, configuration, reset button, accessories, antennas, specifications and safety...
 
-![](./img/api_l23ugsr-5haxd2haxd-nm.jpg)
+![NetMetal ax](./img/api_l23ugsr-5haxd2haxd-nm.jpg)
 
 ## [NetMetal ax](https://mikrotik.com/product/netmetal_ax) (L23UGSR-5HaxD2HaxD-NM)
 
@@ -65,7 +65,7 @@ The maximum power consumption without attachments is 12 W, and under maximum loa
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan QR code and choose your preferred OS.
 - Install and open application.
@@ -79,7 +79,7 @@ Use the MikroTik smartphone app to configure your router in the field, or to app
 - To remove the upper cover, unscrew two captive screws and slide it off the main body. Do not remove screws completely, when assembling tightening torque 0.2 Nm.
 - To remove the bottom cover, release clips for both fasteners and cover will be free to open.
 
-![](./img/worddavc9c6877f91a28badac2e83fffdf112fc.webp)
+![NetMetal ax underside with numbered arrows at the top and bottom cover screws and clips](./img/worddavc9c6877f91a28badac2e83fffdf112fc.webp)
 
 ## Mounting
 
@@ -89,18 +89,18 @@ When mounting, please ensure that cable feed is pointing downwards.
 The IP rating scale of this device is IP66. We recommend using Cat6 shielded cables.
 Warning! This equipment should be installed and operated with a minimum distance of 20 cm between the device and your body. Operation of this equipment in the residential environment could cause radio interference. Mounting and configuration of this device should be done by a qualified person. The mounting hose clamp is provided with the package.
 
-![](../img/worddav3ec521bfbc324e6d0ab5f0edb062be26.webp)
+![NetMetal ax on a pole with a hose clamp, TOP and BOTTOM marked](../img/worddav3ec521bfbc324e6d0ab5f0edb062be26.webp)
 
 - Guide hose clamp through the opening on the back of the device.
 - Attach to the pole or mast.
 - Align and secure by hose clamp screw using PH2 screwdriver.
 - The device should be always placed by TOP cover facing upwards.
 
-![](../img/worddavda4208862be213501829bfab8cb074be.webp)
+![NetMetal ax on a pole, hose clamp through the opening on the back of the device](../img/worddavda4208862be213501829bfab8cb074be.webp)
 
 - When mounting on DIN rail, please find a special bracket in the package and secure it with four screws to the back of the unit.
 
-![](../img/worddav3d7e2b3fdb928200b1ee79547d0ae2a1.webp)
+![Back of the NetMetal ax with the DIN rail bracket secured by four screws](../img/worddav3d7e2b3fdb928200b1ee79547d0ae2a1.webp)
 
 - With the attached mounting bracket you will be able to slide the device on the DIN rail.
 
@@ -108,7 +108,7 @@ Warning! This equipment should be installed and operated with a minimum distance
 
 The installation infrastructure (towers and masts), as well as the router itself, must be properly grounded. The device includes a grounding wire attachment screw. Attach your grounding wire to the grounding screw, then attach the other end of the grounding wire to the grounded mast.
 
-![](./img/worddav250d75b2c9c0210376e71a4ac45dc34e.webp)
+![NetMetal ax grounding screw with the grounding wire attachment point on the housing](./img/worddav250d75b2c9c0210376e71a4ac45dc34e.webp)
 
 Please secure all loose Ethernet cables and antenna cables to the pole or mast approximately 30cm from the device, so that the cable weight is not pulling the ports and connectors.
 
@@ -117,7 +117,7 @@ Please secure all loose Ethernet cables and antenna cables to the pole or mast a
 RouterOS allows configuring each LED's activity the way that the user wishes. It is possible to configure the LEDs to display wireless strength, blink the LEDs on interface traffic activity and many other options. See the [LEDs](/docs/hardware/leds) page for further information.
 Default factory configuration for this device:
 
-![](./img/worddavb6ef4379c1aa857f7a702dee1e69aa7f.webp)
+![Status LED panel: numbered LEDs 1 to 8 labeled PWR, USR, SFP, ETH and four signal strength bars](./img/worddavb6ef4379c1aa857f7a702dee1e69aa7f.webp)
 
 - Solid Blue – The device is powered on.
 - Solid Green – Active SFP port.
@@ -169,19 +169,19 @@ This NetMetal ax version does not have a modem installed. To install the module 
 - Use a wrist grounding strap when unpacking and working with electrical components to avoid electrical discharge (ESD) damage.
 - Use a screwdriver to remove the four screws.
 
-![](../img/worddav1df83a206909e5f05e7831eb898fefda.webp)
+![NetMetal ac² with the top cover lifted and arrows at the four screws to remove](../img/worddav1df83a206909e5f05e7831eb898fefda.webp)
 
 - Remove the top cover by lifting it.
 - Locate the miniPCIe slot on the PCB and remove two factory attached screws.
 
-![](../img/worddav77de0b747bcb46617a85b764f359e306.webp)
+![NetMetal ac² board with the miniPCIe slot marked by an arrow](../img/worddav77de0b747bcb46617a85b764f359e306.webp)
 
 - Attach provided a thick thermal pad to the card, and install the card into miniPCIe slot so that the thermal pad is between PCB and card.
 - Secure the card in place using previously removed two screws.
 - Attach the grey uFL connector to the MAIN antenna connector of the modem, attach the black cable to the secondary (or AUX) connector.
 - Attach a thinner thermal pad to the top of the card.
 
-![](../img/image_15.webp)
+![NetMetal ac² housing with two cable holes marked for SMA connectors](../img/image_15.webp)
 
 - Drill holes for SMA connectors.
 - Guide through the card cables.

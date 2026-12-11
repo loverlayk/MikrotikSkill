@@ -1,8 +1,8 @@
 # hEX lite
 
-> 5x Ethernet, Small plastic case, 850MHz CPU, 64MB RAM, Most affordable MPLS router, RouterOS L4. See the hEX lite product page for full specifications and brochures.
+> User manual for the MikroTik hEX lite (RB750r2): first-time setup, powering, ports, mounting, configuration, reset button, specifications, safety warnings and regulatory compliance. 5x Ethernet, Small plastic case,...
 
-![](./img/api_rb750r2.jpg)
+![hEX lite](./img/api_rb750r2.jpg)
 
 ## [hEX lite](https://mikrotik.com/product/RB750r2) (RB750r2)
 
@@ -39,7 +39,7 @@
 
 This device is designed for use indoors by placing it on the flat surface or mounting on the wall, mounting points are shown on the picture below, screws are not included in the package. Screws with size 4x25 mm fit nicely, depending on your wall structure you can use dowels 6x30 mm and 6 mm drill bit if needed.
 
-![](../img/worddavf2e4f64c859e4b5d2e499182a8f2d4e2.webp)
+![Underside of the hEX lite with two wall mounting slots marked by lines](../img/worddavf2e4f64c859e4b5d2e499182a8f2d4e2.webp)
 
 When mounting on the wall, ensure that the cable feed is pointing downwards. Use Cat5/6 cable. The IP rating of this device is IPX0.
 
@@ -85,7 +85,7 @@ To avoid pollution of the environment, please separate the device from household
 
 ## Federal Communication Commission Interference Statement
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
@@ -111,7 +111,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 ## UKCA Marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -123,7 +123,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

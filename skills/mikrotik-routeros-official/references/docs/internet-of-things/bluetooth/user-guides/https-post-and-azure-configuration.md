@@ -2,47 +2,47 @@
 
 > This article will demonstrate how to configure both Azure and RouterOS to publish the data using the HTTPS protocol. RouterOS, in this scenario, is going to act as a gateway and publish the data that is broadcasted...
 
-### Introduction
+## Introduction
 
 This article will demonstrate how to configure both [Azure](https://azure.microsoft.com/en-us) and RouterOS to publish the data using the HTTPS protocol. RouterOS, in this scenario, is going to act as a gateway and publish the data that is broadcasted by the BLEtag to the cloud (Azure).
 
-Before we proceed with the settings, you need to create an account in the Azure system. You can find more information on how to do that following this [link](https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account?icid=azurefreeaccount).
+Before we proceed with the settings, you need to create an account in the Azure system. To learn how, see [Azure account options](https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account?icid=azurefreeaccount).
 
-Azure has many different options and services that they provide and many of those options/services have a pricelist. You can find more information about pricing following the [link](https://www.azure.cn/en-us/pricing/).
+Azure has many different options and services that they provide and many of those options/services have a pricelist. See [Azure pricing](https://www.azure.cn/en-us/pricing/) for details.
 
-### Azure configuration
+## Azure configuration
 
 Once you have a subscription setup (Azure Portal>All Services>Subscriptions), you will need to configure a resource group, an IoT hub, a device and generate a SAS token.
 
-#### Resource Group
+### Resource Group
 
 Go to All Services>Resource groups and create one.
 
-![](../../img/azure_resources.png)
+![Azure portal Create a resource group page with subscription, resource group name and region fields](../../img/azure_resources.png)
 
-You can find a more detailed guide following the [link](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/manage-resource-groups-portal).
+For a more detailed guide, see [Manage resource groups in the Azure portal](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/manage-resource-groups-portal).
 
 After successfully configuring a resource group, you will need to create an IoT hub.
 
-#### IoT Hub
+### IoT Hub
 
 Navigate to All services>IoT Hub and create one.
 
-![](../../img/azure_iothub.png)
+![Azure portal Create IoT hub page with subscription, resource group, region and IoT hub name fields](../../img/azure_iothub.png)
 
 Link your IoT Hub to the previously created resource group. Do not forget to check/set up "Networking" (Network connectivity) and Management (a [subscription tier](https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-scaling)) tabs.
 
-You can find more information over [here](https://learn.microsoft.com/en-us/azure/iot-hub/iot-concepts-and-iot-hub).
+For more information, see [IoT concepts and Azure IoT Hub](https://learn.microsoft.com/en-us/azure/iot-hub/iot-concepts-and-iot-hub).
 
-#### Devices
+### Devices
 
 Navigate to your IoT Hub>IoT Devices and add a new device:
 
-![](../../img/image2021-6-17_14-36-45.webp)
+![Azure Create a device page with device ID, symmetric key authentication and auto-generate keys](../../img/image2021-6-17_14-36-45.webp)
 
 Chose `Authentication type=Symmetric Key` and save the setting.
 
-#### SAS Token
+### SAS Token
 
 In our example, we will be using the [Visual Studio Code](https://code.visualstudio.com/) program to generate the [SAS token](https://learn.microsoft.com/en-us/azure/storage/common/storage-sas-overview).
 
@@ -50,23 +50,23 @@ Simply, download the program and connect it to your [IoT Hub](https://marketplac
 
 When it is done and the previously configured device name shows up in your IoT HUB - right-click on the device name and generate the token as shown in the screenshot below:
 
-![](../../img/image2021-6-17_15-4-15.webp)
+![Visual Studio Code Azure IoT Hub device menu with Generate SAS Token for Device highlighted](../../img/image2021-6-17_15-4-15.webp)
 
 You will be asked to enter the expiration time (in hours) for the token and to press "enter" to confirm the setting.
 
 After this step, the token should be generated in the "OUTPUT" field:
 
-![](../../img/image2021-6-17_15-7-52.webp)
+![Visual Studio Code output showing the generated SAS token for the device, copied to the clipboard](../../img/image2021-6-17_15-7-52.webp)
 
 Copy the token, as it is going to be used later in our HTTPS post script.
 
 With this, the Azure part of the configuration is complete.
 
-### RouterOS configuration
+## RouterOS configuration
 
 In this guide, we are using [KNOT](https://mikrotik.com/product/knot) as a gateway and a script (created specifically for the KNOT) to publish the data. In your specific application scenario, you can use any RouterOS device to post any data that you need.
 
-#### HTTPS post with a script
+### HTTPS post with a script
 
 HTTPS post can be achieved using the [fetch tool](/docs/system-information-and-utilities/fetch). In order to post the data from the Bluetooth tag (in our example, TG-BT5-XX) to Azure, we will be using the script. Script example is shown below.
 
@@ -223,7 +223,7 @@ To run the script, you can use the command line:
 /system script run script1
 ```
 
-### Verification
+## Verification
 
 There are many different ways to view the received/published message on the Azure portal. Please check Azure tutorials on the options you have.
 
@@ -231,8 +231,8 @@ We will be using the [Visual Studio Code](https://code.visualstudio.com/) progra
 
 Open your IoT Hub and start monitoring the endpoint (the device):
 
-![](../../img/image2021-6-17_15-25-28.webp)
+![Visual Studio Code Azure IoT Hub device menu with Start Monitoring Built-in Event Endpoint highlighted](../../img/image2021-6-17_15-25-28.webp)
 
 You can view published messages in the "OUTPUT" section as shown in the screenshot below. Just run the script and check the received message:
 
-![](../../img/image2021-6-17_15-31-11.webp)
+![Visual Studio Code output of the IoT Hub monitor showing a received message with tag data](../../img/image2021-6-17_15-31-11.webp)

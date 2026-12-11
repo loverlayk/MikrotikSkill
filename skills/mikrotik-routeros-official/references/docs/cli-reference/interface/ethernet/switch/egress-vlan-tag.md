@@ -9,6 +9,7 @@
 **Type:** Directory
 
 Egress packets can be assigned different VLAN tag formats. The VLAN tags can be removed, added, or left as is when the packet is sent to the egress port (destination port). Each port has dedicated control of the egress VLAN tag format. The tag formats include:
+
 - Untagged
 - Tagged
 - Unmodified

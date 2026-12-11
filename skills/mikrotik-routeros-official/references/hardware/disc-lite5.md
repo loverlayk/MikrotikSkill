@@ -1,8 +1,8 @@
 # Disc Lite5
 
-> The DISC is an outdoor wireless system with a built-in directional antenna. It can be used as a CPE or for Point to Point links. See the Disc Lite5 product page for full specifications and brochures.
+> User manual for the MikroTik Disc Lite5 (RBDisc-5nD): first-time setup, powering, ports, mounting, reset button, safety warnings and regulatory compliance. The DISC is an outdoor wireless system with a built-in...
 
-![](./img/api_rbdisc-5nd.webp)
+![Disc Lite5](./img/api_rbdisc-5nd.webp)
 
 ## [DISC Lite5](https://mikrotik.com/product/rbdisc_5nd) (RBDisc-5nD)
 
@@ -51,7 +51,7 @@ For recovery purposes, it is possible to boot the device from the network, see a
 
 The device comes bundled with a metal mounting ring, which can be used on either side of the product (two mounting slots available). The third, central mount point is compatible with the quickMount Pro (not included).
 
-![](../img/image2020-10-9_14-22-52.webp)
+![Disc Lite5 ac mounted on a pole in three steps with the quickMOUNT PRO](../img/image2020-10-9_14-22-52.webp)
 
 ## Extension slots and ports
 
@@ -81,7 +81,7 @@ To avoid pollution of the environment, please separate the device from household
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
 
@@ -117,7 +117,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -135,7 +135,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

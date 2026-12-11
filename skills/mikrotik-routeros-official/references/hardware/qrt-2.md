@@ -1,10 +1,10 @@
 # QRT 2
 
-> The QRT is an outdoor CPE unit with the following hardware specifications:
+> User manual for the MikroTik QRT 2 (RBQRTG-2SHPnD): first-time setup, ports, mounting and grounding, LEDs, reset button, accessories, specifications and regulatory compliance.
 
 The QRT is an outdoor CPE unit with the following hardware specifications:
 
-![](./img/api_rbqrtg-2shpnd.webp)
+![QRT 2](./img/api_rbqrtg-2shpnd.webp)
 
 ## [QRT 2](https://mikrotik.com/product/RBQRTG-2SHPnDr2) (RBQRTG-2SHPnD)
 
@@ -35,19 +35,19 @@ Gigabit Ethernet port, passive PoE on Ethernet port.
 
 To access the Ethernet port and reset button, please open latch:
 
-![](../img/worddav867a92adb22e5da4d72329c0496a5cf3.webp)
+![Underside of the QRT 2 with the latch over the Ethernet port, arrows pointing down](../img/worddav867a92adb22e5da4d72329c0496a5cf3.webp)
 
 - Pull the latch out downwards from the device.
 - Lift the latch, but do not remove them completely.
 
-![](../img/worddav179b848077c3b85403ff218083268b5b.webp)
+![QRT 2 latch pulled out and lifted, arrows pointing upwards](../img/worddav179b848077c3b85403ff218083268b5b.webp)
 
 ## Front status LED behavior
 
 RouterOS allows configuring each LED's activity the way that the user wishes. It is possible to configure the LEDs to display wireless strength, blink the LEDs on interface traffic activity, and many other options. For further information please visit the [LEDs](/docs/hardware/leds) manual page.
 Default factory configuration for this device:
 
-![](../img/worddav8166c6239ffec9eae13bd85db72a8eb4.webp)
+![QRT 2 LED panel with numbered LEDs 1 to 4 labeled PWR, ETH, USR and signal strength](../img/worddav8166c6239ffec9eae13bd85db72a8eb4.webp)
 
 - Solid Blue – The device is powered on.
 - Solid Green – Connected Ethernet port.
@@ -66,19 +66,19 @@ Warning! This equipment should be installed and operated with a minimum distance
 
 - Attach the two brackets (A) to the swivel adjuster (B), by using the four provided screws (use a PH1 screwdriver).
 
-![](../img/worddav5a0d40904ad5b4f0eee9b7042b44b745.webp)
+![QRT 2 mounting parts: swivel adjuster B and bracket A with four screws](../img/worddav5a0d40904ad5b4f0eee9b7042b44b745.webp)
 
 - Place the two U-bolts (C) around the mast or pole, and guide them through the holes on the swivel adjuster (D). Then, tighten the U-bolts, each with one regular washer, one spring washer, and one nut, as shown in the image to the right. All nuts need to be tightened using a size 10 (3/8 in) wrench. Maximum diameter of the pole can be up to 70 mm.
 
-![](../img/worddavb8f7a36cd37a414342a63357cd872cbf.webp)
+![QRT 2 bracket on a pole with U-bolts C, nuts and washers, and part D](../img/worddavb8f7a36cd37a414342a63357cd872cbf.webp)
 
 - Use the mounting bracket (E), and put it on to the back of the antenna. Install with one rubber ring, one washer, and one nut for each of the built-in bolts (in that order).
 
-![](../img/worddav4e759eb7208e49d33b06e83b683878f6.webp)
+![Back of the QRT 2 with mounting bracket E and the swivel adjuster being attached](../img/worddav4e759eb7208e49d33b06e83b683878f6.webp)
 
 - Attach the swivel adjuster to the mounting bracket. Use the long bolt in the position (F). Put one regular washer, and one spring washer onto the shorter screws, then put them in positions (G). Do not tighten too much, as you need to adjust the antenna now.
 
-![](../img/worddav46d7954f63a07f3fabe91584db433b7c.webp)
+![QRT 2 swivel adjuster F on a pole, screws and nuts at positions G](../img/worddav46d7954f63a07f3fabe91584db433b7c.webp)
 
 - Once antenna level and angle are adjusted according to the wireless signal in software, tighten all nuts. Note the degrees of angle for future reference.
 Wind load16 kg @ 40m/s, 9kg @ 30 m/s;
@@ -87,7 +87,7 @@ Wind load16 kg @ 40m/s, 9kg @ 30 m/s;
 
 The installation infrastructure (towers and masts), as well as the router itself, must be properly grounded. The device includes a grounding wire attachment screw on the backside of the unit. Attach your grounding wire to the grounding screw, then attach the other end of the grounding wire to the grounded mast, please see the picture:
 
-![](../img/worddav4b300042fc6267d7fa146c1b3b3bc3f4.webp)
+![QRT 2 grounding point with a wing nut, washers and screw on the backside](../img/worddav4b300042fc6267d7fa146c1b3b3bc3f4.webp)
 
 ## Reset button
 
@@ -117,11 +117,11 @@ For more information about this product, specifications, pictures, downloads, an
 
 ## MikroTik mobile app
 
-![](../img/worddave70ad1e3c5acf51ccbd4a9d382cadd85.webp)
+![Get it on Google Play](../img/worddave70ad1e3c5acf51ccbd4a9d382cadd85.webp)
 
-![](../img/worddavec48bf5aa3b860afa9fcb97cf4aca652.webp)
+![Download on the App Store](../img/worddavec48bf5aa3b860afa9fcb97cf4aca652.webp)
 
-![](../img/worddavea6671dfbffe714b2f3abe6d04e7ad04.badge.webp)
+![MikroTik mobile app icon](../img/worddavea6671dfbffe714b2f3abe6d04e7ad04.badge.webp)
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
@@ -129,7 +129,7 @@ Use the MikroTik smartphone app to configure your router in the field, or to app
 
 FCC ID: TV7RBQRTG2SHPND
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
@@ -156,7 +156,7 @@ CAN ICES-3 (B)/NMB-3(B)FCC
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -174,7 +174,7 @@ CAN ICES-3 (B)/NMB-3(B)FCC
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

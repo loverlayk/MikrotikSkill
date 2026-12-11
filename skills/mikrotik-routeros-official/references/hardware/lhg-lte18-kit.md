@@ -1,8 +1,8 @@
 # LHG LTE18 kit
 
-> Great distances, even greater speed – with the power of the ultra fast LTE Category 18 modem. Speeds up to one Gbps! Last-mile-internet solution for the most remote areas. See the LHG LTE18 kit product page for full...
+> User manual for the MikroTik LHG LTE18 kit (LHGGM&EG18-EA): first-time setup, powering, ports, mounting, configuration, reset button, accessories and safety warnings. Great distances, even greater speed – with the...
 
-![](./img/api_lhggm_eg18-ea.jpg)
+![LHG LTE18 kit](./img/api_lhggm_eg18-ea.jpg)
 
 ## [LHG LTE18 kit](https://mikrotik.com/product/lhg_lte18) (LHGGM&EG18-EA)
 
@@ -41,7 +41,7 @@ Great distances, even greater speed – with the power of the ultra fast LTE Cat
 - Set up your router password in the bottom field "Password" to the right and repeat it in the field "Confirm Password", it will be used to log in next time.
 - Select the "Apply Configuration" to save changes.
 
-![](./img/lhggm.webp)
+![LHG LTE18 kit connection to a PoE injector, computer and power outlet](./img/lhggm.webp)
 
 ## Case assembly
 
@@ -66,11 +66,11 @@ Max power consumption 8 W
 - Connect PoE adapter to the PC or other network device by using the adapter Ethernet cable marked DATA;
 - Connect the power cord to the adapter, and then plug the power cord into a power outlet.
 
-![](./img/powering.webp)
+![Gigabit PoE injector with ports marked 1, 2 and 3](./img/powering.webp)
 
 ## Mounting
 
-![](../img/worddav1da210ea0b3e561fb1c3ae605bd31feb.webp)
+![LHG dish mounted on a pole with metal rings and numbered arrows, with a close-up of the mounting slot](../img/worddav1da210ea0b3e561fb1c3ae605bd31feb.webp)
 
 - Slide the included metallic mounting rings into the two slots on the back of the antenna dish.
 - Attach the unit to a pole, with the Ethernet port pointing downward.
@@ -92,7 +92,7 @@ For recovery purposes, it is possible to boot the device for reinstallation, see
 
 The package includes the following accessories that come with the device:
 
-![](./img/image2022-4-8_8-40-20.webp)
+![LHG LTE18 kit accessories: 24 V 0.8 A power adapter, K-LHG fastening set, PoE injector, 2x hose clamps](./img/image2022-4-8_8-40-20.webp)
 
 ## Extension slots and ports
 
@@ -115,7 +115,7 @@ The package includes the following accessories that come with the device:
 
 ## SIM slot usage
 
-![](../img/worddav1617cee4086cb64136be15fb67b20679.webp)
+![Three SIM cards: small card in an adapter, micro SIM with a check mark, large card with a cross](../img/worddav1617cee4086cb64136be15fb67b20679.webp)
 
 SIM card slot is designed to be used with Micro SIM cards.
 Nano SIM cards have different thicknesses and usage with an adapter is not recommended.
@@ -137,7 +137,7 @@ To avoid pollution of the environment, separate the device from household waste 
 
 ### UKCA marking
 
-![](../img/ukca.badge.gif)
+![UKCA mark](../img/ukca.badge.gif)
 
 ### Eurasian Conformity Mark
 
@@ -149,7 +149,7 @@ To avoid pollution of the environment, separate the device from household waste 
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ### Norma Oficial Mexicana
 

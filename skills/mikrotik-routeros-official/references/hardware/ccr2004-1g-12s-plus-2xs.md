@@ -1,8 +1,8 @@
 # CCR2004-1G-12S+2XS
 
-> The CCR2004-1G-12S+2XS is a high-performance multicore router with twelve 10G SFP+ ports and two 25G SFP28 ports. See the CCR2004-1G-12S+2XS product page for full specifications and brochures.
+> User manual for the MikroTik CCR2004-1G-12S+2XS: first-time setup, powering, mounting, configuration, reset button, specifications, safety warnings and regulatory compliance. The CCR2004-1G-12S+2XS is a...
 
-![](./img/api_ccr2004-1g-12s_2xs.jpg)
+![CCR2004-1G-12S+2XS](./img/api_ccr2004-1g-12s_2xs.jpg)
 
 ## [CCR2004-1G-12S+2XS](https://mikrotik.com/product/ccr2004_1g_12s_2xs)
 
@@ -59,7 +59,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 The device is designed to use indoors and it can be mounted in a rackmount enclosure using provided rack mounts, or it can be placed on the desktop. Use a Phillips screwdriver to attach rackmount ears on both sides of the device if designated use is for rackmount enclosure:
 
-![](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
+![Rackmount ear attached to the side of the device with four screws](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
 
 - Attach rack ears to both sides of the device and tighten four screws to secure them in place, as shown on the picture to the right;
 - Place the device in rackmount enclosure and align with the holes so that the device fits conveniently;
@@ -68,13 +68,13 @@ The device has no protection from water contamination. Install it in a dry and v
 
 ## Included Parts
 
-![](./img/image2020-4-28_15-39-45.webp)
+![Included parts: two IEC cords, screw and feet kit K10 and white rackmount bracket](./img/image2020-4-28_15-39-45.webp)
 
 ## Operating system support
 
 The device supports RouterOS v7 and above. The specific factory-installed version is listed in `/system resource`. Other operating systems have not been tested.
 
-![](../img/worddavf8766f69b74dff1d087a9fa824cd1a00.badge.webp)
+![Electric shock hazard warning symbol](../img/worddavf8766f69b74dff1d087a9fa824cd1a00.badge.webp)
 
 ## Safety notice
 
@@ -84,7 +84,7 @@ To avoid pollution of the environment, please separate the device from household
 
 ## Federal Communication Commission Interference Statement
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
@@ -111,7 +111,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -123,7 +123,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

@@ -1,8 +1,8 @@
 # cAP LTE12 ax
 
-> A powerful ceiling access point that offers true Wi-Fi 6 mobility for your pop-up business - now with a CAT12 LTE modem! See the cAP LTE12 ax product page for full specifications and brochures.
+> User manual for the MikroTik cAP LTE12 ax (cAPGi-5HaxD2HaxD&EG12-EA): first-time setup, powering, ports, mounting, configuration, buttons, accessories and safety warnings. A powerful ceiling access point that offers...
 
-![](./img/api_capgi-5haxd2haxd_eg12-ea.jpg)
+![cAP LTE12 ax](./img/api_capgi-5haxd2haxd_eg12-ea.jpg)
 
 ## [cAP LTE12 ax](https://mikrotik.com/product/cap_lte12_ax) (cAPGi-5HaxD2HaxD&EG12-EA)
 
@@ -58,7 +58,7 @@ It is possible to attach the device to a wall or ceiling, using the provided mou
 - Use drill bit if necessary with provided dowels;
 - Connect needed cables to the device;
 - Attach the device to the mounting bracket by sliding.
-![](./img/image-2024-12-27_14-55-37.webp)
+![cAP LTE12 ax back with arrows showing the mounting bracket sliding direction](./img/image-2024-12-27_14-55-37.webp)
 
 *Mounting and configuration of this device should be done by a qualified person.*
 Warning! This equipment should be installed and operated with a minimum distance of 30 cm between the device and your body. Operation of this equipment in the residential environment could cause radio interference.
@@ -108,7 +108,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 ## Mode button
 
-![](../img/image-2023-4-4_15-1.webp)
+![Mode button on the cAP ax](../img/image-2023-4-4_15-1.webp)
 
 The action of the mode buttons can be configured from RouterOS software to execute any user-supplied RouterOS script. You can also disable this button. By default, the buttons will enable "dark mode", which disables LED lights. The mode button can be configured in the RouterOS menu /system routerboard mode-button.
 
@@ -120,7 +120,7 @@ The device supports RouterOS v7 and above. The specific factory-installed versio
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan the QR code and choose your preferred OS.
 - Install and open the application.
@@ -133,6 +133,6 @@ Use the MikroTik smartphone app to configure your router in the field, or to app
 
 The package includes the following accessories that come with the device:
 
-![](./img/image-2024-12-27_15-14-33.webp)
+![cAP LTE12 ax accessories: 48 V 0.95 A power adapter, Gigabit PoE injector, K-81 fastening set, cAP ax ceiling bracket](./img/image-2024-12-27_15-14-33.webp)
 
 To avoid pollution of the environment, separate the device from household waste and dispose of it in a safe manner, such as in designated waste disposal sites. Familiarize yourself with the procedures for the proper transportation of the equipment to the designated disposal sites in your area.

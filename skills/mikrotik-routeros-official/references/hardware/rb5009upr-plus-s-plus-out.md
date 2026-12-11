@@ -1,8 +1,8 @@
 # RB5009UPr+S+OUT
 
-> An outdoor version of our best-selling heavy-duty PoE router. Extensive power redundancy for the best price! 7x Gigabit Ethernet ports, 1x 2.5 Gigabit Ethernet, 10G SFP+, 1GB of RAM, 1GB NAND, modern quad-core CPU, 9...
+> User manual for the MikroTik RB5009UPr+S+OUT: first-time setup, powering, ports, mounting, LEDs, configuration, reset button, accessories, specifications and safety warnings. An outdoor version of our best-selling...
 
-![](./img/api_rb5009upr_s_out.jpg)
+![RB5009UPr+S+OUT](./img/api_rb5009upr_s_out.jpg)
 
 ## [RB5009UPr+S+OUT](https://mikrotik.com/product/rb5009_out)
 
@@ -90,7 +90,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 The package includes the following accessories that come with the device:
 
-![](./img/image-2023-4-4_14-9-5.webp)
+![Accessories: two hose clamps, fastening set and screw set](./img/image-2023-4-4_14-9-5.webp)
 
 See the [MikroTik wired interface compatibility](/docs/wired-connections/mikrotik-wired-interface-compatibility) table for supported SFP modules.
 

@@ -1,6 +1,6 @@
 # wAP ac kit-series
 
-> This device needs to be upgraded to RouterOS v6.46. or the latest version to ensure compliance with local authority regulations.
+> User manual for the MikroTik wAP ac kit-series: first-time setup, powering, ports, mounting, configuration, buttons, accessories, safety warnings and regulatory compliance.
 
 :::info[This article covers]
 
@@ -14,7 +14,7 @@ This device needs to be upgraded to RouterOS v6.46. or the latest version to ens
 
 It is the customer's responsibility to follow local country regulations, including operation within legal frequency channels, output power, cabling requirements, and Dynamic Frequency Selection (DFS) requirements. All MikroTik radio devices must be professionally installed.
 
-![](./img/api_wap-ac-lte-kit.webp)
+![wAP ac kit-series](./img/api_wap-ac-lte-kit.webp)
 
 ## Safety Warnings
 
@@ -49,7 +49,7 @@ It is the customer's responsibility to follow local country regulations, includi
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan QR code and choose your preferred OS.
 - Install and open the application.
@@ -77,7 +77,7 @@ The power consumption under maximum load can reach 16 W. Attach ground (earth) w
 The device can be mounted in several ways: pole, wall, ceiling or it can be placed in a specially designed MikroTik holder which comes with the package. The package also includes a drill hole template with detailed mounting instructions, to help you with the Ethernet cable installation and attachment to a ceiling or a wall. Steel bracket to put on the other side of a dropdown ceiling tile and two screws and wall anchors. Zip ties or steel clamps for mounting on the pole.
  The IP rating scale for this device is IP54. When mounting outdoors, ensure that any cable openings are directed downwards. You should use the POE injector and proper grounding with Cat6 shielded cable. When using and installing this device pay attention to the Maximum Permissible Exposure (MPE) safety distance with a minimum of 35 cm between the radiator and your body. **Mounting on the mast or pole:**
 
-![](../img/worddavfeab95dc2851e833db4e23ae758a6c1d.webp)
+![RBFTC11 pole mounting diagram with numbered steps 1 to 6 for bracket, clamps and lid](../img/worddavfeab95dc2851e833db4e23ae758a6c1d.webp)
 
 ** It's recommended to use electrical tape to increase friction between materials.*
 
@@ -89,7 +89,7 @@ The device can be mounted in several ways: pole, wall, ceiling or it can be plac
 - Close bottom latch and secure with a screw.
  It's recommended to secure Ethernet cable to the pole using zip ties. With the distance from the device approximately 30 cm.
 
-![](../img/worddav69823f128bad2ec6044a62c61dae8828.webp)
+![wAP 60G wall mounting diagram with numbered steps 1 to 8 for bracket, screws, cable and lid](../img/worddav69823f128bad2ec6044a62c61dae8828.webp)
 
 **Mounting unit on the wall:**
 
@@ -104,7 +104,7 @@ The device can be mounted in several ways: pole, wall, ceiling or it can be plac
 
 Avoid mounting the device on the low ground spot, as you won't be able to attach and close the bottom latch. **Mounting on the ceiling:**
 
-![](../img/worddave5c1e23fd8f38eb305de915ea3609bb1.webp)
+![wAP 60G ceiling mounting diagram with numbered steps for the bracket and screws](../img/worddave5c1e23fd8f38eb305de915ea3609bb1.webp)
 
 A Special bracket is included in the package to mount on the drop ceiling. As it consists of two parts, to be attached on both sides of the ceiling tile.
 
@@ -123,11 +123,11 @@ Continue assembling in the same manner if mounting on the wall.
 - The bottom lid is secured in place with the captive screw.
 - Use the Philips PH2 screwdriver to unscrew it, but do not remove the screw completely.
 
-![](../img/worddavf3ba5d4939382b486ea7200abd8d23a2.webp)
+![Bottom lid of the device with the retaining screw](../img/worddavf3ba5d4939382b486ea7200abd8d23a2.webp)
 
 - Pull the cover in the opposite direction from the device to remove it.
 
-![](../img/worddav87ed2c7da078f68a3e635bdf96ad1bf5.webp)
+![Bottom lid sliding off the device, arrow shows the removal direction](../img/worddav87ed2c7da078f68a3e635bdf96ad1bf5.webp)
 
 - Reassemble.
 
@@ -144,7 +144,7 @@ To install the external antennas:
 
 - Remove the screw using Philips PH2 screwdriver and slide down the bottom lid to remove it;
 - Remove both screws below the power jack and slide out the wAP PCB board;
-![](./img/worddav6d077c0feeb2f50e176a415da7346a90.webp)
+![wAP ac kit-series with the bottom lid removed, numbered arrows pointing at screws and other parts](./img/worddav6d077c0feeb2f50e176a415da7346a90.webp)
 - Disconnect the grey uFL connector from the MAIN antenna connector of the modem, disconnect the black cable from the other (or AUX) connector;
 - Remove two plastic doors using a flat screwdriver or similar tool and feed antenna wires through the holes and connect to the LTE6 card installed;
 - After you have reinserted the wAP board into the case and secured it with the screw that was removed earlier;
@@ -153,13 +153,13 @@ To install the external antennas:
 When using external antennas, attach connectors to the case:
 
 - Make openings and use a 6.5 mm drill bit, and drill in any of four pre-designed spots;
-![](./img/image2020-11-11_11-52-39.webp)
+![Bottom edge of the enclosure with four round cable openings, red arrow at the first one](./img/image2020-11-11_11-52-39.webp)
 - Guide your ACSMAUFL connectors and secure them in place, see the picture below for reference on how to place rubber seals for best water protection:
-![](../img/worddavec21901c2798bd037d088efaaed068d8.webp)
+![Antenna connector with red rubber seal and white washer fitted through the case wall](../img/worddavec21901c2798bd037d088efaaed068d8.webp)
 
 ## SIM slot usage
 
-![](../img/worddav1617cee4086cb64136be15fb67b20679.webp)
+![Three SIM cards: small card in an adapter, micro SIM with a check mark, large card with a cross](../img/worddav1617cee4086cb64136be15fb67b20679.webp)
 
 SIM card slot is designed to use with Micro SIM cards.
 Nano SIM cards have different thickness, usage with adapter are not recommended.
@@ -182,7 +182,7 @@ It is possible to boot the device from a network, for reinstalling RouterOS for 
 
 The package includes the following accessories that come with the device:
 
-![](./img/image2020-2-11_14-59-39.webp)
+![wAP ac kit accessories: power adapter, screw kits, desktop stand, metal ring, plastic straps, mount base, PoE injector and ceiling mount base](./img/image2020-2-11_14-59-39.webp)
 
 ## Operating system support
 
@@ -212,7 +212,7 @@ To avoid pollution of the environment, separate the device from household waste 
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one or more of the following measures:
 
@@ -258,7 +258,7 @@ les dispositifs fonctionnant dans la bande de 5150 ą 5250 MHz sont réservés u
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -276,7 +276,7 @@ les dispositifs fonctionnant dans la bande de 5150 ą 5250 MHz sont réservés u
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 
@@ -335,6 +335,6 @@ Hereby, Mikrotīkls SIA declares that the radio equipment type RouterBOARD is in
 
 This MikroTik device meets Maximum WLAN and LTE transmit power limits per ETSI regulations. For more detailed information see Declaration of Conformity above / Dieses MikroTik-Gerät erfüllt die maximalen WLAN- und LTE-Sendeleistung Grenzwerte gemäß ETSI-Bestimmungen. Weitere Informationen finden Sie oben unter Konformitätserklärung / Cet appareil MikroTik respecte les limites maximales de puissance de transmission WLAN et LTE conformément aux réglementations ETSI. Pour plus d'informations, voir la déclaration de conformité ci-dessus / Questo dispositivo MikroTik è conforme ai limiti massimi di potenza di trasmissione WLAN e LTE in conformità con le normative ETSI. Per ulteriori informazioni, consultare la dichiarazione di conformità sopra / Este dispositivo MikroTik cumple con los límites máximos de potencia de transmisión WLAN y LTE de acuerdo con las regulaciones ETSI. Para obtener más información, consulte la declaración de conformidad anterior / Это устройство MikroTik соответствует максимальным пределам мощности передачи WLAN и LTE в соответствии с правилами ETSI. Для получения дополнительной информации см. Декларацию соответствия выше.
 
-![](../img/image2020-2-6_16-24-10.badge.webp)
+![Read the instructions pictogram](../img/image2020-2-6_16-24-10.badge.webp)
 
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.

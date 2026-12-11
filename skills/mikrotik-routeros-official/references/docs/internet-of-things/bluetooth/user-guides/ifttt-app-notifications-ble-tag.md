@@ -2,7 +2,7 @@
 
 > Our Bluetooth tags and the KNOT can be used in different scenarios for IoT asset tracking.
 
-### Introduction
+## Introduction
 
 Our Bluetooth tags and the KNOT can be used in different scenarios for IoT asset tracking.
 
@@ -21,25 +21,25 @@ The KNOT is going to run a script on a schedule (with an interval that you choos
 
 Because there is no other way to know whether the tag is actually within or outside of the operating range, the script uses the "time" parameter to confirm it. So when the payload's reception time is getting refreshed constantly → it means the tag is present and the KNOT receives the packets successfully. When 1 minute has passed since the last packet was received by the KNOT→ it means that the KNOT did not receive any updates from the tag for a whole minute and that confirms that the tag is not in range.
 
-### IFTTT setup
+## IFTTT setup
 
-The first step is to register an IFTTT account or log in to an existing one following the [link](https://ifttt.com/join).
+The first step is to register an [IFTTT account](https://ifttt.com/join) or log in to an existing one.
 
 Download the IFTTT app for your phone and you can configure the follow-up steps either through the APP or through the browser.
 
 After you are logged in, press the "Create" button in the right upper corner:
 
-![](../../img/image2022-8-8_11-52-18.webp)
+![IFTTT Explore page with the Create button in the upper right corner](../../img/image2022-8-8_11-52-18.webp)
 
 This will take you to the applet creation screen:
 
-![](../../img/image2022-8-8_11-53-31.webp)
+![IFTTT Create your own applet screen with If This and Then That blocks](../../img/image2022-8-8_11-53-31.webp)
 
 Select the "**Add**" button in the "**If This**" field. Choose a service called "**Webhooks**". Then, select an option called "**Receive a web request**".
 
 Enter an "**Event Name**", for example, `**{The_tag_IS_within_range}**` and select "**Create trigger**". This will take you back to:
 
-![](../../img/image2022-8-8_11-59-39.webp)
+![IFTTT applet with the If trigger Receive a web request and an empty Then That block](../../img/image2022-8-8_11-59-39.webp)
 
 Select the "**Add**" button in the "**Then That**" field and find an action called "**Notifications**". Choose an option called "**Send a notification from the IFTTT app**" and confirm the decision by clicking on "**Create Action**".
 
@@ -47,19 +47,19 @@ Click on "**Continue**" and review the applet. Click on "**Finish**".
 
 Now, do the same steps again to create a second applet, but for the second one, enter another "**Event Name**", for example, `**{The_tag_is_NOT_in_range}**`.
 
-Once you have two applets created → check the web request URL that was generated for you. Go to the [link](https://ifttt.com/maker_webhooks) and click on the "**Documentation**" button:
+Once you have two applets created → check the web request URL that was generated for you. Go to the [IFTTT Webhooks page](https://ifttt.com/maker_webhooks) and click on the "**Documentation**" button:
 
-![](../../img/image2022-8-8_12-12-55.webp)
+![IFTTT Webhooks integrations page with Create and Documentation buttons](../../img/image2022-8-8_12-12-55.webp)
 
 The page will indicate the URL that you need to use:
 
-![](../../img/image2022-8-8_12-15-29.webp)
+![IFTTT Webhooks documentation page showing the maker.ifttt.com trigger URL with the key hidden](../../img/image2022-8-8_12-15-29.webp)
 
 Copy this URL - you will need to use it in the script later.
 
-### Bluetooth tag configuration
+## Bluetooth tag configuration
 
-Check our tag configuration guides (iOS and Android) by following the [link](https://manual.mikrotik.com/docs/internet-of-things/bluetooth/mikrotik-beacon-manager/).
+For the tag configuration guides (iOS and Android), see [MikroTik Beacon Manager](../mikrotik-beacon-manager/index.md).
 
 In this specific use case, the KNOT is going to check the time of the received Bluetooth payload, so it does not matter which packet type is configured for the tag.
 
@@ -67,24 +67,24 @@ The only important setting is "Advertisement interval". Make sure that this para
 
 Or you can **just leave the tag in its default settings** without changing anything.
 
-### RouterOS configuration
+## RouterOS configuration
 
 :::info
 Note that **iot** package is required. You can get it from our [download page](https://mikrotik.com/download).
 :::
 Make sure you have configured internet access so that the KNOT is able to reach IFTTT webhooks.
 
-#### Bluetooth Scanner
+### Bluetooth Scanner
 
 Navigate to **IoT>Bluetooth>Scanners**. Make sure to enable the scanner in case it is disabled and then, edit the scanner settings:
 
-![](../../img/image2022-8-8_12-35-27.webp)
+![WinBox Bluetooth Scanner dialog with filter duplicates set to keep-newest](../../img/image2022-8-8_12-35-27.webp)
 
 Select **Filter duplicates**=**keep-newest**.
 
 The **keep-newest** setting will make sure that only the latest reports are kept under the "Advertising reports" section. A new packet captured by the scanner (for each individual MAC address) will overwrite an older packet.
 
-#### Script
+### Script
 
 Navigate to **System>Scripts** menu and add a new script there.
 
@@ -124,7 +124,7 @@ You can copy the script below. Copy the script below into a "notepad" and copy i
 :local counterIN
 :local counterOUT
 
-:if ($ts&lt;=$clockmin) do={
+:if ($ts<=$clockmin) do={
     :set $counterIN 0;
     :if ($counterOUT=0 or $counterOUT=null) do={
         :set $counterOUT 0;
@@ -151,7 +151,7 @@ There are 3 lines that need to be taken into account (in the **### User paramete
 
 1) MAC address line:
 
-```
+```ros
 :local addressRegex "DC:2C:6E:91:D6:F3"
 ```
 
@@ -159,7 +159,7 @@ the line above, where you need to input the MAC address of the tag (you can find
 
 1) Not in range notification URL line:
 
-```
+```ros
 :local urlNotInRange "https://maker.ifttt.com/trigger/{The_tag_is_NOT_in_range}/json/with/key/-xxxx"
 ```
 
@@ -167,7 +167,7 @@ the line, where you need to input the URL that was generated for you by the IFTT
 
 1) In range notification URL line:
 
-```
+```ros
 :local urlInRange "https://maker.ifttt.com/trigger/{The_tag_IS_within_range}/json/with/key/-xxxx"
 ```
 
@@ -187,24 +187,24 @@ In case the tag's payload is received and it is not older than 1 minute → the 
 
 The "counter" parameter will make sure that you are not spammed notifications every time the script is run by the scheduler and that will make sure that you only receive x1 notification when the tag moves into the range and x1 notification when the tag moves out of range.
 
-#### Scheduler
+### Scheduler
 
 Navigate to the **System>Scheduler** and add a new scheduler there.
 
 Name it, for example, **scheduler1**, and apply an interval with which you want the KNOT to check for the packet.
 
-![](../../img/image2022-8-8_13-57-48.webp)
+![WinBox New Schedule dialog with interval 00:00:15 and the script /system script run ifttt](../../img/image2022-8-8_13-57-48.webp)
 
 Add a line "/system script run **ifttt**" (where **ifttt** is the name of the script created) in the "**On Event:**" field, click on "**Apply**" and "**OK**".
 
-### Result verification
+## Result verification
 
 Make sure you are logged into the IFTTT app on your phone.
 
 Position the tag within the KNOTs Bluetooth range and you should get a notification once the scheduler runs the script, like so:
 
-![](../../img/image2022-8-8_14-15-3.webp)
+![Phone lock screen with an IFTTT notification that the tag is within range](../../img/image2022-8-8_14-15-3.webp)
 
 Move the tag outside of KNOTs range (wait for 1 minute) and you will get another notification:
 
-![](../../img/image2022-8-8_14-16-19.webp)
+![Phone lock screen with IFTTT notifications that the tag is not within range and within range](../../img/image2022-8-8_14-16-19.webp)

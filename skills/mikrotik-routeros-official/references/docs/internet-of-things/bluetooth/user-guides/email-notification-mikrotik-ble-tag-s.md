@@ -2,7 +2,7 @@
 
 > In this guide, we will show a quick step-by-step on how you can set up your KNOT to send an e-mail notification, whenever it detects a "triggered" condition reported by the TG-BT5-IN or TG-BT5-OUT tag.
 
-### Introduction
+## Introduction
 
 In this guide, we will show a quick step-by-step on how you can set up your KNOT to send an e-mail notification, whenever it detects a "triggered" condition reported by the [TG-BT5-IN](https://mikrotik.com/product/tg_bt5_in) or [TG-BT5-OUT](https://mikrotik.com/product/tg_bt5_out) tag.
 
@@ -10,17 +10,17 @@ Both tags have a built-in accelerometer that is able to detect free-falling, wak
 
 For [iOS](/docs/internet-of-things/bluetooth/mikrotik-beacon-manager/mikrotik-beacon-manager-for-ios-devices), the trigger setting looks like this (in a disabled state/default settings):
 
-![](../../img/image2022-8-12_8-26-32.webp)
+![Beacon Manager for iOS advertising settings with Tilt, Freefall and Impact detection switches highlighted](../../img/image2022-8-12_8-26-32.webp)
 
 For [Android](/docs/internet-of-things/bluetooth/mikrotik-beacon-manager/mikrotik-beacon-manager-android-devices), the trigger setting looks like this (in a disabled state/default settings):
 
-![](../../img/image2022-8-12_8-29-6.webp)
+![Beacon Manager for Android MikroTik settings with Free-fall, Tilt and Impact detect switches highlighted](../../img/image2022-8-12_8-29-6.webp)
 
 To active trigger detection, just enable the corresponding "checkbox".
 
 After the Bluetooth payload is broadcasted by the tag →  the payload's 21st octet will indicate which exact trigger was detected. You can view the payloads under the **IoT>Bluetooth>Advertisng reports** tab:
 
-![](../../img/image2022-8-12_9-24-4.webp)
+![WinBox Bluetooth Advertising reports with the 04 octet highlighted in the advertisement hex](../../img/image2022-8-12_9-24-4.webp)
 
 As per the screenshot above, the 21st octet is "04", which indicates, that the payload was sent when a freefalling condition was detected by the tag (these payloads were broadcasted when we "accidentally" dropped or threw the tag).
 
@@ -32,7 +32,7 @@ Once everything is configured the following is going to happen:
 
 In other words, when the KNOT scans through the payloads and finds one where the 21st octet indicates that the trigger was activated → you will get an email notification that the trigger was detected.
 
-### TG-BT5 tag configuration
+## TG-BT5 tag configuration
 
 In this specific example, we need to set up our tags to work in the **MikroTik format**. In the MikroTik format, the 21st octet of each payload will indicate the reason it was triggered.
 
@@ -40,7 +40,7 @@ You can find a manual on how to enable the triggers by following the [iOS](/docs
 
 To easier "activate" the trigger, we can also alter the trigger's settings as per the iOS and/or Android guides (**Free Fall Threshold and Duration** sections). For the purpose of the test and to, basically, just "trigger" the detection much faster, we can change the "**Free Fall Duration**" parameter to "0" seconds (this will make sure that any acceleration that is within the threshold on all axis will be instantly detected as a "freefalling" event).
 
-### RouterOS configuration
+## RouterOS configuration
 
 :::info
 **iot** package is required. You can get it from our download page - under "Extra packages".
@@ -52,11 +52,11 @@ The configuration can be completed in 4 steps:
 - import the script (and alter a few script lines depending on the requirement);
 - set up the scheduler.
 
-#### Bluetooth Scanner
+### Bluetooth Scanner
 
 Go to the [IoT>Bluetooth>Scanners](/docs/internet-of-things/bluetooth/) tab and make sure that it is enabled:
 
-![](../../img/image2022-8-12_9-39-30.webp)
+![WinBox Bluetooth window on the Scanners tab with the bt1 passive scanner](../../img/image2022-8-12_9-39-30.webp)
 
 Go to the **Advertising reports** tab and filter the list using the MAC address filtering option (you can find the MAC address of the MikroTik tag printed on the label on the tag itself).
 
@@ -64,23 +64,23 @@ Try to "trigger" the configured detection and confirm it by checking the 21 octe
 
 In our example, we configured the "freefalling" detection for our tag and we **dropped it**. We got reports from the tag indicating the "falling" state (21st octet = **04**):
 
-![](../../img/image2022-8-12_9-48-45.webp)
+![WinBox Bluetooth Advertising reports filtered by address, payloads with octet 04 highlighted](../../img/image2022-8-12_9-48-45.webp)
 
 We have confirmed, that the tag is reporting the trigger properly.
 
-#### Email
+### Email
 
 Navigate to the [Tools>Email](/docs/system-information-and-utilities/e-mail) section and set up an email server of your choice.
 
 We will be using shown **GMAIL** example in this guide.
 
-![](../../img/image2022-8-12_10-5-40.webp)
+![WinBox Email Settings dialog with server, port 587, start TLS yes, VRF main, from, user and password](../../img/image2022-8-12_10-5-40.webp)
 
 Try sending a test email to make sure that it is set up correctly.
 
-#### Scripts
+### Scripts
 
-##### Option (a)
+#### Option (a)
 
 Navigate to [System>Scripts](/docs/developer-guides/scripting/) menu and add a new script there.
 
@@ -197,19 +197,19 @@ $messageS
 
 The following 3 lines need to be taken into account:
 
-```
+```ros
 :local addressRegex "2C:C8:1B:E2:15:29"
 ```
 
 line, where we input the MAC address of the tag that you wish to monitor;
 
-```
+```ros
 :local emailsubject "RouterOS report!"
 ```
 
 line, where you can alter the subject for the email;
 
-```
+```ros
 :local emailaddress "YOUR_EMAIL@gmail.com"
 ```
 
@@ -233,13 +233,13 @@ Name the script however you like, for example, **triggernotification**. Click on
 :::info
 AdditionallyIn this example, we are specifically showcasing an e-mail notification scenario. **But!** in case you want to use other methods for sending a notification, you can just alter the line below:
 
-```
+```ros
 :if ($21st="not00") do={/tool e-mail send to=$emailaddress subject="$emailsubject" body="$message"}
 ```
 
 You can change the `do={/tool e-mail...` part of the line to, for example, `do={/tool fetch...` or `do={/iot mqtt publish...`. That way, you can send out an HTTP post or MQTT publish message instead.
 
-If you would like to get a phone notification when the trigger is detected, you can also utilize IFTTT services (HTTP post to IFTTT webhook) as described in our other guide over [here](/docs/internet-of-things/bluetooth/user-guides/ifttt-app-notifications-ble-tag).
+If you would like to get a phone notification when the trigger is detected, you can also utilize IFTTT services (HTTP post to IFTTT webhook) as described in [IFTTT app notifications on BLE tag appearance](./ifttt-app-notifications-ble-tag.md).
 :::
 You can run the script manually via the command "**/system script run triggernotification**" or by clicking on the "**Run Script**" button under the **Script List** section.
 
@@ -247,7 +247,7 @@ You should make sure that the e-mail notification was received after manually in
 
 When script **(a)** is initiated, RouterOS is going to check every received/stored Bluetooth payload, and if any trigger is found in the payload's list → an e-mail message is structured and sent. This e-mail message will simply indicate which triggers were detected in the list with no additional information.
 
-##### Option (b)
+#### Option (b)
 
 ```ros
 ## Input MAC address of the tag within ""
@@ -368,21 +368,21 @@ When script **(a)** is initiated, RouterOS is going to check every received/stor
 
 When script **(b)** is initiated, RouterOS is going to check every received/stored Bluetooth payload, and if any trigger is found in the payload's list → an e-mail message is structured and sent. This e-mail message will have a bit more detailed information, compared to script **(a)**. The message, in this case, will indicate each payload's reception time.
 
-#### Scheduler
+### Scheduler
 
 To automate the process add a new scheduler under the **System>Scheduler** tab:
 
-![](../../img/image2022-8-12_13-8-32.webp)
+![WinBox New Schedule dialog with interval 00:00:10 and the script /system script run triggernotification](../../img/image2022-8-12_13-8-32.webp)
 
 Type in "**/system script run triggernotification**" under the "**On Event:**" field and set up an **interval** with which you wish to run the script to check/scan advertising reports (to, for example, 10 seconds).
 
 Click on **Apply** and **OK**.
 
-#### Result verification
+### Result verification
 
 1) Confirm that the tag broadcasts advertising reports and that the tag's triggers get detected:
 
-![](../../img/image2022-8-12_9-48-45.webp)
+![WinBox Bluetooth Advertising reports filtered by address, payloads with octet 04 highlighted](../../img/image2022-8-12_9-48-45.webp)
 
 1) Confirm that your email server is set up correctly and that you are able to send emails from the KNOT (RouterOS).
 
@@ -390,8 +390,8 @@ Click on **Apply** and **OK**.
 
      Script **(a)**:
 
-![](../../img/image2022-8-29_15-15-9.webp)
+![Gmail inbox with one RouterOS report email about a free fall trigger from the tag](../../img/image2022-8-29_15-15-9.webp)
 
      Script **(b)**:
 
-![](../../img/image2022-8-29_15-18-39.webp)
+![Gmail inbox with two RouterOS report emails about the free fall trigger](../../img/image2022-8-29_15-18-39.webp)

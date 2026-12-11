@@ -1,8 +1,8 @@
 # ROSE Data Server
 
-> RDS is a high-performance, all-in-one storage, 100G networking, and container platform designed for enterprise environments. Featuring 20 U.2 storage slots and a special RouterOS Edition for Storage & Compute (ROSE)....
+> User manual for the MikroTik ROSE Data Server (RDS2216-2XG-4S+4XS-2XQ): first-time setup, powering, ports, mounting, LEDs, configuration, buttons, accessories, specifications and safety warnings. RDS is a...
 
-![](./img/api_rds2216-2xg-4s_4xs-2xq.jpg)
+![ROSE Data Server](./img/api_rds2216-2xg-4s_4xs-2xq.jpg)
 
 ## [ROSE Data Server](https://mikrotik.com/product/rds2216) (RDS2216-2XG-4S+4XS-2XQ)
 
@@ -44,13 +44,13 @@ To install disks:
 
    
 
-   ![](./img/tray_disasembly_arrow.webp)
+   ![Drive tray in a ROSE Data Server slot, red arrow at the tray release](./img/tray_disasembly_arrow.webp)
 
-   ![](./img/tray_disasembly_2_arrow.webp)
+   ![Disk tray release button pressed and the tray handle swinging open, red arrows](./img/tray_disasembly_2_arrow.webp)
 
-   ![](./img/tray_close1_arrow.webp)
+   ![Disk tray with a red arrow pointing at the latch](./img/tray_close1_arrow.webp)
 
-   ![](./img/tray_open3_arrow.webp)
+   ![Disk tray with the release latch swung open, red arrows at the latch and the release button](./img/tray_open3_arrow.webp)
 
    
 
@@ -58,9 +58,9 @@ To install disks:
 
    
 
-   ![](./img/disc_assey4.webp)
+   ![Exploded view of a disk above the tray bracket with four screws](./img/disc_assey4.webp)
 
-   ![](./img/disc_assey_bottom1.webp)
+   ![Exploded view of a 2.5 inch disk above the tray bracket with four fixing screws below](./img/disc_assey_bottom1.webp)
 
    
 
@@ -68,13 +68,13 @@ To install disks:
 
    
 
-   ![](./img/disk_assey1_arrow.webp)
+   ![Disk in its tray partly pulled out of the slot, double red arrow showing the sliding direction](./img/disk_assey1_arrow.webp)
 
-   ![](./img/disk_assey2_arrow.webp)
+   ![Disk tray in the slot with red arrows at the handle latch](./img/disk_assey2_arrow.webp)
 
-   ![](./img/disk_assey3_outlines_arrows.webp)
+   ![Disk tray being inserted into the chassis, outline view with a double arrow](./img/disk_assey3_outlines_arrows.webp)
 
-   ![](./img/disk_assey1_outlines_arrows.webp)
+   ![Disk tray inserted in the chassis, outline view, red arrow at the tray handle](./img/disk_assey1_outlines_arrows.webp)
 
    
 
@@ -82,7 +82,7 @@ To install disks:
 
    
 
-   ![](./img/rds_3_stickers.webp)
+   ![ROSE Data Server front with disk trays in five columns](./img/rds_3_stickers.webp)
 
    
 
@@ -98,41 +98,41 @@ The device is designed for indoor use and can be either mounted in a rack using 
 
 1. Attach the rackmount ears to the front sides of the device.
 
-   ![](./img/04_r1_left_1.webp)
+   ![Attaching the rackmount ear to the left front of the device, exploded view with screws](./img/04_r1_left_1.webp)
 
-   ![](./img/05_r1_left_1_assey.webp)
+   ![Rackmount ear screwed to the front side of the device, outline view](./img/05_r1_left_1_assey.webp)
 
-   ![](./img/06_r1_right_1_assey.webp)
+   ![Rackmount ear screwed to the front corner of the device, outline drawing](./img/06_r1_right_1_assey.webp)
 
-   ![](./img/04_r1_right_1.webp)
+   ![Attaching the rackmount ear to the right front of the device, exploded view with screws](./img/04_r1_right_1.webp)
 
 2. Attach the small rear rackmount support ears to both sides of the device.
 
-   ![](../img/02_r1_left_2.webp)
+   ![Attaching the small rear support ear with two screws to the side of the device near the power supplies](../img/02_r1_left_2.webp)
 
-   ![](../img/03_r1_left_2_assey.webp)
+   ![Small rear support ear screwed to the device side near the power supplies, outline drawing](../img/03_r1_left_2_assey.webp)
 
-   ![](./img/03_r1_right_2.webp)
+   ![Attaching the small rear support ear to the side of the device with two screws, exploded view](./img/03_r1_right_2.webp)
 
-   ![](./img/05_r1_right_2_assey.webp)
+   ![Small rear support ear fixed to the side of the device near the front ports](./img/05_r1_right_2_assey.webp)
 
 3. Attach the long rear rackmount support ears to the rack's rear side.
 
-   ![](../img/gdss_assey_r1_3.webp)
+   ![Long rear support ears fixed to the rear rack posts](../img/gdss_assey_r1_3.webp)
 
 4. Install the device in the rack, ensuring that the case support ears are securely fixed to the long support ears.
 
-   ![](./img/06_r1_in_rack_4.webp)
+   ![Device installed in a rack with the support ears engaged, rear panel with power supplies and ports visible](./img/06_r1_in_rack_4.webp)
 
-   ![](./img/07_r1_in_rack_3.webp)
+   ![Device installed in the rack with support ears fixed to the rack posts, perspective view](./img/07_r1_in_rack_3.webp)
 
-   ![](./img/08_r1_in_rack_2.webp)
+   ![Device in the rack seen from the front, with rows of disk trays](./img/08_r1_in_rack_2.webp)
 
-   ![](./img/09_r1_in_rack_1.webp)
+   ![ROSE Data Server installed in a rack, front view with the drive bays](./img/09_r1_in_rack_1.webp)
 
-   ![](./img/gdss_assey_r1_2.webp)
+   ![Outline view of the device in the rack with support ears on both sides](./img/gdss_assey_r1_2.webp)
 
-   ![](./img/gdss_assey_r1.webp)
+   ![Device in the rack, outline view of the rear with power supplies and ports](./img/gdss_assey_r1.webp)
 
 Place the device in a dry and ventilated environment. The device has an IP20 rating.
 
@@ -256,7 +256,7 @@ The package includes the following accessories that come with the device:
 - Long rear rackmount support ears (ROSE).
 - K-90 fastening set.
 
-![](./img/rds-included-parts.png)
+![Included parts: two IEC cords, K-90 fastening set, rackmount ears, small rear support ears and long rear support ears](./img/rds-included-parts.png)
 
 :::warning
 The included rack mount ear set is recommended for racks up to 600 mm deep.

@@ -1,8 +1,8 @@
 # CRS310-1G-5S-4S+IN
 
-> 10 Gigabit fibre connectivity way over a 100 meters – for small offices or ISPs. Hardware offloaded VLAN-filtering and even some L3 routing on a budget! See the CRS310-1G-5S-4S+IN product page for full specifications...
+> User manual for the MikroTik CRS310-1G-5S-4S+IN: first-time setup, powering, mounting, LEDs, configuration, reset button, accessories, specifications and safety warnings. 10 Gigabit fibre connectivity way over a 100...
 
-![](./img/api_crs310-1g-5s-4s_in.jpg)
+![CRS310-1G-5S-4S+IN](./img/api_crs310-1g-5s-4s_in.jpg)
 
 ## [CRS310-1G-5S-4S+IN](https://mikrotik.com/product/crs310_1g_5s_4s_in)
 
@@ -35,7 +35,7 @@
 
 ## Mounting
 
-![](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
+![Rackmount ear attached to the side of the device with four screws](../img/worddavdcbcfbfbb5384f30180de01126c4ad1d.webp)
 
 The device is designed to use indoors and it can be mounted in a rackmount enclosure using provided rack mounts, or it can be placed on the desktop. Please attach rubber pegs on the bottom of the router if the desired placement is on the flat surface or use a Phillips screwdriver to attach rackmount ears on both sides of the device if the designated use is for rackmount enclosure.
 
@@ -96,7 +96,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 The package includes the following accessories that come with the device:
 
-![](../img/image2020-2-24_14-15-21.webp)
+![Accessories: 24V 1.2A power adapter, K48 screw kit and ears](../img/image2020-2-24_14-15-21.webp)
 
 Please visit the wiki pages for the MikroTik SFP module compatibility table: MikroTik wired interface compatibility.
 

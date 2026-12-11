@@ -1,8 +1,8 @@
 # RBFTC11
 
-> A simple Fiber to Copper converter. Unlike many other media converters on the market, it has an outdoor waterproof case with a lock screw, and its mounting bracket can be attached and locked with a screw from inside...
+> User manual for the MikroTik RBFTC11: first-time setup, powering, ports, mounting, LEDs, accessories, specifications and safety warnings. A simple Fiber to Copper converter.
 
-![](./img/api_rbftc11.jpg)
+![RBFTC11](./img/api_rbftc11.jpg)
 
 ## [RBFTC11](https://mikrotik.com/product/RBFTC11)
 
@@ -36,7 +36,7 @@ When using and installing this device, pay attention to the Maximum Permissible 
 
 ### Mounting on the mast or pole
 
-![](../img/worddavfeab95dc2851e833db4e23ae758a6c1d.webp)
+![RBFTC11 pole mounting diagram with numbered steps 1 to 6 for bracket, clamps and lid](../img/worddavfeab95dc2851e833db4e23ae758a6c1d.webp)
 
 **It is recommended to use electrical tape to increase friction between materials.**
 
@@ -49,7 +49,7 @@ When using and installing this device, pay attention to the Maximum Permissible 
 
 It is recommended to secure the Ethernet cable to the pole with zip ties, approximately 30 cm from the device.
 
-![](../img/worddav69823f128bad2ec6044a62c61dae8828.webp)
+![wAP 60G wall mounting diagram with numbered steps 1 to 8 for bracket, screws, cable and lid](../img/worddav69823f128bad2ec6044a62c61dae8828.webp)
 
 ### Mounting unit on the wall
 
@@ -66,7 +66,7 @@ Avoid mounting the device on a low ground spot, as you will not be able to attac
 
 ### Mounting on the ceiling
 
-![](../img/worddave5c1e23fd8f38eb305de915ea3609bb1.webp)
+![wAP 60G ceiling mounting diagram with numbered steps for the bracket and screws](../img/worddave5c1e23fd8f38eb305de915ea3609bb1.webp)
 
 A special bracket is included in the package to mount on the drop ceiling. It consists of two parts, to be attached on both sides of the ceiling tile.
 
@@ -86,11 +86,11 @@ Continue assembling in the same manner as mounting on the wall:
 - The bottom lid is secured in place with the captive screw;
 - Use the Philips PH2 screwdriver to unscrew it, but do not remove the screw completely.
 
-![](../img/worddavf3ba5d4939382b486ea7200abd8d23a2.webp)
+![Bottom lid of the device with the retaining screw](../img/worddavf3ba5d4939382b486ea7200abd8d23a2.webp)
 
 - Pull the cover in the opposite direction from the device to remove it.
 
-![](./img/989_hi_res.webp)
+![Device with its lid open showing the SFP cage and Ethernet port](./img/989_hi_res.webp)
 
 - Reassemble.
 

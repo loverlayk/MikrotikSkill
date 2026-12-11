@@ -1,8 +1,8 @@
 # LHG-5axD
 
-> Long-range outdoor CPEs with modern Wi-Fi 6 performance, rugged design, and unbeatable pricing. See the LHG-5axD product page for full specifications and brochures.
+> User manual for the MikroTik LHG-5axD: first-time setup, ports, mounting, buttons and safety warnings. Long-range outdoor CPEs with modern Wi-Fi 6 performance, rugged design, and unbeatable pricing.
 
-![](./img/api_lhg-5axd.jpg)
+![LHG-5axD](./img/api_lhg-5axd.jpg)
 
 ## [LHG 5 ax](https://mikrotik.com/product/lhg_5_ax) (LHG-5axD)
 
@@ -27,37 +27,37 @@ Long-range outdoor CPEs with modern Wi-Fi 6 performance, rugged design, and unbe
 ## Assembly and Mounting
 
 - Attach the two legs to the LHG case.
-![](../img/image2021-7-22_10-59-3.webp)
+![LHG-5axD front with numbered arrows at the legs and the case](../img/image2021-7-22_10-59-3.webp)
 - Snap the assembled LHG unit to the grid in the appropriate locations.
 - Fix the legs in place with two self-thread screws (Use Phillips screwdriver PH2).
-![](../img/image2021-7-22_11-1-5.webp)
+![LHG-5axD leg socket with a red arrow at the attachment point](../img/image2021-7-22_11-1-5.webp)
 
 The device is designed to be mounted on the pole using zip ties or steel clamps as shown in the picture. The clamping diameter with provided steel clamps is 35 – 70 mm.
 
-![](../img/image2021-7-22_10-56-42.webp)
+![LHG-5axD on a pole with two clamps, numbered arrows at the device, the pole and the clamps](../img/image2021-7-22_10-56-42.webp)
 
 - Guide provided steel clamps through the unit.
 - Attach the device to the pole.
 - Align and tighten the clamps to secure the device.Optional: If required, before mounting the unit, you can insert the included 5-degree adjustment adapter into the top or bottom slot where the mounting ring is inserted. This will create an additional upward or downward angle when the unit is tightened to a vertical pole.
 
-![](../img/worddav0145d1f797f63ac04a8fcff37dee1617.webp)
+![LHG-5axD mounting ring slot where the adapter is inserted, top or bottom](../img/worddav0145d1f797f63ac04a8fcff37dee1617.webp)
 
 The device includes a grounding connection (marked ⏚) which you should connect to the grounding installation of the tower or building where the device will be used. This is to substantially reduce the risk of ESD and lightning damage.
 Warning! This equipment should be installed and operated with a minimum distance of 40 cm between the device and your body. The operation of this equipment in the residential environment could cause radio interference.
 
 Connect the Ethernet cable to the Ethernet port located under the door and guide through the leg as shown in the picture:
 
-![](../img/image2021-7-22_11-6-14.webp)
+![LHG-5axD rear with the cable running under the door and through the leg](../img/image2021-7-22_11-6-14.webp)
 
 Additional mounting brackets can be purchased separately:
 
 LHG mount
 
-![](../img/image-2025-8-11_16-55-42.webp)
+![LHG mount bracket with U bolt, nuts and screws](../img/image-2025-8-11_16-55-42.webp)
 
 solidMOUNT
 
-![](../img/image-2025-8-11_16-56-0.webp)
+![solidMOUNT bracket with U bolt, screws and hex key](../img/image-2025-8-11_16-56-0.webp)
 
 ## Quickstart
 

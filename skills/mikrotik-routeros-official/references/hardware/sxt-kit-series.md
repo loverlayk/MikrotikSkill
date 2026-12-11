@@ -1,8 +1,8 @@
 # SXT kit-series
 
-> The SXT kit comes as a complete set and includes a built-in modem, connected to a built-in antenna. It has two 10/100 Ethernet connectors that support MDI-X auto-detection. There are two micro SIM card slots...
+> User manual for the MikroTik SXT kit-series: powering, ports, mounting and grounding, configuration, buttons, accessories, safety warnings and regulatory compliance. The SXT kit comes as a complete set and includes a...
 
-![](./img/api_sxt-lte-kit.webp)
+![SXT kit-series](./img/api_sxt-lte-kit.webp)
 
 :::info[This article covers]
 
@@ -53,7 +53,7 @@ SXT is designed to be mounted on the pole, the package includes a mounting brack
 - With the clip pointed forward, slide the mounting bracket into the rail on the bottom of the case, until the clip clicks into place.
 - Guide the clamp through the opening in the bracket.
 - Attach the unit to a pole, with the Ethernet port pointing downward.
-![](../img/worddav188ac23083c7a5924ad1a02c4e7c278e.webp)
+![SXT kit-series unit back with numbered arrows 1 to 3 at the bracket, its opening and a screw hole](../img/worddav188ac23083c7a5924ad1a02c4e7c278e.webp)
 - Use a PH2 screwdriver to tighten the rings when alignment is complete.
 - Fix the Ethernet cable to the pole using zip ties, less than one meter from the unit, to avoid the cable being pulled out of the port.
 - Check mounting angle and positioning.
@@ -121,7 +121,7 @@ NAT: enabled.
 
 ## SIM slot usage
 
-![](../img/worddav1617cee4086cb64136be15fb67b20679.webp)
+![Three SIM cards: small card in an adapter, micro SIM with a check mark, large card with a cross](../img/worddav1617cee4086cb64136be15fb67b20679.webp)
 
 SIM card slot is designed to be used with Micro SIM cards.
 Nano SIM cards have different thicknesses and usage with an adapter is not recommended.
@@ -163,7 +163,7 @@ The device supports RouterOS v7 and above. The specific factory-installed versio
 | RBSXTR&R11e-LTE-US | TV7R11ELTE |
 | RBSXTR&R11e-LTE | - |
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
@@ -204,7 +204,7 @@ Cet equipement est conforme aux limites d'exposition au rayonnement IC definies 
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -216,7 +216,7 @@ Cet equipement est conforme aux limites d'exposition au rayonnement IC definies 
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

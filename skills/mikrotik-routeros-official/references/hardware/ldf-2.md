@@ -1,8 +1,8 @@
 # LDF 2
 
-> The LDF (Lite dish feed) is an outdoor wireless system with a built-in antenna, meant to be installed on satellite offset dish antennas.
+> User manual for the MikroTik LDF 2 (RBLDF-2nD): first-time setup, powering, ports, mounting, configuration, buttons, specifications, safety warnings and regulatory compliance. The LDF (Lite dish feed) is an outdoor...
 
-![](./img/api_rbldf-2nd.webp)
+![LDF 2](./img/api_rbldf-2nd.webp)
 
 ## [LDF 2](https://mikrotik.com/product/ldf_2) (RBLDF-2nD)
 
@@ -32,15 +32,15 @@ The device is compatible with standard offset dishes, commonly used for satellit
 - Attach Housing nut to LDF body by rotating clockwise;
 - Slide rubber seal into housing nut, then seal the waterproof gland by turning compression nut clockwise.
 
-![](../img/worddav490d927b0534ec9f1f6f22247b3df372.webp)
+![Drawing of the LDF 2 cable gland parts: Ethernet connector, housing nut, rubber seal and compression nut](../img/worddav490d927b0534ec9f1f6f22247b3df372.webp)
 
 ## Assembling on dish
 
 Please ensure to mount the LDF unit on the offset mount in the proper position as shown in the picture to the right. Unit facing upwards to the dish.
 
-![](../img/worddav1c94c3e4fdc4313f212234c3fee428e9.webp)
+![LDF 2 unit on the mounting arm of a dish, facing the dish, with the cable attached](../img/worddav1c94c3e4fdc4313f212234c3fee428e9.webp)
 
-![](../img/worddavd2e0bb86ca3e4e4e2180d5d56f72876b.webp)
+![LDF 2 mounted on a satellite-style dish](../img/worddavd2e0bb86ca3e4e4e2180d5d56f72876b.webp)
 
  The dish will act as a reflector, amplifying the signal. The final position of your assembly should be placed and installed on the pole or wall as shown on the picture to the left.
 
@@ -117,7 +117,7 @@ To avoid pollution of the environment, please separate the device from household
 
 This equipment has been tested and found to c
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 omply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 This equipment generates, uses and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
@@ -161,7 +161,7 @@ This equipment complies with the IC radiation exposure limits set forth for an u
 
 ## UKCA Marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -179,7 +179,7 @@ This equipment complies with the IC radiation exposure limits set forth for an u
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

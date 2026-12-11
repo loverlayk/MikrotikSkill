@@ -1,8 +1,8 @@
 # Quick Guide - CCR2004-16G-2S+
 
-> This Quick Guide covers the model: CCR2004-16G-2S+.
+> Quick guide for the MikroTik CCR2004-16G-2S+: first steps, safety and regulatory information.
 
-![](./img/mt_logo_arrow.png)
+![MikroTik logo](./img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -20,7 +20,7 @@ This Quick Guide covers the model: CCR2004-16G-2S+.
 *Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
 *MikroTik devices are for professional use. If you do not have qualifications please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/en.badge.png)
+![QR code for the latest online version of the manual](./img/qr/en.badge.png)
 
 **First steps:**
 
@@ -46,7 +46,7 @@ This Quick Guide covers the model: CCR2004-16G-2S+.
 - In the case of device failure, please disconnect it from power. The fastest way to do so is by unplugging the power plug from the power outlet.
 - To avoid contamination of the environment, separate the device from household waste and dispose of it in a safe manner, for example, in designated areas. Become familiar with procedures for properly transporting the equipment to designated collection points in your area.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  Electric shock hazard. This equipment is to be serviced by trained personnel only
 
@@ -68,7 +68,7 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [https://mt.lv/help-bg](https://mt.lv/help-bg)*
 *Устройствата MikroTik са за професионална употреба. Ако нямате квалификация, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/bg.badge.png)
+![QR code for the latest online version of the manual](./img/qr/bg.badge.png)
 
 **Първи стъпки:**
 
@@ -94,7 +94,7 @@ Manufacturer: Mikrotikls SIA, Unijas 2, Riga, Latvia, LV1039.
 - В случай на повреда на устройството, моля, изключете го от захранването. Най-бързият начин да направите това е като изключите захранващия адаптер от контакта.
 - За да избегнете замърсяване на околната среда, отделете устройството от битовите отпадъци и го изхвърлете по безопасен начин, например на определени места. Запознайте се с процедурите за правилно транспортиране на оборудването до определени пунктове за събиране във вашия район.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  Опасност от токов удар Това оборудване трябва да се обслужва само от обучен персонал
 
@@ -116,7 +116,7 @@ Tento Stručný průvodce se týká modelu: CCR2004-16G-2S+.
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)*
 *Zařízení MikroTik jsou určena pro profesionální použití. Pokud nemáte kvalifikaci, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/cs.badge.png)
+![QR code for the latest online version of the manual](./img/qr/cs.badge.png)
 
 **První kroky:**
 
@@ -142,7 +142,7 @@ Tento Stručný průvodce se týká modelu: CCR2004-16G-2S+.
 - V případě poruchy zařízení jej prosím odpojte od napájení. Nejrychlejší způsob, jak toho dosáhnout, je odpojit napájecí adaptér ze zásuvky.
 - Abyste zabránili kontaminaci životního prostředí, oddělte zařízení od domovního odpadu a zlikvidujte jej bezpečným způsobem, například na místech k tomu určených. Seznamte se s postupy správné přepravy zařízení do určených sběrných míst ve vaší oblasti.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  Nebezpečí úrazu elektrickým proudem. Servis tohoto zařízení smí provádět pouze vyškolený personál
 
@@ -164,7 +164,7 @@ Dette dokument dækker modellen: CCR2004-16G-2S+.
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)*
 *MikroTik-enheder er til professionel brug. Hvis du ikke har kvalifikationer, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/da.badge.png)
+![QR code for the latest online version of the manual](./img/qr/da.badge.png)
 
 **Første trin:**
 
@@ -190,7 +190,7 @@ Dette dokument dækker modellen: CCR2004-16G-2S+.
 - I tilfælde af fejl på enheden, skal du afbryde den fra strømmen. Den hurtigste måde at gøre det på er ved at tage strømadapteren ud af stikkontakten.
 - For at undgå forurening af miljøet skal du adskille apparatet fra husholdningsaffald og bortskaffe det på en sikker måde, f.eks. i afmærkede områder. Bliv fortrolig med procedurer for korrekt transport af udstyret til udpegede indsamlingssteder i dit område.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  Risiko for elektrisk stød. Dette udstyr må kun serviceres af uddannet personale
 
@@ -212,7 +212,7 @@ Diese Kurzanleitung behandelt das Modell: CCR2004-16G-2S+.
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de)*
 *MikroTik-Geräte sind für den professionellen Einsatz bestimmt. Wenn Sie keine Qualifikationen haben, suchen Sie bitte einen Berater [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/de.badge.png)
+![QR code for the latest online version of the manual](./img/qr/de.badge.png)
 
 **Erste Schritte:**
 
@@ -238,7 +238,7 @@ Diese Kurzanleitung behandelt das Modell: CCR2004-16G-2S+.
 - Im Falle eines Geräteausfalls trennen Sie es bitte von der Stromversorgung. Am schnellsten geht das, indem Sie das Netzteil aus der Steckdose ziehen.
 - Um eine Kontamination der Umwelt zu vermeiden, trennen Sie das Gerät vom Hausmüll und entsorgen Sie es auf sichere Weise, z. B. in dafür vorgesehenen Bereichen. Machen Sie sich mit den Verfahren für den ordnungsgemäßen Transport des Geräts zu ausgewiesenen Sammelstellen in Ihrer Nähe vertraut.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  Stromschlaggefahr. Dieses Gerät darf nur von geschultem Personal gewartet werden
 
@@ -260,7 +260,7 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)*
 *Οι συσκευές MikroTik προορίζονται για επαγγελματική χρήση. Εάν δεν έχετε τα προσόντα παρακαλώ ζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/el.badge.png)
+![QR code for the latest online version of the manual](./img/qr/el.badge.png)
 
 **Πρώτα βήματα:**
 
@@ -286,7 +286,7 @@ Hersteller: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 - Σε περίπτωση βλάβης της συσκευής, αποσυνδέστε την από το ρεύμα. Ο πιο γρήγορος τρόπος για να το κάνετε αυτό είναι αποσυνδέοντας το τροφοδοτικό από την πρίζα.
 - Για να αποφύγετε τη μόλυνση του περιβάλλοντος, διαχωρίστε τη συσκευή από τα οικιακά απορρίμματα και απορρίψτε την με ασφαλή τρόπο, για παράδειγμα, σε καθορισμένους χώρους. Εξοικειωθείτε με τις διαδικασίες για τη σωστή μεταφορά του εξοπλισμού σε καθορισμένα σημεία συλλογής στην περιοχή σας.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  Κίνδυνος ηλεκτροπληξίας. Αυτός ο εξοπλισμός πρέπει να συντηρείται μόνο από εκπαιδευμένο προσωπικό
 
@@ -308,7 +308,7 @@ Esta guía rápida cubre el modelo: CCR2004-16G-2S+.
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)*
 *Los dispositivos MikroTik son para uso profesional. Si no tiene calificaciones, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/es.badge.png)
+![QR code for the latest online version of the manual](./img/qr/es.badge.png)
 
 **Primeros pasos:**
 
@@ -334,7 +334,7 @@ Esta guía rápida cubre el modelo: CCR2004-16G-2S+.
 - En caso de falla del dispositivo, desconéctelo de la alimentación. La forma más rápida de hacerlo es desenchufando el adaptador de corriente de la toma de corriente.
 - Para evitar la contaminación del medio ambiente, separe el dispositivo de la basura doméstica y deséchelo de manera segura, por ejemplo, en áreas designadas. Familiarícese con los procedimientos para transportar adecuadamente el equipo a los puntos de recolección designados en su área.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  Peligro de descarga eléctrica. Este equipo debe ser reparado solo por personal capacitado
 
@@ -368,7 +368,7 @@ See kiirjuhend hõlmab mudelit: CCR2004-16G-2S+.
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)*
 *MikroTik seadmed on mõeldud professionaalseks kasutamiseks. Kui teil pole kvalifikatsiooni, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/et.badge.png)
+![QR code for the latest online version of the manual](./img/qr/et.badge.png)
 
 **Esimesed sammud:**
 
@@ -394,7 +394,7 @@ See kiirjuhend hõlmab mudelit: CCR2004-16G-2S+.
 - Seadme rikke korral ühendage see vooluvõrgust lahti. Kiireim viis seda teha on toiteadapteri vooluvõrgust lahti ühendamine.
 - Keskkonna saastumise vältimiseks eraldage seade olmejäätmetest ja visake see ohutul viisil, näiteks selleks ettenähtud kohtadesse. Tutvuge seadmete õige transportimise protseduuridega teie piirkonnas määratud kogumispunktidesse.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  Elektrilöögi oht. Seda seadet tohivad hooldada ainult koolitatud töötajad
 
@@ -416,7 +416,7 @@ Tämä pikaopas kattaa mallin: CCR2004-16G-2S+.
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)*
 *MikroTik-laitteet on tarkoitettu ammattikäyttöön. Jos sinulla ei ole pätevyyttä, ota yhteys konsulttiin [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/fi.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fi.badge.png)
 
 **Ensiaskeleet:**
 
@@ -442,7 +442,7 @@ Tämä pikaopas kattaa mallin: CCR2004-16G-2S+.
 - Jos laite epäonnistuu, irrota se virtalähteestä. Nopein tapa tehdä se on irrottaa virtalähde pistorasiasta.
 - Ympäristön saastumisen välttämiseksi erota laite kotitalousjätteestä ja hävitä se turvallisella tavalla, esimerkiksi niille osoitetuille alueille. Tutustu menetelmiin, joilla laitteet kuljetetaan asianmukaisesti alueellasi oleviin keräyspisteisiin.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  Sähköiskun vaara. Laitteita saa huoltaa vain koulutettu henkilöstö
 
@@ -464,7 +464,7 @@ Ce document couvre le modèle: CCR2004-16G-2S+.
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)*
 *Les appareils MikroTik sont destinés à un usage professionnel. Si vous n'avez pas de qualifications, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/fr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fr.badge.png)
 
 **Premiers pas:**
 
@@ -490,7 +490,7 @@ Ce document couvre le modèle: CCR2004-16G-2S+.
 - En cas de panne de l'appareil, veuillez le débrancher de l'alimentation. Le moyen le plus rapide de le faire est de débrancher l'adaptateur secteur de la prise de courant.
 - Pour éviter la contamination de l'environnement, séparez l'appareil des ordures ménagères et jetez-le de manière sûre, par exemple dans des zones désignées. Familiarisez-vous avec les procédures pour transporter correctement l'équipement vers les points de collecte désignés dans votre région.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  Risque de choc électrique. Cet équipement doit être entretenu uniquement par du personnel qualifié
 
@@ -512,7 +512,7 @@ Ovaj brzi vodič pokriva model: CCR2004-16G-2S+.
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)*
 *MikroTik uređaji su za profesionalnu upotrebu. Ako nemate kvalifikacije, potražite savjetnika [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/hr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hr.badge.png)
 
 **Prvi koraci:**
 
@@ -538,7 +538,7 @@ Ovaj brzi vodič pokriva model: CCR2004-16G-2S+.
 - U slučaju kvara uređaja, isključite ga iz struje. Najbrži način da to učinite je isključivanjem adaptera iz strujne utičnice.
 - Kako biste izbjegli onečišćenje okoliša, odvojite uređaj od kućnog otpada i odložite ga na siguran način, primjerice, na za to predviđenim mjestima. Upoznajte se s postupcima za pravilan transport opreme do određenih sabirnih mjesta u vašem području.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  Opasnost od strujnog udara. Ovu opremu smije servisirati samo obučeno osoblje
 
@@ -560,7 +560,7 @@ Ez a gyors útmutató a következőre vonatkozik: CCR2004-16G-2S+.
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)*
 *A MikroTik eszközök professzionális használatra készültek. Ha nem rendelkezik képesítéssel, kérjen tanácsadót [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/hu.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hu.badge.png)
 
 **Első lépések:**
 
@@ -586,7 +586,7 @@ Ez a gyors útmutató a következőre vonatkozik: CCR2004-16G-2S+.
 - A készülék meghibásodása esetén húzza ki az áramellátásból. Ennek leggyorsabb módja, ha kihúzza a hálózati adaptert a konnektorból.
 - A környezet szennyeződésének elkerülése érdekében a készüléket különítse el a háztartási hulladéktól, és biztonságos módon, például a kijelölt helyen dobja ki. Ismerkedjen meg a berendezés megfelelő szállítási eljárásaival az Ön területén található kijelölt gyűjtőhelyekre.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  Áramütés veszélye. Ezt a berendezést csak képzett személyzet javíthatja
 
@@ -608,7 +608,7 @@ Panduan Cepat ini mencakup model: CCR2004-16G-2S+.
 *Panduan konfigurasi untuk software dalam bahasa Anda dan informasi tambahan dapat ditemukan di [https://mt.lv/help](https://mt.lv/help)*
 *Perangkat MikroTik ditujukan untuk penggunaan profesional. Jika Anda tidak memiliki kualifikasi silakan mencari konsultan [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/id.badge.png)
+![QR code for the latest online version of the manual](./img/qr/id.badge.png)
 
 **Langkah pertama:**
 
@@ -634,7 +634,7 @@ Panduan Cepat ini mencakup model: CCR2004-16G-2S+.
 - Jika terjadi kegagalan perangkat, putuskan sambungannya dari catu daya. Cara tercepat untuk melakukannya adalah dengan mencabut catu daya dari stopkontak.
 - Untuk menghindari kontaminasi terhadap lingkungan, pisahkan perangkat dari limbah rumah tangga dan buang dengan aman, misalnya di tempat yang telah ditentukan. Pahami prosedur pengangkutan peralatan dengan benar ke tempat pengumpulan yang ditentukan di wilayah Anda.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
 Bahaya sengatan listrik. Peralatan ini hanya boleh diservis oleh personel terlatih
 
@@ -656,7 +656,7 @@ Questa guida rapida copre il modello: CCR2004-16G-2S+.
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)*
 *I dispositivi MikroTik sono per uso professionale. Se non si dispone di qualifiche, consultare un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/it.badge.png)
+![QR code for the latest online version of the manual](./img/qr/it.badge.png)
 
 **Primi passi:**
 
@@ -682,7 +682,7 @@ Questa guida rapida copre il modello: CCR2004-16G-2S+.
 - In caso di guasto del dispositivo, scollegarlo dall'alimentazione. Il modo più rapido per farlo è scollegare l'alimentatore dalla presa di corrente.
 - Per evitare la contaminazione dell'ambiente, separare il dispositivo dai rifiuti domestici e smaltirlo in modo sicuro, ad esempio nelle aree designate. Acquisire familiarità con le procedure per il trasporto corretto dell'apparecchiatura ai punti di raccolta designati nella propria zona.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  Rischio di scosse elettriche. Questa apparecchiatura deve essere riparata solo da personale qualificato
 
@@ -704,7 +704,7 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is)*
 *MikroTik tæki eru til atvinnu notkunar. Ef þú ert ekki með hæfi vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/is.badge.png)
+![QR code for the latest online version of the manual](./img/qr/is.badge.png)
 
 **Fyrstu skrefin:**
 
@@ -730,7 +730,7 @@ Produttore: Mikrotikls SIA, Unijas 2, Riga, Lettonia, LV1039.
 - Ef tækið bilar, vinsamlegast taktu það úr sambandi. Fljótlegasta leiðin til að gera það er með því að taka straumbreytinn úr sambandi.
 - Til að forðast mengun umhverfisins skal skilja tækið frá heimilissorpi og farga því á öruggan hátt, td á afmörkuðum svæðum. Kynntu þér verklagsreglur um að flytja búnaðinn á viðeigandi söfnunarstaði á þínu svæði.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  Hætta á raflosti. Þessum búnaði er einungis heimilt að nota af þjálfuðum starfsmönnum
 
@@ -752,7 +752,7 @@ Denne hurtigveiledningen dekker modellen: CCR2004-16G-2S+.
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)*
 *MikroTik-enheter er til profesjonell bruk. Hvis du ikke har kvalifikasjoner, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/no.badge.png)
+![QR code for the latest online version of the manual](./img/qr/no.badge.png)
 
 **Første steg:**
 
@@ -778,7 +778,7 @@ Denne hurtigveiledningen dekker modellen: CCR2004-16G-2S+.
 - Ved feil på enheten, koble den fra strømmen. Den raskeste måten å gjøre det på er ved å koble strømadapteren fra strømuttaket.
 - For å unngå forurensning av miljøet, separer enheten fra husholdningsavfallet og kast den på en sikker måte, for eksempel i anviste områder. Gjør deg kjent med prosedyrer for riktig transport av utstyret til utpekte innsamlingssteder i ditt område.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  Fare for elektrisk støt. Dette utstyret skal kun repareres av trent personell
 
@@ -800,7 +800,7 @@ Galutiniai vartotojai yra atsakingi už vietinių šalies įstatymų laikymąsi.
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)*
 *„MikroTik“ prietaisai yra skirti profesionaliam naudojimui. Jei neturite kvalifikacijos, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/lt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lt.badge.png)
 
 **Pirmieji žingsniai:**
 
@@ -826,7 +826,7 @@ Galutiniai vartotojai yra atsakingi už vietinių šalies įstatymų laikymąsi.
 - Įrenginio gedimo atveju atjunkite jį nuo maitinimo šaltinio. Greičiausias būdas tai padaryti – ištraukti maitinimo adapterį iš elektros lizdo.
 - Kad išvengtumėte aplinkos užteršimo, atskirkite įrenginį nuo buitinių atliekų ir saugiai išmeskite, pavyzdžiui, tam skirtose vietose. Susipažinkite su procedūromis, kaip tinkamai transportuoti įrangą į paskirtus surinkimo punktus jūsų vietovėje.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  Elektros šoko pavojus. Šią įrangą turi prižiūrėti tik apmokytas personalas
 
@@ -848,7 +848,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus. Visām Mikr
 *Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv)*
 *MikroTik ierīces ir paredzētas profesionālai lietošanai. Ja jums nav kvalifikācijas, lūdzu, meklējiet konsultanta palīdzību [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/lv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lv.badge.png)
 
 **Pirmie soļi:**
 
@@ -874,7 +874,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus. Visām Mikr
 - Ierīces kļūmes gadījumā, lūdzu, atvienojiet to no strāvas. Ātrākais veids, kā to izdarīt, ir, atvienojot strāvas adapteri no kontaktligzdas.
 - Lai izvairītos no vides piesārņošanas, atdaliet ierīci no sadzīves atkritumiem un atbrīvojieties no tās drošā un paredzētā veidā, piemēram, noteiktās vietās. Iepazīstieties ar kārtību, kā pareizi transportēt aprīkojumu uz noteiktajiem savākšanas punktiem jūsu apkārtnē.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  Elektriskās strāvas trieciena risks. Šo aprīkojumu drīkst apkalpot tikai apmācīts personāls.
 
@@ -896,7 +896,7 @@ Din il-Gwida Quick tkopri l-mudell: CCR2004-16G-2S+.
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)*
 *L-apparat MikroTik huwa għal użu professjonali. Jekk m'għandekx kwalifiki jekk jogħġbok fittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/mt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/mt.badge.png)
 
 **L-ewwel passi:**
 
@@ -922,7 +922,7 @@ Din il-Gwida Quick tkopri l-mudell: CCR2004-16G-2S+.
 - Fil-każ ta 'ħsara fl-apparat, jekk jogħġbok aqla' mill-enerġija. L-iktar mod mgħaġġel biex tagħmel dan huwa billi tiftaħ l-adapter tal-enerġija mill-iżbokk tad-dawl.
 - Biex tevita l-kontaminazzjoni ta 'l-ambjent, issepara l-apparat mill-iskart domestiku u armih b'mod sigur, per eżempju, f'żoni magħżula. Sir familjari mal-proċeduri biex it-tagħmir jiġi ttrasportat sewwa għal punti magħżula tal-ġbir fl-inħawi tiegħek.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  Periklu ta 'xokk elettriku. Dan it-tagħmir għandu jkun innotifikat minn persunal imħarreġ biss
 
@@ -944,7 +944,7 @@ Deze beknopte handleiding behandelt het model: CCR2004-16G-2S+.
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl)*
 *MikroTik-apparaten zijn voor professioneel gebruik. Als u geen kwalificaties hebt, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/nl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/nl.badge.png)
 
 **Eerste stappen:**
 
@@ -970,7 +970,7 @@ Deze beknopte handleiding behandelt het model: CCR2004-16G-2S+.
 - Koppel het apparaat los van de stroom als het defect is. De snelste manier om dit te doen is door de stroomadapter uit het stopcontact te halen.
 - Om milieuverontreiniging te voorkomen, dient u het apparaat van het huisvuil te scheiden en op een veilige manier af te voeren, bijvoorbeeld in daarvoor bestemde ruimtes. Zorg dat u vertrouwd raakt met de procedures voor het correct vervoeren van de apparatuur naar aangewezen inzamelpunten in uw omgeving.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  Gevaar voor elektrische schokken. Deze apparatuur mag alleen worden onderhouden door opgeleid personeel
 
@@ -992,7 +992,7 @@ Niniejszy Krótki przewodnik obejmuje model: CCR2004-16G-2S+.
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)*
 *Urządzenia MikroTik są przeznaczone do użytku profesjonalnego. Jeśli nie masz kwalifikacji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/pl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pl.badge.png)
 
 **Pierwsze kroki:**
 
@@ -1018,7 +1018,7 @@ Niniejszy Krótki przewodnik obejmuje model: CCR2004-16G-2S+.
 - W przypadku awarii urządzenia odłącz je od zasilania. Najszybszym sposobem jest odłączenie zasilacza od gniazdka elektrycznego.
 - Aby uniknąć zanieczyszczenia środowiska, oddziel urządzenie od odpadów domowych i utylizuj je w bezpieczny sposób, na przykład w wyznaczonych miejscach. Zapoznaj się z procedurami prawidłowego transportu sprzętu do wyznaczonych punktów zbiórki w Twojej okolicy.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  Zagrożenie porażeniem prądem elektrycznym. Sprzęt ten może być serwisowany wyłącznie przez przeszkolony personel
 
@@ -1040,7 +1040,7 @@ Este Guia Rápido cobre o modelo: CCR2004-16G-2S+.
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)*
 *Os dispositivos MikroTik são para uso profissional. Se você não possui qualificações, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/pt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pt.badge.png)
 
 **Primeiros passos:**
 
@@ -1066,7 +1066,7 @@ Este Guia Rápido cobre o modelo: CCR2004-16G-2S+.
 - No caso de falha do dispositivo, desconecte-o da energia. A maneira mais rápida de fazer isso é desconectando o adaptador de energia da tomada.
 - Para evitar a contaminação do meio ambiente, separe o dispositivo do lixo doméstico e descarte-o de maneira segura, por exemplo, em áreas designadas. Familiarize-se com os procedimentos para o transporte adequado do equipamento aos pontos de coleta designados em sua área.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  Perigo de choque elétrico. Este equipamento deve ser reparado apenas por pessoal treinado
 
@@ -1088,7 +1088,7 @@ Acest Ghid rapid acoperă modelul: CCR2004-16G-2S+.
 *Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro)*
 *Dispozitivele MikroTik sunt destinate utilizării profesionale. Dacă nu aveți calificări, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/ro.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ro.badge.png)
 
 **Primii pasi:**
 
@@ -1114,7 +1114,7 @@ Acest Ghid rapid acoperă modelul: CCR2004-16G-2S+.
 - În cazul unei defecțiuni a dispozitivului, vă rugăm să îl deconectați de la alimentare. Cel mai rapid mod de a face acest lucru este prin a deconecta adaptorul de alimentare de la priza electrică.
 - Pentru a evita contaminarea mediului, separați dispozitivul de deșeurile menajere și aruncați-le într-un mod sigur, de exemplu, în zonele desemnate. Familiarizați-vă cu procedurile pentru transportul corespunzător al echipamentelor la punctele de colectare desemnate din zona dumneavoastră.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  Pericol de electrocutare. Acest echipament va fi deservit doar de personal instruit
 
@@ -1136,7 +1136,7 @@ Táto Stručná príručka sa týka modelu: CCR2004-16G-2S+.
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk)*
 *Zariadenia MikroTik sú určené pre profesionálne použitie. Ak nemáte kvalifikáciu, obráťte sa na konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/sk.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sk.badge.png)
 
 **Prvé kroky:**
 
@@ -1162,7 +1162,7 @@ Táto Stručná príručka sa týka modelu: CCR2004-16G-2S+.
 - V prípade poruchy zariadenia ho prosím odpojte od napájania. Najrýchlejším spôsobom je odpojenie sieťového adaptéra zo sieťovej zásuvky.
 - Aby ste zabránili kontaminácii životného prostredia, odpojte prístroj od domáceho odpadu a zneškodnite ho bezpečným spôsobom, napríklad na určených miestach. Oboznámte sa s postupmi správnej prepravy zariadenia na určené zberné miesta vo vašej oblasti.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  Nebezpečenstvo úrazu elektrickým prúdom. Servis tohto zariadenia smie vykonávať iba vyškolený personál
 
@@ -1184,7 +1184,7 @@ Ta hitri vodnik zajema model: CCR2004-16G-2S+.
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)*
 *Naprave MikroTik so namenjene profesionalni uporabi. Če nimate kvalifikacij, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/sl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sl.badge.png)
 
 **Prvi koraki:**
 
@@ -1210,7 +1210,7 @@ Ta hitri vodnik zajema model: CCR2004-16G-2S+.
 - V primeru okvare naprave jo izklopite iz napajanja. Najhitreje to storite tako, da napajalnik odklopite iz vtičnice.
 - Da se izognete onesnaženju okolja, napravo ločite od gospodinjskih odpadkov in jo varno odvrzite, na primer na določena mesta. Spoznajte postopke za pravilen prevoz opreme do določenih zbirnih mest na vašem območju.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  Nevarnost električnega udara To opremo lahko servisira samo usposobljeno osebje
 
@@ -1232,7 +1232,7 @@ Detta dokument täcker modellen: CCR2004-16G-2S+.
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)*
 *MikroTik-enheter är för professionellt bruk. Om du inte har behörighet, sök en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/sv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sv.badge.png)
 
 **Första stegen:**
 
@@ -1258,7 +1258,7 @@ Detta dokument täcker modellen: CCR2004-16G-2S+.
 - Vid fel på enheten, koppla bort den från strömmen. Det snabbaste sättet är att koppla ur nätadaptern från eluttaget.
 - För att undvika förorening av miljön, separera enheten från hushållsavfall och kassera den på ett säkert sätt, till exempel i avsedda områden. Bli bekant med procedurer för korrekt transport av utrustningen till utsedda uppsamlingsställen i ditt område.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  Risk för elektrisk chock. Denna utrustning ska endast utföras av utbildad personal
 
@@ -1280,7 +1280,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)*
 *MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/prc.badge.png)
+![QR code for the latest online version of the manual](./img/qr/prc.badge.png)
 
 **第一步：**
 
@@ -1306,7 +1306,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 - 如果设备发生故障，请断开电源。 最快的方法是从电源插座上拔下电源适配器。
 - 为避免污染环境，请将设备与生活垃圾分开，并以安全的方式进行处置，例如在指定区域。熟悉将设备正确运输到您所在地区指定收集点的过程。
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  触电危险。 本设备只能由经过培训的人员进行维修
 
@@ -1328,7 +1328,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)*
 *Устройства MikroTik предназначены для профессионального использования. Если у вас нет квалификации, пожалуйста, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/ru.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ru.badge.png)
 
 **Первые шаги:**
 
@@ -1395,7 +1395,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 - Во избежание загрязнения окружающей среды необходимо отделить устройство от бытовых отходов и утилизировать его безопасным способом, например в специально отведенных местах. Ознакомьтесь с процедурами надлежащей транспортировки оборудования к специальным местам утилизации в вашем регионе.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  Опасность поражения электрическим током. Это оборудование должно обслуживаться только обученным персоналом.
 
@@ -1407,7 +1407,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу.
 
-![](./img/eac-mark.badge.png)
+![EAC conformity mark](./img/eac-mark.badge.png)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
@@ -1427,7 +1427,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 *Посібник з налаштування програмного забезпечення вашою мовою з додатковою інформацією можна знайти за посиланням [https://mt.lv/help](https://mt.lv/help)*
 *Пристрої MikroTik призначені для професійного використання. Якщо у вас немає кваліфікації, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/ua.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ua.badge.png)
 
 **Перші кроки:**
 
@@ -1448,7 +1448,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 - Використовуйте тільки адаптер електроживлення та аксесуари, затверджені виробником, і які можна знайти в оригінальній упаковці цього виробу.
 - Це обладнання повинно бути встановлено навченим і кваліфікованим персоналом згідно з цими інструкціями по установці. Установник несе відповідальність за те, щоб установка обладнання відповідала місцевим і національним електротехнічним нормам і правилам. Не намагайтеся розбирати, ремонтувати або модифікувати пристрій.
 
-![](./img/ua-conformity-mark.badge.jpg)
+![Ukrainian national conformity mark](./img/ua-conformity-mark.badge.jpg)
 
 - Це обладнання призначене для встановлення в приміщенні. Тримайте це обладнання подалі від води, вогню, вологи, або гарячого середовища.
 - Ми не можемо гарантувати відсутність нещасних випадків або пошкоджень через неправильне використання пристрою. Використовуйте цей продукт обережно та на свій страх і ризик!
@@ -1456,7 +1456,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 - Розетка має бути встановлена ​​поблизу обладнання та бути легко доступною.
 - Щоб уникнути забруднення навколишнього середовища, відокремте пристрій від побутових відходів та утилізуйте його безпечним способом, наприклад, у відведених місцях. Ознайомтесь із процедурами належного транспортування обладнання до визначених пунктів збору у вашому районі.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
 
  Небезпека ураження електричним струмом Це обладнання має обслуговуватися тільки навченим персоналом
 
@@ -1464,7 +1464,7 @@ Tillverkare: Mikrotikls SIA, Unijas 2, Riga, Lettland, LV1039.
 
 ## Federal Communication Commission Interference Statement
 
-![](./img/fcc-logo-ez.badge.jpg)
+![FCC logo](./img/fcc-logo-ez.badge.jpg)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
@@ -1494,7 +1494,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](./img/ukca-mark.badge.png)
+![UKCA mark](./img/ukca-mark.badge.png)
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:
 

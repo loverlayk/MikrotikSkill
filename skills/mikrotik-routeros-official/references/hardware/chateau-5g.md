@@ -1,8 +1,8 @@
 # Chateau 5G
 
-> Exposure to Radio Frequency Radiation: This MikroTik equipment complies with the FCC, IC, and European Union radiation exposure limits set forth for an uncontrolled environment. This MikroTik device should be...
+> User manual for the MikroTik Chateau 5G (D53G-5HacD2HnD-TC&RG502Q-EA): first-time setup, powering, ports, mounting, LEDs, configuration, buttons, accessories, antennas, safety warnings and regulatory compliance.
 
-![](./img/api_s53ug_5haxd2haxd-tc_rg650e-eu.jpg)
+![Chateau 5G](./img/api_s53ug_5haxd2haxd-tc_rg650e-eu.jpg)
 
 ## [Chateau 5G](https://mikrotik.com/product/chateau_5g) (D53G-5HacD2HnD-TC&RG502Q-EA)
 
@@ -24,12 +24,12 @@
 
 follow these quick steps to set up your device:
 
-![](../img/worddav7baaa636a1fa9d377c8759957ef10026.webp)
+![Chateau 5G ax rear ports connected to a power adapter and a computer](../img/worddav7baaa636a1fa9d377c8759957ef10026.webp)
 
 - Connect an external antennas to the SMA connector (The antennas are provided in the package, see "(link)");
 - Insert micro SIM card into the slot located under the device;
 
-![](../img/worddav3516d54390ed95be0ac48ad263d97ab1.webp)
+![Chateau 5G ax inserting a micro SIM card into the slot, arrow showing direction](../img/worddav3516d54390ed95be0ac48ad263d97ab1.webp)
 
 - Connect your computer to one of the Ethernet ports;
 - Connect the power adapter to the DC jack;
@@ -50,7 +50,7 @@ follow these quick steps to set up your device:
 
 Use your smartphone to access your router through WiFi.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Insert the SIM card and power on the device.
 - Scan QR code with your smartphone and choose your preferred OS.
@@ -63,7 +63,7 @@ Use your smartphone to access your router through WiFi.
 
 ## Extension slots and ports
 
-![](../img/worddavd0961c18bb0f22cd866ada98df04a668.webp)
+![Chateau 5G ax rear view with numbered ports and parts, 1 to 8](../img/worddavd0961c18bb0f22cd866ada98df04a668.webp)
 
 - (link).
 - (link) DC jack 2.0 mm.
@@ -104,13 +104,13 @@ The Default configuration for the Mode button is dark mode - to turn off all LED
 
 The sync button is located on the top of the unit. WPS Sync button, if configured on the wireless interface, can be used to connect new clients.
 
-![](../img/worddav5849550989789eb95a4b8e4d12bd44b3.badge.webp)
+![WPS button symbol](../img/worddav5849550989789eb95a4b8e4d12bd44b3.badge.webp)
 
 - Press and hold the WPS button for 1 – 5 seconds to enable WPS for wireless interfaces.
 
 ## Front LED status
 
-![](../img/image2022-6-13_14-45.webp)
+![Front LED symbols: wireless, Ethernet, system and signal strength indicators numbered 1 to 4](../img/image2022-6-13_14-45.webp)
 
 - Wireless network activity.
 - Ethernet port activity.
@@ -135,7 +135,7 @@ blinking - connection establishment in progress, modem registered in cellular ne
 
 ## SIM slot usage
 
-![](../img/worddav1617cee4086cb64136be15fb67b20679.webp)
+![Three SIM cards: small card in an adapter, micro SIM with a check mark, large card with a cross](../img/worddav1617cee4086cb64136be15fb67b20679.webp)
 
 SIM card slot is designed to use with Micro SIM cards.
 Nano SIM cards have different thicknesses, usage with an adapter is not recommended.
@@ -170,17 +170,17 @@ External antenna sockets are located on the back of the device.
 
 - Screw both antennas to the SMA sockets (Follow the instructions in the illustrations).
 
-![](./img/image2021-4-30_13-26-9.webp)
+![Chateau 5G tightening an antenna onto an SMA connector, and the device with two antennas](./img/image2021-4-30_13-26-9.webp)
 
 ## Removing back cover to access PCB
 
 In case there is a need to access PCB, the back cover can be removed.
 
 - Remove center screw;
-![](../img/image2021-4-20_14-1-27.webp)
+![Chateau 5G ax rear with red arrows at the screw and the edges to pry the back cover](../img/image2021-4-20_14-1-27.webp)
 - Use a small screwdriver to pry open backplate in marked spots;
 - Continue to pry it open by going up;
-![](../img/image2021-4-20_14-5-54.webp)
+![Chateau 5G ax side view with red arrows at the back cover edge](../img/image2021-4-20_14-5-54.webp)
 - At the end lift off the whole backplate.
 
 ## Operating system support
@@ -191,7 +191,7 @@ To avoid pollution of the environment, separate the device from household waste 
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -209,7 +209,7 @@ To avoid pollution of the environment, separate the device from household waste 
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 
@@ -282,6 +282,6 @@ Hereby, Mikrotīkls SIA declares that the radio equipment type D53G-5HacD2HnD-TC
 
 This MikroTik device meets Maximum transmit power limits per ETSI regulations. For more detailed information see Declaration of Conformity above / Dieses MikroTik-Gerät erfüllt die maximalen Sendeleistung Grenzwerte gemäß ETSI-Vorschriften. Weitere Informationen finden Sie oben in der Konformitätserklärung / Cet appareil MikroTik respecte les limites de puissance de transmission maximale conformément aux réglementations ETSI. Pour plus d'informations, voir la déclaration de conformité ci-dessus / Questo dispositivo MikroTik è conforme ai limiti di potenza massima di trasmissione in conformità con le normative ETSI. Per ulteriori informazioni, consultare la dichiarazione di conformità sopra / Este dispositivo MikroTik cumple con los valores límite de potencia máxima de transmisión de acuerdo con la normativa ETSI. Para obtener información más detallada, consulte la Declaración de conformidad anterior / Это устройство MikroTik соответствует предельным значениям максимальной мощности передачи в соответствии с правилами ETSI. Для получения более подробной информации см. Декларацию соответствия выше.
 
-![](../img/image2020-2-6_16-24-10.badge.webp)
+![Read the instructions pictogram](../img/image2020-2-6_16-24-10.badge.webp)
 
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.

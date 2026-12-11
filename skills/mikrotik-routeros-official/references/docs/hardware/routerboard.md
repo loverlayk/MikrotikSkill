@@ -57,6 +57,7 @@ By default, Etherboot accepts addresses from any BOOTP/DHCP server, but it is po
 When both options are enabled, you can reinstall the device remotely without accessing RouterOS or pressing the reset button.
 
 For example:
+
 1. Power cycle the RouterOS device (for example, with a PoE switch or power controller).
 2. The device attempts Etherboot and connects to the Netinstall server.
 3. After installation, disable the Netinstall server.

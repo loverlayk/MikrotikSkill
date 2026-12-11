@@ -90,6 +90,7 @@ Restrict `interface-change` alerts to one interface type:
 - `wifi` - Wireless interfaces.
 - `bridge` - Bridge interfaces.
 </ArgTableRow>
+
 <ArgTableRow arg="upgrade-available" typ="bool" unset="1">
 Alert when a newer RouterOS version is available for the device.
 
@@ -159,6 +160,7 @@ HTTP method used for the webhook:
 - `head`
 - `patch`
 </ArgTableRow>
+
 <ArgTableRow arg="action.http-body" typ="string" unset="1">HTTP request body sent to the webhook. Supports the same placeholders as the log message, substituted per device (for example `[device]` and `[version]`). No `Content-Type` header is added automatically; add one with `action.http-headers` when the receiver expects it, for example `Content-Type: application/json` for a JSON body.</ArgTableRow>
 <ArgTableRow arg="action.http-headers" typ="multi { header: string
  }" unset="1">Additional HTTP headers sent with the webhook, each as `Header: value`. The request also carries the controller's `RouterOS <version>` user-agent.</ArgTableRow>
@@ -171,6 +173,7 @@ Severity of the alert:
 - `medium` (default)
 - `low`
 </ArgTableRow>
+
 <ArgTableRow arg="category" typ="multi { array-id, category: enum
  }" unset="1">Categories assigned to the alert. The category is a grouping label: the server assigns one according to the rule's conditions (for example `performance`, `availability`, `version`, `network`, or `logging`), and it can be changed to any value.</ArgTableRow>
 </ArgTable>

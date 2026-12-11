@@ -1,8 +1,8 @@
 # CRS328-4C-20S-4S+RM
 
-> Smart Switch, 20 x SFP cages, 4 x SFP+ cages, 4 x Combo ports (Gigabit Ethernet or SFP), 800MHz CPU, 512MB RAM, 1U rackmount case, Dual Power Supplies, RouterOS L5 or SwitchOS (Dual Boot). See the CRS328-4C-20S-4S+RM...
+> User manual for the MikroTik CRS328-4C-20S-4S+RM: first-time setup, powering, ports, mounting, configuration, buttons and safety warnings. Smart Switch, 20 x SFP cages, 4 x SFP+ cages, 4 x Combo ports (Gigabit...
 
-![](./img/api_crs328-4c-20s-4s_rm.jpg)
+![CRS328-4C-20S-4S+RM](./img/api_crs328-4c-20s-4s_rm.jpg)
 
 Smart Switch, 20 x SFP cages, 4 x SFP+ cages, 4 x Combo ports (Gigabit Ethernet or SFP), 800MHz CPU, 512MB RAM, 1U rackmount case, Dual Power Supplies, RouterOS L5 or SwitchOS (Dual Boot). See the [CRS328-4C-20S-4S+RM product page](https://mikrotik.com/product/crs328_4c_20s_4s_rm) for full specifications and brochures.
 
@@ -80,7 +80,7 @@ The device is designed to use indoors and it can be mounted in a rackmount enclo
 
 - Attach rack ears to both sides of the device and tighten four screws to secure them in place, as shown in the picture.
 - Place the device in a rackmount enclosure and align with the holes so that the device fits conveniently.
-![](../img/worddavea344d21c67b194482b683cafba1a738.webp)
+![Rackmount ear attached to the front of the device with two screws](../img/worddavea344d21c67b194482b683cafba1a738.webp)
 - Tighten screws to secure it in place.
 The IP rating scale for this device is IPX0. The device has no protection from water contamination, please ensure the placement of the device in a dry and ventilated environment.
 *The mounting and configuration of this device should be done by a qualified person.* *We recommend using Cat6 cables for our devices.*
@@ -97,7 +97,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 The action of the mode button can be configured from RouterOS software to execute any user-supplied RouterOS script. For configuration, use the menu /system routerboard mode-button
 
-![](./img/image2020-2-24_14-22-49.webp)
+![CRS328-4C-20S-4S+RM included parts: two IEC cords and rackmount ears](./img/image2020-2-24_14-22-49.webp)
 
 ## Operating system support
 

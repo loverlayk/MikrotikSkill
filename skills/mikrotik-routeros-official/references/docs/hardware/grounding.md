@@ -18,7 +18,7 @@ Use 2.5-4 mm² Cu (AWG 11–13) wire with corrosion-resistant connectors for gro
 ### Device with Shielded Ports
 
 ![shielded.png](./img/grounding-01.webp)
-![](./img/grounding-diagram.png)
+![hEX router front panel with five Ethernet ports](./img/grounding-diagram.png)
 
 ### Device with Unshielded Ports
 
@@ -30,7 +30,7 @@ Use 2.5-4 mm² Cu (AWG 11–13) wire with corrosion-resistant connectors for gro
 
 ## RouterBOARD grounding wire attachment points
 
-![](./img/grounding-04.webp)
+![LtAP with the grounding screw marked by a red circle on the mounting flange](./img/grounding-04.webp)
 
 ![screw1.png](./img/grounding-05.webp)
 

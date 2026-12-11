@@ -1,8 +1,8 @@
 # RB4011iGS+RM
 
-> The device is already configured with basic settings, you can simply plug in your ISP cable and start using the Internet. Set up a password to secure your device. See the RB4011iGS+RM product page for full...
+> User manual for the MikroTik RB4011iGS+RM: first-time setup, powering, ports, mounting, configuration, reset button, accessories, specifications, safety warnings and regulatory compliance.
 
-![](./img/api_rb4011igs_rm.jpg)
+![RB4011iGS+RM](./img/api_rb4011igs_rm.jpg)
 
 ## [RB4011iGS+RM](https://mikrotik.com/product/rb4011igs_rm)
 
@@ -55,7 +55,7 @@ RouterOS includes many configuration options in addition to what is described in
 
 The device is designed to use indoors and it can be mounted in a rackmount enclosure using provided rack mounts, or it can be placed on the desktop. Please attach rubber pegs on the bottom of the router if the desired placement is on the flat surface or use a Phillips screwdriver to attach rackmount ears on both sides of the device if designated use is for rackmount enclosure:
 
-![](./img/worddava115109df64547b8ffb334d397366fdd.webp)
+![Pair of rack ears for the RB4011](./img/worddava115109df64547b8ffb334d397366fdd.webp)
 
 - Attach rack ears to both sides of the device and tighten four screws to secure them in place;
 - Place the device in a rackmount enclosure and align with the holes so that the device fits conveniently;
@@ -109,7 +109,7 @@ To avoid pollution of the environment, please separate the device from household
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications. Operation of this equipment in a residential area is likely to cause harmful interference in which case the user will be required to correct the interference at his own expense
 
@@ -133,7 +133,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -145,7 +145,7 @@ CAN ICES-003 (A) / NMB-003 (A)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

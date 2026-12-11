@@ -32,6 +32,7 @@ Action to take if a packet is matched by the rule:
 - `sniff-tzsp` - sniff the packet and send it to the specified TZSP target.
 - `snpt` - perform source IPv6 network prefix translation.
 </ArgTableRow>
+
 <ArgTableRow arg="src-prefix" typ="ip6Prefix">Source IPv6 prefix for SNPT/DNPT actions.</ArgTableRow>
 <ArgTableRow arg="dst-prefix" typ="ip6Prefix">Destination IPv6 prefix for SNPT/DNPT actions.</ArgTableRow>
 <ArgTableRow arg="jump-target" typ="enum ()">Name of the target chain to jump to. Applicable only if `action=jump`.</ArgTableRow>
@@ -85,9 +86,11 @@ Action to take if a packet is matched by the rule:
 , address-list-timeout: time [ .. 21474836]
  }">
 How long the address stays in `address-list` after the `add-src-to-address-list` or `add-dst-to-address-list` action adds it. With a time, the rule adds a dynamic entry (`D`) that the router removes when the time ends; each new match of the rule resets the time to its full value. The maximum is `35w3d13h13m56s`. An address that is already a static entry in the list stays static.
+
 - `none-dynamic` (`0s`) - Add a dynamic entry without a timeout. It is not saved in the configuration and a reboot clears it.
 - `none-static` - Add a static entry. It is saved in the configuration and in exports, and stays after a reboot until you remove it.
 </ArgTableRow>
+
 <ArgTableRow arg="src-address-type" typ="super { !
 , type: ubit (unicast, local, anycast, multicast, unreachable)
  }">Matches the source address type: `unicast` - an IP address used for point-to-point transmission.  `local` - the address is assigned to one of the router's interfaces.  `anycast` - a packet sent to the nearest node in a group.  `multicast` - a packet is forwarded to a defined group of devices.  `unreachable` - the address is unreachable.</ArgTableRow>
@@ -192,11 +195,13 @@ How long the address stays in `address-list` after the `add-src-to-address-list`
 , [mode] [ :enum (packet | bit) { packet:0, bit:1 }]
  }">
 Matches packets up to a limited rate (packet rate or bit rate). A rule with this matcher will match until this limit is reached. Parameters are written in the following format: `rate[/time],burst:mode`.
+
 - `rate` - packet or bit count per time interval to match.
 - `time` - specifies the time interval in which the packet or bit rate cannot be exceeded (optional, 1s will be used if not specified).
 - `burst` - initial number of packets or bits to match: this number gets recharged every 10ms so burst should be at least 1/100 of a rate per second.
 - `mode` - packet or bit mode.
 </ArgTableRow>
+
 <ArgTableRow arg="dst-limit" typ="super { count: num
 , [time] [ /time]
 , [burst] ,num
@@ -204,12 +209,14 @@ Matches packets up to a limited rate (packet rate or bit rate). A rule with this
 , [expire] [ /time]
  }">
 Matches packets until a given rate is exceeded. Rate is defined as packets per time interval. As opposed to the `limit` matcher, every flow has its own limit. Flow is defined by a mode parameter. Parameters are written in the following format: `rate[/time],burst,mode[/expire]`.
+
 - `rate` - packet count per time interval per-flow to match.
 - `time` - specifies the time interval in which the packet count rate per flow cannot be exceeded (optional, 1s will be used if not specified).
 - `burst` - initial number of packets per flow to match: this number gets recharged by one every time/rate, up to this number.
 - `mode` - specifies what unique fields define flow (src-address, dst-address, src-and-dst-address, dst-address-and-port, addresses-and-dst-port).
 - `expire` - specifies interval after which flow with no packets will be allowed to be deleted (optional).
 </ArgTableRow>
+
 <ArgTableRow arg="time" typ="super { !
 , start: time [0 .. 86400]
 , [end] -time [0 .. 86400]
@@ -240,9 +247,11 @@ Matches packets until a given rate is exceeded. Rate is defined as packets per t
 , [policy] ,enum (none | ipsec) { none:0, ipsec:1 }
  }">
 Matches the policy used by IPsec. Value is written in the following format: `direction, policy`.
+
 - `in` - valid in the PREROUTING, INPUT, and FORWARD chains.
 - `out` - valid in the POSTROUTING, OUTPUT, and FORWARD chains.
 - `ipsec` - matches if the packet is subject to IPsec processing.
 - `none` - matches packets that are not subject to IPsec processing.
 </ArgTableRow>
+
 </ArgTable>

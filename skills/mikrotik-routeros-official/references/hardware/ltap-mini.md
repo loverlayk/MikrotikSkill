@@ -1,8 +1,8 @@
 # LtAP mini
 
-> The LtAP mini is a wireless access point with two SIM card slots for 3G/LTE data. The LtAP mini is designed for use with your own modem.
+> User manual for the MikroTik LtAP mini (RB912R-2nD-LTm): powering, ports, mounting, configuration, buttons, accessories, specifications, safety warnings and regulatory compliance. The LtAP mini is a wireless access...
 
-![](./img/api_rb912r-2nd-ltm.jpg)
+![LtAP mini](./img/api_rb912r-2nd-ltm.jpg)
 
 ## [LtAP mini](https://mikrotik.com/product/ltap_mini) (RB912R-2nD-LTm)
 
@@ -42,7 +42,7 @@ The LtAP mini is a wireless access point with two SIM card slots for 3G/LTE data
 
 ## Mounting
 
-![](../img/worddav5c53a7899240e6278a87c29ce0e8cbe7.webp)
+![LtAP mini with numbered arrows at the mounting points 1 to 4](../img/worddav5c53a7899240e6278a87c29ce0e8cbe7.webp)
 
 - It is possible to attach the device to a wall, using the provided screw holes on the sides of the unit. The device should be mounted in a way that the cable openings are pointing downward as shown in the picture.
 - The ports are protected with a small door, that is held in place with one screw. Use the Philips PH2 screwdriver to access the ports.
@@ -52,7 +52,7 @@ Alternatively, you can obtain a "DINrail Pro" - mounting bracket, designed to fi
 
 When mounting outdoors, ensure that any cable openings are directed downwards. Use a PoE injector and proper grounding. Recommended using Cat6 cable.
 
-![](./img/image2021-6-16_7-5-43.webp)
+![LtAP mini dimensional drawing with front, side and bottom views](./img/image2021-6-16_7-5-43.webp)
 
 *Warning! This equipment should be installed and operated with a minimum distance of 20 cm between the device and your body. The operation of this equipment in the residential environment could cause radio interference.*
 *The mounting and configuration of this device should be done by a qualified person.*
@@ -61,7 +61,7 @@ When mounting outdoors, ensure that any cable openings are directed downwards. U
 
 All voltages are in compliance with ES1 and max. PS2/LPS according to EN IEC 62368-1.
 
-| **Input Voltage** | DC plug: 8-30 VDC ![](./img/power_supply_polarity_011.badge.webp) USB: 5 VDC PoE: 8-57 VDC |
+| **Input Voltage** | DC plug: 8-30 VDC ![DC power jack polarity symbol: minus on the left, plus on the right, center pin](./img/power_supply_polarity_011.badge.webp) USB: 5 VDC PoE: 8-57 VDC |
 | --- | --- |
 | **Input Power** | 9W |
 
@@ -76,7 +76,7 @@ The power consumption under maximum load with attachments can reach 9 W.
 - Connect an Ethernet cable from your local network (LAN) to the PoE adapter.
 - Connect the power cord to the adapter, and then plug the power cord into a power outlet.
 
-![](../img/worddav88257375dc6fa627727b744f75769a22.webp)
+![LtAP mini kit connector side with DC jack, USB, Ethernet, Mode and Reset buttons and serial port](../img/worddav88257375dc6fa627727b744f75769a22.webp)
 
 ## Extension slots and ports
 
@@ -107,11 +107,11 @@ In this case, an internal antenna is not connected (located inside the enclosure
 - To use external antennas, attach antenna connectors and use a 6.5 mm drill bit to drill holes on the side of the unit. (see "") description 4.
 - see the picture below on how to place rubber seals for the best water protection.
 
-![](../img/worddave58e08a9b209790f373a5352b3d5e635.webp)
+![Antenna connector with rubber seal and washer fitted through the case wall](../img/worddave58e08a9b209790f373a5352b3d5e635.webp)
 
 - Attach antenna connectors to the installed card and GPS connector on the PCB, as additional rubber silicone can be used to secure connectors in place on card and PCB board.
 
-![](../img/worddav5f329faf991824f7b26b06ba7747d822.webp)
+![miniPCIe card antenna connectors with cables secured in place](../img/worddav5f329faf991824f7b26b06ba7747d822.webp)
 
 - Attach a thinner thermal pad to the top of the card.
 - Reassembly in backorder.
@@ -167,7 +167,7 @@ The device supports RouterOS v7 and above. The specific factory-installed versio
 
 Use the MikroTik smartphone app to configure your router in the field, or to apply the most basic initial settings for your MikroTik home access point.
 
-![](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
+![QR code for the MikroTik mobile app](../img/worddav90b536202301fa410028bd0e2ac949b9.badge.webp)
 
 - Scan QR code and choose your preferred OS.
 - Install and open application.
@@ -186,7 +186,7 @@ To avoid pollution of the environment, separate the device from household waste 
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
 
@@ -221,7 +221,7 @@ Cet équipement est conforme aux limites d'exposition au rayonnement IC définie
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -239,7 +239,7 @@ Cet équipement est conforme aux limites d'exposition au rayonnement IC définie
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

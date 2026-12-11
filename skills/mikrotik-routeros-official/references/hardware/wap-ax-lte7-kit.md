@@ -1,8 +1,8 @@
 # wAP ax LTE7 kit
 
-> The new wAP LTE7 kit is an evolution of the popular wAP ac LTE6. Now – with Wi-Fi 6, CAT7 LTE, a stronger ARM platform, and improved antenna gain. The unit comes in our improved next-gen IP66 weatherproof enclosure.
+> User manual for the MikroTik wAP ax LTE7 kit (wAPGR-5HaxD2HaxD&R11e-LTE7): first-time setup, ports, mounting, configuration, buttons and safety warnings. The new wAP LTE7 kit is an evolution of the popular wAP ac LTE6.
 
-![](./img/wap_ax_lte7_kit_01.webp) ![](./img/wap_ax_lte7_kit_02.webp)
+![wAP ax LTE7 kit front view](./img/wap_ax_lte7_kit_01.webp) ![wAP ax LTE7 kit rear with the mounting plate and cooling fins](./img/wap_ax_lte7_kit_02.webp)
 
 ## [wAP ax LTE7 kit](https://mikrotik.com/product/wap_ax_lte7) (wAPGR-5HaxD2HaxD&R11e-LTE7)
 
@@ -49,9 +49,9 @@ When using and installing this device pay attention to Maximum Permissible Expos
 
 ### Pole mounting
 
-![](./img/image-2026-3-31_16-41-27.webp)
+![Drawing of the wAP ax LTE7 kit rear with an UP arrow, with a strap routed through the bracket](./img/image-2026-3-31_16-41-27.webp)
 
-![](./img/image-2026-3-31_16-42-11.webp)
+![Drawing of the wAP ax LTE7 kit mounted on a pole with a metal clamp](./img/image-2026-3-31_16-42-11.webp)
 
 ** It's recommended to use electrical tape to increase friction between materials.*
 
@@ -67,7 +67,7 @@ When using and installing this device pay attention to Maximum Permissible Expos
 
 - Place the mounting template on the wall or ceiling and mark the drilling positions.
 
-![](./img/image-2026-6-8_15-38-27.webp)
+![Drawing of the wAP ax LTE7 kit wall mounting with 162.5 mm between the drill holes](./img/image-2026-6-8_15-38-27.webp)
 
 - Distance between mounting holes: **162.5 mm**
 - Drill the mounting holes:**Ø 6 mm** holes for the supplied wall plugs, or
@@ -77,27 +77,27 @@ When using and installing this device pay attention to Maximum Permissible Expos
 - Remove the rubber seal from the device.
 - Loosen the enclosure screw using a PH2 screwdriver.
 
-![](./img/image-2026-6-8_15-38-51.webp)
+![Drawing of the wAP ax LTE7 kit enclosure with the cover closed and then open](./img/image-2026-6-8_15-38-51.webp)
 
 - Open the enclosure and route the Ethernet cable through the cable entry.
 
-![](./img/image-2026-6-8_15-39-11.webp)
+![Drawing of the wAP ax LTE7 kit with the enclosure cover swung open](./img/image-2026-6-8_15-39-11.webp)
 
 - If installing an ETH jack, drill a hole using a **13 mm** bit.
 - If only routing a cable, drill a hole using an **8 mm** bit.*(Note: This modification reduces the device's IP rating classification.)*
 
-![](./img/image-2026-6-8_16-12-44.webp)
+![Drawing of the wAP ax LTE7 kit enclosure with drill sizes for the ETH jack, cable inlet and wall holes](./img/image-2026-6-8_16-12-44.webp)
 
 - Mount the device onto the bracket:
 
-![](./img/image-2026-6-8_15-39-51.webp)
+![Drawing of the wAP ax LTE7 kit mounted on a wall, with two views of the wall bracket](./img/image-2026-6-8_15-39-51.webp)
 
 Hook the upper mounting points onto the bracket.
 
 - Slide the device downward until it locks into place.
 - Install the rubber seal from K-95 kit for environmental protection.
 
-![](./img/image-2026-6-8_15-40-12.webp)
+![Drawing of the wAP ax LTE7 kit with the cover open and a screw and washer being fitted](./img/image-2026-6-8_15-40-12.webp)
 
 - Connect the Ethernet cable and complete the installation.
 - Tighten the enclosure screw and reinstall the rubber seal.
@@ -121,17 +121,17 @@ This format is more concise and easier to follow than describing each picture in
 - Using a sharp knife or scalpel, carefully cut the rubber seal along the indicated cutting grooves.
 - Make only the cuts necessary for the cables being installed to maintain the highest possible ingress protection.
 
-![](./img/image-2026-6-8_15-50-41.webp)
+![Drawing of the wAP ax LTE7 kit cable entry with the cutting grooves labeled](./img/image-2026-6-8_15-50-41.webp)
 
 #### Installing Ethernet Cables
 
 - Route the Ethernet cable through the prepared opening in the rubber seal.
 
-![](./img/image-2026-6-8_15-58-16.webp)
+![Drawing of the open wAP ax LTE7 kit enclosure with a thin tool passing through the rubber seal opening](./img/image-2026-6-8_15-58-16.webp)
 
 - Crimp the Ethernet cable with the appropriate connector after routing it through the seal.
 
-![](./img/image-2026-6-8_15-58-27.webp)
+![Drawing of an Ethernet cable connected to a port inside the wAP ax LTE7 kit](./img/image-2026-6-8_15-58-27.webp)
 
 - Connect the Ethernet cable to the desired Ethernet port inside the device.
 
@@ -141,11 +141,11 @@ This format is more concise and easier to follow than describing each picture in
 
 - If a bare cable is routed directly from the wall, drill a **Ø 8 mm** hole through the enclosure at the indicated location.
 
-![](./img/image-2026-6-8_15-59-40.webp)
+![Drawing of the open wAP ax LTE7 kit enclosure with a bare cable routed through the hole](./img/image-2026-6-8_15-59-40.webp)
 
 - Route the cable through the hole and terminate it inside the device.
 
-![](./img/image-2026-6-8_15-59-58.webp)
+![Drawing of an Ethernet cable routed through the rubber seal of the open wAP ax LTE7 kit, connector at the port](./img/image-2026-6-8_15-59-58.webp)
 
 #### Pre-Terminated Ethernet Cable Installation
 
@@ -157,26 +157,26 @@ Drilling additional holes reduces the ingress protection (IP) rating. Seal all o
 
 - Insert the microSIM card into the SIM card holder.
 
-![](./img/image-2026-6-8_16-1-16.webp)
+![Drawing of a microSIM card being inserted into the SIM holder](./img/image-2026-6-8_16-1-16.webp)
 
 - Use the SIM holder lever to push the card into position until it clicks.
 
-![](./img/image-2026-6-8_16-1-37.webp)
+![Drawing of the microSIM card pushed into the holder with the lever](./img/image-2026-6-8_16-1-37.webp)
 
 - Verify that the lever is fully locked.
 
-![](./img/image-2026-6-8_16-1-46.webp)
+![Drawing of the SIM holder lever locked over the microSIM card](./img/image-2026-6-8_16-1-46.webp)
 
 #### Securing the Installation
 
 - Arrange and secure all cables inside the device using zip ties.
 
-![](./img/image-2026-6-8_16-2-20.webp)
+![Drawing of cables fixed inside the wAP ax LTE7 kit with zip ties](./img/image-2026-6-8_16-2-20.webp)
 
 - Close the enclosure cover.
 - Tighten the enclosure screw using a PH2 screwdriver to **0.8 Nm**.
 
-![](./img/image-2026-6-8_16-2-43.webp)
+![Drawing of the closed wAP ax LTE7 kit enclosure with four cables leaving the lower edge](./img/image-2026-6-8_16-2-43.webp)
 
 - Reinstall the rubber plug over the screw.
 
@@ -221,7 +221,7 @@ Drilling additional holes reduces the ingress protection (IP) rating. Seal all o
 | **DC Power Input** | DC jack, 12–57 V input range |
 | **Ingress Protection** | IP66 |
 
-![](./img/wap_ax_lte7_kit_03.webp)
+![wAP ax LTE7 kit with the cover open, showing the Ethernet ports and the SIM and mounting area](./img/wap_ax_lte7_kit_03.webp)
 
 ## Configuration
 
@@ -248,7 +248,7 @@ Regardless of the above option used, the system will load the backup RouterBOOT 
 
 ## Included parts
 
-![](./img/image-2026-6-8_16-44-16.webp)
+![wAP ax LTE7 kit included parts: power adapter, Gigabit PoE injector, hose clamp, K-95 kit and plastic tie straps](./img/image-2026-6-8_16-44-16.webp)
 
 ## Operating System Support
 

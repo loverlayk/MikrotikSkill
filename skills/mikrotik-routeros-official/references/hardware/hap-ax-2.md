@@ -1,8 +1,8 @@
 # hAP ax²
 
-> The Wi-Fi 6 (802.11ax) successor to the hAP ac². It has PoE-in and PoE-out, dual-band 2x2 MIMO radios, 1 GB of RAM, a quad-core ARM CPU and five Gigabit Ethernet ports in a compact case. See the hAP ax² product page...
+> User manual for the MikroTik hAP ax² (C52iG-5HaxD2HaxD-TC): first-time setup, powering, ports, configuration, buttons, specifications, safety warnings and regulatory compliance. The Wi-Fi 6 (802.11ax) successor to...
 
-![](./img/api_c52ig-5haxd2haxd-tc.jpg)
+![hAP ax²](./img/api_c52ig-5haxd2haxd-tc.jpg)
 
 ## [hAP ax²](https://mikrotik.com/product/hap_ax2) (C52iG-5HaxD2HaxD-TC)
 
@@ -136,7 +136,7 @@ The device must have a lock package (firmware version from the manufacturer) app
 | --- | --- |
 | C52iG-5HaxD2HaxD-TC-US | TV7C52-5AXD2AXD |
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
@@ -178,7 +178,7 @@ Les dispositifs fonctionnant dans la bande de 5 150 à 5 250 MHz sont réservés
 
 ## UKCA marking
 
-![](../img/ukca.badge.gif)
+![UKCA mark](../img/ukca.badge.gif)
 
 ## CE Declaration of Conformity
 
@@ -225,7 +225,7 @@ This MikroTik device meets Maximum TX power limits per ETSI regulations. For mor
 The WLAN function for this device is restricted to indoor use only when operating in the 5150 to 5350 MHz frequency range. / Die WLAN-Funktion dieses Geräts ist nur für die Verwendung in Innenräumen im Frequenzbereich 5150 bis 5350 MHz beschränkt. / La fonction WLAN de cet appareil est limitée à une utilisation en intérieur uniquement lorsqu'il fonctionne dans la gamme de fréquences 5150 à 5350 MHz. / La funzione WLAN per questo dispositivo è limitata all'uso interno solo quando si opera nella gamma di frequenza da 5150 a 5350 MHz. / La función WLAN para este dispositivo está restringida al uso en interiores solo cuando se opera en el rango de frecuencia de 5150 a 5350 MHz. / Функция WLAN для этого устройства ограничена использованием внутри помещения только при работе в диапазоне частот от 5150 до 5350 МГц.
 :::
 
-![](../img/picto.webp)
+![Table of country codes with a book icon marked with an exclamation mark](../img/picto.webp)
 
 Restrictions to 5 GHz only
 

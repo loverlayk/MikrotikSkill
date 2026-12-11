@@ -28,14 +28,16 @@ Authentication method:
 </ArgTableRow>
 <ArgTableRow arg="eap-methods" typ="multi { array-id, method: enum (eap-tls | eap-ttls | eap-peap | eap-mschapv2)
  }">
-All EAP methods require a whole certificate chain including intermediate and root CA certificates to be present in System/Certificates menu. Also, the username and password (if required by the authentication server) must be specified. Multiple EAP methods can be specified and are used in the specified order. 
+All EAP methods require a whole certificate chain including intermediate and root CA certificates to be present in System/Certificates menu. Also, the username and password (if required by the authentication server) must be specified. Multiple EAP methods can be specified and are used in the specified order.
 
 Supported EAP methods:
+
 - eap-mschapv2;
 - eap-peap - also known as PEAPv0/EAP-MSCHAPv2;
 - eap-tls - requires additional client certificate specified under certificate parameter;
 - eap-ttls.
 </ArgTableRow>
+
 <ArgTableRow arg="mode-config" typ="enum (none)">Name of the configuration parameters from mode-config menu. When the parameter is set mode-config is enabled.</ArgTableRow>
 <ArgTableRow arg="notrack-chain" typ="string">Adds IP/Firewall/Raw rules matching IPsec policy to a specified chain. Use together with generate-policy.</ArgTableRow>
 <ArgTableRow arg="my-id" typ="alt { string: composite { type: enum (fqdn | user-fqdn | key-id)
@@ -49,6 +51,7 @@ Supported EAP methods:
 , other: enum (auto | dn)
  }">
 On the initiator, this controls what ID_i is sent to the responder. On the responder, this controls what ID_r is sent to the initiator. In IKEv2, the responder also expects this ID in received ID_r from the initiator.
+
 - auto - tries to use correct ID automatically: IP for pre-shared key, SAN (DN if not present) for certificate based connections;
 - address - IP address is used as ID;
 - dn - the binary Distinguished Encoding Rules (DER) encoding of an ASN.1 X.500 Distinguished Name;
@@ -56,6 +59,7 @@ On the initiator, this controls what ID_i is sent to the responder. On the respo
 - key-id - use the specified key ID for the identity;
 - user fqdn - specifies a fully-qualified username string, for example, "user@domain.com".
 </ArgTableRow>
+
 <ArgTableRow arg="remote-id" typ="alt { string: composite { type: enum (fqdn | user-fqdn | key-id)
 , data: string
  }
@@ -67,6 +71,7 @@ On the initiator, this controls what ID_i is sent to the responder. On the respo
 , auto: enum (auto | ignore | dn)
  }">
 This parameter controls what ID value to expect from the remote peer. Note that all types except for ignore will verify remote peer's ID with a received certificate. In case the peer sends the certificate name as its ID, it is checked against the certificate, else the ID is checked against Subject Alt. Name.
+
 - auto - accept all IDs;
 - address - IP address is used as ID;
 - dn - the binary Distinguished Encoding Rules (DER) encoding of an ASN.1 X.500 Distinguished Name;
@@ -79,9 +84,11 @@ This parameter controls what ID value to expect from the remote peer. Note that 
 </ArgTableRow>
 <ArgTableRow arg="match-by" typ="enum (remote-id | certificate)">
 Defines the logic used for peer's identity validation.
+
 - remote-id - verifies the peer's ID according to remote-id setting.
 - certificate verifies the peer's certificate with what is specified under remote-certificate setting.
 </ArgTableRow>
+
 <ArgTableRow arg="key" typ="enum ()">Name of the private key from the keys menu. Applicable if RSA key authentication method (auth-method=rsa-key) is used.</ArgTableRow>
 <ArgTableRow arg="remote-key" typ="enum ()">Name of the public key from the keys menu. Applicable if RSA key authentication method (auth-method=rsa-key) is used.</ArgTableRow>
 <ArgTableRow arg="secret" typ="string">Secret string. If it starts with '0x', it is parsed as a hexadecimal value. Applicable if pre-shared key authentication method (`auth-method=pre-shared-key` or `auth-method=pre-shared-key-xauth`) is used.</ArgTableRow>
@@ -92,9 +99,11 @@ Defines the logic used for peer's identity validation.
 <ArgTableRow arg="password" typ="string">EAP or XAuth password.</ArgTableRow>
 <ArgTableRow arg="generate-policy" typ="enum (no | port-override | port-strict)">
 Allow this peer to establish SA for non-existing policies. Such policies are created dynamically for the lifetime of SA. Automatic policies allow, for example, to create IPsec secured L2TP tunnels, or any other setup where remote peer's IP address is not known at the configuration time.
+
 - no - do not generate policies;
 - port-override - generate policies and force policy to use any port (old behavior);
 - port-strict - use ports from peer's proposal, which should match peer's policy.
 </ArgTableRow>
+
 <ArgTableRow arg="policy-template-group" typ="enum">Policy template group to use for generated policies. If none of the templates match, Phase 2 SA will not be established.</ArgTableRow>
 </ArgTable>

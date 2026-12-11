@@ -17,11 +17,11 @@ To enable access via a PPP interface instead of an LTE Interface, change the ope
 For RouterOS v7 the `ignore-direct-modem` parameter was renamed to `mode` and moved to `/interface/lte/settings` menu.
 :::
 
-### LTE Client
+## LTE Client
 
 **Sub-menu:** `/interface/lte`
 
-#### Properties
+### Properties
 
 | Property | Description |
 | :-- | :-- |
@@ -39,7 +39,7 @@ For RouterOS v7 the `ignore-direct-modem` parameter was renamed to `mode` and mo
 | **pin** (*integer*; Default: **""**) *[sensitive](../getting-started/configuration-management/list-of-menus-with-sensitive-parameters.md)* | SIM Card's PIN code. |
 | **sms-protocol** (*at \| auto \| mbim*) | SMS functionality.  **mbim**: uses MBIM driver.  **at**: uses AT-Commands.  **auto**: selects the appropriate option depending on the modem. |
 
-#### APN profiles
+### APN profiles
 
 All network-related settings are under profiles
 
@@ -63,7 +63,7 @@ All network-related settings are under profiles
 | **use-peer-dns** (*yes \| no*; Default: **yes**) | If set to yes, uses the DNS received from the LTE interface |
 | **user** (*string*) | Username used if any of the authentication protocols are active |
 
-#### LTE settings
+### LTE settings
 
 LTE and router-specific LTE settings. The menu is available starting from RouterOS v7.
 
@@ -80,7 +80,7 @@ LTE and router-specific LTE settings. The menu is available starting from Router
 | **esim-channel** (*auto \| at;* Default: *auto*)  | Control channel to use for esim management |
 | **link-recovery-timer** (*integer* Default: *120* Range: *120..4294967295*)  | Time in seconds after which the lte interface will be reconfigured if it does not get to (R)running state |
 
-#### LTE eSIM
+### LTE eSIM
 
 ```ros
 RouterOS version: 7.18+
@@ -132,7 +132,7 @@ If a 3rd party modem with embedded eSIM chip is used, please consult the modem m
 | **set-nickname** | Set a nickname for an eSIM profile. `/interface/lte/esim/set-nickname number=0 nickname=nickname1` |
 | **refresh-profile-list** | Re-query the eSIM profile list. The command takes one parameter: interface - Select an interface for which the eSIM profiles will be re-queried. |
 
-##### Devices with built in eSIM chip (MikroTik Connectivity)
+#### Devices with built in eSIM chip (MikroTik Connectivity)
 
 :::info
 These devices have pre-loaded MikroTik Connectivity eSIM profiles.
@@ -149,7 +149,7 @@ https://mikrotik.com/connectivity
 | EC25-EU&SXTsq | EC25-EU |
 | EG25-G&SXTsq | EG25-G|
 
-##### Modem eSIM management support table
+#### Modem eSIM management support table
 
 :::note
 \* These modems do not have eSIM built in. They require an external eSIM chip. For example, a physical eSIM card (eSIM in a standard SIM form factor).
@@ -171,7 +171,7 @@ https://mikrotik.com/connectivity
 | R11e-4G | no |  |
 | R11e-LTE | no |  |
 
-#### Scanner
+### Scanner
 
 It is possible to scan LTE interfaces with `/interface/lte/scan` command. Example:
 
@@ -190,11 +190,11 @@ Available properties:
 | **freeze-frame-interval** (*integer*) | Time between data printout |
 | **number** (*integer*) | Interface number or name |
 
-#### Monitoring LTE details
+### Monitoring LTE details
 
 You can monitor the LTE interface parameters with the CLI command: `/interface/lte/monitor`. It returns both cell‑level data (e.g., operator, cell ID, signal info) and modem metadata (firmware, model, SIM identifiers).
 
-```
+```ros
 [admin@MikroTik] > /interface/lte/monitor lte1
             status: connected
              model: EG18-EA
@@ -220,13 +220,13 @@ You can monitor the LTE interface parameters with the CLI command: `/interface/l
               sinr: 6dB
 ```
 
-#### LTE interface capabilities
+### LTE interface capabilities
 
 You can check the lte interface capabilities with the `/interface/lte/show-capabilities` CLI command.
 
-##### Example output
+#### Example output
 
-```
+```ros
 [admin@MikroTik] > interface/lte/show-capabilities lte1
   modem-bus-location: 2-1
            cell-scan: yes
@@ -263,7 +263,7 @@ You can check the lte interface capabilities with the `/interface/lte/show-capab
 | **at-chat** | `interface/lte/at-chat` support |
 | **framed-route-apn** | Which APN supports framed routing (Routing behind) in multi apn setup|
 
-#### Modem firmware-upgrade command
+### Modem firmware-upgrade command
 
 The command allows to check and upgrade modem firmware if an update is available for supported MikroTik modems.
 
@@ -279,7 +279,7 @@ For firmware update availability check and installation, an active internet conn
 Before attempting an LTE modem firmware upgrade - upgrade RouterOS version to the latest release [How To Upgrade RouterOS](../getting-started/installation-and-upgrade/upgrade.md)
 :::
 
-##### Modems with firmware update support and connectivity required
+#### Modems with firmware update support and connectivity required
 
 Use command ***`/interface/lte/monitor [find]` once*** to get the returned property "model" for installed modem model identification.
 
@@ -297,7 +297,7 @@ Use command ***`/interface/lte/monitor [find]` once*** to get the returned prope
 | **RG502Q-EA** | Using any RouterOS interface |
 | **RG520F-EU** | Using any RouterOS interface |
 
-##### Modem firmware-upgrade command examples
+#### Modem firmware-upgrade command examples
 
 Check for new firmware update availability
 
@@ -336,7 +336,7 @@ The interface must be in R (running) or X (disabled) state before executing 
 [admin@D53G] > /interface/lte/firmware-upgrade lte1 firmware-file=http://firmwareserver.com/R11e-LTE6_V039_image upgrade=yes
 ```
 
-##### Modem FOTA/DFOTA Downloads
+#### Modem FOTA/DFOTA Downloads
 
 Here are all the latest FW versions for our modems:
 https://box.mikrotik.com/d/bfa49081454e4da1972d/
@@ -353,7 +353,7 @@ Do not interrupt the upgrade process. Power loss, device reboot, modem reset, or
 It is the user's responsibility to verify that the firmware file is intended for the exact modem model and hardware revision being upgraded and to ensure a stable power supply throughout the upgrade process. MikroTik does not take responsibility for any damage, loss of functionality, or other issues resulting from flashing an incorrect firmware file or from interruption of the firmware upgrade process.
 :::
 
-###### FOTA modems
+##### FOTA modems
 
 FOTA (Firmware Over‑The‑Air). These modems have no source-version subfolder. You can install the latest modem FW from any current FW version.
 
@@ -367,7 +367,7 @@ FOTA (Firmware Over‑The‑Air). These modems have no source-version subfolde
 | EG25-G | Modem firmware installed as an NPK package |
 | SXT-LTE | Only single product - RBSXTLTE3-7. Modem firmware installed as an NPK package |
 
-###### DFOTA modems
+##### DFOTA modems
 
 DFOTA (Delta Firmware Over‑The‑Air). These modems have per-version subfolders `modem/<model>/<currentVersion>/<targetVersion>_image` the targetVersion is the latest available upgrade from your current FW version. If your current FW version is old, it might need multiple step upgrade.
 
@@ -387,7 +387,7 @@ DFOTA (Delta Firmware Over‑The‑Air). These modems have per-version subfo
 | BG77 | PPP serial modem. `/interface/ppp-client/firmware-upgrade ppp-out1 upgrade=yes firmware-file=` |
 | BG770A | PPP serial modem. `/interface/ppp-client/firmware-upgrade ppp-out1 upgrade=yes firmware-file=` |
 
-#### User at-chat command
+### User at-chat command
 
 It is possible to send a user-defined "at-chat" command to the LTE interface with the `/interface/lte/at-chat` command.
 
@@ -439,7 +439,7 @@ output=+CEREG: 0,1
 OK
 ```
 
-### Quick setup example
+## Quick setup example
 
 Start with network settings - Add new connection parameters under the LTE apn profile (provided by the network provider):
 
@@ -469,7 +469,7 @@ If required, add NAT Masquerade for LTE Interface to get internet to the local n
 
 After the interface is added, you can use the "info" command to see what parameters the client acquired (parameters returned depend on the LTE hardware device):
 
-```
+```ros
 [admin@MikroTik] > /interface/lte/monitor lte1
             status: connected
              model: EG18-EA
@@ -495,11 +495,11 @@ After the interface is added, you can use the "info" command to see what paramet
               sinr: 6dB
 ```
 
-### Multi APN
+## Multi APN
 
 Some LTE modems support multiple simultaneous APN connections. Each connection receives its own IP configuration, and in RouterOS every extra connection is exposed as a separate **APN slave LTE interface** bound to the physical modem interface (`master`).
 
-#### Capability check
+### Capability check
 
 Before configuring multiple APNs, verify that the modem supports them:
 
@@ -515,7 +515,7 @@ Before configuring multiple APNs, verify that the modem supports them:
 | **max-apn-count** | Maximum number of APN connections that can be active simultaneously. Multi APN is only available when this value is greater than `1` |
 | **framed-route-apn** | Which APN supports framed routing (routing behind) in a multi APN setup |
 
-#### Configuration
+### Configuration
 
 For every additional APN, create a new LTE slave interface and attach it to the physical LTE interface(master):
 
@@ -531,7 +531,7 @@ For every additional APN, create a new LTE slave interface and attach it to the 
 
 The slave interface behaves like a regular LTE interface: it receives its own IP configuration and can be used in routes, firewall and NAT rules independently of the master interface.
 
-#### Example: three simultaneous APNs
+### Example: three simultaneous APNs
 
 Given that the router currently has default configuration, with only the default APN profile present and one lte interface:
 
@@ -577,7 +577,7 @@ Columns: NAME, MASTER, MTU, NETWORK-MODE, APN-PROFILE
 2 R lte1.2.internet3  lte1    1500                internet3
 ```
 
-#### Removing slave APN interfaces
+### Removing slave APN interfaces
 
 The same as you can add new slave APN interface you can remove them with the `remove` command. In case of using 3 or more APN interfaces you can only remove starting from the last added interface, so in this case it is `lte1.2.internet3` or `numbers=2`. Trying to remove the not last interface will give an error. In 2 APN setup there is only one slave interface so there is no issues with this, but do keep this in mind for 3 and more APN setups.
 
@@ -597,7 +597,7 @@ Columns: NAME, MASTER, MTU, NETWORK-MODE, APN-PROFILE
 1 R lte1.1.internet2  lte1    1500                internet2
 ```
 
-#### Changes from the previous method
+### Changes from the previous method
 
 Before 7.26beta1 version multiple APNs were configured by attaching several APN profiles to a single LTE interface with `apn-profiles` parameter which created dynamic slave interfaces:
 
@@ -613,7 +613,7 @@ Before 7.26beta1 version multiple APNs were configured by attaching several APN 
 **Configuration conversion:** On upgrade from old multi-APN configuration will automatically be converted to the new add/remove method and on downgrade will be converted back to the dynamic.
 :::
 
-### Passthrough Example
+## Passthrough Example
 
 Some LTE interfaces support the LTE Passthrough feature where the IP configuration is applied directly to the client device. In this case, modem firmware is responsible for the IP configuration, and the router is used only to configure modem settings - APN, Network Technologies, and IP-Type. In this configuration, the router will not get IP configuration from the modem. The LTE Passthrough modem can pass both IPv4 and IPv6 addresses if that is supported by the modem. Some modems support multiple APNs where you can pass the traffic from each APN to a specific router interface.
 
@@ -631,7 +631,7 @@ To check if your modem supports passthrough:
 
 :::
 
-#### Examples
+### Examples
 
 To configure Passthrough on ether1:
 
@@ -681,9 +681,9 @@ Flags: D - dynamic; X - disabled, I - invalid
  0    name="dhcp1" interface=ether2 lease-time=30m address-pool=static-only use-radius=no lease-script="" address-lists=""
 ```
 
-### Dual SIM
+## Dual SIM
 
-#### Boards with switchable SIM slots
+### Boards with switchable SIM slots
 
 | RouterBoard | Modem slot | SIM slot 1 | SIM slot 2 | Switchable |
 | :-- | :-- | :-- | :-- | :-- |
@@ -715,19 +715,19 @@ SIM slots switching commands
 
 For more reference please see the board block diagram,  Quick Guide, and User manual.
 
-#### Usage Example
+### Usage Example
 
 Follow this link - [Dual SIM Application](./dual-sim-application.md), to see examples of how to change the SIM slot based on the roaming status and in case the interface status is down, with the help of RouterOS scripts and scheduler.
 
-### Tips and Tricks
+## Tips and Tricks
 
 This paragraph contains information for additional features and usage cases.
 
-#### Find device location using Cell information
+### Find device location using Cell information
 
 On devices using the R11e-LTE International version card (wAP LTE kit), some extra information is provided under info command.
 
-```
+```text
    current-operator: 24701
                 lac: 40
      current-cellid: 2514442
@@ -741,11 +741,11 @@ On devices using the R11e-LTE International version card (wAP LTE kit), some ext
 
 Values can be used to find location in databases: [Cell Mapper](http://www.cellmapper.net)
 
-#### Using Cell lock
+### Using Cell lock
 
 It is possible to lock R11e-LTE, R11e-LTE6 and R11e-4G modems and equipped devices to the exact LTE tower. The LTE info command provides currently used cellular tower information:
 
-```
+```text
          phy-cellid: 384
              earfcn: 1300 (band 3, bandwidth 20Mhz)
 ```
@@ -763,7 +763,7 @@ By using those acquired variables it's possible to send the AT command to the mo
 
 **for R11e-LTE and R11e-LTE6**
 
-```
+```text
 AT*Cell=<mode>,<NetworkMode>,<band>,<EARFCN>,<PCI>
 
 where
@@ -807,7 +807,7 @@ Use cell lock to set the primary band to the 1300 earfcn and use the second chan
 
 Now it uses the earfcn: 1300 for the primary channel:
 
-```
+```text
          primary-band: B3@20Mhz earfcn: 1300 phy-cellid: 138
               ca-band: B3@5Mhz earfcn: 1417 phy-cellid: 138
 ```
@@ -820,7 +820,7 @@ You can also set it the other way around:
 
 Now it uses the earfcn: 1417 for the primary channel:
 
-```
+```text
          primary-band: B3@5Mhz earfcn: 1417 phy-cellid: 138
               ca-band: B3@20Mhz earfcn: 1300 phy-cellid: 138
 ```
@@ -833,7 +833,7 @@ For the R11e-LTE6 modem, cell lock information will not be lost after reboot or 
 
 **for R11e-4G**
 
-```
+```text
 AT%CLCMD=<mode>,<mode2>,<EARFCN>,<PCI>,<PLMN>
 AT%CLCMD=1,1,3250,244,\"24705\"
 
@@ -858,7 +858,7 @@ phy-cellid from lte info
 Mobile operator code
 ```
 
-All PLMN codes available [here](https://en.wikipedia.org/wiki/Mobile_country_code). This variable can be also left blank
+All PLMN codes are listed in [Mobile country code on Wikipedia](https://en.wikipedia.org/wiki/Mobile_country_code). This variable can be also left blank
 
 To lock the modem to the cell - the modem needs to be in a non-operating state, the easiest way for the **R11e-4G** modem is to add a CellLock line to the "modem-init" string:
 
@@ -868,7 +868,7 @@ To lock the modem to the cell - the modem needs to be in a non-operating state, 
 
 Multiple cells can also be added by providing a list instead of one tower's information in the following format:
 
-```
+```text
 AT%CLCMD=<mode>,<mode2>,<EARFCN_1>,<PCI_1>,<PLMN_1>,<EARFCN_2>,<PCI_2>,<PLMN_2>
 ```
 
@@ -880,7 +880,7 @@ For example to lock to two different PCIs within the same band and operator:
 
 **for Chateau LTE12, Chateau LTE18, Chateau 5G, Chateau 5G R16, LHG LTE18, ATL LTE18, ATL 5G R16, Chateau 5G R17 ax**
 
-```
+```text
 AT+QNWLOCK="common/4g",<num of cells>,[[<freq>,<pci>],...]
 AT+QNWLOCK=\"common/4g\",1,6300,384
 
@@ -929,7 +929,7 @@ To remove the cell lock, use this at-chat command:
 
 **For the 5G-capable devices, it is also possible to lock the 5G SA cell**
 
-```
+```text
 AT+QNWLOCK="common/5g",<pci>,<freq>,<scs>,<band>
 AT+QNWLOCK=\"common/5g\",901,504990,30,41
 
@@ -980,7 +980,7 @@ To remove the cell lock use this at-chat command:
 
 **for FG621-EA**
 
-```
+```text
 AT+GTCELLLOCK=<mode>[,<rat>,<type>,<earfcn>[,<PCI>]]
 
 where
@@ -1002,7 +1002,7 @@ Example:
 /interface/lte/at-chat lte1 input="AT+GTCELLLOCK=1,0,0,6175,176"
 ```
 
-#### Cell Monitor
+### Cell Monitor
 
 Cell monitor allows scanning available nearby mobile network cells:
 
@@ -1024,15 +1024,15 @@ Gathered data can be used for more precise location detection or for Cell lock.
 Not all modems support this feature
 :::
 
-### Troubleshooting
+## Troubleshooting
 
-#### Enable LTE logging
+### Enable LTE logging
 
 ```ros
 [admin@MikroTik] > /system/logging/add topics=lte
 ```
 
-#### Check for errors in log
+### Check for errors in log
 
 ```ros
 [admin@MikroTik] > /log/print
@@ -1045,7 +1045,7 @@ search for the CME error description online,
 
 In this case: CME error 10 - SIM not inserted
 
-#### Locking band on Huawei and other modems
+### Locking band on Huawei and other modems
 
 To lock the band for Huawei modems, the `/interface/lte/set lte1 band=""` option can't be used.
 
@@ -1071,7 +1071,7 @@ Example to lock to LTE band 7:
 
 Change the last part **40** to the desired band specified hexadecimal value where:
 
-```
+```text
 4 LTE BC3
 40 LTE BC7
 80000 LTE BC20
@@ -1092,7 +1092,7 @@ OK
 
 For more information check modem manufacturers' AT command reference manuals.
 
-#### mPCIe modems with RB9xx series devices
+### mPCIe modems with RB9xx series devices
 
 In case your modem is not being recognized after a soft reboot, then you might need to add a delay before the USB port is initialized. This can be done using the following command:
 
@@ -1100,7 +1100,7 @@ In case your modem is not being recognized after a soft reboot, then you might n
 /system/routerboard/settings/set init-delay=5s
 ```
 
-#### Boards with USB-A port and mPCIe
+### Boards with USB-A port and mPCIe
 
 Some devices such as specific RB9xx and the RBLtAP-2HnD share the same USB lines between a single mPCIe slot and a USB-A port. If auto switch is not taking place and a modem is not getting detected, you might need to switch manually to either use the USB-A or the mini-PCIe:
 
@@ -1108,7 +1108,7 @@ Some devices such as specific RB9xx and the RBLtAP-2HnD share the same USB lines
 /system/routerboard/usb/set type=mini-PCIe
 ```
 
-#### Avoiding tethering speed throttling
+### Avoiding tethering speed throttling
 
 Some operators allow unlimited data only for the device the SIM card is used on, all other data coming from mobile hotspots or tethering is highly limited by volume or by throughput speed. Some sources have found out that this limitation is done by monitoring TTL (Time To Live) values from packets to determine if limitations need to be applied (TTL is decreased by 1 for each "hop" made). RouterOS allows changing the TTL parameter for packets going from the router to allow hiding subnetworks. Keep in mind that this may conflict with the fair use policy.
 
@@ -1121,7 +1121,7 @@ IPv6 mangle rule:
 add action=change-hop-limit chain=postrouting new-hop-limit=set:65 passthrough=yes
 ```
 
-#### Unlocking SIM card after multiple wrong PIN code attempts
+### Unlocking SIM card after multiple wrong PIN code attempts
 
 After locking the SIM card, unlocking can be done through "at-chat"
 
@@ -1143,7 +1143,7 @@ Replace PUK\_code and NEW\_PIN with matching values.
 The command for sim slot selection changes in v6.45.1 and again in v7. Some device models like SXT have SIM slots named "a" and "b" instead of "up" and "down"
 :::
 
-#### Site-local DNS address (IPv6)
+### Site-local DNS address (IPv6)
 
 When IPv6 is provided through the modem control channel, RouterOS used to automatically add the site-local IPv6 address `fec0:0:0:ffff::1/64` to the LAN interface `ipv6-interface`. This address was meant to act as a DNS server for very old Windows clients. This is probably not necessary anymore.
 

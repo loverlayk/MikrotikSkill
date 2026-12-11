@@ -1,10 +1,10 @@
 # nRAY series
 
-> Please follow these quick steps to set up your device:
+> User manual for the MikroTik nRAY series: first-time setup, powering, mounting and grounding, configuration, reset button, safety warnings and regulatory compliance.
 
 ## [Wireless Wire nRAY](https://mikrotik.com/product/wireless_wire_nray) (nRAYG-60adpair)
 
-![](./img/api_nrayg-60adpair.jpg)
+![Wireless Wire nRAY pair mounted on two poles, one dish with cable](./img/api_nrayg-60adpair.jpg)
 
 ## Safety Warnings
 
@@ -57,22 +57,22 @@ Warning! This equipment should be installed and operated with a minimum distance
 *The mounting and configuration of this device should be done by a qualified person.*
 
 - Assemble the device with a mounting bracket.
-![](./img/worddav0bced5b94a8c226c8708374323f99ae6.webp)
+![nRAY mounting steps 1 and 2: attaching the bracket with M5 screws](./img/worddav0bced5b94a8c226c8708374323f99ae6.webp)
 - Use M5 screws to fix the mounting bracket, tighten it with the HEX3 tool - not provided in the package.
 - Insert U bolt. In the sequence as it is shown in the picture.
-![](./img/worddav72faf9471df86d7338805bbe2177425f.webp)
+![nRAY mounting step 3: inserting the U bolt, numbered arrows 1 and 2 show the sequence](./img/worddav72faf9471df86d7338805bbe2177425f.webp)
 - Attach the assembly to the pole.
-![](./img/worddavc0bdd6586a2bb6fd5dbf7198ef514d4e.webp)
+![nRAY mounting step 4: attaching the assembly to the pole](./img/worddavc0bdd6586a2bb6fd5dbf7198ef514d4e.webp)
 - Add mount bracket and use two 13 mm nuts to secure the device.
-![](./img/worddav16aebe3e2633e50fda536023f542a4cf.webp)
+![nRAY mounting step 5: bracket and two nuts on the pole, numbered arrows 1 and 2](./img/worddav16aebe3e2633e50fda536023f542a4cf.webp)
 
 ## Aim tool usage
 
-![](./img/image2020-5-29_13-56-17.webp)
+![Three-step drawing of attaching the aim tool to the device](./img/image2020-5-29_13-56-17.webp)
 
 The device has led arrows on the back of the unit. Use the arrows to reach precise alignment.
 
-![](./img/image2021-3-12_13-19-25.webp)
+![Rear of the nRAY with PoE in port and aim arrow indicators, red arrow pointing at the indicators](./img/image2021-3-12_13-19-25.webp)
 
 The arrows will light up and show the direction where to turn the unit. The goal is to reach the 0.4 - 0.8 degree range, where the signal is at its peak.
 
@@ -104,7 +104,7 @@ The device supports RouterOS v7 and above. The specific factory-installed versio
 
 This device meets the Maximum TX power limit per ETSI regulations. An Operational mode in the 60 GHz band: 58.32 GHz, 60.48 GHz, 62.64 GHz, 64.80 GHz. This device is certified for outdoor use in Point to Multipoint applications. In the following countries this device cannot be used in Fixed Point-to-Point applications:
 
-![](../img/tab.webp)
+![Restriction pictogram with the countries it applies to: AT, BE, BG, CH, CY, CZ, DE, DK, EE, EL, ES, FI, FR, HR, HU, IE, IS, IT, LI, LT, LU, LV, MT, NL, NO, PL, PT, RO, SE, SI, SK, TR and UK (NI)](../img/tab.webp)
 
 ## Federal Communication Commission Interference Statement
 
@@ -112,7 +112,7 @@ FCC ID: TV7RAY60
 
 This equipment has been tested and found to comply with the limits for a Class A digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a commercial installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instruction manual, may cause harmful interference to radio communications. Operation of this equipment in a residential area is likely to cause harmful interference in which case the user will be required to correct the interference at his own expense.
 
@@ -143,7 +143,7 @@ Cet appareil ne doit pas être utilisé sur un avion, sauf dans les conditions �
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -155,7 +155,7 @@ Cet appareil ne doit pas être utilisé sur un avion, sauf dans les conditions �
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

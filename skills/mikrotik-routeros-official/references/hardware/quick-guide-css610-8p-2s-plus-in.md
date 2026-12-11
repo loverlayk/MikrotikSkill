@@ -1,8 +1,8 @@
 # Quick Guide - CSS610-8P-2S+IN
 
-> This Quick Guide covers the model: CSS610-8P-2S+IN.
+> Quick guide for the MikroTik CSS610-8P-2S+IN: first steps, safety and regulatory information.
 
-![](./img/mt_logo_arrow.png)
+![MikroTik logo](./img/mt_logo_arrow.png)
 
 ## EN - English - Quick Guide
 
@@ -20,7 +20,7 @@ This Quick Guide covers the model: CSS610-8P-2S+IN.
 *Configuration manual for software in your language with additional information can be found at [https://mt.lv/help](https://mt.lv/help)*
 *MikroTik devices are for professional use. If you do not have qualifications please seek a consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/en.badge.png)
+![QR code for the latest online version of the manual](./img/qr/en.badge.png)
 
 **First steps:**
 
@@ -42,7 +42,7 @@ This Quick Guide covers the model: CSS610-8P-2S+IN.
 - In the case of device failure, please disconnect it from power. The fastest way to do so is by unplugging the power plug from the power outlet.
 - To avoid contamination of the environment, separate the device from household waste and dispose of it in a safe manner, for example, in designated areas. Become familiar with procedures for properly transporting the equipment to designated collection points in your area.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Electric shock hazard. This equipment is to be serviced by trained personnel only
 
 Manufacturer: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
@@ -65,7 +65,7 @@ Manufacturer: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
 *Ръководство за конфигуриране на софтуер на вашия език с допълнителна информация можете да намерите на [https://mt.lv/help-bg](https://mt.lv/help-bg)*
 *Устройствата MikroTik са за професионална употреба. Ако нямате квалификация, моля, потърсете консултант [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/bg.badge.png)
+![QR code for the latest online version of the manual](./img/qr/bg.badge.png)
 
 **Първи стъпки:**
 
@@ -87,7 +87,7 @@ Manufacturer: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
 - В случай на повреда на устройството, моля, изключете го от захранването. Най -бързият начин да направите това е като извадите щепсела от контакта.
 - За да избегнете замърсяване на околната среда, отделете устройството от битовите отпадъци и го изхвърлете по безопасен начин, например на определени места. Запознайте се с процедурите за правилно транспортиране на оборудването до определените пунктове за събиране във вашия район.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Опасност от токов удар Това оборудване трябва да се обслужва само от обучен персонал
 
 Производител: Mikrotikls SIA, Unijas iela 2, Рига, Латвия, LV1039.
@@ -110,7 +110,7 @@ Tento Stručný průvodce se týká modelu: CSS610-8P-2S+IN.
 *Konfigurační příručku pro software ve vašem jazyce s dalšími informacemi naleznete na adrese [https://mt.lv/help-cs](https://mt.lv/help-cs)*
 *Zařízení MikroTik jsou určena pro profesionální použití. Pokud nemáte kvalifikaci, vyhledejte konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/cs.badge.png)
+![QR code for the latest online version of the manual](./img/qr/cs.badge.png)
 
 **První kroky:**
 
@@ -132,7 +132,7 @@ Tento Stručný průvodce se týká modelu: CSS610-8P-2S+IN.
 - V případě poruchy zařízení jej odpojte od napájení. Nejrychlejším způsobem je vytáhnout zástrčku ze zásuvky.
 - Abyste zabránili znečištění životního prostředí, oddělte zařízení od domácího odpadu a zlikvidujte jej bezpečným způsobem, například na určených místech. Seznamte se s postupy správné přepravy zařízení na určená sběrná místa ve vaší oblasti.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Nebezpečí úrazu elektrickým proudem. Servis tohoto zařízení smí provádět pouze vyškolený personál
 
 Výrobce: Mikrotikls SIA, Unijas iela 2, Riga, Lotyšsko, LV1039.
@@ -157,7 +157,7 @@ Dette dokument dækker modellen: CSS610-8P-2S+IN.
 *Konfigurationsvejledning til software på dit sprog med yderligere oplysninger kan findes på [https://mt.lv/help-da](https://mt.lv/help-da)*
 *MikroTik-enheder er til professionel brug. Hvis du ikke har kvalifikationer, bedes du kontakte en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/da.badge.png)
+![QR code for the latest online version of the manual](./img/qr/da.badge.png)
 
 **Første trin:**
 
@@ -179,7 +179,7 @@ Dette dokument dækker modellen: CSS610-8P-2S+IN.
 - I tilfælde af fejl på enheden skal du frakoble det fra strømmen. Den hurtigste måde at gøre det er ved at tage stikket ud af stikkontakten.
 - For at undgå forurening af miljøet skal apparatet adskilles fra husholdningsaffald og bortskaffes på en sikker måde, f.eks. I bestemte områder. Bliv fortrolig med procedurer til korrekt transport af udstyr til udpegede indsamlingssteder i dit område.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Risiko for elektrisk stød. Dette udstyr må kun serviceres af uddannet personale
 
 Producent: Mikrotikls SIA, Unijas iela 2, Riga, Letland, LV1039.
@@ -204,7 +204,7 @@ Diese Kurzanleitung behandelt das Modell: CSS610-8P-2S+IN.
 *Das Konfigurationshandbuch für Software in Ihrer Sprache mit zusätzlichen Informationen finden Sie unter [https://mt.lv/help-de](https://mt.lv/help-de)*
 *MikroTik-Geräte sind für den professionellen Einsatz bestimmt. Wenn Sie keine Qualifikationen haben, suchen Sie bitte einen Berater [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/de.badge.png)
+![QR code for the latest online version of the manual](./img/qr/de.badge.png)
 
 **Erste Schritte:**
 
@@ -226,7 +226,7 @@ Diese Kurzanleitung behandelt das Modell: CSS610-8P-2S+IN.
 - Bei einem Geräteausfall trennen Sie es bitte vom Strom. Am schnellsten geht das, indem Sie den Netzstecker aus der Steckdose ziehen.
 - Um eine Kontamination der Umwelt zu vermeiden, trennen Sie das Gerät vom Hausmüll und entsorgen Sie es auf sichere Weise, z. B. in dafür vorgesehenen Bereichen. Machen Sie sich mit den Verfahren für den ordnungsgemäßen Transport der Geräte zu bestimmten Sammelstellen in Ihrer Nähe vertraut.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Stromschlaggefahr. Dieses Gerät darf nur von geschultem Personal gewartet werden
 
 Hersteller: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
@@ -251,7 +251,7 @@ Hersteller: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *Το εγχειρίδιο διαμόρφωσης για λογισμικό στη γλώσσα σας με πρόσθετες πληροφορίες βρίσκεται στη διεύθυνση [https://mt.lv/help-el](https://mt.lv/help-el)*
 *Οι συσκευές MikroTik προορίζονται για επαγγελματική χρήση. Εάν δεν έχετε τα προσόντα παρακαλώ ζητήστε έναν σύμβουλο [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/el.badge.png)
+![QR code for the latest online version of the manual](./img/qr/el.badge.png)
 
 **Πρώτα βήματα:**
 
@@ -273,7 +273,7 @@ Hersteller: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 - Σε περίπτωση βλάβης της συσκευής, αποσυνδέστε την από το ρεύμα. Ο γρηγορότερος τρόπος για να γίνει αυτό είναι να αποσυνδέσετε το φις από την πρίζα.
 - Για να αποφύγετε τη μόλυνση του περιβάλλοντος, διαχωρίστε τη συσκευή από οικιακά απορρίμματα και απορρίψτε την με ασφαλή τρόπο, για παράδειγμα, σε καθορισμένες περιοχές. Εξοικειωθείτε με τις διαδικασίες για τη σωστή μεταφορά του εξοπλισμού σε καθορισμένα σημεία συλλογής στην περιοχή σας.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Κίνδυνος ηλεκτροπληξίας. Αυτός ο εξοπλισμός πρέπει να συντηρείται μόνο από εκπαιδευμένο προσωπικό
 
 Κατασκευαστής: Mikrotikls SIA, Unijas iela 2, Ρίγα, Λετονία, LV1039.
@@ -298,7 +298,7 @@ Esta guía rápida cubre el modelo: CSS610-8P-2S+IN.
 *Puede encontrar el manual de configuración del software en su idioma con información adicional en [https://mt.lv/help-es](https://mt.lv/help-es)*
 *Los dispositivos MikroTik son para uso profesional. Si no tiene calificaciones, busque un consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/es.badge.png)
+![QR code for the latest online version of the manual](./img/qr/es.badge.png)
 
 **Primeros pasos:**
 
@@ -320,7 +320,7 @@ Esta guía rápida cubre el modelo: CSS610-8P-2S+IN.
 - En caso de falla del dispositivo, desconéctelo de la alimentación. La forma más rápida de hacerlo es desconectando el enchufe de la toma de corriente.
 - Para evitar la contaminación del medio ambiente, separe el dispositivo de la basura doméstica y deséchelo de manera segura, por ejemplo, en las áreas designadas. Familiarícese con los procedimientos para transportar correctamente el equipo a los puntos de recolección designados en su área.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Peligro de descarga eléctrica. Este equipo debe ser reparado solo por personal capacitado
 
 Fabricante: Mikrotikls SIA, Unijas iela 2, Riga, Letonia, LV1039.
@@ -357,7 +357,7 @@ See lühijuhend hõlmab mudelit: CSS610-8P-2S+IN.
 *Teie keeles oleva tarkvara konfiguratsioonijuhend koos lisateabega leiate aadressilt [https://mt.lv/help-et](https://mt.lv/help-et)*
 *MikroTik seadmed on mõeldud professionaalseks kasutamiseks. Kui teil pole kvalifikatsiooni, pöörduge konsultandi poole [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/et.badge.png)
+![QR code for the latest online version of the manual](./img/qr/et.badge.png)
 
 **Esimesed sammud:**
 
@@ -379,7 +379,7 @@ See lühijuhend hõlmab mudelit: CSS610-8P-2S+IN.
 - Seadme rikke korral ühendage see vooluvõrgust lahti. Kiireim viis selleks on toitepistik pistikupesast välja tõmmata.
 - Keskkonna saastumise vältimiseks eraldage seade olmejäätmetest ja utiliseerige see ohutult, näiteks selleks ettenähtud kohtades. Tutvuge seadmete nõuetekohase transportimise protseduuridega teie piirkonnas asuvatesse kogumispunktidesse.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Elektrilöögi oht. Seda seadet tohivad hooldada ainult koolitatud töötajad
 
 Tootja: Mikrotikls SIA, Unijas iela 2, Riia, Läti, LV1039.
@@ -404,7 +404,7 @@ Tämä pikaopas kattaa mallin: CSS610-8P-2S+IN.
 *Kielelläsi olevien ohjelmistojen määritysoppaat, joissa on lisätietoja, ovat osoitteessa [https://mt.lv/help-fi](https://mt.lv/help-fi)*
 *MikroTik-laitteet on tarkoitettu ammattikäyttöön. Jos sinulla ei ole pätevyyttä, ota yhteys konsulttiin [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/fi.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fi.badge.png)
 
 **Ensiaskeleet:**
 
@@ -426,7 +426,7 @@ Tämä pikaopas kattaa mallin: CSS610-8P-2S+IN.
 - Jos laite vioittuu, irrota se virtalähteestä. Nopein tapa tehdä se on irrottaa pistoke pistorasiasta.
 - Ympäristön saastumisen välttämiseksi erota laite kotitalousjätteestä ja hävitä se turvallisella tavalla esimerkiksi määrätyillä alueilla. Tutustu toimenpiteisiin, joilla laite kuljetetaan asianmukaisesti alueellesi määritettyihin keräyspisteisiin.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Sähköiskun vaara. Laitteita saa huoltaa vain koulutettu henkilöstö
 
 Valmistaja: Mikrotikls SIA, Unijas iela 2, Riika, Latvia, LV1039.
@@ -451,7 +451,7 @@ Ce document couvre le modèle: CSS610-8P-2S+IN.
 *Vous trouverez le manuel de configuration du logiciel dans votre langue avec des informations supplémentaires sur [https://mt.lv/help-fr](https://mt.lv/help-fr)*
 *Les appareils MikroTik sont destinés à un usage professionnel. Si vous n'avez pas de qualifications, veuillez consulter un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/fr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/fr.badge.png)
 
 **Premiers pas:**
 
@@ -473,7 +473,7 @@ Ce document couvre le modèle: CSS610-8P-2S+IN.
 - En cas de panne de l'appareil, veuillez le débrancher de l'alimentation. Le moyen le plus rapide de le faire est de débrancher la fiche d'alimentation de la prise de courant.
 - Pour éviter la contamination de l'environnement, séparez l'appareil des déchets ménagers et éliminez-le de manière sûre, par exemple dans des zones désignées. Familiarisez-vous avec les procédures pour transporter correctement l'équipement vers les points de collecte désignés dans votre région.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Risque de choc électrique. Cet équipement doit être entretenu uniquement par du personnel qualifié
 
 Fabricant: Mikrotikls SIA, Unijas iela 2, Riga, Lettonie, LV1039.
@@ -496,7 +496,7 @@ Ovaj kratki vodič pokriva model: CSS610-8P-2S+IN.
 *Priručnik o konfiguraciji softvera na vašem jeziku s dodatnim informacijama potražite na [https://mt.lv/help-hr](https://mt.lv/help-hr)*
 *MikroTik uređaji su za profesionalnu upotrebu. Ako nemate kvalifikacije, potražite savjetnika [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/hr.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hr.badge.png)
 
 **Prvi koraci:**
 
@@ -518,7 +518,7 @@ Ovaj kratki vodič pokriva model: CSS610-8P-2S+IN.
 - U slučaju kvara uređaja, isključite ga iz napajanja. Najbrži način za to je isključivanje utikača iz utičnice.
 - Da biste izbjegli onečišćenje okoliša, odvojite uređaj od kućnog otpada i odložite ga na siguran način, na primjer, na za to predviđena mjesta. Upoznajte se s postupcima pravilnog transporta opreme do određenih sabirnih mjesta u vašem području.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Opasnost od strujnog udara. Ovu opremu smije servisirati samo obučeno osoblje
 
 Proizvođač: Mikrotikls SIA, Unijas iela 2, Riga, Latvija, LV1039.
@@ -543,7 +543,7 @@ Ez a Gyors útmutató a következőre vonatkozik: CSS610-8P-2S+IN.
 *Az Ön nyelvén található szoftver konfigurációs kézikönyve és további információk a következő webhelyen találhatók: [https://mt.lv/help-hu](https://mt.lv/help-hu)*
 *A MikroTik eszközök professzionális használatra készültek. Ha nem rendelkezik képesítéssel, kérjen tanácsadót [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/hu.badge.png)
+![QR code for the latest online version of the manual](./img/qr/hu.badge.png)
 
 **Első lépések:**
 
@@ -565,7 +565,7 @@ Ez a Gyors útmutató a következőre vonatkozik: CSS610-8P-2S+IN.
 - A készülék meghibásodása esetén válassza le az áramellátást. Ennek leggyorsabb módja, ha kihúzza a hálózati csatlakozót a konnektorból.
 - A környezet szennyeződésének elkerülése érdekében különítse el a készüléket a háztartási hulladéktól, és biztonságos módon dobja el, például a kijelölt területekre. Ismerje meg a berendezés megfelelő szállítási eljárásait a környéken található gyűjtőhelyekre.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Áramütés veszélye. Ezt a berendezést csak képzett személyzet javíthatja
 
 Gyártó: Mikrotikls SIA, Unijas iela 2, Riga, Lettország, LV1039.
@@ -590,7 +590,7 @@ Questa guida rapida copre il modello: CSS610-8P-2S+IN.
 *Il manuale di configurazione del software nella tua lingua con informazioni aggiuntive è disponibile all'indirizzo [https://mt.lv/help-it](https://mt.lv/help-it)*
 *I dispositivi MikroTik sono per uso professionale. Se non si dispone di qualifiche, consultare un consulente [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/it.badge.png)
+![QR code for the latest online version of the manual](./img/qr/it.badge.png)
 
 **Primi passi:**
 
@@ -612,7 +612,7 @@ Questa guida rapida copre il modello: CSS610-8P-2S+IN.
 - In caso di guasto del dispositivo, scollegarlo dall'alimentazione. Il modo più veloce per farlo è scollegare la spina di alimentazione dalla presa di corrente.
 - Per evitare la contaminazione dell'ambiente, separare il dispositivo dai rifiuti domestici e smaltirlo in modo sicuro, ad esempio, in aree designate. Acquisire familiarità con le procedure per trasportare correttamente l'attrezzatura ai punti di raccolta designati nella propria zona.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Rischio di scosse elettriche. Questa apparecchiatura deve essere riparata solo da personale qualificato
 
 Produttore: Mikrotikls SIA, Unijas iela 2, Riga, Lettonia, LV1039.
@@ -637,7 +637,7 @@ Produttore: Mikrotikls SIA, Unijas iela 2, Riga, Lettonia, LV1039.
 *Stillingarhandbók fyrir hugbúnað á þínu tungumáli með viðbótarupplýsingum er að finna á [https://mt.lv/help-is](https://mt.lv/help-is)*
 *MikroTik tæki eru til atvinnu notkunar. Ef þú ert ekki með hæfi vinsamlegast leitaðu til ráðgjafa [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/is.badge.png)
+![QR code for the latest online version of the manual](./img/qr/is.badge.png)
 
 **Fyrstu skrefin:**
 
@@ -659,7 +659,7 @@ Produttore: Mikrotikls SIA, Unijas iela 2, Riga, Lettonia, LV1039.
 - Ef tækið bilar skaltu aftengja það frá rafmagni. Fljótlegasta leiðin til að gera það er með því að taka rafmagnstengið úr sambandi við rafmagnsinnstunguna.
 - Til að koma í veg fyrir mengun umhverfisins skaltu aðskilja tækið frá heimilissorpi og farga því á öruggan hátt, til dæmis á afmörkuðum svæðum. Kynntu þér verklagsreglur til að flytja búnaðinn rétt til tilnefndra söfnunarstaða á þínu svæði.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Hætta á raflosti. Þessum búnaði er einungis heimilt að nota af þjálfuðum starfsmönnum
 
 Framleiðandi: Mikrotikls SIA, Unijas iela 2, Riga, Lettlandi, LV1039.
@@ -684,7 +684,7 @@ Denne hurtigveiledningen dekker modellen: CSS610-8P-2S+IN.
 *Konfigurasjonshåndbok for programvare på ditt språk med tilleggsinformasjon finner du på [https://mt.lv/help-no](https://mt.lv/help-no)*
 *MikroTik-enheter er til profesjonell bruk. Hvis du ikke har kvalifikasjoner, kan du søke en konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/no.badge.png)
+![QR code for the latest online version of the manual](./img/qr/no.badge.png)
 
 **Første steg:**
 
@@ -706,7 +706,7 @@ Denne hurtigveiledningen dekker modellen: CSS610-8P-2S+IN.
 - I tilfelle feil på enheten, må du koble den fra strømmen. Den raskeste måten å gjøre det på er ved å trekke støpselet ut av stikkontakten.
 - For å unngå forurensning av miljøet, må du skille enheten fra husholdningsavfall og kaste den på en sikker måte, for eksempel i bestemte områder. Bli kjent med prosedyrer for riktig transport av utstyret til utpekte innsamlingssteder i ditt område.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Fare for elektrisk støt. Dette utstyret skal kun repareres av trent personell
 
 Produsent: Mikrotikls SIA, Unijas iela 2, Riga, Latvia, LV1039.
@@ -731,7 +731,7 @@ Galutiniai vartotojai yra atsakingi už vietinių šalies įstatymų laikymąsi.
 *Programinės įrangos jūsų kalba konfigūravimo vadovą su papildoma informacija galite rasti tinklalapyje [https://mt.lv/help-lt](https://mt.lv/help-lt)*
 *„MikroTik“ prietaisai yra skirti profesionaliam naudojimui. Jei neturite kvalifikacijos, kreipkitės į konsultantą [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/lt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lt.badge.png)
 
 **Pirmieji žingsniai:**
 
@@ -753,7 +753,7 @@ Galutiniai vartotojai yra atsakingi už vietinių šalies įstatymų laikymąsi.
 - Įrenginio gedimo atveju atjunkite jį nuo maitinimo šaltinio. Greičiausias būdas tai padaryti yra ištraukti maitinimo kištuką iš elektros lizdo.
 - Kad išvengtumėte aplinkos užteršimo, atskirkite prietaisą nuo buitinių atliekų ir saugiai išmeskite, pavyzdžiui, tam skirtose vietose. Susipažinkite su procedūromis, kaip tinkamai transportuoti įrangą į paskirtus surinkimo punktus jūsų vietovėje.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Elektros šoko pavojus. Šią įrangą turi prižiūrėti tik apmokytas personalas
 
 Gamintojas: Mikrotikls SIA, Unijas iela 2, Ryga, Latvija, LV1039.
@@ -778,7 +778,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus. Visām Mikr
 *Konfigurācijas rokasgrāmata programmatūrai jūsu valodā ar papildu informāciju atrodama vietnē [https://mt.lv/help-lv](https://mt.lv/help-lv)*
 *MikroTik ierīces ir paredzētas profesionālai lietošanai. Ja jums nav kvalifikācijas, lūdzu, meklējiet konsultanta palīdzību [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/lv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/lv.badge.png)
 
 **Pirmie soļi:**
 
@@ -800,7 +800,7 @@ Gala lietotāju pienākums ir ievērot vietējos valsts normatīvus. Visām Mikr
 - Ierīces bojājuma gadījumā, lūdzu, atvienojiet to no strāvas. Ātrākais veids, kā to izdarīt, ir atvienot strāvas kontaktdakšu no kontaktligzdas.
 - Lai izvairītos no vides piesārņošanas, atdaliet ierīci no sadzīves atkritumiem un atbrīvojieties no tās drošā un paredzētā veidā, piemēram, noteiktās vietās. Iepazīstieties ar kārtību, kā pareizi transportēt aprīkojumu uz noteiktajiem savākšanas punktiem jūsu apkārtnē.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Elektriskās strāvas trieciena risks. Šo aprīkojumu drīkst apkalpot tikai apmācīts personāls.
 
 Ražotājs: Mikrotikls SIA, Unijas iela 2, Rīga, Latvija, LV1039.
@@ -825,7 +825,7 @@ Din il-Gwida Quick tkopri l-mudell: CSS610-8P-2S+IN.
 *Manwal ta 'konfigurazzjoni għas-softwer fil-lingwa tiegħek b'informazzjoni addizzjonali jista' jinstab fuq [https://mt.lv/help-mt](https://mt.lv/help-mt)*
 *L-apparat MikroTik huwa għal użu professjonali. Jekk m'għandekx kwalifiki jekk jogħġbok fittex konsulent [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/mt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/mt.badge.png)
 
 **L-ewwel passi:**
 
@@ -847,7 +847,7 @@ Din il-Gwida Quick tkopri l-mudell: CSS610-8P-2S+IN.
 - Fil-każ ta 'ħsara fl-apparat, jekk jogħġbok skonnettjaha mill-enerġija. L-iktar mod mgħaġġel biex tagħmel dan huwa billi tiskonnettja l-plagg tal-enerġija mill-iżbokk tal-elettriku.
 - Biex tevita l-kontaminazzjoni ta 'l-ambjent, issepara l-apparat mill-iskart domestiku u armih b'mod sigur, per eżempju, f'żoni magħżula. Sir familjari mal-proċeduri biex it-tagħmir jiġi ttrasportat sewwa għal punti magħżula tal-ġbir fl-inħawi tiegħek.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Periklu ta 'xokk elettriku. Dan it-tagħmir għandu jkun innotifikat minn persunal imħarreġ biss
 
 Manifattur: Mikrotikls SIA, Unijas iela 2, Riga, il-Latvja, LV1039.
@@ -872,7 +872,7 @@ Deze beknopte handleiding behandelt het model: CSS610-8P-2S+IN.
 *Configuratiehandleiding voor software in uw taal met aanvullende informatie is te vinden op [https://mt.lv/help-nl](https://mt.lv/help-nl)*
 *MikroTik-apparaten zijn voor professioneel gebruik. Als u geen kwalificaties hebt, zoek dan een consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/nl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/nl.badge.png)
 
 **Eerste stappen:**
 
@@ -894,7 +894,7 @@ Deze beknopte handleiding behandelt het model: CSS610-8P-2S+IN.
 - In het geval van een apparaatstoring, koppel het dan los van de stroom. De snelste manier om dit te doen is door de stekker uit het stopcontact te halen.
 - Om milieuverontreiniging te voorkomen, dient u het apparaat van het huisvuil te scheiden en op een veilige manier af te voeren, bijvoorbeeld in daarvoor bestemde ruimtes. Zorg dat u vertrouwd raakt met de procedures voor het correct vervoeren van de apparatuur naar aangewezen inzamelpunten in uw omgeving.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Gevaar voor elektrische schokken. Deze apparatuur mag alleen worden onderhouden door opgeleid personeel
 
 Fabrikant: Mikrotikls SIA, Unijas iela 2, Riga, Letland, LV1039.
@@ -919,7 +919,7 @@ Niniejszy Krótki przewodnik obejmuje model: CSS610-8P-2S+IN.
 *Podręcznik konfiguracji oprogramowania w Twoim języku z dodatkowymi informacjami można znaleźć na stronie [https://mt.lv/help-pl](https://mt.lv/help-pl)*
 *Urządzenia MikroTik są przeznaczone do użytku profesjonalnego. Jeśli nie masz kwalifikacji, poszukaj konsultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/pl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pl.badge.png)
 
 **Pierwsze kroki:**
 
@@ -941,7 +941,7 @@ Niniejszy Krótki przewodnik obejmuje model: CSS610-8P-2S+IN.
 - W przypadku awarii urządzenia należy odłączyć je od zasilania. Najszybszym sposobem na to jest wyjęcie wtyczki z gniazdka.
 - Aby uniknąć zanieczyszczenia środowiska, oddziel urządzenie od odpadów domowych i utylizuj je w bezpieczny sposób, na przykład w wyznaczonych miejscach. Zapoznaj się z procedurami prawidłowego transportu sprzętu do wyznaczonych punktów zbiórki w Twojej okolicy.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Zagrożenie porażeniem prądem elektrycznym. Sprzęt ten może być serwisowany wyłącznie przez przeszkolony personel
 
 Producent: Mikrotikls SIA, Unijas iela 2, Riga, Łotwa, LV1039.
@@ -966,7 +966,7 @@ Este Guia Rápido abrange o modelo: CSS610-8P-2S+IN.
 *O manual de configuração do software em seu idioma com informações adicionais pode ser encontrado em [https://mt.lv/help-pt](https://mt.lv/help-pt)*
 *Os dispositivos MikroTik são para uso profissional. Se você não possui qualificações, procure um consultor [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/pt.badge.png)
+![QR code for the latest online version of the manual](./img/qr/pt.badge.png)
 
 **Primeiros passos:**
 
@@ -988,7 +988,7 @@ Este Guia Rápido abrange o modelo: CSS610-8P-2S+IN.
 - No caso de falha do dispositivo, desconecte-o da energia. A maneira mais rápida de fazer isso é desconectando o plugue de alimentação da tomada.
 - Para evitar a contaminação do meio ambiente, separe o dispositivo do lixo doméstico e descarte-o de maneira segura, por exemplo, em áreas designadas. Familiarize-se com os procedimentos para o transporte adequado do equipamento aos pontos de coleta designados em sua área.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Perigo de choque elétrico. Este equipamento deve ser reparado apenas por pessoal treinado
 
 Fabricante: Mikrotikls SIA, Unijas iela 2, Riga, Letônia, LV1039.
@@ -1013,7 +1013,7 @@ Acest Ghid rapid acoperă modelul: CSS610-8P-2S+IN.
 *Manualul de configurare pentru software-ul în limba dvs. cu informații suplimentare poate fi găsit la [https://mt.lv/help-ro](https://mt.lv/help-ro)*
 *Dispozitivele MikroTik sunt destinate utilizării profesionale. Dacă nu aveți calificări, vă rugăm să căutați un consultant [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/ro.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ro.badge.png)
 
 **Primii pasi:**
 
@@ -1035,7 +1035,7 @@ Acest Ghid rapid acoperă modelul: CSS610-8P-2S+IN.
 - În caz de defecțiune a dispozitivului, vă rugăm să îl deconectați de la alimentare. Cea mai rapidă modalitate de a face acest lucru este deconectând ștecherul de la priză.
 - Pentru a evita contaminarea mediului, separați dispozitivul de deșeurile menajere și aruncați-le într-un mod sigur, de exemplu, în zonele desemnate. Familiarizați-vă cu procedurile pentru transportul corespunzător al echipamentelor la punctele de colectare desemnate din zona dumneavoastră.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Pericol de electrocutare. Acest echipament va fi deservit doar de personal instruit
 
 Producător: Mikrotikls SIA, Unijas iela 2, Riga, Letonia, LV1039.
@@ -1060,7 +1060,7 @@ Táto Stručná príručka sa týka modelu: CSS610-8P-2S+IN.
 *Konfiguračnú príručku pre softvér vo vašom jazyku s ďalšími informáciami nájdete na [https://mt.lv/help-sk](https://mt.lv/help-sk)*
 *Zariadenia MikroTik sú určené pre profesionálne použitie. Ak nemáte kvalifikáciu, obráťte sa na konzultanta [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/sk.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sk.badge.png)
 
 **Prvé kroky:**
 
@@ -1082,7 +1082,7 @@ Táto Stručná príručka sa týka modelu: CSS610-8P-2S+IN.
 - V prípade poruchy zariadenia ho odpojte od napájania. Najrýchlejší spôsob, ako to urobiť, je vytiahnuť sieťovú zástrčku zo zásuvky.
 - Aby ste zabránili kontaminácii životného prostredia, odpojte prístroj od domáceho odpadu a zneškodnite ho bezpečným spôsobom, napríklad na určených miestach. Oboznámte sa s postupmi správnej prepravy zariadenia na určené zberné miesta vo vašej oblasti.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Nebezpečenstvo úrazu elektrickým prúdom. Servis tohto zariadenia smie vykonávať iba vyškolený personál
 
 Výrobca: Mikrotikls SIA, Unijas iela 2, Riga, Lotyšsko, LV1039.
@@ -1107,7 +1107,7 @@ Ta hitri vodnik zajema model: CSS610-8P-2S+IN.
 *Navodila za konfiguracijo programske opreme v vašem jeziku z dodatnimi informacijami najdete na naslovu [https://mt.lv/help-sl](https://mt.lv/help-sl)*
 *Naprave MikroTik so namenjene profesionalni uporabi. Če nimate kvalifikacij, poiščite svetovalca [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/sl.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sl.badge.png)
 
 **Prvi koraki:**
 
@@ -1129,7 +1129,7 @@ Ta hitri vodnik zajema model: CSS610-8P-2S+IN.
 - V primeru okvare naprave odklopite napajanje. Najhitreje to storite tako, da izvlečete vtič iz vtičnice.
 - Da se izognete onesnaženju okolja, napravo ločite od gospodinjskih odpadkov in jo varno odvrzite, na primer na določena mesta. Spoznajte postopke za pravilen prevoz opreme do določenih zbirnih mest na vašem območju.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Nevarnost električnega udara To opremo lahko servisira samo usposobljeno osebje
 
 Proizvajalec: Mikrotikls SIA, Unijas iela 2, Riga, Latvija, LV1039.
@@ -1154,7 +1154,7 @@ Detta dokument täcker modellen: CSS610-8P-2S+IN.
 *Konfigurationshandbok för programvara på ditt språk med ytterligare information kan hittas på [https://mt.lv/help-sv](https://mt.lv/help-sv)*
 *MikroTik-enheter är för professionellt bruk. Om du inte har behörighet, sök en konsult [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/sv.badge.png)
+![QR code for the latest online version of the manual](./img/qr/sv.badge.png)
 
 **Første steg:**
 
@@ -1176,7 +1176,7 @@ Detta dokument täcker modellen: CSS610-8P-2S+IN.
 - Vid enhetsfel, koppla bort den från strömmen. Det snabbaste sättet att göra det är att dra ut kontakten ur vägguttaget.
 - För att undvika förorening av miljön, separera enheten från hushållsavfall och kassera den på ett säkert sätt, till exempel i avsedda områden. Bli bekant med procedurer för korrekt transport av utrustningen till utsedda uppsamlingsställen i ditt område.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Risk för elektrisk chock. Denna utrustning ska endast utföras av utbildad personal
 
 Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
@@ -1199,7 +1199,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *可以在以下位置找到使用您的语言的软件配置手册以及更多信息 [https://mt.lv/help-zh](https://mt.lv/help-zh)*
 *MikroTik设备是专业用途。 如果您没有资格，请寻求顾问[https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/prc.badge.png)
+![QR code for the latest online version of the manual](./img/qr/prc.badge.png)
 
 **第一步：**
 
@@ -1221,7 +1221,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 - 如果设备出现故障，请断开电源。最快的方法是从电源插座上拔下电源插头。
 - 为避免污染环境，请将设备与生活垃圾分开，并以安全的方式进行处置，例如在指定区域。熟悉将设备正确运输到您所在地区指定收集点的过程。
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  触电危险。 本设备只能由经过培训的人员进行维修
 
 制造商：Mikrotikls SIA，拉脱维亚Unijas iela 2, Riga，LV1039。
@@ -1246,7 +1246,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *Руководство по настройке программного обеспечения на вашем языке с дополнительной информацией можно найти по адресу [https://mt.lv/help-ru](https://mt.lv/help-ru)*
 *Устройства MikroTik предназначены для профессионального использования. Если у вас нет квалификации, пожалуйста, обратитесь к консультанту [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/ru.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ru.badge.png)
 
 **Первые шаги:**
 
@@ -1310,7 +1310,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 
 - Во избежание загрязнения окружающей среды необходимо отделить устройство от бытовых отходов и утилизировать его безопасным способом, например в специально отведенных местах. Ознакомьтесь с процедурами надлежащей транспортировки оборудования к специальным местам утилизации в вашем регионе.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Опасность поражения электрическим током. Это оборудование должно обслуживаться только обученным персоналом.
 
 Информация о дате изготовления устройства указана в конце серийного номера на его наклейке через дробь. Первая цифра означает номер года (последняя цифра года), две последующие означают номер недели.
@@ -1319,7 +1319,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 
 Для получения подробных сведений о гарантийном обслуживании обратитесь к продавцу.
 
-![](./img/eac-mark.badge.png)
+![EAC conformity mark](./img/eac-mark.badge.png)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
@@ -1343,7 +1343,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 *Посібник з налаштування програмного забезпечення на вашій мові з додатковою інформацією можна знайти за посиланням [https://mt.lv/help](https://mt.lv/help)*
 *Пристрої MikroTik призначені для професійного використання. Якщо у вас немає кваліфікації, зверніться до консультанта [https://mikrotik.com/consultants](https://mikrotik.com/consultants)*
 
-![](./img/qr/ua.badge.png)
+![QR code for the latest online version of the manual](./img/qr/ua.badge.png)
 
 **Перші кроки:**
 
@@ -1365,7 +1365,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 - У разі виходу пристрою з ладу відключіть його від електроживлення. Найшвидший спосіб це зробити, від'єднавши штепсельну вилку від розетки.
 - Щоб уникнути забруднення навколишнього середовища, відокремте пристрій від побутових відходів та утилізуйте його безпечним способом, наприклад, у відведених місцях. Ознайомтесь із процедурами належного транспортування обладнання до визначених пунктів збору у вашому районі.
 
-![](./img/electric-shock.badge.png)
+![Electric shock hazard warning symbol](./img/electric-shock.badge.png)
  Небезпека ураження електричним струмом Це обладнання має обслуговуватися тільки навченим персоналом
 
 Виробник: Mikrotikls SIA, Unijas iela 2, Рига, Латвія, LV1039.
@@ -1376,7 +1376,7 @@ Tillverkare: Mikrotikls SIA, Unijas iela 2, Riga, Lettland, LV1039.
 
 ## Federal Communication Commission Interference Statement
 
-![](./img/fcc-logo-ez.badge.jpg)
+![FCC logo](./img/fcc-logo-ez.badge.jpg)
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
@@ -1406,7 +1406,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](./img/ukca-mark.badge.png)
+![UKCA mark](./img/ukca-mark.badge.png)
 
 (EN) Technical Specifications / (DE) Technische Spezifikationen / (FR) Spécifications techniques / (IT) Specifiche tecniche / (ES) Especificaciones técnicas / (RU) Технические характеристики:
 

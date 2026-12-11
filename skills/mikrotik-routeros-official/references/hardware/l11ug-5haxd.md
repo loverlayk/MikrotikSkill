@@ -1,10 +1,10 @@
 # L11UG-5HaxD
 
-> Build your own custom outdoor 5 GHz CPE or AP with Wi-Fi 6, dual-core ARM CPU, PoE-in, Gigabit Ethernet and RouterOS v7! MMCX connectors allow creating versatile omnidirectional access points and powerful...
+> User manual for the MikroTik L11UG-5HaxD: first-time setup, powering, ports, mounting, configuration, reset button, accessories, antennas, specifications and safety warnings. MMCX connectors allow creating versatile...
 
-![](./img/api_l11ug-5haxd.jpg)
+![L11UG-5HaxD](./img/api_l11ug-5haxd.jpg)
 
-![](./img/2314_hi_res.webp)
+![L11UG-5HaxD in its black ribbed enclosure](./img/2314_hi_res.webp)
 
 ## [L11UG-5HaxD](https://mikrotik.com/product/l11ug_5haxd)
 

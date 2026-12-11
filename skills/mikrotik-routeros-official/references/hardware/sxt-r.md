@@ -1,8 +1,8 @@
 # SXT R
 
-> The SXT R comes without modem, it has built-in LTE antenna, two 10/100 Ethernet connectors which support MDI-X auto-detection. There are two micro SIM card slots available, to switch between cell providers. See the...
+> User manual for the MikroTik SXT R (RBSXTR): powering, ports, mounting and grounding, LEDs, configuration, buttons, accessories, specifications, safety warnings and regulatory compliance. The SXT R comes without...
 
-![](./img/api_rbsxtr.webp)
+![SXT R](./img/api_rbsxtr.webp)
 
 ## [SXT R](https://mikrotik.com/product/sxt_r) (RBSXTR)
 
@@ -66,7 +66,7 @@ For recovery purposes, it is possible to boot the device from the network, see a
 
 This SXT version is without a factory modem installed. In order to install the module, you will need to remove the plastic top and withdraw the PCB plate from the bottom case. Installing a miniPCIe module should be done by a qualified person, follow safety precautions when handling electrical equipment:
 
-![](./img/worddavcbc3c6dd4684ea947c4b288d0a0e38ba.webp)
+![SXT R with numbered arrows on the case, plus inset photos of the latch and a miniPCIe module](./img/worddavcbc3c6dd4684ea947c4b288d0a0e38ba.webp)
 
 - Use a wrist grounding strap when unpacking and working with electrical components to avoid electrical discharge (ESD) damage.
 - Removing the top cover, insert plastic tool in one of the six holes, turn slightly to the side and twitch carefully to slightly release the cover from holding into the place.
@@ -88,7 +88,7 @@ After you have reinserted the device into the case, slide in the SIM cards from 
 
 SXT designed to be mounted on the pole, the package includes mounting bracket and steel clamp.
 
-![](../img/worddavbae388682174df4be665d7d83254d054.webp)
+![SXT on a pole with mounting bracket and steel clamp, numbered arrows 1 to 5 and a down arrow](../img/worddavbae388682174df4be665d7d83254d054.webp)
 
 - With the clip pointed forward, slide the mounting bracket into the rail on the bottom of the case, until the clip clicks into place.
 - Guide the clamp through the opening in the bracket.
@@ -129,7 +129,7 @@ The action of the mode buttons can be configured from RouterOS software to execu
 
 Package includes the following accessories that come with the device:
 
-![](./img/image2020-4-20_11-43-21.webp)
+![SXT R accessories: two metal rings, PoE injector, K-LHG kit and 24V 1.2A power adapter](./img/image2020-4-20_11-43-21.webp)
 
 ## Specifications
 
@@ -141,7 +141,7 @@ The device supports RouterOS v7 and above. The specific factory-installed versio
 
 ## SIM slot usage
 
-![](../img/worddav1617cee4086cb64136be15fb67b20679.webp)
+![Three SIM cards: small card in an adapter, micro SIM with a check mark, large card with a cross](../img/worddav1617cee4086cb64136be15fb67b20679.webp)
 
 SIM card slot is designed to use with Micro SIM cards.
 
@@ -155,7 +155,7 @@ To avoid pollution of the environment, separate the device from household waste 
 
 This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation.
 
-![](../img/fcc.badge.webp)
+![FCC logo](../img/fcc.badge.webp)
 
 This equipment generates, uses and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one of the following measures:
 
@@ -179,7 +179,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 ## UKCA marking
 
-![](../img/ukca.badge.webp)
+![UKCA mark](../img/ukca.badge.webp)
 
 ## Eurasian Conformity Mark
 
@@ -191,7 +191,7 @@ CAN ICES-003 (B) / NMB-003 (B)
 
 Продукты MikroTik, которые поставляются в Евразийский таможенный союз, оцениваются с учетом соответствующих требований и помечены знаком EAC, как показано ниже:
 
-![](../img/eac.badge.webp)
+![EAC conformity mark](../img/eac.badge.webp)
 
 ## Norma Oficial Mexicana
 

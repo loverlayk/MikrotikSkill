@@ -32,6 +32,7 @@ Specify how to acquire prefix from pool, if `from-pool` parameter is set.
 - `strict` will use **address** as a strict postfix.
 - `without-acquire` will not allocate a prefix from a pool and will allow other services to use the exact same prefix. The `without-acquire` option should be mainly used to create SLAAC address on a router which at the same time will be a DHCPv6 server providing addresses to client from the same subnet.
 </ArgTableRow>
+
 <ArgTableRow arg="interface" typ="iface_enum" mandatory="1">Specifies the interface on which the IPv6 address is configured. You can select it from the pool of interfaces available on the router.</ArgTableRow>
 <ArgTableRow arg="eui-64" typ="bool">Whether to calculate EUI-64 address and use it as last 64 bits of the IPv6 address.</ArgTableRow>
 <ArgTableRow arg="advertise" typ="bool">Whether to enable stateless address configuration. The prefix of that address is automatically advertised three times to hosts using ICMPv6 protocol. The option is set by default for addresses with prefix length 64. If address is removed or changed, then old prefix will be deprecated by automatically advertising the old prefix with lifetime set to `0s` three times to hosts using ICMPv6 protocol.</ArgTableRow>
